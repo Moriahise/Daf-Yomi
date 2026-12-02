@@ -1,0 +1,103 @@
+/* Kollel Iyun Hadaf study aids. Without JavaScript the panel is an ordinary section at the end of the shiur. */
+:root{--kollel-w:min(460px,36vw)}
+.kollel{border-top:1px solid var(--line);margin:10px 0 60px;background:var(--white)}
+.kollel-head{padding:22px 26px 0;border-bottom:1px solid var(--line);background:var(--white)}
+.kollel-head .eyebrow,html[data-mode=he] .kollel-head .eyebrow{color:var(--gold);margin-bottom:4px;font-size:10px;padding-inline-end:90px}
+.kollel-head h2{font-family:var(--serif);font-size:23px;line-height:1.3;padding-inline-end:90px}
+.kollel-controls{position:absolute;top:18px;right:18px;display:flex;gap:6px}
+.kollel-controls button{border:1px solid var(--line);background:var(--paper);min-width:34px;height:32px;padding:0 10px;font-size:11px}
+.kollel-controls [data-kollel-close]{font-size:19px;line-height:1}
+.kollel-controls [aria-pressed=true]{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.kollel-tabs{display:flex;gap:4px;margin-top:16px;overflow-x:auto;scrollbar-width:none}
+.kollel-tab{padding:9px 12px;font-size:12px;border:1px solid transparent;border-bottom:0;white-space:nowrap;color:var(--muted)}
+.kollel-tab:hover{text-decoration:none;color:var(--ink)}
+.kollel-tab[aria-selected=true]{border-color:var(--line);background:var(--paper);color:var(--ink);margin-bottom:-1px}
+.kollel-tab .l-he{font-size:15px}
+html[data-mode=parallel] .kollel-tab .l-he,html[data-mode=parallel] .kollel-open .l-he{display:inline;margin:0 0 0 .4em}
+.kollel-count{display:inline-block;min-width:19px;padding:0 5px;margin-inline-start:4px;border-radius:9px;background:var(--soft);color:var(--ink);font-size:10px;text-align:center;line-height:17px}
+.kollel-body{padding:6px 26px 30px;background:var(--paper)}
+.kollel-pane{padding-top:18px}
+.kollel-pane-title{font-family:var(--serif);font-size:19px;margin-bottom:6px}
+.kollel-pane[lang=he] .kollel-pane-title{font-family:var(--he);font-size:23px}
+.kollel-tools{display:flex;gap:16px;justify-content:flex-end;align-items:center;font-size:11px;color:var(--muted);margin:4px 0 12px}
+.kollel-tools button{border:0;background:none;padding:0;text-decoration:underline;text-underline-offset:4px;font-size:11px;color:var(--muted)}
+.kollel-item{border-top:1px solid var(--line)}
+.kollel-item:last-of-type{border-bottom:1px solid var(--line)}
+.kollel-item>summary{display:grid;grid-template-columns:26px 1fr auto;gap:10px;align-items:baseline;padding:13px 2px;cursor:pointer;list-style:none}
+.kollel-item>summary::-webkit-details-marker{display:none}
+.kollel-item>summary:hover .kollel-title{text-decoration:underline;text-underline-offset:4px}
+.kollel-no{font-family:var(--serif);color:var(--gold);font-size:17px}
+.kollel-title{font-family:var(--serif);font-size:17px;line-height:1.4}
+.kollel-amud{font-size:10px;letter-spacing:.5px;color:var(--muted);border:1px solid var(--line);padding:0 6px;border-radius:9px;white-space:nowrap}
+.kollel-item[open]>summary .kollel-title{font-weight:600}
+.kollel-item:target,.kollel-item.kollel-flash{animation:kollel-flash 1.6s ease-out}
+@keyframes kollel-flash{from{background:#efe3c8}to{background:transparent}}
+.kollel-text{padding:0 2px 16px 36px}
+.kollel-text p{font-family:var(--serif);font-size:16px;line-height:1.75;margin:0 0 11px}
+.kollel-text p.kollel-reg1{padding-inline-start:18px}
+.kollel-text p.kollel-reg2{padding-inline-start:36px}
+.kollel-text .nm{font-family:var(--sans);font-size:10px;letter-spacing:1.3px;font-weight:600;color:var(--gold);margin-inline-end:4px}
+.kollel-text a,.kollel-charts a,.kollel-credit a{text-decoration:underline;text-underline-offset:3px}
+.kollel-charts{font-family:var(--he);font-size:19px;line-height:1.7}
+.kollel-charts .masechtalabel{font-size:14px;color:var(--gold);letter-spacing:.5px;margin:22px 0 4px;border-top:1px solid var(--line);padding-top:12px}
+.kollel-charts .textline{margin:4px 0 10px}
+.kollel-charts .tabletext{overflow-x:auto;margin:0 0 18px}
+.kollel-charts table{border-collapse:collapse;width:100%;background:var(--white);font-size:17px}
+.kollel-charts td,.kollel-charts th{border:1px solid var(--line);padding:6px 9px;vertical-align:top}
+.kollel-charts .firstrow,.kollel-charts .firstcol{background:var(--soft);font-weight:600}
+.kollel-charts .nm{color:var(--gold);margin-inline-end:4px}
+.kollel-quiz{list-style:none;margin:0;padding:0;font-family:var(--he);font-size:19px;line-height:1.6}
+.kollel-quiz li{display:flex;gap:9px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}
+.kollel-qn{color:var(--gold);min-width:34px}
+.kollel-q{flex:1}
+.kollel-ref{font-size:14px;color:var(--muted);white-space:nowrap}
+.kollel-check{flex:none;width:26px;height:26px;border:1px solid var(--line);border-radius:50%;background:var(--white);color:transparent;font-size:14px;line-height:1;padding:0;align-self:center}
+.kollel-check[aria-pressed=true]{background:#3f6b4f;border-color:#3f6b4f;color:#fff}
+.kollel-quiz li.known .kollel-q{color:var(--muted)}
+.kollel-hint{font-size:13px;color:var(--muted);margin:0 0 8px}
+.kollel-hint span{display:block;font-family:var(--sans);font-size:11px}
+.kollel-score{margin-inline-end:auto;font-family:var(--sans)}
+.kollel-credit{margin-top:26px;padding-top:14px;border-top:1px solid var(--line);font-size:11px;color:var(--muted);line-height:1.7}
+.kollel-credit p{margin:0 0 6px}
+.kollel-more{display:flex;flex-wrap:wrap;gap:6px 16px}
+.kollel-more .l-he,.kollel-more [lang=he]{font-size:13px}
+.kollel-toc-head{margin-top:26px}
+.contents>a.kollel-toc{font-size:11px}
+.contents>a.kollel-toc .kollel-amud{font-size:8px;padding:0 4px;margin-inline-end:4px}
+.contents>a.kollel-toc.l-he{font-size:15px}
+.reading-actions .kollel-open{font-weight:600;color:var(--ink)}
+.kollel-launcher{display:none}
+
+/* With JavaScript: a side panel beside the text. */
+html.kollel-ready .kollel{position:fixed;top:0;right:0;bottom:0;width:var(--kollel-w);margin:0;z-index:30;display:flex;flex-direction:column;border:0;border-left:1px solid var(--line);box-shadow:-18px 0 40px rgba(22,46,58,.14);transform:translateX(102%);transition:transform .25s ease;visibility:hidden}
+html.kollel-ready.kollel-is-open .kollel{transform:none;visibility:visible}
+html.kollel-ready .kollel-head{position:relative;flex:none}
+html.kollel-ready .kollel-body{flex:1;overflow-y:auto;overscroll-behavior:contain}
+html.kollel-ready .kollel-pane[hidden]{display:none}
+html.kollel-ready.kollel-pinned .kollel{box-shadow:none}
+html.kollel-ready.kollel-pinned body{padding-right:var(--kollel-w)}
+html.kollel-ready.kollel-pinned .contents{top:20px}
+html.kollel-ready.kollel-pinned main{max-width:none;margin-left:44px;margin-right:44px}
+html.kollel-ready.kollel-pinned .site-header{padding-left:44px;padding-right:44px}
+html.kollel-ready.kollel-pinned .lesson-grid{grid-template-columns:170px 1fr;gap:40px}
+html.kollel-ready .kollel-launcher{display:flex;position:fixed;right:0;top:42%;z-index:25;writing-mode:vertical-rl;align-items:center;gap:8px;padding:16px 9px;border:0;background:var(--ink);color:var(--white);font-size:11px;letter-spacing:1.4px;text-transform:uppercase;box-shadow:-4px 4px 14px rgba(22,46,58,.2)}
+html.kollel-ready .kollel-launcher .l-he{font-size:15px;letter-spacing:0;text-transform:none}
+html.kollel-ready .kollel-launcher:hover{background:#264552}
+html.kollel-ready.kollel-is-open .kollel-launcher{display:none}
+html[data-mode=parallel].kollel-ready .kollel-launcher .l-he{display:inline}
+
+@media(max-width:1100px){:root{--kollel-w:min(440px,86vw)}html.kollel-ready.kollel-pinned body{padding-right:0}html.kollel-ready.kollel-pinned .kollel{box-shadow:-18px 0 40px rgba(22,46,58,.14)}.kollel-controls [data-kollel-pin]{display:none}}
+@media(max-width:760px){
+  html.kollel-ready .kollel{top:auto;left:0;width:100%;height:88dvh;border-left:0;border-top:1px solid var(--line);border-radius:14px 14px 0 0;transform:translateY(102%);box-shadow:0 -14px 40px rgba(22,46,58,.22)}
+  html.kollel-ready .kollel-launcher{writing-mode:horizontal-tb;top:auto;bottom:18px;right:16px;border-radius:22px;padding:11px 16px}
+  .kollel-head{padding:18px 18px 0}.kollel-body{padding:4px 18px 30px}.kollel-text{padding-left:8px}.kollel-head h2{font-size:20px}
+}
+@media(prefers-reduced-motion:reduce){html.kollel-ready .kollel{transition:none}}
+@media print{
+  html.kollel-ready .kollel,.kollel{position:static;transform:none;visibility:visible;width:auto;height:auto;box-shadow:none;border:0;break-before:page}
+  .kollel-launcher,.kollel-tabs,.kollel-controls,.kollel-tools,.kollel-check,.kollel-hint,.reading-actions .kollel-open{display:none!important}
+  html.kollel-ready .kollel-pane[hidden]{display:block!important}
+  html.kollel-ready.kollel-pinned body{padding:0}
+  .kollel-body{background:none;overflow:visible}
+  .kollel-text p{font-size:10.5pt}.kollel-charts,.kollel-quiz{font-size:12pt}
+}

@@ -11,6 +11,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 import daf_calendar as calendar
 from portraits import Document
 from chavruta import add_links, published_sheets
+from kollel_pages import add_kollel
 from zoneinfo import ZoneInfo
 ROOT=Path(__file__).resolve().parents[1]
 READER_BYTE_LIMIT=225_000_000  # Include the generated reader assets and complete tractate collections.
@@ -109,9 +110,12 @@ def build(source,output,now=None, *, sheets=()):
     # The tractate overview must advance even while no new study guide is published.
     index_path=output/'tractates/index.html'
     index_path.write_text(refresh_tractates(index_path.read_text(), today))
-    add_links(output, json.loads((output/"data/catalogue.json").read_text())["editions"], sheets)
+    editions=json.loads((output/"data/catalogue.json").read_text())["editions"]
+    # Kollel Iyun Hadaf aids come only from the committed cache (reader/kollel/data); the build never fetches them.
+    enriched=add_kollel(output, editions)
+    add_links(output, editions, sheets)
     validate(output)
-    return {'date':today.isoformat(),'daf':row['label']['en'],'cycle':row['cycle'],'portraits':len(profiles),'public_files':sum(p.is_file() for p in output.rglob('*'))}
+    return {'date':today.isoformat(),'daf':row['label']['en'],'cycle':row['cycle'],'portraits':len(profiles),'public_files':sum(p.is_file() for p in output.rglob('*')),'kollel_pages':enriched}
 
 def validate(output):
     for page in output.rglob('*.html'):
