@@ -1,0 +1,55 @@
+name: Kollel Iyun Hadaf cache
+# Fetches Insights (EN), טבלאות and חידונים (HE) from dafyomi.co.il once per daf,
+# stores them in reader/kollel/data/ and starts the website build. The website
+# build itself never contacts dafyomi.co.il.
+on:
+  workflow_dispatch:
+    inputs:
+      masechtot:
+        description: "Masechtot (reader ids, space separated), 'current' or 'all'"
+        required: true
+        default: current
+      refresh:
+        description: Reload dafim that are already cached
+        type: boolean
+        default: false
+  schedule:
+    - cron: '41 2 * * 0'   # Sundays: keep today's and the next masechet ready
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: kollel-cache
+  cancel-in-progress: false
+jobs:
+  fetch:
+    if: github.repository == 'Moriahise/Daf-Yomi'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Fetch into the cache
+        env:
+          MASECHTOT: ${{ inputs.masechtot || 'current' }}
+          REFRESH: ${{ inputs.refresh && '--refresh' || '' }}
+        run: |
+          python reader/kollel.py fetch $MASECHTOT $REFRESH
+          python reader/kollel.py status | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit the cache
+        id: commit
+        run: |
+          git add reader/kollel/data
+          if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Kollel Iyun Hadaf cache: ${{ inputs.masechtot || 'current' }}"
+          for attempt in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 10; done
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Publish the website with the new material
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish.yml --ref main
