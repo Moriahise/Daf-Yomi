@@ -1,0 +1,843 @@
+{
+ "dafim": {
+  "34": {
+   "charts": {
+    "dedication": "",
+    "html": "<p class=\"textline\">מדות דף לד. פרק א'.</p>\r\n<p class=\"textline\">היכן היו חמשה השערים בחומת הר הבית, ולמה היו משמשים? [משנה ג'].</p>\n<div class=\"tabletext\">\r\n<table>\r\n <tr>\r\n    <td class=\"firstcell\"></td>\r\n    <td class=\"firstrow\">מה הם השערים?</td>\r\n    <td class=\"firstrow\">ולמה הם משמשים?</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">בדרום</td>\r\n    <td>שני שערי חולדה</td>\r\n    <td>משמשים לכניסה ויציאה</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">במערב</td>\r\n    <td>שער אחד קיפונוס</td>\r\n    <td>משמש לכניסה ויציאה</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">בצפון</td>\r\n    <td>שער אחד טדי</td>\r\n    <td>אינו משמש כלום [1], ורק הטמאים יוצאים דרכו [2]</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">במזרח</td>\r\n    <td>שער אחד עליו ציור שושן הבירה</td>\r\n    <td>דרכו רואה כהן השורף את הפרה את ההיכל</td>\r\n </tr>\r\n </table>\r\n </div>\n<p class=\"masechtalabel\">מדות דף לד: א </p>\r\n<p class=\"textline\">במה נחלקו ת\"ק ור\"א בן יעקב במי שנטמא? [משנה ט'].</p>\n<div class=\"tabletext\">\r\n<table>\r\n <tr>\r\n    <td class=\"firstcell\"></td>\r\n    <td class=\"firstrow\">מה עושה אחר שטבל?</td>\r\n    <td class=\"firstrow\">ומדוע?</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">לתנא קמא</td>\r\n    <td>חוזר אצל בית המוקד [3] </td>\r\n    <td>הואיל ונטמא בעזרה הקלו עליו [4]</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">לר' אליעזר בן יעקב</td>\r\n    <td>הולך במסיבה שתחת החיל ויוצא</td>\r\n    <td>דטבול יום אסור בעזרה</td>\r\n </tr>\r\n </table>\r\n </div>\n<p class=\"textline\">האבל והמנודה שהיו מקיפים דרך שמאל, מה היו אומרים להם?</p>\n<div class=\"tabletext\">\r\n<table>\r\n <tr>\r\n    <td class=\"firstcell\"></td>\r\n    <td class=\"firstrow\">לאבל</td>\r\n    <td class=\"firstrow\">למנודה</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">לר' מאיר</td>\r\n    <td>השוכן בבית זה הוא ינחמך</td>\r\n    <td>השוכן בבית זה יתן בלבם (של חברך) ויקרבוך</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">לר' יוסי</td>\r\n    <td>השוכן בבית זה הוא ינחמך</td>\r\n    <td>השוכן בבית זה יתן בלבך ותשמע לדברי חברך ויקרבוך</td>\r\n </tr>\r\n </table>\r\n </div>\r\n<div>\r\n<p class=\"textline\">-------------------------------------------------</p>\r\n</div>\r\n<div>\r\n<p class=\"footnoteline\">[1] וביאר המאירי שהוא עשוי לתפארת הבנין.</p>\r\n<p class=\"footnoteline\">[2] כמבואר בסוף הפרק, שר' אליעזר בן יעקב אומר, שלמי שאירע קרי הולך במסיבה ההולכת תחת החיל ויוצא והולך לו בשער טדי.</p>\r\n<p class=\"footnoteline\">[3] וכמבואר במשנה בתמיד (לעיל דף כו.) שיושב אצל אחיו הכהנים עד שהיו השערים נפתחים (דלתות העזרה) ואז יוצא והולך לו.</p>\r\n<p class=\"footnoteline\">[4] כלומר הגם שהוא טבול יום ואסור להיות במקדש, מ\"מ הקילו עליו.</p>\r\n</div>"
+   },
+   "chidon": {
+    "dedication": "The current Seder Kodshim has been dedicated לעילוי נשמות Rebbetzin Henie Meisels and her mother Rebbetzin Hinda Tress ז\"ל MASECHES KINIM",
+    "questions": [
+     {
+      "html": "כמה שערים היו להר הבית, היכן, ולמה שימשו?",
+      "n": "קטו",
+      "perek": "פרק ראשון - בשלשה מקומות",
+      "ref": "לד."
+     },
+     {
+      "html": "כמה שערים היו לבית המוקד, היכן היה פשפש, ולמה שימש?",
+      "n": "קיז",
+      "perek": "פרק ראשון - בשלשה מקומות",
+      "ref": "לד:"
+     },
+     {
+      "html": "היכן היו המפתחות, ביום ובזמן הנעילה?",
+      "n": "קיח",
+      "perek": "פרק ראשון - בשלשה מקומות",
+      "ref": "לד:"
+     },
+     {
+      "html": "מי שאירע לו קרי, להיכן היה הולך?",
+      "n": "קיט",
+      "perek": "פרק ראשון - בשלשה מקומות",
+      "ref": "לד:"
+     },
+     {
+      "html": "למה שמשו ד' לשכות שבבית המוקד?",
+      "n": "קכ",
+      "perek": "פרק ראשון - בשלשה מקומות",
+      "ref": "לד."
+     },
+     {
+      "html": "מה היה גודלו של הר הבית, והיכן היתה העזרה?",
+      "n": "קכא",
+      "perek": "פרק שני - הר הבית",
+      "ref": "לד:"
+     },
+     {
+      "html": "הנכנס להר הבית, באיזה צד היה מהלך? מי לא עושה כך, ומה היו אומרים לו?",
+      "n": "קכב",
+      "perek": "פרק שני - הר הבית",
+      "ref": "לד:"
+     }
+    ]
+   },
+   "fetched": "2026-12-03T09:42:54+00:00",
+   "insights": {
+    "dedication": "THE FREIDA MILLER MASECHES MIDOS",
+    "items": [
+     {
+      "amud": "a",
+      "blocks": [
+       {
+        "html": "<span class=\"nm\">QUESTION:</span> The first Mishnah in Midos begins by stating that there were three places in the Beis ha'Mikdash where the Kohanim stood guard (as the Mishnah in the beginning of Tamid also teaches).",
+        "level": "reg"
+       },
+       {
+        "html": "Why does Maseches Midos, which deals primarily with the measurements of the various parts of the Beis ha'Mikdash, begin by describing the Mitzvah of standing guard in the Beis ha'Mikdash? This Mitzvah is not related to the subject matter of Maseches Midos. Rather, it is part of the daily routine in the Beis ha'Mikdash, and is recorded accordingly in Maseches Tamid!",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">ANSWER:</span> The <b>TIFERES YISRAEL</b> (Boaz #1) cites the <b>RAMBAM</b> (also quoted by the <b>TOSFOS YOM TOV</b> in his introduction to Midos) who writes that the purpose of learning and knowing the measurements and plan of the building of the Beis ha'Mikdash is so that when the time comes for the Beis ha'Mikdash to be rebuilt, we will we be \"Shomer\" -- preserve and guard its plan and all of its details. The Beis ha'Mikdash is built according to Ru'ach ha'Kodesh, as the verse says in its description of the measurements with which Shlomo ha'Melech built the first Beis ha'Mikdash, \"All of this is in writing from the hand of Hash-m, Who gave me understanding to know\" (Divrei ha'Yamim I 28:19). The Tiferes Yisrael writes that support for the Rambam's words may be found in Yechezkel (43:11), where the verse says that the Jews must \"preserve (Shomer) the form and the laws of Hash-m's house and build it.\"",
+        "level": "reg"
+       },
+       {
+        "html": "However, the approach of the Rambam does not seem consistent with the statement of <b>RASHI</b> and <b>TOSFOS</b>, who write in a number of places that the third Beis ha'Mikdash will be built directly by the hand of Hash-m. Rashi in Sukah (41a, DH Iy Nami) writes that \"the future Beis ha'Mikdash, for which we are waiting, will be revealed and descend from heaven, as is said, 'The sanctuary, Hash-m, which Your hands have established\" (Shemos 15:17). (See also Rashi to Rosh Hashanah, end of 30a; Tosfos to Sukah 41a, end of DH Iy Nami; Tosfos to Shevuos 15b, DH Ein, in the name of the Midrash Tanchuma. See also Bava Kama 60b, where the Gemara relates that Hash-m said, \"In the future, I will build the Beis ha'Mikdash with fire,\" as is written, \"I will be a wall of fire around Yerushalayim, said Hash-m\" (Zecharyah 2:9). Similarly, in the Tefilah of \"Nachem\" recited in the Shemoneh Esreh on Tish'ah b'Av, we say, \"... for You, Hash-m, burned it with fire, and with fire You will build it in the future.\")",
+        "level": "reg"
+       },
+       {
+        "html": "To explain why the first Mishnah in Midos discusses a Mitzvah that is not related to the measurements and plan of the Beis ha'Mikdash, the Tiferes Yisrael writes that Rashi and Tosfos mean that Hash-m will help us, through miraculous means, to build the Beis ha'Mikdash. Since it will be built by man (with Divine help), it will be necessary to know the Halachos.",
+        "level": "reg"
+       },
+       {
+        "html": "(<b>RAV YOSEF SHALOM ELYASHIV</b> shlit'a, in his notes to Sukah (41a, p. 191), cites an additional explanation in the name of <b>RAV YEHOSHUA LEIB DISKIN</b> zt'l, which may cast further light on the view of Rashi and Tosfos. In the Musaf prayer of Yom Tov we request of Hash-m, \"Show us the rebuilding of the Beis ha'Mikdash, and make us happy by its establishment (v'Samcheinu b'Tikuno).\" The verse in Eichah (2:9) says that the \"gates of the Beis ha'Mikdash sank into the mud\" when it was destroyed, and the Midrash relates that the gates sank into the ground directly beneath where they were standing. The Midrash also says that in the time of the future redemption, the Jewish people will extract the gates from the ground and set them up in their correct place. Since the Gemara in Bava Basra (53b) rules that one does not acquire a piece of land until he performs an act showing his ownership over it, such as by setting doors in place, the setting up of the gates in their place will represent the completion of the building, even though the main part of the building will descend completely from Shamayim. Therefore, we say in the Musaf Shemoneh Esreh, \"Show us the rebuilding of the Beis ha'Mikdash\" -- a reference to the main building that will descend from Shamayim, and we also ask, \"and make us happy by its establishment (v'Samcheinu b'Tikuno)\" -- a reference to setting up the gates, which will be done by the Jewish people. Accordingly, since the Jewish people will have a part in the rebuilding of the Beis ha'Mikdash, it is necessary to learn, know, and be \"Shomer\" the Halachos.)",
+        "level": "reg"
+       },
+       {
+        "html": "The Tiferes Yisrael adds that although the Beis ha'Mikdash will descend from Shamayim, we need to preserve and guard its form in our minds so that when it is built we will see that it was miraculously built exactly how the prophet foretold thousands of years ago. People will then recognize that it truly was the Ru'ach of Hash-m speaking through the prophet, Yechezkel, and that our ancestors were wrong by not listening to him. By seeing that Yechezkel's words were all true and accurate, the people will be ashamed of their sins and repent (see Yechezkel 43:10).",
+        "level": "reg"
+       },
+       {
+        "html": "The <b>RAMBAM</b> (Hilchos Melachim 11:1), however, writes that the Melech ha'Mashi'ach will build the Beis ha'Mikdash. According to his view, it is easier to understand the Rambam's own reasoning that the purpose of learning Maseches Midos is to know how to build the Beis ha'Mikdash.",
+        "level": "reg"
+       },
+       {
+        "html": "This explains why the Mishnah begins by telling us how the Beis ha'Mikdash was guarded. The purpose of learning Maseches Midos is in order that we should guard and preserve in our hearts the way it will be built.",
+        "level": "reg"
+       },
+       {
+        "html": "The Tiferes Yisrael adds that this is the meaning of the verse, \"I have set watchmen upon your walls, Yerushalayim, who shall never be quiet, all day and all night\" (Yeshayah 62:6). \"All day\" refers to the guardians of the Beis ha'Mikdash when it stood. \"All night\" refers to those who \"guard\" it by learning its Halachos during the night of exile, when the Beis ha'Mikdash lies in ruins due to our sins. We must never be quiet, so that we will merit the rebuilding of the Beis ha'Mikdash, speedily in our days. (<b>D. BLOOM</b>)",
+        "level": "reg"
+       }
+      ],
+      "n": "1",
+      "title": "LEARNING MASECHES MIDOS"
+     }
+    ]
+   },
+   "sources": {
+    "charts": {
+     "sha256": "c92831950b9d158a160df289d3469c977e347e3cf60b7e1c0b48863119c64004",
+     "url": "https://dafyomi.co.il/midos/hebcharts/ml-tl-034.htm"
+    },
+    "chidon": {
+     "url": "https://dafyomi.co.il/midos/chidon/ml-cd-alla.htm?daf=34#d34"
+    },
+    "insights": {
+     "sha256": "11c5a78384aa73125c1be85ad216c7c7b8c656cd212289c9de248aab7864999c",
+     "url": "https://dafyomi.co.il/midos/insites/ml-dt-034.htm"
+    }
+   }
+  },
+  "35": {
+   "charts": {
+    "dedication": "",
+    "html": "<p class=\"textline\">מדות דף לה. פרק ב.</p>\r\n<p class=\"textline\">מה היה הדין השוה בכל המעלות ובכל הפתחים, ובמי היה שונה? [משנה ג' ד'].</p>\n<div class=\"tabletext\">\r\n<table>\r\n <tr>\r\n    <td class=\"firstcell\"></td>\r\n    <td class=\"firstrow\">כיצד היה הדין בכולם</td>\r\n    <td class=\"firstrow\">חוץ מ...</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">בענין המעלות</td>\r\n    <td>היה רום מעלה חצי אמה ושלחה חצי אמה</td>\r\n    <td>משל אולם, שהיה רום חצי אמה ושלחה אמה (ועוד היה ג' רובדים - ג' אמות, ורובד ד' - ד' אמות)</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\" rowspan=\"2\">בענין כל הפתחים</td>\r\n    <td>גובהן כ' אמה ורחבן י' אמה</td>\r\n    <td>משל אולם, שהיה גובהו מ' אמה ורחבו כ'</td>\r\n </tr>\r\n <tr>\r\n    <td>היו להם דלתות </td>\r\n    <td>משל אולם, שלא היה לו דלתות אלא פרוכת</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\" rowspan=\"2\">בענין כל השערים</td>\r\n    <td>היה להם משקוף</td>\r\n    <td>חוץ משל טדי, שהיה לו ב' אבנים כמין משולש</td>\r\n </tr>\r\n <tr>\r\n    <td>נשתנו להיות זהב</td>\r\n    <td>חוץ משער ניקנור, שהיו דלתותיו נחושת [1] </td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">בענין כל הכתלים</td>\r\n    <td>היו גבוהים הרבה מהשערים - (השערים היו כ' אמה)</td>\r\n    <td>חוץ מהכותל המזרחי, שהיה מעט מעל כ' אמה</td>\r\n </tr>\r\n </table>\r\n </div>\n<p class=\"textline\">כמה היו גבוהים מקומות דלהלן ממה שתחתיהם ומקרקע הר הבית? [משנה ד'].</p>\n<div class=\"tabletext\">\r\n<table>\r\n <tr>\r\n    <td class=\"firstcell\"></td>\r\n    <td class=\"firstrow\">כמה היה גבוה ממה שתחתיו</td>\r\n    <td class=\"firstrow\">וכמה מרצפת הר הבית</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">עזרת נשים</td>\r\n    <td>ששה אמות (דהיינו י\"ב מעלות מהחל [2])</td>\r\n    <td>ששה אמות</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">עזרת ישראל</td>\r\n    <td>ז' אמות וחצי (דהיינו ט\"ו מעלות מעזרת ישראל)</td>\r\n    <td>י\"ג אמות וחצי</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">עזרת כהנים</td>\r\n    <td>ב' אמות וחצי [3] (הדוכן אמה אחת ועוד ג' מעלות)</td>\r\n    <td>ט\"ז אמות </td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">האולם וההיכל</td>\r\n    <td>ו' אמות (דהיינו י\"ב מעלות האולם)</td>\r\n    <td>כ\"ב אמות [4]</td>\r\n </tr>\r\n </table>\r\n </div>\n<p class=\"masechtalabel\">\r\nמדות דף לה: א </p>\r\n<p class=\"textline\">כמה היה אורך ורוחב העזרות? [משנה ה' ו'].</p>\n<div class=\"tabletext\">\r\n<table>\r\n <tr>\r\n    <td class=\"firstcell\"></td>\r\n    <td class=\"firstrow\">אורך (מצפון לדרום)</td>\r\n    <td class=\"firstrow\">רוחב (ממזרח למערב)</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">עזרת נשים</td>\r\n    <td>קל\"ה אמה</td>\r\n    <td>קל\"ה אמה</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">עזרת ישראל</td>\r\n    <td>קל\"ה אמה</td>\r\n    <td>י\"א אמה</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">עזרת כהנים</td>\r\n    <td>קל\"ה אמה</td>\r\n    <td>י\"א אמה</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">כל העזרה</td>\r\n    <td>קל\"ה אמה [5] (רוחב)</td>\r\n    <td>קפ\"ז אמה [6] (אורך)</td>\r\n </tr>\r\n </table>\r\n </div>\n<p class=\"textline\">מה היה שיעור אורך ורוחב המזבח [7]? [פרק ג' משנה א'].</p>\n<div class=\"tabletext\">\r\n<table>\r\n <tr>\r\n    <td class=\"firstcell\"></td>\r\n    <td class=\"firstrow\">כשהגדילו אותו בני הגולה</td>\r\n    <td class=\"firstrow\">המזבח שבנה שלמה</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">בגובה אמת יסוד</td>\r\n    <td>ל\"ב על ל\"ב אמה</td>\r\n    <td>כ\"ח על כ\"ח אמה</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">בגובה חמש אמות עד הסובב</td>\r\n    <td>ל' על ל' אמה</td>\r\n    <td>כ\"ו על כ\"ו אמה</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">בגובה ג' אמות עד הקרנות</td>\r\n    <td>כ\"ח על כ\"ח אמה</td>\r\n    <td>כ\"ד על כ\"ד</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">תוך מקום הקרנות - הילוך הכהנים</td>\r\n    <td>כ\"ו על כ\"ו אמה</td>\r\n    <td>כ\"ב על כ\"ב אמה</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">מקום המערכה אחר מקום הילוך הכהנים</td>\r\n    <td>כ\"ד על כ\"ד אמה [8]</td>\r\n    <td>כ' על כ' אמה</td>\r\n </tr>\r\n </table>\r\n </div>\r\n<div>\r\n<p class=\"textline\">-------------------------------------------------</p>\r\n</div>\r\n<div>\r\n<p class=\"footnoteline\">[1] והם היו דלתות השער המזרחי של העזרה (בין עזרת ישראל לעזרת נשים). ומה שלא נשתנו להיות של זהב נאמרו בזה ב' טעמים, או משום שנעשה בהם נס, וכדאיתא ביומא (דף לח.) אמרו כשהלך ניקנור להביא דלתות מאלכסנדריא של מצרים, בחזירתו עמד עליו נחשול שבים לטבעו, נטלו אחת מהן והטילוה לים - ועדיין לא נח הים מזעפו, בקשו להטיל את חברתה - עמד הוא וכרכה, אמר להם הטילוני עמה - מיד נח הים מזעפו, והיה מצטער על חברתה, כיון שהגיע לנמלה של עכו היתה מבצבצת ויוצאה מתחת דופני הספינה, ויש אומרים בריה שבים בלעתה והקיאתה ליבשה, ע\"כ. וי\"א משום שנחשתן מצהיב, והיתה יפה יותר מזהב.</p>\r\n<p class=\"footnoteline\">[2] כבר נתבאר שכל המעלות שהיו שם היה גובהן חצי אמה.</p>\r\n<p class=\"footnoteline\">[3] וזה כדברי ר' אליעזר בן יעקב (לקמן משנה ו') שסובר שהיתה עזרת כהנים גבוהה מעזרת ישראל. ולא כת\"ק (שם) שאין הבדל בגובה ביניהם, אלא רק ראשי פספסין מבדילים ביניהם.</p>\r\n<p class=\"footnoteline\">[4] והיה הכהן השורף את הפרה מסתכל מעל שער שושן המזרחי ורואה את ההיכל, דכותל המזרחי היה מעט יותר מכ' אמה. אבל לא היה יכול להסתכל דרך השער עצמו, דהשער היה מגיע עד למעלה השמינית של מעלות האולם.</p>\r\n<p class=\"footnoteline\">[5] כאן קראה המשנה לזה בשם רוחב, דהוא השיעור הקטן.</p>\r\n<p class=\"footnoteline\">[6] כאן קוראת לזה המשנה בשם אורך, דהוא השיעור הגדול. וזה כולל גם לעזרת ישראל ועזרת כהנים שבתוכה, כמבואר לקמן (פ\"ה מ\"א), כיצד: י\"א אמה עזרת ישראל וי\"א אמה עזרת כהנים - הרי כ\"ב אמה. ל\"ב אמה המזבח - הרי נ\"ד אמה. כ\"ב אמה בין האולם למזבח - הרי ע\"ו אמה. האולם ההיכל וקדש הקדשים ק' אמה - הרי קע\"ו אמה. י\"א אמה שאחרי בית הכפורת עד הכותל המערבי של העזרה - הרי קפ\"ז אמה.</p>\r\n<p class=\"footnoteline\">[7] אולם את שיעור גובהו לא פירש התנא, דלא נשתנה מי' אמות שהיה, בין במזבח שעשה משה ובין אצל שלמה ובין בבית שני.</p>\r\n<p class=\"footnoteline\">[8] אכן באמיתות היה כ\"ח וד' טפחים על כ\"ח וד' טפחים. וטעם הדבר, דלא כל אמות המזבח היו באמות של ו' טפחים, אלא חלקם היו באמות של ה' טפחים. ולפירוש הרמב\"ם היה גובה אמת יסוד וכניסת אמת יסוד באמה של ה' טפחים (ובזה נתווסף לנו על שיעור ל' על ל' אמה של גובה ה' אמות הסובב, טפח מכל צד - שהם ב' טפחים), וה' אמות של סובב היו באמות של ששה (והם ל' טפחים, וסך הכל עד עתה הם ל\"ה טפחים). וכניסת אמת סובב היתה באמה בת ה' טפחים (וגם מזה ממתווסף לנו על שיעור כ\"ח על כ\"ח אמה של ג' אמות עד הקרנות עוד ב' טפחים - טפח מכל צד). גובה ג' אמות עד הקרנות, היה באמה בת ששה (והם י\"ח טפחים, וסך הכל עד עתה הם נ\"ג טפחים). רוחב אמת הקרן היה באמה בת ששה טפחים. ועתה נמצא מקום המערכה כ\"ד על כ\"ד אמות, ועוד ד' טפחים שהרווחנו ממה שהיו כניסת אמת יסוד ואמת סובב רק באמה בת ה' טפחים. וגובה הקרנות, היה ה' טפחים, (נמצא גובה המזבח נ\"ח טפחים). וע' במנחות (דף צ\"ז:) ששם יש פירושים אחרים.</p>\r\n</div>"
+   },
+   "chidon": {
+    "dedication": "The current Seder Kodshim has been dedicated לעילוי נשמות Rebbetzin Henie Meisels and her mother Rebbetzin Hinda Tress ז\"ל MASECHES KINIM",
+    "questions": [
+     {
+      "html": "כמה שערים היו לעזרה, היכן, וכיצד נקראו?",
+      "n": "קטז",
+      "perek": "פרק ראשון - בשלשה מקומות",
+      "ref": "לד.,לה:"
+     },
+     {
+      "html": "מה היה גובה הסורג?",
+      "n": "קכג",
+      "perek": "פרק שני - הר הבית",
+      "ref": "לה."
+     },
+     {
+      "html": "מה היה גודל החיל, וכמה מעלות היו שם?",
+      "n": "קכד",
+      "perek": "פרק שני - הר הבית",
+      "ref": "לה."
+     },
+     {
+      "html": "מה היה שונה מכולם, במעלות, בפתחים, בשערים, <span class=\"nc\">(2)</span> ובכתלים? (נמק את חלקם)",
+      "n": "קכה",
+      "perek": "פרק שני - הר הבית",
+      "ref": "לה."
+     },
+     {
+      "html": "מה היה גודל העזרת נשים?",
+      "n": "קכו",
+      "perek": "פרק שני - הר הבית",
+      "ref": "לה."
+     },
+     {
+      "html": "איזה לשכות היו בעזרת נשים, והאם היו מקורות?",
+      "n": "קכז",
+      "perek": "פרק שני - הר הבית",
+      "ref": "לה."
+     },
+     {
+      "html": "מה היה בלשכות שתחת עזרת ישראל הפתוחות לעזרת נשים?",
+      "n": "קכח",
+      "perek": "פרק שני - הר הבית",
+      "ref": "לה:"
+     },
+     {
+      "html": "מה היה גודל העזרת ישראל והעזרת כהנים?",
+      "n": "קל",
+      "perek": "פרק שני - הר הבית",
+      "ref": "לה:"
+     },
+     {
+      "html": "כמה היתה גבוהה העזרת כהנים מהעזרת ישראל?",
+      "n": "קלא",
+      "perek": "פרק שני - הר הבית",
+      "ref": "לה:"
+     },
+     {
+      "html": "כנגד מה השתחוו י\"ג השתחויות <span class=\"nc\">(2)</span>?",
+      "n": "קלב",
+      "perek": "פרק שני - הר הבית",
+      "ref": "לה.-:"
+     },
+     {
+      "html": "מדוע נקרא \"שער המים\" <span class=\"nc\">(2)</span>?",
+      "n": "קלג",
+      "perek": "פרק שני - הר הבית",
+      "ref": "לה:"
+     },
+     {
+      "html": "מה היה גודלו של המזבח, מהיסוד על הקרנות, ברחבו ובגבהו?",
+      "n": "קלד",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לה:"
+     },
+     {
+      "html": "מדוע הוסיפו בני הגולה על המזבח, כמה הוסיפו, והיכן?",
+      "n": "קלה",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לה:"
+     },
+     {
+      "html": "מה היה כדי להבדיל בין דמים העליונים לתחתונים?",
+      "n": "קלו",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לה:"
+     },
+     {
+      "html": "היכן היה יסוד, והיכן לא?",
+      "n": "קלז",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לה:"
+     }
+    ]
+   },
+   "fetched": "2026-12-03T09:42:56+00:00",
+   "insights": {
+    "dedication": "THE FREIDA MILLER MASECHES MIDOS",
+    "items": [
+     {
+      "amud": "a",
+      "blocks": [
+       {
+        "html": "The Mishnah (2:3) relates that inside the wall of Har ha'Bayis stood the Soreg, a fence ten Tefachim high, which the kings of Yavan (Greece) breached in thirteen places during their war against the Jews in the times of the Chashmona'im. The Jews repaired the breaches and established an enactment that the Kohanim bow when they pass these thirteen places. The <b>BARTENURA</b> adds that the prostrations at these places were instituted as a sign of gratitude to Hash-m for the victory over the Greeks.",
+        "level": "reg"
+       },
+       {
+        "html": "The thirteen breaches the Greeks made in the Soreg, and the thirteen repairs that the Chashmona'im made, reflect the true essence of the battle between the Greeks and the Jews at that time.",
+        "level": "reg"
+       },
+       {
+        "html": "The Midrash (Bereishis Rabah 2:4) interprets the word \"darkness\" in the verse, \"The world was chaos and void, with darkness over the face of the deep\" (Bereishis 1:2), as an allusion \"to the exile imposed by the Greeks, who darkened the eyes of Yisrael with their decrees.\"",
+        "level": "reg"
+       },
+       {
+        "html": "Why is the Greek persecution of the Jews represented by the word \"darkness\"?",
+        "level": "reg"
+       },
+       {
+        "html": "The <b>TUR</b> (OC 580) teaches that on the day that the Egyptian ruler, Ptolemy, commissioned his translation of the Torah (the Septuagint), \"A three-day long period of darkness descended upon the world.\" The translation of the Torah is the \"darkness\" of the Greek exile.",
+        "level": "reg"
+       },
+       {
+        "html": "What was the great tragedy of the Torah being translated into another language, and why should it cause the world to become dark?",
+        "level": "reg"
+       },
+       {
+        "html": "The Midrash relates that Ptolemy gathered 72 of the Jewish elders and placed them in 72 separate rooms. He did not inform any of them of the purpose of their summons. He approached each elder privately and said, \"Translate [into Greek] the Torah of your teacher Moshe for me.\" Hash-m arranged that the same thoughts occurred to all of them, and they all made the same thirteen modifications in their translations (Sofrim 1:7-8, Megilah 9a).",
+        "level": "reg"
+       },
+       {
+        "html": "When the Torah was translated into a foreign language, it lost all of the nuances of meaning. The countless allusions, exegetical derivations, and implicit insinuations in the words of the Torah, Gematriyas, acrostics, and other word-based analyses cannot be carried over from Lashon ha'Kodesh to another language. The entire body of the Oral Torah that lies beneath the surface of the written text was severed from the translation. That was the tragedy.",
+        "level": "reg"
+       },
+       {
+        "html": "The Oral Torah is compared to a light that illuminates the darkness (Midrash Tanchuma, Noach #3). The Midrash says, \"The Oral Torah is difficult to learn and its mastery involves great hardship. The verse therefore compares it to darkness: 'The people who walked in darkness saw a great light' (Yeshayah 9:1). The 'great light' is a reference to the great light that is seen by the Sages of the Gemara (they understand matters with great clarity), for Hash-m enlightens their eyes in matters of ritual law and laws of purity. In the future it is said of them, 'Those who love Him will shine as bright as the sun when it rises with its full intensity' (Shoftim 5:31).... Reward for the study of the Oral Torah will be received in the World to Come, as it says, 'The people who walk in darkness saw a great light.' 'Great light' is a reference to the primeval light that was hidden away by Hash-m during Creation as a reward for those who toil over the Oral Torah day and night.\"",
+        "level": "reg"
+       },
+       {
+        "html": "Those who \"shed a great light\" on the Oral Torah are rewarded with the pleasure of the \"great light\" of Creation.",
+        "level": "reg"
+       },
+       {
+        "html": "It is now clear why the translation of the Torah into Greek caused darkness to descend upon the world. The darkness was caused by the obstruction of the \"great light\" of the Oral Torah that resulted from the translation of the Torah into a foreign language. The Chashmona'im, who defeated the Greeks and the culture they espoused, restored to some degree the glory of the Torah to its place, and the Chanukah candles that are lit each year in commemoration of that miracle represent the \"great light\" of the Oral Torah.",
+        "level": "reg"
+       },
+       {
+        "html": "This understanding sheds light on the significance of the thirteen breaches the Greeks made in the Soreg, and the thirteen repairs that the Chashmona'im made.",
+        "level": "reg"
+       },
+       {
+        "html": "The foundation of the Oral Torah is the thirteen Midos sheha'Torah Nidreshes ba'Hen -- the thirteen exegetical principles of expounding Torah law, as enumerated in the introduction to Toras Kohanim. These principles are the basis for deriving the Oral Torah from the written text of the Torah. (This is why the Midrash ha'Zohar on Bereishis teaches that the number thirteen is a metaphor for the Oral Torah.)",
+        "level": "reg"
+       },
+       {
+        "html": "The Elders made <i>thirteen</i> modifications in the text of the Torah when they translated it into Greek. This number represents the fact that inherent in the translation is the loss of the Oral Torah, which is derived through the <i>thirteen</i> exegetical principles.",
+        "level": "reg"
+       },
+       {
+        "html": "The <i>thirteen</i> breaches made by the Greeks and repaired by the Chashmona'im represent the essence of the focus of the war of the Chashmona'im against the Greeks. The Greeks sought to eliminate the thirteen principles through their literal translation of the Torah into Greek, with its resultant loss of the Oral component of the Torah. The Chashmona'im succeeded in restoring the tools of Torah interpretation.",
+        "level": "reg"
+       },
+       {
+        "html": "In order to commemorate and give thanks for the victory of authentic Torah ideology over the shallow, incomplete misrepresentation of Torah, <i>thirteen</i> prostrations were instituted at the sites of the repaired breaches.",
+        "level": "reg"
+       },
+       {
+        "html": "It is interesting to note that according to Rashi (Devarim 33:11), there were <i>thirteen</i> men (twelve Chashmona'im and Elazar) who commanded the Jewish army that overthrew the Greeks. These thirteen men enabled the Jewish people to preserve the Oral Torah and its thirteen principles. (Based on the explanation of <b>RAV DAVID COHEN</b> in \"<b>BIRKAS YA'AVETZ</b>,\" p. 147) (See also Insights to Shekalim 17:1.)",
+        "level": "reg"
+       }
+      ],
+      "n": "1",
+      "title": "AGADAH: THE THIRTEEN BREACHES"
+     },
+     {
+      "amud": "a",
+      "blocks": [
+       {
+        "html": "<span class=\"nm\">OPINIONS:</span> The Mishnah (2:3) relates that inside the wall of Har ha'Bayis stood the Soreg, a fence ten Tefachim high, which the kings of Yavan (Greece) breached in thirteen places during their war against the Jews in the times of the Chashmona'im. (See previous Insight.)",
+        "level": "reg"
+       },
+       {
+        "html": "What was the purpose of the Soreg?",
+        "level": "reg"
+       },
+       {
+        "html": "(a) The <b>ROSH</b> writes that he found one explanation that says that the Soreg was made in order to permit those inside Har ha'Bayis to carry things on Shabbos. It was ten Tefachim high, the minimum height required of a partition to make the enclosed area into a Reshus ha'Yachid (see Shabbos 6a).",
+        "level": "reg"
+       },
+       {
+        "html": "The Rosh writes that according to this explanation, the Mechitzah of Har ha'Bayis itself was <i>not</i> sufficient to enable carrying within on Shabbos. The reason why it was not sufficient is that it was built before the buildings inside Har ha'Bayis were built, and, therefore, it is considered \"Hukaf uleva'Sof Yashav\" -- the area was originally surrounded by walls, and only afterwards were the buildings built and occupied there. Such a partition does not make the area inside of it into a Reshus ha'Yachid (see Eruvin 67b). In contrast, the Soreg was erected after the buildings were built, and therefore it is considered \"Yashav uleva'Sof Hukaf,\" and it is permitted to carry within the partition on Shabbos.",
+        "level": "reg"
+       },
+       {
+        "html": "(Even though the Gemara in Shabbos (7a) says that it is prohibited only mid'Rabanan to carry inside of an enclosed area (Karpaf) larger than 50 by 100 Amos that was not originally surrounded for residential purposes (\"Hukaf l'Dirah\"), and there is a principle (Pesachim 65a) that ordinances of \"Shevus\" enacted by the Rabanan do not apply in the Beis ha'Mikdash, <b>TOSFOS</b> in Shabbos (95a, DH Shara) points out that there are many exceptions to this rule. See also Pesachim 65a, where Rebbi Nasan says that decrees of Shevus are permitted in the Beis ha'Mikdash only when the act is necessary for the Avodah. See also <b>TOSFOS YOM TOV</b> (end of DH Gavoha) and <b>TUREI EVEN</b> (Rosh Hashanah 29b, DH v'Rabanan), who write that concerning things that are not necessary for the Beis ha'Mikdash itself, the prohibitions of the Rabanan <i>do</i> apply in the Beis ha'Mikdash. Accordingly, carrying inside the Beis ha'Mikdash on Shabbos for one's personal needs would be prohibited if not for the Soreg.)",
+        "level": "reg"
+       },
+       {
+        "html": "(b) The <b>TOSFOS YOM TOV</b> questions this explanation of the Rosh. The Mishnah in Pesachim (64b) states that when Pesach falls on Shabbos, the first group (Kas) of people slaughtering the Korban Pesach take their lambs out of the Azarah into the Har ha'Bayis. According to the Rosh, who says that the wall around Har ha'Bayis does not permit carrying within its confines on Shabbos, why are the people permitted to carry their lambs out to Har ha'Bayis?",
+        "level": "reg"
+       },
+       {
+        "html": "The Tosfos Yom Tov therefore suggests an alternative reason for why the Soreg was built. He explains that it was intended to serve as a dividing line between the Jews and the Nochrim who came to pray to Hash-m in the Beis ha'Mikdash. The Tosfos Yom Tov cites the Mishnah in Kelim (1:8), which states that Nochrim and people Tamei with Tum'as Mes were forbidden to enter beyond the Cheil.",
+        "level": "reg"
+       },
+       {
+        "html": "(Even though the Cheil was ten Amos further inside than the Soreg, and the <b>RAMBAM</b> (Hilchos Beis ha'Bechirah 5:3) states that the Cheil was ten Amos high, the <b>RAMA MI'PANO</b> (Teshuvos, #98) explains that in order to keep the Nochrim and those Tamei with Tum'as Mes at a distance from those constantly entering the Azarah, a Mechitzah between the Cheil and Har ha'Bayis was designated -- the Soreg -- around which the Nochrim and Tamei people could go and avoid encountering the Tahor people passing through.)",
+        "level": "reg"
+       },
+       {
+        "html": "The Tosfos Yom Tov adds that the reason why the Greeks damaged the Soreg was that it was intended to prevent them from entering.",
+        "level": "reg"
+       },
+       {
+        "html": "(The Tosfos Yom Tov answers his question on the Rosh by suggesting that they indeed were permitted to take the lambs only outside the Cheil, while remaining inside the Soreg. They were not allowed to take the lambs outside of the Soreg. See <b>SEFAS EMES</b> to Eruvin 25a, DH b'Gemara u'Modeh.) (<b>D. BLOOM</b>)",
+        "level": "reg"
+       }
+      ],
+      "n": "2",
+      "title": "THE PURPOSE OF THE \"SOREG\" INSIDE THE \"HAR HA'BAYIS\""
+     }
+    ]
+   },
+   "sources": {
+    "charts": {
+     "sha256": "916d74faec7b1136d7f4929b3e7148fb0fce22981028960dd3faae72eb6ce50a",
+     "url": "https://dafyomi.co.il/midos/hebcharts/ml-tl-035.htm"
+    },
+    "chidon": {
+     "url": "https://dafyomi.co.il/midos/chidon/ml-cd-alla.htm?daf=35#d35"
+    },
+    "insights": {
+     "sha256": "7439d4cdbc9fdda975364f2bb6284da0df2678a408c040d30795a2f0b0b94ebf",
+     "url": "https://dafyomi.co.il/midos/insites/ml-dt-035.htm"
+    }
+   }
+  },
+  "36": {
+   "charts": {
+    "dedication": "",
+    "html": "<p class=\"textline\">מדות דף לו. פרק ג.</p>\r\n<p class=\"textline\">כמה פעמים היו מלבנים את המזבח ואת ההיכל? [משנה ד'].</p>\n<div class=\"tabletext\">\r\n<table>\r\n <tr>\r\n    <td class=\"firstcell\"></td>\r\n    <td class=\"firstrow\">בסיד</td>\r\n    <td class=\"firstrow\">במפה</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">המזבח</td>\r\n    <td>ב' פעמים בשנה בפסח ובסוכות</td>\r\n    <td>כל ערב שבת [1]</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">ההיכל</td>\r\n    <td>פעם אחת בשנה בפסח</td>\r\n    <td>----</td>\r\n </tr>\r\n </table>\r\n </div>\n<p class=\"textline\">מה היו מדות י\"ב מעלות האולם [2]? [משנה ו'].</p>\n<div class=\"tabletext\">\r\n<table>\r\n <tr>\r\n    <td class=\"firstcell\"></td>\r\n    <td class=\"firstrow\">כמה היה שלחה</td>\r\n    <td class=\"firstrow\">כמה היה הרובד</td>\r\n    <td class=\"firstrow\">כמה סך הכל</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">ג' מעלות סדר א' [3]</td>\r\n    <td>אמה כל אחת (-ב' אמות)</td>\r\n    <td>ג' אמות</td>\r\n    <td>ה' אמות</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">ג' מעלות סדר ב'</td>\r\n    <td>אמה כל אחת (-ב' אמות)</td>\r\n    <td>ג' אמות</td>\r\n    <td>ה' אמות</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">ג' מעלות סדר ג'</td>\r\n    <td>אמה כל אחת (-ב' אמות)</td>\r\n    <td>ג' אמות</td>\r\n    <td>ה' אמות</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">ג' מעלות סדר ד'</td>\r\n    <td>אמה כל אחת (-ב' אמות)</td>\r\n    <td>לת\"ק: ד' אמות<br>לר' יהודה: ה' אמות</td>\r\n    <td>לת\"ק: ו' אמות [4]<br>לר' יהודה: ז' אמות [5]</td>\r\n </tr>\r\n </table>\r\n </div>\n<p class=\"textline\">מדות דף לו: פרק ד.</p>\r\n<p class=\"textline\">מה הן החילוקים בין ר' יהודה לרבנן, בענין דלתות ההיכל [6], והכניסה אליו? [משניות א' ב'].</p>\n<div class=\"tabletext\">\r\n<table>\r\n <tr>\r\n    <td class=\"firstcell\"></td>\r\n    <td class=\"firstrow\">לרבנן</td>\r\n    <td class=\"firstrow\">לר' יהודה [7]</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">להיכן נפתחות</td>\r\n    <td>החיצוניות: על עובי הכותל<br>הפנימיות: לתוך הבית</td>\r\n    <td>על עובי הכותל</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">מה היתה צורת הדלתות</td>\r\n    <td>רגילות</td>\r\n    <td>מתקפלות באמצעיתן</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">היכן היתה אמה לא מכוסה בדלתות</td>\r\n    <td>האמה הסמוכה לצירי הדלת הפנימית</td>\r\n    <td>האמה האמצעית שבין הדלתות</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">כיצד היו פותחין את הדלתות</td>\r\n    <td>מבפנים [8]</td>\r\n    <td>החיצוניות: מבפנים [9]<br>הפנימיות: מבחוץ</td>\r\n </tr>\r\n </table>\r\n </div>\r\n<div>\r\n<p class=\"textline\">-------------------------------------------------</p>\r\n</div>\r\n<div>\r\n<p class=\"footnoteline\">[1] ע' בפי' הרע\"ב, דרבי לא פליג את\"ק אלא מוסיף על דבריו.</p>\r\n<p class=\"footnoteline\">[2] כל החילוקים הם בשטח, אבל בגובה - כל המעלות שהיו שם היה גובהן חצי אמה. </p>\r\n<p class=\"footnoteline\">[3] פי', ב' מעלות היה שלחה אמה כל אחת, ואח\"כ המעלה השלישית היא היתה הרובד.</p>\r\n<p class=\"footnoteline\">[4] נמצא לת\"ק סך הכל היה משך מדרגות האולם כ\"א אמות, ובין האולם למזבח יש כ\"ב אמות, וא\"כ יש אמה אחת בין המזבח לתחילת המעלות.</p>\r\n<p class=\"footnoteline\">[5] לר' יהודה משך המעלות הוא כ\"ב אמה, ואין בין המזבח לבין המעלות ולא כלום. </p>\r\n<p class=\"footnoteline\">[6] להיכל היו ד' דלתות, ובאופן זה: עובי הכותל היה שש אמות, בזויותיו החיצוניות היו צירים לב' דלתות, ובזויותיו הפנימיות היו ב' צירים לב' דלתות. ורוחב הפתח י' אמות, נמצא שכל דלת רחבה הוא ה' אמות.</p>\r\n<p class=\"footnoteline\">[7] לר\"י היו הדלתות עם צירים אמצעים באמצע הדלת, באופן שהדלת היתה מתקפלת על עצמה, ואחר הקיפול כל דלת היא ב' אמות ומחצה. וס\"ל שכל הדלתות היו נפתחות אל פני עובי הכותל ומכסות אותו.</p>\r\n<p class=\"footnoteline\">[8] היו שני פשפשים (-פתחים קטנים) משני צדדי פתח ההיכל, ולרבנן נכנסים מהם עד ההיכל, ואז פותח את הדלתות הפנימיות מהצד הפנימי שלהם, וכן את החיצוניות מהצד הפנימי שלהם.</p>\r\n<p class=\"footnoteline\">[9] לר' יהודה הכניסה מהפשפשים לא היתה אל תוך ההיכל אלא לבין הדלתות, וכשהוא בין הדלתות, הוא פותח את הדלתות החיצוניות מהצד הפנימי שלהם, ואת הפנימיות מהצד החיצוני שלהם.</p>\r\n</div>"
+   },
+   "chidon": {
+    "dedication": "The current Seder Kodshim has been dedicated לעילוי נשמות Rebbetzin Henie Meisels and her mother Rebbetzin Hinda Tress ז\"ל MASECHES KINIM",
+    "questions": [
+     {
+      "html": "היכן היו הנקבים?",
+      "n": "קלח",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לו."
+     },
+     {
+      "html": "מה היה למטה באותו הקרן, ולמה היה משמש?",
+      "n": "קלט",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לו."
+     },
+     {
+      "html": "מה היה גודלו של הכבש, ומה היה במערבו, ולמה היה משמש?",
+      "n": "קמ",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לו."
+     },
+     {
+      "html": "באר דיני ברזל ופגימה באבני המזבח!",
+      "n": "קמא",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לו."
+     },
+     {
+      "html": "מתי וכיצד היו מלבנין את אבני המזרח וההיכל?",
+      "n": "קמב",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לו."
+     },
+     {
+      "html": "היכן היו הטבעות, וכמה?",
+      "n": "קמג",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לו."
+     },
+     {
+      "html": "היכן היה הכיור?",
+      "n": "קמד",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לו."
+     },
+     {
+      "html": "כמה מעלות היו בין האולם ולמזבח, ובאיזה סדר?",
+      "n": "קמה",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לו."
+     },
+     {
+      "html": "כמה היה גובהו של פתחו של אולם, כמה מלתראות היו, וכיצד?",
+      "n": "קמו",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לו."
+     },
+     {
+      "html": "מדוע היו כלונסאות מכתלו של היכל לכתלו של אולם?",
+      "n": "קמז",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לו."
+     },
+     {
+      "html": "למה שימשו השרשרות של זהב?",
+      "n": "קמח",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לו."
+     },
+     {
+      "html": "גפן של זהב, מה ימשה, היכן היתה, מדוע בצורת גפן, וכמה כהנים הוצרכו לפנותה?",
+      "n": "קמט",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לו."
+     },
+     {
+      "html": "היכן היו הטבלה של שיש וטבעת הקבועה בה <span class=\"nc\">(2)</span>?",
+      "n": "קנ",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לד:, לו."
+     },
+     {
+      "html": "איך היתה צורת פתיחת דלתות ההיכל, ומדוע?",
+      "n": "קנב",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לו:"
+     },
+     {
+      "html": "מהיכן היה נכנס לפותחן?",
+      "n": "קנג",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לו:"
+     }
+    ]
+   },
+   "fetched": "2026-12-03T09:42:58+00:00",
+   "insights": {
+    "dedication": "",
+    "items": [
+     {
+      "amud": "a",
+      "blocks": [
+       {
+        "html": "<span class=\"nm\">QUESTIONS:</span> The Mishnah (3:8) states that the Kelonsa'os of cedar wood (according to the text in the Mishnayos) were fixed between the wall of the Heichal (the inner part of the Beis ha'Mikdash, containing the Menorah, Shulchan, inner Mizbe'ach, and Kodesh Kodashim with the Aron ha'Kodesh) and the wall of the Ulam. The <b>TIFERES YISRAEL</b> (#72) describes these Kelonsa'os as round, thick beams that supported the walls and prevented them from collapsing. As the Tiferes Yisrael explains (#73), the Ulam -- which was 100 Amos high -- had no ceiling, and thus it needed some form of support.",
+        "level": "reg"
+       },
+       {
+        "html": "There were other structures made of wood in the Beis ha'Mikdash. The Mishnah later (5:4, 37b) quotes Aba Shaul who states that the Lishkah of the Kohen Gadol was called the \"Lishkas ha'Etz,\" presumably because it was made from wood.",
+        "level": "reg"
+       },
+       {
+        "html": "The Mishnah earlier (1:6, 34a) states that there were Roshei Pishpeshim in the Beis ha'Moked that divided the sanctified part of the Beis ha'Moked (the part that was situated in the Azarah) from the part of the Beis ha'Moked that was not sanctified. The <b>BARTENURA</b> there explains that the Roshei Pishpeshim were the heads of the beams of wood that went from the outside of the wall of the Beis ha'Moked and reached until the area that was Kodesh.",
+        "level": "reg"
+       },
+       {
+        "html": "Why was the use of beams of wood in the construction of the Beis ha'Mikdash permitted? The Torah states, \"You shall not plant an Asheirah or any Etz next to the Mizbe'ach of Hash-m\" (Devarim 16:21). The word \"Etz\" in the verse refers to a tree and to any form of wood. The <b>RAMBAM</b> (Hilchos Beis ha'Bechirah 1:9) rules that \"one may not build any protruding wood in the Beis ha'Mikdash, but only stones or bricks and cement.\"",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">ANSWERS:</span>",
+        "level": "regoneword"
+       },
+       {
+        "html": "<span class=\"nm\">(a)</span> With regard to the Kelonsa'os that supported the wall of the Ulam, the Girsa that appears in the Mishnah as it is printed in the Vilna Shas says that the Kelonsa'os were made of stone, and not of wood.",
+        "level": "reg"
+       },
+       {
+        "html": "However, the <b>YA'AVETZ</b> amends the text in the Vilna Shas to read \"cedar wood\" (\"Erez\") instead of \"stone.\"",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">(b)</span> The <b>VILNA GA'ON</b> explains that since the beams were laid in a horizontal position and not vertically, it was not similar to planting and thus is not included in the Torah's prohibition.",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">(c)</span> The <b>KESEF MISHNEH</b> (Hilchos Beis ha'Bechirah 1:9) answers that even though the Mishnah states that the beams were \"fixed\" in the walls, they were not in fact built into the walls, but they were set up without being affixed (with cement) to the walls, which is permitted.",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">(d)</span> With regard to the Lishkas ha'Etz, the <b>RA'AVAD</b> (Hilchos Beis ha'Bechirah 1:9) answers that the Lishkah of the Kohen Gadol was permitted to be made from wood because the Torah's prohibition applies only when the wood is built \"next to the Mizbe'ach of Hash-m,\" which means inside Sha'ar Nikanor, which separated the Ezras Nashim from the Ezras Yisrael and Ezras Kohanim. In the Ezras Nashim and Har ha'Bayis, there is no prohibition against building with wood. (See <b>TOSFOS YOM TOV</b> to Mishnah 5:4, DH Aba, who questions the Ra'avad's opinion from the words of the Mishnah there which implies that the Lishkas ha'Etz was in the Ezras Yisrael, and not in the Ezras Nashim.)",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">(e)</span> The Kesef Mishneh answers that the Lishkah of the Kohen Gadol was not made of wood, but of stone. It was called the \"Lishkas ha'Etz\" merely because wood was occasionally stored there. (See Tosfos Yom Tov, ibid., who disagrees with this answer.)",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">(f)</span> With regard to the Roshei Pishpeshim, the <b>TOSFOS YOM TOV</b> (1:6) answers that since the head of the beams were fixed in the part of the wall that was not in the sanctified area, and they stopped immediately before reaching the sanctified area, they were permitted. Since they were not built in the Azarah (the sanctified area), they were not considered to be \"next to the Mizbe'ach.\" (<b>D. BLOOM</b>)",
+        "level": "reg"
+       }
+      ],
+      "n": "1",
+      "title": "WOOD IN THE CONSTRUCTION OF THE BEIS HA'MIKDASH"
+     }
+    ]
+   },
+   "sources": {
+    "charts": {
+     "sha256": "1a9b6f209e52572e4c5a1cd80e083e33ef0ada1d00d5f62ed1a9940937b9deae",
+     "url": "https://dafyomi.co.il/midos/hebcharts/ml-tl-036.htm"
+    },
+    "chidon": {
+     "url": "https://dafyomi.co.il/midos/chidon/ml-cd-alla.htm?daf=36#d36"
+    },
+    "insights": {
+     "sha256": "da776f8628fb4e66ee080a72eb0395457293027286208582ae7a8e2455f4b6d4",
+     "url": "https://dafyomi.co.il/midos/insites/ml-dt-036.htm"
+    }
+   }
+  },
+  "37": {
+   "charts": {
+    "dedication": "",
+    "html": "<p class=\"textline\">מדות דף לז. פרק ד.</p>\r\n<p class=\"textline\">מה הם התאים? [משנה ג'].</p>\n<div class=\"tabletext\">\r\n<table>\r\n <tr>\r\n    <td class=\"firstcell\"></td>\r\n    <td class=\"firstrow\">באיזה כוון היו התאים שבימין ושמאל ההיכל</td>\r\n    <td class=\"firstrow\">מה נקרא תאים</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">לפירוש הרמב\"ם [1]</td>\r\n    <td>חמש התאים נמשכים מצפון לדרום</td>\r\n    <td>א) כותל המסיבה, ב) המסיבה, ג) כותל התא, ד) התא, ה) כותל ההיכל</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">לשאר ראשונים [2]</td>\r\n    <td>חמש התאים נמשכים ממזרח למערב</td>\r\n    <td>בין כותל ההיכל לכותל התא היה חלל מחולק לתאים</td>\r\n </tr>\r\n </table>\r\n </div>\n<p class=\"textline\">מה היו מדות התאים הרובדים (ריצפת התא), וכותל ההיכל שכנגדם? [משנה ד'].</p>\n<div class=\"tabletext\">\r\n<table>\r\n <tr>\r\n    <td class=\"firstcell\"></td>\r\n    <td class=\"firstrow\">כמה היה שטח התא / הרובד</td>\r\n    <td class=\"firstrow\">כמה היה כנגדו כותל ההיכל</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">התא העליון</td>\r\n    <td>7 אמות</td>\r\n    <td>5 אמות</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">רובד האמצעי</td>\r\n    <td>7 אמות</td>\r\n    <td>5 אמות</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">התא האמצעי</td>\r\n    <td>6 אמות</td>\r\n    <td>6 אמות</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">הרובד התחתון</td>\r\n    <td>6 אמות</td>\r\n    <td>6 אמות</td>\r\n </tr>\r\n <tr>\r\n    <td class=\"firstcol\">התא התחתון</td>\r\n    <td>5 אמות</td>\r\n    <td>7 אמות</td>\r\n </tr>\r\n </table>\r\n </div>\r\n<div>\r\n<p class=\"textline\">-------------------------------------------------</p>\r\n</div>\r\n<div>\r\n<p class=\"footnoteline\">[1] לפירוש הרמב\"ם אין הכוונה בתיבת \"תא\" דוקא למקום חלול ושימושי, אלא כל הרחקה שיש בעובי כתלי ההיכל נקראת תא. ולכך כותל המסיבה בעצמו נקרא בשם תא, וכן המסיבה, וכן כותל התא, והתא, וכותל התא. וזו היתה השורה התחתונה למטה בצדדי ההיכל לימינו ושמאלו, ומעליהם היו עוד ה' תאים, כזה:</p>\n<p class=\"footnoteline\">תא</p>\r\n<p class=\"footnoteline\">תא</p>\r\n<p class=\"footnoteline\">תא</p>\r\n<p class=\"footnoteline\">תא</p>\r\n<p class=\"footnoteline\">תא</p>\n<p class=\"footnoteline\">תא</p>\r\n<p class=\"footnoteline\">תא</p>\r\n<p class=\"footnoteline\">תא</p>\r\n<p class=\"footnoteline\">תא</p>\r\n<p class=\"footnoteline\">תא</p>\n<p class=\"footnoteline\">כותל מסיבה</p>\r\n<p class=\"footnoteline\">מסיבה</p>\r\n<p class=\"footnoteline\">כותל התא</p>\r\n<p class=\"footnoteline\">התא</p>\r\n<p class=\"footnoteline\">כותל היכל</p>\n<p class=\"footnoteline\">ובמערב ההיכל, היה בצורה כזאת:</p>\n<p class=\"footnoteline\">תא</p>\r\n<p class=\"footnoteline\">תא</p>\n<p class=\"footnoteline\">תא</p>\r\n<p class=\"footnoteline\">תא</p>\r\n<p class=\"footnoteline\">תא</p>\n<p class=\"footnoteline\">כותל התא</p>\r\n<p class=\"footnoteline\">התא</p>\r\n<p class=\"footnoteline\">כותל ההיכל</p>\n<p class=\"footnoteline\">[2] הוא כפשוטו, שהיה עוד חלל בין כותל ההיכל למסיבה, ונקרא תא, והיה מחולק לחמש תאים, וכך היה בג' קומות.</p>\r\n</div>"
+   },
+   "chidon": {
+    "dedication": "The current Seder Kodshim has been dedicated לעילוי נשמות Rebbetzin Henie Meisels and her mother Rebbetzin Hinda Tress ז\"ל MASECHES KINIM",
+    "questions": [
+     {
+      "html": "היכן היו ראשי פספסין להבדיל?",
+      "n": "קנא",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לה:, לז."
+     },
+     {
+      "html": "כמה תאים היו, וכמה בכל צד, כמה פתחים היו להם, ומהו גודל התאים?",
+      "n": "קנד",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לז."
+     },
+     {
+      "html": "למה שימשה המסיבה, ולמה שימשו ב' הכלונסאות של ארז?",
+      "n": "קנה",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לז."
+     },
+     {
+      "html": "מדוע היו לולים פתוחים בעליה לבית קדשי הקדשים?",
+      "n": "קנו",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לז."
+     },
+     {
+      "html": "מה היה גובהו של ההיכל? פרט חלוקת הגובה!",
+      "n": "קנז",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לז."
+     },
+     {
+      "html": "מה היה אורך ההיכל (ממזרח למערב)? פרט חלוקת האורך!",
+      "n": "קנח",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לז."
+     },
+     {
+      "html": "מה היה רוחב ההיכל והאולם? פרט חלוקת הרוחב!",
+      "n": "קנט",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לז."
+     },
+     {
+      "html": "למה היה ההיכל דומה, ומנין?",
+      "n": "קס",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לז."
+     },
+     {
+      "html": "מה היה אורך העזרה (ממזרח למערב)? פרט חלוקת האורך!",
+      "n": "קסא",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לז:"
+     },
+     {
+      "html": "מה היה רוחב העזרה? פרט חלוקת הרוחב!",
+      "n": "קסב",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לז:"
+     },
+     {
+      "html": "כמה לשכות היו בעזרה, כיצד נקראו, ומדוע?",
+      "n": "קסג",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לז:"
+     },
+     {
+      "html": "היכן היה בית הטבילה לכהן גדול ביוה\"כ, ואיזו טבילה?",
+      "n": "קסד",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לז:"
+     },
+     {
+      "html": "מה היה לובש ומתעטף כהן שנמצא בו פסול, ושלא נמצא בו?",
+      "n": "קסה",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לז:"
+     },
+     {
+      "html": "מתי היו עושין יו\"ט, ומה היו אומרים?",
+      "n": "קסו",
+      "perek": "פרק שלישי - המזבח",
+      "ref": "לז:"
+     }
+    ]
+   },
+   "fetched": "2026-12-03T09:43:01+00:00",
+   "insights": {
+    "dedication": "",
+    "items": [
+     {
+      "amud": "a",
+      "blocks": [
+       {
+        "html": "<span class=\"nm\">OPINIONS:</span> The Mishnah (4:6) teaches that the area of the Heichal was 100 by 100 Amos, with a height of 100 Amos. The Mishnah continues and describes the different components that comprised the 100-Amah height. It begins by saying that the Otem comprised the first six Amos of the Heichal's height.",
+        "level": "reg"
+       },
+       {
+        "html": "What was the Otem?",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">(a)</span> The <b>RAMBAM</b> (in Perush ha'Mishnayos) writes that the Otem was a solid building that was built beneath the ground as a foundation, on which the walls were erected.",
+        "level": "reg"
+       },
+       {
+        "html": "The Rambam (in Hilchos Beis ha'Bechirah 4:3) also writes that a solid, closed area six Amos high was built to serve as a foundation for the Heichal.",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">(b)</span> The <b>KESEF MISHNEH</b> (ibid.) cites the <b>RASH</b> who writes that the Otem was like a threshold six Amos high <i>above</i> the ground. It was a solid building, like a sealed well. The Rash writes that there were steps next to the Ulam (immediately in front of the Heichal) via which one walked from the Ulam up to the Heichal, as well as steps one used to descend from the Heichal.",
+        "level": "reg"
+       },
+       {
+        "html": "The Kesef Mishneh writes that the Rash explains this way because if the Otem was inside the ground as the Rambam writes, then the Mishnah would not have included it in the measurement of the height of the Heichal. (The <b>TOSFOS YOM TOV</b> (DH ha'Otem) explains that since the Mishnah states the height of the Heichal, it presumably is referring to the visible height of the Heichal, above the ground.) The Kesef Mishneh adds that since the Rambam writes (in Hilchos Beis ha'Bechirah) that the Otem was like a foundation, it is reasonable to assume that the Rambam maintains that the Otem was not buried in the ground, similar to the explanation of the Rash.",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">(c)</span> The <b>TOSFOS YOM TOV</b> questions the Kesef Mishneh's assertion that the Rambam agrees with the Rash. The Rambam (Hilchos Beis ha'Bechirah 6:1) writes that \"the Mikdash was not level, but was built like a slope.\" The Rambam proceeds to describe how one gradually ascends when walking from the Eastern Gate of the Har ha'Bayis until one reaches the Ulam. However, at the end of his description (6:4), the Rambam states that the Ulam and the Heichal were on the same level! Consequently, it cannot be that there were stairs between the Ulam and the threshold of the Heichal.",
+        "level": "reg"
+       },
+       {
+        "html": "Therefore, the Tosfos Yom Tov explains that according to the Rambam, the Ulam was also built on the Otem. The Otem was six Amos higher than the area in front of it. This indeed is expressed by the Mishnah earlier (3:6, 36a), which says that there were twelve steps between the Mizbe'ach and the Ulam, and each step was a half-Amah high, making the total height <i>six</i> Amos.",
+        "level": "reg"
+       },
+       {
+        "html": "The Tosfos Yom Tov explains that the reason why the Rambam writes (in Hilchos Beis ha'Bechirah) that the Otem was only \"like\" a foundation, implying that it did not actually serve as a foundation, is that it was not an ordinary foundation for a building. A normal foundation is entirely underground. The Otem, in contrast, was recognizable from the outside of the Ulam as an elevated area. (<b>D. BLOOM</b>)",
+        "level": "reg"
+       }
+      ],
+      "n": "1",
+      "title": "THE FOUNDATIONS OF THE HEICHAL"
+     },
+     {
+      "amud": "a",
+      "blocks": [
+       {
+        "html": "<span class=\"nm\">QUESTION:</span> The Mishnah (5:3) describes the six Lishkos that were in the Azarah. One of them was the Beis ha'Parvah, which had a Mikvah atop its roof in which the Kohen Gadol performed his immersions on Yom Kippur.",
+        "level": "reg"
+       },
+       {
+        "html": "The Mishnah in Yoma (30a) says that the Mikvah atop Beis ha'Parvah was in an area that was Kadosh, sanctified.",
+        "level": "reg"
+       },
+       {
+        "html": "How could the roof be a sanctified area? The Gemara in Pesachim (86a) teaches that the roofs above the Azarah were not sanctified.",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">ANSWERS:</span>",
+        "level": "regoneword"
+       },
+       {
+        "html": "<span class=\"nm\">(a)</span> <b>TOSFOS</b> in Yoma (31a, DH v'Chulan) answers that the Beis ha'Parvah was built underground, and its rooftop was level with the ground of the Azarah. Rooftops which are level with the ground of the Azarah <i>are</i> sanctified, as the Gemara in Pesachim says. (See <a href=\"https://dafyomi.co.il/yoma/insites/yo-dt-025.htm#1\" rel=\"noopener\" target=\"_blank\">Insights to Yoma 25:1:b</a>.)",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">(b)</span> The <b>RA'AVAD</b> (Tamid 30b-31a) says that the reason why the rooftops in the Azarah were not sanctified is that when the structures were built initially, prior to the sanctification of the area, the roofs served as Mechitzos, partitions that prevented the Kedushah of the Azarah from reaching the area above the rooftops. The rest of the airspace of the Azarah (inside the rooms that had roofs, and in the outside areas that had no roofs) was sanctified.",
+        "level": "reg"
+       },
+       {
+        "html": "When the Beis ha'Parvah was built, the airspace above it had already become sanctified (since it was built some time after the rest of the Beis ha'Mikdash was built), and thus the roof did not serve as a Mechitzah. Consequently, the area above the Beis ha'Parvah remained sanctified. (Alternatively, when the Azarah was initially built, the builders had positive intent to leave the rooftops unsanctified. All other areas, though, became sanctified, including the airspace. As a result, when any structure was built later the airspace above its roof remained sanctified.)",
+        "level": "reg"
+       },
+       {
+        "html": "This approach explains why the Beis ha'Parvah was named for the person who built it (see <a href=\"https://dafyomi.co.il/yoma/insites/yo-dt-035.htm#1\" rel=\"noopener\" target=\"_blank\">Insights to Yoma 35:1</a>), while no other part of the Azarah was named for a particular person. Since the Beis ha'Parvah was built later and was not part of the original construction of the Azarah, it had an independent identity and assumed the name of the person who built it. (<b>M. KORNFELD</b>)",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">(c)</span> The <b>EZRAS KOHANIM</b> (Midos 5:3, DH Shalosh #1 and DH v'Al Gago) suggests that the roof of the Beis ha'Parvah was sanctified because it contained a door which led to the sanctified area of the Azarah. Since the roof opened into the sanctified Azarah, the roof itself became sanctified. (The Gemara in Pesachim (86a), however, implies that the only time a roof is sanctified is when it is equal to ground level.) (See also Insights to Yoma 30:2.)",
+        "level": "reg"
+       }
+      ],
+      "n": "2",
+      "title": "THE KEDUSHAH OF THE MIKVAH ATOP BEIS HA'PARVEH"
+     },
+     {
+      "amud": "a",
+      "blocks": [
+       {
+        "html": "<span class=\"nm\">OPINIONS:</span> The Mishnah (5:3) describes the six Lishkos that were in the Azarah. One of them was the Beis ha'Parvah, which had a Mikvah atop its roof in which the Kohen Gadol performed his immersions on Yom Kippur. The Mishnah in Yoma (30a) says that the Mikvah atop Beis ha'Parvah was in an area that was Kadosh, sanctified (see previous Insight).",
+        "level": "reg"
+       },
+       {
+        "html": "The Gemara in Yoma (35a) says that this chamber was named after Parvah the \"Amgusha,\" the \"magician.\"",
+        "level": "reg"
+       },
+       {
+        "html": "Why was part of the holy Beis ha'Mikdash named after a sorcerer?",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">(a)</span> <b>RASHI</b> in Yoma writes that it was Parvah who built this chamber. The <b>ROSH</b> here adds that Parvah must have been a Jew, because a Nochri would not have been allowed to build a part of the Beis ha'Mikdash (see Shekalim 4a, Erchin 6a).",
+        "level": "reg"
+       },
+       {
+        "html": "Why, though, did they name this chamber after its architect, something they did not do for any other part of Beis ha'Mikdash? Perhaps it was given the name of the person who built it in order to show that it was built <i>after</i> the rest of the Azarah was built. This fact has Halachic ramifications: since the Beis ha'Parvah was not part of the original construction of the Azarah, even its roof was sanctified, as explained earlier (see previous Insight).",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">(b)</span> The <b>RASH</b> points out that the Mishnah here says that the Beis ha'Parvah was used as the place in which the hides of Kodshim were salted. Accordingly, it was called \"Parvah\" because of the hides of <i>cows</i> (\"Parim\") that were salted there. (Although the hides of all animals were salted there, the word \"Parvah\" was chosen presumably because it also happened to be the name of the person who designed it. Thus, the Rash's explanation does not contradict the Gemara in Yoma.)",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">(c)</span> <b>TOSFOS</b> (DH Parvah) relates an incident recorded by the <b>ARUCH</b>. This particular sorcerer clandestinely dug an underground tunnel from outside the Beis ha'Mikdash in order to be able to see the Kohen Gadol perform the Avodah. The Kohanim discovered him as he dug the tunnel and captured him, and they named the place where they caught him, \"Beis ha'Parvah.\" The <b>RAMBAM</b> (in Perush ha'Mishnayos to Midos 5:3) says that he dug a hole through the wall of the Azarah, and that the Kohanim killed him at that spot. Apparently, they name that place \"Beis ha'Parvah\" in commemoration of the miracle that Parvah was caught in time, before he entered the Azarah.",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">(d)</span> The <b>TIFERES YISRAEL</b> in Midos suggests that this chamber was named in honor of Parvah because he developed an ingenious system, which seemed almost magical, for transporting water to the Mikvah on its roof. (See also Insights to Yoma 35:1.)",
+        "level": "reg"
+       }
+      ],
+      "n": "3",
+      "title": "THE \"BEIS HA'PARVAH\""
+     },
+     {
+      "amud": "a",
+      "blocks": [
+       {
+        "html": "<span class=\"nm\">QUESTIONS:</span> The Mishnah (5:4) teaches that one of the three Lishkos in the southern part of the Azarah was the Lishkas ha'Gazis. The Mishnah says that the Sanhedrin Gedolah convened in the Lishkas ha'Gazis. This means that they sat in the part of the Lishkas ha'Gazis that was not sanctified.",
+        "level": "reg"
+       },
+       {
+        "html": "Similarly, the Gemara in Yoma (25a) cites a Beraisa that describes how the Payesos were performed in the Lishkas ha'Gazis. The Zaken (elder Kohen) sat in the western part of the Lishkas ha'Gazis, which was not sanctified (and thus he was permitted to sit), and the Payis was done in the eastern part. Half of the Lishkah was in an unsanctified area of the Azarah, and half was in a sanctified area.",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">(a)</span> Which half of the Lishkas ha'Gazis was built in an unsanctified area?",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">(b)</span> How could half of the Lishkas ha'Gazis be built in a sanctified area? The Gemara in Yoma says that the Lishkas ha'Gazis was built like a \"basilica,\" which Rashi explains is a house on the upper story of another structure. The Gemara in Pesachim (86a; see above, Insight #2) says that roofs and upper stories of structures in the Azarah were not sanctified. How, then, could any part of the Lishkas ha'Gazis be sanctified?",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">ANSWERS:</span>",
+        "level": "regoneword"
+       },
+       {
+        "html": "<span class=\"nm\">(a)</span> Most Acharonim explain that the <i>northern</i> part of the Lishkas ha'Gazis was built in an unsanctified area. Their logic is as follows.",
+        "level": "reg"
+       },
+       {
+        "html": "The Gemara in Yoma (19a) lists the Lishkas ha'Gazis as one of the Lishkos on the northern side of the Azarah. It is possible that it straddled the border of the Azarah, so that half of it was north of the Azarah on Har ha'Bayis (and not sanctified) and half (the southern half) was in the Azarah. The Zaken sat on the western side of the half of the Lishkah which extended beyond the northern border of the Azarah, and thus the Kohanim sat in the unsanctified part (as it is forbidden to sit in the sanctified part of the Azarah). The Payis was done in the eastern side of the southern half of the Lishkah, the half which was in the Azarah and was sanctified. Similarly, the Sanhedrin sat in the northern half, the half that was not sanctified.",
+        "level": "reg"
+       },
+       {
+        "html": "The <b>EZRAS KOHANIM</b> asks why the Zaken was required to sit specifically in the <i>western</i> side of the northern half of the Azarah. Since the entire northern half of the Lishkah was not sanctified, the Zaken could have sat in the eastern side as well! Similarly, why was it necessary to perform the Payis specifically in the eastern side of the part of the Lishkah which was in the Azarah? The entire southern half of the Lishkah was in the Azarah, and thus the Payis could have been done anywhere throughout that area!",
+        "level": "reg"
+       },
+       {
+        "html": "Perhaps the answer is that the Chachamim wanted the Zaken to be as close to the Shechinah as possible, and thus they instituted that he sit in the western side of the Lishkah, which was closer to the Kodesh ha'Kodashim (which was in the west of the Azarah). In contrast, the Chachamim wanted the Payis to be done as far away from the Shechinah as possible, because \"it is not respectful for a crowd to congregate in the place of the Shechinah,\" as the Gemara says in Yoma (26a).",
+        "level": "reg"
+       },
+       {
+        "html": "This is the opinion of most of the Acharonim. However, the <b>RAMBAM</b> (Perush ha'Mishnayos) writes based on the Gemara in Yoma that the western side was unsanctified in order for the Zaken to sit there, while the eastern side (where the Payis was done) was sanctified and thus the Kohanim had to stand while they were there. How is it possible that the western side of the Lishkah was unsanctified if the Lishkas ha'Gazis was in the eastern part of the Azarah? The <i>eastern</i> side of the Lishkah is the only part that could possibly have been unsanctified (as it could have protruded past the eastern border of the Azarah). How could the <i>western</i> side of the Lishkah be unsanctified?",
+        "level": "reg"
+       },
+       {
+        "html": "The <b>EZRAS KOHANIM</b> here suggests that the Lishkas ha'Gazis was not in the north-eastern part of the Azarah. Rather, it was set apart from the other Lishkos and was in the north-*western* part of the Azarah. If it was built along the western wall of the Azarah, its western section may have protruded beyond the western wall of the Azarah, and thus that section was outside of the Azarah. It was in that half of the Lishkah, which was not in the Azarah, that the Zaken sat.",
+        "level": "reg"
+       },
+       {
+        "html": "<span class=\"nm\">(b)</span> The <b>EZRAS KOHANIM</b> and <b>SHILTEI HA'GIBORIM</b> point out that the ground level of Har ha'Bayis was much lower than that of the Azarah. Consequently, if the Lishkas ha'Gazis extended northward from within the Azarah, passing the border of the Azarah to the area over Har ha'Bayis, then the part of the Lishkah that extended over Har ha'Bayis would be much higher than the ground level of Har ha'Bayis. When the Gemara in Yoma says that the Lishkas ha'Gazis was like a \"basilica,\" it refers to the side of the Lishkah that protruded from the Azarah over Har ha'Bayis; that part of the Lishkah was much higher than the ground level, like an upper story, or \"basilica.\" However, since it was on level ground with the Azarah, it would have been sanctified if not for the doorway that led out to Har ha'Bayis, because the Gemara in Pesachim (86a) says that any upper story on ground level with the Azarah is sanctified. (See <b>YA'AVETZ</b>, <b>CHOK NASAN</b>; see also Insights to Yoma 25:1.)",
+        "level": "reg"
+       }
+      ],
+      "n": "4",
+      "title": "THE \"LISHKAS HA'GAZIS\""
+     }
+    ]
+   },
+   "sources": {
+    "charts": {
+     "sha256": "4d0b6c8f60deb817775a4c0461666285cf0249984d019fa05843bc817dcd3fb1",
+     "url": "https://dafyomi.co.il/midos/hebcharts/ml-tl-037.htm"
+    },
+    "chidon": {
+     "url": "https://dafyomi.co.il/midos/chidon/ml-cd-alla.htm?daf=37#d37"
+    },
+    "insights": {
+     "sha256": "8de89f9f8532c144cfc8d56a31e0ea643d3bc65e373d1bfa4885573c459b51e0",
+     "url": "https://dafyomi.co.il/midos/insites/ml-dt-037.htm"
+    }
+   }
+  }
+ },
+ "schema": 1,
+ "source": "Kollel Iyun Hadaf · dafyomi.co.il",
+ "templates": {
+  "charts": "https://dafyomi.co.il/midos/hebcharts/ml-tl-{daf:03d}.htm",
+  "chidon": "https://dafyomi.co.il/midos/chidon/ml-cd-alla.htm",
+  "insights": "https://dafyomi.co.il/midos/insites/ml-dt-{daf:03d}.htm"
+ },
+ "tractate": "middot",
+ "updated": "2026-12-03T09:43:03+00:00"
+}
