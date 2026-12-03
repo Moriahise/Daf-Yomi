@@ -405,7 +405,10 @@ def fetch(tid, dafim=None, refresh=False, delay=1.2, log=print):
     chidon = None
     if "chidon" in templates and (refresh or any(str(d) not in data["dafim"] for d in wanted)):
         page = get(templates["chidon"], delay)
-        chidon = parse_chidon(page, templates["chidon"]) if page else None
+        try:
+            chidon = parse_chidon(page, templates["chidon"]) if page else None
+        except ValueError as error:
+            log(f"{tid}: chidon skipped ({error})")
 
     for daf in wanted:
         key = str(daf)
@@ -419,7 +422,12 @@ def fetch(tid, dafim=None, refresh=False, delay=1.2, log=print):
             page = get(url, delay)
             if page is None:
                 continue
-            parsed = parser(page, url)
+            try:
+                parsed = parser(page, url)
+            except ValueError as error:  # one odd page must not stop a whole masechet
+                log(f"{tid} {daf}: {kind} skipped ({error})")
+                record.setdefault("errors", []).append(f"{kind}: {error}")
+                continue
             if parsed:
                 record[kind] = parsed
                 record["sources"][kind] = {"url": url, "sha256": hashlib.sha256(page.encode()).hexdigest()}

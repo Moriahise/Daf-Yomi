@@ -14,7 +14,7 @@ from chavruta import add_links, published_sheets
 from kollel_pages import add_kollel
 from zoneinfo import ZoneInfo
 ROOT=Path(__file__).resolve().parents[1]
-READER_BYTE_LIMIT=225_000_000  # Include the generated reader assets and complete tractate collections.
+READER_BYTE_LIMIT=400_000_000  # Reader assets, complete tractate collections and the Kollel Iyun Hadaf panels (about 23 KB per daf); GitHub Pages allows 1 GB.
 PUBLIC={'index.html','404.html','robots.txt','sitemap.xml','.nojekyll','about/index.html','sources/index.html','tractates/index.html'}
 PUBLIC|={'assets/'+n for n in ['site.css','site.js','sources.css','source-library.js','sefaria-navigation.js','mark.svg','daf.css','daf.js','portraits.css']}
 PUBLIC|={'data/'+n for n in ['calendar.json','catalogue.json','source-provenance.json','sefaria-library.json','daf-calendar.json']}
