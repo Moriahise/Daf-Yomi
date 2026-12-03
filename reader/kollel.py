@@ -92,27 +92,35 @@ def get(url, delay):
                 return None
             if attempt == 2:
                 raise
-        except URLError:
+        except (URLError, OSError):  # includes resets and timeouts
             if attempt == 2:
                 raise
         time.sleep(2 ** (attempt + 1))
 
 
 def discover(tid, delay):
-    """Read the site's own link page for one daf and turn it into URL templates."""
+    """Read the site's own link page for a few dafim and turn it into URL templates.
+
+    One daf is not enough: a daf without, say, Hebrew charts has no link to them."""
     entry = tractate(tid)
-    daf = entry["first_daf"] + 1 if entry["days"] > 1 else entry["first_daf"]
-    page = get(f"{BASE}new_daflinks.php?gid={GID[tid]}&daf={daf}", delay) or ""
+    first, last = entry["first_daf"], entry["last_daf"]
+    samples = list(dict.fromkeys([min(first + 1, last), (first + last) // 2, last, first]))
     templates = {}
-    for kind, folder in KINDS.items():
-        match = re.search(r'href="/?([a-z_]+/' + folder + r'/[^"#?]+)', page)
-        if not match:
-            continue
-        path = match.group(1)
-        if kind == "chidon":
-            templates[kind] = BASE + path
-        elif f"{daf:03d}" in path:
-            templates[kind] = BASE + path.replace(f"{daf:03d}", "{daf:03d}")
+    for daf in samples:
+        page = get(f"{BASE}new_daflinks.php?gid={GID[tid]}&daf={daf}", delay) or ""
+        for kind, folder in KINDS.items():
+            if kind in templates:
+                continue
+            match = re.search(r'href="/?([a-z_]+/' + folder + r'/[^"#?]+)', page)
+            if not match:
+                continue
+            path = match.group(1)
+            if kind == "chidon":
+                templates[kind] = BASE + path
+            elif f"{daf:03d}" in path:
+                templates[kind] = BASE + path.replace(f"{daf:03d}", "{daf:03d}")
+        if len(templates) == len(KINDS):
+            break
     return templates
 
 
