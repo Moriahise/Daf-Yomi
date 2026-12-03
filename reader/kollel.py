@@ -51,7 +51,7 @@ GID = {
     "bava-metzia": 22, "bava-batra": 23, "sanhedrin": 24, "makkot": 25, "shevuot": 26,
     "avodah-zarah": 27, "horayot": 30, "zevachim": 31, "menachot": 32, "chullin": 33,
     "bekhorot": 34, "arakhin": 35, "temurah": 36, "keritot": 37, "meilah": 38,
-    "tamid": 39, "middot": 40, "kinnim": 41, "niddah": 42,
+    "tamid": 39, "kinnim": 40, "middot": 41, "niddah": 42,
 }
 KINDS = {"insights": "insites", "charts": "hebcharts", "chidon": "chidon", "yosefdas": "yosefdas"}
 HEBREW_NUMERALS = dict(zip("אבגדהוזחטיכלמנסעפצקרשת", [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 200, 300, 400]))
@@ -83,6 +83,9 @@ def get(url, delay):
         try:
             with urlopen(Request(url, headers={"User-Agent": AGENT}), timeout=30) as response:
                 body = response.read(2_000_000)
+            head = body[:2000].lower()
+            if b"windows-1255" in head or b"iso-8859-8" in head:
+                return body.decode("cp1255", errors="replace")  # older Kollel pages
             return body.decode("utf-8-sig", errors="replace")
         except HTTPError as error:
             if error.code == 404:
@@ -249,11 +252,42 @@ def header_meta(root):
 
 
 # ---------------------------------------------------------------- parsers
+def legacy_insights(root, url):
+    """Older pages (e.g. Midos): <p class=subjectafdaf>, <p class=reg|regans>, no #content."""
+    items, amud = [], "a"
+    for node in root.walk():
+        cls = node.classes()
+        if node.tag != "p" or not cls:
+            continue
+        if "resourcelinks" in cls:
+            break
+        if any(c.startswith("bbb") for c in cls):
+            amud = "b"
+        elif any(c.startswith("subject") for c in cls):
+            number = node.find(lambda n: "num" in n.classes())
+            label = clean_text(number.text()) if number else ""
+            title = clean_text(node.text())
+            if label and title.startswith(label):
+                title = title[len(label):].strip()
+            items.append({"n": label.rstrip(")") or str(len(items) + 1), "title": title, "amud": amud, "blocks": []})
+        elif any(c.startswith("reg") for c in cls) and items:
+            for span in node.walk():
+                if span.tag == "span" and span.classes() & {"regtype", "regtypeans"}:
+                    span.attrs["class"] = "nm"
+            html = render(node, url, INLINE, keep_link).strip()
+            if html:
+                level = "reg1" if "reg1" in cls else "reg"
+                items[-1]["blocks"].append({"level": level, "html": html})
+    if not items:
+        raise ValueError("No insights found in " + url)
+    return {**header_meta(root), "items": items}
+
+
 def parse_insights(markup, url):
     root = tree(markup)
     content = content_root(root)
     if content is None:
-        raise ValueError("No #content in " + url)
+        return legacy_insights(root, url)
     items, amud = [], "a"
     for node in content.children:
         if not isinstance(node, Node) or node.tag != "div":
@@ -289,7 +323,7 @@ def parse_charts(markup, url):
     root = tree(markup)
     content = content_root(root)
     if content is None:
-        raise ValueError("No #content in " + url)
+        return None  # older masechtot keep their Hebrew charts as PDF only
     html = render(content, url, INLINE | TABLE, keep_link)
     html = re.sub(r"(\s*\n){2,}", "\n", html).strip()
     return {**header_meta(root), "html": html} if clean_text(content.text()) else None
