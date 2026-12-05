@@ -12,6 +12,7 @@ import daf_calendar as calendar
 from portraits import Document
 from chavruta import add_links, published_sheets
 from kollel_pages import add_kollel
+from learn_pages import add_learning
 from zoneinfo import ZoneInfo
 ROOT=Path(__file__).resolve().parents[1]
 READER_BYTE_LIMIT=400_000_000  # Reader assets, complete tractate collections and the Kollel Iyun Hadaf panels (about 23 KB per daf); GitHub Pages allows 1 GB.
@@ -114,8 +115,11 @@ def build(source,output,now=None, *, sheets=()):
     # Kollel Iyun Hadaf aids come only from the committed cache (reader/kollel/data); the build never fetches them.
     enriched=add_kollel(output, editions)
     add_links(output, editions, sheets)
+    # Guided learning reads only reader/talmud/data (committed); the button appears only where its data exists.
+    # It runs after add_links so the published revision digests (data/chavruta-revisions.json) stay unchanged.
+    learning=add_learning(output, editions)
     validate(output)
-    return {'date':today.isoformat(),'daf':row['label']['en'],'cycle':row['cycle'],'portraits':len(profiles),'public_files':sum(p.is_file() for p in output.rglob('*')),'kollel_pages':enriched}
+    return {'date':today.isoformat(),'daf':row['label']['en'],'cycle':row['cycle'],'portraits':len(profiles),'public_files':sum(p.is_file() for p in output.rglob('*')),'kollel_pages':enriched,'learn_pages':learning}
 
 def validate(output):
     for page in output.rglob('*.html'):
