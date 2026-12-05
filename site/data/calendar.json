@@ -1,46 +1,8 @@
 {
   "schema": 1,
-  "calculated_at": "2026-12-04T21:08:52.250853+02:00",
+  "calculated_at": "2026-12-05T03:51:42.757912+02:00",
   "timezone": "Asia/Jerusalem",
   "days": [
-    {
-      "date": "2026-12-04",
-      "cycle": 14,
-      "day_in_cycle": 2526,
-      "tractate_id": "arakhin",
-      "tractate": {
-        "en": "Arakhin",
-        "he": "ערכין"
-      },
-      "daf": 17,
-      "label": {
-        "en": "Arakhin 17",
-        "he": "ערכין דף 17"
-      },
-      "references": [
-        "Arakhin 17a",
-        "Arakhin 17b"
-      ],
-      "source_links": [
-        "https://www.sefaria.org/Arakhin_17a",
-        "https://www.sefaria.org/Arakhin_17b"
-      ],
-      "id": "cycle-14-arakhin-17",
-      "target_shabbat": "2026-12-04",
-      "hebrew_date": "כ״ד כסלו תשפ״ז",
-      "israel": {
-        "en": "Arakhin 17",
-        "he": "ערכין דף 17"
-      },
-      "diaspora": {
-        "en": "Arakhin 17",
-        "he": "ערכין דף 17"
-      },
-      "different_readings": false,
-      "festival": null,
-      "festival_he": null,
-      "has_weekly_parashah": false
-    },
     {
       "date": "2026-12-05",
       "cycle": 14,
@@ -3417,6 +3379,44 @@
       "diaspora": {
         "en": "Meilah 13",
         "he": "מעילה דף 13"
+      },
+      "different_readings": false,
+      "festival": null,
+      "festival_he": null,
+      "has_weekly_parashah": false
+    },
+    {
+      "date": "2027-03-04",
+      "cycle": 14,
+      "day_in_cycle": 2616,
+      "tractate_id": "meilah",
+      "tractate": {
+        "en": "Meilah",
+        "he": "מעילה"
+      },
+      "daf": 14,
+      "label": {
+        "en": "Meilah 14",
+        "he": "מעילה דף 14"
+      },
+      "references": [
+        "Meilah 14a",
+        "Meilah 14b"
+      ],
+      "source_links": [
+        "https://www.sefaria.org/Meilah_14a",
+        "https://www.sefaria.org/Meilah_14b"
+      ],
+      "id": "cycle-14-meilah-14",
+      "target_shabbat": "2027-03-04",
+      "hebrew_date": "כ״ה אדר א׳ תשפ״ז",
+      "israel": {
+        "en": "Meilah 14",
+        "he": "מעילה דף 14"
+      },
+      "diaspora": {
+        "en": "Meilah 14",
+        "he": "מעילה דף 14"
       },
       "different_readings": false,
       "festival": null,
