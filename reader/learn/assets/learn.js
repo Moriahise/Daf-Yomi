@@ -196,7 +196,8 @@
         for (const key of ['rashi', 'rashbam', 'tosafot']) {
           const comments = data[key]?.[amud]?.[n - 1] || [];
           const english = data[key + '_en']?.[amud]?.[n - 1] || [];
-          if (comments.length) seg.voices[key] = { segs: comments.map((c, k) => ({ he: [c], en: english[k] ? [english[k]] : [] })) };
+          const by = data[key + '_en_by']?.[amud]?.[n - 1] || [];   // 's' Sefaria, 'b' Beit Midrash translation
+          if (comments.length) seg.voices[key] = { segs: comments.map((c, k) => ({ he: [c], en: english[k] ? [english[k]] : [], by: by[k] || '' })) };
         }
         seg.yerushalmi = (data.yerushalmi?.[amud] || []).filter(y => y.segment === n);
         if (seg.he || seg.en) segs.push(seg);
@@ -569,6 +570,12 @@
     const link = ref ? `<a href="https://www.sefaria.org/${esc(encodeURI(ref.replace(/ /g, '_')))}" target="_blank" rel="noopener">Sefaria ↗</a>` : '';
     return `<p class="lh-credit">${link}${c ? ` · ${esc(c.title)} (${esc(c.license)})` : ''}</p>`;
   };
+  // English Rashi translated for this Beit Midrash (reader/lehrhaus/translations/rashi), stored with the site.
+  function beitMidrashCredit(key) {
+    const c = S.L.credits[key + '_bm'];
+    if (!c) return '';
+    return `<p class="lh-credit">English: ${esc(c.title)} (${esc(c.license)}) · <a href="${esc(c.source)}" download>Download</a></p>`;
+  }
   function sayVoice(i, key, lead = []) {
     const s = S.L.segs[i];
     heard(i, key);
@@ -596,7 +603,8 @@
       ? commentHtml(x.he[0]).replace('class="lh-he-only"', 'class="l-he"') + `<p class="l-en" lang="en" dir="ltr">${x.en[0]}</p>`
       : commentHtml(x.he[0]));
     if (!items[0].en.length) pieces[0] = (s.ref ? '<p class="l-en lh-he-note" lang="en">Hebrew commentary</p>' : HE_NOTE) + pieces[0];
-    const english = items.some(x => x.en.length) ? creditLine(key + '_en', '') : '';
+    const english = (items.some(x => x.en.length && x.by !== 'b') ? creditLine(key + '_en', '') : '')
+      + (items.some(x => x.by === 'b') ? beitMidrashCredit(key) : '');
     return bubbleWithMore('voice', key, bi(esc(nameOf(key).en), esc(nameOf(key).he)), pieces, per,
       (a, b) => readParts(items.slice(a, b).map(x => textOf(x.en[0] || '')).join(' '), items.slice(a, b).map(x => textOf(x.he[0])).join(' ')),
       { lead, footer: creditLine(key, title) + english, onShow: idx => highlight(i, key, idx) });

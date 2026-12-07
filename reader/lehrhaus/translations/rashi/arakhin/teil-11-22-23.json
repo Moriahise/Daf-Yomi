@@ -1,0 +1,404 @@
+{
+ "work": "rashi",
+ "masechet": "arakhin",
+ "teil": 11,
+ "range": "22-23",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-07",
+ "source": {
+  "title": "Rashi on Arakhin",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "22a:2:1": {
+   "he": "להא שמעתא - דרב חסדא:",
+   "en": "<b>This halakha</b> – of Rav Ḥisda.",
+   "h": "d938ae1e"
+  },
+  "22a:4:1": {
+   "he": "קולפי טאבי - הכאות גדולות על הדא שמעתא שהיה מלמדיני שום היתומים לרבי מאיר ששים יום והייתי מקשה לו הא אמר ר\"מ שלשים והוא אמר לי בא להכריז רצופין שלשים יום בין יתומין בין הקדש:",
+   "en": "<b>Great blows</b> – heavy blows on account of this halakha. For he would teach me that the appraisal of the orphans is sixty days according to Rabbi Meir, and I would object to him: But Rabbi Meir says thirty! And he said to me: [Thirty is] if he comes to proclaim on thirty consecutive days, whether for orphans or for consecrated property.",
+   "h": "ab97b3af"
+  },
+  "22a:4:2": {
+   "he": "ואם בא להכריז שני וחמישי - שהם ימי הדין הוי השום ששים יום וימי הכרזה שמונה עשר יום צא וחשוב משני בשבת שמונה שבועות הרי לך נ\"ו ימים ויהא בהם י\"ו שני חמישי הוסיף עוד ארבעה ימים שני ושלישי ורביעי וחמישי בשבת הרי ס' יום משהתחיל ההכרזה ויש בהן שמונה עשר ימי הכרזה:",
+   "en": "<b>And if he comes to proclaim on Mondays and Thursdays</b> – which are the court days, the appraisal lasts sixty days, and the days of proclamation are eighteen. Go and count from a Monday eight weeks: that gives you fifty-six days, and they include sixteen Mondays and Thursdays. Add four more days – Monday, Tuesday, Wednesday and Thursday – that makes sixty days from the start of the proclamation, and they include eighteen days of proclamation.",
+   "h": "8a9b03cc"
+  },
+  "22a:6:1": {
+   "he": "אין נזקקין לנכסי יתומים - למוכרן:",
+   "en": "<b>The court does not attend to the property of orphans</b> – to sell it.",
+   "h": "0d01c083"
+  },
+  "22a:6:2": {
+   "he": "רבית אוכלת בהן - שהיו מחוייבין לעובד כוכבים מעות ברבית:",
+   "en": "<b>Interest is consuming it</b> – that they owed money to a gentile at interest.",
+   "h": "f163684c"
+  },
+  "22a:6:3": {
+   "he": "משום מזוני - דכל זמן שאינה גובה כתובתה נזונית משלהם והוי פסידא דידהו:",
+   "en": "<b>Because of sustenance</b> – for as long as she does not collect her marriage contract she is sustained from their [property], and that is a loss to them.",
+   "h": "8cc2ec8e"
+  },
+  "22a:8:1": {
+   "he": "אילימא בבעל חוב עובד כוכבים - דשקיל רבית ולהכי נזקקין:",
+   "en": "<b>If you say it refers to a gentile creditor</b> – who takes interest, and that is why the court attends to it.",
+   "h": "d6d929b0"
+  },
+  "22a:8:2": {
+   "he": "מי צאית - להמתין ימי הכרזתינו בלא רבית:",
+   "en": "<b>Would he comply</b> – and wait out our days of proclamation without interest?",
+   "h": "c45caaa7"
+  },
+  "22a:10:1": {
+   "he": "בתובעת כתובתה בב\"ד - דכיון דשוב אין לה מזונות לא מפסדי יתומים מידי בהמתנה:",
+   "en": "<b>Where she claims her marriage contract in court</b> – since she then no longer has sustenance, the orphans lose nothing by the delay.",
+   "h": "db903902"
+  },
+  "22a:11:1": {
+   "he": "לא נזדקיק לה - לפרוע כתובתה הואיל ומעכשיו אין מזונותיה על היתומים:",
+   "en": "<b>We should not attend to her</b> – to pay her marriage contract, since from now on her sustenance is no longer upon the orphans.",
+   "h": "e8f7a1e0"
+  },
+  "22a:11:2": {
+   "he": "כיון דאזדקקינן לה מעיקרא - בתחילת תביעת כתובתה להפסידה מזונותיה:",
+   "en": "<b>Since we attended to her at the outset</b> – at the beginning of her claim for her marriage contract, to make her forfeit her sustenance,",
+   "h": "b2cdd02f"
+  },
+  "22a:11:3": {
+   "he": "מזדקקינן לה לבסוף - להגבותה כתובתה:",
+   "en": "<b>We attend to her at the end</b> – to collect her marriage contract for her.",
+   "h": "acda04ac"
+  },
+  "22a:16:1": {
+   "he": "הא לא קשיא ר\"מ היא דאמר כתובת [אשה] בבינונית - מיניה דידיה כגון אם גירשה וקמ\"ל דמיתמי בזיבורית:",
+   "en": "<b>This is not difficult: It is Rabbi Meir, who says that the marriage contract [of a woman] is paid from intermediate-quality land</b> – from the husband himself, for example if he divorced her; and [the mishna] teaches us that from orphans [it is collected] from inferior-quality land.",
+   "h": "3f113157"
+  },
+  "22a:18:1": {
+   "he": "כדשנין - בבעל חוב עובד כוכבים:",
+   "en": "<b>As we answered</b> – with regard to a gentile creditor.",
+   "h": "a5a1776c"
+  },
+  "22a:20:1": {
+   "he": "כשחייב מודה - בשעת מיתה הודה אביהם:",
+   "en": "<b>Where the one obligated admits</b> – their father admitted it at the time of his death.",
+   "h": "824806ea"
+  },
+  "22a:20:2": {
+   "he": "כולהו נמי כשחייב מודה - ובעל חוב ישראל:",
+   "en": "<b>All of them too, where the one obligated admits</b> – and the creditor is a Jew.",
+   "h": "b04af67e"
+  },
+  "22a:21:1": {
+   "he": "גרושה - אין לה מזונות:",
+   "en": "<b>A divorcée</b> – has no sustenance.",
+   "h": "3a23f069"
+  },
+  "22a:23:1": {
+   "he": "ההיא דרבי יוחנן - דאמר כתובת אשה מגבינן מיתמי:",
+   "en": "<b>That statement of Rabbi Yoḥanan</b> – who said that we collect a woman’s marriage contract from orphans.",
+   "h": "315d6255"
+  },
+  "22a:23:2": {
+   "he": "משום חינא מתנינן לה - כדי שימצאו האנשים חן בעיני הנשים וינשאו להן והלכך אפילו גרושה נמי:",
+   "en": "<b>We learned it for the sake of favor</b> – so that men will find favor in the eyes of women and they will marry them; therefore it applies even to a divorcée.",
+   "h": "3bc49e68"
+  },
+  "22a:24:1": {
+   "he": "בתר שיבקייהו - ימותו כאביהם שהניח להם ממון זה:",
+   "en": "<b>After he left them</b> – let them die like their father, who left them this money!",
+   "h": "6ac4cf7f"
+  },
+  "22a:25:1": {
+   "he": "לאו בני מיעבד מצוה נינהו - דקטנים הן אלא ימתין עד שיגדילו:",
+   "en": "<b>They are not fit to perform a mitzva</b> – for they are minors; rather, let him wait until they grow up.",
+   "h": "735571df"
+  },
+  "22a:25:2": {
+   "he": "צררי אתפסיה - אביהם נתן לבעל חובו מעות או כסף וזהב במשכון בשעת מיתה ולא הספיק ליטול את השטר מידו:",
+   "en": "<b>He gave him bundles as security</b> – their father gave his creditor coins, or silver and gold, as a pledge at the time of his death, and did not manage to take the document from him.",
+   "h": "a6a79388"
+  },
+  "22a:26:1": {
+   "he": "דשמתיה - ב\"ד לאביהן על שאינו פורע לזה חובו ומת בשמתיה דהשתא ליכא למיחש לצררי דלא היה פורעו אלא בבית דין כדי שיתירו נידויו:",
+   "en": "<b>Where they excommunicated him</b> – the court [excommunicated] their father for not paying this man his debt, and he died while under his excommunication. Now there is no concern about bundles, for he would have paid him only in court, so that they would release his ban.",
+   "h": "97cb700a"
+  },
+  "22a:27:1": {
+   "he": "שלחו מתם בדשמתיה ומית בשמתיה - מיתוקמי כל הנך מתנייתא דלעיל דאמרו נזקקין:",
+   "en": "<b>They sent from there: Where they excommunicated him and he died under his excommunication</b> – all those baraitot cited above, which say that the court attends [to the property of orphans], are established [as referring to this case].",
+   "h": "0c72c8e6"
+  },
+  "22a:27:2": {
+   "he": "והלכתא כרב הונא - דהיכא דלא שמתוה חייש לצררי:",
+   "en": "<b>And the halakha is in accordance with Rav Huna</b> – that where they did not excommunicate him, we are concerned about bundles.",
+   "h": "a873ae7b"
+  },
+  "22b:1:1": {
+   "he": "אילימא בבעל חוב עובד כוכבים - דלא בעי למינטר עד דגדלי מי צאית להמתין ימי הכרזה:",
+   "en": "<b>If you say it refers to a gentile creditor</b> – who does not want to wait until they grow up: would he comply and wait out the days of proclamation?",
+   "h": "c776888e"
+  },
+  "22b:5:1": {
+   "he": "ת\"ש - דתניא לעיל גבי הכרזה על מנת ליתן לאשה כו':",
+   "en": "<b>Come and hear</b> – that which is taught above with regard to the proclamation: “on condition of giving to a wife,” etc.",
+   "h": "53926ded"
+  },
+  "22b:5:2": {
+   "he": "מי צאית - לימי הכרזה:",
+   "en": "<b>Would he comply</b> – with the days of proclamation?",
+   "h": "ad530b1f"
+  },
+  "22b:8:1": {
+   "he": "רבא אמר - הא דאין נזקקין לנכסי יתומין:",
+   "en": "<b>Rava said</b> – [the reason] that the court does not attend to the property of orphans",
+   "h": "4252528e"
+  },
+  "22b:8:2": {
+   "he": "משום שובר - דשמא שובר היה לאביהם על השטר הזה שפרעו ויתומים אין יודעין היכן הוא:",
+   "en": "<b>Is because of a receipt</b> – perhaps their father had a receipt for this document, showing that he had repaid it, and the orphans do not know where it is.",
+   "h": "572720bd"
+  },
+  "22b:8:3": {
+   "he": "הנפרעת שלא בפניו - כגון ששלח לה בעל גט ממדינת הים:",
+   "en": "<b>A woman who collects in his absence</b> – for example, where her husband sent her a bill of divorce from overseas.",
+   "h": "02c50b39"
+  },
+  "22b:9:1": {
+   "he": "לא שנו - דבית דין יורדין לנכסי אדם שלא בפניו אלא כתובת אשה משום חינא אבל בעל חוב ימתין עד שיחזור:",
+   "en": "<b>They taught only</b> – that the court takes over a person’s property in his absence only for a woman’s marriage contract, for the sake of favor; but a creditor must wait until he returns.",
+   "h": "1c9871d9"
+  },
+  "22b:11:1": {
+   "he": "ואם אמר - אביהן תנו נזקקין:",
+   "en": "<b>But if he said</b> – i.e., their father, “Give,” the court attends to it.",
+   "h": "8a400cd4"
+  },
+  "22b:11:2": {
+   "he": "שדה זו ומנה זו - אם אמר תנו שדה זו לפלוני בחובו או מנה זו נזקקין ליתן לו ואין צריך להעמיד אפוטרופוס ליתומים על כך:",
+   "en": "<b>This field and this <i>maneh</i></b> – if he said, “Give this field to so-and-so for his debt,” or “this <i>maneh</i>,” the court attends to giving it to him, and there is no need to appoint a steward for the orphans for this.",
+   "h": "2afa0aab"
+  },
+  "22b:11:3": {
+   "he": "שדה סתם ומנה סתם נזקקין ומעמידין אפוטרופוס - ליתומין לברור להן חלק יפה ולהגבות את זה מן הזיבורית:",
+   "en": "<b>An unspecified field or an unspecified <i>maneh</i>: the court attends to it and appoints a steward</b> – for the orphans, to choose a good portion for them and to pay this one from the inferior-quality land.",
+   "h": "15efd9d7"
+  },
+  "22b:12:1": {
+   "he": "אבל נמצאת ביד היתומים שדה אחת שלא היתה של אביהן אלא גזולה נזקקין להוציא גזילה מידם ואין צריך אפוטרופוס:",
+   "en": "<b>But if a field was found</b> in the possession of the orphans that did not belong to their father but was stolen, the court attends to removing the stolen property from them, and there is no need for a steward.",
+   "h": "1c7ba349"
+  },
+  "22b:12:2": {
+   "he": "בכולהו - אפי' שדה זו ומנה זו נזקקין ומעמידין אפוטרופוס בר מנמצאת שאינה שלו דאין צריך אפוטרופוס אלא מיד מוציאין אותה מידם דאחזוקי סהדי המעידים על הגזילה בשקרי לא מחזקינן:",
+   "en": "<b>In all of them</b> – even “this field” and “this <i>maneh</i>,” the court attends and appoints a steward, except for [a field] found that is not his, for which no steward is needed; rather, they remove it from them at once, for we do not presume the witnesses who testify about the robbery to be liars.",
+   "h": "2cedd2d4"
+  },
+  "23a:1:1": {
+   "he": "מתני' ידור הנאה - ידור שלא יחזירנה לעולם דשמא משום ערמה מגרש לה שתגבה כתובתה מן ההקדש ויחזירנה:",
+   "en": "<b>Mishna: He shall vow [that] benefit [is forbidden]</b> – he shall vow never to take her back; for perhaps he divorces her as a ruse, so that she may collect her marriage contract from the consecrated property and he will take her back.",
+   "h": "1344b9c8"
+  },
+  "23a:1:2": {
+   "he": "קינוניא - ערמה:",
+   "en": "<b>Collusion</b> – a ruse.",
+   "h": "ad4c590c"
+  },
+  "23a:3:1": {
+   "he": "גמ' לימא כתנאי אמרה לשמעתיה - ולאו דברי הכל היא:",
+   "en": "<b>Gemara: Shall we say he stated his halakha in accordance with [one side of a dispute between] <i>tanna’im</i></b> – and it is not the opinion of all?",
+   "h": "de5d2431"
+  },
+  "23a:4:1": {
+   "he": "אלא בבריא - דהתם קאמר ר\"א דאדם עושה קינוניא על ההקדש משום דמאי דשקיל מהקדש ליהוי דידיה:",
+   "en": "<b>Only with regard to a healthy person</b> – for there Rabbi Eliezer says that a person engages in collusion against the Temple treasury, since what he takes from the Temple treasury will be his.",
+   "h": "daad1c0b"
+  },
+  "23a:4:2": {
+   "he": "אבל בשכיב מרע - דלמיתה קאי:",
+   "en": "<b>But with regard to a person on his deathbed</b> – who is about to die,",
+   "h": "aba21c43"
+  },
+  "23a:4:3": {
+   "he": "אין אדם חוטא ולא לו - להרויח בשביל אחר לא יחטא: ר\"א סבר כיון דמדרינן ליה ברבים שלא יחזירנה שוב אין לו הפרה הלכך מהני הנדר ומדרינן:",
+   "en": "<b>A person does not sin when it is not for himself</b> – he will not sin to make a profit for someone else. Rabbi Eliezer holds: Since we administer the vow to him in public, that he not take her back, it has no nullification; therefore the vow is effective, and we administer it.",
+   "h": "8f97da05"
+  },
+  "23a:5:1": {
+   "he": "יש לו הפרה - ומש\"ה אינו צריך דהא לא מהני מידי:",
+   "en": "<b>It has nullification</b> – and therefore it is not needed, for it would accomplish nothing.",
+   "h": "5490e16d"
+  },
+  "23a:6:1": {
+   "he": "על דעת רבים - שאומרים לו נדור:",
+   "en": "<b>Based on the consent of the public</b> – that they say to him: Vow!",
+   "h": "1dcf998c"
+  },
+  "23a:8:1": {
+   "he": "בשאלה דהקדש פליגי - ר\"א סבר אין נשאלין על ההקדש לחכם ואפילו אומר לו לחכם לא לדעת כן נדרתי והקדש טעות הוא אפ\"ה אין חכם מתיר נדרו הלכך זה המגרש את אשתו בהקדישו מתחרט ואינו מוצא חכם שיתירנו ולכך עושה קינוניא זו ורבי יהושע סבר נשאלין על הקדש והכא אינו צריך לידור הנאה דאי משום קינוניא הוה עביד הוה מתשיל על נדריה ולא בעי לגרשה:",
+   "en": "<b>They disagree with regard to requesting dissolution of consecration</b> – Rabbi Eliezer holds that one may not request of a Sage dissolution of consecration; even if he says to the Sage, “I did not vow with this in mind,” and it is consecration in error, even so the Sage does not release his vow. Therefore this man, who regrets his consecration, divorces his wife and finds no Sage to release him, and so he engages in this collusion. And Rabbi Yehoshua holds that one may request dissolution of consecration; here, then, he need not vow that benefit is forbidden, for if he were engaging in collusion he would have requested dissolution of his vow, and would not need to divorce her.",
+   "h": "bdbf2413"
+  },
+  "23a:9:1": {
+   "he": "והתניא - בניחותא דבשאלה פליגי:",
+   "en": "<b>And it is taught</b> – as a support: that they disagree with regard to requesting dissolution.",
+   "h": "ce476cd5"
+  },
+  "23a:9:2": {
+   "he": "הן הן דברי ב\"ש הן הן כו' - מחלוקת ר\"א ורבי יהושע היינו נמי מחלוקת ב\"ש וב\"ה:",
+   "en": "<b>These are the very words of Beit Shammai, these are the very, etc.</b> – the dispute between Rabbi Eliezer and Rabbi Yehoshua is the same as the dispute between Beit Shammai and Beit Hillel.",
+   "h": "d725139a"
+  },
+  "23a:10:1": {
+   "he": "הקדש טעות הקדש - ואין שאלה להקדש. הקדש טעות כגון שור לבן היוצא מביתי הקדש ונמצא שחור:",
+   "en": "<b>Consecration in error is consecration</b> – and there is no request for dissolution of consecration. Consecration in error is, for example: “The white ox that comes out of my house first is consecrated,” and a black one came out.",
+   "h": "7d02c976"
+  },
+  "23a:12:1": {
+   "he": "אטו כל דמגרש בבי דינא מגרש - שיאמרו לו דור הנאה ילך בצנעה ויגרשנה:",
+   "en": "<b>Is that to say that anyone who divorces, divorces in court</b> – so that they would say to him, “Vow that benefit is forbidden”? He may go in private and divorce her.",
+   "h": "dcdf38c6"
+  },
+  "23a:12:2": {
+   "he": "דכהן הוה - רב הונא ואי הוה מגרשה לא מצי לאהדורה:",
+   "en": "<b>That he was a priest</b> – Rav Huna; and had he divorced her, he could not have taken her back.",
+   "h": "036b0cc8"
+  },
+  "23a:13:1": {
+   "he": "כרשב\"ג - במס' כתובות (דף צה:) האומר בשעת מיתה נכסיי לך ואחריך לפלוני וירד הראשון ומכר [ואכל כו'] רשב\"ג אומר אין לשני אלא מה ששייר הראשון וה\"נ הוי רשע ערום:",
+   "en": "<b>In accordance with Rabban Shimon ben Gamliel</b> – in tractate Ketubot (95b): One who says at the time of his death, “My property is yours, and after you it goes to so-and-so,” and the first went ahead and sold it [and consumed it, etc.]: Rabban Shimon ben Gamliel says the second receives only what the first left over. And here too, this is a wily, wicked person.",
+   "h": "89554a7c"
+  },
+  "23b:1:1": {
+   "he": "קבלן הוה - שהתפיסה רב הונא מטלטלי לכתובתה והיא השלימתו לאביו והיינו קבלן שנושא ונותן ביד:",
+   "en": "<b>He was a guarantor with unconditional responsibility</b> – that Rav Huna handed him movable property for her marriage contract, and she [then] gave it in full to his father; and this is a guarantor with unconditional responsibility, who conducts the transaction by hand.",
+   "h": "dbc2462a"
+  },
+  "23b:1:2": {
+   "he": "אי לית ליה - נכסי ללוה בשעת הלואה לא משתעבד ערב באמירתו דכיון דאין לו ממה ליפרע מן הלוה לא גמר ומשעבד נפשיה:",
+   "en": "<b>If he has no</b> – property belonging to the borrower at the time of the loan, the guarantor does not become liable by his statement: since there is nothing from which to collect from the borrower, he did not fully resolve to obligate himself.",
+   "h": "b8f4465e"
+  },
+  "23b:3:1": {
+   "he": "דאיתמר - לעיל קאי דאמרן הניחא למ\"ד קבלן וכו':",
+   "en": "<b>As it was stated</b> – this refers to what we said above: “This works out well according to the one who says [with regard to] an unconditional guarantor,” etc.",
+   "h": "cdf2603c"
+  },
+  "23b:3:2": {
+   "he": "ערב דכתובה דברי הכל לא משתעבד - דמצוה קא עביד לזווגם ולא מידי מחסר לה דהא לא יהיבא זוזי:",
+   "en": "<b>A guarantor of a marriage contract: everyone agrees that he does not become liable</b> – for he is performing a mitzva by bringing them together, and he caused her no loss at all, since she did not give any money.",
+   "h": "601d21a2"
+  },
+  "23b:4:1": {
+   "he": "ולא מידי חסרה גרסינן:",
+   "en": "We read <b>“she did not lose anything”</b> [in the Gemara].",
+   "h": "c85e3372"
+  },
+  "23b:5:1": {
+   "he": "ערב תנן - דחיישינן שמא יעשו קנוניא עליו וידור הנאה:",
+   "en": "<b>We learned [the case of] a guarantor</b> – that we are concerned that they might collude against him, and so he must vow that benefit is forbidden.",
+   "h": "94db6708"
+  },
+  "23b:5:2": {
+   "he": "לוקח מהו - מי חיישינן לקנוניא שלאחר שתטרוף זו קרקע מן הלוקח יחזירנה וידור הנאה:",
+   "en": "<b>What is the halakha with regard to a buyer</b> – are we concerned about collusion, that after she seizes this land from the buyer he will take her back, so that he must vow that benefit is forbidden?",
+   "h": "14c29bfb"
+  },
+  "23b:5:3": {
+   "he": "כרוכלא ליחשוב וליזיל - כסוחר זה שמונה מעותיו. כלומר תנא הני והוא הדין ללוקח:",
+   "en": "<b>Like a peddler, let him count and go</b> – like this merchant who counts his coins. That is: [the <i>tanna</i>] taught these, and the same applies to a buyer.",
+   "h": "787514a8"
+  },
+  "23b:7:1": {
+   "he": "ניזיל וניזבין - בתמיה וכי היה לו לקנות:",
+   "en": "<b>Should he go and buy?</b> – in astonishment: why should he have bought?",
+   "h": "23fae09d"
+  },
+  "23b:8:1": {
+   "he": "מתני' והיתה עליו כתובת אשה - שקדמו גירושין להקדש דליכא קינוניא:",
+   "en": "<b>Mishna: And there was upon it his wife’s marriage contract</b> – where the divorce preceded the consecration, so that there is no collusion.",
+   "h": "ce1e4a7c"
+  },
+  "23b:8:2": {
+   "he": "אלא הפודה פודה - בעלים פודין אותן מן ההקדש בזול בדינר או בדבר מועט על מנת לשלם דודאי לא חייל עלייהו הקדש שהרי אינו שלו והאי דבר מועט משום גזירה הוא כדמפרש בגמרא:",
+   "en": "<b>Rather, the one who redeems, redeems</b> – the owners redeem them from the Temple treasury cheaply, for a dinar or some small amount, in order to pay; for consecration certainly did not take effect on them, since it is not his. And this small amount is due to a rabbinic decree, as explained in the Gemara.",
+   "h": "cd6df87f"
+  },
+  "23b:8:3": {
+   "he": "מוסיף עוד דינר - בעל חוב יוסיף עוד להלוותו דינר לזה ופודה את הנכסים האלו:",
+   "en": "<b>He adds another dinar</b> – the creditor lends this one yet another dinar, and he redeems this property.",
+   "h": "2502234b"
+  },
+  "23b:9:1": {
+   "he": "גמ' למה לי למימר הפודה פודה - תשקול אשה ובעל חוב בלא פדיון דהא לא חל הקדש עלייהו ואין אדם מקדיש דבר שאינו שלו:",
+   "en": "<b>Gemara: Why do I need it to say “the one who redeems, redeems”?</b> – let the woman and the creditor take it without redemption, for consecration did not take effect on them, and a person cannot consecrate something that is not his.",
+   "h": "a5a84438"
+  },
+  "23b:9:2": {
+   "he": "דרבי אבהו - בפ' בתרא (לקמן ערכין לג.):",
+   "en": "<b>Of Rabbi Abbahu</b> – in the last chapter (below, 33a).",
+   "h": "fd6829b9"
+  },
+  "23b:10:1": {
+   "he": "אם חובו כנגד הקדישו פודה - בדבר מועט כדאמרן השתא איכא למימר כי אוזפיה מעיקרא אדעתא למיגביה מהנך נכסי אוזפיה. ואי לאו דחובו יותר מהקדישו לאו אדעתא דהכי אוזפיה אלא המוני מהמניה הלכך לא גבי מהקדש. ל\"א ואם לאו אינו פודה אלא בלא פדיון יקח והראשון שמעתי והוא עיקר:",
+   "en": "<b>If his debt equals his consecration, he redeems</b> – for a small amount, as we said. Now one can say that when he lent to him at the outset, he lent with the intention of collecting from this property. But if his debt were not greater than his consecration, he did not lend with that in mind but rather relied on him; therefore he does not collect from the consecrated property. Another version: And if not, he does not redeem, but rather takes it without redemption. And the first [explanation] is the one I heard, and it is the main one.",
+   "h": "5d757a41"
+  },
+  "23b:11:1": {
+   "he": "ורבנן עד כמה - סבירא להו דאדעתא דהני נכסי אוזפיה:",
+   "en": "<b>And the Rabbis, up to how much?</b> – do they hold that he lent to him with this property in mind?",
+   "h": "d5b34a8d"
+  },
+  "23b:11:2": {
+   "he": "עד פלגא - אבל בציר מפלגא לא:",
+   "en": "<b>Up to half</b> – but less than half, no.",
+   "h": "7f4c4a2f"
+  },
+  "23b:12:1": {
+   "he": "מתני' ממשכנין אותו - גזבר נכנס לבתיהן ונוטל בעל כרחן:<br>מזון וכסות ומטה ותפילין אכולהו משיירינן לו מעות לקנותן אם אין לו:",
+   "en": "<b>Mishna: They repossess his property</b> – the treasurer enters their houses and takes against their will. Food, clothing, a bed and phylacteries: for all of these we leave him money to buy them if he does not have them.",
+   "h": "38193fb8"
+  },
+  "23b:13:1": {
+   "he": "מכל מין ומין - שיש (לו) אומנות שצריכה ד' וחמש כלים:",
+   "en": "<b>Of each and every type</b> – for there is a craft that requires four or five tools.",
+   "h": "29887574"
+  },
+  "23b:13:2": {
+   "he": "מעצדין - דלדור\"ש. מגירה שייג\"א סכין מלא פגימות וחותך מהר כעין שיש לעושי מסריקות:",
+   "en": "<b>Adzes</b> – <i>doledoires</i> in Old French. A saw – <i>seie</i> in Old French: a knife full of notches that cuts quickly, like the one used by comb-makers.",
+   "h": "bd4b9c6d"
+  },
+  "23b:13:3": {
+   "he": "צמדו - צמד בקר הן כלי אומנתו:",
+   "en": "<b>His yoke</b> – a yoke of oxen is the tool of his trade.",
+   "h": "888bfa18"
+  },
+  "23b:14:1": {
+   "he": "מין אחד הרבה ומין אחד מועט - כגון ג' מעצדים ומגירה אחת נותן שנים מן המרובה והשלישית לגזבר:",
+   "en": "<b>Many of one type and few of one type</b> – for example, three adzes and one saw: he gives two of the many [to keep], and the third to the treasurer.",
+   "h": "beaa1b6f"
+  },
+  "23b:14:2": {
+   "he": "וכל שיש לו מן המועט - כמה שיש לו ולא זבנינא ליה אחריתי דכי היכי דעד השתא הוה סגי ליה בהכי השתא נמי תיסגי ליה:",
+   "en": "<b>And whatever he has of the few</b> – as many as he has, and we do not buy him another; just as until now this sufficed for him, now too let it suffice for him.",
+   "h": "d06f93b7"
+  },
+  "23b:14:3": {
+   "he": "המקדיש נכסיו - תפילין בכלל נכסיו:",
+   "en": "<b>One who consecrates his property</b> – his phylacteries are included in his property.",
+   "h": "ff0280a0"
+  },
+  "23b:14:4": {
+   "he": "מעלין לו תפיליו - ופודה אותן:",
+   "en": "<b>They assess his phylacteries for him</b> – and he redeems them.",
+   "h": "605270b6"
+  }
+ },
+ "review": {
+  "23b:10:1": "ואי לאו דחובו יותר מהקדישו – the logic seems to read \"if his debt were not equal to/greater than\"; translated as printed, check against the Gemara.",
+  "23b:13:2": "Old French glosses דלדור״ש and שייג״א – transliteration to be checked."
+ }
+}

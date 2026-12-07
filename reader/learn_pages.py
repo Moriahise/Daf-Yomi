@@ -18,6 +18,7 @@ from html import escape, unescape
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
+from lehrhaus import rashi as rashi_translations
 from portraits import Document
 
 HERE = Path(__file__).resolve().parent
@@ -58,7 +59,13 @@ def daf_record(cache, daf):
         for key in ("en", "rashi", "rashi_en", "rashbam", "rashbam_en", "tosafot", "tosafot_en", "yerushalmi"):
             if key in data:
                 record.setdefault(key, {})[amud] = data[key]
-    return record if "en" in record else None
+    if "en" not in record:
+        return None
+    if "rashi" in record:
+        # English Rashi from the Beit Midrash translation (reader/lehrhaus/translations/rashi), only where
+        # Sefaria has none and the Hebrew is unchanged; without a translation the record stays as it was.
+        rashi_translations.apply(record, cache["tractate"], daf, cache)
+    return record
 
 
 def source_range(address):
