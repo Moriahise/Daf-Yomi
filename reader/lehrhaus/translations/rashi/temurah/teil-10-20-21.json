@@ -1,0 +1,443 @@
+{
+ "work": "rashi",
+ "masechet": "temurah",
+ "teil": 10,
+ "range": "20-21",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-08",
+ "source": {
+  "title": "Rashi on Temurah",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "20a:1:1": {
+   "he": "לפסחו ולאשמו - לא מצינו אשם ופסח נקבה:",
+   "en": "<b>For his Paschal offering or for his guilt offering</b> – we do not find a female guilt offering or Paschal offering.",
+   "h": "03a2f24a"
+  },
+  "20a:3:1": {
+   "he": "ה\"ג שאין לך דבר עושה תמורה אלא הרועה להסתאב - כלומר שאין לך דבר שעושה תמורה אלא ההוא דקדוש קדושת הגוף שאם אינו ראוי להקריב אינו נמכר בלא מום אלא ירעה הילכך ר\"ש סבירא ליה באשם ופסח הואיל ואין שמן חל עליהן בנקבה דנמכר שלא במום הילכך לא עביד תמורה אבל בעולה דאיכא שם עולה עלה בעוף סבירא ליה דתרעה ועבדא תמורה:",
+   "en": "<b>This is the reading: For there is nothing that effects substitution except that which grazes until it becomes unfit</b> – that is, there is nothing that effects substitution except that which is sanctified with inherent sanctity, so that if it is not fit to be offered, it is not sold without a blemish but grazes. Therefore Rabbi Shimon holds, with a guilt offering and a Paschal offering, since their name does not take effect on them with a female, that it is sold without a blemish; therefore it does not effect substitution. But with a burnt offering, where there is the name “burnt offering” on it with birds, he holds that it grazes and effects substitution.",
+   "h": "f88f6605"
+  },
+  "20a:4:1": {
+   "he": "הואיל ומותר הפסח קרב שלמים - הילכך הואיל ושייכים שלמים בפסח ושלמים באין נקבה ואף על גב דהך לא קרבה נקבה אפילו שלמים לאחר הפסח כדאמרן לעיל (תמורה דף יט.) נשתיירה לאחר הפסח תרעה מיהו שם שלמים עלה הואיל והיא (שלמים) נקבה ונחתא לה קדושת הגוף:",
+   "en": "<b>Since the surplus of a Paschal offering is offered as a peace offering</b> – therefore, since peace offerings are connected with the Paschal offering, and peace offerings come as females – and even though this one is not offered as a female, not even as a peace offering after Passover, as we said above (Temura 19a): [if] it remained after Passover, it grazes – nevertheless the name “peace offering” is on it, since it is (a peace offering) female, and inherent sanctity descends upon it.",
+   "h": "5bf20283"
+  },
+  "20a:5:1": {
+   "he": "הואיל ומותר אשם קרב עולה - ואישתכח דהך נקבה דאשם עולה היא ותקדיש קדושת הגוף בעולה נקבה דהא מצינו עולת נקבה בעוף:",
+   "en": "<b>Since the surplus of a guilt offering is offered as a burnt offering</b> – and it turns out that this female of a guilt offering is a burnt offering, and it should be sanctified with inherent sanctity as a female burnt offering, for we find a female burnt offering with birds.",
+   "h": "bd3b101f"
+  },
+  "20a:5:2": {
+   "he": "לנדבת צבור - ואי נמי הויא עולה הואיל ולעולת צבור קיימא לא עבדה תמורה:",
+   "en": "<b>For a communal gift offering</b> – and even if it is a burnt offering, since it stands for a communal burnt offering, it does not effect substitution.",
+   "h": "85341e6f"
+  },
+  "20a:7:1": {
+   "he": "לפרו - פר יום הכפורים דחטאת דהא איכא שם חטאת עלה דהא אשכחנא פרה אדומה דמיקריא חטאת (חולין דף יא.):",
+   "en": "<b>For his bull</b> – the bull of Yom Kippur, which is a sin offering; for there is the name “sin offering” on it, for we find the red heifer, which is called a sin offering (Ḥullin 11a).",
+   "h": "7eed5c15"
+  },
+  "20a:7:2": {
+   "he": "קדשי בדק הבית היא - ולא קרבה למזבח ולהכי קרי ליה בדק הבית כלומר דדין בדק הבית אית לה:",
+   "en": "<b>It is [among the] consecrated items for Temple maintenance</b> – and it is not offered on the altar; and for that reason he calls it Temple maintenance, that is, it has the law of Temple maintenance.",
+   "h": "1928e49f"
+  },
+  "20a:9:1": {
+   "he": "תרי גופי נינהו - יחיד ונשיא ומיהו בהאי גופא דיחיד לא משכחת שעיר לחטאת ובהאי גופא דנשיא לא משכחת לה שעירה אבל עולה נקבה בהאי גופא משכחת לה דאי בעי מפקר לנכסיה והוי עני וחזיא ליה עולת העוף:",
+   "en": "<b>They are two bodies</b> – an individual and a king. But in this same body of the individual you do not find a male goat for a sin offering, and in this same body of the king you do not find a female goat. But a female burnt offering you do find in this same body, for if he wishes he can renounce ownership of his property and become poor, and a bird burnt offering is fit for him.",
+   "h": "92e06f44"
+  },
+  "20a:10:1": {
+   "he": "חטא עד שלא נתמנה - שם חטאת עליה בהאי גופא דאילו חטא השתא בר איתויי שעיר הוא:",
+   "en": "<b>He sinned before he was appointed</b> – there is the name “sin offering” on it in this same body, for if he sinned now he would be one who brings a male goat.",
+   "h": "3115925d"
+  },
+  "20a:11:1": {
+   "he": "(עשיר הוא) לאו עולת העוף מייתי - אי הוה מחויב עולה לא הוה מייתי עולת העוף דעשיר הוא וא\"נ עני הוא עולת נדבה לא קרבה בדלות אי לא פריש בהדיא עוף:",
+   "en": "<b>(He is wealthy;) he does not bring a bird burnt offering</b> – if he were obligated in a burnt offering he would not bring a bird burnt offering, for he is wealthy. And even if he is poor, a voluntary burnt offering is not offered in [a state of] poverty, unless he explicitly designated a bird.",
+   "h": "2eb8d245"
+  },
+  "20a:12:1": {
+   "he": "רבי שמעון סבר לה כרבי אלעזר בן עזריה - דאפילו גבי נדבה דעשיר סתם חזיא עולת העוף:",
+   "en": "<b>Rabbi Shimon holds in accordance with Rabbi Elazar ben Azarya</b> – that even with a wealthy man’s gift offering without specification, a bird burnt offering is fit.",
+   "h": "300472c9"
+  },
+  "20a:14:1": {
+   "he": "ודמיהם יפלו עם שאר נכסים לבדק הבית - דסבר ר\"א סתם הקדשות לבדק הבית ואפילו בהמה ומיהו מידי דחזי למזבח אינו יוצא מידי מזבח לעולם. ור' יהושע סבר לא שביק איניש קדושת מזבח ומקדיש לבדק הבית מידי דחזי למזבח הילכך מסתמא למזבח אקדשינהו והן עצמן יקרבו עולות:",
+   "en": "<b>And their money shall fall with the rest of the property to Temple maintenance</b> – for Rabbi Eliezer holds: Consecrations without specification are for Temple maintenance, even an animal; but something that is fit for the altar never leaves the domain of the altar. And Rabbi Yehoshua holds: A person does not leave aside sanctity of the altar and consecrate to Temple maintenance something that is fit for the altar; therefore, presumably he consecrated them for the altar, and they themselves shall be offered as burnt offerings.",
+   "h": "415da03d"
+  },
+  "20a:15:1": {
+   "he": "ונקבות ימכרו כו' ויביאו בדמיהן עולות - דסתמייהו לעולה אקדשינהו:",
+   "en": "<b>And the females shall be sold, etc., and he shall bring burnt offerings with their money</b> – for without specification he consecrated them for a burnt offering.",
+   "h": "817b7e64"
+  },
+  "20a:16:1": {
+   "he": "מכח קדושה דחויה אתי - דכיון דזכרים קרבו עולות ודמי השלמים עולות מכלל דסבירא ליה דסתמא לעולה אקדשינהו והוה ליה מפריש נקבה לעולה והיכי יקרב שלמים הא בעי לרעות כדקתני מתני' (לעיל תמורה יח:) המפריש נקבה לעולה תרעה:",
+   "en": "<b>It comes by virtue of deferred sanctity</b> – for since the males are offered as burnt offerings and the money of the peace offerings [goes to] burnt offerings, by implication he holds that without specification he consecrated them for a burnt offering; and it is a case of one who separates a female for a burnt offering. So how can it be offered as a peace offering? It requires grazing, as the mishna teaches (above, Temura 18b): One who separates a female for a burnt offering, it grazes.",
+   "h": "8d4a8596"
+  },
+  "20b:1:1": {
+   "he": "דליכא שם אשם על אמו - דלא אשכחן נקבה:",
+   "en": "<b>For there is no name of “guilt offering” on its mother</b> – for we do not find a female [guilt offering].",
+   "h": "c7d5fe8a"
+  },
+  "20b:2:1": {
+   "he": "עושה תמורה - אלמא נחתא לה קדושת הגוף לרעות. לשון ירושלמי נקבות היכי קרבי שלמים הא קדוש גופייהו לעולה כלומר ובעו רעייה דהא אמרינן (ב\"ק דף עח:) אי בעי פטר נפשיה בעולת העוף כלומר בעולת נקבה:",
+   "en": "<b>It effects substitution</b> – evidently inherent sanctity descends upon it, to graze. Jerusalem version: How are the females offered as peace offerings? Their bodies are sanctified for a burnt offering, that is, and they require grazing; for we say (Bava Kamma 78b): If he wishes, he can discharge his obligation with a bird burnt offering, that is, with a female burnt offering.",
+   "h": "7f065d70"
+  },
+  "20b:2:2": {
+   "he": "ועוד הא אמר ר' שמעון - דקדשה לגופה דהא אוקימנא לר\"ש לעיל דסבירא ליה כר' אלעזר בן עזריה:",
+   "en": "<b>And moreover, Rabbi Shimon said</b> – that it is sanctified in its body; for we established above that Rabbi Shimon holds in accordance with Rabbi Elazar ben Azarya.",
+   "h": "8c684ea4"
+  },
+  "20b:4:1": {
+   "he": "מתני' תמורת אשם - בין זכר בין נקבה תרעה דהילכתא גמירי לה (לעיל תמורה דף יח.) כל שבחטאת מתה באשם תרעה:",
+   "en": "<b>Mishna: The substitute of a guilt offering</b> – whether male or female, it grazes; for they learned it as a halakha (above, Temura 18a): Whatever dies in [the case of] a sin offering grazes in [the case of] a guilt offering.",
+   "h": "964337fe"
+  },
+  "20b:4:2": {
+   "he": "ולד תמורה - כגון אם המיר (הפריש) נקבה לאשמו וילדה:",
+   "en": "<b>The offspring of a substitute</b> – for example, if he substituted (separated) a female for his guilt offering and it gave birth.",
+   "h": "91ff3a85"
+  },
+  "20b:5:1": {
+   "he": "יביא עולה - דמותרות לנדבת יחיד אזלי:",
+   "en": "<b>He shall bring a burnt offering</b> – for surpluses go to individual gift offerings.",
+   "h": "64412547"
+  },
+  "20b:6:1": {
+   "he": "והלא אף הנדבה עולה היא - בניחותא אלא פרושי מפרש ואזיל מאי בינייהו:",
+   "en": "<b>But isn’t a gift offering also a burnt offering?</b> – [said] calmly [as an observation]; rather, it goes on to explain what the difference between them is.",
+   "h": "d766c733"
+  },
+  "20b:6:2": {
+   "he": "בזמן שהיא באה חובה - שהיא מוטלת על היחיד להקריבה סומך עליה כו':",
+   "en": "<b>When it comes as an obligation</b> – that it is incumbent on the individual to offer it, he places his hands on it, etc.",
+   "h": "267dcee7"
+  },
+  "20b:6:3": {
+   "he": "ואם היה כהן - אותו שהפריש האשם וכפר באחר וניתק הראשון לרעייה:",
+   "en": "<b>And if he was a priest</b> – the one who separated the guilt offering and gained atonement through another, and the first was redirected to grazing.",
+   "h": "b592a0f5"
+  },
+  "20b:6:4": {
+   "he": "עבודתה ועורה - של עולה הבאה מן המותר:",
+   "en": "<b>Its service and its hide</b> – of the burnt offering that comes from the surplus.",
+   "h": "2fe65aa8"
+  },
+  "20b:6:5": {
+   "he": "שלו היא - שהוא [עצמו] מקריבה ונוטל את העור ואפילו אינו מאותו משמר המשמרת באותה שבת דהכי תניא מנין לכהן שבא ומקריב קרבנותיו בכל עת ובכל שעה שירצה ת\"ל ובא בכל אות נפשו ושרת בב\"ק בשילהי הגוזל קמא (בבא קמא דף קט:):",
+   "en": "<b>Are his</b> – for he [himself] offers it and takes the hide, even if he is not of the watch serving that week. For so it is taught: From where [is it derived] that a priest may come and offer his offerings at any time and at any hour he wishes? The verse states: “And he shall come with all the desire of his soul… and he shall serve” (Deuteronomy 18:6–7); in Bava Kamma, at the end of the first chapter <i>HaGozel</i> (Bava Kamma 109b).",
+   "h": "c0efb213"
+  },
+  "20b:7:1": {
+   "he": "ולא סומך עליה - דקרבן צבור אין בו סמיכה חוץ מפר העלם דבר של צבור ושעיר המשתלח דגמירי שתי סמיכות בצבור במנחות בפרק שתי מדות (מנחות דף צב.):",
+   "en": "<b>And he does not place his hands on it</b> – for there is no placing of hands with a communal offering, except for the bull for an unwitting communal sin and the scapegoat; for they learned: two placings of hands with the community, in Menaḥot, in the chapter <i>Shtei Middot</i> (Menaḥot 92a).",
+   "h": "62e75c63"
+  },
+  "20b:7:2": {
+   "he": "ואע\"פ שכהן - כלומר ואפילו הוא כהן עבודתה ועורה של אנשי משמר שהרי של צבור היא ואין כהן של משמר אחר רשאי להקריב דכתיב לבד ממכריו על האבות מה מסרו אבות זה לזה אני בשבתי ואתם בשבתכם:",
+   "en": "<b>And even though he is a priest</b> – that is, even if he is a priest, its service and its hide belong to the members of the watch, for it is communal; and a priest of another watch is not permitted to offer, as it is written: “Besides what he sells according to the fathers’ [houses]” (Deuteronomy 18:8): what did the fathers hand over to one another? “I in my week and you in your week.”",
+   "h": "efb647f6"
+  },
+  "20b:8:1": {
+   "he": "גמ' וצריכא - לאיפלוגי בתרתי ר' אליעזר ורבנן:",
+   "en": "<b>Gemara: And it is necessary</b> – for Rabbi Eliezer and the Rabbis to disagree in two [cases].",
+   "h": "2d3ac259"
+  },
+  "20b:9:1": {
+   "he": "דאי אשמעינן אשם - שכיפרו בעליו בההוא קאמר רבי אליעזר ימות משום דגזר אחר כפרה שנתכפר בראשון אי אמרת יביא בדמי המותר עולה אתי למימר נמי קודם כפרה אם נפל בו מום (אחר) אתי לאתויי בדמיו עולה וקעביד איסורא דכל זמן שלא נתכפר קיימי דמיה לאשם:",
+   "en": "<b>For had it taught us [only] a guilt offering</b> – whose owners gained atonement: in that case Rabbi Eliezer says it shall die, because he decreed [regarding the time] after atonement, when he gained atonement through the first. If you say he should bring a burnt offering with the money of the surplus, he will come to say also before atonement, if a blemish befell it, to bring a burnt offering with its money, and he would commit a prohibition; for as long as he has not gained atonement, its money stands for a guilt offering.",
+   "h": "c0a71593"
+  },
+  "20b:10:1": {
+   "he": "אבל תמורת אשם - דליכא למימר הכי דהא קודם כפרה נמי תמורת אשם לאו להקרבה קיימא דהכי הוא דגמירי לה:",
+   "en": "<b>But the substitute of a guilt offering</b> – where one cannot say this; for even before atonement the substitute of a guilt offering does not stand for offering, for so they learned it [as a halakha].",
+   "h": "2b364d8f"
+  },
+  "20b:10:2": {
+   "he": "אימא מודה - רבי אליעזר דרועה. ע\"א ירושלמי דאי אשמעינן גבי תמורה בההיא קאמר ר' אליעזר תמות היא וולדותיה משום דאתי לאיחלופי הואיל ושתיהן עומדות ההקדש והתמורה אתי לטעות ולהחליף הראשון לרעייה והתמורה לאשם הואיל וסוף סוף דמיה קרבי לא איכפת ליה אי מקריב לה וקעבד תרי איסורי חדא דמקריב התמורה ועוד דמייתי בדמי האשם עולה והוא לא נתכפר עדיין דתמורה לא כיפרה לו כדאמרינן לקמן דאין דבר הבא בעבירה מכפר על חטא ותמורה באה בעבירה שעבר על לא יחליפנו אבל אשם שכפרו בעליו דלא אתי לאיחלופי דהא אם נמצא ראשון קודם כפרת שני לא איכפת לן הי קריב והי רועה אימא מודה להו לרבנן כו':",
+   "en": "<b>Say he concedes</b> – Rabbi Eliezer, that it grazes. Another version, Jerusalem version: For had it taught us with regard to a substitute, in that case Rabbi Eliezer says that it and its offspring shall die, because he might come to exchange them: since both of them stand, the consecrated animal and the substitute, he might err and exchange the first for grazing and the substitute for the guilt offering; since in the end its money is offered, he does not care if he offers it. And he would commit two prohibitions: one, that he offers the substitute; and further, that he brings a burnt offering with the money of the guilt offering while he has not yet gained atonement, for the substitute did not effect atonement for him, as we say below that an item that comes through a transgression does not atone for a sin, and a substitute comes through a transgression, for he transgressed “He shall not exchange it” (Leviticus 27:10). But [with] a guilt offering whose owners gained atonement, where he will not come to exchange them – for if the first was found before the atonement of the second, we do not care which is offered and which grazes – say he concedes to the Rabbis, etc.",
+   "h": "69926f31"
+  },
+  "20b:12:1": {
+   "he": "הוא עצמו - ולד התמורה יקרב אשם אם אבד הראשון:",
+   "en": "<b>It itself</b> – the offspring of the substitute shall be offered as a guilt offering, if the first was lost.",
+   "h": "11b9a8e6"
+  },
+  "20b:13:1": {
+   "he": "בעבירה - ותמורה עבר על לא יחליפנו (ויקרא כז) ואע\"ג דתמורת עולה ושלמים קרבה הנהו לאו לכפרה אתיין:",
+   "en": "<b>Through a transgression</b> – and [with] a substitute he transgressed “He shall not exchange it” (Leviticus 27:10). And even though the substitute of a burnt offering and of peace offerings is offered, those do not come for atonement.",
+   "h": "e0d7ab1f"
+  },
+  "20b:13:2": {
+   "he": "ורב חנינא לסיועי לר' יהושע בן לוי - לעיל בהאי פירקא (תמורה דף יח:):",
+   "en": "<b>And Rav Ḥananya, in support of Rabbi Yehoshua ben Levi</b> – above in this chapter (Temura 18b).",
+   "h": "b0b10b14"
+  },
+  "20b:13:3": {
+   "he": "ולד שני אינו קרב - והאי ולד שני הוא דתמורה קרי וולד הואיל ומכח אחר אתי:",
+   "en": "<b>A second offspring is not offered</b> – and this is a second offspring, for he calls the substitute an offspring, since it comes by virtue of another.",
+   "h": "f4719885"
+  },
+  "20b:14:1": {
+   "he": "מחלוקת - דולד תמורה קודם כפרה דהתם אמר ר\"א ימות דאי אמרת ירעה כיון דדמיה קרבי אתי לאיחלופי ולאקרוביה לאשם ורבנן אמרי כיון דאיהו גופיה לא אקריב עולה לא אתי לאיחלופי אבל לאחר כפרה דליכא למימר איחלופי הוא והולד עצמו יקרב עולה:",
+   "en": "<b>The dispute</b> – regarding the offspring of a substitute is before atonement; for there Rabbi Eliezer says it shall die, for if you say it grazes, since its money is offered, he will come to exchange it and offer it as a guilt offering. And the Rabbis say: Since it itself is not offered as a burnt offering, he will not come to exchange it. But after atonement, where one cannot speak of exchange, the offspring itself shall be offered as a burnt offering.",
+   "h": "7c41e88e"
+  },
+  "20b:16:1": {
+   "he": "מדרבי יוסי ברבי חנינא דאמר - לעיל מודה ר\"א כו' ושמעינן מינה דטעמיה דרבי אליעזר גבי ולד מפריש נקבה לעולה משום דאיכא שם עולה על אמו אבל הכא דליכא שם עולה על אמו לא:",
+   "en": "<b>From [the statement of] Rabbi Yosei son of Rabbi Ḥanina, who said</b> – above: Rabbi Eliezer concedes, etc.; and we learned from it that the reason of Rabbi Eliezer with regard to the offspring of one who separates a female for a burnt offering is because there is the name “burnt offering” on its mother; but here, where there is no name of “burnt offering” on its mother, no.",
+   "h": "db2cfbf3"
+  },
+  "20b:18:1": {
+   "he": "משום דחזי להקרבה - הולד:",
+   "en": "<b>Because it is fit for offering</b> – the offspring.",
+   "h": "56fd0d23"
+  },
+  "20b:19:1": {
+   "he": "איתיביה - מתניתין היא תמורת אשם כו':",
+   "en": "<b>He raised an objection to him</b> – it is our mishna: The substitute of a guilt offering, etc.",
+   "h": "af8a733b"
+  },
+  "20b:19:2": {
+   "he": "יביא בדמיהן עולה - מילתיה דרבי אלעזר נקט:",
+   "en": "<b>He shall bring a burnt offering with their money</b> – he cites the statement of Rabbi Elazar.",
+   "h": "757d8208"
+  },
+  "21a:1:1": {
+   "he": "הוא עצמו - ואע\"ג דולד התמורה חזי להקרבה:",
+   "en": "<b>It itself</b> – [is not offered], even though the offspring of the substitute is fit for offering.",
+   "h": "91a745e7"
+  },
+  "21a:1:2": {
+   "he": "מאי הוי משני ליה - כלומר מדקאמר משנינא לך שינויי דחיקי בבלאי מכלל דהוה ידע שינויא אחרינא:",
+   "en": "<b>What would he answer him?</b> – that is, since he says, “I answer you with forced Babylonian answers,” by implication he knew another answer.",
+   "h": "c06c95bd"
+  },
+  "21a:2:1": {
+   "he": "מתני' הרי אלו כבכור ומעשר - לכל קדושת בכור ומעשר שלא ימכרו באיטליז לאחר שנפל בהן מום ונפדו:",
+   "en": "<b>Mishna: These are like a firstborn and [animal] tithe</b> – with respect to all the sanctity of a firstborn and tithe, that they are not sold in the butchers’ market after a blemish befell them and they were redeemed.",
+   "h": "1ae96d34"
+  },
+  "21a:3:1": {
+   "he": "חוץ מן הבכור ומן המעשר - מפני שאין הנאתן להקדש במכירתם דדמי בכור לכהן ודמי מעשר לבעלים ומשום הנאה דידהו לא מזלזלינן בקדשים:",
+   "en": "<b>Except for the firstborn and the tithe</b> – because the benefit from their sale does not go to the Temple treasury, for the money of a firstborn goes to the priest and the money of the tithe to the owners; and for the sake of their own benefit we do not treat consecrated items with disrespect.",
+   "h": "52065ceb"
+  },
+  "21a:4:1": {
+   "he": "נפל בהן מום בבכור ומעשר אינו יכול להוציאן מקדושה דבבכור כתיב לא תפדה ובמעשר כתיב לא יגאל:",
+   "en": "<b>[If] a blemish befell them</b> – with a firstborn and tithe, he cannot remove them from their sanctity; for with a firstborn it is written, “You shall not redeem” (Numbers 18:17), and with tithe it is written, “It shall not be redeemed” (Leviticus 27:33).",
+   "h": "104f2203"
+  },
+  "21a:4:2": {
+   "he": "חוץ מן הבכור והמעשר - שאין באין לכתחלה מחוצה לארץ כשאר כל הקדשים:",
+   "en": "<b>Except for the firstborn and the tithe</b> – which do not come <i>ab initio</i> from outside the Land, as all other consecrated items do.",
+   "h": "b9250b9e"
+  },
+  "21a:5:1": {
+   "he": "שהבכור והמעשר יש להן פרנסה במקומן - יש להן תקנה במקומן שירעו עד שיסתאבו ויאכלו במומם לבעלים ושאר כל הקדשים אע\"פ שנפל בהן מום הרי הן בקדושתן וצריך אתה לפדותן ולהעלות דמיהן ולהקריבן והואיל וסופו להקריב דמיהן יעלו הן עצמן ויקרבו:",
+   "en": "<b>For the firstborn and the tithe have provision in their place</b> – they have a remedy in their place, for they graze until they become blemished and are eaten in their blemish by the owners. But all other consecrated items, even though a blemish befell them, remain in their sanctity, and you must redeem them, bring up their money and offer [with it]; and since in the end their money will be offered, let them themselves go up and be offered.",
+   "h": "f7b976f8"
+  },
+  "21a:6:1": {
+   "he": "גמ' לא מחייב - מלקות משום כל מום לא יהיה בו:",
+   "en": "<b>Gemara: He is not liable</b> – to lashes on account of “There shall be no blemish in it” (Leviticus 22:21).",
+   "h": "f8fc7acc"
+  },
+  "21a:7:1": {
+   "he": "ותיבעי בתשיעי של מעשר - כגון קרא לט' עשירי דקדש ואינו קרב כדאמרינן בשילהי בכורות (דף ס.) התשיעי נאכל במומו:",
+   "en": "<b>And let the dilemma be raised with the ninth of the tithe</b> – for example, if he called the ninth “tenth,” which is sanctified but not offered, as we say at the end of [tractate] Bekhorot (60a): The ninth is eaten in its blemish.",
+   "h": "782d59ac"
+  },
+  "21a:8:1": {
+   "he": "להוציא את התשיעי - שלא יקרב וכיון דאינו קרב פשיטא לן דלא מיחייב המטיל בו מום הכא נמי כו':",
+   "en": "<b>To exclude the ninth</b> – that it is not offered; and since it is not offered, it is obvious to us that one who inflicts a blemish on it is not liable. Here too, etc.",
+   "h": "d4c33f75"
+  },
+  "21a:12:1": {
+   "he": "בן אנטיגנוס ולא קבלו הימנו - וקשיא אמתני' דקתני אם באו תמימים יקרבו:",
+   "en": "<b>Ben Antigonus… and they did not accept them from him</b> – and this is difficult in light of our mishna, which teaches: If they came unblemished, they shall be offered.",
+   "h": "ee8cb855"
+  },
+  "21a:12:2": {
+   "he": "הא ר' ישמעאל כו' - (בסיפא אתיא):",
+   "en": "<b>This is Rabbi Yishmael, etc.</b> – (it applies to the latter clause).",
+   "h": "1b729cc9"
+  },
+  "21a:13:1": {
+   "he": "ג' זקנים - רבי ישמעאל ור\"ע ובן עזאי:",
+   "en": "<b>Three elders</b> – Rabbi Yishmael, Rabbi Akiva and Ben Azzai.",
+   "h": "64e8fe9f"
+  },
+  "21a:14:1": {
+   "he": "בכור ומעשר ובכורים דטעונין הבאת מקום דכתיב (דברים י״ב:ה׳-ו׳) והבאתם שמה עולותיכם וגו' ותרומת ידכם אלו בכורים:",
+   "en": "<b>A firstborn, tithe and first fruits</b> – require bringing to the place, as it is written: “And there you shall bring your burnt offerings,” etc. (Deuteronomy 12:5–6); “and the gift of your hand” – this refers to first fruits.",
+   "h": "8e69218e"
+  },
+  "21a:14:2": {
+   "he": "מה בכור אינו נאכל כו' - כדמפרש לקמיה דבעי מתן דמים ואימורין למזבח:",
+   "en": "<b>Just as a firstborn is not eaten, etc.</b> – as it explains further on, for it requires the placement of blood and the sacrificial portions on the altar.",
+   "h": "84929207"
+  },
+  "21a:15:1": {
+   "he": "בכורים אינן נאכלין אלא בפני הבית - דכתיב (שם כו) והנחתו לפני ה' אלהיך:",
+   "en": "<b>First fruits are eaten only in the presence of the Temple</b> – as it is written: “And you shall set it down before the Lord your God” (Deuteronomy 26:10).",
+   "h": "87081ad0"
+  },
+  "21a:16:1": {
+   "he": "הנחה - לפני המזבח דכתיב והנחתו לפני ה' אלהיך:",
+   "en": "<b>Placement</b> – before the altar, as it is written: “And you shall set it down before the Lord your God.”",
+   "h": "3dbe0965"
+  },
+  "21a:18:1": {
+   "he": "וליהדר דינא כו' - למה לי קרא ליהדר דינא ולימא בכור יוכיח וחזר הדין הצד השוה שבהן שטעונין הבאת מקום ואינן נאכלין אלא בפני הבית אף אני אביא מעשר:",
+   "en": "<b>And let the inference return, etc.</b> – why do I need a verse? Let the inference return, and say: Let the firstborn prove it. And the inference returns: the common element in them is that they require bringing to the place and are eaten only in the presence of the Temple; so too I will bring tithe.",
+   "h": "4f0cc0f8"
+  },
+  "21a:20:1": {
+   "he": "ומאי קסבר - דפשיטא ליה דבכור אינו נאכל ומעשר שני מספקא ליה:",
+   "en": "<b>And what does he hold?</b> – that it is obvious to him that a firstborn is not eaten, while second tithe is uncertain to him.",
+   "h": "269aa54d"
+  },
+  "21a:20:2": {
+   "he": "וקידשה לעתיד לבא - תרוייהו בכור ומעשר בני הבאה נינהו ויקריבום הואיל והשתא נמי קדושה היא ירושלים להקריב:",
+   "en": "<b>And it sanctified it for the future</b> – then both of them, firstborn and tithe, are subject to bringing, and let them offer them, since now too Jerusalem is holy for offering.",
+   "h": "11d7d1a9"
+  },
+  "21a:20:3": {
+   "he": "ואי לא קידשה לעתיד לבא - ואפילו הכי מספקא ליה ממעשר תיבעי ליה נמי בכור ואמאי יליף מעשר שני מבכור:",
+   "en": "<b>And if it did not sanctify it for the future</b> – and even so it is uncertain to him regarding tithe, let him be uncertain also regarding a firstborn; so why does he derive second tithe from a firstborn?",
+   "h": "121feb02"
+  },
+  "21a:21:1": {
+   "he": "לעולם לא קידשה לעתיד לבא - ודקשיא מאי שנא בכור דפשיטא ליה בכי האי בכור עסקינן שנזרק דמו בפני הבית וחרב כו' ויליף בשר מדם דכי היכי דאי הוה דם השתא לא היה נזרק דלא קידשה לעתיד לבא בשר נמי לא יאכל:",
+   "en": "<b>Actually, it did not sanctify it for the future</b> – and as for what is difficult – what is different about a firstborn, that it is obvious to him? We are dealing with a firstborn such as this, whose blood was sprinkled in the presence of the Temple and [the Temple] was destroyed, etc.; and he derives the flesh from the blood: just as, if the blood existed now, it would not be sprinkled, since it did not sanctify it for the future, so too the flesh shall not be eaten.",
+   "h": "d7418883"
+  },
+  "21b:1:1": {
+   "he": "ואתי מעשר שני ויליף מבכור - בהקישא דואכלת לפני ה' וגו' (דברים יד) דמעשר שני איתקש לבכור וכיון דאיכא בכור דפשיטא לו דלא מיתאכיל אלא בפני הבית כגון האי גמרינן מעשר מיניה:",
+   "en": "<b>And second tithe comes and is derived from a firstborn</b> – by the juxtaposition “And you shall eat before the Lord,” etc. (Deuteronomy 14:23), where second tithe is juxtaposed to the firstborn; and since there is a firstborn about which it is obvious to him that it is eaten only in the presence of the Temple, such as this one, we derive tithe from it.",
+   "h": "64287491"
+  },
+  "21b:1:2": {
+   "he": "ומי ילפינן קדשים מהדדי - כגון הכא דילפת בשר מדם ומעשר מבשר:",
+   "en": "<b>And do we derive [halakhot of] consecrated items from one another?</b> – as here, where you derive flesh from blood and tithe from flesh.",
+   "h": "3fa60f48"
+  },
+  "21b:1:3": {
+   "he": "והא א\"ר יוחנן כו' - ומפרש טעמא באיזהו מקומן (זבחים דף מט:):",
+   "en": "<b>But didn’t Rabbi Yoḥanan say, etc.</b> – and it explains the reason in <i>Eizehu Mekoman</i> (Zevaḥim 49b).",
+   "h": "0cca4e2c"
+  },
+  "21b:1:4": {
+   "he": "למד מן הלמד - כגון הכא דמעשר למד מבשר ובשר גופיה למד מדם:",
+   "en": "<b>[A matter] derived from [a matter that is] derived</b> – as here, where tithe is derived from flesh, and the flesh itself is derived from blood.",
+   "h": "161df5d9"
+  },
+  "21b:2:1": {
+   "he": "חולין הוא - ולמידין אותו:",
+   "en": "<b>It is non-sacred</b> – and we derive it.",
+   "h": "4c3a72d9"
+  },
+  "21b:2:2": {
+   "he": "בתר הלמד אזלי' - דאם הוא חולין למידין אותו מהמלמד:",
+   "en": "<b>We follow the [matter] derived</b> – that if it is non-sacred, we derive it from that which teaches.",
+   "h": "67860475"
+  },
+  "21b:2:3": {
+   "he": "בתר המלמד - דם המלמד בעי למיהוי חולין:",
+   "en": "<b>[We follow] that which teaches</b> – the blood, which teaches, needs to be non-sacred.",
+   "h": "2fd44c47"
+  },
+  "21b:2:4": {
+   "he": "מאי איכא למימר - הא הוי המלמד בכור. קשיא לי כיון דלא קידשה לעתיד אמאי מספקא ליה במעשר וכמדומה אני שלשון ירושלמי הכתוב בספרים עיקר וכן קבלתי במס' מכות (דף יט.) אי קסבר קידשה לעתיד לבוא בכור נמי ליבעי ואי קסבר לא קידשה מעשר נמי לא ליבעי לעולם קסבר קידשה לעתיד לבוא והכא דפשיטא ליה בבכור כגון שנזרק דמו בפני הבית כו' ול\"ג כיון דאם איתיה לדם לאו בר זריקה הוא כו' אלא ה\"ג ואתי בשר ויליף מדם מה דמו במזבח אף בשרו במזבח כלומר מה דמו של זה נזרק בזמן מזבח אף בשרו לא יאכל אלא בזמן מזבח ואתא מעשר וגמר מהאי בשר:",
+   "en": "<b>What can be said?</b> – for that which teaches is a firstborn. It is difficult for me: since it did not sanctify it for the future, why is he uncertain regarding tithe? And it seems to me that the Jerusalem version written in the books is the principal one, and so I received [it] in tractate Makkot (19a): If he holds that it sanctified it for the future, let him be uncertain also regarding a firstborn; and if he holds that it did not sanctify it, let him not be uncertain regarding tithe either. Actually, he holds that it sanctified it for the future; and here, where it is obvious to him regarding a firstborn, [it is a case] such as where its blood was sprinkled in the presence of the Temple, etc. And we do not read: “Since, if the blood existed, it would not be fit for sprinkling,” etc.; rather, this is the reading: “And the flesh comes and is derived from the blood: just as its blood [is] on the altar, so too its flesh [is] on the altar.” That is, just as the blood of this one was sprinkled at the time of the altar, so too its flesh shall be eaten only at the time of the altar; and tithe comes and is derived from this flesh.",
+   "h": "171a7997"
+  },
+  "21b:3:1": {
+   "he": "מעשר דגן אינו בא אלא מן הארץ בפ\"ק דקדושין בסופו (דף לו:):",
+   "en": "<b>Grain tithe comes only from the Land</b> – in the first chapter of Kiddushin, at its end (Kiddushin 36b).",
+   "h": "cd6ea9b5"
+  },
+  "21b:3:2": {
+   "he": "אתה מעלה בכור - וברייתא דלא קיבלו מבית אנטיגנוס ר\"ע היא ומתני' רבי ישמעאל היא דלא מייתר ליה האי קרא להך דרשא:",
+   "en": "<b>You bring up a firstborn</b> – and the <i>baraita</i> that they did not accept from ben Antigonus is Rabbi Akiva, and our mishna is Rabbi Yishmael, for whom this verse is not superfluous for this exposition.",
+   "h": "d6c307f4"
+  },
+  "21b:5:1": {
+   "he": "בכל הרואה - בכל מקום שיוכל לראותו העומד בירושלים:",
+   "en": "<b>In any place that overlooks</b> – in any place where one standing in Jerusalem can see it.",
+   "h": "a6c9bf09"
+  },
+  "21b:5:2": {
+   "he": "ודין הוא - דאינו נאכל:",
+   "en": "<b>But could this not be derived logically?</b> – that it is not eaten [there].",
+   "h": "7036d93b"
+  },
+  "21b:5:3": {
+   "he": "מה בכור אינו נאכל אלא לפנים מן החומה - דקדשים נפסלין ביוצא:",
+   "en": "<b>Just as a firstborn is eaten only within the wall</b> – for consecrated items are disqualified by going out.",
+   "h": "63dcb2c0"
+  },
+  "21b:5:4": {
+   "he": "מה לבכור שכן חילקת בזמן אכילתו ואוכליו - חילקת בזמן אכילתו דאינו נאכל אלא לשני ימים ולילה אחד ומעשר שני לעולם וחילקת באוכליו שאינו נאכל אלא לכהנים ומעשר שני לכל אדם:",
+   "en": "<b>What [is unique] about a firstborn, for you distinguished in the time of its eating and its eaters</b> – you distinguished in the time of its eating, for it is eaten only for two days and one night, whereas second tithe [is eaten] indefinitely; and you distinguished in its eaters, for it is eaten only by priests, whereas second tithe [is eaten] by anyone.",
+   "h": "dfd4b25a"
+  },
+  "21b:7:1": {
+   "he": "ומאי קשיא ליה - לבן עזאי דקאמר יכול כו' ומנא תיתי לך האי דיאכל בכל הרואה דאיצטריך קרא להכי:",
+   "en": "<b>And what is difficult for him?</b> – for Ben Azzai, who says, “One might have thought,” etc.; from where would you arrive at this, that it may be eaten in any place that overlooks, that a verse was needed for this?",
+   "h": "8ea6181c"
+  },
+  "21b:7:2": {
+   "he": "ובירושלים לפנים מן החומה - וקשיא ליה בשלמא קדשים קלים בעו מתן דם אלא מעשר ליתאכיל בכל הרואה קמ\"ל:",
+   "en": "<b>And in Jerusalem, within the wall</b> – and it is difficult for him: granted, offerings of lesser sanctity require placement of blood; but tithe – let it be eaten in any place that overlooks. It teaches us [otherwise].",
+   "h": "455f59ba"
+  },
+  "21b:9:1": {
+   "he": "ויפסל - מהקרבה הואיל וכתיב שנה בשנה:",
+   "en": "<b>And let it be disqualified</b> – from offering, since it is written: “year by year” (Deuteronomy 15:20).",
+   "h": "95c8ad3e"
+  },
+  "21b:11:1": {
+   "he": "שנה בשנה - שבע שנים במשמע:",
+   "en": "<b>“Year by year”</b> – [two] years are implied (the printed text reads <span lang=\"he\" dir=\"rtl\">שבע שנים</span>, “seven years”).",
+   "h": "efe60458"
+  },
+  "21b:12:1": {
+   "he": "יום אחד משנה זו - ששחטו כמצותו בסוף שנתו וקמ\"ל קרא דנאכל אותו יום ויום המחרת שהוא משנה האחרת:",
+   "en": "<b>One day of this year</b> – that he slaughtered it in accordance with its mitzva at the end of its year, and the verse teaches us that it is eaten that day and the following day, which is of the other year.",
+   "h": "ba59ff50"
+  },
+  "21b:13:1": {
+   "he": "כחזה התנופה - דהיינו חזה ושוק של שלמים נאכלין לב' ימים ולילה אחד. [ל\"א] יהיה ובשרם יהיה לך כחזה התנופה דמסתמא הוי אזלינן לחומרא ואמרינן (זבחים דף נז.) כחזה ושוק של תודה וכתיב יהיה להוסיף עוד הוייה אחרת כיוצא בה והיינו יום ב':",
+   "en": "<b>Like the breast of waving</b> – that is, the breast and thigh of peace offerings, which are eaten for two days and one night. [Another version:] “It shall be… and their flesh shall be yours, like the breast of waving” (Numbers 18:18): for presumably we would go stringently and say (Zevaḥim 57a): like the breast and thigh of a thanksgiving offering; and “it shall be” is written to add another existence like it, and that is the second day.",
+   "h": "b354337a"
+  },
+  "21b:15:1": {
+   "he": "מתני' ושאבדה ונמצאת בעלת מום - קודם שנתכפר באחרת:",
+   "en": "<b>Mishna: And one that was lost and was found blemished</b> – before he gained atonement through another.",
+   "h": "02fde0ed"
+  },
+  "21b:15:2": {
+   "he": "אם כיפרו הבעלים - אחרי כן באחרת:",
+   "en": "<b>If the owners gained atonement</b> – afterward through another.",
+   "h": "c5bc0cab"
+  },
+  "21b:15:3": {
+   "he": "תמות - ואפילו לרבנן דאמרי לקמן ופליגי עליה דרבי דאין חטאת מתה אלא שנמצאת לאחר שכיפרו הבעלים בהא מודו הואיל ואיכא תרתי לריעותא דאבדה ונמצאת בעלת מום. ולהכי נקט בעלת מום דאי תמימה הואיל ונמצאת קודם כפרה אפילו כיפרו הבעלים שוב באחרת רועה:",
+   "en": "<b>It shall die</b> – and even according to the Rabbis, who say below and disagree with Rabbi that a sin offering is left to die only if it was found after the owners gained atonement, in this case they concede, since there are two detriments: that it was lost and was found blemished. And for that reason it mentions “blemished”: for if [it was found] unblemished, since it was found before atonement, even if the owners afterward gained atonement through another, it grazes.",
+   "h": "04a51ef9"
+  }
+ },
+ "review": {
+  "21b:11:1": "Printed text reads שבע שנים; context requires two years (likely scribal error for שתי)"
+ }
+}

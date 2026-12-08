@@ -1,0 +1,505 @@
+{
+ "work": "rashi",
+ "masechet": "temurah",
+ "teil": 11,
+ "range": "22-23",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-08",
+ "source": {
+  "title": "Rashi on Temurah",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "22a:1:1": {
+   "he": "לא נהנין - מדרבנן:",
+   "en": "<b>One may not derive benefit</b> – by rabbinic law.",
+   "h": "94f800de"
+  },
+  "22a:1:2": {
+   "he": "ולא מועלין - דאם נהנו פטורין מקרבן מעילה דכיון דלא היא ולא דמיה קריבין אזלא קדושתה:",
+   "en": "<b>But one is not liable for misuse</b> – for if they derived benefit, they are exempt from the offering for misuse [of consecrated property]; for since neither it nor its money is offered, its sanctity has departed.",
+   "h": "dae4087b"
+  },
+  "22a:1:3": {
+   "he": "ואם עד שלא כפרו הבעלים - אתרוייהו קאי כלומר כל זמן שלא כפרו הבעלים שלא רצה להתכפר באחרת:",
+   "en": "<b>And if [it was] before the owners gained atonement</b> – this refers to both of them; that is, as long as the owners have not gained atonement, [for example,] that he did not wish to gain atonement through another.",
+   "h": "e8592e1f"
+  },
+  "22a:1:4": {
+   "he": "תרעה עד שתסתאב כו' - ואעיברה שנתה קאי ולא אאותה שאבדה ונמצאת בעלת מום דהא מסאבא וקיימא ותימכר מיד ויביא בדמיה אחרת:",
+   "en": "<b>It shall graze until it becomes unfit, etc.</b> – this refers to [the one whose] year has passed, and not to the one that was lost and found blemished; for that one already stands unfit, and it shall be sold immediately, and he shall bring another with its money.",
+   "h": "2f5585e2"
+  },
+  "22a:1:5": {
+   "he": "ועושה תמורה - הואיל ודמים מתירין ליקרב דהכי אמרינן בפרקין דלעיל (תמורה דף כ.) דדבר הרועה להסתאב עושה תמורה:",
+   "en": "<b>And it effects substitution</b> – since its money is permitted to be offered; for so we say in the preceding chapter (Temura 20a), that a thing that grazes until it becomes unfit effects substitution.",
+   "h": "af464c12"
+  },
+  "22a:2:1": {
+   "he": "גמ' מאי טעמא לא תני להו כולהו בהדי הדדי - אלא פליגי לה כלומר מאי שנא דתני לה בתרי בבי ולא תנא כולהו ה' חטאות ביחד אלא מפסיק בין ג' קמאי וב' בתראי:",
+   "en": "<b>Gemara: What is the reason it does not teach them all together?</b> – but divides them; that is, why does it teach it in two clauses and not teach all five sin offerings together, but separates between the first three and the last two?",
+   "h": "fe1e523f"
+  },
+  "22a:2:2": {
+   "he": "רישא פסיקא ליה - דלעולם מתות ואפילו לא כיפרו הבעלים:",
+   "en": "<b>The first clause is clear-cut for it</b> – that they always die, even if the owners have not gained atonement.",
+   "h": "dfb87f97"
+  },
+  "22a:3:1": {
+   "he": "למה לי למתני גבי מעילה - דכולה הך מתני' תנינן גבי מעילה שיש שם פרק אחד שמתחיל ולד חטאת ותמורת חטאת וכולה מתניתין :",
+   "en": "<b>Why do I need to teach [it] with regard to misuse?</b> – for this entire mishna we learn with regard to misuse, for there is a chapter there that begins, “The offspring of a sin offering and the substitute of a sin offering,” and the entire mishna.",
+   "h": "a1d7b19a"
+  },
+  "22a:4:1": {
+   "he": "כאילו היא עומדת בבית הקברות - כלומר כל מקום שהיא שם רואין אותה כאילו היא עומדת בבית הקברות שאין כהן יכול ליכנס אחריה ולשוחטה ורועה עד שתסתאב:",
+   "en": "<b>As though it stands in a cemetery</b> – that is, wherever it is, we regard it as though it stands in a cemetery, where a priest cannot enter after it and slaughter it; and it grazes until it becomes unfit.",
+   "h": "f5b8b545"
+  },
+  "22a:5:1": {
+   "he": "תנן חטאת שעיברה שנתה או שאבדה ונמצאת בעלת מום כו' תיובתא דר\"ש בן לקיש - דפסיק ואמר רועה ומשמע אפילו כיפרו הבעלים:",
+   "en": "<b>We learned: A sin offering whose year has passed, or that was lost and found blemished, etc. – a refutation of Rabbi Shimon ben Lakish</b> – who states categorically that it grazes, which implies even if the owners have gained atonement.",
+   "h": "0443aae2"
+  },
+  "22a:6:1": {
+   "he": "כי קתני מתה אאבדה ונמצאת בעלת מום - ולקמן פריך א\"כ עברה שנתה למאי הלכתא קתני לה בהדי הנך דמתות:",
+   "en": "<b>When it teaches “dies,” [it refers] to one that was lost and found blemished</b> – and below it asks: If so, with regard to [one whose] year has passed, for what halakha does it teach it together with those that die?",
+   "h": "4d4d8b0f"
+  },
+  "22a:8:1": {
+   "he": "אמר רבה הכי קאמר - שעברה שנתה או אבדה ונמצאת בעלת מום עובר לאחר שכיפרו הבעלים מתה ואפי' כיפרו הבעלים אחרי כן הואיל ואיכא תרתי לריעותא מתה ואעברה שנתה לא קאי כלל:",
+   "en": "<b>Rabba said: This is what it is saying</b> – [a sin offering] whose year has passed, or that was lost and found with a passing blemish, after the owners gained atonement, dies; and even if the owners gained atonement afterward, since there are two detriments, it dies. And [the ruling] does not refer at all to [one whose] year has passed.",
+   "h": "52b827d9"
+  },
+  "22a:8:2": {
+   "he": "ואם עד שלא כיפרו הבעלים - כלומר שלא רצו להתכפר באחרת תרעה כו'. והשתא ליכא למיפרך הא מסאבא וקיימא דאין בהמת קדשים נמכרת על מום עובר:",
+   "en": "<b>And if [it was] before the owners gained atonement</b> – that is, they did not wish to gain atonement through another, it grazes, etc. And now one cannot ask, “But it already stands unfit!” – for a consecrated animal is not sold on account of a passing blemish.",
+   "h": "7d02e368"
+  },
+  "22a:9:1": {
+   "he": "ישמור מיבעי ליה - כלומר הואיל וכבר נפל בה מום עובר ישמור מיבעי ליה למיתני כלומר ימתין אולי יעשה מום זה קבוע:",
+   "en": "<b>It should have said, “He shall wait”</b> – that is, since a passing blemish already befell it, it should have taught, “He shall wait,” that is, he shall wait; perhaps this blemish will become permanent.",
+   "h": "701b51e3"
+  },
+  "22a:9:2": {
+   "he": "ועוד עברה שנתה למאי קתני לה - הואיל ולאו עלה איירי שום דינא:",
+   "en": "<b>And furthermore, [one whose] year has passed – for what does it teach it?</b> – since no ruling is discussed concerning it.",
+   "h": "6c4e94a3"
+  },
+  "22a:10:1": {
+   "he": "עברה שנתה ואבדה - ונמצאת תמימה וכיפרו הבעלים באחרת או אבדה ונמצאת בעלת מום דאיכא נמי תרתי לריעותא וכיפרו הבעלים באחרת מתה קודם שכיפרו הבעלים שאין רוצים להתכפר באחרת תרעה הך דעברה שנתה ואבדה ונמצאת תמימה וכי אר\"ש בן לקיש דאפי' כיפרו הבעלים אחרי כן רועה בלא אבדה דחדא הוא דאיכא לריעותא:",
+   "en": "<b>[One whose] year has passed and was lost</b> – and was found unblemished and the owners gained atonement through another, or that was lost and found blemished – where there are also two detriments – and the owners gained atonement through another: it dies. Before the owners gained atonement, if they do not wish to gain atonement through another, it grazes – this one whose year has passed and was lost and found unblemished. And when Rabbi Shimon ben Lakish said that even if the owners gained atonement afterward it grazes, [it was] without loss, for there is only one detriment.",
+   "h": "34b4fb53"
+  },
+  "22a:11:1": {
+   "he": "דמהניא בה אבידה - מועלת בה להביאה למיתה:",
+   "en": "<b>That loss is effective for it</b> – it is effective to bring it to death.",
+   "h": "e184df44"
+  },
+  "22a:11:2": {
+   "he": "משום דלא חזיא למילתה - אפי' קודם אבידה דבת שנתה כתיב (במדבר טו) וזו עברה שנתה ופסול הגוף הוא:",
+   "en": "<b>Because it is not fit for its purpose</b> – even before the loss; for “in its first year” is written (Numbers 15:27), and this one’s year has passed, and it is a disqualification of the body.",
+   "h": "4f44e456"
+  },
+  "22a:11:3": {
+   "he": "דאי לאו מומא חזיא אימא - פסול חסרון בעלמא והואיל ונמצאת קודם כפרת השניה תרעה ולא תיהני ליה אבידה למות:",
+   "en": "<b>For were it not for the blemish, it is fit; [so] I would say</b> – it is merely a disqualification of lacking [time], and since it was found before the atonement of the second, it grazes, and the loss should not be effective to bring it to death.",
+   "h": "d8f21430"
+  },
+  "22a:12:1": {
+   "he": "דלא חזיא להקרבה - בשום קרבן:",
+   "en": "<b>For it is not fit for offering</b> – as any offering.",
+   "h": "c4c3f246"
+  },
+  "22a:12:2": {
+   "he": "עברה שנתה חזיא להקרבה - בשאר קרבנות וכל הנך דבעיין תרתי לריעותא היינו כי נמצאת קודם כפרת שניה אבל נמצאת לאחר כפרה אפילו אין שם ריעותא דאיבוד מתה:",
+   "en": "<b>[One whose] year has passed is fit for offering</b> – as other offerings. And all those that require two detriments, that is when it was found before the atonement of the second; but [if] it was found after atonement, even if there is no detriment of loss there, it dies.",
+   "h": "66ec45c0"
+  },
+  "22a:13:1": {
+   "he": "ומי אמר רבא הכי - דהיכא דנפסלה קודם לאיבוד מהני לה איבוד למות:",
+   "en": "<b>And did Rava say this?</b> – that where it was disqualified before the loss, the loss is effective for it to die.",
+   "h": "73e4b47e"
+  },
+  "22a:13:2": {
+   "he": "והאמר רבא אבודת לילה לאו שמה אבודה - אם אבדה בלילה והפריש אחרת תחתיה לאו שמה אבודה ולר' דאמר אפי' נמצאת קודם כפרה מתה האי אינה מתה דהואיל ובלילה לא מצי לאקרובה והיא נמצאת ביום המחרת לאו שמה אבודה ורועה אם נתכפר בחברתה. וה\"נ הואיל ועברה שנתה לא חזיא לאקרובי לא תיהני ביה אבודה:",
+   "en": "<b>But didn’t Rava say: [An animal] lost at night is not considered lost</b> – if it was lost at night and he separated another in its place, it is not considered lost. And according to Rabbi, who says that even [if] it was found before atonement it dies, this one does not die; for since at night he cannot offer it, and it was found the next day, it is not considered lost, and it grazes if he gained atonement through its fellow. So too here: since its year has passed it is not fit to be offered, [and] loss should not be effective for it.",
+   "h": "d34dc0bd"
+  },
+  "22a:14:1": {
+   "he": "ולא לדמי - שאין דמיה ראויין ליקרב בשעת אבידתה דאין קרבן בלילה:",
+   "en": "<b>And not for [its] money</b> – for its money is not fit to be offered at the time of its loss, for there is no offering at night.",
+   "h": "fe6d61f2"
+  },
+  "22a:14:2": {
+   "he": "לדמי חזיא - קודם שאבדה:",
+   "en": "<b>It is fit for [its] money</b> – before it was lost.",
+   "h": "85f627d0"
+  },
+  "22a:15:1": {
+   "he": "תנן - במסכת יומא (דף סב.) גבי שעירי יום הכפורים מת אותו של עזאזל מביא שנים מן השוק ומגריל ומשלח האחד והשני ירעה עד שיסתאב:",
+   "en": "<b>We learned</b> – in tractate Yoma (62a), regarding the goats of Yom Kippur: [If] the one for Azazel died, he brings two from the market, draws lots, and sends away one, and the second shall graze until it becomes unfit.",
+   "h": "ee666ce7"
+  },
+  "22a:15:2": {
+   "he": "הא דיחיד - כי האי גוונא מתה:",
+   "en": "<b>[By inference,] that of an individual</b> – in a case like this, dies.",
+   "h": "0e3fc0de"
+  },
+  "22a:16:1": {
+   "he": "וא\"ר יוחנן - במסכת יומא (דף סד.) בעלי חיין נדחין ונדחה שני שבזוג ראשון כשמת חבירו לעולם וכשהוא מתכפר מתכפר בשני שבזוג שני וקמא הוי דחוי כשמת חבירו כאילו עברה שנתו. וקתני דטעמא דאינה מתה משום דחטאת צבור היא הא דיחיד מת ואע\"ג דליכא שום אבידה מת משום דיחוי דקמא מאחר שנתכפר באחר אלמא תרתי לריעותא לא בעינן וקשיא לרבא:",
+   "en": "<b>And Rabbi Yoḥanan said</b> – in tractate Yoma (64a): Living animals are permanently rejected; and the second of the first pair is rejected forever when its fellow died. And when he gains atonement, he gains atonement through the second of the second pair, and the first is rejected when its fellow died, as though its year had passed. And it teaches that the reason it does not die is because it is a communal sin offering; by inference, that of an individual dies – and even though there is no loss at all, it dies because of the rejection of the first, since he gained atonement through another. Evidently we do not require two detriments, and this is difficult for Rava.",
+   "h": "bd25e3ae"
+  },
+  "22a:18:1": {
+   "he": "אמר לך - רבא ודאי איכא דיחוי ונתכפר באחר מתה בלא שום אבידה ולר\"ל ודאי תיקשי וכדתריצנא לעיל עברה שנתה ואבדה לר\"ל תריצנא ולדידי לא סבירא לי ואי משום אבדה ונמצאת בעלת מום קשיא לך אמאי נקט בעלת מום תמות משום אבדה לחודה הואיל ושוב נתכפר באחרת לא קשיא דחויין לחוד ואבודין לחוד ואע\"ג דאבדה בעינן ריעותא אחריתי. כך שמעתי לא יותר:",
+   "en": "<b>He would say to you</b> – Rava: Certainly, where there is rejection and he gained atonement through another, it dies without any loss; and according to Reish Lakish it is certainly difficult. And as we resolved above, “its year passed and it was lost,” we resolved it according to Reish Lakish, but I do not hold so. And if it is difficult for you on account of “it was lost and found blemished” – why did it mention “blemished”? Let it die on account of the loss alone, since afterward he gained atonement through another – it is not difficult: rejected [animals] are a separate [category] and lost [animals] are a separate [category]; and although [it was] lost, we require another detriment. So I heard, no more.",
+   "h": "efd1a8bb"
+  },
+  "22b:1:1": {
+   "he": "גופא אבודת לילה - קס\"ד דלא היתה אבודה אלא בלילה ובעלות השחר נמצאת ולא משכחת לה דתיהוי אבודה בשעת כפרה דהא בלילה לא קרבה חברתה:",
+   "en": "<b>The matter itself: [An animal] lost at night</b> – it entered your mind that it was lost only at night and was found at dawn, and you do not find that it was lost at the time of atonement, for at night its fellow is not offered.",
+   "h": "9d0dde90"
+  },
+  "22b:1:2": {
+   "he": "אפילו אבודת יום נמי - שנמצאת קודם כפרת חברתה:",
+   "en": "<b>Even [an animal] lost by day as well</b> – that was found before the atonement of its fellow.",
+   "h": "ad543178"
+  },
+  "22b:1:3": {
+   "he": "דהא אמרי רבנן - במתני' אבודה בשעת הפרשה כלומר בשעה שעדיין חברתה שהפריש תחתיה מופרשת ועומדת שלא קרבה קודם מציאתה של זו רועה דקתני וחכמים אומרים אין חטאת מתה אלא שנמצאת לאחר שנתכפרו הבעלים:",
+   "en": "<b>For the Rabbis said</b> – in the mishna: [An animal] lost at the time of separation – that is, at the time when its fellow, which he separated in its place, is still separated and standing, not having been offered before this one was found – grazes; for it teaches: And the Rabbis say: A sin offering dies only if it was found after the owners gained atonement.",
+   "h": "833ad5c4"
+  },
+  "22b:2:1": {
+   "he": "אלא אליבא דרבי - דאמר תמות וקמ\"ל רבא דעד כאן לא קאמר רבי כו' לרעיה אזלא הואיל ואי נמי קיימא לקמן לא מצי לאקרובה בלילה לאו אבודה היא:",
+   "en": "<b>Rather, according to Rabbi</b> – who says it shall die; and Rava teaches us that Rabbi said [this] only, etc.; it goes to grazing, since even if it were standing before us he could not offer it at night; it is not lost.",
+   "h": "31f5cb6a"
+  },
+  "22b:3:1": {
+   "he": "בשעת כפרה - שאבדה בלילה ושוב לא נמצאת עד שנתכפר באחרת:",
+   "en": "<b>At the time of atonement</b> – that it was lost at night and was not found again until he gained atonement through another.",
+   "h": "7ca6e3cd"
+  },
+  "22b:3:2": {
+   "he": "עיקר אבודה - תחילת אבידתה:",
+   "en": "<b>The essential loss</b> – the beginning of its loss.",
+   "h": "daade8dc"
+  },
+  "22b:4:1": {
+   "he": "נקטינן אבודה - בשעת כפרה מתה:",
+   "en": "<b>We hold: Lost</b> – at the time of atonement, it dies.",
+   "h": "89f4efe6"
+  },
+  "22b:4:2": {
+   "he": "ולא גנובה - ואם החזירה לו לאחר כפרה רועה ויפלו דמיה לנדבה:",
+   "en": "<b>And not stolen</b> – and if [the thief] returned it to him after atonement, it grazes, and its money falls to gift offerings.",
+   "h": "cee549e8"
+  },
+  "22b:5:1": {
+   "he": "אחת בעדרו - שנתערבה לו בעדרו אע\"ג דקא חזי לכולהו הואיל ואינו מכיר בה אלא לאחר כפרה הויא אבודה:",
+   "en": "<b>One in his flock</b> – that it became intermingled for him in his flock; even though he sees all of them, since he recognizes it only after atonement, it is considered lost.",
+   "h": "04bd1de6"
+  },
+  "22b:5:2": {
+   "he": "ואפילו אחת - של חטאת באחת של חולין:",
+   "en": "<b>And even one</b> – of a sin offering with one of non-sacred [animals].",
+   "h": "0298b958"
+  },
+  "22b:6:1": {
+   "he": "אבל אבראי - שהלכה למדברות ונתערבה בבהמות של אחרים ואותן אחרים עצמן אינם מכירין בה אפילו הכי כיון דאיכא דחזי לה דאותן אחרים חזו לה ואע\"ג דאין מכירין אותה לא הויא אבודה:",
+   "en": "<b>But outside</b> – that it went to the pastures and became intermingled with the animals of others, and those others themselves do not recognize it; even so, since there is one who sees it – for those others see it, even though they do not recognize it – it is not considered lost.",
+   "h": "4d1cbfcb"
+  },
+  "22b:6:2": {
+   "he": "וכל שכן אבראי דלא קא חזי לה - איהו לגמרי:",
+   "en": "<b>And all the more so outside, where he does not see it</b> – he himself, at all.",
+   "h": "808785ba"
+  },
+  "22b:6:3": {
+   "he": "<b>ל\"א</b> אבל בעדר דקחזי לה דהא חזי להו איהו לכולהו אע\"ג דאין מכיר בה לא הויא אבודה:",
+   "en": "<b>Another version:</b> But in the flock, where he sees it – for he sees all of them – even though he does not recognize it, it is not considered lost.",
+   "h": "96e8edec"
+  },
+  "22b:6:4": {
+   "he": "ופליגי - כלומר שיפרישנו מהן לאחר זמן כשיכירנה:",
+   "en": "<b>And they disagree</b> – that is, that he will separate it from them after a time, when he recognizes it.",
+   "h": "bd3cc9de"
+  },
+  "22b:6:5": {
+   "he": "דלא קא ידע - שאינו מכיר אי זו היא תיבעי תיקו <b>[ע\"כ ל\"א]</b>:",
+   "en": "<b>Where he does not know</b> – that he does not recognize which one it is; let it stand unresolved. <b>[End of the other version.]</b>",
+   "h": "e5c54f88"
+  },
+  "22b:8:1": {
+   "he": "אבודה בכוס - אבודה בשעה שדם חברתה בכוס שאבדה והפריש אחרת ושחטה וקיבל דמה ובעודו דם בכוס נמצאת זו:",
+   "en": "<b>Lost [while the blood is] in the cup</b> – lost at the time when the blood of its fellow is in the cup: that it was lost and he separated another, slaughtered it and received its blood, and while the blood was still in the cup this one was found.",
+   "h": "951fd644"
+  },
+  "22b:8:2": {
+   "he": "האמר אבודה בשעת הפרשה - כלומר שנמצאת בעוד שחברתה קיימא מתה וכל שכן הכא שנשחטה כבר ואיכא למימר כל העומד ליזרק כזרוק דמי וכאבודה בשעת כפרה דמיא:",
+   "en": "<b>But he said: Lost at the time of separation</b> – that is, that it was found while its fellow was still standing, it dies; and all the more so here, where it was already slaughtered; and one can say: Whatever stands to be sprinkled is considered as though it was sprinkled, and it is like one lost at the time of atonement.",
+   "h": "78f04adf"
+  },
+  "22b:9:1": {
+   "he": "כי אמרו רבנן אבודה בשעת הפרשה רועה - ואפי' נתכפרו הבעלים שוב באחרת הני מילי שנמצאת קודם שנתקבל דמה של חברתה בכוס אבל הכא כו':",
+   "en": "<b>When the Rabbis said: Lost at the time of separation, it grazes</b> – even if the owners afterward gained atonement through another; that applies where it was found before the blood of its fellow was received in the cup; but here, etc.",
+   "h": "c0a4dfee"
+  },
+  "22b:11:1": {
+   "he": "לעולם אליבא דרבי - ולאו בשתי בהמות מיבעי ליה אלא בבהמה אחת שקבל את דמה בשני כוסות:",
+   "en": "<b>Actually, according to Rabbi</b> – and the dilemma is not with two animals, but with one animal whose blood he received in two cups.",
+   "h": "61b83f60"
+  },
+  "22b:11:2": {
+   "he": "ואבד האחד - בשעת זריקת חבירו:",
+   "en": "<b>And one was lost</b> – at the time of the sprinkling of its fellow.",
+   "h": "55107a3e"
+  },
+  "22b:12:1": {
+   "he": "אליבא דמאן דאמר - במסכת יומא בפרק הוציאו לו בכוס אחד עושה את חבירו דיחוי דחטאת שקיבל דמה בארבע כוסות ונתן מן האחת ארבע מתנות כדין חטאת עשאן לאלו דחויין ושיריו נשפכין ליסוד והן נשפכין לאמה (דהא איתכשר בארבע מתנות אבל הכא דאבד האחד) לא תיבעי לך דודאי פסולה החטאת דהתם דכולהו לקמן הוא דהוי הזבח כשר אע\"ג דהג' כוסות נשפכין לאמה דהא איתכשר בד' מתנות אבל הכא דאבד האחד כיון דאילו הוה קמן הוי דיחוי לישפך לאמה השתא כי אבד הוי להו תרתי לריעותא כחטאת שעברה שנתה ואבדה והזבח גופיה פסול:",
+   "en": "<b>According to the one who says</b> – in tractate Yoma, in the chapter <i>Hotziu Lo</i>: With one cup he renders its fellow rejected – [regarding] a sin offering whose blood he received in four cups and placed four placements from one of them as is the law of a sin offering: he rendered these rejected, and its remnants are poured at the base, while they are poured into the channel. (For it was rendered fit through four placements; but here, where one was lost) – do not raise the dilemma, for certainly the sin offering is disqualified. For there, where all are before us, the sacrifice is valid, even though the three cups are poured into the channel, for it was rendered fit through four placements. But here, where one was lost – since, if it were before us, it would be rejected and poured into the channel – now that it was lost there are two detriments, like a sin offering whose year has passed and was lost, and the sacrifice itself is disqualified.",
+   "h": "23e3b215"
+  },
+  "22b:12:2": {
+   "he": "שיריים - שכולן נשפכים ליסוד אבל הכא דאבדה מהניא ליה אבודה למיהוי דיחוי דלאו אדעתא דידיה זריק והוה ליה דיחוי ואבוד ופסול הזבח:",
+   "en": "<b>Remnants</b> – for all of them are poured at the base. But here, where it was lost, the loss is effective to make it rejected, for he did not sprinkle with it in mind, and it is rejected and lost, and the sacrifice is disqualified.",
+   "h": "dc15c391"
+  },
+  "22b:13:1": {
+   "he": "או דלמא לא שנא תיבעי:",
+   "en": "<b>Or perhaps there is no difference?</b> Let it stand unresolved.",
+   "h": "a3db17d0"
+  },
+  "22b:14:1": {
+   "he": "מתני' ואח\"כ נמצאת הראשונה תמות - ואפי' נמצאת תמימה הואיל וכבר כיפרו הבעלים דכי בעינן תרתי לריעותא היכא דנמצאת ואחר כך כיפרו הבעלים:",
+   "en": "<b>Mishna: And afterward the first was found, it shall die</b> – even if it was found unblemished, since the owners have already gained atonement; for when we require two detriments, that is where it was found and afterward the owners gained atonement.",
+   "h": "270b3f25"
+  },
+  "22b:15:1": {
+   "he": "ילכו לים המלח - כל היכא דאי הוה חטאת הוה מתה מעות נמי אזיל לים המלח:",
+   "en": "<b>They shall go to the Dead Sea</b> – wherever, had it been a sin offering, it would die, money too goes to the Dead Sea.",
+   "h": "39c236e9"
+  },
+  "22b:16:1": {
+   "he": "מאלו ומאלו - יערבו יחד דכיון דמתרוייהו מייתי לא הוו חטאת שכיפרו בעליה באחרת אבל אי הוה מייתו מחד מינייהו מידחו אחריני דהוו להו דמי חטאת שכיפרו בעלים באחרת אבל כי מייתי מאלו ומאלו ליכא חטאת שכפרו בעלים והוי כשאר מותר חטאת דאזיל לנדבה:",
+   "en": "<b>From these and from those</b> – he shall mix them together; for since he brings from both of them, it is not [the money of] a sin offering whose owners gained atonement through another. But if he brought from one of them, the others would be rejected, for they would be the money of a sin offering whose owners gained atonement through another. But when he brings from these and from those, there is no sin offering whose owners gained atonement, and it is like any other surplus of a sin offering, which goes to gift offerings.",
+   "h": "4f25ebf5"
+  },
+  "22b:17:1": {
+   "he": "תימכר ויביא מאלו ומאלו כו' - אבל אם היתה תמימה תיקרב היא והמעות ילכו לים המלח הואיל וכיפרו הבעלים באחרת. וכל הנך אליבא דרבי:",
+   "en": "<b>It shall be sold, and he shall bring from these and from those, etc.</b> – but if it was unblemished, it shall be offered, and the money shall go to the Dead Sea, since the owners gained atonement through another. And all of these are according to Rabbi.",
+   "h": "af8d0b0b"
+  },
+  "22b:20:1": {
+   "he": "ואין המעות הולכות לים המלח - ואפילו נתכפר באחת מן הצבורין לאחר שנמצא האבוד הואיל וקודם כפרה נמצא:",
+   "en": "<b>And the money does not go to the Dead Sea</b> – even if he gained atonement with one of the piles after the lost [money] was found, since it was found before atonement.",
+   "h": "5e4c5d25"
+  },
+  "22b:21:1": {
+   "he": "אם קרבה שניה עד שלא נשחטה - הראשונה בבית לוקח לאכילת חולין תמות אף ע\"פ שהיא חולין דחטאת שכיפרו הבעלים היא:",
+   "en": "<b>If the second was offered before it was slaughtered</b> – the first, in the buyer’s house, for eating as non-sacred [meat], it shall die, even though it is non-sacred; for it is a sin offering whose owners gained atonement.",
+   "h": "d76930bc"
+  },
+  "22b:22:1": {
+   "he": "גמ' אבודה בשעת הפרשה - כגון הנך מעות דנמצאו קודם כפרה ואזלו לים המלח אי לא מצי מייתי מאלו ומאלו:",
+   "en": "<b>Gemara: Lost at the time of separation</b> – such as that money which was found before atonement and goes to the Dead Sea, if he cannot bring from these and from those.",
+   "h": "69f7568f"
+  },
+  "22b:23:1": {
+   "he": "טעמא מאלו ומאלו - דליכא למימר דנתכפרו בעלים באחרת:",
+   "en": "<b>The reason is: From these and from those</b> – for one cannot say that the owners gained atonement through another.",
+   "h": "9c441f64"
+  },
+  "22b:23:2": {
+   "he": "הא הביא - חטאת מאחת מן הציבורין השני ילך לים המלח ואע\"ג דנמצא קודם כפרה ולא היה אבוד אלא בשעת הפרשה:",
+   "en": "<b>By inference, [if] he brought</b> – a sin offering from one of the piles, the second shall go to the Dead Sea, even though it was found before atonement and was lost only at the time of separation.",
+   "h": "dec8e766"
+  },
+  "22b:24:1": {
+   "he": "הניחא לרב הונא דאמר - לקמן:",
+   "en": "<b>This works out well according to Rav Huna, who said</b> – below.",
+   "h": "de0f8caf"
+  },
+  "23a:1:1": {
+   "he": "הכל מודים - ואפילו לרבנן דאמרי אבודה בשעת הפרשה רועה מודו שאם משך אחת מהן והקריבה מדעתו דחה האחרת בידים דגלי דעתיה דלא איכפת ליה מינה ואפילו משך האבודה ונתכפר בה והנשארת היא שלא נאבדה מעולם מתה וכי פליגי רבנן היינו בבא לימלך דגלי דעתיה דניחא ליה בתקנתייהו שהפריש חטאת ואבדה והפריש אחרת ונמצאת הראשונה ובא לפנינו לימלך מה יעשה אמרינן ליה לך התכפר באבודה ושאינה אבודה תרעה הא נמי דקתני מאלו ומאלו דמשמע דאם הביא מאחד מהן השני ילך לים המלח ואפילו נתכפר באבודה משכחת לה כגון שמשך מדעתו ולא נמלך דהתם רבנן מודו הלכך תנא הך תקנתא יביא מאלו ומאלו והך תקנתא ניחא ליה טפי מלומר יבוא ויטרח לבית דין וימלך ונאמר לו שיתכפר באבודין ושאינן אבודין יפלו לנדבה:",
+   "en": "<b>Everyone agrees</b> – even according to the Rabbis, who say that [an animal] lost at the time of separation grazes, they agree that if he drew one of them and offered it on his own initiative, he rejected the other with his hands, for he revealed his mind that he does not care about it; and even if he drew the lost one and gained atonement through it, the remaining one, which was never lost, dies. And where the Rabbis disagree is where he comes to consult, for he revealed his mind that their remedy is desirable to him: that he separated a sin offering, it was lost, he separated another, and the first was found, and he comes before us to consult what to do; we say to him: Go, gain atonement through the lost one, and the one that was not lost shall graze. This too, which teaches “from these and from those” – implying that if he brought from one of them the second shall go to the Dead Sea, even if he gained atonement through the lost one – you find it where he drew on his own initiative and did not consult, for there the Rabbis agree. Therefore it teaches this remedy, “he shall bring from these and from those”; and this remedy is preferable to him to saying that he should come and trouble himself to the court and consult, and we would tell him to gain atonement through the lost [money] and the one that was not lost shall fall to gift offerings.",
+   "h": "ef31013d"
+  },
+  "23a:2:1": {
+   "he": "אלא לרבי אבא דאמר - אפי' משך מדעתו את האבודה ונתכפר בה אמרי רבנן דתרעה הואיל והיא לא נדחית ולא נאבדה מעולם ואע\"ג דלא נמלך ובהא פליגי:",
+   "en": "<b>But according to Rabbi Abba, who said</b> – even if he drew the lost one on his own initiative and gained atonement through it, the Rabbis say that it grazes, since it was never rejected nor lost, even though he did not consult; and about this they disagree.",
+   "h": "84412d2d"
+  },
+  "23a:2:2": {
+   "he": "דרבי סבר מפריש לאבוד כאבוד דמי - המפריש תחת קרבן אבוד דינו כאבוד וכי היכי דאם נתכפר בשאינו אבוד מודיתו דמת האבוד הנשאר הכי נמי כי מתכפר באבוד מת שאינו אבוד:",
+   "en": "<b>For Rabbi holds: One that is separated in place of a lost one is considered as lost</b> – one who separates in place of a lost offering, its law is like a lost one. And just as, if he gained atonement through the one that was not lost, you agree that the remaining lost one dies, so too when he gains atonement through the lost one, the one that was not lost dies.",
+   "h": "94d28b41"
+  },
+  "23a:2:3": {
+   "he": "ורבנן סברי לאו כאבוד דמי - והא דקתני מאלו ומאלו דמשמע הא אם התכפר באחד מהן ואפילו באבודין ילכו שאינן אבודין לים המלח רבי היא ולא רבנן רישא רבנן וסיפא רבי:",
+   "en": "<b>And the Rabbis hold: It is not considered as lost</b> – and that which teaches “from these and from those,” implying that if he gained atonement through one of them, even through the lost [money], the [money] that was not lost shall go to the Dead Sea – that is Rabbi and not the Rabbis: the first clause is the Rabbis and the latter clause is Rabbi.",
+   "h": "0846e64c"
+  },
+  "23a:5:1": {
+   "he": "הכי קאמר דבר זה מחלוקת רבי ורבנן - הך סיפא דקתני לפלוגתא בהדיא הכי קאמר דקא\"ל דבר זה הנך בבי דלעיל דפליגי אהדדי חדא רבי וחדא רבנן:",
+   "en": "<b>This is what it is saying: This matter is a dispute between Rabbi and the Rabbis</b> – this latter clause, which teaches the dispute explicitly, this is what it is saying: This matter – those clauses above – disagree with one another: one is Rabbi and one is the Rabbis.",
+   "h": "a674e2bd"
+  },
+  "23a:5:2": {
+   "he": "לשון ירושלמי הניחא לרב הונא דאמר הכל מודים שאם משך אחד מהן והקריב בין נתכפר באבוד בין נתכפר כו' מאי הקריב דקתני רישא והקריב אחרת תחתיה הקריב לשחוט מדעתו - והכי קאמר הקריב אחרת לשחיטה תחתיה וסתם הקריב מדעתו משמע ואחר כך שהקריב אחרת מדעתו לשחיטה נמצאת הראשונה ועדיין לא נשחטה האחרת זו תמות הנותרת ואפילו הניח את זו ונתכפר באבודה הואיל ולא נמלך ורישא וסיפא דברי הכל דהשתא ליכא למידק מרישא הא לא הקריב רועה דהא בדלא הקריב עסקינן וסיפא נמי דקתני יביא מאלו ומאלו אבל אי מייתי מחד מינייהו אזלי אינך לים המלח דברי הכל דמסתמא משמע שהקריב מדעתו בלא נמלך:",
+   "en": "<b>Jerusalem version: This works out well according to Rav Huna, who said: Everyone agrees that if he drew one of them and offered it, whether he gained atonement through the lost one or gained atonement, etc. – what is “he offered,” which the first clause teaches, “and he offered another in its place”? He brought it forward to slaughter on his own initiative</b> – and this is what it is saying: he brought forward another in its place for slaughter; and an unspecified “he offered” implies on his own initiative. And afterward, when he brought forward another on his own initiative for slaughter, the first was found, and the other had not yet been slaughtered: this remaining one dies, even if he left this one and gained atonement through the lost one, since he did not consult. And the first clause and the latter clause are [the opinion of] all; for now one cannot infer from the first clause, “By inference, [if] he did not offer, it grazes,” for we are dealing with where he did not offer. And the latter clause too, which teaches, “he shall bring from these and from those,” but if he brings from one of them the others go to the Dead Sea – [it is the opinion of] all; for presumably it implies that he offered on his own initiative without consulting.",
+   "h": "647d8af2"
+  },
+  "23a:5:3": {
+   "he": "אלא לר' אבא כו' ורבנן סברי לאו כאבוד דמי - ורועה אע\"ג דמשך האבודה מדעתו ודחה את זו. השתא ליכא לתרוצי רישא מאי הקריב לשחיטה מדעתו דהא משום משיכה לא מהני מידי אלא ודאי הקריב ממש ואיכא למידק הא לא הקריב רועה השניה וכגון דנתכפר בשאינה אבודה ורבנן היא דמפריש לאבוד לאו כאבוד דמי וגבי מעות נמי מפריש לאבוד לאו כאבוד דמי וסיפא דמשמע דאי מייתי מחד מינייהו ואפי' שאינן אבודין (חולין) דפיישין אזלי לים המלח לאו כרבנן היא רישא רבנן וסיפא רבי. ואי קשיא לרבי אבא נמי תריץ מאי הקריב לשחיטה וקודם שחיטה נמצאת הראשונה תמות ורבי היא דאמר אבודה בשעת הפרשה מתה ורישא וסיפא רבי היא לאו פירכא היא דא\"כ אמאי נקט הקריב כלל ליתני הפריש סתמא דבשלמא לרב הונא נקט הקריב לאשמועינן מדעתו דאם משך להקריב ולא נמלך לא עשו לו תקנה:",
+   "en": "<b>But according to Rabbi Abba, etc.: And the Rabbis hold: It is not considered as lost</b> – and it grazes, even though he drew the lost one on his own initiative and rejected this one. Now one cannot resolve the first clause [as], “What is ‘he offered’? For slaughter, on his own initiative,” for on account of drawing nothing is effective; rather, certainly he actually offered. And one can infer: By inference, [if] he did not offer, the second grazes – for example, where he gained atonement through the one that was not lost; and it is the Rabbis, [who hold that] one separated in place of a lost one is not considered as lost. And with regard to money too, one separated in place of a lost one is not considered as lost. And the latter clause, which implies that if he brings from one of them, even [from] the [coins] that were not lost, the remaining [coins] go to the Dead Sea, is not in accordance with the Rabbis: the first clause is the Rabbis and the latter clause is Rabbi. And if it is difficult: according to Rabbi Abba too, resolve it [thus]: What is “he offered”? For slaughter, and before slaughter the first was found – it shall die; and it is Rabbi, who says that [an animal] lost at the time of separation dies, and the first clause and the latter clause are Rabbi – this is no refutation; for if so, why did it mention “he offered” at all? Let it teach “he separated,” without specification. Granted, according to Rav Huna it mentions “he offered” to teach us “on his own initiative”: that if he drew it to offer and did not consult, they did not make a remedy for him.",
+   "h": "33d728a8"
+  },
+  "23a:6:1": {
+   "he": "דלא עשו תקנה בקדשים - דלא איכפת לן אי מייתא שניה ואמרינן ליה זיל איכפר בשאינה אבודה כו':",
+   "en": "<b>For they did not make a remedy with consecrated items</b> – for we do not care if the second dies, and [we do not] say to him: Go, gain atonement through the one that was not lost, etc.",
+   "h": "5e0b084c"
+  },
+  "23a:6:2": {
+   "he": "ורבנן סברי כו' - והכי משמע מתניתין אחת מהן תקרב כדי שתמות השניה שתקרב שאינה אבודה ואבודה תמות דברי רבי וחכמים אומרים אין חטאת מתה כי האי גוונא דבא לימלך דאמרינן ליה התכפר באבודה אלא ההיא דנמצאת לאחר שכיפרו הבעלים ההיא ודאי מתה דליכא תקנתא בהמלכה והוא הדין נמי אם נמצאת קודם ולא נמלך:",
+   "en": "<b>And the Rabbis hold, etc.</b> – and this is how the mishna is to be understood: One of them shall be offered so that the second shall die – that the one that was not lost shall be offered and the lost one shall die; [these are] the words of Rabbi. And the Rabbis say: A sin offering does not die in a case like this, where he comes to consult, for we tell him: Gain atonement through the lost one; but rather that which was found after the owners gained atonement – that one certainly dies, for there is no remedy through consultation. And the same applies also if it was found before and he did not consult.",
+   "h": "795c1008"
+  },
+  "23a:7:1": {
+   "he": "יאכלו - גבי שירי מנחה כתיב (ויקרא ו׳:ט׳) והנותרת ממנה יאכלו אהרן ובניו וסיפיה דקרא בחצר אהל מועד יאכלוה וקא דריש יאכלוה קרא יתירא הוא וקאמר יאכלו בלא ה\"א יאכלו עמה חולין ותרומה כו'. ואי קשיא הא אין מכניסין חולין לעזרה הא לא קשיא יאכלום מבחוץ ואח\"כ יכנסו ויאכלו המנחה כדי שתאכל עם השבע אכילה הוגנת:",
+   "en": "<b>“They shall eat”</b> – regarding the remainder of a meal offering it is written: “And that which is left of it Aaron and his sons shall eat” (Leviticus 6:9), and the end of the verse: “In the courtyard of the Tent of Meeting they shall eat it.” And he interprets: “they shall eat it” is a superfluous verse; and it says “they shall eat” without the letter <i>heh</i>: they may eat non-sacred food and <i>teruma</i> with it, etc. And if it is difficult: But one may not bring non-sacred food into the courtyard – this is not difficult: they shall eat them outside, and afterward enter and eat the meal offering, so that it is eaten with satiety, a proper eating.",
+   "h": "999a20fb"
+  },
+  "23a:8:1": {
+   "he": "יאכלוה - ה\"א דיאכלוה קדריש דמשמע יאכלוה לחודה:",
+   "en": "<b>“They shall eat it”</b> – he interprets the <i>heh</i> of “they shall eat it,” which implies: they shall eat it alone.",
+   "h": "bacf9237"
+  },
+  "23a:8:2": {
+   "he": "אכילה מרובה - שיש להן שירי מנחות הרבה:",
+   "en": "<b>Abundant eating</b> – that they have many remainders of meal offerings.",
+   "h": "bb217108"
+  },
+  "23a:9:1": {
+   "he": "מאי לאו אפילו רבי - וש\"מ עשו תקנה בקדשים דקתני לא יאכלו חולין עמה כדי שלא תבוא לידי נותר ותיפסל:",
+   "en": "<b>Is it not even [according to] Rabbi?</b> – and conclude from it that they made a remedy with consecrated items, for it teaches that they shall not eat non-sacred food with it, so that it does not come to be left over and become disqualified.",
+   "h": "89258620"
+  },
+  "23a:11:1": {
+   "he": "השני ירעה - גבי שעירי יום הכפורים והכי פרישית לה לעיל (תמורה דף כב:):",
+   "en": "<b>The second shall graze</b> – regarding the goats of Yom Kippur; and so I explained it above (Temura 22b).",
+   "h": "d34ce65d"
+  },
+  "23a:12:1": {
+   "he": "וא\"ר - במס' יומא (דף סד.):",
+   "en": "<b>And Rabbi said</b> – in tractate Yoma (64a).",
+   "h": "46ac3c92"
+  },
+  "23a:12:2": {
+   "he": "בעלי חיין אינן נדחין - ולא נדחה הראשון במיתת חבירו והוא יקרב ושני שבזוג שני ירעה והאי בתרא הוי ליה כמפריש לאיבוד דמפני הראשון שמת הפרישו שנים האחרים:",
+   "en": "<b>Living animals are not rejected</b> – and the first was not rejected by the death of its fellow, and it shall be offered, and the second of the second pair shall graze. And this last one is like one separated in place of a lost one, for on account of the first one that died they separated the two others.",
+   "h": "50eb40d9"
+  },
+  "23b:1:1": {
+   "he": "מאי לאו רבנן היא - וש\"מ כאבודה דמי דנתכפר בראשון חבירו של אבוד וזה שלא נאבד לא הוא ולא חבירו אזלי למיתה אי הוו דיחיד אלמא טעמייהו דרבנן לאו משום הכי הוא:",
+   "en": "<b>Is it not [the opinion of] the Rabbis?</b> – and conclude from it that [one separated in place of a lost one] is considered as lost; for he gained atonement through the first, the fellow of the lost one, and this one that was not lost – neither it nor its fellow – goes to death if they were of an individual. Evidently the reason of the Rabbis is not because of this.",
+   "h": "57ec6b8d"
+  },
+  "23b:4:1": {
+   "he": "דתרוייהו - דרב הונא ודרבי אבא:",
+   "en": "<b>Of both of them</b> – of Rav Huna and of Rabbi Abba.",
+   "h": "e8ddc924"
+  },
+  "23b:5:1": {
+   "he": "מילתא דפסיקא ליה קתני - כלומר לא תימא הא לא הקריב רועה דזימנין דרועה וזימנין דמתה כגון לרב הונא משך ושוב הקריב אפילו האבודה שאינה אבודה מתה בא לימלך רועה ולרבי אבא בין משך בין נמלך אם נתכפר בשאינה אבודה אבודה מתה ואם באבודה נתכפר זו רועה והאי דקתני הקריב קודם מציאת הראשונה משום דהא פסיקא ליה דמתה ואין חילוק בדבר ומשום הכי לא תנא נמצאת קודם כפרה מתה ולוקמא לרב הונא בדלא נמלך ולרבי אבא בנתכפר בשאינה אבודה משום דהיכא דנמצאת קודם כפרה מילתא דלא פסיקא היא דבעי לשוויי חילוק אי זו רועה ואי זו מתה. <br>ל\"א הא נמצאת מעיקרא תרעה הניחא דקריב האבודה כו' והיינו הך אלא שלשון ירושלמי הוא:",
+   "en": "<b>It teaches a matter that is clear-cut for it</b> – that is, do not say, “By inference, [if] he did not offer, it grazes”; for sometimes it grazes and sometimes it dies. For example, according to Rav Huna: [if] he drew and then offered, even the lost one, the one that was not lost dies; [if] he came to consult, it grazes. And according to Rabbi Abba: whether he drew or consulted, if he gained atonement through the one that was not lost, the lost one dies; and if he gained atonement through the lost one, this one grazes. And that which it teaches, “he offered before the first was found,” is because this is clear-cut for it, that it dies and there is no distinction in the matter. And for that reason it does not teach, “It was found before atonement, it dies,” and establish it according to Rav Huna where he did not consult and according to Rabbi Abba where he gained atonement through the one that was not lost – because where it was found before atonement it is a matter that is not clear-cut, for one would need to make a distinction as to which grazes and which dies. Another version: “By inference, [if] it was found at the outset it shall graze. This works out well where he offered the lost one, etc.” – and that is the same, except that it is the Jerusalem version.",
+   "h": "f4d1586e"
+  },
+  "23b:5:2": {
+   "he": "וניתני נמצאת מעיקרא - כלומר ניתני נמצא מעיקרא ואחר כך תמות ונוקמה לדרב הונא בנמשך ולר' אבא בנתכפר בשאינה אבודה:",
+   "en": "<b>And let it teach: It was found at the outset</b> – that is, let it teach: it was found at the outset, and afterward it shall die; and establish it according to Rav Huna where it was drawn, and according to Rabbi Abba where he gained atonement through the one that was not lost.",
+   "h": "4acc2aa5"
+  },
+  "23b:5:3": {
+   "he": "ומשני מילתא דפסיקא ליה קתני כו':",
+   "en": "<b>And it answers: It teaches a matter that is clear-cut for it, etc.</b>",
+   "h": "db756716"
+  },
+  "23b:7:1": {
+   "he": "הא מחד - מינייהו יוליך השני לים המלח כו'. וקס\"ד דדברי הכל היא אלמא טעמייהו דרבנן לאו בהכי הוא:",
+   "en": "<b>By inference, from one</b> – of them, he shall take the second to the Dead Sea, etc. And it entered your mind that it is [the opinion of] all; evidently the reason of the Rabbis is not because of this.",
+   "h": "1bc021ea"
+  },
+  "23b:8:1": {
+   "he": "הכא נמי מילתא דפסיקא ליה כו' - כלומר לא תימא הא מחד מינייהו ילכו לים המלח דזימנין אזלי לים המלח וזימנין לנדבה למר כדאית ליה ולמר כדאית ליה והאי דתנא מאלו ולא תנא יביא מאחד מהן משום דמילתא דפסיקא ליה קתני דהאי ודאי תקנתא גמורה היא בלא שום חילוק אבל אי תנא יביא מאחד מהן בעי לחלוקי בין משך ללא משך לרב הונא ולרבי אבא בין אבודין לשאינן אבודין:",
+   "en": "<b>Here too, a matter that is clear-cut for it, etc.</b> – that is, do not say, “By inference, from one of them they shall go to the Dead Sea”; for sometimes they go to the Dead Sea and sometimes to gift offerings – for this one as he holds and for that one as he holds. And that it teaches “from these” and does not teach “he shall bring from one of them” is because it teaches a matter that is clear-cut for it; for this is certainly a complete remedy without any distinction. But had it taught “he shall bring from one of them,” it would need to distinguish between drew and did not draw according to Rav Huna, and according to Rabbi Abba between lost and not lost.",
+   "h": "a6f26b31"
+  },
+  "23b:9:1": {
+   "he": "לאחריות - שאם יאבד אחד מהן יתכפר בחבירו:",
+   "en": "<b>As a guarantee</b> – that if one of them is lost, he shall gain atonement through its fellow.",
+   "h": "29cb836c"
+  },
+  "23b:12:1": {
+   "he": "אליבא דר' שמעון - דאמר באידך פירקין דלעיל (תמורה דף טו.) חמש חטאות מתות ולית ליה רועה לגמרי שיפלו דמים לנדבה:",
+   "en": "<b>According to Rabbi Shimon</b> – who says in the other chapter above (Temura 15a): Five sin offerings die; and he does not hold [of a category that] grazes at all, so that the money would fall to gift offerings.",
+   "h": "a5fd3955"
+  },
+  "23b:12:2": {
+   "he": "מהו דתימא לית ליה לר\"ש נדבה - גבי חטאת דכי היכי דלית ליה גבי בהמות לית ליה נמי גבי מעות קא משמע לן:",
+   "en": "<b>Lest you say: Rabbi Shimon does not hold [of] gift offering</b> – with regard to a sin offering; just as he does not hold [of it] with regard to animals, he does not hold [of it] with regard to money either. It teaches us [otherwise].",
+   "h": "8df6dea4"
+  },
+  "23b:13:1": {
+   "he": "תקלין חדתין - מי שלא הביא שקלו באדר מביאו כל השנה ונותנו באותו שופר וכשיגיע אחד מן השלשה פרקים שתורמין את הלשכה נותנן בלשכה ונתרם עם שאר כסף שבלשכה:",
+   "en": "<b>New shekels</b> – one who did not bring his shekel in Adar brings it all year and places it in that horn-shaped box; and when one of the three times at which they withdraw from the chamber arrives, they place them in the chamber, and it is withdrawn along with the rest of the silver in the chamber.",
+   "h": "1059ee97"
+  },
+  "23b:13:2": {
+   "he": "והשני כתוב בו <b>עתיקין</b> - מי שלא הביא שקלו אשתקד מביאו לשנה הבאה ונותנו שם והן עושין מהן חומת העיר ומגדלותיה וכל צרכי העיר שהרי ממותר שירי הלשכה לבד נעשה כאותה ששנינו (שקלים פ\"ד מ\"ב) מותר שירי הלשכה ממנה היו עושין חומות העיר כו' והאי מותר הוא שאילו היה שם היה נשאר:",
+   "en": "<b>And on the second was written: Old</b> – one who did not bring his shekel last year brings it the next year and places it there; and they make from them the city wall and its towers and all the needs of the city, for it is made only from the surplus of the remainder of the chamber, as we learned (Shekalim 4:2): From the surplus of the remainder of the chamber they would make the city walls, etc.; and this is surplus, for had it been there, it would have remained.",
+   "h": "6653c1e7"
+  },
+  "23b:13:3": {
+   "he": "קינין - מי שהיה מחוסר כפרה כגון זב וזבה ויולדת ומצורע שהן מביאין קן מביא מעות ונותן שם ואוכל בקדשים לערב בחזקת שהוקרבה כפרתו שאין בית דין של כהנים עומדין משם עד שיכלו כל המעות שבאותו שופר כדי שלא יאכל מחוסר כפרה בקדשים:",
+   "en": "<b>Bird nests</b> – one who lacked atonement, such as a <i>zav</i>, a <i>zava</i>, a woman after childbirth, and a leper, who bring a nest [of birds], brings money and places it there, and he eats consecrated food in the evening on the presumption that his atonement was offered; for the court of priests does not leave there until all the money in that box is used up, so that one who lacks atonement should not eat consecrated food.",
+   "h": "3b3a3450"
+  },
+  "23b:13:4": {
+   "he": "גוזלי עולה - ברביעי כתוב כן והמתנדב בני יונה לנדבת עולת העוף מביא מעות ונותן בו:",
+   "en": "<b>Young birds for a burnt offering</b> – on the fourth this was written; and one who volunteers young doves as a gift of a bird burnt offering brings money and places it in it.",
+   "h": "3fc6c75e"
+  },
+  "23b:13:5": {
+   "he": "עצים - בחמישית כתוב עצים שהמתנדב עצים למערכה מביא מעות ונותן לתוכו:",
+   "en": "<b>Wood</b> – on the fifth “wood” was written, that one who volunteers wood for the arrangement [on the altar] brings money and places it in it.",
+   "h": "d614960e"
+  },
+  "23b:13:6": {
+   "he": "לבונה - בששי כתוב לבונה שהמתנדב לבונה מטיל מעות לתוכו:",
+   "en": "<b>Frankincense</b> – on the sixth “frankincense” was written, that one who volunteers frankincense casts money into it.",
+   "h": "3c1068bf"
+  },
+  "23b:13:7": {
+   "he": "וזהב לכפורת - המתנדב לכלי שרת מביא ונותן בו. ל\"א וזהב לכפורת המתנדב כלי שרת מביא ונותן. כפורת היינו מזרק ובספר עזרא כתיב כפורי זהב וגו' ומש\"ה נראה לי שהוא עיקר משום דקדשי בדק הבית לא היו באין למקדש אלא ליד הגזבר:",
+   "en": "<b>And gold for the <i>kapporet</i></b> – one who volunteers for service vessels brings [money] and places it in it. Another version: “And gold for the <i>kapporet</i>” – one who volunteers service vessels brings and places. <i>Kapporet</i> is a basin, and in the book of Ezra it is written: “Basins [<i>kefori</i>] of gold,” etc. (Ezra 1:10). And therefore it seems to me that this is the principal [explanation], because items consecrated for Temple maintenance did not come to the Temple, but into the hand of the treasurer.",
+   "h": "c90dafc1"
+  },
+  "23b:13:8": {
+   "he": "וששה שופרות היו לנדבת צבור הבאה מן המותרות - דחטאות ואשמות וכל הנך דאמרינן יפלו דמיו לנדבה. ובפרק בתרא דמנחות (דף קז:) מפרש הני ששה כנגד מי:",
+   "en": "<b>And six horn-shaped boxes were for communal gift offerings that come from the surpluses</b> – of sin offerings and guilt offerings, and all those of which we say, “its money shall fall to gift offerings.” And in the last chapter of Menaḥot (107b) it explains to what these six correspond.",
+   "h": "24e1c328"
+  },
+  "23b:14:1": {
+   "he": "שאין עורה לכהנים - אלא חוזרין ומוכרין אותו ולוקחין בהמות לעולה לקיץ המזבח:",
+   "en": "<b>For its hide does not go to the priests</b> – rather, they sell it again and buy animals for burnt offerings for the “dessert” of the altar.",
+   "h": "b8887b8c"
+  },
+  "23b:16:1": {
+   "he": "בחד סידרא - וכגון הפריש שתי ציבורי מעות לחטאתו והוזלו הטלאים וניתותרו מן המעות:",
+   "en": "<b>In one row</b> – for example, he separated two piles of money for his sin offering, and the lambs became cheaper and some of the money was left over.",
+   "h": "d441fa23"
+  }
+ }
+}
