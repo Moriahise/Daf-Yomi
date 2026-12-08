@@ -1,0 +1,498 @@
+{
+ "work": "rashi",
+ "masechet": "temurah",
+ "teil": 7,
+ "range": "14-15",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-08",
+ "source": {
+  "title": "Rashi on Temurah",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "14a:1:1": {
+   "he": "מתני' קרבנות ציבור - כולם זכרים דרובן עולות ועולה זכר הוא ואין ציבור מביאין שלמים אלא כבשי עצרת דזכרים הן וחטאות שלהן שעירים כדכתיב בכולהו ושעיר חטאת אחד:",
+   "en": "<b>Mishna: Communal offerings</b> – all of them are male: for most of them are burnt offerings, and a burnt offering is male; and the community brings peace offerings only [in the case of] the lambs of <i>Atzeret</i>, which are male; and their sin offerings are goats, as it is written regarding all of them: “and one goat for a sin offering.”",
+   "h": "0b2d2688"
+  },
+  "14a:2:1": {
+   "he": "קרבנות היחיד חייבין באחריותן - כלומר יש מהן מאותן שקבוע להן זמן שאפי' עבר זמנם חייבין להקריבן כגון קרבן עולת יולדת (וקרבנה) וקרבנות מצורע אם עבר שמיני שלו יכול להקריבו לאחר זמן אבל קרבנות ציבור שיש להן זמן אם עבר זמנם בטל קרבנן כדמפרש בגמ':",
+   "en": "<b>Individual offerings are subject to [the owner’s] responsibility</b> – that is, there are among them those that have a fixed time, and even if their time has passed one is obligated to offer them, such as the burnt offering of a woman after childbirth and the offerings of a leper: if his eighth day has passed, he may offer it afterward. But communal offerings that have a time – if their time has passed, their offering is cancelled, as the Gemara explains.",
+   "h": "a1b71886"
+  },
+  "14a:2:2": {
+   "he": "משקרב הזבח - שאם קרב הזבח בזמנו ולא קרבו נסכים עמו חייבין להקריבם אפי' מכאן ועד עשרה ימים כדמפרש בגמ':",
+   "en": "<b>Once the offering has been sacrificed</b> – that if the offering was sacrificed at its time and its libations were not offered with it, they are obligated to offer them, even from now until ten days, as the Gemara explains.",
+   "h": "bc16d611"
+  },
+  "14a:4:1": {
+   "he": "חביתי כהן גדול - דוחין שבת וטומאה דכתיב בה מנחה תמיד הרי היא לך כמנחת תמידין בשילהי [התכלת] במנחות (דף נ:):",
+   "en": "<b>The griddle-cake offering of the High Priest</b> – overrides Shabbat and impurity, for regarding it is written, “a meal offering perpetually” (Leviticus 6:13): it is to you like the meal offering of the daily offerings – at the end of [<i>HaTekhelet</i>] in Menaḥot (50b).",
+   "h": "04b330d0"
+  },
+  "14a:4:2": {
+   "he": "פר יום הכיפורים - פרו של אהרן:",
+   "en": "<b>The bull of Yom Kippur</b> – Aaron’s bull.",
+   "h": "58b7e86d"
+  },
+  "14a:4:3": {
+   "he": "אלא שזמנו קבוע - כלומר אין הטעם תלוי אלא בקביעות זמן אותן שזמנן קבוע שאם עבר הזמן אין להן תשלומין דוחין שבת וטומאה אפילו דיחיד וכל שאין להן זמן קבוע אינם דוחין שבת וטומאה ואפי' דציבור כגון פר העלם דבר של ציבור ושעירי עבודת כוכבים:",
+   "en": "<b>Except that its time is fixed</b> – that is, the reason depends only on the fixing of the time: those whose time is fixed, that if the time passed they have no compensation, override Shabbat and impurity, even an individual’s; and all that have no fixed time do not override Shabbat and impurity, even communal ones, such as the communal bull for an unwitting communal sin and the goats for idolatry.",
+   "h": "300c8e86"
+  },
+  "14a:7:1": {
+   "he": "גמ' עיקר זיבחא - הקדש ראשון:",
+   "en": "<b>Gemara: The essence of the offering</b> – the first consecration.",
+   "h": "bd7de699"
+  },
+  "14a:8:1": {
+   "he": "אפי' תימא רבנן - דלית להו ולד עושה תמורה:",
+   "en": "<b>You may even say the Rabbis</b> – who do not hold that the offspring effects substitution.",
+   "h": "2a75f3a3"
+  },
+  "14a:9:1": {
+   "he": "בין בזכרים בין בנקבות - משמע כל קרבן שחייב היחיד להביא בין זכר בין נקבה:",
+   "en": "<b>Whether males or females</b> – implies every offering that an individual is obligated to bring, whether male or female.",
+   "h": "7f9a5097"
+  },
+  "14a:10:1": {
+   "he": "הא איכא עולת העוף - תירוצא הוא:",
+   "en": "<b>But there is the bird burnt offering</b> – it is an answer.",
+   "h": "0d88eb3b"
+  },
+  "14a:12:1": {
+   "he": "אשם - הוי זכר דכבש או איל כתיב ביה ולא כבשה:",
+   "en": "<b>A guilt offering</b> – is male, for “a lamb” or “a ram” is written regarding it, and not a ewe.",
+   "h": "b7b6e3a2"
+  },
+  "14a:12:2": {
+   "he": "מאי ניהו שלמים - אבל שלמי צבור זכרים הם דכתיב בהו (ויקרא כ״ג:י״ט) ושני כבשים בני שנה לזבח שלמים. זבחי שלמי צבור כבשי עצרת:",
+   "en": "<b>What is it? Peace offerings</b> – but communal peace offerings are males, as it is written regarding them: “and two he-lambs of the first year for a sacrifice of peace offerings” (Leviticus 23:19). The sacrifices of communal peace offerings are the lambs of <i>Atzeret</i>.",
+   "h": "7839822e"
+  },
+  "14a:13:1": {
+   "he": "מנא הני מילי - דקרבנות צבור אין להן תשלומין:",
+   "en": "<b>From where are these matters [derived]?</b> – that communal offerings have no compensation.",
+   "h": "a6fbd9c4"
+  },
+  "14a:14:1": {
+   "he": "דבר יום ביומו - במוספי המועדים משתעי בפרשת שור או כשב דכתיב אלה מועדי ה' מקראי קדש וגו' להקריב אשה ואיזה אשה מקריבין במועד יותר משאר ימים הוי אומר מוספין:",
+   "en": "<b>“Each day’s matter on its day”</b> (Leviticus 23:37) – it speaks of the additional offerings of the Festivals, in the portion of <i>Shor O Khesev</i>, as it is written: “These are the appointed seasons of the Lord, which you shall proclaim to be holy convocations…, to bring a fire offering.” And what fire offering do they offer on a Festival more than on other days? You must say: the additional offerings.",
+   "h": "ee424437"
+  },
+  "14a:14:2": {
+   "he": "שכל היום כשר למוספין - ובלבד שיקדמו מוספין לתמיד של בין הערבים דאמר (ביומא דף לג.) עליה השלם כל הקרבנות כולן:",
+   "en": "<b>That the entire day is fit for additional offerings</b> – provided that the additional offerings precede the afternoon daily offering, for he says (in Yoma 33a): “Upon it,” complete all the offerings.",
+   "h": "b28b697c"
+  },
+  "14a:15:1": {
+   "he": "מנחתם ונסכיהם אפי' בלילה ואפי' למחר - אם קרב הקרבן בזמנו ואפי' מכאן ועד עשרה ימים ולעולם ובלא נזדמנו לו קא מיירי:",
+   "en": "<b>Their meal offering and their libations, even at night and even the next day</b> – if the offering was sacrificed at its time, and even from now until ten days, and forever; and it speaks of where they were not available to him.",
+   "h": "aa12c729"
+  },
+  "14a:16:1": {
+   "he": "מלבד שבתות ה' - דהכי כתי' זבח ונסכים דבר יום ביומו מלבד שבתות ה' ומשום דדרשינן סמוכים דבר יום ביומו הקרב נסכים מלבד אותן של שבתות דאם יו\"ט אחר שבת הוא הקרב נסכיו עם קרבנותיו והקרב נסכים ששכחת אתמול ולא הקרבת:",
+   "en": "<b>“Besides the Sabbaths of the Lord”</b> – for so it is written: “sacrifice and libations, each day’s matter on its day; besides the Sabbaths of the Lord” (Leviticus 23:37–38). And since we interpret juxtapositions: “each day’s matter on its day” – offer libations besides those of the Sabbaths; for if a Festival day is after Shabbat, offer its libations with its offerings, and offer the libations that you forgot yesterday and did not offer.",
+   "h": "345c0364"
+  },
+  "14a:17:1": {
+   "he": "ביום אין בלילה לא - דהא דבר יום ביומו כתיב וסמיך ליה מלבד שבתות ה' כלומר נסכי השבת תקריב היום ביו\"ט אבל בלילה לא:",
+   "en": "<b>By day, yes; at night, no</b> – for “each day’s matter on its day” is written, and adjacent to it, “besides the Sabbaths of the Lord”; that is, the libations of Shabbat you may offer today, on the Festival, but not at night.",
+   "h": "7f075013"
+  },
+  "14a:17:2": {
+   "he": "ואי כתב מנחתם ונסכיהם הוה אמינא - ללמדך שתקריב נסכי היום בלילה הבא אבל ביממא דלמחר לא:",
+   "en": "<b>And had it written “their meal offering and their libations,” I would have said</b> – to teach you that you may offer the day’s libations on the following night, but not during the next day.",
+   "h": "9886b42b"
+  },
+  "14a:18:1": {
+   "he": "ומ\"ש - כלומר וכי תימא מאי שנא דלימא בלילה אין ביממא לא הא קרא סתמא הוה כתיב:",
+   "en": "<b>And what is different?</b> – that is, and if you say, what is different that we should say at night yes and by day no, when the verse was written without distinction?",
+   "h": "1e636e28"
+  },
+  "14a:18:2": {
+   "he": "משום דבקדשים הלילה הולך אחר היום - שעבר דכתיב (ויקרא ז) ביום קרבנו יאכל לא תותירו ממנו עד בקר אלמא כל הלילה קרי יום קרבנו הלכך סד\"א בלילה יקרב דהנסכים הוי מיום שעבר אבל ביממא דלמחר לא:",
+   "en": "<b>Because with consecrated items the night follows the day</b> – that has passed; as it is written: “It shall be eaten on the day of his offering; he shall not leave any of it until the morning” (Leviticus 7:15). Evidently the whole night is called “the day of his offering.” Therefore it might enter your mind that at night it may be offered, for the libations are of the past day; but during the next day, not.",
+   "h": "d7075f58"
+  },
+  "14a:19:1": {
+   "he": "אין לי כו' - בת\"כ היא ואקרא קאי דכתיב היא העולה על מוקדה על המזבח כל הלילה שיהא נותנן מבוא השמש ומתעכלין כל הלילה:",
+   "en": "<b>I have only, etc.</b> – it is in <i>Torat Kohanim</i>, and refers to the verse that is written: “It is the burnt offering, on its firewood upon the altar all night” (Leviticus 6:2) – that he puts them [on the fire] from sunset, and they are consumed all night.",
+   "h": "c0257fae"
+  },
+  "14a:19:2": {
+   "he": "אין לי אלא דברים שדרכן ליקרב בלילה כגון - אברים דעולה ופדרים כדרבי להו לעיל שיהא נותנן מבוא השמש כלומר לאחר שקיעת החמה נותנן על המערכה:",
+   "en": "<b>I have only matters that are normally offered at night, such as</b> – the limbs of a burnt offering and fats, which he included above: that he puts them from sunset, that is, after sunset he puts them on the arrangement [of wood].",
+   "h": "cad3c991"
+  },
+  "14a:20:1": {
+   "he": "דברים שדרכן ליקרב ביום - דאינן קריבין בלילה כלל דכולהו קרבנות כתיב בהו ביום צוותו דמשמע ביום ולא בלילה אבל אברים ופדרים הוא דאיתרבו הכא בלילה מהאי קרא שמקריבין מבוא השמש וקא מקטירן על המערכה והם מתעכלין מאיליהן דאם לא כן היא העולה מאי ממעט:",
+   "en": "<b>Matters that are normally offered by day</b> – which are not offered at night at all; for regarding all offerings it is written: “on the day that he commanded” (Leviticus 7:38), which implies by day and not at night. But limbs and fats are included here at night from this verse, that they are offered from sunset, and he burns them on the arrangement, and they are consumed on their own; for if not so, what does “it is the burnt offering” exclude?",
+   "h": "022074b8"
+  },
+  "14a:20:2": {
+   "he": "ופריך מבוא השמש והאמרת דרכו ליקרב ביום:",
+   "en": "<b>And he objects: “From sunset” – but you said it is normally offered by day!</b>",
+   "h": "7354bf3e"
+  },
+  "14a:20:3": {
+   "he": "אלא עם בא השמש - קודם שקיעה:",
+   "en": "<b>Rather, with the setting of the sun</b> – before sunset.",
+   "h": "75c90cb0"
+  },
+  "14a:21:1": {
+   "he": "ליקדש - בלילה אם ניתנו בכלי שרת קדשי דתו לא נפקי לחולין אבל מיקרב לא קרבי עד היום:",
+   "en": "<b>To be sanctified</b> – at night: if they were placed in a service vessel they are sanctified, so that they no longer go out to non-sacred status; but they are not offered until the day.",
+   "h": "63f62c40"
+  },
+  "14a:22:1": {
+   "he": "אי מקדש קדשי - בלילה מיקרב נמי קרבי:",
+   "en": "<b>If they are sanctified</b> – at night, they are also offered.",
+   "h": "fd64ad59"
+  },
+  "14a:22:2": {
+   "he": "סמי מכאן נסכים - לא תימני להו עם דברים שדרכן ליקרב ביום:",
+   "en": "<b>Remove libations from here</b> – do not count them with matters that are normally offered by day.",
+   "h": "3d7e360d"
+  },
+  "14a:23:1": {
+   "he": "עם הזבח - שמביאין עם הזבח וקידשן שחיטת הזבח דהוי כי זבח גופיה ואינן קריבין אלא ביום:",
+   "en": "<b>With the offering</b> – that they bring with the offering, and the slaughter of the offering sanctified them, so that they are like the offering itself and are offered only by day.",
+   "h": "c176eef4"
+  },
+  "14a:24:1": {
+   "he": "אמר רב דימי אי אשכחיה אינשי כתיב איגרתא - אם הייתי מוצא אדם הייתי כותב איגרתי והייתי שולח לרב יוסף לבבל:",
+   "en": "<b>Rav Dimi said: Had I found someone, I would have written a letter</b> – had I found a person, I would have written my letter and sent it to Rav Yosef in Babylonia.",
+   "h": "71873381"
+  },
+  "14b:1:1": {
+   "he": "לא תיסמי נסכים - מההיא מתני' דלעיל ומצי לתרוצי:",
+   "en": "<b>Do not remove libations</b> – from that baraita above; and he could have answered:",
+   "h": "f0a9ae41"
+  },
+  "14b:1:2": {
+   "he": "הא - דקתני נסכים בהדי דברים שדרכן ליקרב ביום היינו בנסכים הבאין עם הזבח:",
+   "en": "<b>This</b> – that teaches libations together with matters that are normally offered by day, refers to libations that come with the offering.",
+   "h": "b5237381"
+  },
+  "14b:1:3": {
+   "he": "בפני עצמן - שלא קדשו בשחיטת הזבח יכול להקריב בלילה:",
+   "en": "<b>On their own</b> – that were not sanctified by the slaughter of the offering: he may offer them at night.",
+   "h": "a45f3521"
+  },
+  "14b:2:1": {
+   "he": "כשורפי התורה - שאין מצילין אותן בשבת בפני הדליקה. ל\"א שאסור להשהותן כתובים דתורה שבעל פה היא:",
+   "en": "<b>Like those who burn the Torah</b> – for one does not rescue them from a fire on Shabbat. Another version: for it is forbidden to keep them written, since it is Oral Torah.",
+   "h": "ff90ea7b"
+  },
+  "14b:2:2": {
+   "he": "והלמד מהן - מתוך הספרים:",
+   "en": "<b>And one who learns from them</b> – from the books.",
+   "h": "8a451269"
+  },
+  "14b:5:1": {
+   "he": "חדתא - חדשה שלא היו יודעין לתרץ הברייתות:",
+   "en": "<b>A new thing</b> – new, for they did not know how to reconcile the baraitot.",
+   "h": "25e97173"
+  },
+  "14b:5:2": {
+   "he": "[ל\"א] חדתי - לחדש דבר כגון זו שחדשה היא:",
+   "en": "<b>[Another version:] Renewals</b> – to renew a matter, such as this one, which is new.",
+   "h": "bcfff1eb"
+  },
+  "14b:5:3": {
+   "he": "מעייני בספר אגדתא - שלא ישתכחו:",
+   "en": "<b>They would study the book of <i>aggada</i></b> – so that they would not be forgotten.",
+   "h": "1bb7f51c"
+  },
+  "14b:5:4": {
+   "he": "עת לעשות לה' - כשעושין הדבר לשם קדושת השם ראוי להפר תורתך ומוטב תעקר כו':",
+   "en": "<b>“It is time to act for the Lord”</b> (Psalms 119:126) – when one does a matter for the sake of the sanctification of the Name, it is fitting to set aside “Your Torah,” and it is better that [one letter] be uprooted, etc.",
+   "h": "3e4d781b"
+  },
+  "14b:6:1": {
+   "he": "השתא דאמרת כו' - יכול להקדישן ולהקריבן בלילה אחת. ל\"א גרסינן עלות השחר פוסל בהן כאברים כלומר הא דאמרינן נזדמנו לו נסכים בלילה מקדישן בלילה [ומקריבן]:",
+   "en": "<b>Now that you have said, etc.</b> – he can sanctify them and offer them on one night. Another version: we read “dawn disqualifies them, like limbs”; that is, that which we say, “[if] libations became available to him at night, he sanctifies them at night [and offers them].”",
+   "h": "48b8661e"
+  },
+  "14b:8:1": {
+   "he": "כאברים - של תמיד במס' זבחים (פז.) וכן עיקר הגהת הרב:",
+   "en": "<b>Like limbs</b> – of the daily offering, in tractate Zevaḥim (87a); and this is the main [reading], the emendation of the Rav.",
+   "h": "9c61eeb9"
+  },
+  "14b:9:1": {
+   "he": "חובות הבאות מחמת הרגל ברגל - כגון עולת ראיה וחגיגה ומוספין:",
+   "en": "<b>Obligations that come on account of the Festival, on the Festival</b> – such as the burnt offering of appearance, the festival offering and the additional offerings.",
+   "h": "d6540c12"
+  },
+  "14b:11:1": {
+   "he": "אמור נדריכם:",
+   "en": "<b>“Your vows” is stated.</b>",
+   "h": "bb26a195"
+  },
+  "14b:13:1": {
+   "he": "אף נסכים ביום:",
+   "en": "<b>Libations too, by day.</b>",
+   "h": "5c430993"
+  },
+  "14b:13:2": {
+   "he": "לרבות שלמי נזיר - דאי שלמי נדבה הרי כבר אמור נדבותיכם ואי משום הקישא לכתוב ולשלמים:",
+   "en": "<b>To include the peace offerings of a nazirite</b> – for if gift peace offerings, “your freewill offerings” is already stated; and if because of the juxtaposition, let it write “and for peace offerings.”",
+   "h": "924f2abf"
+  },
+  "14b:14:1": {
+   "he": "שלמי פסח - חגיגת י\"ד שכשהיתה חבורה מרובה נמנים על הפסח ואינו סיפק להן היו מביאין עמו שלמים ואם הפרישן לשם כך ולא הקריבום יקריבום בחוה\"מ דאי שלמי נזיר לא צריכי ריבוי לרבויי דמנדריכם ונדבותיכם נפקא דנזירות ע\"י נדר בא עליו ונידר ונידב קרינא ביה אבל שלמי פסח חובה נינהו כדמפרש בפסחים בפ' ואלו דברים (דף עא.):",
+   "en": "<b>The peace offerings of the Paschal offering</b> – the festival offering of the fourteenth: when the group was large, they registered for the Paschal offering, and it did not suffice for them, they would bring peace offerings with it. And if they separated them for this purpose and did not offer them, they offer them on the intermediate days of the Festival. For the peace offerings of a nazirite do not need an inclusion, for they are included from “your vows and your freewill offerings,” since naziriteship comes upon him through a vow, and we apply to it “vowed and donated.” But the peace offerings of the Paschal offering are obligatory, as is explained in Pesaḥim, in the chapter <i>VeElu Devarim</i> (71a).",
+   "h": "2ece518b"
+  },
+  "14b:16:1": {
+   "he": "והנזירות קרב בבמת יחיד - אלמא נידר ונידב חשיב ליה דאי לאו הכי לא הוה קרב בבמת יחיד:",
+   "en": "<b>And [the offering of] naziriteship is offered on a private altar</b> – evidently it is counted as vowed and donated, for if not so it would not be offered on a private altar.",
+   "h": "8fab216f"
+  },
+  "14b:16:2": {
+   "he": "סמי מכאן נזירות - דאע\"ג דנזירות באה עליו ע\"י נדר אין הקרבנות נקראין נידר ונידב דהא לא נדר אלא מן היין והקרבן מאיליו מוטל עליו חובה:",
+   "en": "<b>Remove naziriteship from here</b> – for even though naziriteship comes upon him through a vow, the offerings are not called vowed and donated, for he vowed only [to abstain] from wine, and the offering falls upon him on its own as an obligation.",
+   "h": "fdc1ed74"
+  },
+  "14b:17:1": {
+   "he": "אשר נדרתי לה' בחברון - משמע בחברון אלך ואשלמה שם נדרי וההוא נדר נזירות היה דאבשלום נזיר עולם היה ומשלשים לשלשים יום היה מגלח ומביא קרבן ומדהלך להקריב קרבנות נזירותיו בחברון דהיא במת יחיד שמע מינה נידר ונידב הוא:",
+   "en": "<b>“Which I have vowed to the Lord, in Hebron”</b> (II Samuel 15:7) – which implies: I will go to Hebron and fulfill my vow there. And that vow was a vow of naziriteship, for Absalom was a lifelong nazirite, and from thirty to thirty days he would shave and bring an offering. And since he went to offer the offerings of his naziriteship in Hebron, which is a private altar, conclude from it that it is vowed and donated.",
+   "h": "25e305cb"
+  },
+  "14b:18:1": {
+   "he": "אעיקר נדרו קאי - האי בחברון וה\"ק אלכה נא לבמה גדולה בגבעון דהתם הוא מזבח שעשה משה ואשלמה נדרי שנדרתי בחברון אבל לא שיביא הקרבן בחברון:",
+   "en": "<b>It refers to the essence of his vow</b> – this “in Hebron”; and this is what he says: Let me go to the great altar in Gibeon, for there is the altar that Moses made, and I will fulfill my vow that I vowed in Hebron; but not that he would bring the offering in Hebron.",
+   "h": "c8b28e0e"
+  },
+  "14b:18:2": {
+   "he": "והא בגשור כו' - דכתיב כי נדר נדר עבדך בשבתי בגשור וגו':",
+   "en": "<b>But in Geshur, etc.</b> – for it is written: “For your servant vowed a vow while I abode at Geshur,” etc. (II Samuel 15:8).",
+   "h": "c5e46105"
+  },
+  "14b:19:1": {
+   "he": "להביא כבשים - ולהקריבן שוב בבמה גדולה וה\"ק אשלמה את נדרי כלומר אשלמה את נזירותי ואגלח ומחברון אביא הכבשים ולהכי פריך מחברון מיבעי ליה:",
+   "en": "<b>To bring lambs</b> – and to offer them afterward on the great altar. And this is what he says: “I will fulfill my vow,” that is, I will complete my naziriteship and shave, and from Hebron I will bring the lambs. And that is why he objects: It should have said “from Hebron”!",
+   "h": "4a200116"
+  },
+  "14b:19:2": {
+   "he": "בחברון - בו כבשים שמנים במס' מנחות (דף פז.):",
+   "en": "<b>In Hebron</b> – there are fat lambs in it, in tractate Menaḥot (87a).",
+   "h": "b4a199f2"
+  },
+  "14b:21:1": {
+   "he": "אלא לעולם לאקרובי - דנזירות בבמת יחיד:",
+   "en": "<b>Rather, in fact, to offer</b> – that naziriteship [is offered] on a private altar.",
+   "h": "2b0d61c7"
+  },
+  "14b:21:2": {
+   "he": "תיקשי לך גבעון - דשם מזבח שעשה משה:",
+   "en": "<b>Gibeon would be difficult for you</b> – for there was the altar that Moses made.",
+   "h": "7f242fb2"
+  },
+  "15a:1:1": {
+   "he": "עשר שנים מלך שמואל בעצמו - יחידי בלא שאול הלכך שנה עשירית אינה נמנית באותן מ' שנה. ל\"ז מלך דוד קודם למרדו של אבשלום הא מילתא פירש רבי במקום אחר כן שנה עשירית לשמואל היתה לגדולתו של שמואל ולא נפקא לן מקרא בהדיא אלא מדלא משכחת לה מ' שנה למניינא אחרינא וצא וחשוב למיתתו של עלי שהיא תחילת גדולתו של שמואל עד שנת מרדו של אבשלום מ\"ט שנה י\"ג לשמואל ושאול ושלשים ושש לדוד ועלי מת כשנשבה הארון שנא' (שמואל א ד׳:י״ח) ויהי כהזכירו וגו' וכתיב (שם ו) ויהי ארון ה' בשדה פלשתים ז' חדשים הביאוהו פלשתים (שם ז) ויבאו אנשי קרית יערים וגו' וכשמלך דוד בירושלים על כל ישראל הביא משם את הארון כדכתיב (שם ב ו) ויוסף עוד דוד וגו' וכתיב (שם א ז) ויהי מיום שבת הארון בקרית יערים וירבו הימים ויהיו כ' שנה צא מהן ז' שנים שמלך דוד בחברון ומהן מלך שמואל בעצמו י\"א שנה ושאול עם שמואל ב' שנים כדכתיב (שם יג) ושתי שנים מלך וגו' ושמואל לא מת קודם לשאול אלא ד' חדשי' שכך מפורש בספר שמואל (שם כה) ושמואל מת וגו' וכתיב בתריה (שם כז) ויאמר דוד [וגו'] עתה אספה יום אחד ביד שאול וגו' וברח לו אל אכיש עד שמת שאול וכתיב (שם) ויהי מספר הימים אשר ישב דוד בשדה פלשתים ימים וד' חדשים מצינו י\"ג שנים לשמואל ושאול משמת עלי עד שמלך דוד ושלשים ושש לדוד כשמרד אבשלום הרי ארבעים וכו' צא מהן ט' שנים לשמואל קודם ששאלו להם מלך הרי מ' שנים מששאלו המלוכה עד שנת מרדו של אבשלום ועד בכלל והכי תניא בסדר עולם היא שנת שלשים ושש למלכות דוד וה\"ג עשר שנים מלך שמואל בעצמו ושנה אחת שמלך שאול בעצמו ושלשים ושש לדוד ואני הוספתי משלי על זה. ועוד צא וחשוב נמי מלידתו של שמואל ותמצא כמו כן שי\"ג שנה נהג שמואל שררה על ישראל דאמר מר בסדר עולם ועלי הכהן יושב על הכסא והיא מרת נפש וגו' ובאותה שנה נתמנה עלי להיות שופט על ישראל והוא שפט את ישראל ארבעים שנה צא מהן שנה אחת לעיבורו נמצא שמואל בן ל\"ט שנה בשעה שנתנבא ועלה לגדולה דמשעה שמת עלי זרחה שמשו של שמואל י\"ג שנה לשררותו דכל שנותיו לא היו אלא נ\"ב כדנפקא לן בעלמא (מ\"ק כג) מעד הגמל הנער דהיינו כ\"ד חדש כדי הנקת תינוק והדר וישב שם עד עולם עולמו של יובל דהיינו נ' שנה ובהללו י\"ג שנה היו מובלעים השתי שנים שמלך שאול שהרי שניהם מתו בשנה אחת כדמפרש למעלה:",
+   "en": "<b>Samuel reigned ten years by himself</b> – alone, without Saul; therefore the tenth year is not counted among those forty years. David reigned thirty-seven [years] before the rebellion of Absalom. My teacher explained this matter elsewhere thus: The tenth year of Samuel was [of the years] of Samuel’s greatness; and we do not derive it explicitly from a verse, but because you do not find forty years by another count. Go and count from the death of Eli, which is the beginning of Samuel’s greatness, until the year of Absalom’s rebellion: forty-nine years – thirteen for Samuel and Saul, and thirty-six for David. And Eli died when the Ark was captured, as it is stated: “And it came to pass, when he made mention [of the Ark]” (I Samuel 4:18); and it is written: “And the Ark of the Lord was in the country of the Philistines seven months” (I Samuel 6:1); the Philistines brought it, “and the men of Kiriath-jearim came,” etc. (I Samuel 7:1). And when David reigned in Jerusalem over all Israel, he brought the Ark from there, as it is written: “And David again gathered,” etc. (II Samuel 6:1); and it is written: “And it came to pass, from the day that the Ark abode in Kiriath-jearim, that the time was long; for it was twenty years” (I Samuel 7:2). Remove from them seven years that David reigned in Hebron; and of them Samuel reigned by himself eleven years, and Saul with Samuel two years, as it is written: “and two years he reigned,” etc. (I Samuel 13:1). And Samuel died only four months before Saul, for so it is explained in the book of Samuel: “And Samuel died,” etc. (I Samuel 25:1), and it is written after it: “And David said [in his heart]: I shall now perish one day by the hand of Saul,” etc. (I Samuel 27:1), and he fled to Achish until Saul died; and it is written: “And the number of the days that David dwelt in the country of the Philistines was a full year and four months” (I Samuel 27:7). We find thirteen years for Samuel and Saul from the death of Eli until David reigned, and thirty-six for David when Absalom rebelled – that makes forty[-nine], etc. Remove from them nine years of Samuel before they asked for a king: that makes forty years from when they asked for the kingship until the year of Absalom’s rebellion, inclusive. And so it is taught in <i>Seder Olam</i>: It was the thirty-sixth year of David’s reign. And so we read: Samuel reigned ten years by himself, and Saul reigned one year by himself, and thirty-six for David; and I added this of my own. And moreover, go and count also from the birth of Samuel, and you will find likewise that Samuel exercised authority over Israel thirteen years. For the Master said in <i>Seder Olam</i>: “Now Eli the priest sat upon the seat… and she was in bitterness of soul,” etc. (I Samuel 1:9–10) – and in that year Eli was appointed to be judge over Israel, and he judged Israel forty years. Remove from them one year for [Samuel’s] gestation: it turns out that Samuel was thirty-nine years old when he prophesied and rose to greatness; for from when Eli died, Samuel’s sun shone thirteen years of his authority. For all his years were only fifty-two, as we derive elsewhere (Mo’ed Katan 28a): “Until the child be weaned” (I Samuel 1:22), that is, twenty-four months, the time for nursing an infant, and then “and there abide forever” – the “forever” of the Jubilee, that is, fifty years. And within those thirteen years the two years that Saul reigned were included, for both of them died in one year, as explained above.",
+   "h": "48d47319"
+  },
+  "15a:2:1": {
+   "he": "מתני' שכיפרו הבעלים - שאבדה ונתכפר באחרת ונמצאת הראשונה:",
+   "en": "<b>Mishna: Whose owners gained atonement</b> – that it was lost and he gained atonement through another, and the first was found.",
+   "h": "19dda579"
+  },
+  "15a:2:2": {
+   "he": "ושל ציבור - שכפרו באחרת:",
+   "en": "<b>And of the community</b> – that they gained atonement through another.",
+   "h": "296f2e28"
+  },
+  "15a:2:3": {
+   "he": "אינה מתה - דחטאות המתות (הפנימיות) הלכה למשה מסיני בהא מסכתא וס\"ל לת\"ק דשל יחיד גמירי ולא של ציבור:",
+   "en": "<b>It does not die</b> – for [the law of] sin offerings left to die is a halakha transmitted to Moses from Sinai, in this tractate; and the first <i>tanna</i> holds that it was learned regarding an individual’s and not regarding a community’s.",
+   "h": "60670f6e"
+  },
+  "15a:3:1": {
+   "he": "תמות - דבצבור נמי גמירי:",
+   "en": "<b>It shall die</b> – for it was learned regarding a community as well.",
+   "h": "fb978475"
+  },
+  "15a:3:2": {
+   "he": "אמר רבי שמעון מה מצינו כו' - כלומר קי\"ל חמשה חטאות מתות חטאת שמתו בעליה ושכפרו בעליה ושעיברה שנתה ולד חטאת ותמורת חטאת וכי היכי דתלת מינייהו לאו בציבור גמירי דהא לא משכחת להו בקרבנות צבור ולד חטאת (לא משכחת בציבור) דאין נקבה בציבור ותמורת חטאת נמי אין קרבן ציבור עושה תמורה ושמתו בעליה אין הציבור מתים כדאמרי' לקמן בגמרא:",
+   "en": "<b>Rabbi Shimon said: What do we find, etc.</b> – that is, we maintain that five sin offerings are left to die: a sin offering whose owners died; whose owners gained atonement; whose year has passed; the offspring of a sin offering; and the substitute of a sin offering. And just as three of them were not learned regarding a community – for you do not find them among communal offerings: the offspring of a sin offering (is not found with a community), for there is no female with a community; the substitute of a sin offering also, for a communal offering does not effect substitution; and whose owners died – the community does not die, as we say below in the Gemara –",
+   "h": "cc70e0e8"
+  },
+  "15a:3:3": {
+   "he": "אף שכפרו בעליה ושעברה שנתה - אע\"ג דמצינן לאשכוחינהו בציבור לא גמירי דמתות:",
+   "en": "<b>So too [those] whose owners gained atonement and whose year has passed</b> – even though we can find them with a community, it was not learned that they die.",
+   "h": "ea065833"
+  },
+  "15a:4:1": {
+   "he": "גמ' מהו אומר חטאת יביא - למה לי למיכתב (ויקרא ד׳:ל״ב) אם כבש יביא קרבנו לחטאת לכתוב אם כבש קרבנו לחטאת וגו':",
+   "en": "<b>Gemara: Why does it say “a sin offering, he shall bring”?</b> – why do I need it to write, “And if he bring a lamb as his offering for a sin offering” (Leviticus 4:32)? Let it write: “If a lamb, his offering for a sin offering,” etc.",
+   "h": "1b4f215f"
+  },
+  "15a:4:2": {
+   "he": "יביאנה - סיפיה דקרא נקבה תמימה יביאנה:",
+   "en": "<b>“He shall bring it”</b> – the end of the verse: “he shall bring it a female without blemish.”",
+   "h": "072d81f8"
+  },
+  "15a:5:1": {
+   "he": "ר' שמעון אומר תמות - דחטאת יחיד שכיפרו בעליה היא:",
+   "en": "<b>Rabbi Shimon says: It shall die</b> – for it is an individual’s sin offering whose owners gained atonement.",
+   "h": "fc695a54"
+  },
+  "15a:6:1": {
+   "he": "והאמר רבי יהודה תמות - דהכי שמעת ליה במתני' אפי' גבי ציבור וכל שכן יחיד:",
+   "en": "<b>But Rabbi Yehuda says it shall die</b> – for so you heard him in the mishna, even regarding a community, and all the more so an individual.",
+   "h": "1fecf091"
+  },
+  "15a:6:2": {
+   "he": "והאמר ר\"ש - במתני' גבי יחיד חמשה חטאות מתות וקחשיב להך חטאת שכפרו בעליה וקתני ביחיד דברים אמורים:",
+   "en": "<b>But Rabbi Shimon says</b> – in the mishna, regarding an individual, five sin offerings are left to die, and he counts this sin offering whose owners gained atonement; and it teaches: “Regarding an individual these words are said.”",
+   "h": "48e1f535"
+  },
+  "15a:7:1": {
+   "he": "אבודה בשעת הפרשה - שלא בשעת כפרה דנמצאת הראשונה קודם שנתכפר בשניה כדקתני בברייתא בההיא קאמר רבי יהודה דתרעה דלא גמירי דמתה לרבי יהודה אלא היכא דנמצאת לאחר שנתכפרו הבעלים ודקתני מתניתין תמות באבודה בשעת כפרה גרסינן דאף בשעת כפרתו בשניה היתה עדיין הראשונה אבודה:",
+   "en": "<b>Lost at the time of separation</b> – not at the time of atonement, for the first was found before he gained atonement through the second, as is taught in the baraita. Regarding that, Rabbi Yehuda says it grazes; for according to Rabbi Yehuda it was learned that it dies only where it was found after the owners gained atonement. And what the mishna teaches, “it shall die,” we read as referring to one lost at the time of atonement, for even at the time of his atonement through the second, the first was still lost.",
+   "h": "a07e9bb5"
+  },
+  "15a:8:1": {
+   "he": "אידי ואידי בשעת הפרשה - שנמצאת קודם כפרת השניה ומתניתין דקאמר לרבי יהודה תמות רבי יהודה קאמר לה אליבא דרבי דאמר לקמן בפרק ולד חטאת (תמורה דף כב:) במשנה אבודה בשעת הפרשה אע\"פ שנמצאת קודם כפרה מתה וברייתא דקאמר רבי יהודה תרעה אליבא דרבנן דפליגי עליה דרבי קאמר לה דאמרי אין חטאת מתה אלא שנמצאת לאחר שנתכפרו הבעלים:",
+   "en": "<b>Both of them at the time of separation</b> – that it was found before the atonement of the second. And the mishna, which says that according to Rabbi Yehuda it shall die – Rabbi Yehuda says it according to Rabbi, who says below in the chapter <i>Valad Ḥattat</i> (Temura 22b), in the mishna: [If it was] lost at the time of separation, even though it was found before atonement, it dies. And the baraita, where Rabbi Yehuda says it grazes – he says it according to the Rabbis who disagree with Rabbi, who say a sin offering dies only where it was found after the owners gained atonement.",
+   "h": "2797d212"
+  },
+  "15a:9:1": {
+   "he": "ומי איכא למ\"ד כו' - אמתני' פריך:",
+   "en": "<b>And is there one who says, etc.</b> – he objects on the mishna.",
+   "h": "f968768c"
+  },
+  "15b:1:1": {
+   "he": "כיוצא בו - לא איתפרש היכא קאי:",
+   "en": "<b>Similar to it</b> – it is not explained to what it refers.",
+   "h": "541946bd"
+  },
+  "15b:2:1": {
+   "he": "וחטאת מי קרבה עולה - דכתיב ושעירי חטאת שנים עשר הכל עולה:",
+   "en": "<b>And is a sin offering offered as a burnt offering?</b> – for it is written: “twelve he-goats for a sin offering; all this was a burnt offering” (Ezra 8:35).",
+   "h": "21191165"
+  },
+  "15b:2:2": {
+   "he": "ואף אותה חטאת אינה נאכלת שהיה רבי יוסי אומר - שעיר של עבודה זרה הביאום כנגד שנים עשר שבטים שעבדו עבודה זרה בימי צדקיהו וציבור שמביאין שעיר לחטאת דכתיב בשלח לך אנשים גבי עבודה זרה ועשו כל העדה פר לעולה וגו' ושעיר עזים אחד לחטאת וגו' ואותן שעירין נשרפין הן מחוץ למחנה כפר העלם דבר והן שעירין הנשרפין כדאמרינן באיזהו מקומן (זבחים דף מז.) ובמנחות בהקומץ רבה (מנחות דף כז.) נפקא לן (דהכא) מהאי קרא דכתיב גבי פר העלם דבר ועשה לפר וגו' כאשר עשה וגו' והכי תניא ועשה כאשר עשה מה ת\"ל לכפול בהזיות כו' וסיפא דברייתא החטאת לרבות שעירי עבודה זרה לידון כפר העלם דבר:",
+   "en": "<b>And even that sin offering is not eaten, for Rabbi Yosei would say</b> – they brought the goats of idolatry corresponding to the twelve tribes that worshipped idols in the days of Zedekiah. And the community brings a goat as a sin offering, for it is written in <i>Shelaḥ Lekha</i> regarding idolatry: “And all the congregation shall offer one young bull for a burnt offering,” etc., “and one he-goat for a sin offering,” etc. (Numbers 15:24). And those goats are burned outside the camp, like the bull for an unwitting communal sin; and they are goats that are burned, as we say in <i>Eizehu Mekoman</i> (Zevaḥim 47a); and in Menaḥot, in <i>HaKometz Rabba</i> (Menaḥot 27a), we derive it from this verse written regarding the bull for an unwitting communal sin: “Thus shall he do with the bull, as he did,” etc. (Leviticus 4:20). And so it is taught: “As he did” – why must the verse state it? To double the sprinklings, etc. And the end of the baraita: “The sin offering” – to include the goats of idolatry, to be judged like the bull for an unwitting communal sin.",
+   "h": "778b7d50"
+  },
+  "15b:3:1": {
+   "he": "וקא קרבה - אע\"ג דמתו הבעלים באותן ע' שנה שהיו בבבל:",
+   "en": "<b>And it was offered</b> – even though the owners died during those seventy years that they were in Babylonia.",
+   "h": "7e42a190"
+  },
+  "15b:5:1": {
+   "he": "יהיו בניך - כלומר דבנים הוו במקומן ומשו\"ה קרבה חטאתן:",
+   "en": "<b>“Shall be your sons”</b> (Psalms 45:17) – that is, the sons are in their place, and therefore their sin offering is offered.",
+   "h": "8c60f4de"
+  },
+  "15b:6:1": {
+   "he": "היינו טעמא שאין הציבור מתים - שאין דין חטאת שמתו בעליה בציבור משעירי מוספי הרגלים וראשי חדשים חטאות נינהו ואמר רחמנא אייתינהו מתרומת הלשכה משקלים הבאין באדר ואע\"ג דאיכא למימר דלמא מתו מרייהו דהנך זוזי קצת מאותן שהביאו השקלים מתו קודם הרגלים ונמצא שמקריבין חטאת שמתו בעליה שהרי יש להן חלק בהן:",
+   "en": "<b>This is the reason that the community does not die</b> – that the law of a sin offering whose owners died does not apply to a community: [we learn it] from the goats of the additional offerings of the Festivals and New Moons, which are sin offerings, and the Merciful One said to bring them from the collection of the chamber, from the shekels that come in Adar. And even though one can say that perhaps the owners of that money died – some of those who brought the shekels died before the Festivals, so that it turns out they offer a sin offering whose owners died, for they have a share in them –",
+   "h": "c91ed481"
+  },
+  "15b:7:1": {
+   "he": "כי אקרבינהו - להנך שעירי עבודה זרה בימי עזרא:",
+   "en": "<b>When he offered them</b> – those goats of idolatry in the days of Ezra,",
+   "h": "d0cec7ee"
+  },
+  "15b:7:2": {
+   "he": "אחיי אקרבינהו - על אותן שהיו עדיין חיין מן העובדים עבודה זרה בימי צדקיהו:",
+   "en": "<b>He offered them for the living</b> – for those who were still alive of those who worshipped idols in the days of Zedekiah.",
+   "h": "10dc0dac"
+  },
+  "15b:7:3": {
+   "he": "ורבים בתרועה - אותן שלא ראו את הבית הראשון היו עכשיו מריעין ושמחין:",
+   "en": "<b>“And many [shouted] in a shout”</b> (Ezra 3:12) – those who had not seen the First Temple were now shouting and rejoicing.",
+   "h": "8dca95dc"
+  },
+  "15b:8:1": {
+   "he": "ודלמא הנך - שחיין עדיין מיעוטא דישראל הוו ואמיעוטא לא מקרבין כמרובין אלא כיחידים כל א' ואחד שעירה ומדאקריב שעירים שעיר לכל שבט כמרובים ודאי אקמאי דמתו סמיך ושמע מינה דאין חטאת ציבור מתה:",
+   "en": "<b>But perhaps those</b> – who were still alive were a minority of Israel, and [for] a minority one does not offer as for a multitude, but as for individuals, each one his she-goat. And since he offered goats, a goat for each tribe, as for a multitude, he certainly relied on the earlier ones who had died; and conclude from it that a communal sin offering does not die.",
+   "h": "a962b159"
+  },
+  "15b:8:2": {
+   "he": "לקול בכי העם - אלמא רבים היו הבוכים על המריעים ובוכים היו מן הראשונים:",
+   "en": "<b>“The noise of the weeping of the people”</b> (Ezra 3:13) – evidently those weeping were more than those shouting, and those weeping were of the first ones.",
+   "h": "44d2030d"
+  },
+  "15b:9:1": {
+   "he": "הא מזידין היו - בימי צדקיהו:",
+   "en": "<b>But they were intentional sinners</b> – in the days of Zedekiah.",
+   "h": "9852f18b"
+  },
+  "15b:10:1": {
+   "he": "ה\"נ מסתברא - דהוראת שעה היתה:",
+   "en": "<b>So too it is reasonable</b> – that it was a provisional ruling.",
+   "h": "d9edfdcb"
+  },
+  "15b:10:2": {
+   "he": "בשלמא פרים שנים עשר - לעולה ושנים עשר שעירים לחטאת:",
+   "en": "<b>Granted, twelve bulls</b> – for a burnt offering, and twelve goats for a sin offering,",
+   "h": "fbec181e"
+  },
+  "15b:10:3": {
+   "he": "כנגד י\"ב שבטים - דזהו קרבן ציבור בעבודה זרה פר לעולה ושעיר לחטאת בפרשת שלח לך:",
+   "en": "<b>Corresponding to the twelve tribes</b> – for this is the communal offering for idolatry, a bull for a burnt offering and a goat for a sin offering, in the portion <i>Shelaḥ Lekha</i>.",
+   "h": "c4c370b5"
+  },
+  "15b:11:1": {
+   "he": "שהכל בו - תורה ויראת חטא וגמילות חסדים:",
+   "en": "<b>In whom there is everything</b> – Torah, fear of sin and acts of kindness.",
+   "h": "ebf57ae8"
+  },
+  "15b:13:1": {
+   "he": "דאישתכח אישתכח - אותן שנשתכחו:",
+   "en": "<b>What was forgotten was forgotten</b> – those that were forgotten.",
+   "h": "bb13ae5a"
+  },
+  "15b:13:2": {
+   "he": "ודגמירי - אותן שלא שכחו הוו גמירי להו כמשה:",
+   "en": "<b>And what they learned</b> – those they did not forget, they knew like Moses.",
+   "h": "dc43b287"
+  },
+  "15b:15:1": {
+   "he": "ליבא דאימעוט - הלב נתמעט ולא היו יודעין להחזיר אותן ששכחו מתוך פלפול הלכה היאך (הלכה) והיו חלוקין בהן והלכו אחר המרובין:",
+   "en": "<b>The heart was diminished</b> – the heart was diminished, and they did not know how to restore those that they forgot through the dialectic of halakha, how the halakha is; and they were divided about them and followed the majority.",
+   "h": "a93155eb"
+  },
+  "15b:15:2": {
+   "he": "מגמר - לאותן שלא נשתכחו הוו גמירי להו כמשה:",
+   "en": "<b>They learned</b> – those that were not forgotten, they knew like Moses.",
+   "h": "8fadb08b"
+  },
+  "15b:16:1": {
+   "he": "דופי - קס\"ד דופי של חטא לא היה באשכולות שעמדו פרנסים של ישראל:",
+   "en": "<b>Blemish</b> – it initially entered his mind [that it means] no blemish of sin was in the <i>eshkolot</i>, who stood as leaders of Israel.",
+   "h": "287093ae"
+  },
+  "15b:17:1": {
+   "he": "גונח - פלניי\"ט בלע\"ז צועק מכאב לבו כמו גנוחי גנח באימיה דסיסרא (שופטים ה בתרגום):",
+   "en": "<b>Groaning</b> – <i>plaignant</i> in Old French: crying out from pain of his heart, as in “the mother of Sisera groaned” (Judges 5, in the Aramaic translation).",
+   "h": "18ab3ae8"
+  },
+  "15b:18:1": {
+   "he": "ליסטים מזויין - בהמה דקה אין יכולים לשומרה והולכת ורועה בשדות אחרים:",
+   "en": "<b>An armed bandit</b> – small livestock cannot be guarded, and it goes and grazes in others’ fields.",
+   "h": "489bde5a"
+  },
+  "15b:20:1": {
+   "he": "ורבנן - והנך רבנן ר' יהודה בר אילעאי ורבי יהודה בן בבא:",
+   "en": "<b>And the Rabbis</b> – and these Rabbis, Rabbi Yehuda bar Il’ai and Rabbi Yehuda ben Bava,",
+   "h": "c0defc3a"
+  },
+  "15b:20:2": {
+   "he": "בתר יוסף בן יועזר דרי דרי הוו - כלומר אחר יוסף בן יועזר הוו אלו לאחר דורות הרבה וקתני דלא מצאו בהן עון אלמא לא היה בהן דופי:",
+   "en": "<b>Lived many generations after Yosef ben Yo’ezer</b> – that is, these were many generations after Yosef ben Yo’ezer; and it teaches that they found no sin in them. Evidently there was no blemish in them.",
+   "h": "a9bb5239"
+  }
+ },
+ "review": {
+  "15b:17:1": "Old French gloss פלניי״ט – transliteration to be checked."
+ }
+}
