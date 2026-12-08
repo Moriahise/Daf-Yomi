@@ -1,0 +1,445 @@
+{
+ "work": "rashi",
+ "masechet": "temurah",
+ "teil": 4,
+ "range": "8-9",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-08",
+ "source": {
+  "title": "Rashi on Temurah",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "8a:1:1": {
+   "he": "בבכור נאמר לא תפדה - פדיון אין לו שיכנס הפדיון בקדושה והוא יצא לחולין:",
+   "en": "<b>Regarding a firstborn it is stated: “You shall not redeem”</b> – it has no redemption, such that the redemption money would enter into sanctity and it would go out to non-sacred status.",
+   "h": "0d837326"
+  },
+  "8a:1:2": {
+   "he": "אבל נמכר הוא - ונאכל בקדושה וזו היא קדושה שלא ישחטנו באיטליז ולא ישקלנו בליטרא:",
+   "en": "<b>But it may be sold</b> – and it is eaten in sanctity; and this is the sanctity: that he does not slaughter it in the market or weigh it by the <i>litra</i>.",
+   "h": "df75784b"
+  },
+  "8a:1:3": {
+   "he": "אימא סיפא - דקרא דלא תפדה:",
+   "en": "<b>Say the latter part</b> – of the verse “you shall not redeem.”",
+   "h": "68e406aa"
+  },
+  "8a:2:1": {
+   "he": "רישא דקרא בבעל מום - להכי דייקינן ונמכר הוא וסופיה דכתיב ואת דמם תזרוק בתם:",
+   "en": "<b>The first part of the verse is about a blemished animal</b> – this is why we infer “but it may be sold”; and its end, where it is written, “You shall sprinkle their blood” (Numbers 18:17), is about an unblemished one.",
+   "h": "61bde2bc"
+  },
+  "8a:4:1": {
+   "he": "בולד שפחתה - ואין יודע אי זה כהן ואי זה עבד:",
+   "en": "<b>With the offspring of his maidservant</b> – and it is not known which is the priest and which is the slave.",
+   "h": "622054a7"
+  },
+  "8a:4:2": {
+   "he": "משחררין זה את זה - כל אחד ואחד כותב אם אני הרב ואתה העבד הרי אתה בן חורין ויהיו מותרים שניהן בבת ישראל:",
+   "en": "<b>They free one another</b> – each one writes: “If I am the master and you are the slave, you are hereby a free man”; and both of them become permitted to [marry] a daughter of Israel.",
+   "h": "295e8757"
+  },
+  "8a:4:3": {
+   "he": "ושניהם אוכלין בתרומה - כל זמן שלא שחררו זה את זה דעבד כהן נמי אכיל בתרומה:",
+   "en": "<b>And both of them eat <i>teruma</i></b> – as long as they have not freed one another, for a priest’s slave also eats <i>teruma</i>.",
+   "h": "14e312f1"
+  },
+  "8a:4:4": {
+   "he": "וחולקין חלק אחד על הגורן - כלומר כששניהן ביחד נותנין להן תרומה בבית הגרנות אבל לאחד מהן אין חולקין עד שיבוא חבירו דשמא זה הוא העבד. וסבירא ליה להאי תנא דאין חולקין תרומה לעבד אלא אם כן רבו עמו דילמא אתי לאסוקיה ליוחסין:",
+   "en": "<b>And they receive one portion at the threshing floor</b> – that is, when both of them are together, they give them <i>teruma</i> at the threshing floors; but to one of them they do not give a portion until his fellow comes, for perhaps this one is the slave. And this <i>tanna</i> holds that one does not distribute <i>teruma</i> to a slave unless his master is with him, lest people come to elevate him to [priestly] lineage.",
+   "h": "fa3f5a06"
+  },
+  "8a:4:5": {
+   "he": "ובכורן - של הני תערובות אם נולד בכור בהמה בעדרן ירעה כו' כדמפרש:",
+   "en": "<b>And their firstborn</b> – of these mixed ones: if a firstborn animal is born in their flock, it grazes, etc., as it explains.",
+   "h": "fb9ebf5a"
+  },
+  "8a:5:1": {
+   "he": "מאי שנא דידן מדידהו דידן נמי - אין לו תקנה עד שיומם. והשתא מאן דקא מותיב לא אסיק אדעתיה סיפא דקתני יאכל במומו לבעלים ואילו דידן הוה יהבינן ליה לכהן במומו ורב נחמן משני לה הכי במסקנא דמילתא:",
+   "en": "<b>What is different between ours and theirs? Ours too</b> – has no remedy until it becomes blemished. And now the one who raises the objection did not consider the latter clause, which teaches, “it is eaten in its blemish by the owners,” whereas ours we would give to a priest in its blemish; and Rav Naḥman answers it this way at the conclusion of the matter.",
+   "h": "c9a75700"
+  },
+  "8a:5:2": {
+   "he": "אלא לאו בזמן המקדש - ודידן הוה יהבינן לכהן לאקרוביה ואילו דידהו זכי להו אע\"ג דכהן נמי חייבת בהמתו בבכורה כדאמרינן בבכורות בפרק שני במשנה (דף יג.) לא נפטרו אלא מפדיון הבן ופטר חמור הני ירעו משום דבשאר בכורות כהן אינו מפסיד כלום שמקריב הוא עצמו את אימורי בכור ואוכלו אבל הני דאיכא חד דזר אי הוי יהביה בכורם לאקרוביה תו לא אכלי מיניה דבכור תם בזמן המקדש אינו נאכל לזרים כדאמרינן באיזהו מקומן (זבחים דף נו:) הבכור נאכל לכהנים הלכך ירעה ולכשיסתאב יאכלנו במומו דכל חד וחד אמר לכהן אני כהן ובכור אני אוכלנו דכיון דנפל בו מום אין בו אלא איסור גזל והכא איסור גזל נמי ליכא דשמא זה כהן וזכה בו והמוציא מחבירו עליו הראייה:",
+   "en": "<b>Rather, is it not at the time of the Temple?</b> – and ours we would give to a priest to offer it, whereas theirs they acquire, even though a priest’s animal is also obligated in [the law of] the firstborn, as we say in Bekhorot, in the second chapter, in the mishna (13a): They were exempted only from the redemption of the [firstborn] son and the firstborn donkey. These graze, because with other firstborns a priest loses nothing, for he himself offers the sacrificial portions of the firstborn and eats it. But with these, where one is a non-priest, if they gave their firstborn to be offered, they could no longer eat from it, for an unblemished firstborn at the time of the Temple is not eaten by non-priests, as we say in <i>Eizehu Mekoman</i> (Zevaḥim 56b): The firstborn is eaten by priests. Therefore it grazes, and when it becomes blemished, he eats it in its blemish; for each one says to a priest, “I am a priest, and I will eat the firstborn.” For since it developed a blemish, there is only the prohibition of robbery in it; and here there is not even the prohibition of robbery, for perhaps this one is a priest and acquired it, and the burden of proof is on the one who seeks to extract from his fellow.",
+   "h": "c4a750af"
+  },
+  "8a:5:3": {
+   "he": "שפיר - משום הכי יש בידו כח לשהותו ולומר שמא כהן אני וזכיתי בו תחילה ולא אתננו לכהן ואמתין עד שאוכל לאוכלו:",
+   "en": "<b>It works out well</b> – for that reason he has the power to keep it and say, “Perhaps I am a priest and acquired it at the outset, and I will not give it to a priest, and I will wait until I can eat it.”",
+   "h": "431cb6d1"
+  },
+  "8a:5:4": {
+   "he": "אלא אי אמרת לית ליה - לכהן זכייה בבכור מחיים אמאי שבקינן ליה לאפקועיה ממזבח ליתי גזבר ולשקליה וליתביה לכהן מעליא דהא אין בו זכייה אלא ממזבח ואילך אלא ודאי אית ליה זכייה מחיים בבכור תם דהא ודאי בתם קמיירי דקתני ירעו עד שיסתאבו:",
+   "en": "<b>But if you say he does not have</b> – that the priest does not have acquisition of the firstborn while it is alive, why do we let him remove it from the altar? Let the treasurer come and take it and give it to a proper priest, for he has acquisition of it only from the altar onward! Rather, certainly he has acquisition of an unblemished firstborn while it is alive; for it certainly speaks of an unblemished one, since it teaches: “They graze until they become blemished.”",
+   "h": "a7c3e32c"
+  },
+  "8a:6:1": {
+   "he": "לעולם בזמן הזה - ומשום הכי ירעה דלא חזי להקרבה וזכה בו מחיים ודידן יהבינן להו לכהנים במומייהו דאע\"ג דהומם ומותר לזרים מיהו איסור גזל איכא אבל הנך תערובות ליכא איסור גזל דכל חד אומר אני כהן וזוכה אני בו וממון המוטל בספק הוא והמוציא מחבירו עליו הראיה:",
+   "en": "<b>In fact, nowadays</b> – and therefore it grazes, for it is not fit for sacrifice and he acquired it while alive. And ours we give to the priests in their blemish, for even though it became blemished and is permitted to non-priests, there is nevertheless the prohibition of robbery. But with these mixed ones there is no prohibition of robbery, for each one says, “I am a priest, and I acquire it,” and it is money whose status is uncertain, and the burden of proof is on the one who seeks to extract from his fellow.",
+   "h": "3a01ed36"
+  },
+  "8a:9:1": {
+   "he": "בהמתה - גבי עיר הנדחת כתיב (דברים יג) ואת בהמתה לפי חרב. בהמתה משמע בהמה דידה שאין לגבוה חלק בה:",
+   "en": "<b>“Its cattle”</b> – regarding an idolatrous city it is written: “and its cattle, with the edge of the sword” (Deuteronomy 13:16). “Its cattle” implies its own cattle, in which the Most High has no share.",
+   "h": "f39dfaba"
+  },
+  "8a:9:2": {
+   "he": "פרט לכסף מעשר שני שבה - ואליבא דמ\"ד מעשר שני ממון גבוה הוא:",
+   "en": "<b>Excluding the money of second tithe in it</b> – according to the one who says second tithe is the property of the Most High.",
+   "h": "9a770053"
+  },
+  "8a:10:1": {
+   "he": "אין עושין עיר הנדחת כו' - בפ\"ק דסנהדרין מפרש טעמא:",
+   "en": "<b>One does not make an idolatrous city, etc.</b> – in the first chapter of Sanhedrin it explains the reason.",
+   "h": "7a344b5a"
+  },
+  "8a:11:1": {
+   "he": "היינו בהמתה - דכהן אוכל את הבכור וישראל את המעשר ואין לגבוה חלק בהן:",
+   "en": "<b>That is “its cattle”</b> – for the priest eats the firstborn and the Israelite the tithe, and the Most High has no share in them.",
+   "h": "1ccb18c2"
+  },
+  "8a:11:2": {
+   "he": "שפיר - משום הכי איצטריך קרא למעוטיה דלא נפיק משללה ולא שלל שמים דהאי לאו שלל שמים הוא דזכה כהן בגוויה. ל\"א אלא פשיטא בתם והא ממעט לה מתורת בהמתה אלמא ממונא דכהן הוא ומיפרשא נמי כלישנא קמא דמדאיצטריך למכתב בהמתה ולא נפקא ליה משללה שמע מינה אית ליה לכהן זכייה בגויה מחיים:",
+   "en": "<b>It works out well</b> – for this reason a verse was needed to exclude it: for it does not go out [from the law] as “its spoil,” and not “spoil of Heaven,” for this is not spoil of Heaven, since the priest acquired it. Another version: Rather, it is obvious that it is about an unblemished one, and it excludes it from the category of “its cattle”; evidently it is the priest’s property. And it is also explained as in the first version: from the fact that it was necessary to write “its cattle” and it was not derived from “its spoil,” conclude from it that the priest has acquisition of it while alive.",
+   "h": "94eef83a"
+  },
+  "8a:14:1": {
+   "he": "לרבות קדשים קלים - שאם הפקיד שלמים או בכור או מעשר אצל חבירו וכפר ונשבע והודה משלם קרן וחומש וקרבן שבועת הפקדון לפי שהם ממונו וקרינא ביה וכחש בעמיתו:",
+   "en": "<b>To include offerings of lesser sanctity</b> – that if he deposited a peace offering, a firstborn or a tithe with his fellow, and [the fellow] denied it, swore and confessed, he pays the principal and the fifth and [brings] the offering for an oath on a deposit; for they are his property, and we apply to it: “and deal falsely with his neighbor” (Leviticus 5:21).",
+   "h": "91bca62b"
+  },
+  "8a:15:1": {
+   "he": "בן עזאי אומר לרבות שלמים - קאתי דודאי הן ממונו אבל מעשר לא דאיהו לאו ממונו הוא ולא יכול למוכרו חי ולא שחוט לא תם ולא בעל מום והכי מפרש בפרק ארבעה אבות נזיקין:",
+   "en": "<b>Ben Azzai says: [It comes] to include peace offerings</b> – which are certainly his property; but tithe, no, for it is not his property, and he cannot sell it alive or slaughtered, unblemished or blemished. And so it explains in the chapter <i>Arba’a Avot Nezikin</i>.",
+   "h": "2be272f2"
+  },
+  "8a:15:2": {
+   "he": "לא אמר בן עזאי אלא בבכור - שהפקיד [כהן בכורו] אצל אחר וכפר ונשבע (והודה) אבל שלמים לא היה ממונו הואיל וחיילא עלייהו קדושה שטעונין סמיכה ונסכים ותנופת חזה ושוק ומעשר נמי לא הואיל ואינו יכול למוכרו והכי מפרש בפרק קמא דנזיקין (ב\"ק דף יב:):",
+   "en": "<b>Ben Azzai said it only regarding a firstborn</b> – that [a priest] deposited [his firstborn] with another, and he denied it, swore (and confessed). But a peace offering is not his property, since sanctity takes effect on it, in that it requires placing hands, libations, and the waving of the breast and thigh; and tithe also not, since he cannot sell it. And so it explains in the first chapter of [tractate] <i>Nezikin</i> (Bava Kamma 12b).",
+   "h": "3d8c1afc"
+  },
+  "8a:16:1": {
+   "he": "הא דומיא דשלמים קתני - ושלמים בזמן הזה ליכא:",
+   "en": "<b>But it teaches it similar to peace offerings</b> – and peace offerings do not exist nowadays.",
+   "h": "d0b3d12b"
+  },
+  "8a:17:1": {
+   "he": "דאי בבעל מום הא דומיא דשלמים קתני - ושלמים ודאי שלמים תמימים קא מרבי דממונן הוא דאין בהן מעילה מחיים דבשלמא בבכור גבי כהן איכא לפלוגי בין תם לבעל מום משום דתם איכא למימר לא זכי ביה כהן אלא משלחן גבוה והיינו מהקטרת אימורים ובעל מום דלית ביה הקרבה זכי ליה רחמנא מיד אבל גבי שלמים דישראל ליכא למימר ישראל משלחן גבוה זכי הלכך לא שנא תמין לא שנא בעלי מומין מחיים זכי בהו:",
+   "en": "<b>For if it is about a blemished one, it teaches it similar to peace offerings</b> – and with peace offerings he certainly includes unblemished peace offerings, which are his property, for there is no misuse of them while alive. For granted, with a firstborn, regarding a priest, there is [reason] to distinguish between an unblemished and a blemished one: for an unblemished one one can say that the priest acquires it only from the table of the Most High, that is, from the burning of the sacrificial portions; and a blemished one, which is not offered, the Merciful One grants him immediately. But regarding peace offerings of an Israelite, one cannot say that an Israelite acquires from the table of the Most High; therefore, whether unblemished or blemished, he acquires them while alive.",
+   "h": "435a4bce"
+  },
+  "8a:17:2": {
+   "he": "אלא לאו בתם - וקא מיחייב לכופר [בבכור] קרבן שבועה אלמא ממונא דכהן הוא (ובבכור):",
+   "en": "<b>Rather, is it not about an unblemished one</b> – and it obligates the one who denies [a firstborn] in an offering for the oath? Evidently it is the priest’s property.",
+   "h": "ec99506f"
+  },
+  "8b:1:1": {
+   "he": "לעולם בתם - ולא קשיא לרב נחמן דהאי דזכי ביה כהן מחיים בבכור בחוצה לארץ עסקינן דסתמיה לאו להקרבה קאי אפי' בזמן בית המקדש ודומיא דשלמים הוא דאי מייתי ליה מצי לאקרוביה אבל סתמיה לאו להקרבה קאי:",
+   "en": "<b>In fact, about an unblemished one</b> – and it is not difficult for Rav Naḥman: for that the priest acquires it while alive [refers to] a firstborn outside Eretz Yisrael, which in general does not stand to be offered, even at the time of the Temple; and it is similar to peace offerings, for if he brings it he can offer it, but in general it does not stand to be offered.",
+   "h": "95a4c617"
+  },
+  "8b:1:2": {
+   "he": "ור' שמעון היא - דאמר לקמן בפ' אלו קדשים (תמורה דף כא.) אם באו בכורות תמימים מחוצה לארץ יקרבו אם באו אין לכתחילה לא:",
+   "en": "<b>And it is Rabbi Shimon</b> – who says below in the chapter <i>Elu Kodashim</i> (Temura 21a): If unblemished firstborns came from outside Eretz Yisrael, they are offered; if they came, yes; <i>ab initio</i>, no.",
+   "h": "7c8dfaa8"
+  },
+  "8b:2:1": {
+   "he": "דומיא דחטאת ואשם קתני - והאי חטאת ואשם בתמימים קמיירי דקתני אין זוכין בהן הכהנים בחייהן אבל לאחר שחיטה זוכין אלמא בבני הקרבה עסקינן:",
+   "en": "<b>It teaches it similar to a sin offering and a guilt offering</b> – and this sin offering and guilt offering speak of unblemished ones, for it teaches: The priests do not acquire them while alive, but after slaughter they acquire them. Evidently we are dealing with ones fit for sacrifice.",
+   "h": "50f4b11e"
+  },
+  "8b:4:1": {
+   "he": "לימא כתנאי - אי זכי כהן בבכור תם מחיים בזמן בית המקדש אי לא:",
+   "en": "<b>Shall we say it is like [a dispute between] <i>tanna’im</i></b> – whether a priest acquires an unblemished firstborn while alive at the time of the Temple, or not?",
+   "h": "5bc600b1"
+  },
+  "8b:5:1": {
+   "he": "מאי לאו הכי קאמר - תנא קמא בבית כהן אינו עושה תמורה על ידי בעלים אלא על ידי כהן אבל כהן ממיר בו דאית ליה זכייה בגויה:",
+   "en": "<b>Is it not that this is what it says?</b> – the first <i>tanna</i>: In the priest’s house, it does not effect substitution through the owners; but through the priest – the priest does substitute with it, for he has acquisition of it.",
+   "h": "64572f15"
+  },
+  "8b:6:1": {
+   "he": "לא - בפלוגתא דרבי יוחנן בן נורי ורבי עקיבא דמתני' קא מיפלגי וההיא הא אוקימנא בבכור בחוצה לארץ וקאמר תנא קמא כהן עושה בו תמורה משבא לידו דהא זכי ביה מחיים דסתמיה לאו להקרבה כרבי יוחנן בן נורי ור' שמעון כר' עקיבא דאע\"ג דאית ליה זכייה בגוויה אינו עושה תמורה על ידו דנפקא ליה מהקישא כדמפרש במתני' היכן קדושה חלה עליו כו'. <br>ע\"א עושה תמורה דישראל והכהן אינו עושה תמורה לא זה ולא זה:",
+   "en": "<b>No</b> – they disagree about the dispute of Rabbi Yoḥanan ben Nuri and Rabbi Akiva in the mishna. And that [baraita] we have established as referring to a firstborn outside Eretz Yisrael; and the first <i>tanna</i> says that the priest effects substitution with it once it comes into his hand, for he acquires it while alive, since in general it does not stand to be offered, in accordance with Rabbi Yoḥanan ben Nuri. And Rabbi Shimon is in accordance with Rabbi Akiva: even though he has acquisition of it, it does not effect substitution through him, for he derives it from the juxtaposition, as the mishna explains: Where does sanctity take effect on it, etc. Another explanation: [the substitution] of the Israelite is effective, and [that of] the priest is not – neither this nor that.",
+   "h": "30adf82d"
+  },
+  "8b:6:2": {
+   "he": "רבי שמעון בן אלעזר כו' זה וזה - כהן וישראל. מאי לאו דרב נחמן איכא בינייהו דהאי דקאמר תנא קמא אצל כהן אינו עושה תמורה דאית ביה זכייה בגוויה כרב נחמן ורבי שמעון לית ליה דרב נחמן לא דכולי עלמא לית להו דרב נחמן בבכור מעליא והכא בפלוגתא דרבי יוחנן בן נורי ורבי עקיבא פליגי ובבכור בחוצה לארץ ולהכי אמר ת\"ק דכהן אין עושה בו תמורה ור' שמעון כר' עקיבא.<br> ל\"א לימא כתנאי בכור אצל כהן אינו עושה תמורה לא ישראל ולא כהן ואמרי הכי מימר הוא דלא מימר הא זבוני מזבין ליה רבי שמעון בר אלעזר אומר כיון שבא ליד כהן זה וזה אינו עושה תמורה כלומר דאפילו זבוני לא מצי מזבין ליה דכל תנא בתרא לטפויי מילתא קאתי מאי לאו דרב נחמן איכא בינייהו דתנא קמא אית ליה דרב נחמן ור' אלעזר לית ליה דרב נחמן:",
+   "en": "<b>Rabbi Shimon ben Elazar, etc. – this and that</b> – the priest and the Israelite. Is it not that the [statement] of Rav Naḥman is [the difference] between them? That which the first <i>tanna</i> said, “with the priest it does not effect substitution,” [is because] he has acquisition of it, in accordance with Rav Naḥman; and Rabbi Shimon does not hold [the view] of Rav Naḥman. No: everyone does not hold [the view] of Rav Naḥman regarding a proper firstborn; and here they disagree about the dispute of Rabbi Yoḥanan ben Nuri and Rabbi Akiva, and about a firstborn outside Eretz Yisrael; and therefore the first <i>tanna</i> said that a priest does not effect substitution with it, and Rabbi Shimon is in accordance with Rabbi Akiva. Another version: Shall we say it is like [a dispute between] <i>tanna’im</i>: A firstborn with a priest does not effect substitution, neither [by] an Israelite nor [by] a priest; and they say thus: To substitute he cannot substitute, but to sell he may sell it. Rabbi Shimon ben Elazar says: Once it has come into the priest’s hand, this and that do not effect substitution – that is, he cannot even sell it, for each later <i>tanna</i> comes to add something. Is it not that the [statement] of Rav Naḥman is [the difference] between them? The first <i>tanna</i> holds [the view] of Rav Naḥman, and Rabbi Elazar does not hold [the view] of Rav Naḥman.",
+   "h": "d53fe6d2"
+  },
+  "8b:7:1": {
+   "he": "לא שנו אלא כהן לכהן - יכול למוכרו תמים:",
+   "en": "<b>They taught only [from] a priest to a priest</b> – that he may sell it unblemished.",
+   "h": "56961e0b"
+  },
+  "8b:7:2": {
+   "he": "בכור זה נתן לי כהן במומו - אבל כהן לכהן ליכא למימר הכי דכהן המביא בכור להראותו לחכם צריך להביא עדים שנפל בו אותו מום מאליו דאמרינן בבכורות בפרק כל פסולי המוקדשין (בכורות דף לה.) כל מומין הראוין לבא בידי אדם רועי ישראל נאמנים רועי כהנים אינם נאמנים דנחשדו כהנים על הבכורות:",
+   "en": "<b>“A priest gave me this firstborn in its blemish”</b> – but [from] a priest to a priest one cannot say this, for a priest who brings a firstborn to show it to a Sage must bring witnesses that that blemish occurred on its own; as we say in Bekhorot, in the chapter <i>Kol Pesulei HaMukdashin</i> (Bekhorot 35a): [Regarding] all blemishes that could come about by human hands, Israelite shepherds are believed, and priestly shepherds are not believed, for priests are suspected concerning firstborns.",
+   "h": "583ad375"
+  },
+  "8b:8:1": {
+   "he": "ומי שרי חכם הכי - אפי' הוי מום קבוע ומי שרי חכם את הבכור לישראל בלא כהן עמו:",
+   "en": "<b>And does a Sage permit it so?</b> – even if it is a permanent blemish, does a Sage permit the firstborn to an Israelite without a priest with him?",
+   "h": "1b6581be"
+  },
+  "8b:8:2": {
+   "he": "אלא אם כן כהן עמו - דשמא כשידע זה שמום קבוע הוא דלא הוי קדשים בחוץ אכיל ליה ולא חייש לגזילה דכהן הלכך בעינן כהן בהדיה ולא מצי למימר בכור זה נתן לי כהן במומו דאמרינן ליה אייתי לי ההוא כהן דיהביה לך דכל כמה דלא אייתי ליה לא שרינן ליה הבכור אלא א\"כ יהיב ליה כהן:",
+   "en": "<b>Unless a priest is with him</b> – for perhaps, when this one knew that it was a permanent blemish, so that it is not consecrated items [slaughtered] outside, he would eat it and not be concerned about robbing the priest. Therefore we require a priest with him, and he cannot say, “A priest gave me this firstborn in its blemish”; for we say to him, “Bring me that priest who gave it to you,” for as long as he does not bring him we do not permit the firstborn to him unless a priest gave it to him.",
+   "h": "680b1429"
+  },
+  "8b:9:1": {
+   "he": "היינו טעמא דישראל אסור - לקנות בכור תם מן הכהן משום דסתם בכור תם בזמן הזה נמכר בזול דבעי לוקח לשהוייה עד שיומם הילכך הוה האי כהן דמוזיל גבי ישראל נראה ככהן המסייע בבית הגרנות לזרות ולעמר כדי שיתנו לו התרומות והוי חילול השם דמחזי כמאן דשקיל לתרומה בתורת שכירות והאי כהן נמי מיחזי דמשום הכי מוזיל לישראל כי היכי דליתיב ליה בכורות שיוולדו לו בעדרו:",
+   "en": "<b>This is the reason an Israelite is forbidden</b> – to buy an unblemished firstborn from a priest: because an unblemished firstborn nowadays is generally sold cheaply, for the buyer must keep it until it becomes blemished. Therefore this priest, who sells cheaply to an Israelite, appears like a priest who helps at the threshing floors to winnow and to bind sheaves so that they will give him the <i>terumot</i>; and it is a desecration of the Name, for he appears like one who takes <i>teruma</i> as a wage. And this priest also appears to sell cheaply to the Israelite so that he will give him the firstborns that will be born in his flock.",
+   "h": "794cd5da"
+  },
+  "8b:10:1": {
+   "he": "ליכול מר דמברי - שבשר בכור בריאה לאכול משאר הבשר:",
+   "en": "<b>Let the Master eat what is healthy</b> – for the meat of a firstborn is healthier to eat than other meat.",
+   "h": "0395e61d"
+  },
+  "8b:10:2": {
+   "he": "מנא לכו הא - מי נתנו לכם הא אינכם כהנים:",
+   "en": "<b>From where do you have this?</b> – who gave it to you? You are not priests!",
+   "h": "305d48cb"
+  },
+  "8b:11:1": {
+   "he": "ולא סבירא לכו - דאסור לקנות בשר בכור מכהן דלמא מוזיל גבייכו ונראה ככהן המסייע:",
+   "en": "<b>And do you not hold</b> – that it is forbidden to buy the meat of a firstborn from a priest, lest he sell it cheaply to you, and it appears like a priest who helps?",
+   "h": "3012375c"
+  },
+  "8b:11:2": {
+   "he": "מיזבן זבנינן - וליכא למיחש למסייע דהא לא יהיב לן במתנה:",
+   "en": "<b>We bought it</b> – and there is no concern of [a priest] helping, for he did not give it to us as a gift.",
+   "h": "268a6ad8"
+  },
+  "8b:12:1": {
+   "he": "ליטפל - לטרוח בו לגדלו קודם שיתננו לכהן:",
+   "en": "<b>To take care of</b> – to bother with it, to raise it before giving it to a priest.",
+   "h": "a9c7043f"
+  },
+  "8b:12:2": {
+   "he": "ככהן המסייע - דהשתא הוי סיוע שמצילו מלטרוח בו בלבד שיתננו לו:",
+   "en": "<b>Like a priest who helps</b> – for now it is help, in that he spares him only from bothering with it, so that he will give it to him.",
+   "h": "78024a9a"
+  },
+  "8b:13:1": {
+   "he": "מוכחא מילתא - דהא מסייע הוא שהרי מיד מצילו מן הטורח והמזונות:",
+   "en": "<b>The matter is evident</b> – that he is helping, for he immediately spares him from the bother and the food.",
+   "h": "3fcbacfa"
+  },
+  "8b:14:1": {
+   "he": "מאי אמרת דלמא מוזיל כהן - כי היכי דניתיב ליה בכורות דידן ולא לכהן אחר:",
+   "en": "<b>What do you say? Perhaps the priest sells cheaply</b> – so that he will give him our firstborns and not to another priest?",
+   "h": "c5b4ded2"
+  },
+  "8b:14:2": {
+   "he": "לא - עביד הכי:",
+   "en": "<b>No</b> – he does not do so,",
+   "h": "4a8212e9"
+  },
+  "8b:14:3": {
+   "he": "דמסיק אדעתיה בוצינא - דהשתא טב מקרא דלמחר. בוצינא דלעת קטנה קרא דלעת גדולה. כלומר מוטב שאמכרנו בשויו דשמא אם אני מניח להם מן הדמים לא יועילו לי כלום ולא יתנו לי בכורות שלהן:",
+   "en": "<b>For he considers: A small gourd</b> – now is better than a large gourd tomorrow. <i>Butzina</i> is a small gourd; <i>kara</i> is a large gourd. That is: It is better that I sell it at its value, for perhaps if I leave them some of the price, it will not benefit me at all, and they will not give me their firstborns.",
+   "h": "babb217e"
+  },
+  "9a:2:1": {
+   "he": "מתני' טוב ברע - תמים של חולין לא יתפיס ברע של קדש ואם המר ימיר וגו' אלמא בעלי מומין עבדי תמורה. ואבעל מום חיילא תמורה דכתיב או רע בטוב דמשמע בעל מום דחולין בתם דהקדש:",
+   "en": "<b>Mishna: A good for a bad</b> – he may not designate an unblemished non-sacred animal for a bad consecrated one; “and if he shall at all change,” etc. Evidently blemished animals effect substitution. And substitution takes effect on a blemished animal, as it is written: “or a bad for a good,” which implies a blemished non-sacred animal for an unblemished consecrated one.",
+   "h": "d5464b09"
+  },
+  "9a:3:1": {
+   "he": "ואי זהו טוב ברע - כלומר איזהו רע דקדש דעביד תמורה שקדם הקדשו את מומו אבל קדם מומו את הקדשו לא עביד תמורה. ובגמרא מפרש מאי תלמודא:",
+   "en": "<b>And what is a good for a bad?</b> – that is, what is a bad consecrated animal that effects substitution? One whose consecration preceded its blemish; but if its blemish preceded its consecration, it does not effect substitution. And in the Gemara it explains what the derivation is.",
+   "h": "d56cc66b"
+  },
+  "9a:6:1": {
+   "he": "גמ' נכתוב לא ימיר אותו טוב ברע או רע בו - והוי משמע או רע לא ימיר לא בטוב ולא ברע:",
+   "en": "<b>Let it write: “He shall not change it, a good for a bad, or a bad for it”</b> – and it would imply: or a bad – he shall not change it, neither for a good nor for a bad.",
+   "h": "b7544745"
+  },
+  "9a:6:2": {
+   "he": "בטוב בתרא ל\"ל לומר לך טוב מעיקרו - שבשעה שהוקדש היה תמים ושוב נפל בו מום עושה תמורה:",
+   "en": "<b>Why do I need the latter “for a good”? To tell you: good from the outset</b> – that at the time it was consecrated it was unblemished and afterward a blemish occurred in it: it effects substitution.",
+   "h": "f63de4e1"
+  },
+  "9a:7:1": {
+   "he": "לא ימיר אותו ברע - והוי משמע דאיהו הוי טוב:",
+   "en": "<b>“He shall not change it for a bad”</b> – and it would imply that it is good.",
+   "h": "849b5a5b"
+  },
+  "9a:7:2": {
+   "he": "או רע - משמע או רע של חולין לא ימיר בטוב:",
+   "en": "<b>“Or a bad”</b> – implies: or a bad non-sacred one he shall not change for a good.",
+   "h": "7500a8d4"
+  },
+  "9a:8:1": {
+   "he": "טוב ברע - טוב של חולין ברע של קדש:",
+   "en": "<b>A good for a bad</b> – a good non-sacred animal for a bad consecrated one.",
+   "h": "f6b39c1d"
+  },
+  "9a:8:2": {
+   "he": "דעלויי מעלי ליה - להקדש לקי טוב בטוב מיבעיא:",
+   "en": "<b>Where he enhances it</b> – the consecrated property – he is flogged; [then] a good for a good, is it necessary [to state]?",
+   "h": "0f92273b"
+  },
+  "9a:9:1": {
+   "he": "אין עונשין מן הדין - ולהכי איצטריך קרא דמשום דין קל וחומר לא מלקינן ליה כי מימר טוב בטוב:",
+   "en": "<b>One does not punish on the basis of a logical inference</b> – and therefore a verse was needed; for on account of an a fortiori inference we do not flog him when he substitutes a good for a good.",
+   "h": "680a6019"
+  },
+  "9a:9:2": {
+   "he": "ואביי אמר לך האי לאו עונשין מן הדין הוא אלא אגלויי מילתא בעלמא היא - דהיכא דגלי קרא דלקי אטוב דחולין כי מימר ליה ברע דקדש גלי נמי דאי מימר ליה בטוב דקדש לקי:",
+   "en": "<b>And Abaye would say to you: This is not punishing on the basis of a logical inference, but merely revealing the matter</b> – for where the verse revealed that he is flogged for a good non-sacred animal when he substitutes it for a bad consecrated one, it also revealed that if he substitutes it for a good consecrated one he is flogged.",
+   "h": "e6cfa2ef"
+  },
+  "9a:9:3": {
+   "he": "דמי גרע טוב מרע - כלומר מי גרע טוב דקדש מרע דקדש כי היכי דרע דקדש כי מחליף ליה לקי ה\"ה לטוב דקדש דרחמנא לא קפיד אלא דלא יחליף מידי דקדש:",
+   "en": "<b>For is a good inferior to a bad?</b> – that is, is a good consecrated animal inferior to a bad consecrated animal? Just as when he exchanges a bad consecrated animal he is flogged, the same applies to a good consecrated animal; for the Merciful One is particular only that he not exchange anything consecrated.",
+   "h": "8b16decd"
+  },
+  "9a:10:1": {
+   "he": "חילוף משמע ע\"י ב' אנשים ולא בעי ולא ימיר דמי גרע של עצמו משל אחרים:",
+   "en": "<b>Exchange implies [an act] by two people</b> – and it does not require “nor change it,” for is one’s own [property] inferior to that of others?",
+   "h": "da258b09"
+  },
+  "9a:11:1": {
+   "he": "חילוף תצא זו ותכנס זו - והתם אע\"ג דלא אהני מידי דהקדש תם אינו יוצא לחולין אפ\"ה לילקי הואיל ונתכוין להוציא הקדש לחולין:",
+   "en": "<b>Exchange [means]: let this go out and that enter</b> – and there, even though nothing was effective, for unblemished consecrated property does not go out to non-sacred status, even so he should be flogged, since he intended to take consecrated property out to non-sacred status.",
+   "h": "3dbb4164"
+  },
+  "9a:14:1": {
+   "he": "מתני' ממירין אחד - של חולין:",
+   "en": "<b>Mishna: One may substitute one</b> – non-sacred animal",
+   "h": "2133e3ac"
+  },
+  "9a:14:2": {
+   "he": "בשנים - דקדש ואומר הרי זו תחת אלו:",
+   "en": "<b>For two</b> – consecrated ones, and say, “This is in place of these”;",
+   "h": "8ee5606a"
+  },
+  "9a:14:3": {
+   "he": "ושנים - דחולין באחד דקדש הרי אלו תחת זו:",
+   "en": "<b>And two</b> – non-sacred ones for one consecrated: “These are in place of this.”",
+   "h": "7c8d9cda"
+  },
+  "9a:14:4": {
+   "he": "מה הוא מיוחד - דכתיב הוא:",
+   "en": "<b>Just as “it” is distinct</b> – for “it” is written.",
+   "h": "e1f34c2c"
+  },
+  "9a:17:1": {
+   "he": "גמ' והא טעמיה דר' שמעון - במתניתין משום האי קרא הוא דוהיה הוא ותמורתו:",
+   "en": "<b>But the reason of Rabbi Shimon</b> – in the mishna is on account of this verse, “then both it and that for which it is changed.”",
+   "h": "264e027b"
+  },
+  "9a:19:1": {
+   "he": "ומשנינן אמר ר' שמעון בן לקיש מודה רבי שמעון שממירין וחוזרין וממירין - בהמה אחרת באותה בהמה ראשונה דהקדיש ואפילו עד מאה:",
+   "en": "<b>And we answer: Rabbi Shimon ben Lakish said: Rabbi Shimon concedes that one may substitute and substitute again</b> – another animal for that same first animal that he consecrated, even up to a hundred.",
+   "h": "5b5be82d"
+  },
+  "9a:19:2": {
+   "he": "מאי טעמא דקדושה ראשונה דהקדש ראשון להיכן הלכה - שלא יתפיס עוד אחרת בקדושתו עד אלף. לשון אחר אמר רבי דגרסינן מעיקרא אמר להן רבי שמעון מן והיה הוא ותמורתו וכי חזא דדרשי רבנן מבהמה בבהמה אמר להן איהו מהתם נמי מצינא למילף טעמא דידי ור' שמעון בן לקיש מימרא דנפשיה קאמר ולא לתרוצי הך פירכא אתא:",
+   "en": "<b>What is the reason? For the first sanctity – of the first consecration – where has it gone?</b> – that he should not cause sanctity to take hold of another through it, [even] up to a thousand. Another version: Rabbi said – for we read at first: Rabbi Shimon said to them, from “then both it and that for which it is changed”; and when he saw that the Rabbis interpret from “beast for beast,” he said to them: From there too I can derive my reason. And Rabbi Shimon ben Lakish stated his own statement, and did not come to answer that objection.",
+   "h": "14fbeea4"
+  },
+  "9b:1:1": {
+   "he": "והומם - הראשון:",
+   "en": "<b>And it became blemished</b> – the first.",
+   "h": "0a31345b"
+  },
+  "9b:1:2": {
+   "he": "וחיללו על אחר ונתכפר באשם אחר - אחר שאבד אשם שני זה שחילל הראשון עליו ונתכפר באחר ואח\"כ נמצא זה:",
+   "en": "<b>And he transferred its sanctity onto another, and he gained atonement through another guilt offering</b> – after this second guilt offering, onto which he transferred the first, was lost, he gained atonement through another, and afterward this one was found.",
+   "h": "838d8082"
+  },
+  "9b:1:3": {
+   "he": "וניתק לעולה - דאשם שכיפרו בעליו באחר סתמיה לשם עולת נדבת צבור קאי דהיינו מן המותרות דמדרש יהוידע הכהן בפ' ולד חטאת (לקמן תמורה דף כג:):",
+   "en": "<b>And it was redirected to a burnt offering</b> – for a guilt offering whose owners gained atonement through another generally stands as a communal gift burnt offering, that is, from the surplus, from the interpretation of Jehoiada the priest, in the chapter <i>Valad Ḥattat</i> (below, Temura 23b).",
+   "h": "a51cd303"
+  },
+  "9b:1:4": {
+   "he": "מהו שימירו בו - מי אמרינן כיון דמכח קמא אתא אין ממירין בו דהא המיר בראשון או דלמא כיון דגופא אחרינא הוא וקדושה אחריתי היא דכי המיר בקמא הוה אשם והאי הוה עולה הלכך ממירין:",
+   "en": "<b>What is [the law]: may one substitute with it?</b> – do we say, since it comes by virtue of the first, one may not substitute with it, for he already substituted with the first? Or perhaps, since it is another body and another sanctity – for when he substituted with the first it was a guilt offering, and this one is a burnt offering – therefore one may substitute?",
+   "h": "58ddeb94"
+  },
+  "9b:2:1": {
+   "he": "אי שני גופין וקדושה אחת מיבעיא ליה - דמי אמרינן כיון דגופא אחרינא הוה מימר או דלמא כיון דקדושה אחת היא לא מימר:",
+   "en": "<b>If his dilemma is about two bodies and one sanctity</b> – do we say, since it is another body he may substitute, or perhaps, since it is one sanctity he may not substitute?",
+   "h": "54583a6a"
+  },
+  "9b:2:2": {
+   "he": "אי הכי מיבעיא ליה תיבעי ליה בלא נתכפר - דהכי איבעי ליה למימר הפריש אשם להתכפר בו והמיר בו והומם הראשון וחיללו על אחר מהו שימיר בזה האחר כיון דגופא אחרינא הוא מימר או דלמא כיון דמכח קמא אתא וחדא קדושה דקמא הוה אשם והאי נמי אשם לא מימר ולמה לי למימר נתכפר באחר:",
+   "en": "<b>If so, his dilemma should be without atonement</b> – for so he should have said: He separated a guilt offering to gain atonement through it and substituted with it, and the first became blemished and he transferred it onto another: may he substitute with this other one? Since it is another body, he may substitute; or perhaps, since it comes by virtue of the first and it is one sanctity – the first was a guilt offering and this one too is a guilt offering – he may not substitute. And why do I need to say “he gained atonement through another”?",
+   "h": "7cc79e7a"
+  },
+  "9b:3:1": {
+   "he": "ואי ב' קדושות וגוף אחד - קא מיבעיא ליה תיבעי ליה בלא הומם וחיללו והכי ליתני הפריש אשם והמיר בו ואבד הראשון ונתכפר באשם אחר שהפריש מעדרו ונמצא הראשון וניתק לעולה דהוה ליה גוף אחד ושתי קדושות מהו מי אמר כיון דחד גופא הוא דמספקא ליה ולהכי קא מתמה אמאי קתני תרתי:",
+   "en": "<b>And if his dilemma is about two sanctities and one body</b> – his dilemma should be without “it became blemished and he transferred it.” And so he should teach: He separated a guilt offering and substituted with it, and the first was lost, and he gained atonement through another guilt offering that he separated from his flock; and the first was found and redirected to a burnt offering, so that it is one body and two sanctities: what is [the law]? Do we say, since it is one body...? For he is uncertain; and that is why he wonders why it teaches two.",
+   "h": "14e82341"
+  },
+  "9b:4:1": {
+   "he": "חדא מגו חדא - כלומר אם תמצא לומר קאמר וחדא בעיא היא והכי קאמר הפריש אשם והמיר בו והומם וחיללו דהוה ליה האי גוף שני וקדושה אחת מהו:",
+   "en": "<b>One within the other</b> – that is, he says “if you say,” and it is one dilemma. And this is what he says: He separated a guilt offering and substituted with it, and it became blemished and he transferred it, so that this is a second body and one sanctity: what is [the law]?",
+   "h": "0863cfdd"
+  },
+  "9b:4:2": {
+   "he": "ואם תימצי לומר - הכא כיון דקדושה אחת היא אינו מימר (משום דבההיא קדושה) איתמר בה ואינו מימר בה פעם אחרת:",
+   "en": "<b>And if you say</b> – here, since it is one sanctity, he may not substitute, (because with that sanctity) it was substituted, and he may not substitute with it again,",
+   "h": "edfb3a2e"
+  },
+  "9b:4:3": {
+   "he": "שני גופין ושתי קדושות מהו - כגון אבד שני זה מתכפר באחר ושני ניתק לעולה כשנמצא מהו כיון דהשתא שני הוא וקדושה אחרת היא מימר או דלמא סוף סוף מכח קמא אתא ואינו מימר. בלישנא אחרינא ירושלמי גרסי' לה ותרתי קבעי הפריש אשם והמיר בו והומם וחיללו על אחר מהו שימיר בו דהוי ליה שני גופין וקדושה אחת ומספקא ליה כדפרישית בלישנא דלעיל או שלא הומם אלא (אם) נתכפר באחר וניתק זה לעולה כשנמצא והוה ליה שתי קדושות וגוף אחד מהו שימיר ופירושא כדפרישית:",
+   "en": "<b>Two bodies and two sanctities, what is [the law]?</b> – for example, this second one was lost, he gained atonement through another, and the second was redirected to a burnt offering when it was found: what is [the law]? Since now it is a second [body] and it is another sanctity, he may substitute; or perhaps ultimately it comes by virtue of the first, and he may not substitute. In another version, Jerusalem, they read it [as] he asks two [things]: He separated a guilt offering and substituted with it, and it became blemished and he transferred it onto another: may he substitute with it? For it is two bodies and one sanctity, and he is uncertain, as I explained in the version above. Or where it did not become blemished, but he gained atonement through another, and this one was redirected to a burnt offering when it was found, so that it is two sanctities and one body: may he substitute? And its explanation is as I explained.",
+   "h": "f2629c3d"
+  },
+  "9b:7:1": {
+   "he": "אמר (ליה) אביי הדין קמיבעיא - אי זו מהן הויא עיקר שאלתו אי קדושה אחרת באותו הגוף כו' כדפרישית דהיינו גוף אחד ושתי קדושות לא ניבעי הומם וחיללו כו' ורבי אבין חדא מגו חדא קא מיבעיא ליה ואת\"ל קאמר. והשתא להאי לישנא לא בעי מידי משני גופים ושתי קדושות אלא ה\"ק אם תימצי לומר גוף אחד באותה קדושה כו' ולהאי לישנא חשיב שני גופין וקדושה אחת חדא טפי משתי קדושות וגוף אחד:",
+   "en": "<b>Abaye said: This is what he asks</b> – which of them is the main point of his question? If [it is about] another sanctity in the same body, etc., as I explained, that is, one body and two sanctities, he should not ask [about] “it became blemished and he transferred it,” etc. And Rabbi Avin asks one within the other, saying “if you say.” And now, according to this version, he asks nothing about two bodies and two sanctities; rather, this is what he says: If you say one body in the same sanctity, etc. And according to this version, he counts two bodies and one sanctity as one [step] more than two sanctities and one body.",
+   "h": "eafa0e04"
+  },
+  "9b:11:1": {
+   "he": "ואין הקדש שני מוסיף חומש - והיינו הקדש שני כגון שהומם הראשון וחיללו על אחר והוי האי אחר הקדש שני ואם הומם וחיללו אינו מוסיף עליו חומש ותמורה נמי הויא הקדש שני:",
+   "en": "<b>And a second consecration does not add a fifth</b> – and this is a second consecration, for example where the first became blemished and he transferred it onto another, and this other is a second consecration; and if it became blemished and he redeemed it, he does not add a fifth for it. And substitution is also a second consecration.",
+   "h": "c7ddea77"
+  },
+  "9b:13:1": {
+   "he": "הפריש אשם להתכפר בו כו' - כדלעיל דהוו להו שני גופים ושתי קדושות מהו:",
+   "en": "<b>He separated a guilt offering to gain atonement through it, etc.</b> – as above, so that they are two bodies and two sanctities: what is [the law]?",
+   "h": "36ec79f2"
+  },
+  "9b:14:1": {
+   "he": "מאי קא מיבעיא ליה - לרבי אבין דסלקא אדעתין דבעיא דר' אבין לאו שני גופין ושתי קדושות בעי אלא בתרי מילי פליג מילתיה דקמייתא הוו שני גופין וקדושה אחת ואידך נתכפר באשם אחר כלומר שלא הומם הראשון אלא שאבד ונתכפר באחר ונמצא זה וניתק לעולה דהוו להו שתי קדושות וגוף אחד מהו הלכך פריך אביי הי מינייהו עיקר בעיא דר' אבין ליבעי להדיא ולישמע אידך מינה:",
+   "en": "<b>What is his dilemma?</b> – Rabbi Avin’s; for it enters our mind that Rabbi Avin’s dilemma is not about two bodies and two sanctities, but that his statement divides into two matters: the first is two bodies and one sanctity, and the other is “he gained atonement through another guilt offering,” that is, the first did not become blemished but was lost, and he gained atonement through another, and this one was found and redirected to a burnt offering, so that it is two sanctities and one body: what is [the law]? Therefore Abaye objects: Which of them is the main point of Rabbi Avin’s dilemma? Let him ask it explicitly, and we would learn the other from it.",
+   "h": "c412f3a0"
+  },
+  "9b:14:2": {
+   "he": "אי שני גופין וקדושה אחת קמיבעיא ליה תיבעי ליה בלא נתכפר - באחר אלא הומם הראשון וחיללו והוסיף עליו חומש דחומש לא שייך בקדשי מזבח בלא מום דהא תם לא נפיק לחולין והומם האי שני מהו כלומר מי אמרינן כיון דקדושה אחת היא אינו מוסיף בה חומש אחרינא או דילמא כיון דב' גופין נינהו מוסיף בה חומש וכי אמר ר' יהושע הקדש שני אינו מוסיף ביה חומש כגון מתפיס בעל מום לבדק הבית וחיללו בבעל מום אחר דהאי לא מחדש בה מידי אבל הכא דמתפיס תם בבעל מום דהאי חזי למזבח הקדש שני קרינן ביה דההוא קמא לא חזי אלא לדמי והאי חזי למזבח וקדושה חדשה היא:",
+   "en": "<b>If his dilemma is about two bodies and one sanctity, his dilemma should be without atonement</b> – through another; rather, the first became blemished and he transferred it and added a fifth for it – for a fifth does not apply to consecrations for the altar without a blemish, since an unblemished one does not go out to non-sacred status – and this second one became blemished: what is [the law]? That is, do we say, since it is one sanctity, he does not add another fifth for it; or perhaps, since they are two bodies, he adds a fifth for it? And when Rabbi Yehoshua said that a second consecration does not add a fifth, that is, for example, where one designates a blemished animal for Temple maintenance and redeems it onto another blemished animal, for this renews nothing in it. But here, where he designates an unblemished animal [in place of] a blemished one, and this one is fit for the altar, we call it a second consecration: for the first was fit only for its value, and this one is fit for the altar, and it is a new sanctity.",
+   "h": "bfbf07e9"
+  },
+  "9b:15:1": {
+   "he": "אי שתי קדושות וגוף אחד מיבעיא ליה תיבעי ליה בלא הומם - קודם שאבד אלא אבד והפריש אחרת ונתכפר בו ונמצא הראשון וניתק לעולה מהו מי אמרינן הקדש שני הוא שהרי נתכפר באחר וזה טפל לו ואם הומם ובא לחללו לא יוסיף עליו חומש או דלמא כיון דשתי קדושות נינהו ה\"ל הקדש ראשון לענין זה ומוסיף חומש:",
+   "en": "<b>If his dilemma is about two sanctities and one body, his dilemma should be without “it became blemished”</b> – before it was lost; rather, it was lost, and he separated another and gained atonement through it, and the first was found and redirected to a burnt offering: what is [the law]? Do we say it is a second consecration, for he gained atonement through another and this one is secondary to it, so that if it became blemished and he came to redeem it, he would not add a fifth for it? Or perhaps, since they are two sanctities, it is a first consecration in this respect, and he adds a fifth?",
+   "h": "929346e7"
+  },
+  "9b:16:1": {
+   "he": "חדא מגו חדא - כלומר סיפא דבעייא דרבי אבין ארישא דמילתא קאי ולאו מילתא אחריתי היא אלא שני גופין ושתי קדושות בעי:",
+   "en": "<b>One within the other</b> – that is, the latter part of Rabbi Avin’s dilemma refers to the first part of the matter and is not a separate matter; rather, he asks about two bodies and two sanctities.",
+   "h": "35be31cf"
+  },
+  "9b:16:2": {
+   "he": "ואם תמצא לומר קאמר - אם תמצא לומר היינו חדא מגו חדא:",
+   "en": "<b>He says “if you say”</b> – “if you say” is “one within the other.”",
+   "h": "fc64e6a8"
+  },
+  "9b:16:3": {
+   "he": "מהו - מי אמרי' כיון דשני גופין ושתי קדושות נינהו לא מיקרי הקדש שני ומוסיף חומש דהא בהא קדושה והאי גופא לא אתוסף חומשו או דלמא סוף סוף מכח קמא אתא (מעיקרא) והקדש שני הוא לגבי חומש. לישנא אחרינא ירושלמי וכלישנא בתרא דלעיל דבעיא דרבי אבין גבי תמורה גרסי' לה נמי הכא ופירושי מפרש:",
+   "en": "<b>What is [the law]?</b> – do we say, since they are two bodies and two sanctities, it is not called a second consecration and he adds a fifth, for with this sanctity and this body its fifth was not added? Or perhaps ultimately it comes by virtue of the first (at the outset), and it is a second consecration with regard to the fifth? Another version, Jerusalem: and like the last version above, that Rabbi Avin’s dilemma is about substitution, they read it here too, and the explanations are explained.",
+   "h": "bb9e08f9"
+  }
+ }
+}
