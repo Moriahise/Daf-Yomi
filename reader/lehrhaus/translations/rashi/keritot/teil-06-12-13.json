@@ -1,0 +1,483 @@
+{
+ "work": "rashi",
+ "masechet": "keritot",
+ "teil": 6,
+ "range": "12-13",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-09",
+ "source": {
+  "title": "Rashi on Keritot",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "12a:3:1": {
+   "he": "אדם נאמן על עצמו - בדברים שיש בהם כפרה לא מימנע לאיתויי חטאת להתכפר נגד קונו:",
+   "en": "<b>A person is believed about himself</b> – in matters in which there is atonement, he would not refrain from bringing a sin offering to gain atonement before his Creator.",
+   "h": "9d3b1712"
+  },
+  "12a:3:2": {
+   "he": "מיגו דאי בעי כו' - אם היה רוצה לשקר יכול לומר מזיד הייתי ומה שאמרתי לא אכלתי לא אכלתי שוגג אלא מזיד:",
+   "en": "<b>A <i>migo</i>: for if he wished, etc.</b> – if he wished to lie, he could say, “I was intentional”; and what I said, “I did not eat” – I did not eat unwittingly, but intentionally.",
+   "h": "047e1032"
+  },
+  "12a:4:1": {
+   "he": "לטומאה - כגון אמרו לו נטמאת ומיד באת למקדש:",
+   "en": "<b>Regarding impurity</b> – for example, they said to him: “You became impure, and immediately you came into the Temple.”",
+   "h": "cff02d1d"
+  },
+  "12a:5:1": {
+   "he": "טומאה ישנה - אתמול נטמאת והיום נכנסת:",
+   "en": "<b>Old impurity</b> – “Yesterday you became impure, and today you entered.”",
+   "h": "f96b7eda"
+  },
+  "12a:5:2": {
+   "he": "טומאה חדשה - ליכא משום מיגו דטבלתי ליכא למימר דהאמרו לו בשעת טומאה נכנסת ואי נמי טבלת לא העריב שמשך וטבול יום הנכנס למקדש בשוגג חייב חטאת כדאמר במנחות בהקומץ רבה (מנחות דף כז:) מחוסר כיפורים שנכנס למקדש חייב חטאת ואין צריך לומר טבול יום וליכא למימר נמי מזיד דבעי' דליתרץ דיבוריה ואי הוה אמר להו לא נכנסתי הוה מתרץ דיבוריה לא נכנסתי שוגג אלא מזיד אבל כיון דאמר להו לא נטמאתי כי אמר נמי לא נטמאתי שוגג אלא מזיד לא מיפטר מקרבן דטומאה לא איכפת לן אי שוגג אי מזיד הוה דביאת מקדש הואי שוגג:",
+   "en": "<b>New impurity</b> – there is no [argument of] <i>migo</i>: “I immersed” one cannot say, for they told him, “At the time of the impurity you entered”; and even if you immersed, your sun had not set, and one who immersed that day who enters the Temple unwittingly is liable to a sin offering, as it says in Menaḥot, in <i>HaKometz Rabba</i> (Menaḥot 27b): One who lacks atonement who entered the Temple is liable to a sin offering, and needless to say, one who immersed that day. And one also cannot say “intentionally,” for we require that his statement be reconcilable; and had he said to them, “I did not enter,” his statement would be reconcilable: “I did not enter unwittingly, but intentionally.” But since he said to them, “I did not become impure,” when he also says, “I did not become impure unwittingly, but intentionally,” he is not exempt from the offering; for regarding the impurity we do not care whether it was unwitting or intentional, [since] the entry to the Temple was unwitting.",
+   "h": "22930f48"
+  },
+  "12a:7:1": {
+   "he": "נטמאת - ובאת למקדש:",
+   "en": "<b>You became impure</b> – and came into the Temple.",
+   "h": "6a8a6b86"
+  },
+  "12a:7:2": {
+   "he": "פטור - כדאמר לקמן והתודה מודה בדבר חייב שאינו מודה בדבר פטור:",
+   "en": "<b>He is exempt</b> – as it says below: “And he shall confess” (Leviticus 5:5) – one who admits the matter is liable; one who does not admit the matter is exempt.",
+   "h": "b9b5f9a7"
+  },
+  "12a:8:1": {
+   "he": "לעולם טעמייהו דרבנן משום מיגו - ובטומאה ישנה הוא דפליגי. והכי קתני גרסינן:",
+   "en": "<b>Actually, the reason of the Rabbis is because of <i>migo</i></b> – and it is with old impurity that they disagree. And we read: “And so it teaches.”",
+   "h": "1a1ed06b"
+  },
+  "12a:8:2": {
+   "he": "א\"ה - גבי טומאה בהא פליגי דר' מאיר לית ליה מיגו ורבנן אית להו מיגו היינו חלב דמתני' ותרתי למה לי:",
+   "en": "<b>If so</b> – that regarding impurity they disagree about this, that Rabbi Meir does not hold of <i>migo</i> and the Rabbis hold of <i>migo</i>, that is [the same as] the fat of the mishna; and why do I need two?",
+   "h": "a49b1ab3"
+  },
+  "12a:9:1": {
+   "he": "אכלת חלב - אית להו לרבנן מיגו משום דמתריץ דיבוריה כו' אבל טומאה דליכא למימר לא נטמאתי שוגג אלא מזיד אימא לא מיתריץ דיבוריה קמ\"ל דמיתריץ בגוונא אחריתי לא עמדתי בטומאתי:",
+   "en": "<b>You ate fat</b> – the Rabbis hold of <i>migo</i>, because his statement is reconcilable, etc. But [with] impurity, where one cannot say, “I did not become impure unwittingly, but intentionally,” say his statement is not reconcilable. It teaches us that it is reconcilable in another way: “I did not remain in my impurity.”",
+   "h": "2dc035ec"
+  },
+  "12a:10:1": {
+   "he": "והתודה - אשר חטא עליה גבי טומאת מקדש כתיב בויקרא:",
+   "en": "<b>“And he shall confess”</b> – “that he has sinned in it” (Leviticus 5:5); it is written regarding the impurity of the Temple, in <i>Vayikra</i>.",
+   "h": "c7068c8f"
+  },
+  "12a:12:1": {
+   "he": "מודים חכמים לר' יהודה - ופליגי אדר\"מ בחלבין כגון אכלת חלב והוא אומר לא אכלתי ובביאת מקדש אמרו לו נכנסת למקדש טמא והוא אומר לא נכנסתי:",
+   "en": "<b>The Rabbis concede to Rabbi Yehuda</b> – and they disagree with Rabbi Meir regarding fats, for example: “You ate fat,” and he says, “I did not eat”; and regarding entry to the Temple: they said to him, “You entered the Temple impure,” and he says, “I did not enter.”",
+   "h": "222f6cd1"
+  },
+  "12a:12:2": {
+   "he": "אבל בטומאה - כגון היכא דאמר לא נטמאתי לא מודו ליה ולא סבירא להו דפטור. אלמא טעמייהו דרבנן משום מיגו דמיתריץ דיבוריה כגון לא עשיתי שוגג אלא מזיד אבל גבי לא נטמאתי דליכא למימר לא נטמאתי לא מודו לר' יהודה ואיפשיט בעיין דטעמא משום מיגו ותו לא מידי:",
+   "en": "<b>But regarding impurity</b> – for example, where he said, “I did not become impure,” they do not concede to him and do not hold that he is exempt. Evidently, the reason of the Rabbis is because of <i>migo</i>, that his statement is reconcilable, for example, “I did not do it unwittingly, but intentionally”; but regarding “I did not become impure,” where one cannot say “I did not become impure [unwittingly],” they do not concede to Rabbi Yehuda. And our dilemma is resolved, that the reason is because of <i>migo</i>, and nothing more.",
+   "h": "231d74c9"
+  },
+  "12b:2:1": {
+   "he": "אמר רבינא לעולם - טעמא משום מיגו בחלבין ובביאת מקדש איכא מיגו דלא נכנסתי שוגג אלא מזיד וגבי טומאה דלא מודו ליה משום דליכא מיגו ואע\"ג דשייך ביה קרבן ואיכא טומאה ישנה דלית בה מיגו כגון אמרו לו אכלת קדשים כו':",
+   "en": "<b>Ravina said: Actually</b> – the reason is because of <i>migo</i>: with fats and with entry to the Temple there is a <i>migo</i>, “I did not enter unwittingly, but intentionally.” And regarding impurity, they do not concede to him because there is no <i>migo</i>; even though an offering applies to it, there is old impurity in which there is no <i>migo</i>, for example: they said to him, “You ate consecrated food,” etc.",
+   "h": "213793ef"
+  },
+  "12b:2:2": {
+   "he": "ל\"א מודים חכמים לר\"י בחלבין ובביאת מקדש - דשייך בהו קרבן אבל בטומאה גרידתא בלא ביאת מקדש דליכא קרבן לא מודו ליה:",
+   "en": "<b>Another version: The Rabbis concede to Rabbi Yehuda regarding fats and entry to the Temple</b> – where an offering applies to them; but with mere impurity, without entry to the Temple, where there is no offering, they do not concede to him.",
+   "h": "842c6922"
+  },
+  "12b:2:3": {
+   "he": "בטומאה - ונגע בטהרות:",
+   "en": "<b>Regarding impurity</b> – and he touched pure items.",
+   "h": "40b1cc58"
+  },
+  "12b:2:4": {
+   "he": "ובמאי עסקינן אי בטומאה ישנה כו' - אלא מדפסיק ותני דלא מודו ליה בשום טומאה שמע מינה טעמא לאו משום מיגו דהא בטומאה ישנה איכא מיגו אלא טעמא משום דאדם נאמן על עצמו הילכך היכא דאיכא קרבן הכי אבל בטומאה גרידתא לא:",
+   "en": "<b>And what are we dealing with? If with old impurity, etc.</b> – but since it states categorically that they do not concede to him regarding any impurity, conclude from it that the reason is not because of <i>migo</i>, for with old impurity there is a <i>migo</i>; rather, the reason is that a person is believed about himself. Therefore, where there is an offering, so; but with mere impurity, no.",
+   "h": "2dec715f"
+  },
+  "12b:2:5": {
+   "he": "וקפריך הש\"ס <b>במאי</b> - טומאה עסקינן דליכא מיגו אי בטומאה ישנה האיכא מיגו ואמאי לא מודו ליה בישנה:",
+   "en": "<b>And the Gemara asks: With what</b> – impurity are we dealing, where there is no <i>migo</i>? If with old impurity, there is a <i>migo</i>; so why do they not concede to him regarding old [impurity]?",
+   "h": "87cbc598"
+  },
+  "12b:2:6": {
+   "he": "אמר רבינא לעולם - איכא ישנה דלית בה מיגו וכגון דאמרו לו נטמאת אתמול ואכלת היום קדשים דהיינו טומאת הגוף ומתחייבת חטאת והוא אומר לא נטמאתי ואכחשינהו בין באכילה בין בנגיעה דלא אכל ולא נגע קדשים בטומאה ואי הדר ואמר השתא לא נטמאתי דקא אמינא לא עמדתי בטומאה לא קמכוין אלא למיפטר מקרבן (לא) ומאכילה דאית בה קרבן מכחיש להו מנגיעה לא מכחיש להו ואיתכחש דיבוריה קמא בטומאת מגע:",
+   "en": "<b>Ravina said: Actually</b> – there is old [impurity] in which there is no <i>migo</i>; for example, where they said to him, “You became impure yesterday and today you ate consecrated food,” which is bodily impurity, and you are liable to a sin offering; and he says, “I did not become impure,” and he contradicted them both regarding eating and regarding touching, that he neither ate nor touched consecrated food in impurity. And if he now says further, “When I said, ‘I did not become impure,’ I was saying, ‘I did not remain in impurity,’” he intends only to be exempt from the offering; and from eating, which has an offering, he contradicts them; from touching he does not contradict them; and his first statement is contradicted regarding the impurity of touching.",
+   "h": "7e85c36a"
+  },
+  "12b:4:1": {
+   "he": "לא אמר - ר' יהודה שהוא נאמן וטהור אלא לאכול טהרות בינו ובין עצמו אבל לפני אחרים לא יאכל דלמא אתי לזלזולי בטהרות:",
+   "en": "<b>He did not say</b> – Rabbi Yehuda [did not say] that he is believed and pure, except to eat pure items between himself and himself; but before others he shall not eat, lest they come to treat pure items with disrespect.",
+   "h": "83427c2e"
+  },
+  "12b:4:2": {
+   "he": "לעצמו - נאמן לאכול טהרות שהוא נוגע דאדם נאמן על עצמו אבל לאחרים לא יאכילם:",
+   "en": "<b>For himself</b> – he is believed to eat pure items that he touches, for a person is believed about himself; but he shall not feed them to others.",
+   "h": "1c0cae6e"
+  },
+  "12b:5:1": {
+   "he": "מודה ר\"מ כו' - אבל מיגו דמתניתין לא אמר דנוח לו לשקר לומר לא אכלתי מעשות רשע ולומר מזיד היה:",
+   "en": "<b>Rabbi Meir concedes, etc.</b> – but the <i>migo</i> of the mishna he does not say, for it is easier for him to lie and say, “I did not eat,” than to make himself wicked and say he was intentional.",
+   "h": "bec3e8b9"
+  },
+  "12b:6:1": {
+   "he": "נשאלתי - לחכם על נדרי ובהיתר נטמאתי והכי קאמינא לא נטמאתי בעודי בנדרי:",
+   "en": "<b>I asked</b> – a Sage about my vows, and I became impure with permission; and this is what I was saying: “I did not become impure while I was in my vows.”",
+   "h": "e4e096c4"
+  },
+  "12b:7:1": {
+   "he": "יודע אתה בעדות - והוא השביעו ולא הודה וחייב אתה קרבן שבועת העדות מיגו דמצי למיפטר נפשיה בהיתרא ולומר מאי לא ידעתי דקאמינא לא נתכוונתי להיות עד:",
+   "en": "<b>You know testimony</b> – and he adjured him and he did not admit, and you are liable to the offering for the oath of testimony – a <i>migo</i>: for he could exempt himself in a permitted manner and say: “What is ‘I do not know’? I was saying, ‘I did not intend to be a witness.’”",
+   "h": "980d8317"
+  },
+  "12b:8:1": {
+   "he": "חלב וחלב - שני זיתי חלב:",
+   "en": "<b>Fat and fat</b> – two olive-bulks of fat.",
+   "h": "a54c64f6"
+  },
+  "12b:9:1": {
+   "he": "ה\"ג העלמות מחלקין:",
+   "en": "<b>This is the reading: Lapses of awareness divide.</b>",
+   "h": "e50d20a4"
+  },
+  "12b:12:1": {
+   "he": "ממין אחד חייב - אסיפא דמתניתין קאי דקתני שני חצאי זיתים ממין אחד חייב פשיטא:",
+   "en": "<b>From one kind, he is liable</b> – this refers to the latter clause of the mishna, which teaches: Two half olive-bulks of one kind, he is liable. It is obvious!",
+   "h": "6793a1e4"
+  },
+  "12b:13:1": {
+   "he": "מהו דתימא כי אמר ר' יהושע - לקמן בהאי פירקא (שני חצאי זיתים ממין אחד חייב) תמחויין מחלקין:",
+   "en": "<b>Lest you say: When Rabbi Yehoshua said</b> – below in this chapter: dishes divide –",
+   "h": "22778f7f"
+  },
+  "12b:13:2": {
+   "he": "בין לקולא - כגון אכל שני חצאי זיתים בשני תמחויין לא מצטרפין:",
+   "en": "<b>Whether for leniency</b> – for example, [if] he ate two half olive-bulks in two dishes, they do not combine,",
+   "h": "fe0aa1c9"
+  },
+  "12b:13:3": {
+   "he": "בין לחומרא - דאם אכל שני זיתים בשני תמחויין בהעלם אחד חייב שתים קמ\"ל ממין אחד חייב אפילו בשני תמחויין ולא פליג ר' יהושע:",
+   "en": "<b>Or for stringency</b> – that if he ate two olive-bulks in two dishes in one lapse of awareness, he is liable two. It teaches us: from one kind he is liable, even in two dishes, and Rabbi Yehoshua does not disagree.",
+   "h": "9929a010"
+  },
+  "12b:13:4": {
+   "he": "קמ\"ל - דלחומרא קאמר:",
+   "en": "<b>It teaches us</b> – that he says [it] for stringency.",
+   "h": "4532a1f2"
+  },
+  "12b:14:1": {
+   "he": "ה\"ג משני מינין פטור פשיטא - ומדסיפא דאין מצטרפין מיירי במין אחד ושני תמחויין מכלל דרישא דקתני ממין אחד חייב דמצטרפין מין אחד ותמחוי אחד קאמר פשיטא:",
+   "en": "<b>This is the reading: From two kinds he is exempt. It is obvious!</b> – and since the latter clause, [which teaches] that they do not combine, speaks of one kind and two dishes, by implication the first clause, which teaches “from one kind he is liable,” that they combine, speaks of one kind and one dish. It is obvious!",
+   "h": "5aaac247"
+  },
+  "12b:18:1": {
+   "he": "אין ידיעה לחצי שיעור - אכל חצי שיעור ונודע לא הויא ידיעה לחלק דאם חזר ואכל חצי שיעור מצטרפין:",
+   "en": "<b>There is no knowledge for half a measure</b> – [if] he ate half a measure and it became known [to him], it is not knowledge to divide; for if he then ate [another] half a measure, they combine.",
+   "h": "8ff67786"
+  },
+  "12b:19:1": {
+   "he": "הכותב שתי אותיות - הויא מלאכה בשבת:",
+   "en": "<b>One who writes two letters</b> – it is [considered] labor on Shabbat.",
+   "h": "7c2ea3c1"
+  },
+  "12b:21:1": {
+   "he": "מתני' כמה ישהא האוכלן - לשני חצאי זיתים דאמר מצטרפין:",
+   "en": "<b>Mishna: How long may the one eating them pause?</b> – for two half olive-bulks, which he said combine.",
+   "h": "b631f4a2"
+  },
+  "12b:21:2": {
+   "he": "כאילו אוכל קליות - משערין אותן כאילו נתפררו לפירורין דקין כקליות ואוכלן אחת אחת וכשיעור אותה שהייה מצטרפים:",
+   "en": "<b>As though he eats parched grain</b> – they assess them as though they were crumbled into fine crumbs like parched grain and he eats them one by one; and within the measure of that pause they combine.",
+   "h": "a7f5ac88"
+  },
+  "12b:21:3": {
+   "he": "פרס - מפרש בעירובין (דף פב:) ככר שהוא משלש לקב חציה לבית המנוגע. חצי ככר הוא פרס לשון פרוסה והוא ד' ביצים:",
+   "en": "<b>A half-loaf [<i>peras</i>]</b> – it explains in Eruvin (82b): a loaf of which three [are made] from a <i>kav</i>; half of it for a house afflicted with leprosy. Half a loaf is a <i>peras</i>, an expression of a slice; and it is four eggs.",
+   "h": "8627c1fe"
+  },
+  "12b:22:1": {
+   "he": "אכל אוכלין טמאין - נפסל גופו מן התרומה אם אכל חצי פרס כדאמרינן בעירובין בפרק כיצד משתתפין (שם) וחצי חציה לפסול את הגויה:",
+   "en": "<b>He ate impure food</b> – his body is disqualified from <i>teruma</i> if he ate half a <i>peras</i>, as we say in Eruvin, in the chapter <i>Keitzad Mishtatfin</i> (ibid.): “And half of its half to disqualify the body.”",
+   "h": "c3a118f2"
+  },
+  "12b:22:2": {
+   "he": "נכנס למקדש - ארביעית יין קמהדר דמשום אוכלין טמאין לא מחייב אביאת מקדש:",
+   "en": "<b>He entered the Temple</b> – this refers to a quarter-<i>log</i> of wine; for on account of impure food one is not liable for entering the Temple.",
+   "h": "fd8bf6f4"
+  },
+  "12b:22:3": {
+   "he": "אם הפסיק בה - שלא שתה בבת אחת רביעית יין:",
+   "en": "<b>If he paused in it</b> – that he did not drink a quarter-<i>log</i> of wine at once.",
+   "h": "4c25da6c"
+  },
+  "12b:23:1": {
+   "he": "גמ' לחומרא - כאילו אוכל קליות אחת אחת בסמוך זו לזו בההוא משערים שאם אכל כחצי זית והפסיק ולאחר אותה שעה אכל חצי זית אחר אף אם שהה מתחלה ועד סוף יותר מכדי אכילת פרס בסמוך זו לזו מצטרפין ואפילו הוי האי שיעורא כולי יומא:",
+   "en": "<b>Gemara: For stringency</b> – as though he eats parched grain one by one, close to each other: by that they assess, that if he ate half an olive-bulk and paused, and after that time ate another half olive-bulk, even if he paused from beginning to end more than the time of eating a <i>peras</i> close to each other, they combine – and even if this measure is the entire day.",
+   "h": "41caaabf"
+  },
+  "12b:23:2": {
+   "he": "א\"ד לקולא קאמר - דבהא ס\"ל כרבנן דבטפי מאכילת פרס לא מצטרף ולהכי מדמי לקליות דאם לא הפסיק בינתים אלא כאכילת קליות שדרכן לאוכלן זו סמוך לזו מצטרף ואם הפסיק לא מצטרף אפילו בכדי אכילת פרס:",
+   "en": "<b>Some say: He says [it] for leniency</b> – for in this he holds in accordance with the Rabbis, that in more than the eating of a <i>peras</i> it does not combine. And for that reason he compares it to parched grain: that if he paused in between only as [in] the eating of parched grain, which is usually eaten one close to the other, it combines; and if he paused, it does not combine, even within the time of eating a <i>peras</i>.",
+   "h": "3e9f90f6"
+  },
+  "13a:1:1": {
+   "he": "א\"א בשלמא ר' מאיר לחומרא - דאפילו ביותר מכדי אכילת פרס מחייב היינו דקאמרי ליה רבנן לעולם אינו חייב ביותר מכדי אכילת פרס אלא עד שתהא שהיית אכילתן כשיעור פרס:",
+   "en": "<b>He said to him: Granted, Rabbi Meir [says it] for stringency</b> – that even in more than the time of eating a <i>peras</i> he is liable; this is what the Rabbis say to him: He is never liable [if it is] more than the time of eating a <i>peras</i>, but only if the pause of their eating is as the measure of a <i>peras</i>.",
+   "h": "5a595d91"
+  },
+  "13a:2:1": {
+   "he": "אלא אי אמרת ר' מאיר לקולא - קאמר דאפילו בכדי אכילת פרס לא מצטרף אם הפסיק בינתיים ורבנן בעו לאחמורי מאי עד שישהא הכי מיבעי להו למימר אם שהה כדי אכילת פרס חייב ומשמע אע\"ג דהפסיק:",
+   "en": "<b>But if you say Rabbi Meir</b> – says [it] for leniency, that even within the time of eating a <i>peras</i> it does not combine if he paused in between, and the Rabbis wish to be stringent – what is “until he pauses”? They should have said thus: “If he paused the time of eating a <i>peras</i>, he is liable,” which implies even though he paused [in between].",
+   "h": "5e951409"
+  },
+  "13a:3:1": {
+   "he": "בחלבים ובנבילה - אכל שני חצאי זיתי חלב או נבלה:",
+   "en": "<b>With fats and with a carcass</b> – he ate two half olive-bulks of fat or of a carcass.",
+   "h": "469f2d85"
+  },
+  "13a:3:2": {
+   "he": "אוכלין טמאין - שיעורן לפסול את הגוף בחצי פרס:",
+   "en": "<b>Impure food</b> – their measure to disqualify the body is half a <i>peras</i>.",
+   "h": "dea08179"
+  },
+  "13a:3:3": {
+   "he": "ומשקין טמאין - פוסלין את הגוף ברביעית:",
+   "en": "<b>And impure liquids</b> – disqualify the body with a quarter-<i>log</i>.",
+   "h": "8d71163d"
+  },
+  "13a:3:4": {
+   "he": "אפילו כל היום כולו - שהה באכילת חצי פרס ובלבד שיאכל כל זית וזית שבו בכדי שהיית אכילת פרס:",
+   "en": "<b>Even the entire day</b> – he paused in eating half a <i>peras</i>, provided that he ate each and every olive-bulk of it within the time of the pause of eating a <i>peras</i>.",
+   "h": "e9d8709b"
+  },
+  "13a:7:1": {
+   "he": "לא התירו לאוכל פחות מכשיעור לירד ולטבול - הואיל ואינו צריך לטבילה ולקמן מפרש מאי איכפת ליה:",
+   "en": "<b>They did not permit one who eats less than the measure to go down and immerse</b> – since he does not need immersion; and below it explains why he cares.",
+   "h": "d4da2875"
+  },
+  "13a:7:2": {
+   "he": "התירו לה כו' - מפרש לקמן:",
+   "en": "<b>They permitted her, etc.</b> – it explains below.",
+   "h": "67df2fb7"
+  },
+  "13a:9:1": {
+   "he": "למגע טמא מת - לאשה שנגעה בטמא מת:",
+   "en": "<b>For one who touched one impure by a corpse</b> – for a woman who touched one impure by a corpse.",
+   "h": "c2380b5c"
+  },
+  "13a:10:1": {
+   "he": "תיובתא דרבנאי - דאמר כל זית וזית כו':",
+   "en": "<b>A refutation of Rabbenai</b> – who said: Each and every olive-bulk, etc.",
+   "h": "d10c1400"
+  },
+  "13a:14:1": {
+   "he": "איטמי מחלב - דבשלמא ממגע שנגע בה לא מיטמא בנה שהיא שנגעה בטמא מת הויא ראשונה ואין אדם וכלים מטמאין אלא מאב הטומאה אלא מחלב איטמי דהאוכל כחצי פרס אוכלין טמאין נפסל גופו:",
+   "en": "<b>He became impure from milk</b> – for granted, from the touch that she touched him her son does not become impure; for she who touched one impure by a corpse is [impure in the] first [degree], and people and vessels become impure only from a primary source of impurity. But he became impure from the milk; for one who eats half a <i>peras</i> of impure food – his body is disqualified.",
+   "h": "def4c50b"
+  },
+  "13a:15:1": {
+   "he": "וכי תימא לא איתכשר - האי חלב ולאו טמא הוא דחלב אין בו תורת משקה דמשקה הבא לאוכל כאוכל דמי במסכת שבת בפרק חבית שנשברה (דף קמד:) הלכך בעי הכשר:",
+   "en": "<b>And if you say it was not rendered susceptible</b> – this milk, and it is not impure; for milk does not have the status of a liquid, for a liquid that comes for food is like food, in tractate Shabbat, in the chapter <i>Ḥavit SheNishbera</i> (Shabbat 144b); therefore it requires rendering susceptible.",
+   "h": "fc3a69c2"
+  },
+  "13a:15:2": {
+   "he": "הא איתכשר בטיפה המלוכלכת על פי הדד - כלומר בטפה שפי הדד מלוכלך בו דההיא ודאי מכשר לשאר החלב היוצא דרך שם דהא לא קיימא לאכילת תינוק:",
+   "en": "<b>But it was rendered susceptible by the drop smeared on the mouth of the nipple</b> – that is, by the drop with which the mouth of the nipple is smeared; for that certainly renders susceptible the rest of the milk that comes out through there, for it does not stand for the child’s eating.",
+   "h": "28fb3825"
+  },
+  "13a:15:3": {
+   "he": "שינק בתקיפה אחת - בכח:",
+   "en": "<b>That he sucked in one forceful [suck]</b> – with force.",
+   "h": "2ec161c4"
+  },
+  "13a:16:1": {
+   "he": "לפומיה דינוקא דמלא חלב - הלכך אי אפשר שלא תהא טיפה מלוכלכת על הדד:",
+   "en": "<b>[He sucks] into the child’s mouth, which is full of milk</b> – therefore it is impossible that there not be a drop smeared on the nipple.",
+   "h": "307657d3"
+  },
+  "13a:16:2": {
+   "he": "ועוד - חלב לאו תורת אוכל [או משקה] אית ליה דאחד ממעייני האשה הוא כרוקה וכמימי רגליה דאמרינן לקמן דמטמאין טומאה חמורה בכל שהוא שהוא כאחד מאבריה:",
+   "en": "<b>And furthermore</b> – milk does not have the status of food [or liquid], for it is one of the woman’s springs, like her spittle and her urine, of which we say below that they impart severe impurity in any amount, for it is like one of her limbs.",
+   "h": "149560b1"
+  },
+  "13a:17:1": {
+   "he": "בין לרצון - של תינוק בין שלא לרצון שאינו רוצה להניק וקתני מטמא ואי הוה ליה תורת אוכל אמאי מטמא שלא לרצון הא לא איתכשר הכשר מעליא דדומיא דכי יתן בעינן דניחא ליה:",
+   "en": "<b>Whether willingly</b> – of the child, or unwillingly, where he does not wish to suckle; and it teaches that it imparts impurity. And if it had the status of food, why does it impart impurity [when it comes out] unwillingly? It was not properly rendered susceptible, for we require [it to be] similar to “if [water] be put” (Leviticus 11:38), that he desires it.",
+   "h": "841b57d9"
+  },
+  "13a:18:1": {
+   "he": "<b>גליון </b>אמר רבא שתי תשובות בדבר כו' - כלומר רואין אנו שפעמים אין תינוק יונק בכח ומניח טיפה מלוכלכת על פי הדד:",
+   "en": "<b>Marginal note: Rava said: There are two refutations in the matter, etc.</b> – that is, we see that sometimes the child does not suck with force and leaves a drop smeared on the mouth of the nipple.",
+   "h": "b4f82861"
+  },
+  "13a:18:2": {
+   "he": "ועוד מקום חלב מעיין הוא - והרי הוא כאחד מאבריה ויטמא בלא הכשר כרוקה:",
+   "en": "<b>And furthermore, the place of milk is a spring</b> – and it is like one of her limbs, and it should impart impurity without being rendered susceptible, like her spittle.",
+   "h": "7d84a5cb"
+  },
+  "13a:18:3": {
+   "he": "שלא לרצון - מאי היא דלא ניחא ליה לתינוק הרי לא יתכשר החלב בטיפה המלוכלכת ע\"פ הדד דשלא לרצון התינוק יצאת דדומיא דכי יתן בעינן וקתני מיטמא אף על גב דלא הוכשר אלמא מעיין הוא ואמאי בנה טהור:",
+   "en": "<b>Unwillingly</b> – what is it? That the child does not desire it; then the milk is not rendered susceptible by the drop smeared on the mouth of the nipple, for it came out against the child’s will, and we require [it to be] similar to “if [water] be put.” And it teaches that it imparts impurity even though it was not rendered susceptible; evidently it is a spring. So why is her son pure?",
+   "h": "d239994a"
+  },
+  "13a:19:1": {
+   "he": "אלא אמר רבא כו' - אלא מקום חלב לאו מקום מעיין הוא וצריך הכשר אבל לא ניחא ליה טהור דהא לא איתכשר ומהשתא יכול לתרוצי לה בשלא לרצון. ע\"כ הגליון:",
+   "en": "<b>Rather, Rava said, etc.</b> – rather, the place of milk is not a place of a spring, and it requires rendering susceptible; but where he does not desire it, it is pure, for it was not rendered susceptible. And from now on one can resolve it as “unwillingly.” End of the marginal note.",
+   "h": "7af96d8e"
+  },
+  "13a:19:2": {
+   "he": "כשיעור - רביעית ואם אוכל הוא חצי פרס ספק לא ינק כשיעור וטהור דהאי חלב אע\"ג דמעיין הוא לא מטמא בכל שהוא דהא היא גופה לא מטמיא במגע דראשונה היא הלכך אין לחלבה אלא טומאת שאר משקין:",
+   "en": "<b>The measure</b> – a quarter-<i>log</i>; and if it is food, half a <i>peras</i>. It is uncertain [whether] he did not suck the measure, and he is pure. For this milk, even though it is a spring, does not impart impurity in any amount; for she herself does not impart impurity through touch, for she is [impure in the] first [degree]; therefore her milk has only the impurity of other liquids.",
+   "h": "290bd2a1"
+  },
+  "13a:21:1": {
+   "he": "האשה שנטף חלבה כו' - כשהיא נדה. ואי מעיין הוא הא מיטמא בכל שהוא כאחד מאבריה והכשר למה ליה:",
+   "en": "<b>A woman whose milk dripped, etc.</b> – when she is menstruating. And if it is a spring, it imparts impurity in any amount, like one of her limbs; so why does it need to be rendered susceptible?",
+   "h": "24ebc8f4"
+  },
+  "13a:22:1": {
+   "he": "וכי תימא כו' והתניא - בהדיא דלאו מעיין הוא:",
+   "en": "<b>And if you say, etc. But it is taught</b> – explicitly, that it is not a spring.",
+   "h": "bacd38c4"
+  },
+  "13a:22:2": {
+   "he": "ליחה סרוחה - קייטור\"א בלע\"ז:",
+   "en": "<b>Putrid fluid</b> – (Old French: <i>cuiture</i> [?]) in the vernacular.",
+   "h": "52e23f92"
+  },
+  "13b:1:1": {
+   "he": "רוקו בכל שהוא - דכתיב (ויקרא ט״ו:ח׳) וכי ירוק הזב בטהור וגו' וזובו ומי רגליו ילפינן מרוקו במסכת נדה בפרק דם הנדה (נדה דף נה.):",
+   "en": "<b>His spittle, in any amount</b> – as it is written: “And if the <i>zav</i> spit upon one who is pure,” etc. (Leviticus 15:8). And his discharge and his urine we derive from his spittle in tractate Nidda, in the chapter <i>Dam HaNidda</i> (Nidda 55a).",
+   "h": "fbf764b8"
+  },
+  "13b:5:1": {
+   "he": "ושהה כדי אכילת פרס - (יב:) משמע במקדש שהה והיינו דקפריך בגמרא מה לי לישהויי דקתני ושהה:",
+   "en": "<b>And he paused the time of eating a <i>peras</i></b> – (12b) implies that he paused in the Temple; and this is what it asks in the Gemara: Why do I need him to pause, that it teaches “and he paused”?",
+   "h": "2b810f48"
+  },
+  "13b:7:1": {
+   "he": "עד מ' יום - מתוק הוא ולא משכר:",
+   "en": "<b>Until forty days</b> – it is sweet and does not intoxicate.",
+   "h": "4880794e"
+  },
+  "13b:8:1": {
+   "he": "מוזהרין עליו בכל שהוא ומגתו - אבל אינו במיתה עד שישתה רביעית בן מ' יום:",
+   "en": "<b>They are warned concerning it in any amount, even [wine] from its winepress</b> – but it is not [punishable] by death until he drinks a quarter-<i>log</i> of [wine] forty days old.",
+   "h": "0bbf775d"
+  },
+  "13b:11:1": {
+   "he": "במאי פליגי - תנא קמא ור' יהודה:",
+   "en": "<b>About what do they disagree?</b> – the first <i>tanna</i> and Rabbi Yehuda.",
+   "h": "4b8819e9"
+  },
+  "13b:11:2": {
+   "he": "שכר שכר מנזיר:",
+   "en": "<b>“Strong drink” “strong drink”</b> – from a nazirite.",
+   "h": "35e6c337"
+  },
+  "13b:13:1": {
+   "he": "דבילה קעילית - מקום:",
+   "en": "<b>A pressed fig of Ke’ilah</b> – a place.",
+   "h": "aa39fb0b"
+  },
+  "13b:14:1": {
+   "he": "נדרא עלה דביתהו - שלא ליהנות הימנה:",
+   "en": "<b>His wife vowed concerning him</b> – not to derive benefit from him.",
+   "h": "3406beae"
+  },
+  "13b:14:2": {
+   "he": "אתא לקמיה דרב אשי - לאחר אכילה ושתיה:",
+   "en": "<b>He came before Rav Ashi</b> – after eating and drinking.",
+   "h": "434834d5"
+  },
+  "13b:14:3": {
+   "he": "לא מוקים אמורא עליה - למידרש בפירקא:",
+   "en": "<b>He does not set up an interpreter for himself</b> – to expound in the public lecture.",
+   "h": "49f645f2"
+  },
+  "13b:14:4": {
+   "he": "מיומא טבא לחבריה - מאחר שעשה שמחת יום טוב שאכל ושתה עד למחר משום שכרות:",
+   "en": "<b>From one Festival day to the next</b> – after he performed the rejoicing of the Festival, that he ate and drank, until the next day, on account of intoxication.",
+   "h": "4b9a00de"
+  },
+  "13b:15:1": {
+   "he": "ביותר מרביעית - אף על גב דרמא ביה מיא משכר ואנא יותר מרביעית שתאי:",
+   "en": "<b>With more than a quarter-<i>log</i></b> – even though he put water in it, it intoxicates; and I drank more than a quarter-<i>log</i>.",
+   "h": "9f3391c4"
+  },
+  "13b:16:1": {
+   "he": "ולהבדיל - יין ושכר אל תשת בבואכם אל אהל מועד וגו' ולהבדיל וגו' ובבואכם להבדיל בין הקדש והחול נמי אל תשת יין ושכר:",
+   "en": "<b>“And to distinguish”</b> – “Drink no wine or strong drink… when you go into the Tent of Meeting,” etc., “and to distinguish,” etc. (Leviticus 10:9–10): and when you come to distinguish between the holy and the profane, too, drink no wine or strong drink.",
+   "h": "09f5b2bb"
+  },
+  "13b:16:2": {
+   "he": "הדמין והערכין והקדשות - שאסורים שתויי יין לשום אותן לבעלים לפדותן דדילמא לא שיימי להו שפיר:",
+   "en": "<b>Valuations, assessments and consecrations</b> – that those who drank wine are forbidden to assess them for the owners to redeem them, lest they not assess them properly.",
+   "h": "7b848956"
+  },
+  "13b:17:1": {
+   "he": "ההוראה - של איסור והיתר שתויי יין אסורין בה:",
+   "en": "<b>Instruction</b> – of the forbidden and the permitted; those who drank wine are forbidden in it.",
+   "h": "1dfc8b56"
+  },
+  "13b:17:2": {
+   "he": "מדרשות - שדורשין בפירקא אסור לשתויי יין שיש בהן הוראה:",
+   "en": "<b>Midrashim</b> – that they expound in the public lecture: it is forbidden for those who drank wine, for there is instruction in them.",
+   "h": "20126b36"
+  },
+  "13b:17:3": {
+   "he": "הלכה - למשה מסיני:",
+   "en": "<b><i>Halakha</i></b> – [transmitted] to Moses from Sinai.",
+   "h": "ab33a382"
+  },
+  "13b:18:1": {
+   "he": "תלמוד לומר ולהורות - לאפוקי משנה שאין מורין הלכה מתוך משנה הלכך מותר לשתויי יין לשנות:",
+   "en": "<b>The verse states: “And to teach”</b> (Leviticus 10:11) – to exclude Mishna, for one does not issue a halakhic ruling from the Mishna; therefore it is permitted for those who drank wine to study [it].",
+   "h": "db81fc26"
+  },
+  "13b:18:2": {
+   "he": "ר' יוסי אומר יכול אפילו התלמוד - יהא אסור ללמוד תלמוד לומר ולהורות לא אסרתי אלא הוראת הלכה למעשה:",
+   "en": "<b>Rabbi Yosei says: One might have thought even Talmud</b> – would be forbidden to study; the verse states: “And to teach” – I forbade only the instruction of <i>halakha</i> for practice.",
+   "h": "6d5ada83"
+  },
+  "13b:19:1": {
+   "he": "שתויי יין מורים - ששרץ טמא וצפרדע טהור ואין חוששין שהרי לכל גלוי:",
+   "en": "<b>Those who drank wine may instruct</b> – that a creeping creature is impure and a frog is pure; and we are not concerned, for it is known to all.",
+   "h": "b70f8688"
+  },
+  "13b:19:2": {
+   "he": "נימא רבי יוסי בר יהודה היא - דאמר שתויי יין מותר בגמרא ואי אפשר שלא יבין ויורנו משם ולא רבנן דאסרו אפילו לשנות בגמרא וכל שכן שום הוראה:",
+   "en": "<b>Let us say it is Rabbi Yosei son of Rabbi Yehuda</b> – who says those who drank wine are permitted in Talmud, though it is impossible that he not understand and rule from there; and not the Rabbis, who forbade even studying Talmud, and all the more so any instruction.",
+   "h": "97ae2400"
+  },
+  "13b:20:1": {
+   "he": "והא רב לא מוקים כו' - ואמאי לא דריש בפירקא כיון דגמרא שרי כל שכן מדרשות:",
+   "en": "<b>But Rav would not set up, etc.</b> – so why did he not expound in the public lecture? Since Talmud is permitted, all the more so midrashim.",
+   "h": "10147d0f"
+  },
+  "13b:20:2": {
+   "he": "לא סגי בלא הוראה - דכ\"ע בעו מיניה:",
+   "en": "<b>It is impossible without instruction</b> – for everyone would ask him.",
+   "h": "26a47dbc"
+  },
+  "13b:21:1": {
+   "he": "מתני' ד' חטאות - חד משום דאכל קדש בטומאה וחד משום חלב וחד משום נותר וחד משום יוה\"כ:",
+   "en": "<b>Mishna: Four sin offerings</b> – one because he ate consecrated food in impurity, one on account of fat, one on account of <i>notar</i>, and one on account of Yom Kippur.",
+   "h": "a2fab65b"
+  },
+  "13b:21:2": {
+   "he": "ואשם - מעילה:",
+   "en": "<b>And a guilt offering</b> – for misuse.",
+   "h": "8abc1f51"
+  },
+  "13b:22:1": {
+   "he": "אינו מן השם - דאין חיוב זה משום אכילה:",
+   "en": "<b>It is not from the [same] category</b> – for this liability is not on account of eating.",
+   "h": "cc627717"
+  }
+ },
+ "review": {
+  "13a:22:2": "Old French gloss קייטור״א – reading/meaning uncertain"
+ }
+}

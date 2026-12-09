@@ -1,0 +1,450 @@
+{
+ "work": "rashi",
+ "masechet": "keritot",
+ "teil": 5,
+ "range": "10-11",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-09",
+ "source": {
+  "title": "Rashi on Keritot",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "10a:1:1": {
+   "he": "בטומאה מה לי א\"ר יהודה - מי אית ליה מלאת לשני לענין ימי טוהר:",
+   "en": "<b>With regard to impurity, what did Rabbi Yehuda say?</b> – does he hold [that there is] a completion [of the days] for the second, with regard to the days of purity?",
+   "h": "e32840a9"
+  },
+  "10a:1:2": {
+   "he": "לא קאמר ר\"י אלא לענין קרבן - הוא דלית ליה מלאת לשני הואיל ובתוך זמן קרבן ראשון נולד:",
+   "en": "<b>Rabbi Yehuda said [this] only with regard to the offering</b> – that he does not hold [that there is] a completion [of the days] for the second, since it was born within the time of the offering of the first.",
+   "h": "aec0ac31"
+  },
+  "10a:1:3": {
+   "he": "אבל לענין טומאה וטהרה - מונה לעצמו לבד אותן של ראשון ונקראין ימי הטומאה על שמו ומסולקין ממלאת של ראשון:",
+   "en": "<b>But with regard to impurity and purity</b> – she counts for itself, separately from those of the first; and the days of impurity are called by its name, and are removed from the completion [of the days] of the first.",
+   "h": "4017a481"
+  },
+  "10a:1:4": {
+   "he": "ומיפסקא טומאה דשני - את ימי טוהר של ראשון וממלא ימי טוהר דראשון דהא מלאת דראשון א\"א דלא מלינן ליה לר' יהודה דהוא עיקר והדר מני שמונים ימים ימי טוהר לשני:",
+   "en": "<b>And the impurity of the second interrupts</b> – the days of purity of the first; and she completes the days of purity of the first, for it is impossible according to Rabbi Yehuda that we do not complete the completion [of the days] of the first, for it is the principal; and then she counts eighty days, days of purity, for the second.",
+   "h": "e35d78dc"
+  },
+  "10a:2:1": {
+   "he": "או דלמא חומרא אית ליה - לאפושי לקרבנות ויהיב ימי טומאה וימי טהרה לשני משעת לידתה ואילך ומעוכבת לאכול בקדשים עד מלאת ימי טומאה וטהרה אבל קולא לית ליה להיות ימי הטומאה נקראין על שמו דשני להיות גומרין השלמה לראשון תחתיהן דלהאי מילתא נמי כמאן דליתיה דמי וימי טוהר דראשון לא ממלינן ותימלי לשני ימי טוהר אחריני תחתיהן דהא מילתא קולא היא להאריך טוהר דמיה וקולא לית ליה והא ליכא למימר דליהוי שני בטל לגמרי מתורת מלאת דהא נמי קולא היא דהא אם כן מכשרת לאכול טבולת יום בקדשים ועל כרחיך בעית למיתב ימי טוהר לשני הלכך אי יהבת לראשון השלמת ימי טוהר קולא היא:",
+   "en": "<b>Or perhaps he holds a stringency</b> – to increase offerings, and he gives days of impurity and days of purity to the second from the time of its birth onward, and she is prevented from eating consecrated food until the completion of the days of impurity and purity; but he does not hold a leniency: that the days of impurity should be called by the name of the second, so that they complete the [days of] completion for the first in their place. For with regard to this matter too it is considered as though it does not exist; and we do not complete the days of purity of the first and then complete for the second other days of purity in their place; for this matter is a leniency, to prolong the purity of her blood, and he does not hold a leniency. And one cannot say that the second should be entirely nullified from the law of completion [of the days], for that too is a leniency; for if so, she would be fit to eat consecrated food as one who immersed that day. And perforce you need to give days of purity to the second; therefore, if you give the first the completion of the days of purity, it is a leniency.",
+   "h": "5aa41f16"
+  },
+  "10a:3:1": {
+   "he": "שוחטין - את הפסח וזורקים עליה ביום ארבעים לזכר. קס\"ד ביום מ' דימי טוהר דזכר:",
+   "en": "<b>One slaughters</b> – the Paschal offering, and sprinkles [its blood] on her behalf on the fortieth day for a male. It entered your mind: on the fortieth day of the days of purity of a male.",
+   "h": "1e666fee"
+  },
+  "10a:4:1": {
+   "he": "והוינן בה עד כאן טמאה היא - דמחוסרת כפרה:",
+   "en": "<b>And we discussed it: Until now she is impure</b> – for she lacks atonement.",
+   "h": "dd49b2f5"
+  },
+  "10a:4:2": {
+   "he": "אמר רב חסדא הא מני ר' יהודה היא דאמר ולד שני כמאן דליתיה דמי - ומוקים הא מתניתא ביולדת תאומים היום אחד ושני למחר דמ' דשני הוי מ\"א לראשון והיום ראויה להביא קרבנה על הראשון ואשמועינן דשוחטין עליה ואפי' מחוסרת כפרה ולאחר שחיטת פסחה תביא כפרתה ותאכל לערב פסחה אלמא ולד שני כמאן דליתיה להיות מעכב עליה שתהא מונה לו וימשכו ימי טוהר שלה עד למחר:",
+   "en": "<b>Rav Ḥisda said: Who is this? It is Rabbi Yehuda, who said the second offspring is considered as though it does not exist</b> – and he establishes this <i>baraita</i> with one who gave birth to twins, one today and the second tomorrow; so that the fortieth of the second is the forty-first of the first, and today she is fit to bring her offering for the first. And it teaches us that one slaughters on her behalf even though she lacks atonement; and after the slaughter of her Paschal offering she brings her atonement and eats her Paschal offering in the evening. Evidently, the second offspring is considered as though it does not exist, to prevent her by [requiring] her to count for it and [so] her days of purity would extend until tomorrow.",
+   "h": "a502e105"
+  },
+  "10a:5:1": {
+   "he": "ואי אמרת בטומאה סבירא ליה לר' יהודה כמאן דאיתיה דמי - לגרום ימי טומאה שלו השלמה לימי טוהר של ראשון היכי שחטינן לאורתא נמי לא מציא אכלה שהולד השני גרם להאריך ימי טוהר של ראשון יום אחד שהרי שמיני לראשון הוא שביעי לשני ומימי טומאתו הוא והפסיק מניינו של ראשון וצריכה להשלימו ועד יום מ' ושנים לראשון אינה ראויה להביא כפרתה אלא לאו ש\"מ כמאן דליתא דמי ועולין ימי טומאה וטהרה שלו למנין ימי טוהר של ראשון:",
+   "en": "<b>And if you say that with regard to impurity Rabbi Yehuda holds that it is considered as though it exists</b> – to cause its days of impurity [to require] completion of the days of purity of the first, how do we slaughter? In the evening too she cannot eat; for the second offspring caused the days of purity of the first to extend by one day, for the eighth of the first is the seventh of the second and is among its days of impurity, and it interrupted the count of the first, and she must complete it; and until the forty-second day of the first she is not fit to bring her atonement. Rather, conclude from it that it is considered as though it does not exist, and its days of impurity and purity count toward the number of the days of purity of the first.",
+   "h": "ea9eb80b"
+  },
+  "10a:6:1": {
+   "he": "לעולם אימא לך כו' - וההיא ברייתא לאו בולד שני מיתוקמא אלא בכל ולדות דעלמא ודקשיא לך הא לאורתא נמי מחוסרת כפורים היא בפסח הבא בטומאה עסקינן דנטמא רוב הקהל ואישתראי טומאה לגביה:",
+   "en": "<b>Actually, I will say to you, etc.</b> – and that <i>baraita</i> is not established with a second offspring, but with all ordinary offspring. And as for what is difficult for you, that in the evening too she lacks atonement – we are dealing with a Paschal offering that comes in impurity, where the majority of the congregation became impure, and impurity was permitted with regard to it.",
+   "h": "5a16bee3"
+  },
+  "10a:7:1": {
+   "he": "לא יאכלו ממנו כו' - דכי אישתראי טומאה בצבור לגבי טומאת מת אישתראי דכתיב (במדבר ט׳:י׳) איש כי יהיה טמא לנפש וגו' ועלה דרשינן (פסחים דף סו:) איש נדחה לפסח שני ואין צבור נדחין אלא עושין בטומאה:",
+   "en": "<b>They shall not eat of it, etc.</b> – for when impurity was permitted for the community, it was permitted with regard to impurity imparted by a corpse, as it is written: “If any man shall be impure by reason of a corpse,” etc. (Numbers 9:10); and about it we expound (Pesaḥim 66b): An individual is deferred to the second Passover, but the community is not deferred; rather, they perform it in impurity.",
+   "h": "4d110d85"
+  },
+  "10a:8:1": {
+   "he": "לא יאכלו בדלא טבלו - דלא פסקו מזיבה או פסקו ולא ספרו ז' ולא טבלו אבל יולדת ביום ארבעים היא טבלה בשמיני ללידתה:",
+   "en": "<b>They shall not eat where they did not immerse</b> – where they did not stop from the discharge, or stopped but did not count seven and did not immerse. But a woman who gave birth, on the fortieth day she [already] immersed on the eighth [day] of her birth.",
+   "h": "34e5011d"
+  },
+  "10a:8:2": {
+   "he": "א\"ה - אמאי נקט יום מ' לזכר או שמונים לנקבה משמיני ללידתה נמי חזיא:",
+   "en": "<b>If so</b> – why does it mention the fortieth day for a male or the eightieth for a female? From the eighth of her birth she is also fit.",
+   "h": "cff663a6"
+  },
+  "10a:10:1": {
+   "he": "ביום מ' נמי לא חזיא - אפי' לאורתא דהא מיחסרא כפרה וקס\"ד מחוסר כפורים דזב כזב דמי ואינו אוכל בפסח הבא בטומאה:",
+   "en": "<b>On the fortieth day too she is not fit</b> – even in the evening, for she lacks atonement. And it entered your mind that one who lacks atonement [as] a <i>zav</i> is like a <i>zav</i>, and does not eat of a Paschal offering that comes in impurity.",
+   "h": "c1838026"
+  },
+  "10a:11:1": {
+   "he": "הא דרבא בשחיטת קדשים בתחילת פ\"ב (דף יז:):",
+   "en": "<b>That of Rava</b> – in [tractate] <i>Sheḥitat Kodashim</i>, at the beginning of the second chapter (Zevaḥim 17b).",
+   "h": "c2d428db"
+  },
+  "10a:11:2": {
+   "he": "אמר רב אשי רבא - לא מתרץ לה ביום מ' דימי טוהר כלל אלא הכי מוקים לה ביולדת ביום מ' להריונה וילדה זכר שוחטין עליה בו ביום ור' ישמעאל היא דאמר בפרק המפלת חתיכה (נדה ל.) בריית נקבה לפ\"א:",
+   "en": "<b>Rav Ashi said: Rava</b> – does not resolve it with the fortieth day of the days of purity at all; rather, he establishes it thus: with a woman giving birth on the fortieth day of her pregnancy, who gave birth to a male – one slaughters on her behalf on that day. And it is Rabbi Yishmael, who says in the chapter <i>HaMappelet Ḥatikha</i> (Nidda 30a): The formation of a female [is complete] at eighty-one [days].",
+   "h": "9c3a3050"
+  },
+  "10a:12:1": {
+   "he": "יבשתא - בלא דם:",
+   "en": "<b>Dry</b> – without blood.",
+   "h": "aba7dd8a"
+  },
+  "10a:12:2": {
+   "he": "הקבר - רחם:",
+   "en": "<b>The grave</b> – the womb.",
+   "h": "00169e35"
+  },
+  "10a:13:1": {
+   "he": "יכול בין רצופין - כגון שלא הפילה בינתיים:",
+   "en": "<b>One might have thought, whether consecutive</b> – for example, where she did not miscarry in between,",
+   "h": "309867d2"
+  },
+  "10a:13:2": {
+   "he": "בין מפוזרין - כגון אם הפילה לסוף נ\"ד יכול יפסיקו לה טומאת הנפל וישלימו לה ששים יום של טהרה ללידה הראשונה לבד מימי טומאת הנפל המפסיקין בינתיים:",
+   "en": "<b>Or scattered</b> – for example, if she miscarried at the end of fifty-four [days], one might have thought that the impurity of the miscarriage interrupts for her, and they complete for her sixty days of purity for the first birth, apart from the days of impurity of the miscarriage that interrupt in between.",
+   "h": "6f2892db"
+  },
+  "10a:13:3": {
+   "he": "תלמוד לומר יום מה יום כולו רצוף - אם טמא טמא ואם טהור טהור אף ששים יום כולם רצופים לטהרה:",
+   "en": "<b>The verse states “day”: just as a day is entirely consecutive</b> – if impure, impure; and if pure, pure; so too the sixty days are all consecutive for purity.",
+   "h": "e62b789e"
+  },
+  "10a:13:4": {
+   "he": "מי אית להו מפוזרין - הא מוולד שני מניא ולא משלמו ימי טוהר דראשון אלא אחר אחרון הולכין הלכך לא משכחת להו מפוזרין לעולם:",
+   "en": "<b>Do they hold [of days] scattered?</b> – but she counts from the second offspring, and does not complete the days of purity of the first; rather, we go after the last. Therefore you never find them scattered.",
+   "h": "64c44ee4"
+  },
+  "10a:14:1": {
+   "he": "אלא לאו ר' יהודה היא - דאית ליה ימי טוהר דראשון דלדידיה ראשון עיקר לענין קרבן ואשמועי' הכא דלענין טומאה וטהרה לית ליה ימי טוהר לראשון דא\"כ לא משכחת לה טהורין רצופין אלא משני מניא וש\"מ חומרא בעלמא אית ליה במתני' לאפושי קרבנות ולענין קרבן לחודיה הוא דמני לראשון אבל לגבי טומאה להשלים ימי טוהר לראשון למנותן מפוזרין לית ליה דקולא היא דהדר בעיא למיתב ימי טוהר לשני:",
+   "en": "<b>Rather, is it not Rabbi Yehuda?</b> – who holds [that there are] days of purity for the first, for according to him the first is the principal with regard to the offering. And it teaches us here that with regard to impurity and purity he does not hold [that there are] days of purity for the first; for if so, you would not find consecutive pure [days]; rather, she counts from the second. And conclude from it that he holds only a stringency in the mishna, to increase offerings; and only with regard to the offering does she count for the first; but with regard to impurity, to complete the days of purity for the first, to count them scattered, he does not hold, for it is a leniency, for she would then need to give days of purity to the second.",
+   "h": "10c7cc51"
+  },
+  "10a:15:1": {
+   "he": "לעולם רבנן היא - וה\"ד מפוזרין ביולדת זכר בתוך שמונים של נקבה שימי טוהר של זכר כלין קודם לשמונים דנקבה ראשונה ובכה\"ג דימי טוהר של שני כלין קודם לימי טוהר דראשון לית להו לרבנן דמוולד שני לימנו ובעיא לאשלומי ימי טוהר דראשון ואתא קרא לאשמועינן דלא משלימין לבתר פ' דלידה ראשונה שבעה כנגד ז' ימי טומאה דזכר שהפסיקו בינתיים אלא משני מונה:",
+   "en": "<b>Actually, it is the Rabbis</b> – and how do you find scattered? With one who gives birth to a male within the eighty of a female, where the days of purity of the male end before the eighty of the first female. And in a case like this, where the days of purity of the second end before the days of purity of the first, the Rabbis do not hold that she counts from the second offspring and must complete the days of purity of the first. And the verse comes to teach us that one does not complete after the eighty of the first birth seven [days] corresponding to the seven days of impurity of the male that interrupted in between; rather, she counts from the second.",
+   "h": "b19f6a72"
+  },
+  "10a:16:1": {
+   "he": "סוף סוף - לא משכחת הכי דשלמין שמונים דנקבה קמייתא ועד כאן מ' דזכר לא שלמין דלא משכחת לידת זכר עד נ\"ד דנקבה י\"ד דטומאה דנקבה ומ' דיצירת הזכר וכיון (דרבינן לוולד שני משום דלא) משכחת מפוזרין:",
+   "en": "<b>Ultimately</b> – you do not find such a case, that the eighty of the first female are completed and the forty of the male are not yet completed; for you do not find the birth of a male until fifty-four of the female – fourteen of impurity of the female and forty of the formation of the male. And since (we include the second offspring because) you do not find scattered [days]...",
+   "h": "151f8bf9"
+  },
+  "10a:16:2": {
+   "he": "ביולדת תאומין - שנתעברו:",
+   "en": "<b>With one who gives birth to twins</b> – that were conceived [together].",
+   "h": "37566849"
+  },
+  "10a:16:3": {
+   "he": "לעשרים לימי טהרה - עשרים לאו דוקא דהוא הדין לבציר מהכי או טפי מהכי:",
+   "en": "<b>On the twentieth of the days of purity</b> – twenty is not precise, for the same applies to less than this or more than this.",
+   "h": "133bb78b"
+  },
+  "10a:17:1": {
+   "he": "מפוזרין - כלומר שפסקו לה שבעה ימי טומאה דזכר לימי טוהר דנקבה וליתיב לה שבעה אחריני לאחר שמונים ללידה הראשונה ת\"ל יום:",
+   "en": "<b>Scattered</b> – that is, that the seven days of impurity of the male interrupted for her the days of purity of the female; and let us give her seven others after eighty of the first birth. The verse states: “Day.”",
+   "h": "bf81db35"
+  },
+  "10a:18:1": {
+   "he": "ל' דזכר מפוזרין - כגון יולדת תאומים וילדה שני בתוך ל' דזכר ראשון יכול יתנו לה שבעה לבד מ' ללידה הראשונה כגון ז' ימי טומאה דשני דהשתא הוו ל' מפוזרין שהרי הפסיקו ימי טומאה בינתיים שלא עלו למנין:",
+   "en": "<b>Thirty of a male scattered</b> – for example, one who gives birth to twins and gave birth to the second within thirty [days] of the first male. One might have thought that they give her seven [days] besides forty for the first birth, corresponding to the seven days of impurity of the second; for now they would be thirty scattered, for the days of impurity interrupted in between, which did not count toward the number.",
+   "h": "6c8277ef"
+  },
+  "10b:1:1": {
+   "he": "מי אית להו מפוזרין הא לולד שני מנו - וכיון דבראשון זכר ליכא לאוקומי כדאוקמא ליה דימי טוהר דראשון משכין לבתר ימי טוהר דשני:",
+   "en": "<b>Do they hold [of days] scattered? But they count for the second offspring</b> – and since with the first male one cannot establish it as it was established, that the days of purity of the first extend beyond the days of purity of the second –",
+   "h": "2a3e5422"
+  },
+  "10b:1:2": {
+   "he": "אלא לאו ר' יהודה היא - דמונה לראשון וקאמר דרצופין יהבינן לה אלמא משני הוא דמני:",
+   "en": "<b>Rather, is it not Rabbi Yehuda?</b> – who counts for the first, and says that we give her consecutive [days]; evidently it is from the second that she counts.",
+   "h": "b707cef1"
+  },
+  "10b:1:3": {
+   "he": "וש\"מ חומרא אית ליה קולא לית ליה - להאריך ימי טוהר דראשון שהשלימו לז' אחרים כנגד ז' ימי טומאה והדר מותיב ימי טוהר לשני דקולא יתירא היא:",
+   "en": "<b>And conclude from it: he holds a stringency [but] does not hold a leniency</b> – to prolong the days of purity of the first, completing it with seven others corresponding to the seven days of impurity, and then giving days of purity to the second, which is an excessive leniency.",
+   "h": "2e4c4add"
+  },
+  "10b:2:1": {
+   "he": "ששת ימים כו' - כגון הפילה לאחר ס\"ג דטוהר דנקבה שהן ע\"ז ללידתה והיה לה למנות עוד ג' ימים והפילה ונטמאו יכול יתנו לה ג' אחרים כנגד ג' אלה דנטמאו דנהוו ו' מפוזרים דהכא לא כתיב יום אלא ימים דמשמע אפילו מפוזרין:",
+   "en": "<b>Six days, etc.</b> – for example, she miscarried after sixty-three of purity of a female, which is seventy-seven from her birth, and she had to count another three days, and she miscarried and they became impure. One might have thought that they give her three others corresponding to these three that became impure, so that they would be six scattered; for here “day” is not written, but “days,” which implies even scattered.",
+   "h": "fe8354ab"
+  },
+  "10b:2:2": {
+   "he": "מי אית להו מפוזרין הא לולד שני מנו - וימי ולד שני זה מושכין ימים רבים אחר פ' של נקבה ראשונה ומפוזרין לא משכחת לה אלא לאו ר' יהודה היא כו':",
+   "en": "<b>Do they hold [of days] scattered? But they count for the second offspring</b> – and the days of this second offspring extend many days after the eighty of the first female, and you do not find scattered [days]. Rather, is it not Rabbi Yehuda, etc.?",
+   "h": "da524b91"
+  },
+  "10b:4:1": {
+   "he": "מתני' שמיעת הקול - ושמעה קול אלה:",
+   "en": "<b>Mishna: The hearing of the voice</b> – “And he heard the voice of an oath” (Leviticus 5:1).",
+   "h": "e2755925"
+  },
+  "10b:4:2": {
+   "he": "וטומאת מקדש - בשוגג ובטוי שפתים כולהו כתיבי בהדדי בפרשת ויקרא גבי קרבן עולה ויורד דהא קרא דאו נפש כי תגע בכל דבר טמא וגו' בטומאת מקדש וקדשיו משתעי כדמפרש בפרק קמא דשבועות (דף ז.):",
+   "en": "<b>And the impurity of the Temple</b> – unwittingly; and an utterance of the lips – all of them are written together in the portion <i>Vayikra</i> regarding the sliding-scale offering. For the verse “Or if a soul touch any impure thing,” etc. (Leviticus 5:2) speaks of the impurity of the Temple and its consecrated food, as it explains in the first chapter of Shevuot (7a).",
+   "h": "e2783ca6"
+  },
+  "10b:5:1": {
+   "he": "<b>גמ'</b> עשירות כשבה או שעירה. דלות תורים ובני יונה. דלי דלות עשירית האיפה:",
+   "en": "<b>Gemara:</b> Wealth: a ewe or a female goat. Poverty: turtledoves or young doves. Extreme poverty: a tenth of an <i>ephah</i>.",
+   "h": "f910aff6"
+  },
+  "10b:6:1": {
+   "he": "שמיעת הקול ובטוי שפתים וטומאת מקדש וקדשיו - מפרש בויקרא שמביאים בדלות ובדלי דלות:",
+   "en": "<b>The hearing of the voice, an utterance of the lips, and the impurity of the Temple and its consecrated food</b> – it explains in <i>Vayikra</i> that they bring [an offering] in poverty and in extreme poverty.",
+   "h": "b51e6b1e"
+  },
+  "10b:7:1": {
+   "he": "יש מהם מביאין כו' - מפרש לקמן:",
+   "en": "<b>Some of them bring, etc.</b> – it explains below.",
+   "h": "0ebc7800"
+  },
+  "10b:8:1": {
+   "he": "יולדת - בעשירות כבש לעולה ובן יונה או תור לחטאת: ובדלות שתי תורים דהיינו פרידה דעוף תחת כבש:",
+   "en": "<b>A woman who gave birth</b> – in wealth, a lamb for a burnt offering and a young dove or a turtledove for a sin offering; and in poverty, two turtledoves, that is, a bird in place of the lamb.",
+   "h": "99ccf240"
+  },
+  "10b:8:2": {
+   "he": "עשירית האיפה תחת שני פרידין - דהיינו אחת תחת שתים:",
+   "en": "<b>A tenth of an <i>ephah</i> in place of two birds</b> – that is, one in place of two.",
+   "h": "e8e314e8"
+  },
+  "10b:9:1": {
+   "he": "הרי עלי בסלע - בקרבן הנקח בסלע:",
+   "en": "<b>“It is incumbent upon me [to bring an offering] for a <i>sela</i>”</b> – an offering bought for a <i>sela</i>.",
+   "h": "790bd895"
+  },
+  "10b:10:1": {
+   "he": "(מדבכל התורה כולה קרי לכבש בן שנה מכלל דאיל בן שתי שנים):",
+   "en": "<b>(Since in the entire Torah it calls a lamb “in its first year,” by implication a ram is in its second year.)</b>",
+   "h": "2745617c"
+  },
+  "10b:10:2": {
+   "he": "מדכתב רחמנא - גבי אשם מעילות בויקרא איל בכסף שקלים דהיינו שתי סלעים:",
+   "en": "<b>Since the Merciful One wrote</b> – regarding the guilt offering for misuse, in <i>Vayikra</i>: “A ram… in silver shekels” (Leviticus 5:15), that is, two <i>sela</i>.",
+   "h": "756f6c49"
+  },
+  "10b:10:3": {
+   "he": "ברבעתים - קן ברובע דינר דהיינו כדמייתי שתי פרידים בדלות ברובע דינר תחת כבש הנקח בסלע היינו חד מט\"ז בסלע שהוא ד' דינרים ורובע דינר היינו י\"ו רבעים: <br>ברובע דינר יש מ\"ח פרוטות כדאמרינן בפ\"ק דקדושין (דף יב.) שש מעה כסף דינר ומעה שתי פונדיון ופונדיון ב' איסרין ואיסר ב' מסמסות מסמס ב' קונטרק וקונטרק ב' פרוטות דהיינו ל\"ב פרוטות למעה ולמעה וחצי שהוא רובע דינר הוו מ\"ח פרוטות וכיון דאמרת דלי דלות דהיינו עשירית האיפה בעי מהוי חד מי\"ו בדלות אשתכח דעשירית האיפה הוי ג' פרוטות דהיינו חד מי\"ו של מ\"ח:",
+   "en": "<b>For quarters</b> – a nest for a quarter of a dinar; that is, as he brings two birds in poverty for a quarter of a dinar in place of a lamb bought for a <i>sela</i>, that is, one sixteenth of a <i>sela</i>, which is four dinars, and a quarter of a dinar is [one of] sixteen quarters. In a quarter of a dinar there are forty-eight <i>perutot</i>, as we say in the first chapter of Kiddushin (12a): Six silver <i>ma’ah</i> are a dinar; and a <i>ma’ah</i> is two <i>pundeyon</i>; and a <i>pundeyon</i> is two <i>issar</i>; and an <i>issar</i> is two <i>mismas</i>; a <i>mismas</i> is two <i>kuntrak</i>; and a <i>kuntrak</i> is two <i>perutot</i>. That is thirty-two <i>perutot</i> to a <i>ma’ah</i>; and for a <i>ma’ah</i> and a half, which is a quarter of a dinar, there are forty-eight <i>perutot</i>. And since you said [that] extreme poverty, that is, a tenth of an <i>ephah</i>, must be one sixteenth of poverty, it turns out that the tenth of an <i>ephah</i> is three <i>perutot</i>, that is, one sixteenth of forty-eight.",
+   "h": "8f9df41f"
+  },
+  "10b:14:1": {
+   "he": "תנא מיולדת יליף - דלות יליף מיולדת דמתיא פרידה הנקחת בשמינית של דינר תחת כבש הנקח בסלע דהיינו חד מל\"ב בכבש והוא כ\"ד פרוטות:",
+   "en": "<b>The <i>tanna</i> derives from a woman who gave birth</b> – he derives poverty from a woman who gave birth, who brings a bird bought for an eighth of a dinar in place of a lamb bought for a <i>sela</i>, that is, one thirty-second of a lamb, and it is twenty-four <i>perutot</i>.",
+   "h": "0cfc8a20"
+  },
+  "10b:14:2": {
+   "he": "ועד כאן דלי דלות כמה הוי חד מט\"ז בדלות - דנהי דילפת דדלות חד מל\"ב מיולדת אבל דלי דלות דלא משכחת ביולדת בע\"כ מכבש ואיל ילפת לה כדדרשינן לה לעיל דלא משכחת דלי דלות אלא בשמיעת הקול ובבטוי שפתים ובמטמא מקדש וקדשיו וע\"כ דלי דלות מדלות דידהו מילף וכי היכי דדלות דידהו שתי פרידין תחת הכבש דהיינו חד מי\"ו בדלות ונהי דאשכחת בדלות בעלמא כגון ביולדת שהיא פרידה אחת שמינית של דינר דהיינו כ\"ד פרוטות וכי מייתי דלי דלות חד מי\"ו הוי פרוטה ופלגא:",
+   "en": "<b>And how much is extreme poverty? One sixteenth of poverty</b> – for granted that you derive [that] poverty is one thirty-second from a woman who gave birth; but extreme poverty, which you do not find with a woman who gave birth, perforce you derive from a lamb and a ram, as we expounded above. For you find extreme poverty only with the hearing of the voice, with an utterance of the lips, and with one who defiles the Temple and its consecrated food; and perforce extreme poverty is derived from their poverty. And just as their poverty is two birds in place of the lamb, that is, one sixteenth in poverty – and granted that you find in poverty elsewhere, such as with a woman who gave birth, that it is one bird, an eighth of a dinar, that is, twenty-four <i>perutot</i> – then when he brings extreme poverty, one sixteenth, it is a <i>peruta</i> and a half.",
+   "h": "28324cc4"
+  },
+  "10b:15:1": {
+   "he": "כולה מיולדת יליף - ואע\"ג דאין בה דלי דלות יליף מהתם דכי היכי דאשכחן בה דלות אחד מל\"ב דעשירות דלי דלות נמי הוה חד מל\"ב דדלות ודלות דיולדת הכי הוו כ\"ד פרוטות ודלי דלות פרוטה נכי רבעא דהיינו חד מל\"ב:",
+   "en": "<b>He derives all of it from a woman who gave birth</b> – and even though there is no extreme poverty with her, he derives from there: just as we find with her poverty is one thirty-second of wealth, extreme poverty too is one thirty-second of poverty. And the poverty of a woman who gave birth is thus twenty-four <i>perutot</i>, and extreme poverty is a <i>peruta</i> less a quarter, that is, one thirty-second.",
+   "h": "6f866963"
+  },
+  "10b:17:1": {
+   "he": "<b>מתני'</b> כל חטאת יחיד נקבה היא דהיינו כשבה או שעירה:",
+   "en": "<b>Mishna:</b> Every sin offering of an individual is female, that is, a ewe or a female goat.",
+   "h": "497ded60"
+  },
+  "10b:18:1": {
+   "he": "שוין במכות ובקרבן - אם מזידין שניהן לוקין כדקיי\"ל איש או אשה כי יעשו מכל חטאת האדם וגו' השוה הכתוב אשה לאיש לכל העונשין ואם שוגגין שניהם מביאין קרבן דבתרווייהו כתיב כרת במזיד דכתיב ונכרתו הנפשות העושות וכל שזדונו כרת שגגתו חטאת:",
+   "en": "<b>They are equal in lashes and in the offering</b> – if both of them are intentional, they are flogged, as we hold: “When a man or woman shall commit any sin that men commit,” etc. (Numbers 5:6) – the verse equated a woman to a man for all the punishments. And if both of them are unwitting, they bring an offering; for with both of them <i>karet</i> is written for an intentional [transgression], as it is written: “The souls that do them shall be cut off” (Leviticus 18:29); and anything whose intentional [transgression is punishable by] <i>karet</i>, its unwitting [transgression requires] a sin offering.",
+   "h": "506e93fc"
+  },
+  "10b:18:2": {
+   "he": "ובשפחה כו' - שהאשה לוקה והאיש באשם כדמפרש בגמ':",
+   "en": "<b>And with a maidservant, etc.</b> – that the woman is flogged and the man [brings] a guilt offering, as it explains in the Gemara.",
+   "h": "6502fd79"
+  },
+  "10b:19:1": {
+   "he": "כל העריות כולן עשה בהן מערה כגומר - במסכת יבמות בפרק הבא על יבמתו (יבמות דף נג:):",
+   "en": "<b>[With] all the forbidden relations, it rendered one who initiates intercourse like one who completes [it]</b> – in tractate Yevamot, in the chapter <i>HaBa Al Yevimto</i> (Yevamot 53b).",
+   "h": "0a0df74a"
+  },
+  "10b:19:2": {
+   "he": "ובשפחה אינו חייב אלא על גמר ביאה דשכבת זרע כתיב בה שראויה להזריע:",
+   "en": "<b>And with a maidservant he is liable only for completed intercourse</b> – for “lying of seed” (Leviticus 19:20) is written concerning her, which is fit to inseminate.",
+   "h": "abe17c47"
+  },
+  "10b:19:3": {
+   "he": "וכל העריות חייב על כל ביאה וביאה - ובשפחה אמרו לעיל בפירקין (כריתות דף ט:) שמביא קרבן אחד על ביאות הרבה:",
+   "en": "<b>And [with] all the forbidden relations he is liable for each and every act of intercourse</b> – and with a maidservant they said above in our chapter (Keritot 9b) that he brings one offering for many acts of intercourse.",
+   "h": "cf740844"
+  },
+  "11a:2:1": {
+   "he": "ר' ישמעאל אומר שפחה - גמורה:",
+   "en": "<b>Rabbi Yishmael says: A maidservant</b> – a complete [maidservant].",
+   "h": "714da44c"
+  },
+  "11a:2:2": {
+   "he": "כל העריות מפורשות - שהן בנות חורין ושיור אין לנו וזו ודאי משונה היא חציה שפחה וחציה בת חורין:",
+   "en": "<b>All the forbidden relations are explicit</b> – that they are free women, and we have no omission; and this one is certainly different: half maidservant and half free woman.",
+   "h": "2c8ebe63"
+  },
+  "11a:4:1": {
+   "he": "גמ' תהא בקריאה - שהן קורין עליה והפלא ה' את מכותך שכן קורין על הלוקין במס' מכות (דף כב:):",
+   "en": "<b>Gemara: She shall be [subject] to reading</b> – that they read over her: “Then the Lord will make your plagues extraordinary” (Deuteronomy 28:59), for so they read over those who are flogged, in tractate Makkot (22b).",
+   "h": "04c0eb4a"
+  },
+  "11a:4:2": {
+   "he": "בבקורת תהיה - שאם אינה יכולה לקבל ארבעים אומדין אותה בבקור ובמחשבה:",
+   "en": "<b>“There shall be inquiry”</b> (Leviticus 19:20) – that if she cannot receive forty, they assess her through examination and consideration.",
+   "h": "edb7515b"
+  },
+  "11a:4:3": {
+   "he": "מכות הראויות להשתלש - כגון י\"ח או כ\"א או כ\"ד שהיו מכין אותו שתי ידות (מלפניו ואחת מאחריו) ומקרא ילפינן לה במס' מכות (דף כג.):",
+   "en": "<b>Lashes that are fit to be divided into thirds</b> – such as eighteen, twenty-one or twenty-four; for they would strike him two parts (in front and one behind). And we derive it from a verse in tractate Makkot (23a).",
+   "h": "90b8abd1"
+  },
+  "11a:5:1": {
+   "he": "בזמן שהאשה לוקה - שגדולה היא ובת עונשין היא:",
+   "en": "<b>When the woman is flogged</b> – that she is an adult and subject to punishment.",
+   "h": "14036324"
+  },
+  "11a:7:1": {
+   "he": "אימא הוא מיעטיה קרא - מהדר אמתני' דקתני לא השוה אשה לאיש לקרבן אימא הוא מיעטיה קרא ממלקות דכתיב תהיה אבל היא אימא תילקי ותייתי קרבן:",
+   "en": "<b>Say: The verse excluded him</b> – he returns to the mishna, which teaches that it did not equate a woman to a man with regard to the offering: say the verse excluded him from lashes, as it is written, “shall be”; but her, say she should be flogged and bring an offering.",
+   "h": "e177df8e"
+  },
+  "11a:8:1": {
+   "he": "לישנא דשינוי הוא - שנשתנית מברייתה:",
+   "en": "<b>It is an expression of change</b> – that she was changed from her natural state.",
+   "h": "7e2ed432"
+  },
+  "11a:8:2": {
+   "he": "הריפות - דבר שנשתנה ע\"י כתישה וכאן נמי ע\"י אבר שמש דש:",
+   "en": "<b>Groats [<i>harifot</i>]</b> – something that was changed through pounding; and here too, through the limb that serves, which threshes.",
+   "h": "69c5e33a"
+  },
+  "11a:9:1": {
+   "he": "ויתנו ידם להוציא - פסוק הוא בספר עזרא:",
+   "en": "<b>“And they gave their hand to send away”</b> – it is a verse in the book of Ezra (10:19).",
+   "h": "0604906c"
+  },
+  "11a:11:1": {
+   "he": "פדויה [ואינה פדויה] - והפדה לא נפדתה משמע פדויה ואינה פדויה:",
+   "en": "<b>Redeemed [and not redeemed]</b> – “And not at all redeemed” (Leviticus 19:20) implies redeemed and not redeemed.",
+   "h": "79fa2e9c"
+  },
+  "11a:13:1": {
+   "he": "לרבי ישמעאל מאורסת לעבד עברי מנא ליה - בשלמא לר\"ע דמוקי לה בחציה בת חורין לא בעיא קרא דאיכא למימר מדחייב עלה רחמנא ודאי מאורסת היא מישראל דהא תפסו לה קדושין הילכך איכא למימר לעבד עברי נתקדשה שהרי רבו מוסרה לו בעל כרחו כדמפרש בקדושין (דף יד:) ולא לעבד כנעני שהרי אסורה לו אלא לרבי ישמעאל דאמר שפחה גמורה מאורסת לעבד עברי מנא ליה (דאמר לעבד עברי שהרי אסורה לו) דילמא לעבד כנעני דהא לדידיה שריא לגמרי טפי מעברי:",
+   "en": "<b>According to Rabbi Yishmael, from where [does he derive] betrothed to a Hebrew slave?</b> – granted, according to Rabbi Akiva, who establishes it with a half-free woman, a verse is not needed; for one can say: since the Merciful One made him liable for her, she is certainly betrothed to a Jew, for betrothal takes hold of her. Therefore one can say she was betrothed to a Hebrew slave, for his master gives her to him against his will, as it explains in Kiddushin (14b); and not to a Canaanite slave, for she is forbidden to him. But according to Rabbi Yishmael, who says [it is] a complete maidservant, from where [does he derive that she is] betrothed to a Hebrew slave? (For he says [she is betrothed] to a Hebrew slave because she is forbidden to him.) Perhaps [she is betrothed] to a Canaanite slave, for to him she is entirely permitted, more than to a Hebrew [slave].",
+   "h": "7a05283b"
+  },
+  "11a:15:1": {
+   "he": "אם אינו ענין לדידה - דהא כתיב (ויקרא יט) והפדה לא נפדתה:",
+   "en": "<b>If it is not relevant to her</b> – for it is written: “And not at all redeemed” (Leviticus 19:20).",
+   "h": "92f1dd0f"
+  },
+  "11a:16:1": {
+   "he": "מתני' כל העריות - אם האחד גדול או האיש או האשה האחד חייב והאחד פטור ובשפחה אינו כן ובגמרא מפרש לה:",
+   "en": "<b>Mishna: All the forbidden relations</b> – if one is an adult – either the man or the woman – one is liable and one is exempt; and with a maidservant it is not so. And in the Gemara it explains it.",
+   "h": "a7130d82"
+  },
+  "11a:16:2": {
+   "he": "שוגג בחטאת ומזיד בהכרת - ובשפחה נהי דאם הוא מזיד והיא שוגגת דפטורין הואיל ואינה לוקה כדאמרינן לעיל בקורת תהיה והביא את אשמו ואי לא פטורין מיהו אם הוא שוגג והיא מזידה היא במלקות והוא באשם כדאמרי' בהאי פירקא דשוגג ומזיד שוין בבא על השפחה:",
+   "en": "<b>Unwitting with a sin offering and intentional with <i>karet</i></b> – and with a maidservant, granted that if he is intentional and she is unwitting, they are exempt, since she is not flogged, as we said above: “There shall be inquiry… and he shall bring his guilt offering” – and if not, they are exempt. However, if he is unwitting and she is intentional, she [is liable] to lashes and he to a guilt offering, as we say in this chapter that unwitting and intentional are equal for one who has intercourse with a maidservant.",
+   "h": "2d12629c"
+  },
+  "11a:17:1": {
+   "he": "גמ' והכא חייב - בתמיה וכי קטן חייב בשפחה:",
+   "en": "<b>Gemara: And here he is liable?</b> – in astonishment: is a minor liable with a maidservant?",
+   "h": "52f57596"
+  },
+  "11a:17:2": {
+   "he": "דהא איתקוש להדדי - כדאמרן לעיל אם אין האשה לוקה אין האיש מביא אשם:",
+   "en": "<b>For they are juxtaposed to each other</b> – as we said above: if the woman is not flogged, the man does not bring a guilt offering.",
+   "h": "58692b1c"
+  },
+  "11a:18:1": {
+   "he": "וכי ישן חייב - בתמיה:",
+   "en": "<b>And is one who is asleep liable?</b> – in astonishment.",
+   "h": "18314d3f"
+  },
+  "11a:20:1": {
+   "he": "מערה לא מיחייב - דשכבת זרע כתיב בה:",
+   "en": "<b>One who initiates [intercourse] is not liable</b> – for “lying of seed” is written concerning her.",
+   "h": "ab4328dd"
+  },
+  "11a:20:2": {
+   "he": "וכי מכוין מיחייב ואי לא לא מיחייב - דשכבת זרע בעינן ושאינו מתכוין כגון נפל מן הגג ונתקע אין ראוי להזריע:",
+   "en": "<b>And when he intends, he is liable; and if not, he is not liable</b> – for we require “lying of seed”; and one who does not intend, for example, where he fell from the roof and was inserted, is not fit to inseminate.",
+   "h": "b93bda8c"
+  },
+  "11a:22:1": {
+   "he": "ואי בשאר עריות קתני איפכא מיבעי ליה - עשו מערה בעריות חייב כגומר שלא כדרכה חייב כבכדרכה דמשכבי אשה כתיב (ויקרא יט):",
+   "en": "<b>And if it teaches about the other forbidden relations, it should have [taught] the opposite</b> – with forbidden relations it rendered one who initiates liable like one who completes, [and] atypical [intercourse] liable like typical, for “the lyings of a woman” (Leviticus 18:22) is written.",
+   "h": "e4883f2f"
+  },
+  "11b:4:1": {
+   "he": "נמצא מתכוין ומערה בשפחה - שהערה בה בכוונה פטור דהעראה בשפחה פטור כשאינו מתכוין דעריות. העראה פלוגתא היא (בסנהדרין בארבע מיתות) (סנהדרין דף נה:) איכא למ\"ד העראה זו נשיקה ואיכא למאן דאמר זו הכנסת עטרה:",
+   "en": "<b>It turns out [that] one who intends and initiates with a maidservant</b> – who initiated with her with intent – is exempt; for initiation with a maidservant is exempt, as [is] one who does not intend with forbidden relations. Initiation is a dispute (in Sanhedrin, in <i>Arba Mitot</i>) (Sanhedrin 55b): there is one who says initiation is kissing, and there is one who says it is the insertion of the corona.",
+   "h": "46b4c4b1"
+  },
+  "11b:6:1": {
+   "he": "מתני' אמרו לו - מפרש בגמרא:",
+   "en": "<b>Mishna: They said to him</b> – it explains in the Gemara.",
+   "h": "5c12f121"
+  },
+  "11b:7:1": {
+   "he": "אם הביאוהו כו' - כגון אם העידו בו שהרג את הנפש:",
+   "en": "<b>If they brought him, etc.</b> – for example, if they testified about him that he killed a person.",
+   "h": "4534b142"
+  },
+  "11b:7:2": {
+   "he": "אם ירצה לומר מזיד הייתי - אם היה רוצה לפטור עצמו בשקר היה יכול לומר מזיד היה ומזיד פטור:",
+   "en": "<b>If he wished to say, “I was intentional”</b> – if he wished to exempt himself with a lie, he could say he was intentional, and an intentional [transgressor] is exempt.",
+   "h": "c0e7c929"
+  },
+  "11b:12:1": {
+   "he": "גמ' ר\"מ היא - דאמר אם הביאוהו שנים כו':",
+   "en": "<b>Gemara: It is Rabbi Meir</b> – who says: If two brought him, etc.",
+   "h": "dcadb62c"
+  },
+  "11b:13:1": {
+   "he": "מאי קמשמע לן הא מסיפא שמעינן לה - דקתני שנים אומרים אכל כו':",
+   "en": "<b>What does it teach us? We learn this from the latter clause</b> – which teaches: Two say he ate, etc.",
+   "h": "71a12589"
+  },
+  "11b:13:2": {
+   "he": "הכי קאמר סיפא דבר זה - ששנינו למעלה אמרו לו אכלת כו' מביא חטאת לאו דברי הכל היא אלא מחלוקת ר\"מ וחכמים שרבי מאיר אומר אם הביאוהו שנים כו' וחכמים אומרים כו' וסיפא מפרש לרישא:",
+   "en": "<b>This is what it is saying: the latter clause [explains] this matter</b> – that we learned above: “They said to him: You ate,” etc., “he brings a sin offering” – is not the words of all, but a dispute between Rabbi Meir and the Rabbis; for Rabbi Meir says, “If two brought him,” etc., and the Rabbis say, etc. And the latter clause explains the first clause.",
+   "h": "29805e80"
+  },
+  "11b:14:1": {
+   "he": "איכא דאמרי - הכי פריך הש\"ס אמרו משמע חד כו':",
+   "en": "<b>Some say</b> – thus the Gemara asks: “They said” implies one, etc.",
+   "h": "dbe8928d"
+  },
+  "11b:15:1": {
+   "he": "מותרת לחזור לו - לראשון ועל פי עדים שאמרו לה שנים מת בעליך ולפיכך מותרת לראשון שהרי אנוסה היא ששנים אמרו לה דאונס בישראל שרי:",
+   "en": "<b>She is permitted to return to him</b> – to the first, and [this is] on the testimony of witnesses: two said to her, “Your husband died”; and therefore she is permitted to the first, for she acted under duress, since two said [it] to her; and duress with a Jew is permitted.",
+   "h": "80e119b1"
+  },
+  "11b:16:1": {
+   "he": "מכלל דרישא - דקתני תצא מזה ומזה שנשאת ברשות ב\"ד ועד אחד דהוה לה למידק יפה אם מת דהאי דשריוה רבנן לאנסובי על פי עד אחד משום דדייקא ומנסבא דמתוך חומר שהחמרת עליה בסופה דתצא מזה ומזה הקלת עליה בתחלתה כדאמר במסכת יבמות (דף פח.) ואמטו להכי נשאת על פי עד אחד והיא גופה לא דייקא ואישתכח דלא מת תצא מזה ומזה כדאמרינן במסכת סוטה (דף כז:) ונטמאה ונטמאה שני פעמים אחד לבעל ואחד לבועל:",
+   "en": "<b>By implication, the first clause</b> – which teaches, “She must leave this one and that one,” where she married with the permission of the court and [on the testimony of] one witness; for she should have examined well whether he died. For the reason the Rabbis permitted her to marry on the testimony of one witness is because she examines [carefully] and [then] marries; for because of the stringency with which you were stringent with her at her end, that she must leave this one and that one, you were lenient with her at her beginning, as it says in tractate Yevamot (88a). And for this reason she married on the testimony of one witness, and she herself did not examine, and it turned out that he did not die: she must leave this one and that one, as we say in tractate Sota (27b): “And she was defiled… and she was defiled” – twice: once to the husband and once to the paramour.",
+   "h": "59275057"
+  },
+  "11b:19:1": {
+   "he": "לעולם דלא מכחיש ליה - ומתניתין הכי קתני אמרו לו [כו'] בד\"א בשותק אבל מכחישו כגון עד אמר אכל והוא אמר לא אכלתי פטור:",
+   "en": "<b>Actually, where he does not contradict him</b> – and the mishna teaches thus: “They said to him [etc.]” – in what [case] are these matters stated? Where he is silent; but [if] he contradicts him – for example, a witness said, “He ate,” and he said, “I did not eat” – he is exempt.",
+   "h": "3da600fd"
+  },
+  "11b:20:1": {
+   "he": "הודע אליו - משמע מעצמו ולא שיודיעוהו אחרים:",
+   "en": "<b>“It be made known to him”</b> (Leviticus 4:28) – implies by himself, and not that others make it known to him.",
+   "h": "d878c78e"
+  }
+ }
+}
