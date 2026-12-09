@@ -1,0 +1,509 @@
+{
+ "work": "rashi",
+ "masechet": "niddah",
+ "teil": 4,
+ "range": "8-9",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-09",
+ "source": {
+  "title": "Rashi on Niddah",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "8a:1:1": {
+   "he": "מלמדין את הקטנה - בפרק בית שמאי ביבמות ב' אחין נשואין ב' אחיות יתומות אחת גדולה ואחת קטנה מת בעלה של גדולה ונמצאת זקוקה ליבם בעל הקטנה ודוחה זיקתה נישואי אחותה הקטנה ואוסרתה עליו שאין נישואי קטנה כלום ואם יגרשנה לקטנה בגט שוב אינו יכול ליבם את הגדולה שאחות גרושתו היא אלא מלמדין את הקטנה שתמאן בו ומיאון עוקר נישואין הראשונים ומותר ליבם הגדולה:",
+   "en": "<b>One teaches the minor girl</b> – in the chapter <i>Beit Shammai</i> in Yevamot (109a): Two brothers married to two sisters who are orphans, one an adult and one a minor; the husband of the adult died, and she is found to be bound in levirate ties to the husband of the minor. And her levirate bond pushes aside the marriage of her minor sister and forbids her to him, for the marriage of a minor is nothing. And if he divorces the minor with a bill of divorce, he can no longer perform levirate marriage with the adult, for she is the sister of his divorcée. Rather, one teaches the minor to perform refusal of him; and refusal uproots the first marriage, and he is permitted to perform levirate marriage with the adult.",
+   "h": "56d533e1"
+  },
+  "8a:2:1": {
+   "he": "הרודה ונותן לסל - כגון שהיה לש את עיסתו פחות פחות מחמשת רבעים לפוטרו מן החלה:",
+   "en": "<b>One who removes [loaves from the oven] and places [them] into a basket</b> – for example, he was kneading his dough [in batches], each less than five quarter-<i>kav</i>, to exempt it from <i>ḥalla</i>.",
+   "h": "3bb479e8"
+  },
+  "8a:2:2": {
+   "he": "הסל מצרפן - כשרודן מן התנור:",
+   "en": "<b>The basket combines them</b> – when he removes them from the oven.",
+   "h": "b4aefc3d"
+  },
+  "8a:3:1": {
+   "he": "מאי אולמיה דהאי - דחלה מההיא דמיאון דפשטת לה מינה דאמרת ה\"נ מסתברא הא שמעינן מההיא דמיאון דבשאר סדרי איכא הלכה כר\"א:",
+   "en": "<b>What is the strength of this one?</b> – [the case] of <i>ḥalla</i>, over that one of refusal, that you resolved it from [<i>ḥalla</i>], in that you said: So too it is reasonable. But we heard from that [case] of refusal that in other orders [of the Mishna] there is [a ruling] “the <i>halakha</i> is in accordance with Rabbi Eliezer.”",
+   "h": "00020a87"
+  },
+  "8a:3:2": {
+   "he": "ומשני מההיא דמיאון ליכא למשמע מינה דבשאר סדרים איכא דהתם משום דקאי ר' אלעזר כר\"א ואיכא למימר משום דמסייע ר' אלעזר לר\"א מש\"ה הלכה כמותו בהא אבל משום דידיה לחודיה לא:",
+   "en": "And he answers: From that [case] of refusal one cannot learn that in other orders there is [such a ruling]; for there it is because Rabbi Elazar holds in accordance with Rabbi Eliezer, and one can say: because Rabbi Elazar supports Rabbi Eliezer, therefore the <i>halakha</i> is in accordance with him in this; but because of his own [view] alone, no.",
+   "h": "dc971788"
+  },
+  "8a:4:1": {
+   "he": "מלמדין את הקטנה - במילתא אחריתי היא בפ' ב\"ש:",
+   "en": "<b>One teaches the minor girl</b> – this is in another matter, in the chapter <i>Beit Shammai</i>.",
+   "h": "cbd0e4e0"
+  },
+  "8a:5:1": {
+   "he": "ומי קאי והא אצרוכי מצרכינן ליה - התם דאמר שמואל בקמייתא הלכה כר\"א ובאידך נמי הלכה כר' אלעזר ואמרי' צריכא דאי אשמועינן כו' אלמא ר' אלעזר ור\"א לאו חד טעמא קאמרי מדאיצטריך לשמואל למימר בתרווייהו הלכה:",
+   "en": "<b>But does he hold [the same]? But it was necessary [to state both]</b> – there, where Shmuel said regarding the first [case]: the <i>halakha</i> is in accordance with Rabbi Eliezer, and regarding the other too: the <i>halakha</i> is in accordance with Rabbi Elazar; and we say: It is necessary, for if he taught us, etc. Evidently, Rabbi Elazar and Rabbi Eliezer do not state the same reason, since Shmuel needed to say “the <i>halakha</i>” regarding both of them.",
+   "h": "53e51e27"
+  },
+  "8a:6:1": {
+   "he": "שממאנין את הקטנות - מבקשין מהן שימאנו כגון הנך דרבי אלעזר ור\"א כדי לקיים מצות יבום:",
+   "en": "<b>That one has minor girls perform refusal</b> – one asks them to perform refusal, for example, those [cases] of Rabbi Elazar and Rabbi Eliezer, in order to fulfill the mitzva of levirate marriage.",
+   "h": "6b1d0b3b"
+  },
+  "8a:7:1": {
+   "he": "ושמשיאין אשה - שהלך בעלה למדינת הים ושמעה מפי עד אחד שמת משיאין אותה לאחר:",
+   "en": "<b>And that one marries off a woman</b> – whose husband went overseas, and she heard from the mouth of one witness that he died; one marries her off to another.",
+   "h": "9d67f77d"
+  },
+  "8a:7:2": {
+   "he": "ושנסקל תרנגול - כדכתיב (שמות כ״א:כ״ט) והמית איש או אשה השור יסקל והוא הדין לכל חיה ועוף כדאוקימנא בשור שנגח את הפרה (ב\"ק דף נד:) דיליף שור שור משבת אלא שדבר הכתוב בהווה:",
+   "en": "<b>And that a rooster was stoned</b> – as it is written: “And it killed a man or a woman, the ox shall be stoned” (Exodus 21:29); and the same applies to every beast and bird, as we established in [the chapter] <i>Shor SheNagaḥ et HaPara</i> (Bava Kamma 54b), that he derives “ox” “ox” from Shabbat, except that the verse spoke of the usual case.",
+   "h": "416fe009"
+  },
+  "8a:7:3": {
+   "he": "בן מ' יום - ומקמי הכי פסול דה\"ל יין מגתו:",
+   "en": "<b>Forty days old</b> – and before that it is unfit, for it is wine from its vat.",
+   "h": "f60cd432"
+  },
+  "8a:8:1": {
+   "he": "קטנות דעלמא - ולעולם עדות בן בבא אדר' אלעזר קאי ולא אדר\"א וה\"ק כל קטנות שיבאו למאן לפנינו כי ההיא דר\"א מלמדין אותן למאן:",
+   "en": "<b>Minor girls in general</b> – and actually the testimony of ben Bava refers to Rabbi Elazar and not to Rabbi Eliezer. And this is what it is saying: All minor girls who come before us to refuse, like that [case] of Rabbi Eliezer, one teaches them to refuse.",
+   "h": "86357c2e"
+  },
+  "8a:9:1": {
+   "he": "ליתני נשים - שמשיאין נשים ע\"פ עד אחד:",
+   "en": "<b>Let it teach “women”</b> – that one marries off women on the basis of one witness.",
+   "h": "4586b7ed"
+  },
+  "8a:9:2": {
+   "he": "ונימא מאי נשים נשים דעלמא - כי היכי דאמר מאי קטנות קטנות דעלמא:",
+   "en": "<b>And let us say: What [is meant by] “women”? Women in general</b> – just as he said: What [is meant by] “minor girls”? Minor girls in general.",
+   "h": "fca3537c"
+  },
+  "8a:9:3": {
+   "he": "דוקא קתני - קטנות שתים אחת דר' אלעזר ואחת דר' אליעזר ואשה דליכא למימר הכי נסבה בלשון יחיד:",
+   "en": "<b>It teaches precisely</b> – “minor girls”: two, one of Rabbi Elazar and one of Rabbi Eliezer. But [regarding] a woman, where one cannot say so, it formulated it in the singular.",
+   "h": "2e8c3172"
+  },
+  "8a:10:1": {
+   "he": "וכן אמר ר' אלעזר - אדשמואל קאי. ואמורא הוא והוא ר' אלעזר בן פדת ורבי אלעזר דמיאון תנא הוא והוא ר' אלעזר בן שמוע:",
+   "en": "<b>And so said Rabbi Elazar</b> – it refers to [the statement of] Shmuel. And he is an <i>amora</i>, and he is Rabbi Elazar ben Pedat; and the Rabbi Elazar of refusal is a <i>tanna</i>, and he is Rabbi Elazar ben Shammua.",
+   "h": "53939ff7"
+  },
+  "8a:11:1": {
+   "he": "הורד והכופר - מין בשמים הן:",
+   "en": "<b>The rose and the henna</b> – they are a kind of spice.",
+   "h": "a3c96c30"
+  },
+  "8a:11:2": {
+   "he": "קטף - מין אילן ואין עושה פרי אלא שרף (יוצא ונוטף מהן) וזהו פריו:",
+   "en": "<b>Balsam</b> – a kind of tree, and it produces no fruit but sap (that comes out and drips from them), and this is its fruit.",
+   "h": "2afc68cd"
+  },
+  "8a:11:3": {
+   "he": "יש להן שביעית - שצריך להפקירם ואסור לעשות בהן סחורה ולא אמרי' עצים בעלמא נינהו ושביעית אינה נוהגת בעצים כדאמרי' בלולב הגזול (סוכה דף מ.):",
+   "en": "<b>Are subject to [the laws of] the Sabbatical Year</b> – that one must render them ownerless, and it is forbidden to do business with them; and we do not say they are mere wood, and the Sabbatical Year does not apply to wood, as we say in [the chapter] <i>Lulav HaGazul</i> (Sukka 40a).",
+   "h": "efc92575"
+  },
+  "8a:11:4": {
+   "he": "ביעור - כשכלה לחיה מן השדה. ואע\"ג דיש להן שביעית איצטריך למימר יש להן ביעור דיש שיש לו שביעית ליאסר בסחורה ומלוגמא ואין לו ביעור כגון דבר המתקיים בארץ כל ימי החורף שאינה כלה לחיה מן השדה אבל כל דבר שיש לו ביעור יש לו שביעית:",
+   "en": "<b>Removal</b> – when it ceases [to be available] for the animal from the field. And even though they are subject to the Sabbatical Year, it was necessary to say that they are subject to removal; for there is [produce] that is subject to the Sabbatical Year, to be forbidden for business and for a poultice, and is not subject to removal, for example, a thing that endures in the ground all the days of the winter, so that it does not cease for the animal from the field. But anything that is subject to removal is subject to the Sabbatical Year.",
+   "h": "ee6a5ba2"
+  },
+  "8a:11:5": {
+   "he": "וא\"ר פדת - בריה דר\"א בן פדת:",
+   "en": "<b>And Rabbi Pedat said</b> – the son of Rabbi Elazar ben Pedat.",
+   "h": "e5c29779"
+  },
+  "8a:11:6": {
+   "he": "מאן תנא - להא דקתני יש להן שביעית דקסבר קטפא פירא ר' אליעזר כדאמר לקמן ר\"א אומר המעמיד בשרף הערלה אסור:",
+   "en": "<b>Who is the <i>tanna</i></b> – of this [<i>baraita</i>], which teaches that they are subject to the Sabbatical Year, for it holds that balsam [sap] is fruit? Rabbi Eliezer, as it says below: Rabbi Eliezer says: One who curdles [milk] with the sap of <i>orla</i>, it is forbidden.",
+   "h": "09e802b7"
+  },
+  "8a:12:1": {
+   "he": "שריתו קטפא - בשביעית:",
+   "en": "<b>Permit balsam</b> – in the Sabbatical Year.",
+   "h": "cd97d7a1"
+  },
+  "8a:12:2": {
+   "he": "כר\"א בד' - ותו לא. אלמא בקטפא פירא לא עביד כוותיה לחומרא:",
+   "en": "<b>In accordance with Rabbi Eliezer in four [matters]</b> – and no more. Evidently, with regard to balsam [sap] being fruit, he does not act in accordance with him to be stringent.",
+   "h": "e90aa129"
+  },
+  "8a:16:1": {
+   "he": "אומרה ברכה רביעית - להבדלה במוצאי שבתות ואינו כוללה בחונן הדעת:",
+   "en": "<b>He says it as a fourth blessing</b> – for <i>havdala</i> at the conclusion of Shabbatot, and he does not include it in “Who graciously grants knowledge.”",
+   "h": "df979165"
+  },
+  "8a:16:2": {
+   "he": "ואמר רבי אלעזר הלכה כרבי אליעזר - בברכות ירושלמי:",
+   "en": "<b>And Rabbi Elazar said: The <i>halakha</i> is in accordance with Rabbi Eliezer</b> – in the Jerusalem [Talmud], Berakhot.",
+   "h": "240bf4b2"
+  },
+  "8b:1:1": {
+   "he": "והא קשיש מיניה טובא - דהא ר' אליעזר היה בימי ר\"ג בנו של ר\"ש הנהרג בהרוגי מלכות ובעל אחותו היה כדאמרי' בהזהב (ב\"מ דף נט:) ור' חנינא בנו של ר\"ג היה:",
+   "en": "<b>But he is much older than him</b> – for Rabbi Eliezer was in the days of Rabban Gamliel, son of Rabban Shimon who was killed among those executed by the [Roman] government, and he was his sister’s husband, as we say in [the chapter] <i>HaZahav</i> (Bava Metzia 59b); and Rabbi Ḥanina was the son of Rabban Gamliel.",
+   "h": "9430cacb"
+  },
+  "8b:2:1": {
+   "he": "אור - ליל כניסתו:",
+   "en": "<b>The evening</b> – the night of its arrival.",
+   "h": "1c29fdf9"
+  },
+  "8b:2:2": {
+   "he": "מעין שמנה עשרה - שאומר בשבעה ברכות מעין שמונה עשרה כגון ג' ראשונות וג' אחרונות כתקנן ואומר הביננו באמצע ומסיים בשומע תפלה כדאמרינן בברכות (דף כט.) ויש בה מעין כולם:",
+   "en": "<b>An abridged form of the eighteen [blessings]</b> – that he says in seven blessings an abridgement of the eighteen: for example, the first three and the last three as instituted, and he says “Grant us understanding” [<i>Havinenu</i>] in the middle and concludes with “Who hears prayer,” as we say in Berakhot (29a); and it contains an abridgement of all of them.",
+   "h": "c7035866"
+  },
+  "8b:4:1": {
+   "he": "המעמיד - חלב בהמה לעשות גבינה:",
+   "en": "<b>One who curdles</b> – the milk of an animal to make cheese.",
+   "h": "078d2a0d"
+  },
+  "8b:5:1": {
+   "he": "בקטפא דגווזא - בשרף הנוטף מן העץ דכעץ בעלמא הוי אבל קטף הוי שרף הפגין ומודו בהו רבנן:",
+   "en": "<b>With the sap of the trunk</b> – with the sap that drips from the wood, which is like mere wood; but <i>ketaf</i> is the sap of the unripe fruits, and the Rabbis concede regarding them.",
+   "h": "8be3ef54"
+  },
+  "8b:7:1": {
+   "he": "לאו רבנן דפליגי עליה דר\"א - בשאר אילנות וחזינן דבקטף סבירא להו כוותיה:",
+   "en": "<b>Is it not the Rabbis who disagree with Rabbi Eliezer</b> – regarding other trees; and we see that with balsam they hold in accordance with him.",
+   "h": "18471edd"
+  },
+  "8b:9:1": {
+   "he": "בתולת דמים - דמי נדה ולא דמי בתולים דאפילו נבעלה עדיין היא בתולת דמים:",
+   "en": "<b>A virgin with regard to blood</b> – menstrual blood and not blood of virginity; for even if she had intercourse, she is still a virgin with regard to blood.",
+   "h": "c4f29394"
+  },
+  "8b:10:1": {
+   "he": "לכהן גדול - שמצווה ליקח בתולה:",
+   "en": "<b>For a High Priest</b> – who is commanded to take a virgin.",
+   "h": "e8107c51"
+  },
+  "8b:10:2": {
+   "he": "לכתובתה מאתים - דאם נבעלה תו לא מיקרי בתולה וכתובתה מנה:",
+   "en": "<b>For her marriage contract of two hundred</b> – for if she had intercourse, she is no longer called a virgin, and her marriage contract is one hundred.",
+   "h": "44fb80ce"
+  },
+  "8b:11:1": {
+   "he": "למקח וממכר - שאם אמר לו קרקע בתולה אני מוכר לך נותן לו קרקע שלא נעבדה לפי שעושה פירות מרובין ושמנים:",
+   "en": "<b>For buying and selling</b> – that if he said to him, “I am selling you virgin land,” he gives him land that was not worked; because it produces abundant and fat fruits.",
+   "h": "46c02b43"
+  },
+  "8b:12:1": {
+   "he": "שלא נקצצה - כן מנהג לקוצצה כדי שירבה עוביו ויוציא ענפים הרבה במקום החתך ונקרא סדן שקמה:",
+   "en": "<b>That was not cut</b> – it is the custom to cut it so that its thickness increases and it puts out many branches at the place of the cut; and it is called a sycamore stump.",
+   "h": "73a8606f"
+  },
+  "8b:12:2": {
+   "he": "למקח וממכר - לפי שנוח לו בבתולה שילדה היא ויקצצנה ומתעבה:",
+   "en": "<b>For buying and selling</b> – for [the buyer] prefers a virgin [sycamore], since it is young; and he will cut it, and it will thicken.",
+   "h": "cea4956b"
+  },
+  "8b:12:3": {
+   "he": "ליתני נמי הא - ונימא ארבע בתולות הן:",
+   "en": "<b>Let it also teach this</b> – and let it say: There are four [kinds of] virgins.",
+   "h": "e7ad727d"
+  },
+  "8b:13:1": {
+   "he": "שם לווי - כגון בתולה דמתניתין לאו בתולה סתם מיקריא אלא בתולת דמים דסתם בתולה בנשים היינו בתולת בתולים וכן קרקע בתולה וכן שקמה בתולה לא בעי שם לווי:",
+   "en": "<b>A qualified name</b> – for example, the virgin of the mishna is not called simply “virgin,” but “a virgin with regard to blood”; for an unqualified virgin among women is a virgin with regard to virginity. And likewise virgin land and likewise a virgin sycamore do not require a qualified name.",
+   "h": "817cdb6f"
+  },
+  "8b:13:2": {
+   "he": "דתלי במעשה - שאינו מאבד שמו אלא ע\"י מעשה אבל ראיית דם מאיליה באה ואבדה שם בתולה:",
+   "en": "<b>That depends on an action</b> – that it loses its name only through an action; but the sighting of blood comes by itself, and she loses the name “virgin.”",
+   "h": "9e8ae2ab"
+  },
+  "8b:14:1": {
+   "he": "דהדר לברייתו - כגון זקנה שמסתלקין דמיה:",
+   "en": "<b>That returns to its original state</b> – for example, an elderly woman whose blood ceases.",
+   "h": "c1b16c9f"
+  },
+  "8b:14:2": {
+   "he": "דקפיד עליה זבינא - נותן עיניו בכך כגון בתולה נוחה לינשא מבעולה וכן קרקע ושקמה אבל בתולת דמים אין אדם נותן עיניו בדמים דלא חייש אי חזיא אי לא חזיא:",
+   "en": "<b>That the buyer is particular about</b> – he sets his eyes on this; for example, a virgin is preferable for marriage over one who had intercourse, and likewise land and sycamore. But [regarding] a virgin with regard to blood, a person does not set his eyes on blood, for he is not concerned whether she sees or does not see.",
+   "h": "c37b89ae"
+  },
+  "8b:15:1": {
+   "he": "דקפיץ עליה - שנוחה בתולה ללקוחות כגון בתולת בתולים וקרקע ושקמה אבל בתולת דמים כל כמה דחזיא ניחא ליה טפי כדאמרינן:",
+   "en": "<b>That he leaps at</b> – that a virgin is preferable to buyers, for example, a virgin with regard to virginity, and land and sycamore. But a virgin with regard to blood – as long as she sees, it is more desirable to him, as we say.",
+   "h": "e9679e6d"
+  },
+  "8b:16:1": {
+   "he": "רשושין - אבנים דקין שקורין פרדוי\"א. לשון אחר רגבי אדמה קשין שאין עפרם מתפזר:",
+   "en": "<b>Pebbles</b> – small stones that are called (Old French: <i>perdoie</i>?). Another explanation: hard clods of earth whose soil does not scatter.",
+   "h": "605cdca1"
+  },
+  "8b:16:2": {
+   "he": "חרס - מכיתת חרשים:",
+   "en": "<b>Earthenware</b> – from shards of earthenware.",
+   "h": "25c34527"
+  },
+  "8b:16:3": {
+   "he": "בידוע שנעבדה - דאי לא נעבדה חרס זה מאין בא לתוכה:",
+   "en": "<b>It is known that it was worked</b> – for if it had not been worked, from where did this earthenware come into it?",
+   "h": "b186aadd"
+  },
+  "8b:16:4": {
+   "he": "צונמא - סלע:",
+   "en": "<b>Rock</b> – bedrock.",
+   "h": "3dce325a"
+  },
+  "8b:18:1": {
+   "he": "דילדה לז' - שמא ניכר עוברה לשליש ימיה דהיינו שני חדשים ושליש קמ\"ל דאזלינן בתר רוב נשים:",
+   "en": "<b>Who gives birth at seven [months]</b> – perhaps her fetus is discernible at a third of her days, which is two and one-third months. It teaches us that we follow the majority of women.",
+   "h": "9b5d26ae"
+  },
+  "8b:19:1": {
+   "he": "דיה שעתה - לא אמרינן איגלאי מילתא למפרע דלאו הריון הוא ונטמאו טהרות דמעת לעת של ראיה:",
+   "en": "<b>Her time suffices for her</b> – we do not say the matter is revealed retroactively that it was not a pregnancy, and the pure items of the twenty-four hours of the sighting became impure.",
+   "h": "a6dd7758"
+  },
+  "8b:20:1": {
+   "he": "זכר לדבר - דהריון רוח שמיה הריון:",
+   "en": "<b>An allusion to the matter</b> – that a pregnancy of wind is called a pregnancy.",
+   "h": "6229ca73"
+  },
+  "8b:21:1": {
+   "he": "קשתה שני ימים - בתוך אחד עשר ימי זוב ולשלישי נמי ראתה ואח\"כ הפילה רוח בו ביום ולא שפתה מן הצער הרי לידה זו בזוב וצריכה שבעה נקיים וקרבן לזיבתה דכיון דלאו ולד הוא הויא זיבה מעליא:",
+   "en": "<b>She had difficulty [in labor] for two days</b> – within the eleven days of <i>ziva</i>; and on the third she also saw, and afterward she miscarried a wind on that [same] day, and she did not have relief from the pain. This birth is [a birth] in <i>ziva</i>, and she requires seven clean days and an offering for her <i>ziva</i>; for since it is not a child, it is a genuine <i>ziva</i>.",
+   "h": "37987460"
+  },
+  "9a:1:1": {
+   "he": "קושי סמוך ללידה - שלא שפתה בינתים ודם הקושי מחמת הולד הוא בא:",
+   "en": "<b>Difficulty adjacent to birth</b> – that she did not have relief in between, and the blood of the difficulty comes because of the child.",
+   "h": "af81492f"
+  },
+  "9a:1:2": {
+   "he": "רחמנא טהריה - מזיבה בתוך י\"א יום בפרק בנות כותים (לקמן נדה לו:):",
+   "en": "<b>The Merciful One deemed her pure</b> – from <i>ziva</i> within the eleven days, in the chapter <i>Benot Kutim</i> (below, Nidda 36b).",
+   "h": "8f084f5f"
+  },
+  "9a:1:3": {
+   "he": "אמר רב פפי - אין ודאי דלאו לידה היא אבל לענין דיה שעתה חשיב ולד דמעת לעת דרבנן:",
+   "en": "<b>Rav Pappi said</b> – yes, certainly it is not a birth; but with regard to “her time suffices for her,” it is considered a child, for the twenty-four hours are rabbinic.",
+   "h": "288f2ca6"
+  },
+  "9a:2:1": {
+   "he": "רב פפא אמר - אף על גב דלאו ולד הוא אפילו הכי דיה שעתה דטעמא דמעוברת דיה שעתה משום דראשה ואבריה כבדין מחמת חולי ולפיכך דמיה מסולקין הלכך בהריון של רוח נמי ראשה ואבריה כבדין:",
+   "en": "<b>Rav Pappa said</b> – even though it is not a child, even so her time suffices for her. For the reason that a pregnant woman’s time suffices for her is that her head and limbs are heavy due to illness, and therefore her blood ceases; therefore with a pregnancy of wind too, her head and limbs are heavy.",
+   "h": "821285b5"
+  },
+  "9a:3:1": {
+   "he": "ואח\"כ הוכר עוברה - סמוך לראייתה מיד:",
+   "en": "<b>And afterward her fetus became discernible</b> – immediately adjacent to her sighting.",
+   "h": "dd012920"
+  },
+  "9a:5:1": {
+   "he": "וסתות דאורייתא - אותה בדיקה שהצריכוה לאשה להבדק בשעת וסתה דבר תורה הוא הלכה למשה מסיני דאורח בזמנו בא ואם בא יום וסתה ולא בדקה מחזקינן לה טמאה לקמן בפרק כל היד (נדה דף טז.) וקא מבעיא לן אם לא בדקה ביום וסתה בימי עיבורה מהו:",
+   "en": "<b>Fixed cycles are by Torah law</b> – that examination which they required of a woman, to examine herself at the time of her cycle, is a matter of Torah law, a <i>halakha</i> transmitted to Moses from Sinai, that [her] way [i.e., menses] comes in its time. And if the day of her cycle came and she did not examine, we establish her as impure, below in the chapter <i>Kol HaYad</i> (Nidda 16a). And we are asking: If she did not examine on the day of her cycle during the days of her pregnancy, what is the law?",
+   "h": "b597e184"
+  },
+  "9a:6:1": {
+   "he": "אם היתה במחבא - מחמת פחד כרכום או ליסטין:",
+   "en": "<b>If she was in hiding</b> – due to fear of an army troop or bandits.",
+   "h": "36d379a0"
+  },
+  "9a:7:1": {
+   "he": "ה\"ג אלמא וסתות דאורייתא וכיון דאיכא חרדה כו':",
+   "en": "This is the version we have: Evidently, fixed cycles are by Torah law, and since there is fear, etc.",
+   "h": "b6085874"
+  },
+  "9a:7:2": {
+   "he": "ה\"נ - במעוברת הואיל ודמיה מסולקין טהורה:",
+   "en": "<b>So too here</b> – with a pregnant woman, since her blood has ceased, she is pure.",
+   "h": "3e86f81c"
+  },
+  "9a:8:1": {
+   "he": "ומטמאה מעת לעת - שאין הדבר תלוי אלא בהנקת התינוק לפי שהדם נעכר ונעשה חלב וכיון שמת חוזר הדם לקדמותו:",
+   "en": "<b>And she renders impure for twenty-four hours</b> – for the matter depends only on the nursing of the infant; because the blood is decomposed and becomes milk, and once [the child] died, the blood returns to its original state.",
+   "h": "03973ce2"
+  },
+  "9a:8:2": {
+   "he": "לפיכך - כיון דביניקה תליא מילתא אם היתה מניקתו כו':",
+   "en": "<b>Therefore</b> – since the matter depends on nursing, if she was nursing him, etc.",
+   "h": "0c55a18d"
+  },
+  "9a:9:1": {
+   "he": "דיה שעתה - אע\"פ שמת שאין הטעם תלוי ביניקת הולד אלא מתוך צער לידה אבריה מתפרקין ודמה מסתלק ואינו חוזר עד כ\"ד חדש הלכך לא שנא מת לא שנא חי:",
+   "en": "<b>Her time suffices for her</b> – even though [the child] died; for the reason does not depend on the nursing of the child, but rather, through the pain of childbirth her limbs are dislocated and her blood ceases, and it does not return until twenty-four months. Therefore there is no difference whether he died, there is no difference whether he is alive.",
+   "h": "cbeff8f4"
+  },
+  "9a:9:2": {
+   "he": "לפיכך - כיון דלאו בתינוק תליא מילתא אם היתה מניקתו כו' שהרי לסוף כ\"ד חדש חוזר הדם:",
+   "en": "<b>Therefore</b> – since the matter does not depend on the infant, if she was nursing him, etc.; for at the end of twenty-four months the blood returns.",
+   "h": "9786bb7a"
+  },
+  "9a:10:1": {
+   "he": "נפשה - דמה:",
+   "en": "<b>Her life</b> – her blood.",
+   "h": "f7ee047d"
+  },
+  "9a:11:1": {
+   "he": "למה לי - כיון דאמר הרי היא ככל הנשים אלמא בתינוק תליא מילתא פשיטא דאם מניקתו לעולם דדיה שעתה:",
+   "en": "<b>Why do I need</b> – since he said, “She is like all women,” evidently the matter depends on the infant; it is obvious that if she nurses him forever, her time suffices for her.",
+   "h": "24a9e4ba"
+  },
+  "9a:12:1": {
+   "he": "מהו דתימא רבי יוסי תרתי אית ליה - דם נעכר ואבריה מתפרקין והיכא דמת בתוך כ\"ד חדש דיה שעתה משום דעדיין לא חזר דמה והיכא דמניקתו חמש שנים נמי דיה שעתה אף על פי שחוזר נפשה לסוף כ\"ד חדש. הנקת תינוק עוכרת לדם ונעשה חלב:",
+   "en": "<b>Lest you say: Rabbi Yosei holds two [reasons]</b> – the blood is decomposed, and her limbs are dislocated. And where [the child] died within twenty-four months, her time suffices for her because her blood has not yet returned; and where she nurses him five years, her time also suffices for her, even though her life [blood] returns at the end of twenty-four months; [for] the nursing of the infant decomposes the blood, and it becomes milk.",
+   "h": "d30a1466"
+  },
+  "9a:12:2": {
+   "he": "קמ\"ל - לפיכך דדוקא קאמר רבי יוסי שאין הטעם תלוי אלא בפירוק אברים בין יונק בין שאינו יונק דיה שעתה כ\"ד חדש לא פחות ולא יותר אבל לפיכך דר\"מ לא איצטריך דלר\"מ אין סילוק דמים תוך כ\"ד חדש טפי מלאחר כ\"ד חדש דאי יש סילוק אמאי אמרינן דכי מת תוך כ\"ד חדש מטמאה מעת לעת וכיון דאין סילוק אין חזרה והלכך כי מניקתו לעולם על כרחך דיה שעתה:",
+   "en": "<b>It teaches us</b> – “therefore,” that Rabbi Yosei states [it] precisely: that the reason depends only on the dislocation of the limbs; whether [the child] nurses or does not nurse, her time suffices for her for twenty-four months, not less and not more. But the “therefore” of Rabbi Meir was not necessary; for according to Rabbi Meir there is no more cessation of blood within twenty-four months than after twenty-four months. For if there is cessation, why do we say that when [the child] died within twenty-four months, she renders impure for twenty-four hours? And since there is no cessation, there is no return; and therefore, when she nurses him forever, perforce her time suffices for her.",
+   "h": "36572eb0"
+  },
+  "9a:13:1": {
+   "he": "מ\"ט דר\"מ - כלומר מנ\"ל לר\"מ דדם נעכר ונעשה חלב:",
+   "en": "<b>What is the reason of Rabbi Meir?</b> – that is to say, from where does Rabbi Meir derive that the blood is decomposed and becomes milk?",
+   "h": "90d3ae88"
+  },
+  "9a:13:2": {
+   "he": "טהור מטמא - חלב מדם:",
+   "en": "<b>Pure from impure</b> – milk from blood.",
+   "h": "ce8791ab"
+  },
+  "9a:13:3": {
+   "he": "לא אחד - בתמיה. כלומר יחידו של עולם:",
+   "en": "<b>Not One</b> – in astonishment. That is to say, the Unique One of the world.",
+   "h": "d5b93026"
+  },
+  "9a:14:1": {
+   "he": "ורבנן אמר רבי יוחנן - כלומר ורבנן האי קרא מאי עבדי ליה לכדרבי יוחנן כו':",
+   "en": "<b>And the Rabbis – Rabbi Yoḥanan said</b> – that is to say: And the Rabbis, what do they do with this verse? [They require it] for that of Rabbi Yoḥanan, etc.",
+   "h": "c513d872"
+  },
+  "9a:16:1": {
+   "he": "ועוד נוגע לא בעי כבוס - דכתיב ומזה מי הנדה יכבס בגדיו והנוגע במי הנדה יטמא עד הערב:",
+   "en": "<b>And furthermore, one who touches does not require laundering</b> – as it is written: “And he who sprinkles the water of sprinkling shall wash his clothes, and he who touches the water of sprinkling shall be impure until the evening” (Numbers 19:21).",
+   "h": "2865549f"
+  },
+  "9a:17:1": {
+   "he": "הניחא למאן דאמר כו' - פלוגתא היא במסכת זבחים בפ' כל הזבחים שנתערבו (זבחים דף פ.):",
+   "en": "<b>This works out well according to the one who says, etc.</b> – it is a dispute in tractate Zevaḥim, in the chapter <i>Kol HaZevaḥim SheNitarevu</i> (Zevaḥim 80a).",
+   "h": "de7313dd"
+  },
+  "9a:18:1": {
+   "he": "כדי שיטבול ראשי גבעולין - של אזוב ולא שיספוק בקינוח:",
+   "en": "<b>Enough to dip the tops of the stalks</b> – of the hyssop, and not that it should be absorbed through wiping.",
+   "h": "d53862d8"
+  },
+  "9a:19:1": {
+   "he": "אמרתי אחכמה - בטעם זה למה מזה ומזין עליו טהור ונוגע טמא והיא רחוקה ממני:",
+   "en": "<b>I said: I will become wise</b> – regarding this reason: why the one who sprinkles and the one on whom it is sprinkled is pure, and the one who touches is impure; and it is far from me.",
+   "h": "ec559507"
+  },
+  "9b:2:1": {
+   "he": "ימי טומאה וימי טהרה - מראייה ועד ראייה שלשים יום ימי טומאה עשרה שבעה לנדה ושלשה לזיבה ועשרים ימי טהרה:",
+   "en": "<b>Days of impurity and days of purity</b> – from sighting to sighting, thirty days: days of impurity, ten – seven for menstruation and three for <i>ziva</i> – and twenty days of purity.",
+   "h": "15f9fac0"
+  },
+  "9b:3:1": {
+   "he": "הרי היא ככל הנשים - דכיון דעשתה כך שלש פעמים אין זה סילוק דמים אלא שינוי וסת. וכי תימא תיגלי מלתא למפרע שאף בראשונה מתוך שדמים מצויין בה ראתה ונטמא טהרות למפרע לא אחמור רבנן כולי האי במעת לעת:",
+   "en": "<b>She is like all women</b> – for since she did so three times, this is not a cessation of blood but a change of cycle. And if you would say: Let the matter be revealed retroactively that even with the first [sighting], because blood is common in her, she saw, and pure items became impure retroactively – the Rabbis were not so stringent with regard to the twenty-four hours.",
+   "h": "28ab2603"
+  },
+  "9b:4:1": {
+   "he": "בשכיונה - שראתה שלש ראיות הללו בתשעים יום או ביום תשעים ואחד:",
+   "en": "<b>When she had exact [intervals]</b> – that she saw these three sightings at ninety days, or on the ninety-first day.",
+   "h": "4466fd19"
+  },
+  "9b:4:2": {
+   "he": "אלא אפילו פיחתה - כגון ראשונה לתשעים ושלשה ושניה לסוף תשעים ושנים ושלישית לתשעים ואחד או הותירה כגון ראשונה לצ\"א יום ושניה לצ\"ב ושלישית לצ\"ג אפילו הכי מטמאה מעת לעת. ולקמן פריך מאי אפילו הא ודאי הכי הוא דמטמאה מעת לעת דכיון שפיחתה או הותירה במה נטהר וסת אין כאן סילוק דמים אין כאן אבל אם כוונה יש כאן וסת ודיה שעתה:",
+   "en": "<b>But even [when] she shortened</b> – for example, the first at ninety-three [days], and the second at the end of ninety-two, and the third at ninety-one; or she lengthened, for example, the first at ninety-one days, and the second at ninety-two, and the third at ninety-three – even so she renders impure for twenty-four hours. And below he raises a difficulty: What is “even”? But this is certainly so, that she renders impure for twenty-four hours; for since she shortened or lengthened, by what is the cycle purified? There is no cessation of blood here. But if she had exact [intervals], there is a cycle here, and her time suffices for her.",
+   "h": "ef1aa8ea"
+  },
+  "9b:6:1": {
+   "he": "איפכא מיבעי ליה - ולא כשפיחתה או הותירה בלבד אמרו חכמים שתטמא מעת לעת:",
+   "en": "<b>It should have said the reverse</b> – and not only when she shortened or lengthened did the Sages say that she renders impure for twenty-four hours,",
+   "h": "e7464f5a"
+  },
+  "9b:6:2": {
+   "he": "אלא אפילו כיונה - דאיכא למימר יש כאן קביעות וסת ודיה שעתה אפילו הכי מטמאה מעת לעת כרבנן דפליגי עליה דרבי דוסא:",
+   "en": "<b>But even [when] she had exact [intervals]</b> – where one can say there is a fixed cycle here and her time suffices for her, even so she renders impure for twenty-four hours, in accordance with the Rabbis who disagree with Rabbi Dosa.",
+   "h": "54289fce"
+  },
+  "9b:7:1": {
+   "he": "ואיבעית אימא - סמי מכאן אפילו ורבי דוסא היא והכי קאמר ולא כשכיונה דאי כיונה קבעה וסת ודיה שעתה אלא שפיחתה והותירה:",
+   "en": "<b>And if you wish, say</b> – remove “even” from here, and it is [the view of] Rabbi Dosa. And this is what it is saying: And not when she had exact [intervals], for if she had exact [intervals], she established a cycle and her time suffices for her; but rather, that she shortened and lengthened.",
+   "h": "5ff80f61"
+  },
+  "9b:8:1": {
+   "he": "בהיתלו - שם מקום:",
+   "en": "<b>In Hitlo</b> – the name of a place.",
+   "h": "73957e44"
+  },
+  "9b:9:1": {
+   "he": "שני בצורת הוו - ואיכא הפסד מרובה חששו:",
+   "en": "<b>They were years of famine</b> – and there is a great loss; [so] they were concerned.",
+   "h": "bd4153cc"
+  },
+  "9b:10:1": {
+   "he": "לאחר שנזכר - שלא יפה הורה:",
+   "en": "<b>After he remembered</b> – that he had not ruled properly.",
+   "h": "bbe3bb37"
+  },
+  "9b:12:1": {
+   "he": "שניה דיה שעתה - שבראייה ראשונה לא הוחזקה בדמים הואיל ולא הגיע זמנה לראות עד שתתחזק כשאר חזקות:",
+   "en": "<b>The second, her time suffices for her</b> – for with the first sighting she was not established [as having] blood, since her time to see had not arrived, until she becomes established like other presumptions.",
+   "h": "51bddef5"
+  },
+  "9b:12:2": {
+   "he": "שלישית מטמאה מעת לעת - וכדאמר לקמן דהא מתניתין רבי היא דאמר בתרי זימני הוה חזקה הלכך בשני ראיות הוחזקה להיות דמים מצויין בה ומשהוחזקה ואילך גזור בה רבנן מעת לעת:",
+   "en": "<b>The third renders impure for twenty-four hours</b> – and as it says below that this <i>baraita</i> is [the view of] Rabbi, who said that a presumption is established with two times. Therefore, with two sightings she was established as having blood commonly in her, and from when she was established onward, the Rabbis decreed with regard to her the twenty-four hours.",
+   "h": "f734d3b9"
+  },
+  "9b:13:1": {
+   "he": "עברו עליה שלש עונות וראתה - סילוק דמים הוא זה ואפילו בהגיע זמנה לראות אית ליה להאי תנא דעברו עליה שלש עונות דיה שעתה כדקתני סיפא ור' אליעזר היא דאמר במתניתין כל אשה שעברו עליה ג' עונות דיה שעתה כדלקמן:",
+   "en": "<b>Three periods passed for her and she saw</b> – this is a cessation of blood; and even when her time to see has arrived, this <i>tanna</i> holds that if three periods passed for her, her time suffices for her, as it teaches in the latter clause. And it is Rabbi Eliezer, who says in the mishna: Any woman for whom three periods passed, her time suffices for her, as below.",
+   "h": "b2291ed7"
+  },
+  "9b:13:2": {
+   "he": "בס\"א אינו ה\"ג <b>ת\"ר תינוקת שלא הגיע זמנה לראות וראתה פעם ראשונה דיה שעתה שניה דיה שעתה שלישית הרי היא ככל הנשים </b>- ואע\"ג דלגבי בתולת דמים במתני' תנן במה אמרו דיין שעתן בראייה ראשונה אבל בשניה מטמאה מעת לעת הני מילי בהגיע זמנה לראות דמים דדמים מצויין בה ובחדא זימנא איתחזקה אבל זו שאינה ראויה לראות צריכה שתתחזק בחזקה גמורה ובתרי זימני הויא חזקה דהא מתניתין רבי היא וכדמוקמינן ליה לקמן הילכך בשתי ראיות הויא חזקה ובשלישית מטמאה מעת לעת ובההיא ראייה דאיתחזק בה לא גזרו רבנן טומאה למפרע כי היכי דבתולה דמתני' דהגיע זמנה לראות דמיחזקה בחדא ראייה ואמרו רבנן דיה שעתה באותה ראייה אף זאת המוחזקת בראייה שניה דיה שעתה עד שתראה את השלישית:",
+   "en": "<b>In another text this is not the version. [This is the version:] The Sages taught: A girl whose time to see has not arrived and she saw, the first time her time suffices for her, the second her time suffices for her, the third she is like all women</b> – and even though regarding a virgin with regard to blood we learned in the mishna: In what [case] did they say their time suffices for them? With the first sighting; but with the second she renders impure for twenty-four hours – that applies when her time to see blood has arrived, when blood is common in her, and with one time she is established. But this one, who is not fit to see, needs to be established with a full presumption; and with two times it is a presumption, for this <i>baraita</i> is [the view of] Rabbi, as we establish it below. Therefore, with two sightings it is a presumption, and with the third she renders impure for twenty-four hours. And with that sighting by which she was established, the Rabbis did not decree retroactive impurity; just as [with] the virgin of the mishna, whose time to see has arrived, who is established with one sighting, the Rabbis said her time suffices for her with that sighting, so too this one, who is established with the second sighting, her time suffices for her until she sees the third.",
+   "h": "34c5af2a"
+  },
+  "9b:13:3": {
+   "he": "עברו עליה שלש עונות - לאחר שהוחזקה וראתה:",
+   "en": "<b>Three periods passed for her</b> – after she was established, and she saw.",
+   "h": "5e3fefc2"
+  },
+  "9b:13:4": {
+   "he": "דיה שעתה - כרבי אליעזר אוקמינן לה לקמן דאמר כל אשה שעברו עליה שלש עונות דיה שעתה כדקתני סיפא אף בהגיע זמנה וראתה עברו עליה שלש עונות וראתה דיה שעתה אלמא ר\"א היא:",
+   "en": "<b>Her time suffices for her</b> – we establish it below in accordance with Rabbi Eliezer, who said: Any woman for whom three periods passed, her time suffices for her; as it teaches in the latter clause: also when her time has arrived and she saw, [if] three periods passed for her and she saw, her time suffices for her. Evidently, it is Rabbi Eliezer.",
+   "h": "8158cf90"
+  },
+  "9b:13:5": {
+   "he": "ועוד עברו עליה שלש עונות וראתה דיה שעתה - לקמן בעי גמרא דאי לא עברו עליה שלשה עונות שניות אלא לסוף עונה חזאי כשאר נשים מאי לפי שיש לנטות הדבר לשני צדדים כדבעי לפרושי בסיפא:",
+   "en": "<b>And again three periods passed for her and she saw, her time suffices for her</b> – below the Gemara asks: If three second periods did not pass for her, but she sees at the end of a period like other women, what [is the law]? Because the matter can be inclined to two sides, as it will explain in the latter clause.",
+   "h": "8e351082"
+  },
+  "9b:13:6": {
+   "he": "ועוד עברו עליה ג' עונות וראתה מטמאה מעת לעת - דאיגלאי מילתא דהנך הפסקות לאו סילוק דמים הם אלא שינוי וסת ולא שכיונה אלא שפיחתה והותירה כדאמרינן לעיל ואף על גב דלרבי הוי חזקה בתרי זימני והוכחה דשינוי וסת לדילוגו לאו סילוק דמים הן אפילו הכי לא מטמאינן לה בשניה מעת לעת דכיון דלא הגיע זמנה לראות הויא הפסקה ראשונה מחזקינן לה בחוזרת לקדמותה שלא יהו עוד דמים מצויין בה וצריכה שתתחזק כבתחלה ופעם ראשונה ושניה דיה שעתה ושלישית מטמאה מעת לעת הלכך ראייה הסמוכה לה לשלש עונות קמאי היא ראשונה והסמוכה לשניה היא השניה ובשלישית תטמא מעת לעת ואף על גב דבהפסקה חזיתה שינוי וסת הוא ולא סילוק דמים. ע\"כ:",
+   "en": "<b>And again three periods passed for her and she saw, she renders impure for twenty-four hours</b> – for the matter is revealed that these interruptions are not a cessation of blood but a change of cycle, and not that she had exact [intervals] but that she shortened and lengthened, as we said above. And even though according to Rabbi a presumption is [established] with two times, and it is demonstrated that [the intervals] are a change of cycle by its skipping [pattern], not a cessation of blood, even so we do not render her impure with the second [sighting] for twenty-four hours. For since her time to see had not arrived, [with] the first interruption we establish her as returning to her original state, that blood is no longer common in her, and she needs to become established as at first. And the first and second time, her time suffices for her, and the third renders impure for twenty-four hours. Therefore, the sighting adjacent to the first three periods is the first, and the one adjacent to the second is the second, and with the third she renders impure for twenty-four hours – even though with the interruption you see that it is a change of cycle and not a cessation of blood. Until here [the alternative text].",
+   "h": "179ea4b8"
+  },
+  "9b:14:1": {
+   "he": "וכשהגיע זמנה לראות פעם ראשונה דיה שעתה שניה מטמאה מעת לעת - דהיינו בתולה דמתניתין דתנן בה במה אמרו דיה שעתה בראייה ראשונה אבל בשניה מטמאה מעת לעת:",
+   "en": "<b>And when her time to see has arrived, the first time her time suffices for her, the second renders impure for twenty-four hours</b> – this is the virgin of the mishna, about whom we learned: In what [case] did they say her time suffices for her? With the first sighting; but with the second she renders impure for twenty-four hours.",
+   "h": "7961d8d2"
+  },
+  "9b:14:2": {
+   "he": "עברו עליה כו' - רבי אליעזר היא דאמר אפילו ילדה שעברו עליה שלש עונות דיה שעתה:",
+   "en": "<b>[If three periods] passed for her, etc.</b> – it is Rabbi Eliezer, who said: Even a young woman for whom three periods passed, her time suffices for her.",
+   "h": "477444df"
+  },
+  "9b:15:1": {
+   "he": "אמר מר - גבי תינוקת שלא הגיע זמנה לראות וראתה שלש פעמים ואחר כך עברו עליה שלש עונות וראתה דיה שעתה:",
+   "en": "<b>The Master said</b> – regarding a girl whose time to see has not arrived, and she saw three times, and afterward three periods passed for her and she saw: her time suffices for her.",
+   "h": "f39894ae"
+  }
+ },
+ "review": {
+  "8b:16:1": "Old French gloss פרדוי״א – reading uncertain, rendered perdoie(?)",
+  "9b:13:2": "long alternative-text gloss (בס״א); check the bracketed transitions"
+ }
+}
