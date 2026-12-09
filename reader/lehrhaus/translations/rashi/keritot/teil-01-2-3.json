@@ -1,0 +1,565 @@
+{
+ "work": "rashi",
+ "masechet": "keritot",
+ "teil": 1,
+ "range": "2-3",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-09",
+ "source": {
+  "title": "Rashi on Keritot",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "2a:1:1": {
+   "he": "מתני' - <b>כל</b> הנך כריתות במזיד בלא התראה אבל אי איכא התראה יש מהן בחנק ויש מהן בסקילה ויש מהן במלקות ובשוגג בחטאת. והאי דנקט ואיירי למיתני ברישא עריות דאם ודאשת אב כו' והדר פסיק ותני ביני וביני הבא על הזכור ועל הבהמה והמביאה את הבהמה עליה והדר מתחיל למיתני אשה ובתה ולא קתני כולהו בהדי הדדי בקמייתא משום דקים לן בסנהדרין (דף נג.) דכל הני דנקט ברישא אם ואשת אב וכלה והבא על הזכור ועל הבהמה דינייהו בסקילה ולהכי תננהו ברישא משום דחמורות משאר מיתות ב\"ד (ולהכי תננהו ברישא):",
+   "en": "<b>Mishna:</b> – <b>All</b> these [are subject to] <i>karet</i> [when transgressed] intentionally without forewarning; but if there was forewarning, some of them are [punished] by strangulation, some by stoning, and some by lashes; and [when transgressed] unwittingly, [one is liable] to a sin offering. And as for the fact that it begins teaching first the forbidden relations – the mother and the father’s wife, etc. – and then interrupts and teaches in between one who lies with a male or with an animal and a woman who brings an animal upon herself, and then begins again to teach “a woman and her daughter,” and does not teach all of them together in the first [list]: this is because we hold in Sanhedrin (53a) that all those it mentions first – mother, father’s wife, daughter-in-law, and one who lies with a male or with an animal – their law is stoning; and for that reason it teaches them first, because [stoning] is more severe than the other court-imposed death penalties.",
+   "h": "3760e3c4"
+  },
+  "2a:1:2": {
+   "he": "אשה ובתה - ובת בתה ובת בנה בכלל (ובן) [וכן] בתו ובת בתו ובת בנו חמותו ואם חמותו ואם חמיו בכלל זה:",
+   "en": "<b>A woman and her daughter</b> – her daughter’s daughter and her son’s daughter are included; and likewise his daughter, his daughter’s daughter, his son’s daughter, his mother-in-law, his mother-in-law’s mother, and his father-in-law’s mother are included in this.",
+   "h": "142cdd91"
+  },
+  "2a:2:1": {
+   "he": "מגדף - איכא למאן דאמר (סנהדרין דף נו) מברך את השם ואיכא למ\"ד מזמר ומשורר לעבודת כוכבים:",
+   "en": "<b>A blasphemer</b> – there is one who says (Sanhedrin 56a) [it is one who] blesses, [a euphemism for curses,] the Name; and there is one who says [it is one who] sings and chants to idol worship.",
+   "h": "d1ae7f7d"
+  },
+  "2a:2:2": {
+   "he": "כרת דנותר מפרש לקמן (כריתות דף ה.) בהאי פירקא ואוכליו עונו ישא כי את קדש ה' חלל ונכרתה ומוקמינן ליה לקמן בנותר:",
+   "en": "<b>The <i>karet</i> for <i>notar</i></b> – it explains below in this chapter (Keritot 5a): “And whoever eats it shall bear his iniquity, for he has profaned the holy thing of the Lord, and that soul shall be cut off” (Leviticus 19:8); and we establish it below as referring to <i>notar</i>.",
+   "h": "90fe81f0"
+  },
+  "2a:2:3": {
+   "he": "וכרת דפיגול נמי מפרש לקמן בפירקא (שם) דילף עון עון מנותר דבפיגול כתיב ואם האכל יאכל מבשר זבח שלמיו ביום השלישי לא ירצה המקריב אותו לא יחשב לו פגול יהיה והנפש האוכלת ממנו עונה תשא וכתיב בנותר ואוכליו עונו ישא מה התם כרת בנותר דכתיב ביה עון אף בפגול דכתיב ביה עונה תשא כרת:",
+   "en": "<b>And the <i>karet</i> for <i>piggul</i></b> – it also explains below in the chapter (ibid.), that it derives “iniquity” “iniquity” from <i>notar</i>. For regarding <i>piggul</i> it is written: “And if any of the meat of his peace offerings be at all eaten on the third day, it shall not be accepted, neither shall it be credited to him who offers it; it shall be <i>piggul</i>, and the soul that eats of it shall bear its iniquity” (Leviticus 7:18); and regarding <i>notar</i> it is written: “And whoever eats it shall bear his iniquity.” Just as there, with <i>notar</i>, where “iniquity” is written, [the punishment is] <i>karet</i>, so too with <i>piggul</i>, where “shall bear its iniquity” is written, [the punishment is] <i>karet</i>.",
+   "h": "8611a767"
+  },
+  "2a:2:4": {
+   "he": "שוחט קדשים בחוץ בכרת אפי' לא העלן דכתיב (ויקרא י״ז:ד׳) ואל פתח אהל מועד לא הביאו וגו' דם יחשב לאיש ההוא דם שפך ונכרתה ומעלה נמי בכרת דכתיב (שם) אשר יעלה עולה או זבח ואל פתח אהל מועד לא יביאנו וגו' ואם שגג ושחט והעלה בשוגג חייב שתי חטאות:",
+   "en": "<b>One who slaughters consecrated animals outside</b> – [is punished] with <i>karet</i> even if he did not offer them up, as it is written: “And has not brought it to the entrance of the Tent of Meeting… blood shall be imputed to that man; he has shed blood, and that man shall be cut off” (Leviticus 17:4). And one who offers up [outside] is also [punished] with <i>karet</i>, as it is written: “Who offers up a burnt offering or sacrifice, and does not bring it to the entrance of the Tent of Meeting,” etc. (Leviticus 17:8–9). And if he acted unwittingly and slaughtered and offered up unwittingly, he is liable to two sin offerings.",
+   "h": "71f0580a"
+  },
+  "2a:3:1": {
+   "he": "ופסח ומילה מצות עשה - ובכרת. פסח בכרת דכתיב (במדבר ט) והאיש אשר הוא טהור וגו'. מילה בכרת דכתיב (בראשית יז) וערל זכר אשר לא ימול וגו' ונכרתה. והני פסח ומילה מצות עשה [ואין קרבן על שגגתן] אבל אינך כולהו מצות לא תעשה נינהו וחייבים בקרבן דאין קרבן אלא על לאו כדמפרש לקמן וכגון לאוי דעריות דמפורשין הן. ובמגדף מצינו לאו (שמות כב) אלהים לא תקלל וכרת נמי דכתיב (במדבר טו) והנפש אשר תעשה ביד רמה וגו' את ה' הוא מגדף ונכרתה. ובכל הני עריות דלעיל כתיב כרת דכולל להו בסיפא ונכרתו הנפשות העושות ולאו נמי כתיב בהו בעריות כולהו (ויקרא יח) ערות אמך לא תגלה ובכולהו נמי לא תגלה כתיב. ובנדה נמי לאו (שם) ואל אשה בנדת טומאתה לא תקרב וכרת דנדה כולל עם אחריני דלבתר עריות כולהו כתיב ונכרתו הנפשות העושות. והאי דלא כתיב כרת לא באשת אחי אמו ולא באם אם חמותו דשניות הן מדברי סופרים דלא כתיבי באורייתא. והעובד עבודת כוכבים נמי לאו וכרת לאו דכתיב (שמות לד) לא תשתחוה לאל אחר וכרת דכתיב (במדבר טו) כי דבר ה' בזה ואת מצותו הפר הכרת תכרת ובעבודת כוכבים מיירי דבזה דבר ה' כדאמר מר בסנהדרין (דף צט.) אנכי ולא יהיה לך מפי הגבורה שמענום ולא יהיה לך בעבודת כוכבים מדבר. לאו דמולך (ויקרא יח) ומזרעך לא תתן להעביר למולך א\"נ לא ימצא בך מעביר בנו ובתו באש כרת נמי אית בהו דכתיב (ויקרא כ) ואל בני ישראל תאמר איש איש מבני ישראל וגו' אשר יתן מזרעו למולך מות יומת וכתיב בתריה ושמתי אני את פני באיש ההוא והכרתי אותו וגו'. ובעל אוב נמי אית ביה אזהרה דכתיב (שם יט) אל תפנו אל האובות וגו' וכרת נמי דכתיב (שם כ) והנפש אשר תפנה אל האובות ונכרתה ובגמרא מפרש מאי טעמא לא תני הכא ידעוני. והמחלל את השבת אזהרה אית ביה דכתיב (שמות כ) לא תעשה כל מלאכה וכרת נמי דכתיב (שם לא) כי כל העושה בה מלאכה ונכרתה וגו'. וטמא שאכל את הקדש בלאו ולא יאכל עד אשר יטהר ובכרת דכתיב (ויקרא כב) אמור אליהם לדורותיכם כל איש אשר יקרב וגו' וטומאתו עליו ונכרתה. הבא אל המקדש טמא לאו דכתיב (שם יב) ואל המקדש לא תבא ולא יטמאו את מחניהם כרת כי את משכן ה' טמא ונכרתה. אוכל חלב ודם בלאו דכתיב (ויקרא ג) כל חלב וכל דם לא תאכלו כרת בחלב (שם ז) כי כל אוכל חלב ונכרתה כרת בדם (שם יז) כי נפש כל בשר דמו בנפשו הוא וגו' כל אוכליו יכרת. אזהרה דנותר (שמות כט) ושרפת את הנותר באש לא יאכל כרת כדאמרן ואוכליו עונו ישא כי את קדש ה' חלל ונכרתה. אזהרה בפגול נפקא לן מהאי קרא ואם יותר מבשר זבח שלמיו לא יאכל כי קדש הם כדגמרינן בפסחים בפ\"ב (דף כד.) לא יאכל כי קדש הם כל שבקדש פסול בא הכתוב ליתן לא תעשה על אכילתו וכרת כדאמרן יליף עון עון מנותר. שוחט בחוץ מפרש בהאי פירקא (דף ג:) בלאו למאן דגמיר בגזירה שוה הבאה [הבאה דכתיב] בהעלאה ואל פתח אהל מועד לא יביאנו ונאמר כאן בשחיטה הבאה ואל פתח אהל מועד לא הביאו וגו' מה להלן לא ענש אא\"כ הזהיר אף כאן נמי לא ענש אא\"כ הזהיר ולמאן דמייתי לה בהיקשא אמר קרא שם תעלה עולותיך ושם תעשה מה העלאה לא ענש אא\"כ הזהיר אף שחיטה נמי. מעלה בחוץ בלאו השמר לך פן תעלה וגו' (דברים יב) וכל מקום שנאמר פן ואל אינו אלא לא תעשה וכרת כדאמרן לעיל אשר יעלה עולה או זבח וגו' ונכרתה. אוכל חמץ בלאו כל מחמצת לא תאכלו (שמות יב) כרת כל אוכל חמץ ונכרתה (שם). והאוכל ביוה\"כ בלאו מפרש ביומא (דף פא.) כל הנפש אשר לא תעונה וגמר עינוי עינוי מהתם על דבר אשר עינה את אשת רעהו (דברים כב) מה התם לא ענש אא\"כ הזהיר ה\"נ לא ענש אא\"כ הזהיר וכרת נמי אית ביה באוכל דכתיב ביה ונכרתה באוכל ביוה\"כ (ויקרא כג) כל הנפש אשר לא תעונה ונכרתה והאי לא תעונה בעינוי אכילה קמיירי דגמר (יומא עד:) עינוי עינוי מהתם דכתיב (דברים ח) ויענך וירעיבך מה להלן עינוי רעבון אף כאן עינוי רעבון. העושה מלאכה ביוה\"כ אית ביה אזהרה וכל מלאכה לא תעשו בעצם היום הזה (ויקרא כג) כרת דכתיב (שם) והאבדתי וזהו כרת. והמפטם את השמן לאו ובמתכנתו לא תעשו כמוהו כרת אשר ירקח כמוהו ונכרתה וגו' (שמות ל). והמפטם את הקטרת לצרכו להריח. מפטם את השמן [כעין שעשה משה במדבר דכתיב] ואתה קח לך בשמים ראש (שם). מפטם את הקטרת [מערב י\"א סממני הקטרת כמו דכתיב] קח לך סמים נטף ושחלת וחלבנה. הסך שמן המשחה נמי לאו על בשר אדם לא ייסך (שם) כרת אשר יתן ממנו על זר ונכרת מעמיו (שם) מאותו שעשה משה לשמן המשחה. מפטם את הקטרת אזהרה במתכנתה לא תעשו לכם (שם) כרת אשר יעשה כמוה להריח בה ונכרת (שם) אבל המריח בקטרת של בית המקדש לא אזהרה ולא כרת דריח אין בו משום מעילה ולא דמי לסך שמן המשחה דהתם אית ביה מעשה מש\"ה אית ביה לאו וכרת:",
+   "en": "<b>And the Paschal offering and circumcision are positive commandments</b> – and [are punishable] with <i>karet</i>. The Paschal offering is [punishable] with <i>karet</i>, as it is written: “But the man who is pure,” etc. (Numbers 9:13). Circumcision is [punishable] with <i>karet</i>, as it is written: “And the uncircumcised male who is not circumcised,” etc., “that soul shall be cut off” (Genesis 17:14). And these, the Paschal offering and circumcision, are positive commandments [and there is no offering for their unwitting transgression]; but all the others are prohibitions, and one is liable to an offering for them, for there is an offering only for a prohibition, as it explains below. For example, the prohibitions of forbidden relations, which are explicit. And with a blasphemer we find a prohibition, “You shall not curse God” (Exodus 22:27), and also <i>karet</i>, as it is written: “But the soul that acts with a high hand… blasphemes the Lord, and that soul shall be cut off” (Numbers 15:30). And with all the forbidden relations above, <i>karet</i> is written, for it includes them at the end: “The souls that do them shall be cut off” (Leviticus 18:29); and a prohibition too is written for all the forbidden relations: “The nakedness of your mother you shall not uncover” (Leviticus 18:7), and with all of them “you shall not uncover” is written. And with a menstruating woman there is also a prohibition: “And you shall not approach a woman in her menstrual impurity” (Leviticus 18:19); and the <i>karet</i> for a menstruating woman is included with the others, for after all the forbidden relations it is written: “The souls that do them shall be cut off.” And the reason <i>karet</i> is not written either for the wife of his mother’s brother or for the mother of his mother-in-law’s mother is that they are secondary [relations] by the words of the scribes, which are not written in the Torah. And one who engages in idol worship – a prohibition and <i>karet</i>: the prohibition, as it is written: “You shall not bow down to another god” (Exodus 34:14); and <i>karet</i>, as it is written: “Because he has despised the word of the Lord and has broken His commandment, that soul shall be utterly cut off” (Numbers 15:31). And it speaks of idol worship, [for] “he has despised the word of the Lord,” as the Master said in Sanhedrin (99a): “I am” and “You shall have no” we heard from the mouth of the Almighty; and “You shall have no” speaks of idol worship. The prohibition of Molekh: “And you shall not give any of your offspring to pass them through to Molekh” (Leviticus 18:21), or alternatively: “There shall not be found among you one who passes his son or his daughter through the fire” (Deuteronomy 18:10); and they also have <i>karet</i>, as it is written: “And to the children of Israel you shall say: Any man of the children of Israel… who gives of his offspring to Molekh shall surely be put to death” (Leviticus 20:2), and it is written after it: “And I will set My face against that man and will cut him off,” etc. (Leviticus 20:3). And a necromancer [<i>ba’al ov</i>] also has a warning, as it is written: “Do not turn to the necromancers,” etc. (Leviticus 19:31); and also <i>karet</i>, as it is written: “And the soul that turns to the necromancers… I will cut him off” (Leviticus 20:6). And in the Gemara it explains why it does not teach here a sorcerer [<i>yidde’oni</i>]. And one who desecrates Shabbat has a warning, as it is written: “You shall not do any work” (Exodus 20:10); and also <i>karet</i>, as it is written: “For whoever does any work on it, that soul shall be cut off,” etc. (Exodus 31:14). And an impure person who ate consecrated food – with a prohibition: “And he shall not eat… until he becomes pure” (Leviticus 22:4); and with <i>karet</i>, as it is written: “Say to them: Throughout your generations, any man… who approaches… while his impurity is upon him, that soul shall be cut off” (Leviticus 22:3). One who enters the Temple impure – a prohibition, as it is written: “And she shall not come into the Sanctuary” (Leviticus 12:4), and “that they not defile their camps” (Numbers 5:3); <i>karet</i>: “He has defiled the Tabernacle of the Lord, and that soul shall be cut off” (Numbers 19:13). One who eats forbidden fat or blood – with a prohibition, as it is written: “You shall eat neither fat nor blood” (Leviticus 3:17); <i>karet</i> for fat: “For whoever eats the fat… that soul shall be cut off” (Leviticus 7:25); <i>karet</i> for blood: “For the life of all flesh is its blood… whoever eats it shall be cut off” (Leviticus 17:14). The warning for <i>notar</i>: “And you shall burn the remainder with fire; it shall not be eaten” (Exodus 29:34); <i>karet</i>, as we said: “And whoever eats it shall bear his iniquity, for he has profaned the holy thing of the Lord, and that soul shall be cut off.” The warning for <i>piggul</i> we derive from this verse: “And if any of the flesh of the consecration… remains… it shall not be eaten, because it is holy” (Exodus 29:34), as we derive in Pesaḥim in the second chapter (24a): “It shall not be eaten, because it is holy” – whatever among the holy things is disqualified, the verse comes to place a prohibition on its eating; and <i>karet</i>, as we said, it derives “iniquity” “iniquity” from <i>notar</i>. One who slaughters outside – it explains in this chapter (3b) [that he is liable] with a prohibition according to the one who derives it by verbal analogy: “bringing” [“bringing,” as it is written] with regard to offering up: “And does not bring it to the entrance of the Tent of Meeting” (Leviticus 17:9), and “bringing” is stated here with regard to slaughter: “And has not brought it to the entrance of the Tent of Meeting” (Leviticus 17:4): just as there it did not punish unless it warned, so too here it did not punish unless it warned. And according to the one who derives it through juxtaposition: the verse states: “There you shall offer up your burnt offerings, and there you shall do” (Deuteronomy 12:14): just as [with] offering up it did not punish unless it warned, so too with slaughter. One who offers up outside – with a prohibition: “Take heed lest you offer up,” etc. (Deuteronomy 12:13), and wherever it states “lest” and “do not,” it is nothing other than a prohibition; and <i>karet</i>, as we said above: “Who offers up a burnt offering or a sacrifice,” etc., “that man shall be cut off.” One who eats leavened bread – with a prohibition: “You shall eat nothing leavened” (Exodus 12:20); <i>karet</i>: “For whoever eats leavened bread, that soul shall be cut off” (Exodus 12:15). And one who eats on Yom Kippur – with a prohibition, explained in Yoma (81a): “For any soul that is not afflicted” (Leviticus 23:29); and he derives “affliction” “affliction” from there: “Because he afflicted his neighbor’s wife” (Deuteronomy 22:24): just as there it did not punish unless it warned, so too here it did not punish unless it warned. And there is also <i>karet</i> for one who eats, as it is written of one who eats on Yom Kippur: “For any soul that is not afflicted… shall be cut off” (Leviticus 23:29); and this “is not afflicted” speaks of the affliction of eating, for he derives (Yoma 74b) “affliction” “affliction” from there, as it is written: “And He afflicted you and let you hunger” (Deuteronomy 8:3): just as there, affliction of hunger, so too here, affliction of hunger. One who does work on Yom Kippur has a warning: “And you shall do no work on this very day” (Leviticus 23:28); <i>karet</i>, as it is written: “And I will destroy” (Leviticus 23:30), and this is <i>karet</i>. And one who compounds the oil – a prohibition: “And according to its composition you shall not make any like it” (Exodus 30:32); <i>karet</i>: “Whoever compounds any like it… shall be cut off” (Exodus 30:33). And one who compounds the incense for his own use, to smell it. One who compounds the oil [in the manner that Moses made in the wilderness, as it is written]: “And you, take for yourself the principal spices” (Exodus 30:23). One who compounds the incense [mixes the eleven spices of the incense, as it is written]: “Take for yourself sweet spices: balm, onycha and galbanum” (Exodus 30:34). One who anoints with the anointing oil – also a prohibition: “Upon the flesh of a person it shall not be poured” (Exodus 30:32); <i>karet</i>: “Or whoever puts any of it upon a stranger shall be cut off from his people” (Exodus 30:33) – from that which Moses made for the anointing oil. One who compounds the incense – a warning: “According to its composition you shall not make for yourselves” (Exodus 30:37); <i>karet</i>: “Whoever makes any like it, to smell it, shall be cut off” (Exodus 30:38). But one who smells the incense of the Temple has neither a warning nor <i>karet</i>, for smell is not subject to [the law of] misuse; and it is not like one who anoints with the anointing oil, for there there is an action; for that reason there is a prohibition and <i>karet</i>.",
+   "h": "87042033"
+  },
+  "2a:3:2": {
+   "he": "פסח ומילה מצות עשה - פסח דכתיב (דברים ט״ז:ב׳) וזבחת פסח ומילה (ויקרא י״ב:ג׳) וביום השמיני ימול וגו' וכרת בהו כדאמרן. ובהני אית בהו חייבי מיתות ב\"ד כגון העובד עבודת כוכבים והמחלל את השבת ואפ\"ה חייבי כריתות הן במזיד בלא התראה ואי אתרו בהן יש מהן בחנק ויש מהן בסקילה כדאמרן ברישא ואי לא אתרו בהו מידי מיתת ב\"ד יצאו מידי כרת לא יצאו וכרת הוא שמת בלא בנים:",
+   "en": "<b>The Paschal offering and circumcision are positive commandments</b> – the Paschal offering, as it is written: “And you shall sacrifice the Paschal offering” (Deuteronomy 16:2); and circumcision: “And on the eighth day he shall be circumcised,” etc. (Leviticus 12:3); and <i>karet</i> [applies] to them, as we said. And among these there are those liable to court-imposed death penalties, such as one who engages in idol worship and one who desecrates Shabbat; and even so, they are liable to <i>karet</i> [when transgressed] intentionally without forewarning. And if they forewarned them, some of them are [punished] by strangulation and some of them by stoning, as we said at the beginning. And if they did not forewarn them, they are released from the court-imposed death penalty, [but] they are not released from <i>karet</i>; and <i>karet</i> is one who dies without children.",
+   "h": "889d2015"
+  },
+  "2a:4:1": {
+   "he": "על שגגתו חטאת - דמפיק ליה מעבודת כוכבים דכתיב בה (במדבר ט״ו:כ״ב) וכי תשגו ולא תעשו את כל המצות האלה וגו' ואמר מר (הוריות דף ח.) שקולה עבודת כוכבים כנגד כל התורה דהא כתיב בה מצות וכתיב בה קרבן (במדבר ט״ו:כ״ז) והקריבה עז בת שנתה וגמרינן מה עבודת כוכבים שחייבין על זדונה כרת חייבין על שגגתה חטאת אף כל שחייבין על זדונו כרת חייבין על שגגתו חטאת כגון הני כריתות. שוגג דעריות כסבור שהיא אשתו והבא על הזכר ועל הבהמה בשוגג כסבור לבא על אשתו שלא כדרכה ובא על הזכר או על הבהמה ואחר כך נודע לו דזכר הוא או בהמה היא מביא חטאת:",
+   "en": "<b>For its unwitting transgression [one brings] a sin offering</b> – for he derives it from idol worship, about which it is written: “And when you err and do not observe all these commandments,” etc. (Numbers 15:22). And the Master said (Horayot 8a): Idol worship is equivalent to the entire Torah, for “commandments” is written concerning it, and an offering is written concerning it: “Then she shall bring a female goat in its first year” (Numbers 15:27). And we derive: just as [for] idol worship, for whose intentional transgression one is liable to <i>karet</i>, one is liable for its unwitting transgression to a sin offering, so too anything for whose intentional transgression one is liable to <i>karet</i>, one is liable for its unwitting transgression to a sin offering – such as these [transgressions punishable by] <i>karet</i>. The unwitting transgression of forbidden relations: thinking that she is his wife. And one who lies with a male or with an animal unwittingly: thinking to lie with his wife in an atypical manner, and he lay with a male or with an animal, and afterward it became known to him that it was a male or an animal – he brings a sin offering.",
+   "h": "504e4de0"
+  },
+  "2a:4:2": {
+   "he": "ועל לא הודע שלהן אשם תלוי - דלא אתיידע אי בא על אשתו שלא כדרכה או זכר או בהמה והוא הדין לאחריתי. והאשה המביאה בהמה עליה נמי דסבורה להביא אדם והביאה בהמה. ונדה דסבור טהורה היא. מגדף כסבור מברך הוא שם בן שתי אותיות וברך שם בן ד' אותיות דאינו חייב אלא על שם של ד' אותיות כדאמרינן בפ\"ד מיתות (סנהדרין נו.). עבודת כוכבים כסבור זבוח וקיטור אסרה תורה ולא השתחואה וניסוך דד' אלה עבודות הן. מולך כסבור להעביר אדם אחר והעביר את בנו. בעל אוב נתכוין לכשוף אחר. שבת כסבור חול הוא. קדש כסבור בשר חולין הוא. מקדש כסבור בית אחר הוא. חלב כסבור שומן. ודם כסבור טחול ל\"א דם כסבור שדם חגבים או דם דגים הוא לשון מורי. נותר ופגול כסבור כשר הוא. שוחט בחוץ כסבור בהמת חולין היא. מעלה לאחר איסור הבמות הקריב בבמה וכסבור במות אלו של צבור מותרות ומוקים לקרא בבמת יחיד. פסח ויום כפור כסבור ימות החול הן. שמן וקטרת נתכוין לסממנין אחרים ונמצאו שהן הסממנין הכתובין. אבל אומר מותר לגמרי דעוקר כל הגוף לאו שוגג הוא אלא אנוס הוא ופטור:",
+   "en": "<b>And for [a case where] their [transgression] did not become known – a provisional guilt offering</b> – where it is not known whether he lay with his wife in an atypical manner, or [with] a male or an animal; and the same applies to the others. And a woman who brings an animal upon herself too: who thought to bring a person and brought an animal. And a menstruating woman: thinking she is pure. A blasphemer: thinking that he was blessing a name of two letters, and he blessed the name of four letters; for one is liable only for the name of four letters, as we say in the chapter <i>Arba Mitot</i> (Sanhedrin 56a). Idol worship: thinking that the Torah forbade slaughtering and burning incense, but not bowing down and pouring libations; for these four are [modes of] worship. Molekh: thinking to pass another person through, and he passed his son through. A necromancer: he intended to perform other sorcery. Shabbat: thinking it is a weekday. Consecrated food: thinking it is non-sacred meat. The Temple: thinking it is another building. Fat: thinking it is permitted fat. And blood: thinking it is spleen; another version: blood – thinking it is the blood of locusts or the blood of fish; [this is] the version of my teacher. <i>Notar</i> and <i>piggul</i>: thinking it is fit. One who slaughters outside: thinking it is a non-sacred animal. One who offers up: after the prohibition of private altars, he offered on a private altar, thinking that these were public altars, which are permitted, and he establishes the verse as referring to a private altar. The Paschal offering and Yom Kippur: thinking they are weekdays. Oil and incense: he intended other spices, and they turned out to be the spices written [in the Torah]. But [one who] says “[it is] entirely permitted,” who uproots the entire substance [of the prohibition], is not unwitting but is a victim of circumstances and is exempt.",
+   "h": "c4894ad2"
+  },
+  "2a:4:3": {
+   "he": "לא הודע - אשתו ואחותו במטה וכסבור לבוא על אשתו ולא ידע על איזו מהן בא:",
+   "en": "<b>Did not become known</b> – his wife and his sister were in the bed, and he thought to lie with his wife, and he did not know with which of them he lay.",
+   "h": "7c6bccbd"
+  },
+  "2a:4:4": {
+   "he": "שהוא בעולה ויורד - ואין שם אשם תלוי אלא בספק קבוע כדאמרינן בפרק בתרא (לקמן כריתות כה.) אין אשם בא אלא על דבר שזדונו כרת ושגגתו חטאת קבועה:",
+   "en": "<b>For it is a sliding-scale [offering]</b> – and there is no provisional guilt offering except with a fixed [sin offering] in [a case of] uncertainty, as we say in the last chapter (below, Keritot 25a): A guilt offering comes only for something whose intentional transgression is [punishable by] <i>karet</i> and whose unwitting transgression [requires] a fixed sin offering.",
+   "h": "93b96394"
+  },
+  "2a:5:1": {
+   "he": "אף המגדף - מפרש בגמ' מאי קאמר:",
+   "en": "<b>Also the blasphemer</b> – it explains in the Gemara what it is saying.",
+   "h": "54a9a6aa"
+  },
+  "2b:1:1": {
+   "he": "גמ' מניינא - שלשים ושש:",
+   "en": "<b>Gemara: The number</b> – thirty-six.",
+   "h": "1330fac5"
+  },
+  "2b:3:1": {
+   "he": "מחוסרי כפרה - דאינן אוכלים בקדשים עד שיביאו כפרה ובפ\"ב (לקמן כריתות ח:) מפרש להו:",
+   "en": "<b>Those lacking atonement</b> – who do not eat consecrated food until they bring atonement; and in the second chapter (below, Keritot 8b) it explains them.",
+   "h": "428a30e0"
+  },
+  "2b:4:1": {
+   "he": "עד שיזרוק הדם - כדמפרש בפ\"ב (שם ט.) ככם כגר יהיה מה אבותיכם לא נכנסו לברית אלא במילה וטבילה והרצאת דמים כו':",
+   "en": "<b>Until the blood is sprinkled</b> – as it explains in the second chapter (ibid. 9a): “As you are, so shall the convert be” (Numbers 15:15): just as your forefathers entered the covenant only through circumcision, immersion and the sprinkling of blood, etc.",
+   "h": "3d979278"
+  },
+  "2b:4:2": {
+   "he": "אהכי תנא ארבעה - וכל היכא דתני חושבנא דוקא קתני ולא תימא תנא ושייר:",
+   "en": "<b>For this it teaches “four”</b> – and wherever it teaches a number, it teaches [it] precisely; and do not say: it taught and omitted.",
+   "h": "c9191c5a"
+  },
+  "2b:5:1": {
+   "he": "ארבעה מביאין על הזדון - מפרש בפ' ב' (שם):",
+   "en": "<b>Four bring [an offering] for an intentional [transgression]</b> – it explains in the second chapter (ibid.).",
+   "h": "a20b86b1"
+  },
+  "2b:8:1": {
+   "he": "ר' יוסי בר' יהודה - דאמר לקמן (שם:):",
+   "en": "<b>Rabbi Yosei son of Rabbi Yehuda</b> – who says below (ibid. 9b).",
+   "h": "f509c786"
+  },
+  "2b:8:2": {
+   "he": "נזירות דטהרה - נזיר שנטמא וספר ז' לחזור ולהתחיל ולמנות נזירות טהרה מז' חיילא ומשכחת לה דמביא קרבן א' על טומאות הרבה כגון שנטמא בשביעי וחזר ונטמא בז' דכיון דבז' טהור הוה הוו להו ג' טומאות וקרבן אחת הוא ולא על כל טומאה וטומאה משום דבשתי טומאות הראשונות לא יצתה שעה ראויה להביא קרבן דאין הבאת קרבן אלא בשמיני הלכך אינו מביא אלא על האחרונה. להכי נקט תרי זימני נטמא בז' דמהדר אג' טומאות משום דתנא במתניתין טומאות הרבה:",
+   "en": "<b>Naziriteship of purity</b> – a nazirite who became impure and counted seven [days], to start again and count naziriteship of purity: [it] takes effect from the seventh. And you find that he brings one offering for many impurities, for example, where he became impure on the seventh and again became impure on the seventh; for since on the seventh he was pure, there are three impurities, and it is one offering, and not for each and every impurity, because with the first two impurities no time fit to bring an offering passed, for the bringing of the offering is only on the eighth. Therefore he brings only for the last one. For that reason it mentions twice “he became impure on the seventh,” to arrive at three impurities, because the mishna teaches “many impurities.”",
+   "h": "5117e971"
+  },
+  "2b:10:1": {
+   "he": "חדא טומאה אריכתא - דלא בא לכלל טהרה:",
+   "en": "<b>One long impurity</b> – for he did not come to a state of purity.",
+   "h": "0244c2b1"
+  },
+  "2b:11:1": {
+   "he": "אלא שמע מינה כו' - ולהכי תנא מניינא לאשמועינן דדוקא הוא ולא תימא רבי היא וסמי מכאן נזיר:",
+   "en": "<b>Rather, conclude from it, etc.</b> – and for that reason it teaches the number, to teach us that it is precise; and do not say it is Rabbi, and remove the nazirite from here.",
+   "h": "9ebf7531"
+  },
+  "2b:12:1": {
+   "he": "וקדש את ראשו - לנזירות טהרה שניה:",
+   "en": "<b>“And he shall sanctify his head”</b> (Numbers 6:11) – for a second naziriteship of purity.",
+   "h": "e7d46e63"
+  },
+  "2b:13:1": {
+   "he": "ה' מביאין קרבן עולה ויורד - כלומר על חמש עבירות מביאין קרבן עולה ויורד בפ\"ב (שם):",
+   "en": "<b>Five bring a sliding-scale offering</b> – that is, for five transgressions one brings a sliding-scale offering; in the second chapter (ibid.).",
+   "h": "76211861"
+  },
+  "2b:13:2": {
+   "he": "מניינא למה לי - ליתני אלו:",
+   "en": "<b>Why do I need the number?</b> – let it teach “these.”",
+   "h": "25d4e991"
+  },
+  "2b:14:1": {
+   "he": "משום דקתני סיפא - בהוריות בפ\"ב (דף ח:) ואיירי בהנך ה' וקתני הכי אין ב\"ד חייבין על שמיעת הקול ועל בטוי שפתים כו' ונשיא כיוצא בהן נמי דפטור אכל הנך משום [דלא] שייך בהו קרבן עולה ויורד ועניות בנשיא לא שכיחא ר\"א אומר נשיא מביא שעיר כדינו בכל המצות שבתורה ואמרי' בגמ' לא אמר ר' אליעזר אלא בטומאת מקדש וקדשיו הואיל ונאמר בהן כרת כבקבועה להכי תנא הכא ה' לאשמועינן דדוקא נקט דכל המביא על ה' עבירות הללו אינו מביא קבועה אלא עולה ויורד ולא תימא סמי מכאן טומאת מקדש וקדשיו לאוקומה כר' אליעזר דאמר מביא נשיא עליה קרבן קבועה אלא אינו מביא קבועה אלא אי ר' יוסי הגלילי דפטר ליה לגמרי אי ר' עקיבא ור' שמעון דמחייבו ליה בעולה ויורד דהיינו כשבה או שעירה או תורים ובני יונה:",
+   "en": "<b>Because it teaches in the latter clause</b> – in Horayot, in the second chapter (8b), and it speaks of these five, and it teaches thus: The court is not liable for [the oath of] hearing the voice, or for an utterance of the lips, etc.; and a king [<i>nasi</i>] is likewise exempt for all of these, because the sliding-scale offering does [not] apply to them, for poverty is not common with a king. Rabbi Eliezer says: The king brings a goat, as is his law for all the commandments of the Torah. And we say in the Gemara: Rabbi Eliezer said [this] only regarding [defiling] the Temple and its consecrated food, since <i>karet</i> is stated with regard to them, as with a fixed [offering]. For that reason it teaches “five” here, to teach us that it is precise: that anyone who brings for these five transgressions does not bring a fixed [offering] but a sliding-scale one. And do not say: remove from here [defiling] the Temple and its consecrated food, to establish it in accordance with Rabbi Eliezer, who says that a king brings a fixed offering for it. Rather, he does not bring a fixed [offering]: either [according to] Rabbi Yosei HaGelili, who exempts him entirely, or [according to] Rabbi Akiva and Rabbi Shimon, who obligate him in a sliding-scale [offering], that is, a ewe or a female goat, or turtledoves and young doves.",
+   "h": "ed42ea5b"
+  },
+  "2b:16:1": {
+   "he": "שלש עשרה ועשרים וד' מפרש התם בפרק ד' אבות נזיקין (ב\"ק ד:) ולשלם ממיטב כדמפרש התם:",
+   "en": "<b>Thirteen and twenty-four</b> – it explains there, in the chapter <i>Arba Avot Nezikin</i> (Bava Kamma 4b); and “to pay from the best” as it explains there.",
+   "h": "3582b8ec"
+  },
+  "2b:16:2": {
+   "he": "מסור - מלשין:",
+   "en": "<b>An informer</b> – one who slanders.",
+   "h": "c99bd9aa"
+  },
+  "2b:16:3": {
+   "he": "ומפגל - כהן שפגל בקרבנו של ישראל לאוכלו חוץ לזמנו דחייב אינו משלם ממיטב דהאי היזקא דיבורא בעלמא היא והיזק שאינו ניכר נינהו:",
+   "en": "<b>And one who renders [an offering] <i>piggul</i></b> – a priest who rendered the offering of an Israelite <i>piggul</i> [by intending] to eat it beyond its time, who is liable [but] does not pay from the best; for this damage is mere speech, and it is damage that is not discernible.",
+   "h": "a054ca79"
+  },
+  "2b:19:1": {
+   "he": "אחותו - בכלל עריות היתה דכתיב בהו (ויקרא יח) ונכרתו הנפשות העושות והדר כתיב בקדושים תהיו איש אשר יקח את אחותו וגו' ונכרתו לעיני בני עמם:",
+   "en": "<b>His sister</b> – was included in the forbidden relations, about which it is written: “The souls that do them shall be cut off” (Leviticus 18:29); and then it is written in [the portion] <i>Kedoshim Tihyu</i>: “And a man who takes his sister,” etc., “they shall be cut off in the sight of the children of their people” (Leviticus 20:17).",
+   "h": "ec1ce66f"
+  },
+  "2b:20:1": {
+   "he": "אחותו דפרט בה קרא - כי עביד לה בהדי אינך ליחייב עלה דידה חדא ואאידך כולהו חדא. ואי תיבעי לך אשכחן אחותו דיצאת לחלק אבל שאר עריות למה יצאו תריץ לאשמועינן דאיתנהו במיתת ב\"ד עריות שיצאו דכתי' בהו (שם) מות יומת [יש מהן בסקילה ויש מהן בחנק] ויש מהן דכתיב בהו שריפה והני דאיתנהו בכרת מפרש להו ביבמות (דף נד.) דפרט בה קרא ואחותו דבעי הכא לא מפרש:",
+   "en": "<b>His sister, whom the verse specified</b> – when he transgresses with her together with the others, he is liable for her one [offering] and for all the others one. And if you ask: we have found [that] his sister went out [of the general category] to divide; but why did the other forbidden relations go out? Answer: to teach us that they are subject to a court-imposed death penalty. [These are] the forbidden relations that went out, about which it is written, “shall surely be put to death” (Leviticus 20) [– some of them by stoning and some by strangulation] – and there are some about which burning is written; and those that are [subject] to <i>karet</i> it explains in Yevamot (54a), that the verse specified them; and [the case of] his sister, which he requires here, it does not explain.",
+   "h": "714ea1d3"
+  },
+  "2b:22:1": {
+   "he": "בכלל כל הקדשים - אמור אליהם לדורותיכם כל איש אשר יקרב מכל זרעכם אל הקדשים (ויקרא כב) והאי יקרב ליכא למימר דנגיעה היא ממש דבנגיעה ליכא נטילת נשמה כדגרסינן במסכת מכות (דף יד:) מבכל קדש לא תגע והיינו אכילה ולא נגיעה והאי יקרב נמי מפרש במסכת מעילה (דף י:) דאינו נגיעה אלא דבר המוכשר ליקרב א\"ר אלעזר וכי יש נוגע שהוא חייב אם כן למה נאמר אשר יקרב לומר שאין חייבין עליו עד שיוכשר ליקרב כלומר אינו חייב על אכילתו משום טומאה עד שיוכשר ליקרב:",
+   "en": "<b>Included in all the consecrated items</b> – “Say to them: Throughout your generations, any man of all your offspring who approaches the holy things” (Leviticus 22:3). And this “approaches” one cannot say is actual touching; for with touching there is no taking of life, as we read in tractate Makkot (14b): from “You shall not touch any holy thing” (Leviticus 12:4) – and that is eating, not touching. And this “approaches” is also explained in tractate Me’ila (10b), that it is not touching but something fit to be offered. Rabbi Elazar said: But is there one who touches who is liable? If so, why is it stated “who approaches”? To say that one is not liable for it until it is fit to be offered; that is, one is not liable for eating it on account of impurity until it is fit to be offered.",
+   "h": "275ac266"
+  },
+  "2b:23:1": {
+   "he": "יצאו קדשי בדק הבית - שאינו ענוש כרת האוכלן בטומאת הגוף והכא נמי ליגמר כולהו מאחותו:",
+   "en": "<b>Items consecrated for Temple maintenance are excluded</b> – for one who eats them in a state of bodily impurity is not punished with <i>karet</i>. And here too, let us derive all of them from his sister.",
+   "h": "2495de84"
+  },
+  "2b:25:1": {
+   "he": "אשת איש שיש לה היתר בחיי אוסרה - שמתגרשת בגט הלכך לא גמרי לה מאחותו ולא משכחת בה בחטאת בהעלם:",
+   "en": "<b>A married woman, who has permission during the lifetime of the one who forbids her</b> – for she is divorced with a bill of divorce; therefore we do not derive her from his sister, and you do not find her [liable] to a sin offering through unawareness.",
+   "h": "be38ac9b"
+  },
+  "2b:26:1": {
+   "he": "בפני עצמה - אפי' עשאה עם האחרים:",
+   "en": "<b>By itself</b> – even if he committed it together with the others.",
+   "h": "e288646f"
+  },
+  "2b:27:1": {
+   "he": "לדונו בכרת ולא במלקות - והיה מלמד על הכלל כולו דלית ליה חייבי כריתות שלקו נפטרו מידי כריתתן באלו הן הלוקין (מכות כג.):",
+   "en": "<b>To judge him with <i>karet</i> and not with lashes</b> – and it teaches about the entire category; for he does not hold [the opinion] “those liable to <i>karet</i> who were flogged are released from their <i>karet</i>” in [the chapter] <i>Elu Hen HaLokin</i> (Makkot 23a).",
+   "h": "26d43335"
+  },
+  "2b:28:1": {
+   "he": "ואל אשה - הוה ליה למיכתב ולנדה לא תקרב:",
+   "en": "<b>“And to a woman”</b> – it should have written: “And to a menstruating woman you shall not approach.”",
+   "h": "e6701246"
+  },
+  "2b:29:1": {
+   "he": "ורבנן - דאית להו נפטרו מידי כריתתן ומפקי כרת דאחותו לחלק:",
+   "en": "<b>And the Rabbis</b> – who hold [that those flogged] are released from their <i>karet</i>, and derive [from] the <i>karet</i> of his sister [the principle] of dividing,",
+   "h": "33ef734f"
+  },
+  "2b:29:2": {
+   "he": "תיפוק להו מואל אשה - לחלק:",
+   "en": "<b>Let them derive it from “and to a woman”</b> – to divide.",
+   "h": "434d5064"
+  },
+  "2b:29:3": {
+   "he": "על אחותו ועל אחות אביו ועל אחות אמו - דסד\"א הואיל ואיסור חד דאחוה אכולהו לא נחייב אלא חדא:",
+   "en": "<b>For his sister, for his father’s sister and for his mother’s sister</b> – for it would enter your mind that since there is one prohibition of sisterhood for all of them, we should obligate him only one.",
+   "h": "97d4d98b"
+  },
+  "2b:30:1": {
+   "he": "הרי שמות וגופים מוחלקין - מואל אשה נפקא מקראות מוחלקין דמתלתא קראי נפקי אחותו ואחות אביו ואחות אמו:",
+   "en": "<b>Behold, the names and the bodies are distinct</b> – it is derived from “and to a woman”; [they come] from distinct verses, for from three verses are derived his sister, his father’s sister and his mother’s sister.",
+   "h": "fc4c4f14"
+  },
+  "2b:30:2": {
+   "he": "אחותו שהיא אחות אביו ואחות אמו - מפרש לקמן בפ' אמרו לו (כריתות דף טו.) ברשיעא בר רשיעא (כותי) הבא על אמו והוליד שתי בנות ובא על אחת מהן והוליד בן ובא הבן על אחותו שהיא אחות אביו ואחות אמו ועלה איצטריך קרא לחלק משום דגוף אחד הוא:",
+   "en": "<b>His sister who is his father’s sister and his mother’s sister</b> – it explains below in the chapter <i>Amru Lo</i> (Keritot 15a): with a wicked man son of a wicked man (a Samaritan), who lay with his mother and begot two daughters, and lay with one of them and begot a son, and the son lay with his sister, who is his father’s sister and his mother’s sister. And for this a verse was needed to divide, because it is one body.",
+   "h": "467383e6"
+  },
+  "2b:32:1": {
+   "he": "מאחותו דסיפיה - דקרא דכרת דלעיל נמי עלה קאי:",
+   "en": "<b>From his sister at its end</b> – for the verse of <i>karet</i> above refers to her as well.",
+   "h": "4036cd84"
+  },
+  "3a:1:1": {
+   "he": "שאין עונשין מן הדין - דלא אמרינן מה אחותו מן האב גרידא או מן האם גרידתא ענש עליה מן האב ומן האם לא כ\"ש:",
+   "en": "<b>For one does not punish on the basis of a logical inference</b> – for we do not say: just as for his sister from the father alone or from the mother alone it punished concerning her, [for one] from the father and from the mother, is it not all the more so?",
+   "h": "2e423b6f"
+  },
+  "3a:2:1": {
+   "he": "אי בעית אימא - לר\"י אין עונשין מן הדין ועונש באחותו מן האב ומן האם לר' יצחק נפקא ליה דיליף עונש מאזהרה כשם שהזהיר עליה כשאר עריות כך ענש עליה ואזהרה דידה מפרש במסכת מכות (דף יד.) דאמר קרא ערות בת אביך או בת אמך אין לי אלא בת אביך שלא בת אמך ובת אמך שלא בת אביך בת אביך ואמך מנין ת\"ל אחותך היא לא תגלה ערותה וכשם שהזהיר עליה כך ענש עליה:",
+   "en": "<b>If you wish, say</b> – according to Rabbi Yitzḥak one does not punish on the basis of a logical inference; and the punishment for his sister from the father and from the mother – according to Rabbi Yitzḥak it is derived because he derives the punishment from the warning: just as it warned concerning her as with the other forbidden relations, so it punished concerning her. And its warning is explained in tractate Makkot (14a), for the verse states: “The nakedness of your father’s daughter or your mother’s daughter” (Leviticus 18:9) – I have only your father’s daughter who is not your mother’s daughter, and your mother’s daughter who is not your father’s daughter; from where [do I derive] your father’s and mother’s daughter? The verse states: “She is your sister; you shall not uncover her nakedness” (Leviticus 18:11). And just as it warned concerning her, so it punished concerning her.",
+   "h": "e4791f78"
+  },
+  "3a:3:1": {
+   "he": "א\"ר אלעזר חלוק חטאות - שאם עשאן שניהם בהעלם אחת חייב שתים:",
+   "en": "<b>Rabbi Elazar said: The division of sin offerings</b> – that if he committed both of them in one lapse of awareness, he is liable to two.",
+   "h": "047a0b88"
+  },
+  "3a:4:1": {
+   "he": "כרת באחותו - דפרט בה קרא למאי אתא:",
+   "en": "<b>The <i>karet</i> for his sister</b> – which the verse specified, for what does it come?",
+   "h": "e637acdb"
+  },
+  "3a:4:2": {
+   "he": "<b>הגה\"ה </b>כיון דלאוין מחלקין לא מיבעי ליה לחלק על אחותו שהיא אחות אביו ואחות אמו שהרי יש בה ג' לאוין:",
+   "en": "<b>Gloss:</b> Since prohibitions divide, it is not necessary to divide for his sister who is his father’s sister and his mother’s sister, for there are three prohibitions concerning her.",
+   "h": "f3ecb193"
+  },
+  "3a:4:3": {
+   "he": "ה\"ג לר' יצחק כדאית ליה לרבנן מיבעי להו לאחותו בת אביו ואמו לומר שאין עונשין מן הדין - וכוליה קרא משום אחותו דסיפא אתא ובשביל חדוש אחד דרך לשנות פרשה שנאמרה:",
+   "en": "<b>This is the reading: According to Rabbi Yitzḥak, as he holds; [and] the Rabbis need [the verse of] his sister, his father’s and mother’s daughter, to say that one does not punish on the basis of a logical inference</b> – and the entire verse comes on account of “his sister” at its end; and for the sake of one novelty, it is the way [of the Torah] to repeat a passage that was [already] stated.",
+   "h": "d44074d7"
+  },
+  "3a:4:4": {
+   "he": "לרבי יצחק מיבעי ליה כו' עד סיפא ל\"ג לה ופירוש משובש הוא מתלמידים טועין <b>עד כאן הגה\"ה</b>:",
+   "en": "<b>“According to Rabbi Yitzḥak he needs it,” etc., until “the end”</b> – we do not read it, and it is a corrupt explanation from erring students. <b>End of gloss.</b>",
+   "h": "cfb1f24d"
+  },
+  "3a:8:1": {
+   "he": "וחייבין עליהן בפני עצמה - על כל אחד כי עביד להו בהעלם אחת:",
+   "en": "<b>And one is liable for them by itself</b> – for each one, when he committed them in one lapse of awareness.",
+   "h": "30774706"
+  },
+  "3a:10:1": {
+   "he": "תנא מאי קחשיב - מכדי אמרן לעיל מניינא להכי אתא שאם עשאן כולן כו' היכי משכחת לה לשלשים וארבע חטאות בחד:",
+   "en": "<b>What is the <i>tanna</i> counting?</b> – since we said above that the number comes for this, that if he committed all of them, etc., how do you find thirty-four sin offerings in one [person]?",
+   "h": "2059f503"
+  },
+  "3a:11:1": {
+   "he": "גברא - הוא דרבע לבהמה:",
+   "en": "<b>A man</b> – it is he who lay with an animal.",
+   "h": "996a61bd"
+  },
+  "3a:11:2": {
+   "he": "איתתא - כגון שנבעלה לבנה ולבן בעלה ולחמיה ולחתנה ולבהמה וכן כולם:",
+   "en": "<b>A woman</b> – for example, where she had relations with her son, with her husband’s son, with her father-in-law, with her son-in-law, and with an animal; and likewise all of them.",
+   "h": "5a647ed9"
+  },
+  "3a:11:3": {
+   "he": "הבא על הזכור ועל הבהמה - דאין כאן צד אשה. פסח ומילה לא מצי למיפרך דלאו משום חטאות נקט להו דהא לאו בני קרבן נינהו דאין קרבן אלא על לאו כדמפרש לקמן:",
+   "en": "<b>One who lies with a male or with an animal</b> – where there is no aspect of a woman here. The Paschal offering and circumcision cannot be raised as a refutation, for it does not mention them on account of sin offerings, since they are not subject to an offering; for there is an offering only for a prohibition, as it explains below.",
+   "h": "7b381960"
+  },
+  "3a:12:1": {
+   "he": "ור' ישמעאל היא - בפרק ד' מיתות:",
+   "en": "<b>And it is Rabbi Yishmael</b> – in the chapter <i>Arba Mitot</i>.",
+   "h": "19e6b8b2"
+  },
+  "3a:13:1": {
+   "he": "והא מדקתני - בכלל כריתות מגדף לאשמועינן דמביא קרבן ומוקמי לה לקמן כר״ע דאמר בסוף פירקין (כריתות דף ז.) מגדף מביא קרבן רישא נמי ר״ע:",
+   "en": "<b>But since it teaches</b> – among [those liable to] <i>karet</i> the blasphemer, to teach us that he brings an offering; and we establish it below in accordance with Rabbi Akiva, who says at the end of our chapter (Keritot 7a): A blasphemer brings an offering – the first clause is also Rabbi Akiva.",
+   "h": "96511fda"
+  },
+  "3a:14:1": {
+   "he": "דאמר רבי אבהו - בפרק ד' מיתות (סנהדרין נד:) לא יהיה קדש אזהרה לנשכב ועונש מגזירה שוה דכתיב וגם קדש היה בארץ. ואי קשיא גבי עריות היכן מצינו אזהרה לאשה כמו לזכר דאשכחן בכולהו לאו פריק הכי שאני התם כיון דאיהי נמי מיתהנייא משכיבה קרינא בה הנפשות העושות אבל משכב זכר דלא מתהני בעי אזהרה. ובגברי כתיב דאין זכור לבהמה ולא מיקרי קדישות:",
+   "en": "<b>For Rabbi Abbahu said</b> – in the chapter <i>Arba Mitot</i> (Sanhedrin 54b): “There shall be no <i>kadesh</i>” (Deuteronomy 23:18) is a warning for the one who lies [passively]; and the punishment [is derived] from a verbal analogy, as it is written: “And there were also <i>kadesh</i> in the land” (I Kings 14:24). And if it is difficult: with forbidden relations, where do we find a warning for the woman as for the male, for we find a prohibition with all of them? He resolves thus: It is different there; since she too derives pleasure from the lying, we read concerning her, “the souls that do them.” But male intercourse, where he does not derive pleasure, requires a warning. And it is written with regard to men, for there is no male with an animal, and they are not called “<i>kedeshot</i>.”",
+   "h": "79e4733b"
+  },
+  "3a:18:1": {
+   "he": "ר\"א אמר - בגברי חשיב ודקא קשיא לך דאשה נרבעת תנא ל\"ג חטאות חשיב בחד גברא בהעלם אחד ותנא אשה נרבעת ופסח ומילה לסיומינהו לכריתות:",
+   "en": "<b>Rabbi Elazar said</b> – he counts with regard to men; and as for what is difficult for you, that a woman can be the object of bestiality: the <i>tanna</i> counts thirty-three sin offerings in one man in one lapse of awareness; and the <i>tanna</i> [mentions] a woman who was the object of bestiality, and the Paschal offering and circumcision, to complete [the list of] those liable to <i>karet</i>.",
+   "h": "14d38f4e"
+  },
+  "3a:20:1": {
+   "he": "והנפש אשר תעשה ביד רמה - בעבודת כוכבים הכתוב מדבר:",
+   "en": "<b>“But the soul that acts with a high hand”</b> (Numbers 15:30) – the verse speaks of idol worship.",
+   "h": "63789663"
+  },
+  "3a:21:1": {
+   "he": "מה עבודת כוכבים שב ואל תעשה - וחייבין על זדונו כרת ועל שגגתו חטאת כדכתיב לעיל מיניה עז בת שנתה לחטאת:",
+   "en": "<b>Just as idol worship is [a prohibition of] “sit and do not act”</b> – and one is liable for its intentional transgression to <i>karet</i> and for its unwitting transgression to a sin offering, as it is written before it: “A female goat in its first year for a sin offering” (Numbers 15:27).",
+   "h": "5afe66b7"
+  },
+  "3a:21:2": {
+   "he": "אף כל שב ואל תעשה - שזדונו כרת ושגגתו חטאת:",
+   "en": "<b>So too anything [that is] “sit and do not act”</b> – whose intentional transgression is [punishable by] <i>karet</i> and whose unwitting transgression [requires] a sin offering.",
+   "h": "452074be"
+  },
+  "3a:23:1": {
+   "he": "מ' חסר אחת הן - ליתני ע\"ה כריתות:",
+   "en": "<b>There are thirty-nine less one</b> – let it teach seventy-five [cases of] <i>karet</i>.",
+   "h": "8a308378"
+  },
+  "3a:23:2": {
+   "he": "תנא שגגת שבת - דסבור שהיום חול:",
+   "en": "<b>The <i>tanna</i> teaches unwitting [transgression] of Shabbat</b> – where he thought that today is a weekday,",
+   "h": "3f9b401f"
+  },
+  "3a:23:3": {
+   "he": "וזדון מלאכות - שיודע שמלאכות הללו אסורות בשבת דא\"נ עביד לכולהו אבות מלאכות אינו חייב אלא אחת דליכא אלא חדא שגגה ומתניתין בתר חיוב חטאת נקטינהו לכריתות:",
+   "en": "<b>And intentional [transgression] of labors</b> – where he knows that these labors are forbidden on Shabbat; for even if he performs all the primary labors, he is liable only one, for there is only one unwitting [transgression]. And the mishna mentions [those liable to] <i>karet</i> according to the liability for a sin offering.",
+   "h": "7855fbde"
+  },
+  "3a:24:1": {
+   "he": "הנה שהיא אחת - דכתיב ועשה מאחת מהנה וה\"ל למיכתב אחת מהנה מאי מאחת משמע פעמים שחייב מעבירה אחת הנה כלומר כמה חטאות ומהנה מעבירות הרבה חטאת אחת:",
+   "en": "<b>“These,” which are one</b> – as it is written: “And does one of these” (Leviticus 4:2). It should have written “one of these”; what does “of one” imply? Sometimes one is liable for one transgression “these,” that is, several sin offerings; and “of these” – for many transgressions, one sin offering.",
+   "h": "0fee59a9"
+  },
+  "3a:24:2": {
+   "he": "שגגת שבת וזדון מלאכות - ועשה מלאכות הרבה אינו חייב אלא אחת:",
+   "en": "<b>Unwitting [transgression] of Shabbat and intentional [transgression] of labors</b> – and he did many labors: he is liable only one.",
+   "h": "28bdd414"
+  },
+  "3a:25:1": {
+   "he": "זדון שבת - דיודע שהיום שבת:",
+   "en": "<b>Intentional [transgression] of Shabbat</b> – where he knows that today is Shabbat,",
+   "h": "66f63e2b"
+  },
+  "3a:25:2": {
+   "he": "ושגגת מלאכות - דאינו יודע שמלאכות הללו אסורות אבל יודע מצות שבת בדבר אחד כגון דידע שאסור לצאת חוץ לתחום:",
+   "en": "<b>And unwitting [transgression] of labors</b> – where he does not know that these labors are forbidden, but he knows the commandment of Shabbat in one matter, for example, he knows that it is forbidden to go beyond the Shabbat boundary.",
+   "h": "fe992e3f"
+  },
+  "3a:26:1": {
+   "he": "אחת שהיא הנה - על מצוה אחת כגון שבת חייב כמה חטאות:",
+   "en": "<b>“One,” which is “these”</b> – for one commandment, such as Shabbat, he is liable to several sin offerings.",
+   "h": "638ed9a4"
+  },
+  "3a:27:1": {
+   "he": "שגגת שבת וזדון מלאכות עדיפא ליה - למיתני לאשמעינן חדוש דאע\"ג דהזיד במלאכות לא מפטר מחד חטאת: <br>לישנא אחרינא שגגת שבת וזדון מלאכות עדיפא ליה דמילתא פסיקא ליה דמכי שגג אשבת לא מיפטר מיהא מחד חיובא חטאת דא\"נ שגג אף במלאכות מחייב חדא אבל שגגת מלאכות דליחייב בכל חדא וחדא לא פסיקא ליה דזימנין דמיפטר מהך חיובא כגון שגג אף בשבת דהעלם זה וזה בידו ואמרינן במסכת שבת (דף ע:) דלא מחייב אלא חדא והכי מסתברא דבשגגת שבת קמיירי מדחשיב גבי עבודת כוכבים במתני' חדא ותו לא מכלל דבשגגת עבודת כוכבים וזדון עבודות קמיירי דאי בשגגת עבודה איכא ד' חטאות בד' עבודות זיבח וקיטור וניסך והשתחוה:",
+   "en": "<b>Unwitting [transgression] of Shabbat and intentional [transgression] of labors is preferable to him</b> – to teach, to teach us a novelty: that even though he acted intentionally regarding the labors, he is not exempt from one sin offering. Another version: Unwitting [transgression] of Shabbat and intentional [transgression] of labors is preferable to him, for the matter is clear-cut for him: that once he acted unwittingly regarding Shabbat, he is not exempt at least from one liability to a sin offering; for even if he also acted unwittingly regarding the labors, he is liable one. But unwitting [transgression] of labors, where he would be liable for each and every one, is not clear-cut for him; for sometimes he is exempt from this liability, for example, where he also acted unwittingly regarding Shabbat, so that the lapse of awareness of both this and that is in his hand; and we say in tractate Shabbat (70b) that he is liable only one. And so it is reasonable that it speaks of unwitting [transgression] of Shabbat, since in the mishna it counts only one with regard to idol worship and no more; by implication it speaks of unwitting [transgression] of idol worship and intentional [transgression] of the [modes of] worship; for if [it were] with unwitting [transgression] of the [modes of] worship, there would be four sin offerings for four [modes of] worship: slaughtering, burning incense, pouring libations and bowing down.",
+   "h": "15eb7701"
+  },
+  "3a:29:1": {
+   "he": "הרי לבו לשמים - דאי נמי בבית עבודת כוכבים השתחוה לשמים לאו איסורא עבד וליכא חטאת:",
+   "en": "<b>Behold, his heart is toward Heaven</b> – for even if he bowed down in a house of idol worship, toward Heaven, he did not do anything forbidden, and there is no sin offering.",
+   "h": "88081309"
+  },
+  "3a:30:1": {
+   "he": "ה\"ג אי דלא קבליה עליה באלוה לאו כלום הוא - דכיון דלא נעשה לשם עבודת כוכבים השתחואה דידיה לאו כלום היא:",
+   "en": "<b>This is the reading: If he did not accept it upon himself as a god, it is nothing</b> – for since it was not done for the sake of idol worship, his bowing down is nothing.",
+   "h": "a1a3bb81"
+  },
+  "3a:31:1": {
+   "he": "אלא - השתחוה לעבודת כוכבים מאהבת אדם ומיראת אדם דסבר מותר לעבוד עבודת כוכבים מאהבה ומיראה וזדון מלאכות קרי משמתכוין לעבוד:",
+   "en": "<b>Rather</b> – he bowed down to idol worship out of love of a person or fear of a person, for he thought that it is permitted to worship idols out of love or fear; and it is called intentional [transgression] of the [modes of] worship, since he intends to worship.",
+   "h": "0b2230db"
+  },
+  "3b:1:1": {
+   "he": "אלא באומר מותר - לעבוד עבודת כוכבים דהיינו שגגת עבודת כוכבים ושגגת עבודות:",
+   "en": "<b>Rather, where he says it is permitted</b> – to engage in idol worship, which is unwitting [transgression] of idol worship and unwitting [transgression] of the [modes of] worship.",
+   "h": "b4732aa9"
+  },
+  "3b:1:2": {
+   "he": "דעד כאן לא בעא מיניה רבא מר\"נ - העלם זה וזה בידו מהו בפ' ד' מיתות (סנהדרין סב.):",
+   "en": "<b>For Rava asked Rav Naḥman only</b> – [where] the lapse of awareness of both this and that is in his hand, what is [the law]? In the chapter <i>Arba Mitot</i> (Sanhedrin 62a).",
+   "h": "1f88a138"
+  },
+  "3b:2:1": {
+   "he": "רב פפא אמר משכחת לה בתינוק שנשבה לבין העובדי כוכבים - שגגת עבודת כוכבים וזדון עבודות כגון שחזר ושמע שאותה עבודת כוכבים שישנה שם אסורה בד' עבודות הללו והני עבודות הרוב ידעי דאסירן:",
+   "en": "<b>Rav Pappa said: You find it with a child who was taken captive among the gentiles</b> – unwitting [transgression] of idol worship and intentional [transgression] of the [modes of] worship: for example, where he later heard that that idol which is there is forbidden [to be worshipped] with these four [modes of] worship, and these [modes of] worship most people know are forbidden.",
+   "h": "892ce00c"
+  },
+  "3b:3:1": {
+   "he": "שגגת עבודת כוכבים - דסבור אין עבודת כוכבים של עץ:",
+   "en": "<b>Unwitting [transgression] of idol worship</b> – where he thinks there is no idol worship of wood.",
+   "h": "d9abdea9"
+  },
+  "3b:4:1": {
+   "he": "רב אחא בריה דרב איקא משמיה דרב ביבי אמר - לעולם זדון שבת ושגגת מלאכות נמי קחשיב ודקאמרת ליחשיב טפי תנא לא מהדר אלא על מצות שחייבין עליהן כרת:",
+   "en": "<b>Rav Aḥa son of Rav Ika said in the name of Rav Beivai</b> – actually, it also counts intentional [transgression] of Shabbat and unwitting [transgression] of labors; and as for what you said, “let it count more” – the <i>tanna</i> goes only according to the commandments for which one is liable to <i>karet</i>.",
+   "h": "4552b4ca"
+  },
+  "3b:4:2": {
+   "he": "שם שבת קתני שם עבודת כוכבים קתני - ולעולם בכל חדא וחדא איכא טובא:",
+   "en": "<b>It teaches the category of Shabbat; it teaches the category of idol worship</b> – and actually, in each and every one there are many.",
+   "h": "9db7b194"
+  },
+  "3b:4:3": {
+   "he": "והאיכא בתו מאנוסתו דלא כתיבא - אלא אתיא הנה הנה אתיא זמה זמה במסכת חגיגה בשילהי פ\"ק (דף יא.):",
+   "en": "<b>But there is his daughter from a woman he raped, which is not written</b> – rather, it is derived [through the verbal analogy] “they” “they,” it is derived “lewdness” “lewdness,” in tractate Ḥagiga, at the end of the first chapter (11a).",
+   "h": "412ed8a7"
+  },
+  "3b:7:1": {
+   "he": "רב אחא רמי - דרב ביבי אדרב ביבי:",
+   "en": "<b>Rav Aḥa raised a contradiction</b> – [between a statement] of Rav Beivai and [another statement] of Rav Beivai.",
+   "h": "813499dc"
+  },
+  "3b:7:2": {
+   "he": "והאיתמר - במס' זבחים בפ' השוחט (דף קז.):",
+   "en": "<b>But wasn’t it stated</b> – in tractate Zevaḥim, in the chapter <i>HaShoḥet</i> (107a):",
+   "h": "02b702bf"
+  },
+  "3b:7:3": {
+   "he": "אברי פנים - שנשחטה בעזרה:",
+   "en": "<b>Inside limbs</b> – [of an animal] that was slaughtered in the courtyard.",
+   "h": "9d9da2cf"
+  },
+  "3b:7:4": {
+   "he": "אברי חוץ - בהמת קדשים שנשחטה בחוץ:",
+   "en": "<b>Outside limbs</b> – a consecrated animal that was slaughtered outside.",
+   "h": "efad786f"
+  },
+  "3b:8:1": {
+   "he": "וקשיא ליה לרב ביבי - התם בזבחים א\"כ דתרי גווני העלאה איכא ניתני בכריתות המעלה חוץ לעזרה אברי פנים והמעלה נמי אברי חוץ:",
+   "en": "<b>And it is difficult for Rav Beivai</b> – there in Zevaḥim: if so, that there are two types of offering up, let it teach in Keritot: one who offers up outside the courtyard inside limbs, and one who offers up outside limbs as well.",
+   "h": "52eda5d0"
+  },
+  "3b:9:1": {
+   "he": "מי דמי שבת - חשבון חיובי' תנא במס' שבת (דף עג.) ודעבודת כוכבים במס' סנהדרין (דף ס:):",
+   "en": "<b>Is Shabbat comparable?</b> – the count of its liabilities is taught in tractate Shabbat (73a), and that of idol worship in tractate Sanhedrin (60b).",
+   "h": "f1169c34"
+  },
+  "3b:9:2": {
+   "he": "בנכיהון - במקומותן:",
+   "en": "<b>In their places</b> – in their [proper] places.",
+   "h": "3c0e8e6e"
+  },
+  "3b:9:3": {
+   "he": "וגבי כריתות דאיריא - הוא גררא בעלמא דחשיב להו למצות שחייבין עליהן כרת איכא לשנויי שם שבת שם עבודת כוכבים:",
+   "en": "<b>And where it happens to be with regard to [those liable to] <i>karet</i></b> – it is mere incidental mention, that it counts the commandments for which one is liable to <i>karet</i>; one can answer: [it teaches] the category of Shabbat, the category of idol worship.",
+   "h": "fb6e30df"
+  },
+  "3b:9:4": {
+   "he": "אבל גבי העלאה - לא אשכחן ביה נכא דליתני במשנה תרי גווני העלאה:",
+   "en": "<b>But with regard to offering up</b> – we do not find a place for it where the mishna would teach two types of offering up.",
+   "h": "3e8fa3de"
+  },
+  "3b:10:1": {
+   "he": "בעא מיניה ר' ירמיה [וכו'] מהו - אם עשאן בהעלם אחת חייב אחת או ב' מי מיחלקן כריתות לחטאות כלאוין אי לא:",
+   "en": "<b>Rabbi Yirmeya asked [etc.]: What is [the law]?</b> – if he committed them in one lapse of awareness, is he liable one or two? Do [instances of] <i>karet</i> divide [liability for] sin offerings like prohibitions, or not?",
+   "h": "55de2f5e"
+  },
+  "3b:10:2": {
+   "he": "שוחט ומעלה איכא ב' כריתות באחרי מות וחד לאו בראה אנכי השמר לך פן תעלה עולותיך בכל מקום [וכו' וכל מקום] שנאמר השמר פן ואל אינו אלא לא תעשה אבל בשחיטה ליכא לאו בהדיא דהאי דכתיב בפרשת (ויקרא י״ז:ז׳) ולא יזבחו עוד את זבחיהם וגו' מוקים ליה בזבחים בפרק השוחט והמעלה (זבחים דף קו.) בזובח בהמה למרקוליס:",
+   "en": "<b>One who slaughters and offers up</b> – there are two [instances of] <i>karet</i> in [the portion] <i>Aḥarei Mot</i>, and one prohibition in [the portion] <i>Re’eh Anokhi</i>: “Take heed lest you offer up your burnt offerings in every place” (Deuteronomy 12:13) [etc.; and wherever] “take heed,” “lest” and “do not” are stated, it is nothing other than a prohibition. But with slaughter there is no explicit prohibition; for that which is written in the portion, “And they shall no longer sacrifice their sacrifices,” etc. (Leviticus 17:7), we establish in Zevaḥim, in the chapter <i>HaShoḥet VeHaMa’aleh</i> (Zevaḥim 106a), as referring to one who sacrifices an animal to Merkulis.",
+   "h": "2a1085b9"
+  },
+  "3b:11:1": {
+   "he": "ג\"ש - התם בזבחים בשחיטה נאמר הבאה ואל פתח אהל מועד לא הביאו ובהעלאה נאמר (ויקרא י״ז:ט׳) ואל פתח אהל מועד לא יביאנו מה להלן בהעלאה ענש והזהיר:",
+   "en": "<b>A verbal analogy</b> – there in Zevaḥim: with regard to slaughter “bringing” is stated, “And has not brought it to the entrance of the Tent of Meeting”; and with regard to offering up it is stated, “And does not bring it to the entrance of the Tent of Meeting” (Leviticus 17:9): just as there, with offering up, it punished and warned, [so too with slaughter].",
+   "h": "b7420aea"
+  },
+  "3b:13:1": {
+   "he": "ושם תעשה - [ה\"נ] שוחט:",
+   "en": "<b>“And there you shall do”</b> – [so too] one who slaughters.",
+   "h": "db78035a"
+  },
+  "3b:14:1": {
+   "he": "אוב וידעוני - איכא ב' מיתות דכתיב (ויקרא כ׳:כ״ז) אוב או ידעוני מות יומת דאו מחלק אי זו שיעשה ימות ולאו אחד דכתיב לא ימצא בך וגו' ושואל אוב וידעוני ובני קרבן נינהו דכתיב בהו כרת (שם) והנפש אשר תפנה אל האובות וקמיבעי לך אי מיתות מחלקות לחטאות והעושן בהעלם אחד חייב שתים אי לא:",
+   "en": "<b>A necromancer and a sorcerer</b> – there are two death penalties, as it is written: “A necromancer or a sorcerer shall surely be put to death” (Leviticus 20:27), for “or” divides: whichever one he does, he shall die. And one prohibition, as it is written: “There shall not be found among you,” etc., “or one who consults a necromancer or a sorcerer” (Deuteronomy 18:10–11). And they are subject to an offering, for <i>karet</i> is written concerning them: “And the soul that turns to the necromancers” (Leviticus 20:6). And it is a dilemma for you whether death penalties divide [liability for] sin offerings, so that one who commits them in one lapse of awareness is liable two, or not.",
+   "h": "1f8f5041"
+  },
+  "3b:15:1": {
+   "he": "הא פלוגתא דר' יוחנן וריש לקיש - באלו הן הנסקלין בד' מיתות (סנהדרין דף סה.) דשמעינן דתרווייהו דאין חייבין עליהן אלא אחת הואיל בלאו אחד נאמרו הלכך אין חילוק חטאות ביניהן להכי לא חשיב אלא חד מינייהו דכולהו כריתות דתנן במתני' למניינא דחטאות תננהו כדאמרי' בריש פירקין אם עשאן כולן בהעלם אחת חייב על כל אחת ואחת:",
+   "en": "<b>This is the dispute between Rabbi Yoḥanan and Reish Lakish</b> – in [the chapter] <i>Elu Hen HaNiskalin</i>, in <i>Arba Mitot</i> (Sanhedrin 65a), where we learn that both of them [hold] that one is liable for them only one, since they were stated in one prohibition; therefore there is no division of sin offerings between them. For that reason it counts only one of them; for all the [cases of] <i>karet</i> that we learned in the mishna, it taught them for the count of sin offerings, as we say at the beginning of our chapter: If he committed all of them in one lapse of awareness, he is liable for each and every one.",
+   "h": "869046c9"
+  },
+  "3b:17:1": {
+   "he": "הואיל ואין בו מעשה - הילכך לאו בר קרבן הוא אבל אוב יש בו מעשה שמנקש בזרועותיו ומדבר משחיו:",
+   "en": "<b>Since there is no action in it</b> – therefore it is not subject to an offering. But [with] a necromancer there is an action, for he knocks with his arms and speaks from his armpits.",
+   "h": "87639bab"
+  },
+  "3b:17:2": {
+   "he": "ידעוני מכניס עצם חיה ששמה ידוע לתוך פיו ומדבר:",
+   "en": "<b>A sorcerer</b> – inserts the bone of an animal whose name is <i>yadua</i> into his mouth and speaks.",
+   "h": "34422a96"
+  },
+  "3b:18:1": {
+   "he": "דהא חלוקין הן במיתות - ואי לאו הטעם דלית ביה מעשה מיתות מחלקן לחטאות דהא חלוקין הן במיתות וה\"ל למיתנינהו אי הוה בר קרבן:",
+   "en": "<b>For they are distinct in death penalties</b> – and were it not for the reason that there is no action in it, death penalties would divide [liability for] sin offerings, for they are distinct in death penalties; and it should have taught them, if it were subject to an offering.",
+   "h": "37c6d422"
+  },
+  "3b:19:1": {
+   "he": "ר\"ע היא דאמר - לקמן (כריתות דף ד.) מגדף מביא קרבן דלא בעינן מעשה:",
+   "en": "<b>It is Rabbi Akiva, who says</b> – below (Keritot 4a): A blasphemer brings an offering, for we do not require an action.",
+   "h": "c776a544"
+  },
+  "3b:20:1": {
+   "he": "נהי דלא בעי מעשה רבה - מדקתני מגדף:",
+   "en": "<b>Granted that he does not require an action at all</b> – since it teaches “a blasphemer.”",
+   "h": "1b4ba7a5"
+  },
+  "3b:22:1": {
+   "he": "קס\"ד - מדקאמר ר\"ל הקשת זרועותיו הוי מעשה וחזינן במתני' דפליגי רבנן אמגדף ולא פליגי אבעל אוב ש\"מ דאפי' לרבנן חשיב מעשה:",
+   "en": "<b>It entered your mind</b> – since Reish Lakish says that knocking with his arms is an action, and we see in the mishna that the Rabbis disagree about a blasphemer and do not disagree about a necromancer: conclude from it that even according to the Rabbis it is considered an action.",
+   "h": "020a7621"
+  },
+  "3b:26:1": {
+   "he": "כרת דיליה - כרת דמגדף. מישתעי קרא בקרבן עבודת כוכבים בסדר שלח לך נפש כי תחטא בשגגה והקריבה עז בת שנתה וגו' ובההיא פרשתא כתיב והנפש אשר תעשה ביד רמה וגו' ונכרתה דמישתעי במגדף וקסד\"א הואיל וכתיב במקום קרבן ליחייב קרבן אע\"ג דלית ביה מעשה קמ\"ל יצא מגדף:",
+   "en": "<b>Its own <i>karet</i></b> – the <i>karet</i> of the blasphemer. The verse speaks of the offering for idol worship in the order <i>Shelaḥ Lekha</i>: “And if one soul sins unwittingly, he shall bring a female goat in its first year,” etc. (Numbers 15:27); and in that portion is written: “But the soul that acts with a high hand,” etc., “shall be cut off” (Numbers 15:30), which speaks of the blasphemer. And it would enter your mind that since it is written in the place of an offering, he should be liable to an offering even though there is no action in it. It teaches us [that] the blasphemer is excluded.",
+   "h": "9298ddee"
+  },
+  "3b:27:1": {
+   "he": "עולא אמר - היינו טעמא דלא פליגי רבנן אבעל אוב דלאו בהקשת זרועותיו מיירי אלא מקטר לשר השדים:",
+   "en": "<b>Ulla said</b> – this is the reason that the Rabbis do not disagree about a necromancer: for it does not speak of knocking with his arms, but of one who burns incense to the prince of demons.",
+   "h": "5573fa28"
+  },
+  "3b:27:2": {
+   "he": "על מנת לחברו - שיתחבר אליו ויסייענו בכשפיו ולא קיטר לו לשם אלוה:",
+   "en": "<b>In order to bind him</b> – that he should join him and help him in his sorcery; and he did not burn incense to him as a god.",
+   "h": "26c8687d"
+  },
+  "3b:28:1": {
+   "he": "היינו חובר חבר - ולא בכרת הוא ולא במיתה הוא אלא בלאו:",
+   "en": "<b>This is a charmer</b> – and it is neither [punishable] by <i>karet</i> nor by death, but by a prohibition.",
+   "h": "8a103cfe"
+  },
+  "3b:28:2": {
+   "he": "חובר חבר כגון זה - שמקטר לשר השדים הוא:",
+   "en": "<b>A charmer, such as this</b> – that burns incense to the prince of demons.",
+   "h": "e1c86405"
+  },
+  "3b:29:1": {
+   "he": "אחד חבר גדול - שמחבר חיות גדולות ומצמדן יחד:",
+   "en": "<b>Both a great charmer</b> – who binds large animals and joins them together,",
+   "h": "4e6fb523"
+  },
+  "3b:29:2": {
+   "he": "חבר קטן - לחיות קטנות לוחש ומחברן בכשפים יחד:",
+   "en": "<b>[And] a small charmer</b> – who whispers [a charm] to small animals and binds them together with sorcery.",
+   "h": "8ea9f0a5"
+  },
+  "3b:29:3": {
+   "he": "אפילו זיבורא ועקרבא - דלא חשיבי אסור ללוחשן:",
+   "en": "<b>Even a wasp and a scorpion</b> – which are not significant: it is forbidden to charm them.",
+   "h": "20d5910f"
+  }
+ }
+}
