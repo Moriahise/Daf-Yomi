@@ -1,0 +1,418 @@
+{
+ "work": "rashi",
+ "masechet": "meilah",
+ "teil": 10,
+ "range": "20-22",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-09",
+ "source": {
+  "title": "Rashi on Meilah",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "20a:1:1": {
+   "he": "מתני' נתנה לחברו הוא [מעל] - הנותן מעל שהוציאה לחולין:",
+   "en": "<b>Mishna: [If] he gave it to his fellow, he [is liable for misuse]</b> – the giver is liable for misuse, for he removed it to non-sacred [status].",
+   "h": "d2aef9a3"
+  },
+  "20a:4:1": {
+   "he": "גמ' מ\"ש - דכי נטלה הוא דלא מעל ומ\"ש כי נתנה לחברו דמעל:",
+   "en": "<b>Gemara: What is different</b> – that when he took it himself he is not liable for misuse, and what is different when he gave it to his fellow, that he is liable for misuse?",
+   "h": "99499266"
+  },
+  "20a:4:2": {
+   "he": "בגזבר המסורות לו - אותו אבן או אותו קורה עסקינן דכי נטלו הוא עדיין ברשותו הם וברשות הקדש נינהו כמתחלה אבל כי נתנה לחברו הרי שינהו מרשות הקדש לחול ומעל:",
+   "en": "<b>With a treasurer, to whom they are entrusted</b> – that stone or that beam we are dealing with: for when he took them himself, they are still in his domain and in the domain of the Temple treasury, as at the beginning; but when he gave it to his fellow, he changed it from the domain of the Temple treasury to non-sacred, and he is liable for misuse.",
+   "h": "66c3eba0"
+  },
+  "20a:5:1": {
+   "he": "כיון דשינה - שפיחתה וחתכה אי נמי שבנאה בבנין מעל שהרי שינה אותה:",
+   "en": "<b>Once he changed [it]</b> – that he reduced it and cut it, or alternatively that he built it into a building – he is liable for misuse, for he changed it.",
+   "h": "2c42b75e"
+  },
+  "20a:5:2": {
+   "he": "שהניחה על פי ארובה - כשהיא שלימה שלא בנאה כלום אלא הנחה בעלמא הוא דעבד בה הלכך לא מעל עד שידור תחתיה בשוה פרוטה (ל\"א) כגון שסתם פי ארובה והיה פירות תחת הארובה ועכשיו נהנה ממנו הכי שאין הגשמים יורדים עליהם דכיון שהגין עליהן בשוה פרוטה מעל:",
+   "en": "<b>That he placed it over the mouth of a skylight</b> – when it is whole, that he did not build anything, but only did a mere placing with it; therefore he is not liable for misuse until he dwells under it [to the value of] a <i>peruta</i>. (Another version:) For example, where he blocked the mouth of a skylight, and there were produce under the skylight, and now he benefits from it in that the rain does not fall on them; for since he protected them [to the value of] a <i>peruta</i>, he is liable for misuse.",
+   "h": "57ab50bb"
+  },
+  "20a:6:1": {
+   "he": "וכיון דבני לה מיהת מעל - הכי קתני (לעיל) כיון דבנה מעל דאע\"פ שמחוברת היא בבנין חשיב לה כתלוש ואית בה מעילה:",
+   "en": "<b>And once he built it in, at any rate he is liable for misuse</b> – thus it teaches (above): once he built [it], he is liable for misuse; for even though it is attached to the building, it is regarded as detached, and there is misuse with it.",
+   "h": "9155929c"
+  },
+  "20a:6:2": {
+   "he": "לימא - מדהכא מעל דאע\"ג דחיברו כתלוש דמי והיינו מסייע ליה לרב דאמר המשתחוה לבית אסרו דאע\"ג דמחובר לקרקע הוא לענין עבודת כוכבים כתלוש דמי דאי אמרת כמחובר דמי לא אסריה דהכי גמרינן (ע\"ז דף מה.) אלהיהם על ההרים ולא ההרים אלהיהם ואי אמרת כמחובר דמי לא נאסר דהוי דומיא דהר ואי כמחובר דמי נמי לענין מעילה לא אית בזה מעילה דהא אין מועלין במחובר לקרקע:",
+   "en": "<b>Let us say</b> – since here he is liable for misuse, for even though he attached it, it is like detached; and this supports Rav, who says that one who bows down to a house renders it forbidden; for even though it is attached to the ground, with regard to idol worship it is like detached. For if you say it is like attached, he did not render it forbidden; for so we derive (Avoda Zara 45a): “Their gods upon the mountains” (Deuteronomy 12:2) – and not the mountains [are] their gods. And if you say it is like attached, it is not forbidden, for it is similar to a mountain. And if it is like attached, then with regard to misuse too there is no misuse with this, for one is not liable for misuse with what is attached to the ground.",
+   "h": "0be58a44"
+  },
+  "20a:7:1": {
+   "he": "לעולם אימא לך דהמשתחוה לבית לא אסרו דכמחובר דמי וה\"נ כיון דבני לה בסיד כמחובר דמי. ואי אמרת א\"כ אמאי מועלין בה משום דהנאה הנראה לעינים אסרה תורה במעילה וקורה זו שבנאה בבנין הנאה הנראית לעינים היא ולהכי מועלין:",
+   "en": "<b>Actually, I will say to you that one who bows down to a house does not render it forbidden, for it is like attached; and so too here, since he built it in with plaster, it is like attached</b> – and if you say: if so, why is one liable for misuse with it? Because the Torah forbade with misuse benefit that is visible to the eyes; and this beam that he built into a building is benefit visible to the eyes; and for this reason one is liable for misuse.",
+   "h": "b28ff931"
+  },
+  "20a:8:1": {
+   "he": "לימא - מדאמרינן הכא דמעל אע\"פ שבנאו כתלוש דמי מסייע ליה הדר בבית של הקדש מעל דכתלוש דמי:",
+   "en": "<b>Let us say</b> – since we say here that he is liable for misuse even though he built it, it is like detached – it supports [the statement]: one who dwells in a consecrated house is liable for misuse, for it is like detached.",
+   "h": "f1f118f9"
+  },
+  "20a:8:2": {
+   "he": "אמר ריש לקיש - לעולם אימא לך בית כמחובר דמי ומהכא לא תסייע ואם אמרת א\"כ אמאי מעל התם בשהקדיש האבנים והסיעם כשהן בתלוש ואח\"כ בנאן דכיון דבשעת הקדש הוה תלוש הלכך אע\"ג דשוב בנאו דמחובר הוא יש בו מעילה:",
+   "en": "<b>Reish Lakish said</b> – actually, I will say to you that a house is like attached, and from here there is no support. And if you say: if so, why is he liable for misuse there? Where he consecrated the stones and moved them when they were detached, and afterward built them; for since at the time of consecration it was detached, therefore, even though he then built it, so that it is attached, there is misuse with it.",
+   "h": "7c4976a9"
+  },
+  "20a:9:1": {
+   "he": "וקא דייק<b> אבל בנאו ולבסוף הקדישו</b> - לאחר שהיה מחובר מאי לא מעל א\"כ אמאי רהיט ותני הדר בבית של מערה של הקדש לא מעל:",
+   "en": "<b>And he infers: But [if] he built it and afterward consecrated it</b> – after it was attached – what? He is not liable for misuse. If so, why does it hurry and teach: “One who dwells in a consecrated cave house is not liable for misuse”?",
+   "h": "70bb93ad"
+  },
+  "20a:10:1": {
+   "he": "אמרי כו' - הא ודאי ה\"נ הוה מצי למיתני דודאי לא מעל אבל מש\"ה נקט בית של מערה משום דפסיקא ליה דלעולם לית בה מעילה להכי (פסיקא הכי בא ליה למיתנייה):",
+   "en": "<b>They say, etc.</b> – certainly so too it could have taught [this], for certainly he is not liable for misuse; but for this reason it mentions a cave house: because the matter is clear-cut for it, that there is never misuse with it; for this reason (it is clear-cut thus, it came to teach it).",
+   "h": "a733ac9b"
+  },
+  "20a:10:2": {
+   "he": "בית של אבנים דעלמא לא פסיקא ליה - מילתא דיש הפרש בין בנאו ולבסוף הקדישו בין הקדישו ולבסוף בנאו להכי לא תנייה ולעולם דוקא הקדישו ולבסוף בנאו יש בו מעילה דכתלוש דמי:",
+   "en": "<b>[But with] an ordinary house of stones, it is not clear-cut for it</b> – for there is a difference between where he built it and afterward consecrated it and where he consecrated it and afterward built it; for this reason it does not teach it. And actually, specifically [where] he consecrated it and afterward built it, there is misuse with it, for it is like detached.",
+   "h": "5e4c5418"
+  },
+  "20a:12:1": {
+   "he": "מתני' השליח שעשה:",
+   "en": "<b>Mishna: The agent who performed:</b>",
+   "h": "720f419f"
+  },
+  "20a:12:2": {
+   "he": "לא עשה שליחותו - אלא שינה ממה שאמר לו בעה\"ב השליח מעל:",
+   "en": "<b>[If] he did not perform his agency</b> – but changed from what the householder told him, the agent is liable for misuse.",
+   "h": "5d90bb10"
+  },
+  "20a:13:1": {
+   "he": "תן בשר - של הקדש. אמר לו תן להם חתיכה חתיכה והוא אומר טלו ב' ב' והם נטלו ג' ג' כולן מעלו בעה\"ב מעל לפי שנעשה שליחותו בחתיכה א' והשליח והאורחין מעלו שכל א' וא' הוסיף א' מדעתו:",
+   "en": "<b>“Give meat”</b> – of the Temple treasury. He said to him: “Give them a piece [each],” and he said, “Take two [each],” and they took three [each]: all of them are liable for misuse. The householder is liable for misuse, because his agency was performed with one piece; and the agent and the guests are liable for misuse, for each one added one on his own initiative.",
+   "h": "561c0c7c"
+  },
+  "20b:1:1": {
+   "he": "מאן תנא דכל מילתא דמימלך ביה שליחא תרתי מילי נינהו - ה\"ק מני מתני' דמשמע כל מלתא דצריך לשליחא לאימלוכי עליה ולשאול מבעל הבית אם יקחהו במקום אותו שצוהו אם לאו כגון שאם צוהו בעה\"ב ליקח לו בשר מן השוק ולא מצא אלא כבד שעכשיו צריך לחזור לו לשואלו אם יקחנו אם לאו דאע\"ג דכולו מין בשר הוא כיון דמימלך עליה תרי מילי נינהו דמתני' נמי הכי משמע דתרי מילי נינהו מדקתני השליח מעל דאי חדא מילתא נינהו שליח אמאי מעל הא קא עביד שליחותו של בעה\"ב אלא מדקתני מעל אלמא תרי מילי נינהו ומני הא:",
+   "en": "<b>Who is the <i>tanna</i> [who holds] that any matter about which the agent [needs to] consult [the sender] is two matters?</b> – this is what it is saying: Who is [the author of] the mishna? For it implies: any matter about which the agent needs to consult and ask the householder whether to take it in place of that which he commanded him or not – for example, if the householder commanded him to buy meat for him from the market, and he found only liver, so that now he needs to return to him to ask him whether to take it or not – even though all of it is a kind of meat, since he consults about it, they are two matters. For the mishna too implies so, that they are two matters, since it teaches “the agent is liable for misuse”; for if they were one matter, why is the agent liable for misuse? He performed the agency of the householder. Rather, since it teaches “he is liable for misuse,” evidently they are two matters. And who is this?",
+   "h": "46e3651e"
+  },
+  "20b:2:1": {
+   "he": "אמר רב חסדא דלא כר\"ע היא דתנן הנודר מן הירק מותר בדילועין ור\"ע אוסר - דקסבר מין אחד הן ואמרינן במס' נדרים אמרו לו לר\"ע והלא אדם אומר לשלוחו קח לי ירק והוא בא ואומר לו לא מצאתי אלא דלועין אלמא כיון דמימלך מינא אחרינא הוא להכי מותר בדלועין ואמר להן והוא הדבר כלומר משם אני למד דאע\"ג דמימליך חדא מילתא היא כלום הוא חוזר ואומר ירק לא מצאתי אלא קטנית אלא כיון דאמר לא מצאתי אלא דלועין ואינו אומר לא מצאתי אלא קטנית אלמא דדלועין בכלל ירק הן ואע\"ג דמימלך עלייהו שליחא ס\"ל לר\"ע דחדא מילתא נינהו והיינו דלא כר\"ע:",
+   "en": "<b>Rav Ḥisda said: It is not in accordance with Rabbi Akiva, as we learned: One who vows [to abstain] from vegetables is permitted [to eat] gourds, and Rabbi Akiva forbids</b> – for he holds they are one kind. And we say in tractate Nedarim: They said to Rabbi Akiva: But a person says to his agent, “Buy me vegetables,” and he comes and says to him, “I found only gourds.” Evidently, since he consults, it is another kind; for this reason he is permitted [to eat] gourds. And he said to them: That is the matter – that is, from there I learn that even though he consults, it is one matter: does he then say, “Vegetables I did not find, only legumes”? Rather, since he says, “I found only gourds,” and he does not say, “I found only legumes,” evidently gourds are included in vegetables. And even though the agent consults about them, Rabbi Akiva holds that they are one matter. And this is not in accordance with Rabbi Akiva.",
+   "h": "2f6f91c8"
+  },
+  "20b:3:1": {
+   "he": "אפי' תימא ר\"ע היא - והיינו טעמא דכי נתן להן כבד מעל מפני שנתן להן מדעתו דמי לא בעי אימלוכי בבעה\"ב אם יתן להם כבד או לא וכיון דלא אימליך מש\"ה מעל השליח דכמי שנתן להן מדעתו דמי ולא משום דאמרינן דתרי מילי נינהו אלא חדא מילתא נינהו:",
+   "en": "<b>You may even say it is Rabbi Akiva</b> – and this is the reason that when he gave them liver he is liable for misuse: because he gave them on his own initiative; for did he not need to consult the householder whether to give them liver or not? And since he did not consult, for this reason the agent is liable for misuse, for it is as though he gave them on his own initiative; and not because we say that they are two matters, but they are one matter.",
+   "h": "f53a9799"
+  },
+  "20b:3:2": {
+   "he": "שפיר קאמר נחמני - היינו אביי דתריץ הכי אפילו כר\"ע נמי לא בעי לאימלוכי:",
+   "en": "<b>Naḥmani spoke well</b> – that is, Abaye, who resolves thus: even according to Rabbi Akiva he would need to consult.",
+   "h": "5b6144e5"
+  },
+  "20b:4:1": {
+   "he": "מאן תנא דפליג עליה דר\"ע - דסבירא ליה דכל מילי דמימלך עליה שליחא תרי מילי נינהו:",
+   "en": "<b>Who is the <i>tanna</i> who disagrees with Rabbi Akiva</b> – who holds that any matter about which the agent consults is two matters?",
+   "h": "04d1bc97"
+  },
+  "20b:4:2": {
+   "he": "רשב\"ג היא דתנן הנודר מן הבשר וכו' רשב\"ג מתיר בראש וברגלים ובקנה ובכבד - אלמא דקסבר תרי מילי נינהו:",
+   "en": "<b>It is Rabban Shimon ben Gamliel, as we learned: One who vows [to abstain] from meat, etc.; Rabban Shimon ben Gamliel permits the head, the feet, the windpipe and the liver</b> – evidently he holds they are two matters.",
+   "h": "c4cd83e6"
+  },
+  "20b:5:1": {
+   "he": "קרביים לאו בשר ואוכליהון לאו בר נש - כלומר האוכלן וקונה אותם בדמי שאר בשר שאם יכול לקנות ליטרא בשר בזוז ומניח הבשר ולוקח ליטרא קרביים בזוז לאו בר איניש אצל כל אדם:",
+   "en": "<b>Innards are not meat, and those who eat them are not people</b> – that is, one who eats them and buys them at the price of other meat – that if he can buy a <i>litra</i> of meat for a <i>zuz</i>, and leaves the meat and takes a <i>litra</i> of innards for a <i>zuz</i> – is not a [proper] person in the eyes of all people.",
+   "h": "2c534ac0"
+  },
+  "20b:6:1": {
+   "he": "ולת\"ק מ\"ש בשר עופות - דאסר טפי מבשר דגים משום דרגיל וכו' ומין בשר הוא ולהכי אוסר:",
+   "en": "<b>And according to the first <i>tanna</i>, what is different [about] the meat of birds</b> – that he forbids [it] more than the meat of fish? Because it is usual, etc., and it is a kind of meat; and for this reason he forbids [it].",
+   "h": "05daca3d"
+  },
+  "20b:7:1": {
+   "he": "אמר רב פפא - מש\"ה אסור בבשר עופות משום דביום הקזה עסקינן דנדר דכי נדר בכל בשר שראוי לו לאכול בו ביום אבל שאינן ראוין לו בו ביום הקזה ודאי לא נדר כגון דגים:",
+   "en": "<b>Rav Pappa said</b> – for this reason he is forbidden [to eat] the meat of birds: because we are dealing with the day of bloodletting, that he vowed; for when he vowed, [it was] about any meat that is fit for him to eat on that day. But those that are not fit for him on the day of bloodletting, he certainly did not vow [about], such as fish.",
+   "h": "2e50438e"
+  },
+  "20b:8:1": {
+   "he": "אי הכי אמאי אסור בעופות ציפרא נמי ניכול דאמר שמואל האי מאן דמסוכר - שהקיז דם בכתפיה ואכיל ציפרא וכו' אלמא דלא אכיל ההוא יומא ולא נדר מיניה. ובהני ספרים דכתיב בהו ציפרא נמי לא ניכול מש\"ה ציפרא נמי לא רגיל איניש למיכל ביום הקזה ולא נדר מיניה:",
+   "en": "<b>If so, why is he forbidden [to eat] birds? Let him also eat a bird. For Shmuel said: One who has [let blood]</b> – who let blood at his shoulders, and ate a bird, etc. Evidently he does not eat [it] that day, and he did not vow [about] it. And in those books in which is written “let him also not eat a bird” – for this reason: a person is also not accustomed to eat a bird on the day of bloodletting, and he did not vow [about] it.",
+   "h": "fc283028"
+  },
+  "20b:8:2": {
+   "he": "על בשר מליח - במלח שני ימים ולילה אחת דשוב אינו משיב את הנפש:",
+   "en": "<b>Regarding salted meat</b> – [that was] in salt two days and one night, for it no longer restores the soul.",
+   "h": "d93ee803"
+  },
+  "20b:9:1": {
+   "he": "אלא אמר רב פפא - להכי (אינו) אסור בבשר עופות דנדר מן הבשר ביומא דכייבין ליה עיניה שהוא אינו אוכל דגים שקשים לעינים אבל כל מין בשר אפי' בשר עופות אכיל הלכך נאסר בכל מין בשר שראוי לו לאכול ומותר בדגים. והא דאמרינן במסכת נדרים (דף נד:) סימן נו\"ן סמ\"ך עיי\"ן דמשמע נון סמא לעינא היינו בתחלת עינא כשמתחילין העינים לכאוב אבל בסוף אוכלא קשי להו דגים:",
+   "en": "<b>Rather, Rav Pappa said</b> – for this reason he is (not) forbidden [to eat] the meat of birds: that he vowed [to abstain] from meat on a day that his eyes were aching, when he does not eat fish, which are harmful to the eyes; but any kind of meat, even the meat of birds, he eats. Therefore he is forbidden [to eat] any kind of meat that is fit for him to eat, and is permitted [to eat] fish. And that which we say in tractate Nedarim (54b) – the mnemonic <i>nun-samekh-ayin</i>, which implies “fish [<i>nun</i>] is a medicine [<i>sama</i>] for the eye [<i>eina</i>]” – that is at the beginning of the eye [ailment], when the eyes begin to hurt; but at the end, fish are harmful to them.",
+   "h": "7ecdbb43"
+  },
+  "20b:10:1": {
+   "he": "שמע מינה מוסיף על דבריו הוי [שליח] - מדקתני כולן מעלו דמשמע דבעל הבית נמי מעל מכלל דסבירא ליה לתנא דמתני' דשליח לא עקר שליחותו דבעה\"ב אלמא מוסיף על דבריו הוא דהוי דאי הוי עוקר שליחותו לא היה הבעה\"ב מועל אלא ודאי מוסיף על שליחותו הוא ותפשוט מהכא הא דמיבעיא לן במסכת כתובות (דף צח:) האי מאן דאמר לשלוחיה זיל זבין לי ליתכא דארעא וזבין ליה כורא שהוא פי שנים מי אמרינן מוסיף על דבריו של משלח הוי ולא עקר שליח שליחותיה וקנה (שליח כוליה כורא) או עובר על דבריו הוי ולא קנה הלוקח כלום:",
+   "en": "<b>Conclude from it: [The agent] is adding to his words</b> – since it teaches “all of them are liable for misuse,” which implies that the householder too is liable for misuse, by implication the <i>tanna</i> of the mishna holds that the agent did not uproot the agency of the householder. Evidently he is [one who] adds to his words; for if he were uprooting his agency, the householder would not be liable for misuse. Rather, certainly he is adding to his agency. And resolve from here that which is a dilemma for us in tractate Ketubot (98b): One who said to his agent, “Go buy me a <i>letekh</i> of land,” and he bought him a <i>kor</i>, which is double: do we say he is adding to the words of the sender, and the agent did not uproot his agency, and he acquired (the agent [acquired] the whole <i>kor</i>)? Or he is transgressing his words, and the buyer acquired nothing?",
+   "h": "70dd8c62"
+  },
+  "20b:11:1": {
+   "he": "אמר רב ששת - מהכא לא תיפשוט דהכא היינו טעמא דבעל הבית נמי מעל משום דאמר שליח מדעתו דהכי אמר שליחא לאורחים טלו לכם שתי חתיכות האחד מדעתו של בעל הבית ואידך מדעתי ואידך לקחו מדעתן דהכא ודאי מוסיף הוי ואיתעבידא שליחותיה ולכך מעל. וכי תימא (אי הכי) הא פשיטא דבעל הבית מעל:",
+   "en": "<b>Rav Sheshet said</b> – from here do not resolve [it]; for here this is the reason the householder too is liable for misuse: because the agent spoke on his own initiative, for thus the agent said to the guests: “Take for yourselves two pieces: one by the knowledge of the householder and the other by my knowledge”; and the other they took on their own initiative. For here he is certainly adding, and his agency was performed, and for this reason he is liable for misuse. And if you say: (if so,) it is obvious that the householder is liable for misuse –",
+   "h": "ab5d875e"
+  },
+  "21a:1:1": {
+   "he": "מהו דתימא וכו' ולא למעול בעה\"ב קמ\"ל - כיון דאמר טלו ודעתו של בעה\"ב היינו שליחותיה ומעל:",
+   "en": "<b>Lest you say, etc., and the householder should not be liable for misuse; it teaches us</b> – since he said, “Take,” and [it was] the knowledge of the householder, that is his agency, and he is liable for misuse.",
+   "h": "457723e8"
+  },
+  "21a:2:1": {
+   "he": "מתני' דלוסקמא - טליקא דסבי שקורין טסק\"א בלע\"ז:",
+   "en": "<b>Mishna: A bag [<i>deluskema</i>]</b> – a pouch of old men, which they call (Old French: <i>tasche</i>) in the vernacular.",
+   "h": "2a164a0d"
+  },
+  "21a:2:2": {
+   "he": "אע\"פ שאמר בעה\"ב לא היה בלבי - שתביא לי אותו ממקום שהבאת לי אלא מזה האחר בעל הבית מעל שהרי נעשית שליחותו דדברים שבלב שהוא אומר לא היה בלבי על זה אינן דברים:",
+   "en": "<b>Even though the householder said, “It was not in my heart”</b> – that you should bring it to me from the place from which you brought [it] to me, but from that other one – the householder is liable for misuse, for his agency was performed; for matters of the heart, that he says “it was not in my heart,” about this are not [binding] matters.",
+   "h": "2afc567c"
+  },
+  "21a:3:1": {
+   "he": "לא עשה שליחותו - ממה שצוהו בעה\"ב בעל הבית לא מעל דלא איתעבידא שליחותיה והם לא מעלו דלאו בני דעה נינהו אלא החנווני מעל לכשיוציא כשיתן אותה פרוטה לשום אדם דהשתא הוא משנה לה מקדש לחול כשמוציאה:",
+   "en": "<b>He did not perform his agency</b> – from what the householder commanded him: the householder is not liable for misuse, for his agency was not performed; and they are not liable for misuse, for they are not people of understanding; but the storekeeper is liable for misuse when he spends [it], when he gives that <i>peruta</i> to some person; for now he changes it from consecrated to non-sacred when he spends it.",
+   "h": "201ed545"
+  },
+  "21a:4:1": {
+   "he": "שלח - פרוטה של הקדש ביד פקח ונזכר בעה\"ב שהיה של הקדש קודם שהגיעה ליד חנווני:",
+   "en": "<b>He sent</b> – a consecrated <i>peruta</i> in the hand of a competent person, and the householder remembered that it was consecrated before it reached the storekeeper’s hand:",
+   "h": "a92c907a"
+  },
+  "21a:4:2": {
+   "he": "החנווני מעל - ולא בעה\"ב ולא שליח (דבעל הבית לא מעל דכיון דבעה\"ב נזכר שהיא של הקדש קודם שהגיעה ליד החנווני החנווני מעל ולא בעל הבית ולא שליח) דבעה\"ב לא מעל דכיון דנזכר בעה\"ב קודם שנעשה שליחותו איפטר ליה ממעילה דה\"ל מזיד ומעילה אינה נוהגת אלא בשגגה דכתיב וחטאה בשגגה מקדשי ה' ושליח נמי לא מעל שהרי עשה שליחותו אבל חנווני מעל לכשיוציא דהואיל ואינו יודע דשל הקדש היא הויא שגגה גביה:",
+   "en": "<b>The storekeeper is liable for misuse</b> – and not the householder nor the agent. For the householder is not liable for misuse, for since the householder remembered before his agency was performed, he is exempt from misuse, for he is intentional, and misuse applies only unwittingly, as it is written: “And sins unwittingly in the holy things of the Lord” (Leviticus 5:15). And the agent is also not liable for misuse, for he performed his agency. But the storekeeper is liable for misuse when he spends [it]; for since he does not know that it is consecrated, it is unwitting with regard to him.",
+   "h": "680a3fe7"
+  },
+  "21a:5:1": {
+   "he": "אלא כיצד יעשה - בעה\"ב כשנזכר לו שיוציא החנווני מידי מעילה נוטל פרוטה של חולין ואומר כו' קודם שיוציאנה החנווני:",
+   "en": "<b>Rather, what shall he do?</b> – the householder, when he remembered, so that the storekeeper should go out from misuse: he takes a non-sacred <i>peruta</i> and says, etc., before the storekeeper spends it.",
+   "h": "cdcdedbc"
+  },
+  "21a:7:1": {
+   "he": "גמ' הא לאו בני שליחות נינהו - הני חש\"ו ואמאי מעל בעל הבית משיעשו שליחותו:",
+   "en": "<b>Gemara: But they are not subject to agency</b> – these, a deaf-mute, an imbecile and a minor. So why is the householder liable for misuse once they perform his agency?",
+   "h": "eb1ac0bd"
+  },
+  "21a:8:1": {
+   "he": "עשאום - לחש\"ו כמעטן של זיתים דתנן הזיתים מאימתי מקבלין טומאה משיזיעו זיעת המעטן שמחמת שמונחים במעטן בדוחק מתחממין ומזיעות טיפות שמן ובאותה זיעה ניחא ליה לבעה\"ב משום דכבר מתחילין לכונסן כדי לסוחטן בבד וכיון דניחא ליה בההיא זיעה הרי הן מוכשרין:",
+   "en": "<b>They made them</b> – a deaf-mute, an imbecile and a minor – like the vat of olives; as we learned: Olives, from when do they receive impurity? From when they exude the moisture of the vat. For because they are placed in the vat under pressure, they become warm and exude drops of oil; and with that moisture the householder is pleased, for they already begin to gather them in order to press them in the press. And since he is pleased with that moisture, they are rendered susceptible.",
+   "h": "e4d2e505"
+  },
+  "21a:9:1": {
+   "he": "אבל לא זיעת הקופה - אותה זיעה שמזיעין בקופה כשמלקטין אותן דההיא זיעה לא חשיבא ליה ולא ניחא ליה ולא מכשרא לקבל טומאה ומ\"מ האי זיעת המעטן דניחא ליה בגווה אמרינן דקעביד שליחותיה דבעה\"ב אע\"ג דמעטן לאו בר זיעה הוא חשיבא הא זיעה ומכשרא לטומאה. הא נמי חרש שוטה וקטן אע\"ג דלאו בני דעה נינהו כי איתעבידא שליחותיה על ידיהן הואיל וניחא ליה בגוויה מעל:",
+   "en": "<b>But not the moisture of the basket</b> – that moisture which they exude in the basket when they gather them; for that moisture is not significant to him and he is not pleased with it, and it does not render [them] susceptible to receive impurity. And in any case, this moisture of the vat, with which he is pleased, we say performs the agency of the householder; even though the vat is not a source of moisture, this moisture is significant and renders susceptible to impurity. So too a deaf-mute, an imbecile and a minor: even though they are not people of understanding, when his agency is performed through them, since he is pleased with it, he is liable for misuse.",
+   "h": "99a7e44e"
+  },
+  "21a:10:1": {
+   "he": "ורבי יוחנן אמר - מהכא דתנן נתנו לעירוב ע\"ג הקוף והוליכו וקתני ה\"ז עירוב אלמא אע\"ג דלא הוי בן דעת הואיל ואיתעבידא שליחותיה הוי עירוב הכי נמי גבי חש\"ו:",
+   "en": "<b>And Rabbi Yoḥanan said</b> – from here, as we learned: [If] they put his <i>eruv</i> on a monkey and it carried it – and it teaches: “This is an <i>eruv</i>.” Evidently, even though it is not a being of understanding, since his agency was performed, it is an <i>eruv</i>. So too regarding a deaf-mute, an imbecile and a minor.",
+   "h": "d6fcf1a7"
+  },
+  "21a:11:1": {
+   "he": "ואע\"ג דלא אידכר שליח - לא מעל שליח אלא חנווני:",
+   "en": "<b>And even though the agent did not remember</b> – the agent is not liable for misuse, but the storekeeper.",
+   "h": "a24843f1"
+  },
+  "21a:11:2": {
+   "he": "ורמינהו נזכר בעה\"ב ולא נזכר שליח השליח מעל - דכיון שנזכר בעה\"ב דה\"ל מזיד פטור ממעילה אבל השליח דשוגג הוא מעל והיינו דאמר במס' חגיגה האי דמעל השליח היינו כהררין התלויין בשערה דשליח ענייא מאי עביד הא לא עביד אלא שליחותיה דבעה\"ב:",
+   "en": "<b>And they raised a contradiction: [If] the householder remembered and the agent did not remember, the agent is liable for misuse</b> – for since the householder remembered, so that he is intentional, he is exempt from misuse; but the agent, who is unwitting, is liable for misuse. And this is what is said in tractate Ḥagiga: That the agent is liable for misuse is like mountains hanging by a hair; for what did the poor agent do? He did only the agency of the householder.",
+   "h": "4fc82d14"
+  },
+  "21a:12:1": {
+   "he": "א\"ר ששת מתני' - היינו טעמא דחנווני לחודיה מעל שנזכרו שניהן בעה\"ב ושליח והחנווני לא נזכר דשניהם הבעה\"ב והשליח הוו להו מזידין ולכך לא מעלו אלא חנווני לחודיה דהוה שוגג:",
+   "en": "<b>Rav Sheshet said: The mishna</b> – this is the reason the storekeeper alone is liable for misuse: that both of them remembered, the householder and the agent, and the storekeeper did not remember; for both of them, the householder and the agent, are intentional, and for this reason they are not liable for misuse, but the storekeeper alone, who was unwitting.",
+   "h": "b38518af"
+  },
+  "21a:13:1": {
+   "he": "מתני' נתן לו פרוטה ואמר לו הבא לי בחציה - כלי חרס שמדליקין בו את הנרות ובחציה פתילות:",
+   "en": "<b>Mishna: He gave him a <i>peruta</i> and said to him: Bring me with half of it</b> – earthenware lamps in which they light, and with half of it wicks:",
+   "h": "69669cc1"
+  },
+  "21a:13:2": {
+   "he": "והלך והביא בכולה נרות או בכולה פתילות - שניהם לא מעלו בעה\"ב לא מעל שלא נעשה שליחותו והשליח נמי לא מעל שבדבר ששינה בו שליחותו לא היה בו אלא חצי פרוטה ואין מעילה בחצי פרוטה:",
+   "en": "<b>And he went and brought lamps with all of it, or wicks with all of it</b> – both of them are not liable for misuse. The householder is not liable for misuse, for his agency was not performed; and the agent too is not liable for misuse, for in the matter in which he changed his agency there was only half a <i>peruta</i>, and there is no misuse with half a <i>peruta</i>.",
+   "h": "fee47cbf"
+  },
+  "21a:13:3": {
+   "he": "או שאמר לו הבא לי כו' - ה\"נ שניהם לא מעלו משום טעמא דרישא:",
+   "en": "<b>Or that he said to him: Bring me, etc.</b> – here too both of them are not liable for misuse, for the reason of the first clause.",
+   "h": "10118f87"
+  },
+  "21a:14:1": {
+   "he": "אבל אם אמר לו הבא לי בחציה נרות ממקום פלוני וכו' - השליח מעל ששינה שליחות בפרוטה שלמה ומעל:",
+   "en": "<b>But if he said to him: Bring me with half of it lamps from such-and-such a place, etc.</b> – the agent is liable for misuse, for he changed the agency with a whole <i>peruta</i>, and he is liable for misuse.",
+   "h": "0843ff34"
+  },
+  "21a:15:1": {
+   "he": "והלך והביא לו בפרוטה אתרוג כו' שניהן מעלו - דהא נעשית שליחותו של בעה\"ב בפרוטה והשליח נמי שינה בפרוטה שהוא אמר אתרוג גדול בב' פרוטות הייתי מבקש והבאת לי קטן ורע שלא הייתי מבקש כן:",
+   "en": "<b>And he went and brought him a citron for a <i>peruta</i>, etc.; both of them are liable for misuse</b> – for the agency of the householder was performed with a <i>peruta</i>; and the agent also changed with a <i>peruta</i>, for he said: “I was seeking a large citron for two <i>perutot</i>, and you brought me a small and bad one, which I was not seeking.”",
+   "h": "bcb551ce"
+  },
+  "21b:1:1": {
+   "he": "והביא בשלשה - דינרי כסף שהוא חצי דינר זהב:",
+   "en": "<b>And he brought for three</b> – silver dinars, which is half a gold dinar:",
+   "h": "c8d716e3"
+  },
+  "21b:1:2": {
+   "he": "שניהן מעלו - דבעה\"ב נעשית שליחותו ביותר מכדי פרוטה והשליח מעל ביותר מש\"פ:",
+   "en": "<b>Both of them are liable for misuse</b> – for the householder’s agency was performed with more than a <i>peruta</i>, and the agent misused with more than [the value of] a <i>peruta</i>.",
+   "h": "8c8ff275"
+  },
+  "21b:1:3": {
+   "he": "קטן ורע - ולא עשית שליחותי כלל:",
+   "en": "<b>A small and bad one</b> – and you did not perform my agency at all.",
+   "h": "2d4242e2"
+  },
+  "21b:2:1": {
+   "he": "גמ' שמעת מינה מ\"ד לשלוחיה זבין וכו' - כלומר שמעת ממתני' דקתני והביא לו חלוק בשלשה שניהם מעלו ואפי' בעה\"ב אע\"פ שצוהו להביא לו בדינר זהב דזבן לו פחות ממה שאמר לו שמעת מינה האי מאן דאמר לחבריה וכו' ותפשוט מהכא דקנה לוקח אע\"פ שקנה לו פחות:",
+   "en": "<b>Gemara: Conclude from it: One who said to his agent, “Buy,” etc.</b> – that is, you learn from the mishna, which teaches “and he brought him a cloak for three, both of them are liable for misuse” – and even the householder, even though he commanded him to bring him [one] for a gold dinar, and he bought for him [for] less than what he told him – conclude from it: one who says to his fellow, etc. And resolve from here that the buyer acquired, even though he bought for him [for] less.",
+   "h": "a36ba0f6"
+  },
+  "21b:3:1": {
+   "he": "אמרי הכא כגון דאייתי ליה שוה דינר בג' - כלומר מהכא ליכא למשמע דהכא מ\"ט מעל בעה\"ב כגון דאייתי ליה השליח חלוק שוה דינר זהב בג' דינרי כסף דהואיל ושוה דינר זהב נעשית שליחותו ולהכי מעל:",
+   "en": "<b>They say: Here, for example, where he brought him [something] worth a dinar for three</b> – that is, from here nothing can be learned; for here, what is the reason the householder is liable for misuse? For example, where the agent brought him a cloak worth a gold dinar for three silver dinars; for since it is worth a gold dinar, his agency was performed, and for this reason he is liable for misuse.",
+   "h": "a1552c7b"
+  },
+  "21b:4:1": {
+   "he": "אי הכי - כדקא מתרצת:",
+   "en": "<b>If so</b> – as you resolve:",
+   "h": "8221e49c"
+  },
+  "21b:4:2": {
+   "he": "אימא סיפא רבי יהודה אומר בעה\"ב לא מעל שיכול וכו' - ואם איתא דאייתי ליה שוה דינר זהב היכי מצי אמר ליה הבאת לי קטן ורע הא שוה דינר זהב ביקש ושוה דינר זהב הביא לו:",
+   "en": "<b>Say the latter clause: Rabbi Yehuda says: The householder is not liable for misuse, for he can, etc.</b> – and if it is so, that he brought him [something] worth a gold dinar, how can he say to him, “You brought me a small and bad one”? He asked for [something] worth a gold dinar, and he brought him [something] worth a gold dinar!",
+   "h": "1b0b3a4a"
+  },
+  "21b:5:1": {
+   "he": "הא לא קשיא דמשום הכי אמר ר' יהודה בעה\"ב לא מעל דאכתי מצי אמר ליה אי יהבת דינר זהב כוליה כמו שאמרתי לך הוית מייתית לי חלוק שוה ב' דינר זהב:",
+   "en": "<b>This is not difficult; for this reason Rabbi Yehuda said the householder is not liable for misuse: for he can still say to him, “Had you given the entire gold dinar, as I told you, you would have brought me a cloak worth two gold dinars.”</b>",
+   "h": "3006b6f4"
+  },
+  "21b:6:1": {
+   "he": "(משום דא\"ל בעה\"ב אי יהבית כו') דקתני ומודה ר' יהודה בקטנית ששניהם מעלו - כלומר אם הביא לו קטנית שוה דינר זהב בג' דינרי כסף דבעה\"ב נמי מעל מ\"ט שהקטנית בפרוטה היא קטנית בסלע דלא מצי למימר ליה איהו אי יהבת ליה דינר זהב כוליה הוית מייתית שוה ב' דינרין דהוו מוזלי גבך משום דזבנת טפי שהקטנית בפרוטה היא קטנית בדינר כלומר דלא מוזלי למאן דזבין קטנית בדינר ממאן דלא זבין אלא בפרוטה. אלמא דטעמיה דרבי יהודה הוי גבי חלוק דלא מעל בעה\"ב אע\"ג דאייתי ליה שוה דינר בג' משום דא\"ל אילו יהבת דינר וכו':",
+   "en": "<b>(Because the householder said to him, “Had you given,” etc.) – for it teaches: And Rabbi Yehuda concedes regarding legumes that both of them are liable for misuse</b> – that is, if he brought him legumes worth a gold dinar for three silver dinars, the householder too is liable for misuse. What is the reason? For legumes for a <i>peruta</i> are [the same as] legumes for a <i>sela</i>; for he cannot say to him, “Had you given him the entire gold dinar, you would have brought [something] worth two dinars, for they would have been cheaper for you because you bought more”; for legumes for a <i>peruta</i> are [the same as] legumes for a dinar, that is, they are not cheaper for one who buys legumes for a dinar than for one who buys only for a <i>peruta</i>. Evidently, the reason of Rabbi Yehuda regarding the cloak, that the householder is not liable for misuse even though he brought him [something] worth a dinar for three, is because he said to him, “Had you given a dinar,” etc.",
+   "h": "508558a1"
+  },
+  "21b:7:1": {
+   "he": "שויא ליה טפי - שהיה מביא קטנית יותר משום דהוו מוזלי גביה:",
+   "en": "<b>It would be worth more to him</b> – that he would bring more legumes, because they would be cheaper for him.",
+   "h": "e09cb057"
+  },
+  "21b:7:2": {
+   "he": "א\"ר פפא באתרא דמזבני וכו' - במדות דהתם פסיקא מילתא כנא כנא בפרוטה ולא מוזלי גביה כלל. ל\"א [ה\"ד] וכו' השתא קא דייק מ\"ט דר' יהודה דמודה בקטנית אי באתרא דמזבני בשומא באומד שלא במדה א\"כ אכתי מצי בעה\"ב למיטען לשליח אילו יהבת דינר הוה מייתית טפי שהיו מוסיפין לך בשביל הדינר ואותו התוספות שהיו נותנין לך לא הבאת לי ממנו כלום והיינו דומיא דחלוק דא\"ל אילו יהבת דינר וכו':",
+   "en": "<b>Rav Pappa said: In a place where they sell, etc.</b> – by measures, for there the matter is fixed: a measure [and] a measure for a <i>peruta</i>, and it is not cheaper for him at all. Another version: [How is it?] etc. Now he examines: what is the reason of Rabbi Yehuda, who concedes regarding legumes? If in a place where they sell by estimate, by assessment, not by measure – if so, the householder can still claim against the agent: “Had you given a dinar, you would have brought more, for they would have added for you on account of the dinar; and of that addition that they would have given you, you did not bring me anything.” And this is similar to the cloak, where he said to him, “Had you given a dinar,” etc.",
+   "h": "dbfc44f9"
+  },
+  "21b:7:3": {
+   "he": "א\"ר פפא - לא מצית למימר הכי דבאתרא דכיילי ומזבני בכני עסקינן:",
+   "en": "<b>Rav Pappa said</b> – you cannot say so; for we are dealing with a place where they measure and sell by measures.",
+   "h": "37c31c56"
+  },
+  "21b:7:4": {
+   "he": "דכנא כנא בפרוטה דהתם פסיקא מילתייהו - ולא יהבי תוספת כלל הלכך לא מצי למימר בעה\"ב כלום אלא כי אייתי ליה קטנית שוה דינר בג' שניהם מעלו:",
+   "en": "<b>For [where] a measure [and] a measure [is] for a <i>peruta</i>, there their matter is fixed</b> – and they give no addition at all; therefore the householder cannot say anything. Rather, when he brought him legumes worth a dinar for three, both of them are liable for misuse.",
+   "h": "1244383d"
+  },
+  "21b:8:1": {
+   "he": "מתני' המפקיד מעות - של הקדש אצל שולחני:",
+   "en": "<b>Mishna: One who deposits money</b> – of the Temple treasury with a money changer:",
+   "h": "1dbb01c0"
+  },
+  "21b:8:2": {
+   "he": "אם הפקידן צרורין לא ישתמש בהן - דלהכי הפקידן אצלו צרורין דלא הוה בעי דלישתמש בהו לפיכך אם הוציאן השולחני מעל:",
+   "en": "<b>If he deposited it bound, he shall not use it</b> – for this reason he deposited it with him bound: because he did not want him to use it; therefore, if the money changer spent it, he is liable for misuse.",
+   "h": "b9419486"
+  },
+  "21b:8:3": {
+   "he": "ואם הפקידן אצלו מותרין ישתמש בהן - שלדעת כן הפקידן אצלו מותרין שיתעסק בהן שיחליפם לפיכך לא מעל השולחני אלא המפקיד:",
+   "en": "<b>And if he deposited it with him loose, he may use it</b> – for with this understanding he deposited it with him loose, that he should do business with it, that he should exchange it; therefore the money changer is not liable for misuse, but the depositor.",
+   "h": "9905b4d2"
+  },
+  "21b:8:4": {
+   "he": "הפקידן אצל בעה\"ב בין כך ובין כך - בין צרורין ובין מותרין לא ישתמש בהן דלהכי הפקידן אצל בעה\"ב שהוא יודע שבעה\"ב אין דרכו לפרוט ולהחליף ולא חשש אם צרורין אם מותרין לפיכך אם הוציאן בעה\"ב מעל דשלא מדעת המפקיד נשתמש בהן:",
+   "en": "<b>[If] he deposited it with a householder, whether this way or that way</b> – whether bound or loose, he shall not use it; for this reason he deposited it with a householder, for he knows that a householder is not accustomed to make change and to exchange, and he was not concerned whether bound or loose. Therefore, if the householder spent it, he is liable for misuse, for he used it without the depositor’s knowledge.",
+   "h": "b1388d88"
+  },
+  "21b:8:5": {
+   "he": "הפקידן אצל חנווני הרי הוא כבעה\"ב - שאינו רגיל בחילופין כשולחני ובין כך ובין כך לא יגע בהן:",
+   "en": "<b>[If] he deposited it with a storekeeper, he is like a householder</b> – for he is not accustomed to exchanges like a money changer; and whether this way or that way, he shall not touch it.",
+   "h": "711a105f"
+  },
+  "21b:8:6": {
+   "he": "רבי יהודה אומר כשולחני - דלפעמים נמי הוא רגיל להחליף כשולחני לפיכך דינו כשולחני:",
+   "en": "<b>Rabbi Yehuda says: Like a money changer</b> – for sometimes he too is accustomed to exchange like a money changer; therefore his law is like a money changer.",
+   "h": "39a52b4e"
+  },
+  "21b:9:1": {
+   "he": "כיון שהוציא את הראשונה מעל - דאימר של הקדש היתה:",
+   "en": "<b>Once he spent the first, he is liable for misuse</b> – for say it was the consecrated one.",
+   "h": "f02756d7"
+  },
+  "21b:9:2": {
+   "he": "עד שיוציא את כל הכיס - דמעילה בפרוטה אחרונה היא:",
+   "en": "<b>Until he spends the entire purse</b> – for the misuse is with the last <i>peruta</i>.",
+   "h": "2827649b"
+  },
+  "21b:11:1": {
+   "he": "גמ' מאי שנא רישא - דפליג רבי עקיבא ומאי שנא סיפא דמודה ר\"ע לחכמים:",
+   "en": "<b>Gemara: What is different [about] the first clause</b> – that Rabbi Akiva disagrees, and what is different [about] the latter clause, that Rabbi Akiva concedes to the Rabbis?",
+   "h": "bf91ff27"
+  },
+  "21b:12:1": {
+   "he": "א\"ל סיפא באומר לא יפטר כיס זה מן ההקדש - שלא יהא בו הקדש כל שהוא דכיון דאמר הכי משמע דפרוטה אחרונה קאמר דתהא הקדש להכי לא מעל אלא באחרונה:",
+   "en": "<b>He said to him: The latter clause [is] where he says, “This purse shall not be exempt from consecration”</b> – that there should not be any consecrated property in it at all; for since he said so, it implies that he says that the last <i>peruta</i> should be consecrated; for this reason he is liable for misuse only with the last.",
+   "h": "a271eef2"
+  },
+  "21b:13:1": {
+   "he": "הגדול שבהן הקדש - טעמא דאיכא גדול מש\"ה אמר דהגדול הוי הקדש דמקדיש בעין יפה מקדיש הא שניהן שוין הראשון שיבא לידו הוי הקדש ואמאי מודה ר\"ע בסיפא דפרוטה אחרונה הקדש:",
+   "en": "<b>The largest of them is consecrated</b> – the reason is that there is a largest; for this reason he said that the largest is consecrated, for one who consecrates consecrates generously. But [if] both of them are equal, the first that comes into his hand is consecrated. So why does Rabbi Akiva concede in the latter clause that the last <i>peruta</i> is consecrated?",
+   "h": "788ed6d1"
+  },
+  "21b:13:2": {
+   "he": "א\"ל סיפא באומר כו':",
+   "en": "<b>He said to him: The latter clause [is] where he says, etc.</b>",
+   "h": "7e1850c7"
+  },
+  "22a:1:1": {
+   "he": "כיסין אלוגין רמא ליה - ר\"ל לר' יוחנן:",
+   "en": "<b>He raised a contradiction [between] purses [and] <i>log</i> [measures]</b> – Reish Lakish to Rabbi Yoḥanan.",
+   "h": "209a5cd5"
+  },
+  "22a:1:2": {
+   "he": "דתנן הלוקח יין מבין הכותים - עד שלא נאסר יינם וכגון שהיה בדרך או בערב שבת בין השמשות ואינו יכול לתקנו לאלתר:",
+   "en": "<b>As we learned: One who buys wine from among the Samaritans</b> – before their wine was forbidden; and for example, where he was on the road, or on Shabbat eve at twilight, and he cannot rectify it immediately:",
+   "h": "fcf59b0e"
+  },
+  "22a:2:1": {
+   "he": "אומר שני לוגין - תרומה גדולה שאני עתיד להפריש הרי הן תרומה גדולה ואחר כך עושה ממה שנשתייר מאה מדות מפריש עשרה למעשר ראשון ונשתיירו תשעים מדות ומפריש מהן תשעה למעשר שני:",
+   "en": "<b>He says: Two <i>log</i></b> – of great <i>teruma</i> that I will separate in the future are hereby great <i>teruma</i>; and afterward he makes of what remains a hundred measures, separates ten for the first tithe, and ninety measures remain, and he separates nine of them for the second tithe.",
+   "h": "57dcb111"
+  },
+  "22a:2:2": {
+   "he": "ומיחל - שיעור זה מיחל למעשר שני שיכול לחללו ושותה והשאר חולין וישתה ממנו לאלתר אלא שיזהר שיותיר בכלי שיעור התרומה והמעשרות דקסבר יש ברירה:",
+   "en": "<b>And he redeems</b> – this measure he redeems for the second tithe, for he can redeem it; and he drinks, and the rest is non-sacred; and he may drink from it immediately, except that he must be careful to leave in the vessel the measure of the <i>teruma</i> and the tithes; for he holds there is retroactive clarification.",
+   "h": "614980a2"
+  },
+  "22a:3:1": {
+   "he": "רבי יהודה ור' יוסי ורבי שמעון אוסרין - עד שיפריש ממש דקסברי אין ברירה ואכל כוס וכוס יש לומר שהוא תרומה ומעשר ואפילו מראשון. והא דר' יהודה ורבי יוסי ורבי שמעון קשיא אדרבי עקיבא דמודה שמוציא והולך עד האחרונה דכי היכי דהכא אמר אין ברירה דמן הראשון אמרינן נמי שהוא תרומה ומעשר גבי הקדש נמי אכל פרוטה ופרוטה איכא למימר שהיא הקדש:",
+   "en": "<b>Rabbi Yehuda, Rabbi Yosei and Rabbi Shimon forbid</b> – until he actually separates; for they hold there is no retroactive clarification, and about each and every cup one can say that it is <i>teruma</i> and tithe, even from the first. And this [statement] of Rabbi Yehuda, Rabbi Yosei and Rabbi Shimon is difficult in light of Rabbi Akiva, who concedes that he goes on spending until the last; for just as here he says there is no retroactive clarification, that of the first we also say that it is <i>teruma</i> and tithe, regarding consecrated property too, of each and every <i>peruta</i> one can say that it is consecrated.",
+   "h": "f493e166"
+  },
+  "22a:3:2": {
+   "he": "אמר ליה סיפא דמתני' - דמודה רבי עקיבא מיירי באומר לא יפטר כיס זה מן ההקדש:",
+   "en": "<b>He said to him: The latter clause of the mishna</b> – where Rabbi Akiva concedes, speaks of one who says: “This purse shall not be exempt from consecration.”",
+   "h": "80d22ad4"
+  }
+ },
+ "review": {
+  "21a:2:1": "Old French gloss טסק״א rendered as tasche – check"
+ }
+}
