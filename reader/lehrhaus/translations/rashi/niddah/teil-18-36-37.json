@@ -1,0 +1,550 @@
+{
+ "work": "rashi",
+ "masechet": "niddah",
+ "teil": 18,
+ "range": "36-37",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-10",
+ "source": {
+  "title": "Rashi on Niddah",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "36a:1:1": {
+   "he": "אלא ללוי במשהו סגי - ותפסוק משהו לאחר שבועים דנסתם הטמא ותמתין שבעה ותטבול ואפי' תראה כל שבעה יעלו לה בנקיים דהא לאו דם טמא הוא:",
+   "en": "<b>But according to Levi, a minimal [stoppage] suffices</b> – that she stops a minimal [time] after two weeks, so that the impure [source] is closed; and she waits seven [days] and immerses. And even [if] she sees all seven, they count for her as clean [days], for it is not impure blood.",
+   "h": "6a16b735"
+  },
+  "36a:2:1": {
+   "he": "שתפסוק משהו - לאחר שבועים דנקבה דאי בתוך שבועים לאו הפסק היא דכיון דחוזרת ורואה בתוך שבועים חזר הטמא להפתח:",
+   "en": "<b>That she stops a minimal [time]</b> – after the two weeks of a female; for if within two weeks, it is not a stoppage; for since she again sees within two weeks, the impure [source] has opened again.",
+   "h": "9b0248e0"
+  },
+  "36a:3:1": {
+   "he": "ימי עיבורה עולין לה - בפ\"ק (לעיל נדה דף י:) אמרי' מעוברת ומניקה שעברו עליה ג' עונות וראתה דיה שעתה:",
+   "en": "<b>The days of her pregnancy count for her</b> – in the first chapter (above, Nidda 10b) we say: a pregnant woman or a nursing woman for whom three periods passed and she saw, her time suffices for her.",
+   "h": "71d7403b"
+  },
+  "36a:4:1": {
+   "he": "עולין לה - כלומר מצטרפים לימי מניקותה כגון היתה מניקה והתחילה לפסוק ונתעברה והשלימה ג' עונות מצטרפין ימי עיבורה לימי מניקותה:",
+   "en": "<b>They count for her</b> – that is to say, they combine with the days of her nursing; for example, she was nursing and began to stop, and became pregnant and completed three periods: the days of her pregnancy combine with the days of her nursing.",
+   "h": "34f530a9"
+  },
+  "36a:5:1": {
+   "he": "בשלמא לרב דאמר מעין אחד הוא משום הכי - מעוברת שהתחילה להפסיק וילדה צריכה להשלים ג' עונות שלא תראה אחר לידה כלום ודם לידה לא מפסיק לשלש עונות כדתרצינן בפ\"ק דם נדה לחוד ודם לידה לחוד אבל אחר לידה אי חזאי לא השלימה ג' עונות ומטמאה מעת לעת שאין דמיה מסולקין:",
+   "en": "<b>Granted, according to Rav, who said it is one source, for this reason</b> – a pregnant woman who began to stop and gave birth needs to complete three periods in which she sees nothing after birth; and the blood of birth does not interrupt the three periods, as we answered in the first chapter: menstrual blood is separate and the blood of birth is separate. But after birth, if she sees, she did not complete three periods, and she renders impure for twenty-four hours, for her blood has not ceased.",
+   "h": "019e2af1"
+  },
+  "36a:5:2": {
+   "he": "אלא ללוי - אפי' אי חזיא לאחר שבועים הא לאו ממעין טמא אתי ויעלו לה להשלמת שלש עונות דהוי כאילו דם מחוטמה אתא:",
+   "en": "<b>But according to Levi</b> – even if she sees after two weeks, it does not come from the impure source, and they should count for her toward the completion of three periods; for it is as though blood came from her nose.",
+   "h": "08cfa9fb"
+  },
+  "36a:5:3": {
+   "he": "במשהו סגיא - שתפסוק אחר ימי לידה משהו דנימא נסתם הטמא:",
+   "en": "<b>A minimal [stoppage] suffices</b> – that she stops a minimal [time] after the days of childbirth, so that we can say the impure [source] closed.",
+   "h": "3c2b54f7"
+  },
+  "36a:6:1": {
+   "he": "שיעלו לה - ימי טהרה:",
+   "en": "<b>That they should count for her</b> – the days of purity",
+   "h": "f687674b"
+  },
+  "36a:6:2": {
+   "he": "לשלש עונות - ואפי' תראה:",
+   "en": "<b>For three periods</b> – and even if she sees.",
+   "h": "8c96b976"
+  },
+  "36a:7:1": {
+   "he": "ושוין - שמאי והלל דפליגי במעת לעת:",
+   "en": "<b>And they agree</b> – Shammai and Hillel, who disagree regarding twenty-four hours,",
+   "h": "421b5a75"
+  },
+  "36a:7:2": {
+   "he": "ברואה אחר דם טוהר שדיה שעתה - קס\"ד אפי' לזמן מרובה כגון שלא ראתה עד יום שמונים וארבע או תשעים:",
+   "en": "<b>Regarding one who sees after the blood of purity, that her time suffices for her</b> – it entered [the Gemara’s] mind: even after a long time, for example, that she did not see until day eighty-four or ninety.",
+   "h": "4859973a"
+  },
+  "36a:8:1": {
+   "he": "בשלמא ללוי דאמר שני מעינות הן משום הכי דיה שעתה - שהרי דמיה מסולקין שכמה ימים שעברו ולא ראתה דם ממעין זה והויא לה ראייה ראשונה ודיה שעתה ומניקה מארבע נשים היא דדיין שעתן בראייה ראשונה:",
+   "en": "<b>Granted, according to Levi, who said they are two sources, for this reason her time suffices for her</b> – for her blood has ceased, since several days passed and she did not see blood from this source; and it is a first sighting, and her time suffices for her. And a nursing woman is one of the four women whose time suffices for them with the first sighting.",
+   "h": "c1230625"
+  },
+  "36a:8:2": {
+   "he": "אלא לרב דאמר מעין אחד הוא - לאו ראייה ראשונה היא והרי הוחזקה בדמים:",
+   "en": "<b>But according to Rav, who said it is one source</b> – it is not a first sighting, and she has been established [as having] blood.",
+   "h": "d2b5fa70"
+  },
+  "36a:9:1": {
+   "he": "דליכא שהות - כגון שראתה ביום שמונים ואחד מיד דליכא למימר מעת לעת דאפי' הוה מאתמול כי האידנא בבית החיצון דם טהור הוא:",
+   "en": "<b>For there is no time</b> – for example, that she saw on day eighty-one immediately; for one cannot say twenty-four hours, for even if it was [there] from yesterday at this time in the outer chamber, it is pure blood.",
+   "h": "be772221"
+  },
+  "36a:10:1": {
+   "he": "ותטמא מפקידה לפקידה - כגון אם בדקה שחרית ומצאתה טמאה תטמא טהרות של ערבית והכא ליכא למימר דליכא שהות דאי אפילו מפקידה לפקידה ליכא צריכא למימר דדיה שעתה:",
+   "en": "<b>And let her render impure from examination to examination</b> – for example, if she examined in the morning and found herself impure, let her render impure the pure items of the evening. And here one cannot say there is no time; for if there is not even [the period] from examination to examination, it is necessary to say that her time suffices for her.",
+   "h": "aaf46ce3"
+  },
+  "36a:11:1": {
+   "he": "וב\"ה לשיטתן - דכל זמן שלא טבלה מטמא לח ויבש והא כיון דספרה אחר ימי לידה ודאי פסק וקשיא ללוי:",
+   "en": "<b>And Beit Hillel [follow] their line of reasoning</b> – that as long as she has not immersed, it renders impure moist and dry. But since she counted after the days of childbirth, it certainly stopped; and this is difficult for Levi.",
+   "h": "b6bf6708"
+  },
+  "36a:13:1": {
+   "he": "כתנא דשוין - דאמר לעיל ושוין ברואה אחר דם טוהר שדיה שעתה ואנא אוקימנא בדאיכא שהות ואפ\"ה דיה שעתה אלמא שני מעינות הן:",
+   "en": "<b>In accordance with the <i>tanna</i> of “and they agree”</b> – who said above: “And they agree regarding one who sees after the blood of purity, that her time suffices for her”; and I established it where there is time, and even so her time suffices for her. Evidently, they are two sources.",
+   "h": "2a7fc1b0"
+  },
+  "36a:14:1": {
+   "he": "והא ספרה קתני - ואי לא פסק היכי ספרה. ומשני לעולם בשופעת מימי טומאה לימי טוהר וספירה הכי הואי כגון שהיתה יולדת נקבה בזוב וימי טומאת לידה שני שבועים ופסקה שבוע קמא וזו היא ספירתה דקסבר ימי לידתה שאינה רואה בהן עולין לה לספירת זיבתה ושבוע שני לא פסקה וחזר ונפתח מעין טמא ושופעת מתוכו בתוך שבוע שלישי ומש\"ה מטמא לח ויבש לב\"ה דהא ממעין טמא אתא ותורה לא טהרתו אלא ביומי וטבילה ולב\"ש טהור דביומי תליא רחמנא והא שלמו להו ולהכי נקט יולדת נקבה דאי ילדה זכר אי אפשר לה לספור שבעה שלא תפסוק משהו אחר ימי לידה דלא הוו אלא שבעה:",
+   "en": "<b>But it teaches “she counted”</b> – and if it did not stop, how did she count? And he answers: actually, with one who flows from the days of impurity to the days of purity; and the counting was thus: for example, she gave birth to a female during <i>zov</i>, and the days of impurity of childbirth are two weeks, and she stopped [during] the first week, and this is her counting, for he holds that the days of her childbirth in which she does not see count for her toward the counting of her <i>ziva</i>. And [in] the second week she did not stop, and the impure source opened again, and she flows from it into the third week. And therefore it renders impure moist and dry according to Beit Hillel, for it comes from the impure source, and the Torah did not render it pure except with days and immersion; and according to Beit Shammai it is pure, for the Merciful One made it depend on days, and they have been completed. And for this reason it mentions one who gave birth to a female; for if she gave birth to a male, it is impossible for her to count seven without stopping a minimal [time] after the days of childbirth, for they are only seven.",
+   "h": "a176d46a"
+  },
+  "36a:16:1": {
+   "he": "כוותיה דרב לחומרא - בשופעת מתוך שמונים לאחר שמונים דמטמאה ולא אמרי' ממעין טהור אתא:",
+   "en": "<b>In accordance with Rav, to be stringent</b> – with one who flows from within eighty to after eighty, that she renders impure, and we do not say it comes from the pure source.",
+   "h": "da071c29"
+  },
+  "36a:16:2": {
+   "he": "והלכתא כוותיה דלוי לחומרא - בשופעת מתוך י\"ד לאחר י\"ד דאמר ב' מעיינות הן וכיון דלא נסתם הטמא לא הוי דם טוהר:",
+   "en": "<b>And the <i>halakha</i> is in accordance with Levi, to be stringent</b> – with one who flows from within fourteen to after fourteen; for he said they are two sources, and since the impure [source] did not close, it is not blood of purity.",
+   "h": "68e4b35a"
+  },
+  "36a:17:1": {
+   "he": "בין לקולא - כגון שופעת מתוך י\"ד לאחר י\"ד דהוה ליה רב לקולא דאמר מעין אחד הוא והתורה טהרתו ולא בעי הפסקה:",
+   "en": "<b>Whether to be lenient</b> – for example, one who flows from within fourteen to after fourteen, where Rav is lenient, for he said it is one source and the Torah rendered it pure, and he does not require a stoppage.",
+   "h": "a2d708ff"
+  },
+  "36b:1:1": {
+   "he": "מתני' המקשה - וראתה דם הרי זו נדה. ובגמרא פריך ומתרץ לה:",
+   "en": "<b>Mishna: A woman who experiences difficulty in labor</b> – and saw blood, she is a menstruating woman. And in the Gemara he raises a difficulty and answers it.",
+   "h": "743f3240"
+  },
+  "36b:1:2": {
+   "he": "קשתה - מחמת ולד:",
+   "en": "<b>She had difficulty</b> – because of a child,",
+   "h": "80e052e0"
+  },
+  "36b:1:3": {
+   "he": "ג' ימים בתוך אחד עשר יום - שבין נדה לנדה וראתה כל שלשתן הימים רצופין:",
+   "en": "<b>Three days within eleven days</b> – between menstruation and menstruation, and she saw on all three days consecutively,",
+   "h": "c6b65e22"
+  },
+  "36b:1:4": {
+   "he": "ושפתה - מצערה:",
+   "en": "<b>And she had relief</b> – from her pain,",
+   "h": "8d0693c3"
+  },
+  "36b:1:5": {
+   "he": "מעת לעת - ברביעי:",
+   "en": "<b>Twenty-four hours</b> – on the fourth,",
+   "h": "764d22fc"
+  },
+  "36b:1:6": {
+   "he": "וילדה - איגלאי מילתא דדמים שראתה לא באו מחמת ולד הלכך הרי זו יולדת בזוב אבל אם לא שפתה סמוך ללידתה כל דמים שראתה מחמת ולד הוא ורחמנא טהרינהו מזיבה דכתיב זוב דמה דמה מחמת עצמה ולא דמה מחמת ולד:",
+   "en": "<b>And she gave birth</b> – the matter is revealed that the blood that she saw did not come because of the child; therefore she is one who gives birth during <i>zov</i>. But if she did not have relief adjacent to her birth, all the blood that she saw is because of the child, and the Merciful One rendered it pure from <i>ziva</i>, as it is written: “a flow of her blood” – “her blood,” because of herself, and not her blood because of a child.",
+   "h": "a402a673"
+  },
+  "36b:2:1": {
+   "he": "לילה ויום - דאם שפתה בחצי יום שלישי וילדה יום רביעי דשפתה מעת לעת אין זו שופי אלא אם כן שפתה לילה ויום שלאחר הלילה כלילי שבת ויומו:",
+   "en": "<b>A night and a day</b> – that if she had relief in the middle of the third day and gave birth on the fourth day, so that she had relief for twenty-four hours, this is not relief, unless she had relief a night and the day after the night, like the night of Shabbat and its day.",
+   "h": "e2395e0e"
+  },
+  "36b:2:2": {
+   "he": "ששפתה מן הצער ולא מן הדם - דאע\"ג דחזיא דם הוי שופי:",
+   "en": "<b>That she had relief from the pain and not from the blood</b> – for even though she sees blood, it is relief.",
+   "h": "47205abb"
+  },
+  "36b:3:1": {
+   "he": "כמה הוא קישויה - דלא אתיא לידי זיבה בכל דמים שתראה:",
+   "en": "<b>How long is her difficulty?</b> – that she does not come to <i>ziva</i> with all the blood that she sees.",
+   "h": "de6f8a49"
+  },
+  "36b:3:2": {
+   "he": "אפילו ארבעים או חמשים יום - אם לא שפתה יום אחד סמוך ללידה לא אתיא לידי זיבה ולא הויא יולדת בזוב:",
+   "en": "<b>Even forty or fifty days</b> – if she did not have relief one day adjacent to birth, she does not come to <i>ziva</i>, and she is not one who gives birth during <i>zov</i>.",
+   "h": "c31a4683"
+  },
+  "36b:3:3": {
+   "he": "דיה חדשה - דיה אם נטהר את הקושי חדש אחד היינו תשיעי אבל קשתה שלשה בתוך י\"א ימי זיבה בחדש השמיני ואפי' מקשה והולכת כל תשיעי הרי זו יולדת בזוב מחמת שלשה ימים של שמיני:",
+   "en": "<b>Its month suffices for it</b> – it suffices if we render pure the difficulty of one month, that is, the ninth. But [if] she had difficulty three [days] within the eleven days of <i>ziva</i> in the eighth month, even if she continued to have difficulty all the ninth, she is one who gives birth during <i>zov</i>, because of the three days of the eighth.",
+   "h": "cdfa18e3"
+  },
+  "36b:4:1": {
+   "he": "גמ' אטו כל המקשה נדה היא - אילו קשתה בימי זיבה מי הויא נדה והא אין נדות בימי זוב:",
+   "en": "<b>Gemara: Is every woman who experiences difficulty a menstruating woman?</b> – if she had difficulty in the days of <i>ziva</i>, is she a menstruating woman? But there is no menstruation in the days of <i>zov</i>.",
+   "h": "257eabdf"
+  },
+  "36b:5:1": {
+   "he": "אמר רב נדה ליומא - וה\"ק המקשה ורואה דם בימי זיבה אע\"ג דלא אתיא ביה לידי זיבה מיהו באותו היום אסורה לשמש אבל לערב טובלת ואינה צריכה לשמור יום כנגד יום דרחמנא טהריה לדם קושי:",
+   "en": "<b>Rav said: A menstruating woman for the day</b> – and this is what it is saying: a woman who experiences difficulty and sees blood in the days of <i>ziva</i>, even though she does not come through it to <i>ziva</i>, nevertheless on that day she is forbidden to engage in relations; but in the evening she immerses, and she does not need to observe a day for a day, for the Merciful One rendered the blood of difficulty pure.",
+   "h": "43d450f7"
+  },
+  "36b:5:2": {
+   "he": "ושמואל אמר - אף צריכה לשמור יום כנגד יום מדרבנן דחיישינן שמא תשפה ונמצא שלא היה דם קושי מחמת ולד ונמצא משמש עם זבה קטנה דאורייתא וענוש כרת:",
+   "en": "<b>And Shmuel said</b> – she also needs to observe a day for a day by rabbinic law; for we are concerned lest she have relief, and it turns out that the blood of difficulty was not because of the child, and it turns out that he engages in relations with a minor <i>zava</i> by Torah law and is punished with <i>karet</i>.",
+   "h": "5e6025af"
+  },
+  "36b:6:1": {
+   "he": "אינה כלום - ואפילו באותו היום משמשת:",
+   "en": "<b>It is nothing</b> – and even on that day she engages in relations.",
+   "h": "081e28f5"
+  },
+  "36b:7:1": {
+   "he": "בימי נדה - בימים הראוים לנדות:",
+   "en": "<b>In the days of menstruation</b> – in the days fit for menstruation:",
+   "h": "ac559db8"
+  },
+  "36b:7:2": {
+   "he": "נדה - דקושי לא טהריה רחמנא אלא מזיבה אבל מנדה לא טהריה כדאמרי' לקמן:",
+   "en": "<b>A menstruating woman</b> – for the Merciful One rendered difficulty pure only from <i>ziva</i>, but from menstruation it did not render it pure, as we say below.",
+   "h": "072b2afa"
+  },
+  "36b:7:3": {
+   "he": "בימי זיבה - בתוך אחד עשר יום טהורה:",
+   "en": "<b>In the days of <i>ziva</i></b> – within the eleven days, she is pure.",
+   "h": "78a81d70"
+  },
+  "36b:7:4": {
+   "he": "והתניא - בניחותא:",
+   "en": "<b>And it is taught</b> – as a statement.",
+   "h": "cb6ce82b"
+  },
+  "36b:8:1": {
+   "he": "ושפתה - שנים מן הצער ולא מן הדם:",
+   "en": "<b>And she had relief</b> – [for] two [days] from the pain and not from the blood:",
+   "h": "9adee33c"
+  },
+  "36b:8:2": {
+   "he": "הרי זו יולדת בזוב - אם ראתה כל שלש הואיל ושופי סמוך ללידה נמצא דם הקושי שלא מחמת ולד:",
+   "en": "<b>She is one who gives birth during <i>zov</i></b> – if she saw all three; since there was relief adjacent to the birth, it turns out that the blood of difficulty was not because of the child.",
+   "h": "a80a5861"
+  },
+  "36b:10:1": {
+   "he": "כל שחל קישויה - לאו לשון התחלה הוא אלא הכי קאמר כל שקשתה בשלישי אפי' שעה אחת בליל כניסת שלישי אפילו כל היום כולו בשופי ושפתה מליל ד' שעה אחת להשלמת מעת לעת אין זו יולדת בזוב דבעינן שופי כל יום ג' המביאה לידי זבה:",
+   "en": "<b>Whenever her difficulty falls</b> – it is not an expression of beginning; rather, this is what it is saying: whenever she had difficulty on the third [day], even one hour on the night of the entry of the third, even [if] the entire day was in relief, and she had relief from the night of the fourth one hour to complete twenty-four hours – this is not one who gives birth during <i>zov</i>; for we require relief the entire third day, which brings her to <i>ziva</i>.",
+   "h": "674f9ccd"
+  },
+  "36b:13:1": {
+   "he": "וכי יזוב זוב - זוב משמע זוב מ\"מ ואפי' באונס:",
+   "en": "<b>“And if [a woman] has a flow [<i>zov</i>]”</b> – <i>zov</i> implies a flow in any case, and even through an external cause.",
+   "h": "291fa050"
+  },
+  "36b:14:1": {
+   "he": "שיש טהרה אחריו - דם טוהר:",
+   "en": "<b>That there is purity after it</b> – blood of purity.",
+   "h": "d877c75a"
+  },
+  "36b:15:1": {
+   "he": "ואונס באשה לא אשכחן - דטהור:",
+   "en": "<b>And [regarding] an external cause with a woman, we do not find</b> – that it is pure.",
+   "h": "20320f35"
+  },
+  "36b:17:1": {
+   "he": "זובה - דם יהיה זובה ובנדה משתעי דפרשה ראשונה נאמרה בנדה ושניה בזבה כדכתיב בשניה בלא עת נדתה:",
+   "en": "<b>“Her flow”</b> – “blood shall be her flow” (Leviticus 15:19); and it speaks of a menstruating woman, for the first passage was stated regarding a menstruating woman and the second regarding a <i>zava</i>, as it is written in the second: “not in the time of her menstruation.”",
+   "h": "9b273426"
+  },
+  "36b:17:2": {
+   "he": "ולא מחמת ולד - אלמה אמרינן לעיל בימי נדה נדה:",
+   "en": "<b>And not because of a child</b> – why then do we say above: in the days of menstruation, [she is] a menstruating woman?",
+   "h": "244391fa"
+  },
+  "36b:19:1": {
+   "he": "תשב על דמי טהרה - דהוה ליה למכתב וששים יום וששת ימים דמי טהרה:",
+   "en": "<b>“She shall sit on the blood of purity”</b> – for it could have written: “and sixty-six days, the blood of purity.”",
+   "h": "393f1409"
+  },
+  "36b:19:2": {
+   "he": "שהיא כזו - שדמיה טהורים:",
+   "en": "<b>That is like this</b> – whose blood is pure.",
+   "h": "7f64e953"
+  },
+  "36b:19:3": {
+   "he": "ואיזו זו - כלומר היכא משכחת זיבה טהורה:",
+   "en": "<b>And which is this?</b> – that is to say: where do you find pure <i>ziva</i>?",
+   "h": "cd3daf2e"
+  },
+  "36b:19:4": {
+   "he": "זו קושי בימי זיבה - דסמיך אדכתיב דמה מחמת עצמה ולא מחמת ולד:",
+   "en": "<b>This is difficulty in the days of <i>ziva</i></b> – for he relies on what is written, “her blood,” because of herself and not because of a child.",
+   "h": "c1fde3c7"
+  },
+  "36b:21:1": {
+   "he": "ואפי' בשופי - ואפי' הפסיק שופי בין קושי ללידה נימא טהורה הואיל ודם בקושי בא:",
+   "en": "<b>And even with relief</b> – and even [if] relief interrupted between the difficulty and the birth, let us say she is pure, since the blood came with difficulty.",
+   "h": "cda718c2"
+  },
+  "36b:22:1": {
+   "he": "כוותיה דרב - נדה ליומא:",
+   "en": "<b>In accordance with Rav</b> – a menstruating woman for the day.",
+   "h": "d60d067d"
+  },
+  "36b:22:2": {
+   "he": "צנעיה - הסתר אותו דבר אמור לו שיחזור בו דטהור לגמרי:",
+   "en": "<b>Conceal it</b> – conceal that matter; tell him that he should retract, for she is entirely pure.",
+   "h": "c1de1abd"
+  },
+  "36b:22:3": {
+   "he": "גרייה - ברי\"ש. כלומר גרור ומשוך אותו בדברי טעם וראיות שיחזור בו:",
+   "en": "<b>Draw him</b> – (Old French: <i>bris</i>?). That is to say, drag and draw him with words of reason and proofs, so that he retracts.",
+   "h": "580d3c8e"
+  },
+  "36b:22:4": {
+   "he": "גדייה - הכריתו בשמתא כמו (דניאל ד) גודו אילנא:",
+   "en": "<b>Cut him off</b> – cut him off with excommunication, like “Hew down the tree” (Daniel 4:11).",
+   "h": "0feef7f1"
+  },
+  "36b:23:1": {
+   "he": "לדידי הוה אמר לי - דתלמידיה אנא:",
+   "en": "<b>He said it to me</b> – for I am his student.",
+   "h": "675b5624"
+  },
+  "36b:23:2": {
+   "he": "גדייה - שמתיה:",
+   "en": "<b>Cut him off</b> – excommunicate him.",
+   "h": "bf6dadc4"
+  },
+  "36b:23:3": {
+   "he": "מדליקתא - שמא תכוה בגחלתי:",
+   "en": "<b>From the burning</b> – lest you be burned by my coal.",
+   "h": "ccd88daf"
+  },
+  "36b:24:1": {
+   "he": "אסיתא - משום דשמיה הכי דריש לשמיה הכי:",
+   "en": "<b>Asita</b> – because his name was so, he expounded his name thus.",
+   "h": "888afddc"
+  },
+  "36b:25:1": {
+   "he": "עיילוה בחמימי - חולי חם:",
+   "en": "<b>They brought him into hot ones</b> – a hot illness.",
+   "h": "766a1fb7"
+  },
+  "36b:25:2": {
+   "he": "קרירי - חולי צונן:",
+   "en": "<b>Cold ones</b> – a cold illness.",
+   "h": "91eae46c"
+  },
+  "37a:1:1": {
+   "he": "אזל שילא אמר לדביתהו צבית לי זוודתא - תכריכין:",
+   "en": "<b>Sheila went and said to his wife: Prepare provisions for me</b> – shrouds.",
+   "h": "2e0f0a8d"
+  },
+  "37a:1:2": {
+   "he": "מילי - שלא ילשין עלי בפני רב:",
+   "en": "<b>Words</b> – so that he not slander me before Rav.",
+   "h": "1e334c6f"
+  },
+  "37a:1:3": {
+   "he": "דקא פרח אסא - רגילין היו להניח הדס על המטה וההדס של אלו פורח היה והולך ממטה למטה:",
+   "en": "<b>That the myrtle flew</b> – they were accustomed to place myrtle on the bier, and the myrtle of these was flying and going from bier to bier.",
+   "h": "2e4f44dd"
+  },
+  "37a:1:4": {
+   "he": "פייסא - שלום:",
+   "en": "<b>Appeasement</b> – peace.",
+   "h": "4c5ab7a5"
+  },
+  "37a:2:1": {
+   "he": "קושי מהו שתסתור בזיבה - כל מה שספרה:",
+   "en": "<b>Difficulty, what is [the law] that it should cancel with regard to <i>ziva</i></b> – all that she counted?",
+   "h": "c01b51d0"
+  },
+  "37a:3:1": {
+   "he": "דבר הגורם - לידי זיבה אם ראתה שלש והאי לאו גורם הוא דלא אתיא בה לידי זיבה. ואי קשיא והרי קרי שאינו גורם כדקי\"ל וסותר ההיא לאו סתירה היא דחד יומא הוא דסותר וכי קא בעי רבא לסתור הכל:",
+   "en": "<b>A thing that causes</b> – <i>ziva</i>, if she saw three; and this is not causing, for she does not come through it to <i>ziva</i>. And if it is difficult: but a seminal emission does not cause [<i>ziva</i>], as we hold, and it cancels – that is not a [full] cancellation, for it cancels [only] one day; and Rava asks about cancelling all.",
+   "h": "e7a04b50"
+  },
+  "37a:4:1": {
+   "he": "שאינו גורם - כדקי\"ל ולא מחמת אונסו:",
+   "en": "<b>That does not cause</b> – as we hold: “and not due to an external cause.”",
+   "h": "19a5e78b"
+  },
+  "37a:4:2": {
+   "he": "וסותר - כדאמר בפירקין ברביעית אין בודקין אותו:",
+   "en": "<b>And it cancels</b> – as he said in our chapter: with the fourth, one does not examine him.",
+   "h": "93996edb"
+  },
+  "37a:5:1": {
+   "he": "לאיי - באמת אונס נמי גורם הוא לידי זוב שאם ראה שתים שלא באונס ושלישית באונס מצטרפין לקרבן דתנן שלישית אין בודקין אותו:",
+   "en": "<b>No</b> – in truth, an external cause too causes <i>zov</i>; for if he saw two not through an external cause and the third through an external cause, they combine for an offering, as we learned: [with] the third, one does not examine him.",
+   "h": "e5c1fae6"
+  },
+  "37a:9:1": {
+   "he": "לקרבן אמרתי - דבעי בדיקה ולא לסתירה:",
+   "en": "<b>For an offering I said</b> – that he requires examination, and not for cancellation.",
+   "h": "6e6d594a"
+  },
+  "37a:10:1": {
+   "he": "אלא - לא תוקי כדתרצה לטמויי במשא אלא ודאי לסתירה ובעיין לא תפשוט דאנן לרבנן בעינן ואת פשטת מדר\"א:",
+   "en": "<b>Rather</b> – do not establish it as he answered, to render impure through carrying; but certainly [it is] for cancellation. And do not resolve our dilemma; for we require [it] according to the Rabbis, and you resolved it from Rabbi Eliezer.",
+   "h": "11bf825c"
+  },
+  "37a:12:1": {
+   "he": "ש\"מ - מדנקט לשון גרמא מכלל דקיימא ליה דבר הגורם סותר:",
+   "en": "<b>Conclude from it</b> – since he uses the language of causing, by inference he holds that a thing that causes cancels.",
+   "h": "56c0cf11"
+  },
+  "37a:13:1": {
+   "he": "רבי אליעזר היא - דאמר אונס סותר ואינו גורם:",
+   "en": "<b>It is Rabbi Eliezer</b> – who said an external cause cancels and does not cause.",
+   "h": "9781dfa8"
+  },
+  "37a:14:1": {
+   "he": "מהו שתעלה - אם ילדה בזוב ובימי לידתה לא ראתה מהו שיעלה לה לנקיים ולא תצטרך לספור אחריהן:",
+   "en": "<b>What is [the law] that they should count?</b> – if she gave birth during <i>zov</i>, and in the days of her childbirth she did not see, what is [the law]: do they count for her as clean [days], so that she does not need to count after them?",
+   "h": "5cab1bbc"
+  },
+  "37a:14:2": {
+   "he": "אינה סותרת - אם היתה זבה ופסקה והתחילה לספור וילדה אינה סותרת וימי לידתה אפי' אינה רואה בהן אין משלימין לספירתה אלא משלמת אחריהן אם טהרה:",
+   "en": "<b>It does not cancel</b> – if she was a <i>zava</i> and stopped and began to count and gave birth, it does not cancel. And the days of her childbirth, even [if] she does not see in them, do not complete her counting; rather, she completes after them, if she becomes pure.",
+   "h": "bf6deac8"
+  },
+  "37a:17:1": {
+   "he": "מזובה - וספרה לה מזובה:",
+   "en": "<b>From her flow</b> – “And she shall count for herself from her flow.”",
+   "h": "59bafdfe"
+  },
+  "37a:17:2": {
+   "he": "ולא מנגעה - כיון שטהרה מזובה סופרת מיד ותביא קרבן לזיבתה ואז תטהר מלטמא בועלה ואפילו מנוגעת ולא צריכה להמתין עד שתטהר אף מנגעה:",
+   "en": "<b>And not from her leprous mark</b> – once she has become pure from her flow, she counts immediately and brings an offering for her <i>ziva</i>; and then she becomes pure from rendering the one who has intercourse with her impure, and even [if] she is afflicted with leprosy; and she does not need to wait until she becomes pure also from her leprous mark.",
+   "h": "767232d0"
+  },
+  "37a:17:3": {
+   "he": "ולא מלידתה - כיון שטהרה מזובה סופרת מיד ואינה צריכה להמתין עד שיעברו ימי לידתה. אלמא ילדה בימי ספירה אינה סותרת ועולה:",
+   "en": "<b>And not from her childbirth</b> – once she has become pure from her flow, she counts immediately, and she does not need to wait until the days of her childbirth pass. Evidently, [if] she gave birth in the days of counting, it does not cancel, and they count.",
+   "h": "cbbc23ef"
+  },
+  "37b:2:1": {
+   "he": "זב מטמא בין בשלש ראיות ביום אחד בין בשלש ראיות בג' ימים רצופין אבל זבה אינה מטמאה אלא בשלשה ימים כדכתיב בה ימים. בב\"ק (דף כד.) מרבינן זב לימים:",
+   "en": "A <i>zav</i> becomes impure whether with three sightings in one day or with three sightings on three consecutive days; but a <i>zava</i> becomes impure only with three days, as it is written regarding her: “days.” In Bava Kamma (24a) we include a <i>zav</i> for days.",
+   "h": "6ae6b458"
+  },
+  "37b:5:1": {
+   "he": "נקיים מלידה - שלא תהא לידה ביניהם דאע\"ג דלא חזיא כמאן דחזיא דמי דהא ימי לידה טמאין בלא דם:",
+   "en": "<b>Clean from childbirth</b> – that there not be a birth between them; for even though she does not see, it is as though she sees, for the days of childbirth are impure without blood.",
+   "h": "acc469eb"
+  },
+  "37b:6:1": {
+   "he": "מה ימי נדתה אין ראויין לזיבה - דאין זבה אלא אחר נדה ואין ספירת שבעה לזיבה עולה מהן דהא מכי הויא זבה לא חיילא ימי נדה לעולם עד שתשב שבעה נקיים וכל דם שרואה אינה אלא סותרת אבל נדה לא הויא הילכך לא משכחת ימי ספירה בימי נדה ולא ימי נדה בימי ספירה:",
+   "en": "<b>Just as the days of her menstruation are not fit for <i>ziva</i></b> – for there is no <i>zava</i> except after menstruation, and the counting of seven for <i>ziva</i> does not count from them. For from when she is a <i>zava</i>, the days of menstruation never take effect until she observes seven clean days, and all blood that she sees only cancels, but it is not menstruation. Therefore you do not find days of counting in the days of menstruation, nor days of menstruation in the days of counting.",
+   "h": "ab167004"
+  },
+  "37b:6:2": {
+   "he": "אף ימי לידה - הואיל ודמו לנדה ואין ראויין לזיבה כדאמר ולא דמה מחמת ולד הכי נמי לענין ספירה מדמינן להו לנדה ולא תעלה בהן ספירת שבעה כגון אם ילדה בימי ספירה:",
+   "en": "<b>So too the days of childbirth</b> – since they are similar to menstruation and are not fit for <i>ziva</i>, as he said, “and not her blood because of a child,” so too with regard to counting we compare them to menstruation, and the counting of seven does not count in them, for example, if she gave birth in the days of counting.",
+   "h": "811e5afa"
+  },
+  "37b:6:3": {
+   "he": "הכי גרסינן אף ימי לידתה שאין ראויין לזיבה אין ספירת שבעה עולה מהן:",
+   "en": "This is the version we have: So too the days of her childbirth, which are not fit for <i>ziva</i>, the counting of seven does not count from them.",
+   "h": "4fd5019a"
+  },
+  "37b:7:1": {
+   "he": "מסתר נמי סתרה - וכ\"ש דלא סלקא כי היכי דס\"ל באונס בזב שאינו גורם וסותר ימי לידה נמי אע\"ג דלא גרמי סתר וכי קאמינא אנא לרבנן דאמרי דבר שאינו גורם אינו סותר אינה סותרת ועולה:",
+   "en": "<b>It also cancels</b> – and all the more so that it does not count; just as he holds regarding an external cause with a <i>zav</i>, that it does not cause and it cancels, the days of childbirth too, even though they do not cause, cancel. And when I say [it], it is according to the Rabbis, who say: a thing that does not cause does not cancel – it does not cancel, and it counts.",
+   "h": "e443b0d7"
+  },
+  "37b:8:1": {
+   "he": "וכי דנין אפשר - כגון לידה דאפשר לה ללדת בימי ספירה:",
+   "en": "<b>And does one derive the possible</b> – for example, childbirth, which can occur in the days of counting,",
+   "h": "d682b5e6"
+  },
+  "37b:8:2": {
+   "he": "משאי אפשר - מימי נדה דלא אפשר להיות נדה בימי ספירה:",
+   "en": "<b>From the impossible?</b> – from the days of menstruation, for it is impossible to be a menstruating woman in the days of counting.",
+   "h": "a829f607"
+  },
+  "37b:9:1": {
+   "he": "ר' אליעזר היא - במסכת מנחות בפ' התודה דיליף פסח דורות מפסח מצרים שלא יביא אלא מן החולין אמר לו ר\"ע וכי דנין אפשר משאי אפשר במצרים אכתי לא הוה מעשר אבל לדורות דאיכא מעות מעשר שני נייתי מנייהו אמר לו אף ע\"פ שאי אפשר ראיה גדולה היא ונלמד הימנה:",
+   "en": "<b>It is Rabbi Eliezer</b> – in tractate Menaḥot, in the chapter <i>HaToda</i>, who derives the Paschal offering of the generations from the Paschal offering of Egypt, that one brings only from non-sacred money. Rabbi Akiva said to him: And does one derive the possible from the impossible? In Egypt there was not yet tithe; but for the generations, where there is money of second tithe, let him bring from it. He said to him: Even though it is impossible, it is a great proof, and we learn from it.",
+   "h": "30a942a8"
+  },
+  "37b:9:2": {
+   "he": "הקישן הכתוב - ואפי' לר\"ע הני מילי דאין דנין כגון גזרה שוה אבל הקישא אין משיבין על ההיקש:",
+   "en": "<b>The verse juxtaposed them</b> – and even according to Rabbi Akiva, this applies [only] that one does not derive [thus] with, for example, a verbal analogy; but [with] a juxtaposition, one does not refute a juxtaposition.",
+   "h": "e161465f"
+  },
+  "37b:11:1": {
+   "he": "רב חסדא אמר טמאה - דהא איכא שופי:",
+   "en": "<b>Rav Ḥisda said: She is impure</b> – for there is relief.",
+   "h": "4dd76140"
+  },
+  "37b:11:2": {
+   "he": "רבי חנינא אמר טהורה - כיון דשפתה אף מן הדם איגלאי מילתא דדם הקושי מחמת ולד אתא אבל כי שפתה מן הצער ורואה דם איגלאי מילתא דמקמי הכי הוי חזיא נמי בלא קושי:",
+   "en": "<b>Rabbi Ḥanina said: She is pure</b> – since she had relief also from the blood, the matter is revealed that the blood of difficulty came because of the child. But when she had relief from the pain and sees blood, the matter is revealed that before that, too, she would see even without difficulty.",
+   "h": "a4956ec7"
+  },
+  "37b:12:1": {
+   "he": "לפניו - יום אחד או שנים קודם ביאתו:",
+   "en": "<b>Before it</b> – one day or two before its coming.",
+   "h": "a9f04f7e"
+  },
+  "37b:13:1": {
+   "he": "דמפיש חיילות טפי - סמוך לביאתו:",
+   "en": "<b>For the pangs increase more</b> – close to its coming.",
+   "h": "3efd30c7"
+  },
+  "37b:15:1": {
+   "he": "דפסקו להו חיילות לגמרי - דהשתא ודאי קמאי לא מחמתיה אתו דאי מחמתיה אתו כל שכן דמפיש חיילות:",
+   "en": "<b>For the pangs ceased entirely</b> – for now certainly the first ones did not come because of it; for if they came because of it, all the more so the pangs would increase.",
+   "h": "88729f15"
+  },
+  "37b:15:2": {
+   "he": "תונבא - אשטורדישו\"ן. שאינה מרגשת בצערה מחמת שעמומית החולי:",
+   "en": "<b>Stupor</b> – (Old French: <i>estordison</i>). That she does not feel her pain due to the dullness of the illness.",
+   "h": "8a2362d7"
+  },
+  "37b:17:1": {
+   "he": "אי נמי כי קתני - שלשה בקושי וא' בשופי ובכולן ראתה למה לי כולי האי:",
+   "en": "<b>Alternatively, when it teaches</b> – three with difficulty and one with relief, and on all of them she saw: why do I need all this?",
+   "h": "86d9e08d"
+  },
+  "37b:18:1": {
+   "he": "או שקשתה שנים ושפתה מעת לעת - בשלישי מן הצער ולא מן הדם:",
+   "en": "<b>Or that she had difficulty two [days] and relief twenty-four hours</b> – on the third, from the pain and not from the blood.",
+   "h": "be62a289"
+  },
+  "37b:19:1": {
+   "he": "כדקתני - שלשה בקושי ומקצת שלישי ומקצת רביעי בשופי:",
+   "en": "<b>As it teaches</b> – three with difficulty, and part of the third and part of the fourth with relief.",
+   "h": "28f1e6dc"
+  },
+  "37b:19:2": {
+   "he": "הא קמ\"ל דאע\"ג - דקשתה בקצת שלישי ולא שפתה לילה ויום כלילי שבת ויומו אלא לילה ושני חצאי יום טמאה:",
+   "en": "<b>This teaches us that even though</b> – she had difficulty in part of the third, and she did not have relief a night and a day like the night of Shabbat and its day, but a night and two halves of a day, she is impure.",
+   "h": "12f3507c"
+  },
+  "37b:19:3": {
+   "he": "ולאפוקי מדר' חנינא בן אחי רבי יהושע - דאמר לעיל (נדה דף לו:) כל שחל קישויה להיות בשלישי שלה כו':",
+   "en": "<b>And to exclude [the view] of Rabbi Ḥanina, son of the brother of Rabbi Yehoshua</b> – who said above (Nidda 36b): whenever her difficulty falls on her third [day], etc.",
+   "h": "520526be"
+  },
+  "37b:20:1": {
+   "he": "בריאה - ארבעים:",
+   "en": "<b>Creation</b> – forty [days].",
+   "h": "5587ee7c"
+  },
+  "37b:21:1": {
+   "he": "אין הולד מטהר אלא ימים הראויין להיות בה זבה - דהיינו י\"א יום שבין נדה לנדה אבל ראתה אחריהן טמאה נדה כדאמר לעיל בימי נדה נדה:",
+   "en": "<b>The child renders pure only the days fit for her to be a <i>zava</i> in them</b> – that is, the eleven days between menstruation and menstruation. But [if] she saw after them, she is impure as a menstruating woman, as he said above: in the days of menstruation, [she is] a menstruating woman.",
+   "h": "64c34f8a"
+  },
+  "37b:21:2": {
+   "he": "אף ימים הראויין לספירת זיבה - כגון התחיל הקושי בימי הזיבה טהורין כל ימי זיבה ושבעה אחריהם דהא בתר זבה שייכי וכי כתב רחמנא בנדתה ולא בזיבתה דזיבתה טהורה אהני נמי קאי אבל אחר שבעה אם יאריך טמאה נדה:",
+   "en": "<b>Also the days fit for the counting of <i>ziva</i></b> – for example, the difficulty began in the days of <i>ziva</i>: all the days of <i>ziva</i> and seven after them are pure, for they belong with the <i>zava</i>. And when the Merciful One wrote “in her menstruation” and not “in her <i>ziva</i>,” that her <i>ziva</i> is pure, it refers also to these. But after seven, if it is prolonged, she is impure as a menstruating woman.",
+   "h": "84bb1a9a"
+  },
+  "37b:21:3": {
+   "he": "ולטעמיה דרב - כיון דאמר רב בהנך ימים דשייכי בתר זיבה טהרינהו רחמנא לענין קושי:",
+   "en": "<b>And according to the reasoning of Rav</b> – since Rav said: regarding these days that belong with <i>ziva</i>, the Merciful One rendered them pure with regard to difficulty.",
+   "h": "984b956f"
+  }
+ },
+ "review": {
+  "36b:22:3": "Old French gloss ברי״ש – reading uncertain, rendered bris(?) – check",
+  "37b:15:2": "Old French gloss אשטורדישו״ן rendered as estordison – check",
+  "36a:14:1": "long gloss reconstructing the case of a female birth during zov – check"
+ }
+}

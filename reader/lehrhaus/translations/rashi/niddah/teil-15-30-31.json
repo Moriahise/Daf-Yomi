@@ -1,0 +1,547 @@
+{
+ "work": "rashi",
+ "masechet": "niddah",
+ "teil": 15,
+ "range": "30-31",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-10",
+ "source": {
+  "title": "Rashi on Niddah",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "30a:1:1": {
+   "he": "מכדי ימי טוהר כמה - משכה ספקא דידהו לבתר שבועים קמאי:",
+   "en": "<b>Now, the days of purity, how many?</b> – their uncertainty extends after the first two weeks:",
+   "h": "9f10b0c2"
+  },
+  "30a:1:2": {
+   "he": "שתין ושיתא - ושבועים הרי פ' ומהני ס\"ו טבילות כבר טבלה מהן ז' בלילי שבוע שלישי משום הך ספקא דטבולת יום ארוך:",
+   "en": "<b>Sixty-six</b> – and two weeks, that is eighty. And of these sixty-six immersions, she has already immersed seven of them on the nights of the third week, because of this uncertainty of one who immersed [and waits for] a long day.",
+   "h": "88d73eed"
+  },
+  "30a:1:3": {
+   "he": "דל הני ז' פשו להו שתין נכי חדא - שעדיין צריכה לטבול משום הך ספק בתוך י' שבועים הבאים ול\"ה שטבלה בתוך ג' השבועים הראשונים שבעה בראשונה וכ\"ח בשתים אחרונות הרי ל\"ה ושתין נכי חדא הרי צ\"ד:",
+   "en": "<b>Remove these seven; there remain sixty minus one</b> – that she still needs to immerse because of this uncertainty within the ten coming weeks. And the thirty-five that she immersed within the first three weeks – seven in the first and twenty-eight in the last two – that is thirty-five; and sixty minus one, that is ninety-four.",
+   "h": "0cc3991e"
+  },
+  "30a:2:1": {
+   "he": "טבילה יתירתא - עד השתא הוה ס\"ד דבאת לפנינו ביום כגון ביום ר\"ח ניסן ואטבלוה לאורתא ומשכו פ' דילה ל' מניסן וכ\"ט דאייר וכ\"א דסיון כלים פ' יום הרי פ' טבילות בלילות וי\"ד בימים של ב' שבועות הראשונות הרי צ\"ד והשתא מוקמינן שבאת לפנינו בין השמשות לילה שהוא ר\"ח ואטבלה בההיא ליליא משום ספק סוף טומאה ומשכי נמי פ' שלה עד כ\"א בסיון כאילו באתה ביום ראש חדש דאיכא לספוקי דילמא באותו בין השמשות ילדה והוא מר\"ח וההיא טבילה דליל ראש חדש איתוספא לה נמצאו לה ח' טבילות בשבוע ראשונה וכ\"ח דב' וג' הרי ל\"ו. וקשיא לי אמאי נקט בין השמשות ה\"ל לאוקמא שבאת לפנינו בלילה ומסתברא דלהכי נקט בין השמשות דדק בלישנא דמתני' דנקט ג' שבועים טהורים הילכך כי איכא בין השמשות איכא למיקרי יום זה טהור דשמא בין השמשות יממא הוא ומיום שעבר הוא והיום הזה כולו טהור ומיהו טבילותיה משכי עד שמונים לבד מהך משום דבין השמשות ספק ליליא:",
+   "en": "<b>An extra immersion</b> – until now it entered [the Gemara’s] mind that she came before us by day, for example, on the day of the New Moon of Nisan, and they immersed her in the evening; and her eighty extend: thirty of Nisan and twenty-nine of Iyar and twenty-one of Sivan, [and] eighty days end. That is eighty immersions at night and fourteen by day in the first two weeks, that is ninety-four. And now we establish that she came before us at twilight of the night that is the New Moon, and they immersed her on that night because of the uncertainty of the end of impurity; and her eighty also extend until the twenty-first of Sivan, as though she came on the day of the New Moon; for there is room to be uncertain: perhaps at that twilight she gave birth, and it is from the New Moon. And that immersion of the night of the New Moon is added to her; it turns out that she has eight immersions in the first week and twenty-eight of the second and third, that is thirty-six. And it is difficult for me: why does it mention twilight? It should have established that she came before us at night. And it is reasonable that it mentions twilight for this reason: that it is precise in the language of the mishna, which mentions three pure weeks. Therefore, when there is twilight, one can call this day pure; for perhaps twilight is day, and it is of the day that passed, and this entire day is pure. However, her immersions extend until eighty apart from this one, because twilight is uncertainly night.",
+   "h": "fc8d08b0"
+  },
+  "30a:3:1": {
+   "he": "ל\"ה - דקאמרי ב\"ה מאי עבידתייהו. ומשני עשרין ותמניא הויין:",
+   "en": "<b>Thirty-five</b> – that Beit Hillel say, what are they? And he answers: they are twenty-eight.",
+   "h": "0dd6a4c7"
+  },
+  "30a:4:1": {
+   "he": "כדאמר - י\"ד בימים וי\"ד בלילות וכולן משום ספק סוף ימי טומאה. והוא הדין דלב\"ה הוו להו עשרין ותשע דכיון דאוקמינן שבאה בין השמשות איכא ט\"ו טבילות בלילה משום ספק בין השמשות והאי דלא מותבינן ליה לקמיה משום דאותבינן אחריתי ומשנינן חד בשבוע לא קמיירי והך נמי חדא בשבוע היא:",
+   "en": "<b>As he said</b> – fourteen by day and fourteen at night, and all of them because of the uncertainty of the end of the days of impurity. And the same applies that according to Beit Hillel they are twenty-nine; for since we established that she came at twilight, there are fifteen immersions at night because of the uncertainty of twilight. And that which he does not raise an objection to him below is because we raise another objection and answer: one in a week it does not speak of; and this too is one in a week.",
+   "h": "d7396162"
+  },
+  "30a:4:2": {
+   "he": "האי שבוע ה' - שאינה רואה בו כל יומא איכא לספוקי בסוף נדה ומטבלינן לה בכל לילות דשבוע ד' ראתה בכל יום ויום ראשון דילמא תחלת נדה היא וטובלת לסוף שבעה שהוא ליל ראשון של שבוע ה' וליל שני נמי טבלה דילמא יום ראשון של שבוע רביעי מימי טוהר הוא ויום ב' הואי תחלת נדה והאידנא הוי ליל טבילתה וכן כולהו והוו להו שבעה טבילות. והוא הדין נמי דכל לילות של שבועים טהורים איכא לספוקי סוף נדה משום שבוע טמא שלפניה אלא ב\"ה טבילות דלאחר ל\"ה דהוא ליל תשמיש לא קחשיב דכל טבילות דב\"ה קודם תשמיש נינהו והכי אמר לקמן:",
+   "en": "<b>This fifth week</b> – in which she does not see: every day there is room to be uncertain about the end of menstruation, and we immerse her on all the nights. For [in] the fourth week she saw on each and every day; and the first day perhaps is the beginning of menstruation, and she immerses at the end of seven, which is the first night of the fifth week. And on the second night she also immerses; perhaps the first day of the fourth week is of the days of purity, and the second day was the beginning of menstruation, and now is the night of her immersion. And likewise all of them; so that there are seven immersions. And the same applies also that on all the nights of the pure weeks there is room to be uncertain about the end of menstruation because of the impure week before it; but the immersions of Beit Hillel after thirty-five, which is the night of relations, it does not count, for all the immersions of Beit Hillel are before relations; and so he says below.",
+   "h": "3c649af8"
+  },
+  "30a:5:1": {
+   "he": "בתמניא ופלגא סגיא - לבד הג' שבועות דטהורה דהא כלין ימי טבילה בסוף שמונים והוא באמצע שבוע תשיעי של י' שבועים:",
+   "en": "<b>Eight and a half suffice</b> – apart from the three weeks in which she is pure; for the days of immersion end at the end of eighty, and that is in the middle of the ninth week of the ten weeks.",
+   "h": "a48b3681"
+  },
+  "30a:6:1": {
+   "he": "שבוע - תשיעי טמא הוא:",
+   "en": "<b>A week</b> – the ninth is impure.",
+   "h": "8b3eb142"
+  },
+  "30a:7:1": {
+   "he": "טבילת זבה - דכל שבוע טמא איכא לספוקי בזיבה לבד משבוע רביעי שאי אתה יכול לספקו בכך כדפרישית לעיל שאין זבה אלא לאחר נדות וזו לא ראתה כלום עד הרביעי וכל שבוע טהור איכא לספוקי בימי ספירת זיבתה ובעיא למטבל ביום ז' של כל שבוע טהור:",
+   "en": "<b>The immersion of a <i>zava</i></b> – for every impure week there is room to be uncertain about <i>ziva</i>, except for the fourth week, which you cannot treat as uncertain in this way, as I explained above, for there is no <i>zava</i> except after menstruation, and this one saw nothing until the fourth. And every pure week there is room to be uncertain about [it being] in the days of the counting of her <i>ziva</i>, and she needs to immerse on the seventh day of every pure week.",
+   "h": "5da0976b"
+  },
+  "30a:12:1": {
+   "he": "ר\"ע - דפרק אחרון (לקמן נדה דף סט.):",
+   "en": "<b>Rabbi Akiva</b> – of the last chapter (below, Nidda 69a).",
+   "h": "cf8f1ae8"
+  },
+  "30a:13:1": {
+   "he": "סוף שבוע ראשון - ביום השביעי ליטבלה ביום דילמא בין השמשות יום הוא ויום ראשון שבאתה לפנינו טהור ואיכא ז' ספורים לפנינו:",
+   "en": "<b>The end of the first week</b> – on the seventh day let her immerse by day; perhaps twilight is day, and the first day on which she came before us is pure, and there are seven counted before us.",
+   "h": "bb71e3e5"
+  },
+  "30a:13:2": {
+   "he": "חדא - טבילה בשבוע לא קמיירי. וה\"ה דהוה לן לאותובי לב\"ה דליחשוב עוד טבילה יתירתא לטבילות הלילות של ספק לידה הואיל ובין השמשות באתה אלא האי שינויא גופיה אית בה דחדא בשבוע לא קמיירי הילכך לא פריך:",
+   "en": "<b>One</b> – immersion in a week it does not speak of. And the same applies that we could have objected to Beit Hillel: let them count another extra immersion for the immersions of the nights of uncertain childbirth, since she came at twilight. But this answer itself contains [the reply] that one in a week it does not speak of; therefore he does not raise a difficulty.",
+   "h": "469dfcf3"
+  },
+  "30a:18:1": {
+   "he": "מתני' המפלת - שליא:",
+   "en": "<b>Mishna: One who miscarries</b> – an afterbirth.",
+   "h": "9ada5d1e"
+  },
+  "30a:18:2": {
+   "he": "ליום מ' - לטבילתה:",
+   "en": "<b>On the fortieth day</b> – from her immersion.",
+   "h": "18f670f5"
+  },
+  "30a:18:3": {
+   "he": "אינה חוששת לולד - שלא נגמר יצירתו עד שיכלו כל מ' יום:",
+   "en": "<b>She is not concerned for a child</b> – for its formation is not completed until all forty days end.",
+   "h": "71247701"
+  },
+  "30a:18:4": {
+   "he": "ולנדה - דילמא ליכא ולד. ובגמ' מפרש למה הוזכר זכר:",
+   "en": "<b>And for menstruation</b> – perhaps there is no child. And in the Gemara it explains why a male is mentioned.",
+   "h": "c6debf9b"
+  },
+  "30a:19:1": {
+   "he": "תשב לזכר - ז' ימי טומאה ואפילו בלידה יבשתא אבל שבועים דנקבה ליכא לספוקי כדקתני טעמא שיצירת נקבה לפ\"א:",
+   "en": "<b>She observes for a male</b> – seven days of impurity, even with a dry birth. But the two weeks of a female, there is no room to be uncertain about, as it teaches the reason: for the formation of a female is at eighty-one.",
+   "h": "04b9dd40"
+  },
+  "30a:21:1": {
+   "he": "גמ' הא קתני נקבה - דה\"ל שבועים ויש בכלל מאתים מנה:",
+   "en": "<b>But it teaches “female”</b> – which is two weeks; and a hundred is included in two hundred.",
+   "h": "1a134c2d"
+  },
+  "30a:21:2": {
+   "he": "אי לימי טוהר - להחמיר שלא יהא לה אלא ימי טוהר דזכר:",
+   "en": "<b>If for the days of purity</b> – to be stringent, that she should have only the days of purity of a male.",
+   "h": "a8d68cac"
+  },
+  "30b:1:1": {
+   "he": "הא קתני נדה - דכל דמים שתראה טמאים. ומשני לכך הוזכר זכר שאם תראה ליום ל\"ד ותחזור ותראה ליום מ\"א תהא מקולקלת עד מ\"ח שכשראתה ליום ל\"ד ללידתה אמרינן טמאה אע\"ג דאכתי משכי ימי טוהר דזכר מספקינן לה בלא ולד ותשב לנדה וכי הדר חזיא ליום מ\"א שהוא ח' לראייתה ותרצה להיות שומרת יום כנגד יום אמרינן ולד היה וזכר היה וראייה דיום ל\"ד דם טוהר היא והשתא הוא דהויא תחלת נדה והשתא מקלקלינן לה דלא טבלה עד מ\"ח שהוא ח' לראייה אחרונה ואי לאו משום ספקא דזכר הוה טבלה למחר ליום מ\"ב ממ\"נ אי לאו ולד הוא הרי שומרת יום כנגד יום היא ואי ולד הוא ונקבה היא אכתי הוה דם טוהר עד שמונים וספקא דזכר מקלקלא לה:",
+   "en": "<b>But it teaches “menstruation”</b> – that all blood that she sees is impure. And he answers: for this reason a male was mentioned: that if she sees on the thirty-fourth day and again sees on the forty-first day, she will be disrupted until the forty-eighth. For when she saw on the thirty-fourth day of her birth, we say she is impure; even though the days of purity of a male still extend, we are uncertain about her [having given birth] without a child, and she observes for menstruation. And when she again sees on the forty-first day, which is the eighth from her sighting, and she wishes to be one who observes a day for a day, we say: it was a child and it was a male, and the sighting of the thirty-fourth day is blood of purity, and now is the beginning of menstruation. And now we disrupt her, so that she does not immerse until the forty-eighth, which is the eighth from the last sighting. And if not for the uncertainty of a male, she would immerse tomorrow, on the forty-second day; whichever way you look at it: if it is not a child, she is one who observes a day for a day; and if it is a child and it is a female, it is still blood of purity until eighty. And the uncertainty of a male disrupts her.",
+   "h": "7c349924"
+  },
+  "30b:3:1": {
+   "he": "וכן לענין נקבה - כלומר וספקא דנקבה נמי מקלקלא לה האי קלקולא:",
+   "en": "<b>And likewise with regard to a female</b> – that is to say, the uncertainty of a female too causes her this disruption,",
+   "h": "f71610b9"
+  },
+  "30b:3:2": {
+   "he": "עד פ\"ח - דלא טבלה עד פ\"ח דאי הוה פשיטא לן דלאו ולד הוא הואי טבלה למחר ביום פ\"ב דראיית פ\"א באחד עשר יום שבין נדה לנדה היא ומשום דמספקא לן דילמא ולד הוה וראייה דיום ע\"ד דם טהור הוה והשתא הויא תחלת נדה לא טבלה עד פ\"ח:",
+   "en": "<b>Until eighty-eight</b> – that she does not immerse until eighty-eight. For if it were obvious to us that it is not a child, she would immerse tomorrow on the eighty-second day, for the sighting of eighty-one is within the eleven days between menstruation and menstruation. And because we are uncertain, perhaps it was a child, and the sighting of day seventy-four was pure blood, and now is the beginning of menstruation, she does not immerse until eighty-eight.",
+   "h": "70d52651"
+  },
+  "30b:4:1": {
+   "he": "טימא וטיהר בזכר - מ' יום בין שתיהן ז' לטומאה ול\"ג יום לימי טוהר:",
+   "en": "<b>He rendered impure and rendered pure with a male</b> – forty days between both of them: seven for impurity and thirty-three days for the days of purity.",
+   "h": "32c13a5d"
+  },
+  "30b:6:1": {
+   "he": "נתחייבו הריגה - ומתוך שעומדות ליהרג ניסו בהם ויחדום לביאה וקרעו שתיהם לסוף מ' ונמצא אחד זכר ואחד נקבה:",
+   "en": "<b>They were sentenced to execution</b> – and since they stood to be executed, they experimented with them and designated them for intercourse, and they cut both of them open at the end of forty [days], and one was found [with] a male and one [with] a female.",
+   "h": "3e348c53"
+  },
+  "30b:8:1": {
+   "he": "תלד - דאם נקבה תלד (ויקרא י״ב:ה׳) קרא יתירא הוא דמצי למכתב ואם נקבה וטמאה שבועים דהא כתיב לעיל וילדה זכר:",
+   "en": "<b>“She gives birth”</b> – for “And if she gives birth to a female” (Leviticus 12:5) is a superfluous verse; for it could have written: “And if a female, she shall be impure two weeks,” for it is written above: “and gives birth to a male.”",
+   "h": "dc561218"
+  },
+  "30b:9:1": {
+   "he": "מקמי זכר - ואף ע\"ג שיחדום לבעול ביום אחד שמא מעוברת היתה קודם לכן:",
+   "en": "<b>Before the male</b> – and even though they designated them for intercourse on one day, perhaps she was pregnant before that.",
+   "h": "537b05ee"
+  },
+  "30b:10:1": {
+   "he": "סמא דנפצא - סם שמפלת בו ומנפצא כל זרע שבמעים קודם לכן:",
+   "en": "<b>A drug that scatters</b> – a drug with which she miscarries, and it scatters all seed that was in the innards before that.",
+   "h": "4d7fd7d9"
+  },
+  "30b:13:1": {
+   "he": "לשומר מסרינהו - שלא בא אדם עליהן אלא אותו היום:",
+   "en": "<b>They handed them over to a guard</b> – so that no man came upon them except on that day.",
+   "h": "e6638b7b"
+  },
+  "30b:14:1": {
+   "he": "ודילמא אי קרעוה כו' - לרבי ישמעאל פריך נהי נמי דלשומר מסרינהו אפ\"ה מנלן שלא נוצרה נקבה עד פ\"א דילמא אי קרעוה להך ליום מ\"א הוה משתכחא:",
+   "en": "<b>But perhaps, if they had cut her open, etc.</b> – he raises a difficulty against Rabbi Yishmael: granted that they handed them over to a guard, even so, from where do we derive that a female is not formed until eighty-one? Perhaps if they had cut this one open on the forty-first day, it would have been found.",
+   "h": "d5db6900"
+  },
+  "30b:14:2": {
+   "he": "בסימניהון שוין - נקבה שנמצא ליום פ\"א לא היו אבריה ושערה וצפורניה אלא כשיעור של זכר ליום מ\"א:",
+   "en": "<b>In their signs they are equal</b> – the female that was found on day eighty-one, its limbs and its hair and its nails were only like the measure of a male on day forty-one.",
+   "h": "0c7eecaa"
+  },
+  "30b:15:1": {
+   "he": "היינו ת\"ק - דתנא לעיל ליום מ\"א תשב לזכר ולנקבה ולנדה אלמא בריית נקבה ליום מ\"א:",
+   "en": "<b>This is the first <i>tanna</i></b> – who taught above: On the forty-first day she observes for a male and for a female and for menstruation. Evidently, the creation of a female is on the forty-first day.",
+   "h": "eba31b51"
+  },
+  "30b:16:1": {
+   "he": "וכי תימא - רישא להכי תנא ליה לאשמועינן סתמא דמתניתין כרבנן ונשמע מינה דהלכתא כוותייהו ולא נהירא לי גירסא ופירושה דה\"ל סתם ואח\"כ מחלוקת ואין הלכה כסתם. ונ\"ל דהכי גרס וכי תימא למסתמא כרבנן ויחיד ורבים הלכה כרבים פשיטא מהו דתימא כו'. והכי פירושה וכי תימא תנא הך סיפא לאשמעינן דסתמא דלעיל סתמא דרבנן היא ויחיד ורבים הלכה כרבים פשיטא דסתמא דרבים היא הואיל וסתמא תנייה רבי ולא אשכחן יחידאה דאמר הכי דנימא פלוני היא:",
+   "en": "<b>And if you would say</b> – the first clause he taught for this reason: to teach us that the unattributed [ruling] of the mishna is in accordance with the Rabbis, and we would learn from it that the <i>halakha</i> is in accordance with them. But the reading and its explanation do not seem [correct] to me; for it would be an unattributed [ruling] and afterward a dispute, and the <i>halakha</i> is not in accordance with the unattributed [ruling]. And it seems to me that this is the reading: “And if you would say [it teaches it] to make the unattributed [ruling] in accordance with the Rabbis, and [regarding] an individual and many, the <i>halakha</i> is in accordance with the many – it is obvious. Lest you say,” etc. And this is its explanation: And if you would say [that] he taught this latter clause to teach us that the unattributed [ruling] above is an unattributed [ruling] of the Rabbis, and [regarding] an individual and many, the <i>halakha</i> is in accordance with the many – it is obvious that the unattributed [ruling] is of the many; since Rabbi taught it unattributed, and we do not find an individual who said so, that we should say it is so-and-so.",
+   "h": "ae391521"
+  },
+  "30b:17:1": {
+   "he": "מהו דתימא כו' - קמשמע לן מדמהדר רבי ושנאה בלשון חכמים שמע מינה דהלכה כסתם ראשון ואף על פי שמחלוקת ר' ישמעאל בצדו:",
+   "en": "<b>Lest you say, etc.</b> – it teaches us: since Rabbi went back and taught it in the language of the Sages, conclude from it that the <i>halakha</i> is in accordance with the first unattributed [ruling], even though the dispute of Rabbi Yishmael is beside it.",
+   "h": "3252bbc6"
+  },
+  "30b:18:1": {
+   "he": "פנקס - לוחין שכותבין בהן הגלחים:",
+   "en": "<b>A notebook</b> – tablets on which barbers write.",
+   "h": "fa3764d5"
+  },
+  "30b:18:2": {
+   "he": "אציליו - איישיל\"ש:",
+   "en": "<b>Its armpits</b> – (Old French: <i>aiseles</i>).",
+   "h": "7446d18c"
+  },
+  "30b:18:3": {
+   "he": "שמא יהרוג את אמו - שבית הרחם אינו רחב להוציא רעי הנאסף בו:",
+   "en": "<b>Lest it kill its mother</b> – for the womb is not wide enough to let out the excrement that gathers in it.",
+   "h": "0dffe293"
+  },
+  "30b:18:4": {
+   "he": "נפתח הסתום - פיו:",
+   "en": "<b>The closed one opens</b> – its mouth.",
+   "h": "a67d09ad"
+  },
+  "30b:18:5": {
+   "he": "ונסתם הפתוח - טבור:",
+   "en": "<b>And the open one closes</b> – the navel.",
+   "h": "dd241282"
+  },
+  "30b:21:1": {
+   "he": "ת\"ש בסוד אלוה עלי אהלי - והא אוקמיה בירחי לידה מדכתיב כירחי קדם:",
+   "en": "<b>Come and hear: “When the counsel of God was upon my tent”</b> – and he established it in the months of pregnancy, since it is written: “as in the months of old” (Job 29:2).",
+   "h": "47cd5aed"
+  },
+  "30b:24:1": {
+   "he": "ולא נשבע למרמה - שקיים שבועתו לשמור את התורה דאי בשבועה בעלמא אטו משום דלא נשבע למרמה חשיב להו בעולין בהר ה':",
+   "en": "<b>“And he has not sworn deceitfully”</b> – that he fulfilled his oath to observe the Torah. For if [it means] a mere oath, would he count them among those who ascend the mountain of the Lord because he did not swear deceitfully?",
+   "h": "ec13bd97"
+  },
+  "31a:1:1": {
+   "he": "מאי קרא - דמשביעין אותו ביום הלידה:",
+   "en": "<b>What is the verse?</b> – that they make him take an oath on the day of birth.",
+   "h": "47ee8827"
+  },
+  "31a:1:2": {
+   "he": "נזרך - לשון נזירות דהיינו נדר דדמי לשבועה:",
+   "en": "<b>Your crown [<i>nizrekh</i>]</b> – an expression of naziriteship, that is, a vow, which resembles an oath.",
+   "h": "2eed8793"
+  },
+  "31a:2:1": {
+   "he": "למה ולד דומה:",
+   "en": "To what is a child comparable?",
+   "h": "71d63497"
+  },
+  "31a:5:1": {
+   "he": "רקמתי - היינו יצירה ראשונה וכתיב בתחתיות דהיינו מדור תחתון:",
+   "en": "<b>“I was woven”</b> – that is the first formation; and it is written: “in the lowest parts [of the earth]” (Psalms 139:15), that is, the lower chamber.",
+   "h": "069b31a3"
+  },
+  "31a:6:1": {
+   "he": "חבלי - צערה:",
+   "en": "<b>Her pangs</b> – her pain.",
+   "h": "7277b4f9"
+  },
+  "31a:6:2": {
+   "he": "דרך תשמישן - האיש פניו למטה כן זכר נולד פניו למטה ונקבה פניה למעלה הילכך נקבה צריכה להתהפך דהא כשהיא במעי אמה פניה למטה כדאמרינן לעיל [ראשו לו בין ברכיו] אבל זכר אין צריך להתהפך:",
+   "en": "<b>The manner of their relations</b> – the man’s face is downward; so a male is born with its face downward, and a female, her face upward. Therefore a female needs to turn over; for when she is in her mother’s innards, her face is downward, as we said above [its head between its knees]. But a male does not need to turn over.",
+   "h": "ecb96e93"
+  },
+  "31a:7:1": {
+   "he": "קשה לאשה וקשה לולד - מפני שדר במדור התחתון. קשה לאשה לא ידענא למאי: זרע מלבן את הולד מגיעוליו:",
+   "en": "<b>Difficult for the woman and difficult for the child</b> – because it dwells in the lower chamber. “Difficult for the woman,” I do not know for what. Semen whitens the child from its filth.",
+   "h": "97fb71c8"
+  },
+  "31a:7:2": {
+   "he": "מזורז - חזק ובריא:",
+   "en": "<b>Energetic</b> – strong and healthy.",
+   "h": "061f0a25"
+  },
+  "31a:8:1": {
+   "he": "ליום תשעים - לשליש ימים הוי חיותו:",
+   "en": "<b>On the ninetieth day</b> – at a third of the days is its viability.",
+   "h": "663f3cb1"
+  },
+  "31a:8:2": {
+   "he": "מנא ידע - הא לא ידע אימת מעברה:",
+   "en": "<b>How does he know?</b> – but he does not know when she conceived.",
+   "h": "e4826e75"
+  },
+  "31a:9:1": {
+   "he": "קלסתר - זיו:",
+   "en": "<b>Features</b> – radiance.",
+   "h": "b149e247"
+  },
+  "31a:9:2": {
+   "he": "מראה העין - שאע\"פ שנבראת העין מן האב והאם אינו רואה תדע שהרי המת יש לו עינים ויש לו שפתים ויש לו אזנים ואינו רואה ולא שומע ולא מדבר:",
+   "en": "<b>The sight of the eye</b> – for even though the eye is created from the father and the mother, it does not see. Know [that this is so], for the dead has eyes and has lips and has ears, and he does not see and does not hear and does not speak.",
+   "h": "17a2c574"
+  },
+  "31a:10:1": {
+   "he": "פוץ מילחא - השלך המלח מן הבשר ושוב אינו ראוי אלא לכלבים כך הנשמה היא מלח לגוף לקיימו כיון שהלכה אז מסריח הגוף:",
+   "en": "<b>Throw out the salt</b> – cast the salt from the meat, and it is then fit only for dogs. So the soul is salt for the body, to preserve it; once it has gone, then the body putrefies.",
+   "h": "d3ea2a69"
+  },
+  "31a:12:1": {
+   "he": "עולה למעלה - כדתני לעיל אחרונים דר במדור העליון:",
+   "en": "<b>It rises upward</b> – as it taught above: the last dwells in the upper chamber.",
+   "h": "0fb23e0c"
+  },
+  "31a:13:1": {
+   "he": "כולין עולין למין אחד - זרע האב והאם נעשין בריה אחת:",
+   "en": "<b>All of them rise as one kind</b> – the semen of the father and the mother become one creature.",
+   "h": "754e2bbe"
+  },
+  "31a:14:1": {
+   "he": "צבע - כמה סממנין צריך לצבע שחור קליפת עץ וטחינת ריחיים של נפחים וכמה דברים וכולן נעשין שחור ואינו יכול לצובעו ביורה אחת משנים ושלשה גוונים בשנים ושלשה מקומות:",
+   "en": "<b>A dyer</b> – how many substances are needed for black dye: tree bark and the grinding of the smiths’ millstones and several things, and all of them become black. And he cannot dye it in one vat with two or three colors in two or three places.",
+   "h": "a63968f4"
+  },
+  "31a:14:2": {
+   "he": "כל אחד ואחד עולה למינו - לובן מן האיש ושחור מן האשה:",
+   "en": "<b>Each and every one rises to its own kind</b> – white from the man and black from the woman.",
+   "h": "9fb30b5c"
+  },
+  "31a:15:1": {
+   "he": "כי אנפת בי - מפני שכעסת עלי אני מודה לך שלטובתי היה:",
+   "en": "<b>“For You were angry with me”</b> – because You were angry with me, I thank You, for it was for my good.",
+   "h": "9747c1c2"
+  },
+  "31a:16:1": {
+   "he": "ישב לו קוץ - ברגלו לאחד מהם ולא יכול לצאת:",
+   "en": "<b>A thorn lodged</b> – in the foot of one of them, and he could not go out.",
+   "h": "0130eef4"
+  },
+  "31a:17:1": {
+   "he": "לבדו - הוא לבדו יודע שהוא נס אבל בעל הנס אינו מכירו:",
+   "en": "<b>“Alone”</b> – He alone knows that it is a miracle, but the one for whom the miracle is performed does not recognize it.",
+   "h": "cbe9dc12"
+  },
+  "31a:18:1": {
+   "he": "ארחי - תשמיש כמו דרך גבר בעלמה (משלי ל׳:י״ט):",
+   "en": "<b>“My path”</b> – relations, like “the way of a man with a maiden” (Proverbs 30:19).",
+   "h": "1e9e507f"
+  },
+  "31a:18:2": {
+   "he": "ורבעי - תשמיש לשון לרבעה:",
+   "en": "<b>“And my lying down”</b> – relations, an expression of “to lie down with it.”",
+   "h": "f397ec4e"
+  },
+  "31a:18:3": {
+   "he": "זרית - ביררת בנפה שקורין וו\"ן כמו (ישעיהו ל) ברחת ובמזרה:",
+   "en": "<b>“You have winnowed”</b> – you have sifted with a sieve, which is called (Old French: <i>van</i>), like “with the shovel and with the fan” (Isaiah 30:24).",
+   "h": "e05c8ff4"
+  },
+  "31a:18:4": {
+   "he": "הברור - קלי\"ר בלע\"ז:",
+   "en": "<b>The pure [grain]</b> – (Old French: <i>cler</i>?).",
+   "h": "9efa4bc6"
+  },
+  "31a:19:1": {
+   "he": "ותזרני - חסר א' לשון מזרה:",
+   "en": "<b>“And You girded me”</b> – lacking an <i>alef</i>, an expression of a winnowing fan.",
+   "h": "e4d759db"
+  },
+  "31a:19:2": {
+   "he": "ותאזרני - לשון חגירת כח במתנים:",
+   "en": "<b>“And You girded me” [<i>va-te’azreni</i>]</b> – an expression of girding strength on the loins.",
+   "h": "7fda7ef2"
+  },
+  "31a:19:3": {
+   "he": "זיריתני - מן הברור ואח\"כ זירזתני:",
+   "en": "<b>You winnowed me</b> – from the pure [grain], and afterward You strengthened me.",
+   "h": "0243b066"
+  },
+  "31a:20:1": {
+   "he": "רביעיותיהם - עונת תשמישן:",
+   "en": "<b>Their lyings down</b> – the time of their relations.",
+   "h": "1043dc93"
+  },
+  "31a:22:1": {
+   "he": "הוא - קודשא בריך הוא סייעה שנטה חמורו של יעקב לאהל לאה ואותו הלילה של האחרות היה:",
+   "en": "<b>He</b> – the Holy One, Blessed be He, helped her, that Jacob’s donkey turned to the tent of Leah; and that night was of the others.",
+   "h": "5395cd8b"
+  },
+  "31a:24:1": {
+   "he": "ולא פירשו - את הדבר מנלן:",
+   "en": "<b>And they did not explain</b> – from where do we derive the matter?",
+   "h": "a71f7859"
+  },
+  "31a:24:2": {
+   "he": "זכרים בנקבות - בני לאה:",
+   "en": "<b>Males with females</b> – the sons of Leah.",
+   "h": "14103e4a"
+  },
+  "31a:24:3": {
+   "he": "נקבות בזכרים - ואת דינה בתו משום הך דרשה איש מזריע תחלה יולדת נקבה:",
+   "en": "<b>Females with males</b> – “and Dinah his daughter,” because of this exposition: [if] the man emits seed first, she gives birth to a female.",
+   "h": "e5a94f67"
+  },
+  "31b:1:1": {
+   "he": "שמשהין עצמן - מלהזריע:",
+   "en": "<b>Who restrain themselves</b> – from emitting seed.",
+   "h": "1b509dad"
+  },
+  "31b:1:2": {
+   "he": "יכולני - שישהא עצמו מלהזריע:",
+   "en": "<b>I could</b> – that he restrains himself from emitting seed.",
+   "h": "d841e563"
+  },
+  "31b:1:3": {
+   "he": "יבעול וישנה - שמתוך תאות בעילה ראשונה תהא מזרעת ונהי נמי דתזריע אחריו תקדום הזרעתה בבעילה שניה:",
+   "en": "<b>He should have intercourse and repeat</b> – for through the desire of the first intercourse she will emit seed; and granted that she emits seed after him, her emission will precede [his] in the second intercourse.",
+   "h": "b44996af"
+  },
+  "31b:2:1": {
+   "he": "בעון - על ידי דם נדה שהוא סימן להריון כדקיימא לן (כתובות דף י:) כל אשה שדמיה מרובין בניה מרובין והוא מביאו לידי עון וקדייק ר' יצחק בעון שסמוך לעון נדות שהוא מוזהר לפרוש הימנה:",
+   "en": "<b>“In iniquity”</b> – by means of menstrual blood, which is a sign of pregnancy, as we hold (Ketubot 10b): any woman whose blood is abundant, her children are abundant; and it brings him to iniquity. And Rabbi Yitzḥak infers “in iniquity” [as referring to] what is close to the iniquity of menstruation, from which he is warned to separate from her.",
+   "h": "22507ee1"
+  },
+  "31b:3:1": {
+   "he": "ובחטא - לשון טבילה וטהרה כדמפרש. וה\"ק על ידי דם נדות שהוא מביא לידי עון חוללתי שהוא גרם לי שנבראתי וכשנתחטאת אמי ממנו יחמתני:",
+   "en": "<b>“And in sin”</b> – an expression of immersion and purification, as it explains. And this is what it is saying: by means of menstrual blood, which brings to iniquity, I was brought forth, for it caused me to be created; and when my mother purified herself from it, she conceived me.",
+   "h": "5a793589"
+  },
+  "31b:5:1": {
+   "he": "כר - מנחה דהיינו סימן שלום:",
+   "en": "<b>A loaf [<i>kar</i>]</b> – a gift, which is a sign of peace.",
+   "h": "847abbdd"
+  },
+  "31b:7:1": {
+   "he": "נקיה - חסרה כמו (ב\"ק דף מא.) יצא פלוני נקי מנכסיו:",
+   "en": "<b>Clean [<i>neki’a</i>]</b> – lacking, like (Bava Kamma 41a) “so-and-so went out clean of his property.”",
+   "h": "8bcf7a4d"
+  },
+  "31b:7:2": {
+   "he": "עד דאמרה מזוני - שיודעת להתפלל:",
+   "en": "<b>Until she says, “Food”</b> – that she knows to pray.",
+   "h": "ba561145"
+  },
+  "31b:7:3": {
+   "he": "נקבה - כשתנקוב ותפרש שכרך ואתנה. ונקבה נמי הכי דרשינן:",
+   "en": "<b>Female [<i>nekeva</i>]</b> – when you specify [<i>tikov</i>] and explain your wage, I will give it. And <i>nekeva</i> too we expound thus.",
+   "h": "42703652"
+  },
+  "31b:8:1": {
+   "he": "לפיכך תביא קרבן - שבועת ביטוי חטאת:",
+   "en": "<b>Therefore she brings an offering</b> – a sin offering for an oath of utterance.",
+   "h": "22718ff7"
+  },
+  "31b:9:1": {
+   "he": "מזידה היא - ואין כאן קרבן דהא ונעלם כתיב בשבועת ביטוי:",
+   "en": "<b>She is intentional</b> – and there is no offering here, for “and it is hidden” is written regarding an oath of utterance.",
+   "h": "ebfb5171"
+  },
+  "31b:9:2": {
+   "he": "ובחרטה תליא - לפתוח לה בחרטה ויתיר לה חכם שבועתה אבל קרבן אינו עוקר ומתיר שבועתה:",
+   "en": "<b>And it depends on regret</b> – to open [an annulment] for her through regret, and a Sage releases her oath. But an offering does not uproot and release her oath.",
+   "h": "27cf6dd3"
+  },
+  "31b:9:3": {
+   "he": "ועוד קרבן שבועה בעי אתויי - כשבה או שעירה והאי עוף הוא:",
+   "en": "<b>And furthermore, the offering for an oath requires bringing</b> – a ewe or a she-goat; and this is a bird.",
+   "h": "e5e0be4a"
+  },
+  "31b:10:1": {
+   "he": "מתחרטת לשבעה - ומתאוה לתשמיש בעלה כדי שתחזור ותתעבר זכר:",
+   "en": "<b>She regrets on the seventh</b> – and desires relations with her husband, so that she may again conceive a male.",
+   "h": "06282085"
+  },
+  "31b:11:1": {
+   "he": "מפני מה מילה לשמונה - ולא לשבעה:",
+   "en": "<b>Why is circumcision on the eighth</b> – and not on the seventh?",
+   "h": "e9f7386e"
+  },
+  "31b:11:2": {
+   "he": "שלא יהיו הכל שמחין - שאוכלין ושותין בסעודה ואביו ואמו עצבים שאסורין בתשמיש:",
+   "en": "<b>So that not all should be rejoicing</b> – eating and drinking at the feast, while his father and mother are saddened, for they are forbidden in relations.",
+   "h": "f4d8d3fd"
+  },
+  "31b:12:1": {
+   "he": "נדה שבעה - לאו ביולדת קאי:",
+   "en": "<b>A menstruating woman, seven</b> – it does not refer to one who gave birth.",
+   "h": "d6eacbf5"
+  },
+  "31b:12:2": {
+   "he": "מפני שאדם רגיל באשתו - כל שעה שירצה:",
+   "en": "<b>Because a man is accustomed to his wife</b> – whenever he wishes,",
+   "h": "52218497"
+  },
+  "31b:12:3": {
+   "he": "קץ בה - מאוסה עליו. אמרה תורה כל שעה שתראה תהא טמאה שבעה כדי שלא יהא רגיל בה ותתחבב עליו:",
+   "en": "<b>He is weary of her</b> – she is repulsive to him. The Torah said: whenever she sees, she will be impure seven [days], so that he not be accustomed to her, and she will be dear to him.",
+   "h": "ad699344"
+  },
+  "31b:13:1": {
+   "he": "מחזר על האשה - אדם פנוי מבקש ומחזר עד שנושא:",
+   "en": "<b>Goes around after the woman</b> – an unmarried man seeks and goes around until he marries.",
+   "h": "e8eb5e24"
+  },
+  "31b:14:1": {
+   "he": "פניו למטה - בשעת תשמיש:",
+   "en": "<b>His face downward</b> – at the time of relations.",
+   "h": "60c7e067"
+  },
+  "31b:14:2": {
+   "he": "זהו ממקום שנברא - מסתכל באדמה שנוצר ממנה והיא מסתכלת בו שנוצרה הימנו:",
+   "en": "<b>This is from the place where he was created</b> – he looks at the earth from which he was formed, and she looks at him, from whom she was formed.",
+   "h": "f67c0f05"
+  },
+  "31b:15:1": {
+   "he": "מקבל פיוס - נוח לרצות:",
+   "en": "<b>Accepts appeasement</b> – easy to placate.",
+   "h": "19eb5aa4"
+  },
+  "31b:15:2": {
+   "he": "זה ממקום שנברא - אדמה. עפר תיחוח נוח ליבטל אבל בשר ועצמות קשין:",
+   "en": "<b>This is from the place where he was created</b> – earth; loose soil is easily nullified, but flesh and bones are hard.",
+   "h": "0cda66b5"
+  },
+  "31b:16:1": {
+   "he": "עצם - כשמכין בו קולו נשמע אבל קרקע כשמכין בו אין קולו נשמע:",
+   "en": "<b>Bone</b> – when one strikes it, its sound is heard; but earth, when one strikes it, its sound is not heard.",
+   "h": "f03a05e3"
+  },
+  "31b:18:1": {
+   "he": "מתני' בנות כותים נדות מעריסתן - מקטנותן. ובגמרא מפרש טעמא:",
+   "en": "<b>Mishna: The daughters of the Samaritans are menstruating women from their cradle</b> – from their infancy. And in the Gemara it explains the reason.",
+   "h": "3018a052"
+  },
+  "31b:18:2": {
+   "he": "תחתון כעליון - מפרש בגמ':",
+   "en": "<b>The lower is like the upper</b> – it is explained in the Gemara.",
+   "h": "4b391c1d"
+  },
+  "31b:19:1": {
+   "he": "והן יושבות על כל דם ודם - כלומר להכי הוו בועלי נדות משום דכל דם שרואות בין אדום בין ירוק יושבות עליו ימי נדות וזו תקלה היא להם שאם רואה דם ירוק היום מתחלת למנות ששה והוא אם תראה באותם ימי נדות דם אדום אינה מונה אלא מיום ראייה ראשונה ואותו דם ירוק טהור היה ומראייה שניה היא צריכה למנות:",
+   "en": "<b>And they sit [i.e., count] for each and every [kind of] blood</b> – that is to say, for this reason they are those who have intercourse with menstruating women: because for all blood that they see, whether red or green, they sit the days of menstruation for it. And this is a stumbling block for them; for if she sees green blood today, she begins to count six [more days], and if she sees red blood during those days of menstruation, she counts only from the day of the first sighting; but that green blood was pure, and she needs to count from the second sighting.",
+   "h": "3c6bd4a3"
+  },
+  "31b:20:1": {
+   "he": "אין חייבין עליה - הלובש או מתכסה באותן בגדים ונכנס למקדש פטור מקרבן או אם נגעו אותן בגדים של משכב בתרומה תולין דלא ידעינן אי נדה היא אי לא והא דאמר דמסתמא טמאות גזירה דרבנן היא:",
+   "en": "<b>One is not liable on account of her</b> – one who wears or covers himself with those garments and enters the Temple is exempt from an offering; or if those garments of lying touched <i>teruma</i>, one holds [it] in suspense; for we do not know whether she is a menstruating woman or not. And that which he said that presumably they are impure is a rabbinic decree.",
+   "h": "9ba82b13"
+  },
+  "31b:21:1": {
+   "he": "גמ' אפילו דידן נמי - אי חזיא בעריסתן טמאה דתניא לקמן (נדה דף לב.) בת יום אחד לנדה מנין תלמוד לומר ואשה:",
+   "en": "<b>Gemara: Even ours too</b> – if she sees in her cradle, she is impure; as it is taught below (Nidda 32a): From where [do we derive that] a girl one day old [is subject] to menstruation? The verse states: “And a woman.”",
+   "h": "8af825d2"
+  },
+  "31b:22:1": {
+   "he": "דאיכא מיעוטא דחזיין - בקטנותן:",
+   "en": "<b>For there is a minority who see</b> – in their infancy.",
+   "h": "cb38c2bc"
+  },
+  "31b:22:2": {
+   "he": "חיישינן למיעוטא - ומטמאינן לכולהו מעריסתן משום דדילמא חזיא:",
+   "en": "<b>We are concerned for the minority</b> – and we render all of them impure from their cradle, because perhaps she saw.",
+   "h": "ec7edfcb"
+  }
+ },
+ "review": {
+  "30b:18:2": "Old French gloss איישיל״ש rendered as aiseles – check",
+  "31a:18:3": "Old French gloss וו״ן rendered as van – check",
+  "31a:18:4": "Old French gloss קלי״ר – reading uncertain, rendered cler(?) – check",
+  "30a:2:1": "long day-count gloss (twilight arrival) – check",
+  "31a:7:1": "Rashi's own \"לא ידענא למאי\" kept as \"I do not know for what\" – check"
+ }
+}
