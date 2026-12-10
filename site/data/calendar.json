@@ -1,46 +1,8 @@
 {
   "schema": 1,
-  "calculated_at": "2026-12-09T13:31:14.495014+02:00",
+  "calculated_at": "2026-12-10T05:09:30.708661+02:00",
   "timezone": "Asia/Jerusalem",
   "days": [
-    {
-      "date": "2026-12-09",
-      "cycle": 14,
-      "day_in_cycle": 2531,
-      "tractate_id": "arakhin",
-      "tractate": {
-        "en": "Arakhin",
-        "he": "ערכין"
-      },
-      "daf": 22,
-      "label": {
-        "en": "Arakhin 22",
-        "he": "ערכין דף 22"
-      },
-      "references": [
-        "Arakhin 22a",
-        "Arakhin 22b"
-      ],
-      "source_links": [
-        "https://www.sefaria.org/Arakhin_22a",
-        "https://www.sefaria.org/Arakhin_22b"
-      ],
-      "id": "cycle-14-arakhin-22",
-      "target_shabbat": "2026-12-09",
-      "hebrew_date": "כ״ט כסלו תשפ״ז",
-      "israel": {
-        "en": "Arakhin 22",
-        "he": "ערכין דף 22"
-      },
-      "diaspora": {
-        "en": "Arakhin 22",
-        "he": "ערכין דף 22"
-      },
-      "different_readings": false,
-      "festival": null,
-      "festival_he": null,
-      "has_weekly_parashah": false
-    },
     {
       "date": "2026-12-10",
       "cycle": 14,
@@ -3417,6 +3379,44 @@
       "diaspora": {
         "en": "Meilah 18",
         "he": "מעילה דף 18"
+      },
+      "different_readings": false,
+      "festival": null,
+      "festival_he": null,
+      "has_weekly_parashah": false
+    },
+    {
+      "date": "2027-03-09",
+      "cycle": 14,
+      "day_in_cycle": 2621,
+      "tractate_id": "meilah",
+      "tractate": {
+        "en": "Meilah",
+        "he": "מעילה"
+      },
+      "daf": 19,
+      "label": {
+        "en": "Meilah 19",
+        "he": "מעילה דף 19"
+      },
+      "references": [
+        "Meilah 19a",
+        "Meilah 19b"
+      ],
+      "source_links": [
+        "https://www.sefaria.org/Meilah_19a",
+        "https://www.sefaria.org/Meilah_19b"
+      ],
+      "id": "cycle-14-meilah-19",
+      "target_shabbat": "2027-03-09",
+      "hebrew_date": "ל׳ אדר א׳ תשפ״ז",
+      "israel": {
+        "en": "Meilah 19",
+        "he": "מעילה דף 19"
+      },
+      "diaspora": {
+        "en": "Meilah 19",
+        "he": "מעילה דף 19"
       },
       "different_readings": false,
       "festival": null,
