@@ -187,7 +187,11 @@ def add_learning(output, editions, caches=None):
         html = html.replace("</head>", '<link rel="stylesheet" href="../../assets/learn.css"><script defer src="../../assets/learn-voices.js"></script>'
                             '<script defer src="../../assets/learn.js"></script></head>')
         html = html.replace('<div class="reading-actions">', '<div class="reading-actions">' + button(slug, daf, tractate, last, nxt))
-        html = html.replace('<div class="guiding-question">', button(slug, daf, tractate, last, nxt, " lh-start-main") + '<div class="guiding-question">')
+        main_anchor = '<div class="guiding-question">'
+        essence_anchor = '<section class="lesson-section ben-yehoyada">'
+        if tid == "niddah" and essence_anchor in html:
+            main_anchor = essence_anchor
+        html = html.replace(main_anchor, button(slug, daf, tractate, last, nxt, " lh-start-main") + main_anchor)
         page.write_text(html)
         pages += 1
     return pages
