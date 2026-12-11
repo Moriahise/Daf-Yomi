@@ -1,0 +1,737 @@
+{
+ "work": "rashi",
+ "masechet": "berakhot",
+ "teil": 28,
+ "range": "56-57",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-11",
+ "source": {
+  "title": "Rashi on Berakhot",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "56a:1:1": {
+   "he": "קיסר – מלך רומי והיה לו תגר עם פרסיים:",
+   "en": "<b>The Caesar</b> – the king of Rome; and he had a quarrel with the Persians.",
+   "h": "f1a83ca8"
+  },
+  "56a:1:2": {
+   "he": "מאי חזינא – מאי אראה בלילה בחלום:",
+   "en": "<b>What will I see?</b> – what will I see at night in a dream?",
+   "h": "6948901c"
+  },
+  "56a:1:3": {
+   "he": "משחרי לך פרסאי – עושים בך עבודת המלך כמו לא חמרא דחד מנהון שחרית (תרגום במדבר יו) ולשון חכמים (ספרי פ' דברים) הדבק לשחוור וישתחוו לך:",
+   "en": "<b>The Persians will press you into service</b> – they will make you do the service of the king, as in “not one donkey of theirs have I pressed into service [<i>sheḥarit</i>]” (Targum, Numbers 16:15); and in the language of the Sages (<i>Sifrei</i>, <i>Devarim</i>): “attach yourself to the one who is served, and they will bow to you.”",
+   "h": "5593342d"
+  },
+  "56a:1:4": {
+   "he": "שבור – מלך פרס:",
+   "en": "<b>Shapur</b> – the king of Persia.",
+   "h": "134756b6"
+  },
+  "56a:1:5": {
+   "he": "ושבו לך – ישללוך בשבי:",
+   "en": "<b>And will capture you</b> – they will take you captive.",
+   "h": "4909e6b4"
+  },
+  "56a:1:6": {
+   "he": "וטחנו בך קשייתא – יכופו אותך לטחון גרעיני תמרים:",
+   "en": "<b>And will make you grind date pits</b> – they will force you to grind date pits.",
+   "h": "e6eece9a"
+  },
+  "56a:2:1": {
+   "he": "פסיד עסקך – תתקלקל פרקמטיא שלך:",
+   "en": "<b>Your business will be ruined</b> – your merchandise will be spoiled,",
+   "h": "ae6bcdd8"
+  },
+  "56a:2:2": {
+   "he": "ולא אהני לך למיכל – מתוך צערך לא יטעם לך שום מאכל:",
+   "en": "<b>And you will not be able to eat</b> – from your distress, no food will taste good to you.",
+   "h": "0f334010"
+  },
+  "56a:2:3": {
+   "he": "מרווח עסקך – ומתוך שמחתך לא תתאוה לאכול שתהיה שבע בשמחתך:",
+   "en": "<b>Your business will prosper</b> – and from your joy you will not desire to eat, for you will be satisfied with your joy.",
+   "h": "f2be7f19"
+  },
+  "56a:4:1": {
+   "he": "והיא – אשתך:",
+   "en": "<b>And she</b> – your wife.",
+   "h": "937060c7"
+  },
+  "56a:5:1": {
+   "he": "לפכוחי פחדך – להפיג דאגתך:",
+   "en": "<b>To dispel your fear</b> – to dispel your worry.",
+   "h": "78784a78"
+  },
+  "56a:6:1": {
+   "he": "מרישיה – זרע רב תוציא השדה:",
+   "en": "<b>From its beginning</b> – the field will bring forth much seed.",
+   "h": "2badd129"
+  },
+  "56a:8:1": {
+   "he": "בדיינא דמלכא – אוצר שתכשיטי המלך שם ישבר על ידי גנבים ויעלילו עליך לומר שאתה גנבתם:",
+   "en": "<b>In the treasury of the king</b> – a treasure house where the king’s ornaments are will be broken into by thieves, and they will accuse you, saying that you stole them.",
+   "h": "42c4b8c1"
+  },
+  "56a:8:2": {
+   "he": "קל וחומר מינך – אם רבא נחשד כל שכן שיחשדונו וזהו וייראו ממך:",
+   "en": "<b><i>A fortiori</i> from you</b> – if Rava was suspected, all the more so they will suspect us; and this is “and they shall fear you.”",
+   "h": "783b69ee"
+  },
+  "56a:9:1": {
+   "he": "חסא – חזרת:",
+   "en": "<b>Lettuce</b> – lettuce.",
+   "h": "9bf7fff1"
+  },
+  "56a:9:2": {
+   "he": "עיף עסקך – כפול בריוח כחזרת שהיא רחבה וכפולה:",
+   "en": "<b>Your business will be doubled</b> – double in profit, like lettuce, which is broad and doubled.",
+   "h": "d3a30730"
+  },
+  "56a:9:3": {
+   "he": "מריר עסקך – שנאוי לכל ומר יהיה הסחורה שלך:",
+   "en": "<b>Your business will be bitter</b> – your merchandise will be hateful to all and bitter.",
+   "h": "739a8a5b"
+  },
+  "56a:11:1": {
+   "he": "חביתא – הם היו משתכרים ביין:",
+   "en": "<b>A barrel</b> – they made their living with wine.",
+   "h": "d884d4b8"
+  },
+  "56a:11:2": {
+   "he": "חלי עסקך – מתוק כלומר שתתן סחורתך בזול:",
+   "en": "<b>Your business will be sweet</b> – sweet; that is to say, that you will give your merchandise cheaply.",
+   "h": "ea55119a"
+  },
+  "56a:12:1": {
+   "he": "דקדחי – גדלה:",
+   "en": "<b>That was pierced</b> – large.",
+   "h": "ebb78163"
+  },
+  "56a:12:2": {
+   "he": "עשיק עסקך – ביוקר תמכרנו כמו עשיק לגבך (ב\"מ ד' נב.):",
+   "en": "<b>Your business will be oppressive</b> – you will sell it dearly, as in “it is oppressive to you” (Bava Metzia 52a).",
+   "h": "e83496a4"
+  },
+  "56a:12:3": {
+   "he": "לרבא א\"ל קאוי עסקך – לשון קהוי הכל ישנאוהו:",
+   "en": "<b>To Rava he said: Your business will be blunted</b> – an expression of being blunted: all will hate it.",
+   "h": "6590fc4f"
+  },
+  "56a:13:1": {
+   "he": "מתבעי עסקך – יתבקש עסקך ויחזרו אחריו לקנות:",
+   "en": "<b>Your business will be sought</b> – your business will be sought, and they will pursue it to buy.",
+   "h": "25c55706"
+  },
+  "56a:14:1": {
+   "he": "דקאי אאיסדן – מראשותיו כדמתרגמינן מראשותיו אסדוהי (בראשית כח):",
+   "en": "<b>That stood at your head</b> – at his head, as we translate “at his head” <i>isadohi</i> (Genesis 28:11).",
+   "h": "19d6216e"
+  },
+  "56a:14:2": {
+   "he": "מלכא הוית – ראש ישיבה הדורש דרשות והמתורגמן עומד עליו באמורא להשמיע בקול רם לרבים כקול חמור הנוער:",
+   "en": "<b>You will be a king</b> – a head of the academy who delivers discourses, and the interpreter stands over him as the <i>amora</i> to make [the words] heard in a loud voice to the many, like the voice of a braying donkey.",
+   "h": "b12b3cbe"
+  },
+  "56a:14:3": {
+   "he": "וי\"ו דפטר חמור גהיט מתפילך – בפרשת והיה כי יביאך וכל פטר חמר תפדה בשה והוא חסר וי\"ו ובתפילין של רבא כתבו הכותב מלא ואח\"כ מחקו והיינו גהיט מחוק:",
+   "en": "<b>The <i>vav</i> of “firstling of a donkey” is erased from your tefillin</b> – in the passage “And it shall be when He brings you”: “and every firstling of a donkey you shall redeem with a lamb,” and it is lacking a <i>vav</i>; and in Rava’s tefillin the scribe wrote it full, and afterward erased it; and this is “erased.”",
+   "h": "6d6aafdf"
+  },
+  "56a:15:1": {
+   "he": "דשא ברייתא – דלת חיצון שבבית:",
+   "en": "<b>The outer door</b> – the outer door of the house.",
+   "h": "68172981"
+  },
+  "56a:15:2": {
+   "he": "אתתך מתה – השומרת את הבית:",
+   "en": "<b>Your wife will die</b> – who guards the house.",
+   "h": "16c8d051"
+  },
+  "56a:15:3": {
+   "he": "ככי – שינים הפנימיות שקורין משילאר\"י:",
+   "en": "<b>Molars</b> – the inner teeth, which are called (Old French: <i>maiselers</i>).",
+   "h": "8e6ef0f3"
+  },
+  "56a:15:4": {
+   "he": "תרתי נשי מגרשת – שאשתו של אדם קרויה יונה דכתיב יונתי תמתי:",
+   "en": "<b>You will divorce two wives</b> – for a person’s wife is called a dove, as it is written: “my dove, my undefiled.”",
+   "h": "04044768"
+  },
+  "56a:15:5": {
+   "he": "תרין קולפי בלעת – מכת מקל עב בראשו כראשי לפתות:",
+   "en": "<b>You will swallow two blows</b> – the blow of a thick stick on his head, like the heads of turnips.",
+   "h": "cd50e6a8"
+  },
+  "56a:16:1": {
+   "he": "בלא מצרים – נחלה בלא מצרים כלומר קרקעות רחבים ורבים:",
+   "en": "<b>Without borders</b> – an estate without borders; that is to say, broad and many lands.",
+   "h": "e255fca6"
+  },
+  "56a:16:2": {
+   "he": "וכסיין אבקיה – כסוי עפר הפורח ממפולת החומה:",
+   "en": "<b>And its dust covered it</b> – the covering of the dust that flies from the collapse of the wall.",
+   "h": "17e3ac67"
+  },
+  "56a:16:3": {
+   "he": "ונתר מוקרי – נשר מוחו:",
+   "en": "<b>And his brain fell out</b> – his brain fell out.",
+   "h": "aec682bc"
+  },
+  "56a:16:4": {
+   "he": "אודרא מבי סדיא – המוכין יוצאין מן הכר שבמראשותיו:",
+   "en": "<b>Stuffing from the pillow</b> – the stuffing comes out of the pillow that is at his head.",
+   "h": "1004fc27"
+  },
+  "56a:16:5": {
+   "he": "הללא מצראה – הלל שאנו קורין בפסח לפי שיש הלל אחר הקרוי הלל הגדול קורין לזה הלל המצרי:",
+   "en": "<b>The Egyptian <i>Hallel</i></b> – the <i>Hallel</i> that we read on Passover; because there is another <i>Hallel</i> called the Great <i>Hallel</i>, they call this one the Egyptian <i>Hallel</i>.",
+   "h": "27c54b8e"
+  },
+  "56a:16:6": {
+   "he": "ניסי מתרחשי לך – שע\"י נסים נקרא ניסן שעל כל צרה הבאה לישראל אומרים אותו על גאולתן:",
+   "en": "<b>Miracles will be performed for you</b> – for because of miracles it is called Nisan; for over every trouble that comes upon Israel, they say it over their redemption.",
+   "h": "67ff4dd7"
+  },
+  "56a:17:1": {
+   "he": "הוה קא אזיל – בר הדיא בהדיה דרבא:",
+   "en": "<b>He was going</b> – Bar Hedya, with Rava,",
+   "h": "c6782bd7"
+  },
+  "56a:17:2": {
+   "he": "בארבא – בספינה:",
+   "en": "<b>On a boat</b> – on a ship.",
+   "h": "1d4fb0e3"
+  },
+  "56a:17:3": {
+   "he": "אמר בהדי גברא דמתרחיש ליה ניסא למה לי – שמא כאן יארע לו הנס שתטבע הספינה והוא ינצל:",
+   "en": "<b>He said: Why do I need [to be] with a man for whom a miracle will be performed?</b> – perhaps here the miracle will happen to him: that the ship will sink and he will be saved.",
+   "h": "a26f72f3"
+  },
+  "56a:17:4": {
+   "he": "בדידך קיימא – בך הוא תלוי הפתרון אם לטובה אם לרעה והפכת לי לרעה:",
+   "en": "<b>It depends on you</b> – the interpretation depends on you, whether for good or for bad; and you turned it for me to bad.",
+   "h": "6b04839b"
+  },
+  "56a:17:5": {
+   "he": "אשתו של רבא – בת רב חסדא היתה:",
+   "en": "<b>Rava’s wife</b> – she was the daughter of Rav Ḥisda.",
+   "h": "edd9a944"
+  },
+  "56a:19:1": {
+   "he": "טורזינא דמלכא – שומר אוצר המלך:",
+   "en": "<b>The king’s treasurer</b> – the guardian of the king’s treasury.",
+   "h": "832a220f"
+  },
+  "56a:19:2": {
+   "he": "נפל תכלא – תולע:",
+   "en": "<b>A worm fell</b> – a worm.",
+   "h": "9463b4e7"
+  },
+  "56b:1:1": {
+   "he": "שיראי דמלכא – מעילים של מלך:",
+   "en": "<b>The king’s silks</b> – the king’s cloaks.",
+   "h": "eef00538"
+  },
+  "56b:1:2": {
+   "he": "דאצטליק – נחלק לב' ודוגמתו בהעור והרוטב (דף קכד.) דצלקי מצלק:",
+   "en": "<b>That was split</b> – it was divided in two; and its counterpart in [the chapter] <i>HaOr VehaRotev</i> (124a): “split, it is split.”",
+   "h": "99f1aefa"
+  },
+  "56b:2:1": {
+   "he": "יעצו עליך רעה – והם הלחיים פה שיעץ עליך רעה:",
+   "en": "<b>They will plot evil against you</b> – and they are the cheeks; the mouth that plotted evil against you.",
+   "h": "1974c899"
+  },
+  "56b:3:1": {
+   "he": "חרון אף – ניכר בחוטם שמתחמם ומוציא הבל על כן הוא קרוי חרון אף:",
+   "en": "<b>Burning anger</b> – it is recognizable in the nose, which heats up and emits vapor; therefore it is called “burning of the nose.”",
+   "h": "07333458"
+  },
+  "56b:3:2": {
+   "he": "לא תצטרך למעשה ידיך – שתתעשר:",
+   "en": "<b>You will not need the work of your hands</b> – for you will become rich.",
+   "h": "7fa94507"
+  },
+  "56b:3:3": {
+   "he": "באדרותא מיתת – בכבוד ובהדר תמות:",
+   "en": "<b>You will die in glory</b> – in honor and in splendor you will die.",
+   "h": "8f17e3a6"
+  },
+  "56b:4:1": {
+   "he": "אמו בעל – דומיא דשמן שהוא בתוך הזית השקה את אמו:",
+   "en": "<b>He had relations with his mother</b> – similar to oil, which is inside the olive: he watered his mother.",
+   "h": "63eadaf0"
+  },
+  "56b:4:2": {
+   "he": "קטיף לי כוכבא – עקרתי כוכב בחלום:",
+   "en": "<b>I plucked a star</b> – I uprooted a star in a dream.",
+   "h": "b6025040"
+  },
+  "56b:4:3": {
+   "he": "גנבת – שנמשלו לכוכבים:",
+   "en": "<b>You stole</b> – [Israelites], who are likened to stars.",
+   "h": "89fb2eb3"
+  },
+  "56b:4:4": {
+   "he": "טונא דאסא – טולא דאסא:",
+   "en": "<b>The shade of a myrtle</b> – the shade of a myrtle.",
+   "h": "5e3eb7f4"
+  },
+  "56b:4:5": {
+   "he": "נערה המאורסה – היו רגילין לעשות לה חופה של הדס בכניסתה לחופה וקורין לה הינומא כדאמרינן בכתובות (דף טו:) שיצאתה בהינומא וראשה פרוע:",
+   "en": "<b>A betrothed young woman</b> – they were accustomed to make for her a canopy of myrtle upon her entry to the wedding canopy, and they call it <i>hinuma</i>, as we say in Ketubot (15b): that she went out with a <i>hinuma</i> and her hair uncovered.",
+   "h": "03b8b56d"
+  },
+  "56b:5:1": {
+   "he": "שכבי משלחת – מתים הפשטת:",
+   "en": "<b>You stripped the dead</b> – you stripped the dead.",
+   "h": "b2e988f9"
+  },
+  "56b:6:1": {
+   "he": "אם כן – דלית לך התם נכסי ואבוך לא שכיב התם:",
+   "en": "<b>If so</b> – that you have no property there, and your father did not die there,",
+   "h": "118fc94e"
+  },
+  "56b:6:2": {
+   "he": "קפא – דאמרי לך היא כשורא שבלשון פרס ויון קורין לכשורא קפא:",
+   "en": "<b><i>Kapa</i></b> – which they told you is a beam; for in the language of Persia and Greece they call a beam <i>kapa</i>.",
+   "h": "67f60a4c"
+  },
+  "56b:6:3": {
+   "he": "דיקא – הוא עשרה שבלשון יוני קורין לעשרה דיקא והכי אמרי לך יש לך ממון בקורה עשירית:",
+   "en": "<b><i>Dika</i></b> – it is ten; for in the Greek language they call ten <i>dika</i>. And so they told you: you have money in the tenth beam.",
+   "h": "9217a193"
+  },
+  "56b:6:4": {
+   "he": "דריש עשרה – קורה שבראש עשרה:",
+   "en": "<b>At the head of ten</b> – the beam that is at the head of ten.",
+   "h": "b1ba90f0"
+  },
+  "56b:8:1": {
+   "he": "שלש שלומות הם – שלש חלומות המבשרים שלום:",
+   "en": "<b>There are three “peaces”</b> – three dreams that herald peace.",
+   "h": "8580e7ee"
+  },
+  "56b:8:2": {
+   "he": "ופרשו כאשר בסיר – אלמא פורענותא היא:",
+   "en": "<b>“And they spread it as in the pot”</b> – evidently it is punishment.",
+   "h": "7f536667"
+  },
+  "56b:14:1": {
+   "he": "ובכל קנינך – לשון מרובה הוא אף קנים הרבה קנה של בינה הוא:",
+   "en": "<b>“And with all your acquisition [<i>kinyankha</i>]”</b> – it is an expression of abundance; even many reeds [<i>kanim</i>] – it is an acquisition of understanding.",
+   "h": "f0588e8b"
+  },
+  "56b:14:2": {
+   "he": "קרא קורא קירא קניא – קרא דלעת כדאמרינן לקמן הרואה דלועין בחלום ירא שמים הוא לשון דלו עיני למרום (ישעיהו ל״ח:י״ד):",
+   "en": "<b><i>Kara</i>, <i>kora</i>, <i>kira</i>, <i>kanya</i></b> – <i>kara</i> is a gourd, as we say below: one who sees gourds in a dream is God-fearing – an expression of “my eyes are lifted [<i>dalu</i>] on high” (Isaiah 38:14).",
+   "h": "5f1e1ca3"
+  },
+  "56b:14:3": {
+   "he": "קורא – רך הגדל בענפי הדקל בכל שנה כדרך שאר אילנות ולשנה שניה הוא מתקשה ונעשה עץ:",
+   "en": "<b><i>Kora</i></b> – the soft [part] that grows in the branches of the palm each year, in the manner of other trees; and in the second year it hardens and becomes wood.",
+   "h": "3d173481"
+  },
+  "56b:14:4": {
+   "he": "קירא – שעוה:",
+   "en": "<b><i>Kira</i></b> – wax.",
+   "h": "ae3b1618"
+  },
+  "56b:14:5": {
+   "he": "קניא – קנה:",
+   "en": "<b><i>Kanya</i></b> – reed.",
+   "h": "7f268d16"
+  },
+  "56b:16:1": {
+   "he": "האוכל מבשרו – בחלום:",
+   "en": "<b>One who eats of its flesh</b> – in a dream.",
+   "h": "e6485bf5"
+  },
+  "56b:18:1": {
+   "he": "בין ברדוף – כשהוא רץ:",
+   "en": "<b>Whether [the camel is] pursuing</b> – when he is running.",
+   "h": "cb24dce8"
+  },
+  "56b:19:1": {
+   "he": "גם עלה – קרוב לנוטריקון של גמל:",
+   "en": "<b>“Gam aloh” [“also bring up”]</b> – close to an acronym of <i>gamal</i> [camel].",
+   "h": "0064ef7a"
+  },
+  "56b:20:1": {
+   "he": "פלא נעשה לו – כמו שנעשה לפינחס כדאמרינן בסנהדרין (דף פב:):",
+   "en": "<b>A wonder is performed for him</b> – as was performed for Pinḥas, as we say in Sanhedrin (82b).",
+   "h": "ace7f8f5"
+  },
+  "57a:1:1": {
+   "he": "דמסרג – שיש לו אוכף על גביו יפה:",
+   "en": "<b>That is saddled</b> – that has a fine saddle on its back.",
+   "h": "8a75fc97"
+  },
+  "57a:1:2": {
+   "he": "נס נעשה לו – נו\"ן כנגד נו\"ן וכגון שראה השם כתוב:",
+   "en": "<b>A miracle is performed for him</b> – <i>nun</i> corresponding to <i>nun</i>; and for example, where he saw the name written.",
+   "h": "223dc5f3"
+  },
+  "57a:1:3": {
+   "he": "חנינא – נוני\"ן הרבה נסים רבים:",
+   "en": "<b>Ḥanina</b> – many <i>nun</i>s, many miracles.",
+   "h": "b67e6d2f"
+  },
+  "57a:1:4": {
+   "he": "והני מילי בכתבא – אכולהו קאי שראה הונא או חנינא או תיבה זו של הספד כתובה דמשמע חסו עליו ופדאוהו:",
+   "en": "<b>And this applies in writing</b> – it refers to all of them: that he saw Huna, or Ḥanina, or this word of the eulogy written, which implies: they had pity on him and redeemed him.",
+   "h": "a99ddcea"
+  },
+  "57a:3:1": {
+   "he": "דלא סיים – שנעור משנתו קודם שנסתלק סימן הוא שסמוך אצל הקב\"ה:",
+   "en": "<b>That did not finish</b> – that he woke from his sleep before it departed; it is a sign that he is close to the Holy One, Blessed be He.",
+   "h": "8418c8df"
+  },
+  "57a:4:1": {
+   "he": "מובטח לו שהוא בן העולם הבא – ונוטל חלקו וחלק חברו בגן עדן דדמי לאשת איש:",
+   "en": "<b>He is assured that he is destined for the World to Come</b> – and takes his share and his fellow’s share in the Garden of Eden, for it resembles a married woman.",
+   "h": "e094a791"
+  },
+  "57a:7:1": {
+   "he": "פלגי – רמונים שנחלקו:",
+   "en": "<b>Halves</b> – pomegranates that were split.",
+   "h": "382ca338"
+  },
+  "57a:7:2": {
+   "he": "יצפה לתורה – שנאמר אשקך מיין הרקח היינו תורה:",
+   "en": "<b>He should anticipate Torah</b> – as it is said: “I would give you spiced wine to drink” – this is Torah.",
+   "h": "ba00ca79"
+  },
+  "57a:7:3": {
+   "he": "מעסיס רמוני – הנמצץ מן הרמונים:",
+   "en": "<b>“Of the juice of my pomegranates”</b> – that which is squeezed from the pomegranates.",
+   "h": "34f7a1a4"
+  },
+  "57a:9:1": {
+   "he": "נכסיו מצליחין – כהדס זה שעליו משולשים זה על זה כמין קליעה:",
+   "en": "<b>His property prospers</b> – like this myrtle, whose leaves are three over three like a kind of braid.",
+   "h": "8281dd95"
+  },
+  "57a:9:2": {
+   "he": "בכנייהו – על כנם במקומם במחובר:",
+   "en": "<b>On their stems</b> – on their stem, in their place, attached.",
+   "h": "02659a86"
+  },
+  "57a:10:1": {
+   "he": "הוי ראש ישיבה – שמכריז ומצוה לרבים:",
+   "en": "<b>He will be head of an academy</b> – who announces and commands to the many.",
+   "h": "d49e88e6"
+  },
+  "57a:10:2": {
+   "he": "אני ראיתיה וכו' – ועל כן נעשיתי ראש ישיבה במתא מחסיא:",
+   "en": "<b>I saw it, etc.</b> – and therefore I became head of the academy in Mata Meḥasya.",
+   "h": "192dd75a"
+  },
+  "57a:11:1": {
+   "he": "תרביצא – גינה א\"נ בהמ\"ד תרביצא נאה וגילה נוטריקון של תרנגול:",
+   "en": "<b>A courtyard</b> – a garden; alternatively, the study hall. A pleasant courtyard [<i>tarbitza</i>], and rejoicing – an acronym of <i>tarnegol</i> [rooster].",
+   "h": "536735a1"
+  },
+  "57a:11:2": {
+   "he": "תלויה בקשתו – בספק כביצים הללו שהאוכל סתום בם:",
+   "en": "<b>Depends on his request</b> – in doubt, like these eggs, in which the food is closed up.",
+   "h": "99470d28"
+  },
+  "57a:11:3": {
+   "he": "נשתברו – נתגלה האוכל:",
+   "en": "<b>They broke</b> – the food is revealed.",
+   "h": "daf05d9f"
+  },
+  "57a:12:1": {
+   "he": "וינחם אל מחוז – היינו כרך:",
+   "en": "<b>“And He led them to the haven”</b> – that is, a city.",
+   "h": "1ee9e2de"
+  },
+  "57a:12:2": {
+   "he": "חפצם – סימן הוא להיות חפציו נעשים:",
+   "en": "<b>“Their desire”</b> – it is a sign that his desires will be fulfilled.",
+   "h": "63afe589"
+  },
+  "57a:12:3": {
+   "he": "המגלח – סימן גדולה ותפארת היא לו כמו ויגלח ויחלף וגו' (בראשית מא):",
+   "en": "<b>One who shaves</b> – it is a sign of greatness and glory for him, as in “and he shaved and changed,” etc. (Genesis 41:14).",
+   "h": "6d23264d"
+  },
+  "57a:13:1": {
+   "he": "בעריבה – בספינה:",
+   "en": "<b>In a boat</b> – in a ship,",
+   "h": "ce71bdb4"
+  },
+  "57a:13:2": {
+   "he": "דמדלי – שהולכת בגובה של ים:",
+   "en": "<b>That is raised</b> – that goes on the height of the sea.",
+   "h": "6ec176b3"
+  },
+  "57a:14:1": {
+   "he": "הנפנה – סימן הוא שסרחונו וגנותו נפרש ויוצא מעליו:",
+   "en": "<b>One who relieves himself</b> – it is a sign that his stench and his disgrace separate and depart from him.",
+   "h": "a47942da"
+  },
+  "57a:14:2": {
+   "he": "והוא דלא קנח – שלא המאיס ידיו:",
+   "en": "<b>And that is where he did not wipe</b> – that he did not soil his hands.",
+   "h": "342c679d"
+  },
+  "57a:15:1": {
+   "he": "בבבל עומד בלא חטא – לפי שחו\"ל אין לה זכיות אלא עון יש בישיבתה וזה עומד ערום בלא אותם עונות:",
+   "en": "<b>In Babylonia, he stands without sin</b> – because outside the Land there are no merits, but there is iniquity in dwelling there; and this one stands naked without those iniquities.",
+   "h": "c18d6f34"
+  },
+  "57a:15:2": {
+   "he": "בא\"י – שהרבה מצות תלויות בה וזה העומד ערום סימן שהוא ערום ממצותיה:",
+   "en": "<b>In Eretz Yisrael</b> – for many mitzvot depend on it; and this one who stands naked is a sign that he is naked of its mitzvot.",
+   "h": "837ca476"
+  },
+  "57a:15:3": {
+   "he": "הנתפש לסרדיוט – שומרין אותו שלא יברח אלמא סימן שמירה הוא ששומרים אותו מידי היזק:",
+   "en": "<b>One who is seized by a soldier</b> – they guard him so that he will not flee; evidently it is a sign of guarding, that they guard him from harm.",
+   "h": "b454d8e7"
+  },
+  "57a:16:1": {
+   "he": "אגם – שיש בו קנים גדולים וקטנים וסמוכים זה לזה סימן לראש ישיבה שהגדולים והקטנים מתקבצים יחד קבוץ גדול ובאים לשמוע דרשה מפיו:",
+   "en": "<b>A marsh</b> – which has large and small reeds near one another; a sign of a head of an academy, that the great and the small gather together in a great gathering and come to hear a discourse from his mouth.",
+   "h": "c6397166"
+  },
+  "57a:16:2": {
+   "he": "יער – אילנות גדולים ואינן סמוכים זה לזה אף זה סימן לראש לתלמידי הרב והוא ראש לבני כלה שמפרש לתלמידים שמועתם אחר שעמד הרב והם מחזרין על שמועתם ויש תלמידים שלא יבינו בדברי הרב ככל הצורך וזה מבינה להם:",
+   "en": "<b>A forest</b> – large trees, and they are not near one another; this too is a sign of [being] head of the teacher’s students, and he is head of the members of the <i>kalla</i>, who explains to the students their tradition after the teacher has stood up; and they review their tradition, and there are students who did not understand the words of the teacher as necessary, and this one explains it to them.",
+   "h": "99a5dbe2"
+  },
+  "57a:17:1": {
+   "he": "תלי טבלא – נראה לו שהיה זוג וענבל תלוי בצוארו ומשמיע קול והוא סימן לראש ישיבה שמשמיע קול לרבים:",
+   "en": "<b>A bell hung</b> – it seemed to him that a bell with a clapper was hanging on his neck and making a sound; and it is a sign of a head of an academy, who makes his voice heard to the many.",
+   "h": "879606fc"
+  },
+  "57a:17:2": {
+   "he": "ונבחי בה נבוחי – קשקשתי בה בקול:",
+   "en": "<b>And I rang with it a ringing</b> – I rang with it with a sound.",
+   "h": "bcd17dc9"
+  },
+  "57a:18:1": {
+   "he": "עונותיו מחולין לו – לפי שהעונות קרויין אדומים שנאמר אם יאדימו כתולע (ישעיהו א׳:י״ח) ואומר נכתם עונך (ירמיהו ב׳:כ״ב) וסימן הוא שפורשין ממנו:",
+   "en": "<b>His sins are forgiven him</b> – because sins are called red, as it is said: “though they be red like crimson” (Isaiah 1:18), and it says: “your iniquity is marked” (Jeremiah 2:22); and it is a sign that they separate from him.",
+   "h": "ac7a59f4"
+  },
+  "57a:20:1": {
+   "he": "פרנסתו מזומנת – כנחש שעפר לחמו ומצוי לו בכל מקום:",
+   "en": "<b>His livelihood is ready</b> – like the snake, whose food is dust, and it is available to it everywhere.",
+   "h": "3a080496"
+  },
+  "57a:20:2": {
+   "he": "הרגו – לנחש:",
+   "en": "<b>He killed it</b> – the snake.",
+   "h": "31529d15"
+  },
+  "57a:20:3": {
+   "he": "כל שכן שנכפלה לו – שהרי נתגבר עליו:",
+   "en": "<b>All the more so it is doubled for him</b> – for he has overpowered it.",
+   "h": "0c5222ae"
+  },
+  "57a:20:4": {
+   "he": "ולא היא – אלא רב ששת דורש להנאתו לפתור חלומו לטובה:",
+   "en": "<b>And that is not so</b> – but Rav Sheshet expounded for his own benefit, to interpret his dream for good.",
+   "h": "a77a3b9e"
+  },
+  "57a:21:1": {
+   "he": "יש שותהו כו' – לפיכך אין לעמוד על פתרונו:",
+   "en": "<b>There is one who drinks it, etc.</b> – therefore one cannot determine its interpretation.",
+   "h": "dc224c61"
+  },
+  "57b:1:1": {
+   "he": "השכים – העומד ממטתו ונפל לו פסוק בפיו:",
+   "en": "<b>He rose early</b> – one who rises from his bed and a verse falls into his mouth.",
+   "h": "9a726c71"
+  },
+  "57b:4:1": {
+   "he": "שיר השירים – כולו יראת שמים וחבת המקום בלב כל ישראל:",
+   "en": "<b>The Song of Songs</b> – all of it is fear of Heaven and the love of the Omnipresent in the heart of all Israel.",
+   "h": "0383acf5"
+  },
+  "57b:5:1": {
+   "he": "רבי ישמעאל בן אלישע – מהרוגי מלכות היה והפשיטו עור קרקפתו בחייו:",
+   "en": "<b>Rabbi Yishmael ben Elisha</b> – he was of those killed by the government, and they flayed the skin of his scalp while he was alive.",
+   "h": "452d420a"
+  },
+  "57b:7:1": {
+   "he": "חוץ מן הפיל והקוף והקפוד – שמשונין במראיהן. קפוד חיה שדומה לקוף ויש לה זנב ארוך ושמה מרטינ\"א:",
+   "en": "<b>Except for the elephant, the monkey and the long-tailed ape</b> – for they are strange in their appearance. <i>Kipod</i>: a beast that resembles a monkey and has a long tail, and its name is (Old French: <i>martine</i>?).",
+   "h": "a599a975"
+  },
+  "57b:7:2": {
+   "he": "דמסרג – אוכף על גביו וי\"א נתון באפסר:",
+   "en": "<b>That is saddled</b> – a saddle on its back; and some say: put in a halter.",
+   "h": "6daee67b"
+  },
+  "57b:8:1": {
+   "he": "חוץ ממר – פשו\"ר בלע\"ז:",
+   "en": "<b>Except for a hoe</b> – (Old French: <span lang=\"he\" dir=\"rtl\">פשו״ר</span>).",
+   "h": "8a1965d1"
+  },
+  "57b:8:2": {
+   "he": "פסל – דוליי\"ר:",
+   "en": "<b>A chisel</b> – (Old French: <i>doloire</i>).",
+   "h": "326b5a24"
+  },
+  "57b:8:3": {
+   "he": "דחזנהו בקתייהו – שראויין למלאכתן לחבל ולהשחית:",
+   "en": "<b>That he saw them in their handles</b> – that they are fit for their work, to damage and to destroy.",
+   "h": "6db621bb"
+  },
+  "57b:8:4": {
+   "he": "פגי תמרה – שלא בשלו כל צרכן:",
+   "en": "<b>Unripe dates</b> – that did not ripen fully.",
+   "h": "2002ecf5"
+  },
+  "57b:8:5": {
+   "he": "בכנייהו – במחובר אבל בתלוש סימן הוא למכות כדפשר ליה בר הדיא לרבא קולפי בלעת:",
+   "en": "<b>On their stems</b> – attached; but detached, it is a sign of blows, as Bar Hedya interpreted it for Rava: “you will swallow blows.”",
+   "h": "c8c7af79"
+  },
+  "57b:8:6": {
+   "he": "תכלת – ירוק הוא ומי שפניו ירוקים חולה הוא:",
+   "en": "<b>Blue</b> – it is green, and one whose face is green is sick.",
+   "h": "6cfef734"
+  },
+  "57b:8:7": {
+   "he": "קריא – יבנ\"ץ:",
+   "en": "<b>A <i>karya</i></b> – (Old French: <span lang=\"he\" dir=\"rtl\">יבנ״ץ</span>).",
+   "h": "6230070a"
+  },
+  "57b:8:8": {
+   "he": "קפופא – צואיט\"א בלע\"ז ויש לה לסתות כלחיי אדם לפיכך הן מגונים:",
+   "en": "<b>An owl</b> – (Old French: <i>çuete</i>); and it has jaws like the cheeks of a person; therefore they are repulsive.",
+   "h": "f06e7529"
+  },
+  "57b:8:9": {
+   "he": "קורפראי – טלפ\"א:",
+   "en": "<b>Bats</b> – (Old French: <i>talpe</i>).",
+   "h": "ad8b52e1"
+  },
+  "57b:10:1": {
+   "he": "גודגדניות – צירתי\"ש:",
+   "en": "<b>Cherries</b> – (Old French: <i>cerises</i>).",
+   "h": "9e90e5d6"
+  },
+  "57b:10:2": {
+   "he": "כפניות – מין תמרים רעים:",
+   "en": "<b>Unripe dates</b> – a kind of bad dates.",
+   "h": "86b0b5ea"
+  },
+  "57b:10:3": {
+   "he": "שמש – חמה זורחת:",
+   "en": "<b>The sun</b> – the sun shining.",
+   "h": "04554497"
+  },
+  "57b:12:1": {
+   "he": "קול – של מיני זמר או קול ערב של אשה:",
+   "en": "<b>A voice</b> – of kinds of song, or the pleasant voice of a woman.",
+   "h": "b12eab9b"
+  },
+  "57b:14:1": {
+   "he": "עטוש – אשטרנוד\"ר:",
+   "en": "<b>Sneezing</b> – (Old French: <i>esternuder</i>).",
+   "h": "1992ea33"
+  },
+  "57b:14:2": {
+   "he": "מהר צועה – מי שצריך להריק מעיו הרקת כלי נקראת צעיה שנאמר (ירמיהו מח) ושלחתי לו צועים וצעוהו וכליו יריקו במואב כתיב:",
+   "en": "<b>“He who is bent down [<i>tzo’eh</i>] hastens”</b> – one who needs to empty his bowels; the emptying of a vessel is called <i>tze’iya</i>, as it is said (Jeremiah 48:12): “and I will send to him tilters, and they shall tilt him, and they shall empty his vessels” – it is written regarding Moab.",
+   "h": "03f8a826"
+  },
+  "57b:14:3": {
+   "he": "ותחלימני והחייני – בחזקיה כתיב:",
+   "en": "<b>“And You restore me to health and make me live”</b> – it is written regarding Hezekiah.",
+   "h": "0430e1b3"
+  },
+  "57b:15:1": {
+   "he": "תרדין – בלי\"ץ:",
+   "en": "<b>Beets</b> – (Old French: <i>bletes</i>).",
+   "h": "d92c87a9"
+  },
+  "57b:15:2": {
+   "he": "מי סיסין – בשול פוליאו\"ל:",
+   "en": "<b>Water of <i>sisin</i></b> – a cooked dish of (Old French: <i>pouliol</i>).",
+   "h": "bf26f27a"
+  },
+  "57b:15:3": {
+   "he": "והרת – וידלייר\"א שהשליל בתוכה:",
+   "en": "<b>And the womb</b> – (Old French: <span lang=\"he\" dir=\"rtl\">וידלייר״א</span>), in which the fetus is.",
+   "h": "7561c8d0"
+  },
+  "57b:15:4": {
+   "he": "יותרת הכבד – אייבר\"ש של בהמה:",
+   "en": "<b>The lobe of the liver</b> – (Old French: <span lang=\"he\" dir=\"rtl\">אייבר״ש</span>), of an animal.",
+   "h": "b13dd7fd"
+  },
+  "57b:15:5": {
+   "he": "ומברין – לשון בריאות:",
+   "en": "<b>And make healthy</b> – an expression of health.",
+   "h": "23f8d99b"
+  },
+  "57b:16:1": {
+   "he": "ותגלחת – אם מגלח:",
+   "en": "<b>And shaving</b> – if he shaves.",
+   "h": "bad4c8e6"
+  },
+  "57b:18:1": {
+   "he": "זוטרי – יפין:",
+   "en": "<b>Small</b> – beautiful.",
+   "h": "75c86064"
+  },
+  "57b:19:1": {
+   "he": "מסאנא וסנדלא – סימן יוצאי חוץ הוא שמוציא אחרים מן הבית:",
+   "en": "<b>A shoe and a sandal</b> – it is a sign of going out, that it takes others out of the house.",
+   "h": "138b357a"
+  },
+  "57b:19:2": {
+   "he": "עפרא – סימן הוא שרמז להם קבורה:",
+   "en": "<b>Earth</b> – it is a sign that hints to them of burial.",
+   "h": "d60f5b1a"
+  },
+  "57b:20:1": {
+   "he": "לב עובדיהם – על פושעי ישראל מתפלל:",
+   "en": "<b>The heart of their servants</b> – he prays for the transgressors of Israel.",
+   "h": "5bd3a0f5"
+  },
+  "57b:21:1": {
+   "he": "כבשן של אש – חפירה שהוסק בה כבשנם של חנניה מישאל ועזריה:",
+   "en": "<b>A fiery furnace</b> – the pit in which the furnace of Ḥananya, Mishael and Azarya was heated.",
+   "h": "96d067ea"
+  },
+  "57b:21:2": {
+   "he": "מקום שנוטלין ממנו עפר – מקום יש בבבל שאין בהמה יוצאה משם אם אין נותנים עליה עפר מעפר המקום והוא סימן השמד ומקללותיה של בבל היא וביסוד מהר\"ר יצחק ראיתי שנוטלים משם עפר לטיט לבניני המקום וסוף סוף אותו מקום אין בו ישוב ולא זרע ולא נטיעה:",
+   "en": "<b>A place from which they take earth</b> – there is a place in Babylonia from which an animal does not go out unless they put on it earth from the earth of the place; and it is a sign of destruction, and it is of the curses of Babylonia. And in the <i>Yesod</i> of our teacher Rabbi Yitzḥak I saw that they take earth from there for mortar for the buildings of the place, and in the end that place has no settlement, no seed and no planting.",
+   "h": "91ee367f"
+  },
+  "57b:21:3": {
+   "he": "גוזר ומקיים – שגזר להשמידה וקיים:",
+   "en": "<b>Who decrees and fulfills</b> – for He decreed to destroy it, and fulfilled [it].",
+   "h": "344be4e0"
+  }
+ },
+ "review": {
+  "56a:15:3": "Old French gloss משילאר״י rendered as maiselers – check",
+  "57b:7:1": "Old French gloss מרטינ״א – reading uncertain – check",
+  "57b:8:1": "Old French gloss פשו״ר left in Hebrew – check",
+  "57b:8:2": "Old French gloss דוליי״ר rendered as doloire – check",
+  "57b:8:7": "Old French gloss יבנ״ץ left in Hebrew – check",
+  "57b:8:8": "Old French gloss צואיט״א rendered as çuete – check",
+  "57b:8:9": "Old French gloss טלפ״א rendered as talpe (mole?) – check",
+  "57b:10:1": "Old French gloss צירתי״ש rendered as cerises – check",
+  "57b:14:1": "Old French gloss אשטרנוד״ר rendered as esternuder – check",
+  "57b:15:1": "Old French gloss בלי״ץ rendered as bletes – check",
+  "57b:15:2": "Old French gloss פוליאו״ל rendered as pouliol – check",
+  "57b:15:3": "Old French gloss וידלייר״א left in Hebrew – check",
+  "57b:15:4": "gloss אייבר״ש left in Hebrew – check",
+  "56b:4:1": "euphemism (השקה את אמו) – check",
+  "57a:11:1": "wordplay תרביצא/תרנגול – check"
+ }
+}

@@ -1,0 +1,431 @@
+{
+ "work": "rashi",
+ "masechet": "berakhot",
+ "teil": 15,
+ "range": "30-31",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-11",
+ "source": {
+  "title": "Rashi on Berakhot",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "30a:1:1": {
+   "he": "לישתף נפשיה – אל יתפלל תפלה קצרה בלשון יחיד אלא בלשון רבים שמתוך כך תפלתו נשמעת:",
+   "en": "<b>Let him include himself</b> – let him not pray a short prayer in the singular, but in the plural; for through this his prayer is heard.",
+   "h": "af734638"
+  },
+  "30a:2:1": {
+   "he": "עד כמה – זמנה להתפלל:",
+   "en": "<b>Up to how much</b> – is its time to pray?",
+   "h": "c3a4f3c6"
+  },
+  "30a:2:2": {
+   "he": "עד פרסה – אבל לא לאחר שהלך פרסה ובה\"ג מפרש עד כמה יבקש לילך שיהא צריך להתפלל עד פרסה אפי' אין לו לילך אלא עד פרסה אבל דרך פחות מפרסה אין צריך להתפלל תפלה זו:",
+   "en": "<b>Up to a <i>parasang</i></b> – but not after he has walked a <i>parasang</i>. And <i>Halakhot Gedolot</i> explains: how far must he intend to go that he needs to pray? Up to a <i>parasang</i>; even if he has to go only up to a <i>parasang</i>. But for a journey of less than a <i>parasang</i> he need not pray this prayer.",
+   "h": "c224055b"
+  },
+  "30a:3:1": {
+   "he": "רב ששת – מאור עינים הוה:",
+   "en": "<b>Rav Sheshet</b> – was blind.",
+   "h": "f7bb96bb"
+  },
+  "30a:3:2": {
+   "he": "מהיות טוב אל תקרא רע – הואיל ואני יכול להתפלל מעומד שהרי חבורתי עומדת לא אקרא רע להתפלל מהלך ואע\"פ שמותר:",
+   "en": "<b>From being good, do not be called bad</b> – since I can pray standing, for my company is standing, I will not be called bad by praying walking, even though it is permitted.",
+   "h": "2400e26a"
+  },
+  "30a:4:1": {
+   "he": "וכי מטי לביתיה בעי מהדר לצלויי – שהרי לא התפלל כלום מתפלת י\"ח:",
+   "en": "<b>And when he reaches his house, he must go back and pray</b> – for he did not pray anything of the eighteen prayer.",
+   "h": "412e8291"
+  },
+  "30a:6:1": {
+   "he": "שאין דעתו מיושבת עליו – שקשה עליו עכוב הדרך:",
+   "en": "<b>For his mind is not settled</b> – for the delay of the journey is difficult for him.",
+   "h": "d82fcd30"
+  },
+  "30a:8:1": {
+   "he": "לכוין את הרוחות – לצד ארץ ישראל כדבעינן למימר תל שהכל פונים בו:",
+   "en": "<b>To direct the directions</b> – toward Eretz Yisrael, as we will say [below]: “the mound to which all turn.”",
+   "h": "f4a0e067"
+  },
+  "30a:9:1": {
+   "he": "אחורי בית הכפורת – במערב העזרה היו י\"א אמה חצר מכותל בית קדשי הקדשים לכותל מערבי של עזרה והעומד שם מחזיר פניו לבית הכפורת למזרח:",
+   "en": "<b>Behind the Chamber of the Ark-cover</b> – in the west of the Temple courtyard there were eleven cubits of courtyard from the wall of the Holy of Holies to the western wall of the courtyard; and one who stands there turns his face to the Chamber of the Ark-cover, to the east.",
+   "h": "c52df9fb"
+  },
+  "30a:11:1": {
+   "he": "הוו מקדמי – קודם היום:",
+   "en": "<b>They would rise early</b> – before daybreak.",
+   "h": "2e26b196"
+  },
+  "30a:12:1": {
+   "he": "בקרון ובספינה – איכא בעתותא דמיא:",
+   "en": "<b>In a wagon and in a ship</b> – there is fear of the water.",
+   "h": "2866426b"
+  },
+  "30a:13:1": {
+   "he": "קורא ק\"ש – ימתין עד שיגיע זמן ק\"ש ויקראנה ואח\"כ יתפלל:",
+   "en": "<b>He recites <i>Shema</i></b> – he should wait until the time of the recitation of <i>Shema</i> arrives, and recite it, and afterward pray.",
+   "h": "84ba9b3a"
+  },
+  "30a:14:1": {
+   "he": "תפלה מעומד עדיף – שיכול לכוין את לבו לפיכך היו מקדימין להתפלל מעומד בביתם שלא יצטרכו להתפלל בדרך במהלך:",
+   "en": "<b>Prayer standing is preferable</b> – for he can direct his heart; therefore they would pray early, standing in their homes, so that they would not need to pray on the way, walking.",
+   "h": "f86a2f89"
+  },
+  "30a:15:1": {
+   "he": "בשבתא דרגלא – שלפני פסח ועצרת וסוכות ומרימר בעירו ומר זוטרא בעירו היו הדרשנים ושחרית היו העם הולכים לבית המדרש וכשמגיע זמן ק\"ש קורין והדרשן דורש והעם נשמטים ומתפללים איש איש לבדו ולכך הם היו מאספין להם י' שחרית קודם שילכו לבית המדרש וקורין ק\"ש ומתפללים בסמיכת גאולה לתפלה והדר נפקי לפרקא ודרשי: ומצלי בהדי צבורא ל\"ג:",
+   "en": "<b>On the Shabbat of the Festival</b> – before Passover and Shavuot and Sukkot. And Mareimar in his city and Mar Zutra in his city were the lecturers; and in the morning the people would go to the study hall, and when the time of the recitation of <i>Shema</i> arrived they recite, and the lecturer lectures, and the people slip away and pray each man by himself. And therefore they would gather ten for themselves in the morning before they went to the study hall, and recite <i>Shema</i> and pray, juxtaposing redemption to prayer, and then go out to the lecture and lecture. “And prays with the congregation” we do not read.",
+   "h": "60cde707"
+  },
+  "30a:16:1": {
+   "he": "רב אשי – היה ראש ישיבה במתא מחסיא ודורש והוא לא היה מתפלל קודם בית המדרש אלא כשמגיע זמן ק\"ש לוחש הרבה יחד למתורגמן העומד לפניו ובעוד שהמתורגמן משמיע לרבים הוא קורא את שמע וסומך גאולה לתפלה ומתפלל מיושב שלא היה רוצה לצאת שלא להטריח את הצבור לקום מפניו:",
+   "en": "<b>Rav Ashi</b> – was head of the academy in Mata Meḥasya and would lecture; and he would not pray before the study hall, but when the time of the recitation of <i>Shema</i> arrived, he would whisper much at once to the interpreter standing before him; and while the interpreter was announcing to the many, he would recite <i>Shema</i> and juxtapose redemption to prayer, and pray sitting; for he did not want to go out, so as not to trouble the congregation to rise before him.",
+   "h": "15993b65"
+  },
+  "30a:16:2": {
+   "he": "בהדי צבורא – בשעה שהצבור נשמטין ומתפללין אי נמי בהדי צבורא כמו שהוא יושב בתוך הצבור כלומר שאינו יוצא וכי הוה אתי לביתי' חוזר ומתפלל מעומד לכוין את לבו:",
+   "en": "<b>With the congregation</b> – at the time that the congregation slips away and prays. Alternatively, “with the congregation”: as he sits within the congregation, that is to say, he does not go out. And when he would come to his house, he would go back and pray standing, to direct his heart.",
+   "h": "3868cd28"
+  },
+  "30a:16:3": {
+   "he": "טריחא לי מילתא – לאחר בית המדרש עד שאתפלל:",
+   "en": "<b>The matter is burdensome for me</b> – after the study hall, until I pray.",
+   "h": "5dbc7427"
+  },
+  "30a:16:4": {
+   "he": "ולעביד מר כאבוה דשמואל ולוי – שמתפללין קודם היום בביתם מעומד ולא תצטרך לב' תפלות ומשום מסמך גאולה לתפלה כיון דמצלו קודם ק\"ש לא קפדי:",
+   "en": "<b>And let the Master do as the father of Shmuel and Levi</b> – who pray before daybreak in their homes, standing; and you will not need two prayers. And as for juxtaposing redemption to prayer, since they pray before the recitation of <i>Shema</i>, they are not particular.",
+   "h": "3adcb625"
+  },
+  "30a:16:5": {
+   "he": "לא חזינן להו לרבנן קשישי מינן דעבדי הכי – שיקדימו תפלה לקריאת שמע הלכך כיון דממתין מתפלה עד זמן ק\"ש מצוה לסמוך תפלה אחר גאולה לפיכך מתפלל מיושב במקומו ולפי שאין דעתו מיושבת עליו כ\"כ צריך לחזור ולהתפלל בביתו:",
+   "en": "<b>We have not seen the Rabbis older than us who do so</b> – to put prayer before the recitation of <i>Shema</i>. Therefore, since he waits with prayer until the time of the recitation of <i>Shema</i>, it is a mitzva to juxtapose prayer after redemption; therefore he prays sitting in his place. And because his mind is not so settled, he must go back and pray in his house.",
+   "h": "007a71a4"
+  },
+  "30a:17:1": {
+   "he": "מתני' אין תפלת המוספין אלא בחבר עיר – לא תקנוה אלא בצבור. חבר עיר חבורת העיר אבל לא ליחיד:",
+   "en": "<b>Mishna: The additional prayer is only with the <i>ḥever ir</i></b> – they instituted it only for the congregation. <i>Ḥever ir</i>: the company of the city; but not for an individual.",
+   "h": "ae79ecb6"
+  },
+  "30a:17:2": {
+   "he": "משמו – של ראב\"ע:",
+   "en": "<b>In his name</b> – of Rabbi Elazar ben Azarya.",
+   "h": "76d1436c"
+  },
+  "30a:17:3": {
+   "he": "כל מקום כו' – ובגמ' פריך היינו ת\"ק אליבא דראב\"ע:",
+   "en": "<b>Any place, etc.</b> – and in the Gemara it asks: this is the first <i>tanna</i> according to Rabbi Elazar ben Azarya.",
+   "h": "50c2a0df"
+  },
+  "30a:18:1": {
+   "he": "גמ' יחיד שלא בחבר עיר – יחיד הדר בעיר שאין שם עשרה לת\"ק אליבא דרבי אלעזר דאמר לא תקנוה אלא בעשרה יחיד זה פטור ולרבי יהודה אין יחיד פטור אלא במקום עשרה ששליח צבור פוטרו:",
+   "en": "<b>Gemara: An individual not in a <i>ḥever ir</i></b> – an individual who lives in a city where there are not ten: according to the first <i>tanna</i>, according to Rabbi Elazar, who said they instituted it only with ten, this individual is exempt. And according to Rabbi Yehuda, an individual is exempt only in a place of ten, where the prayer leader exempts him.",
+   "h": "93af87c1"
+  },
+  "30b:1:1": {
+   "he": "בנהרדעא – לפי שיש שם צבור והשליח פוטרני:",
+   "en": "<b>In Neharde’a</b> – because there is a congregation there, and the prayer leader exempts me.",
+   "h": "33f1b4b5"
+  },
+  "30b:1:2": {
+   "he": "פולמוסא – חיל:",
+   "en": "<b>A troop</b> – an army.",
+   "h": "5f99a569"
+  },
+  "30b:3:1": {
+   "he": "דצלי והדר צלי – ולמה ליה ב' תפלות אלא אחת של שחרית ואחת של מוספין ש\"מ לית ליה דראב\"ע:",
+   "en": "<b>That he prayed and prayed again</b> – and why did he need two prayers? Rather, one of the morning and one of the additional prayer. Learn from it that he does not hold [the view] of Rabbi Elazar ben Azarya.",
+   "h": "c86c6c82"
+  },
+  "30b:3:2": {
+   "he": "ודילמא מעיקרא לא כוון דעתיה – ותרווייהו דשחרית:",
+   "en": "<b>But perhaps from the outset he did not direct his mind</b> – and both of them were of the morning.",
+   "h": "b34f1f1d"
+  },
+  "30b:3:3": {
+   "he": "מאן גברא רבא דקמסהיד עליה – רבי יוחנן שהעיד על הדבר יפה דקדק שבשביל תפלת המוספין היתה:",
+   "en": "<b>Who is the great man who testifies about him?</b> – Rabbi Yoḥanan, who testified about the matter, examined [it] well, that it was for the sake of the additional prayer.",
+   "h": "18238f48"
+  },
+  "30b:5:1": {
+   "he": "משום רבינו – רב:",
+   "en": "<b>In the name of our teacher</b> – Rav.",
+   "h": "9f0788a0"
+  },
+  "30b:6:1": {
+   "he": "טעה ולא הזכיר במוספין – שהתפלל אתה חונן:",
+   "en": "<b>He erred and did not mention in the additional prayer</b> – for he prayed “You graciously give.”",
+   "h": "bfef1d2f"
+  },
+  "30b:7:1": {
+   "he": "בצבור שנו – דאין מחזירין משום דשמע ליה מש\"צ ואיכא מקצת הזכרה אבל ביחיד צריך לחזור ובה\"ג מפרש לה בש\"צ משום טירחא דצבורא אבל יחיד הדר:",
+   "en": "<b>They taught [this] regarding a congregation</b> – that they do not send him back, because he heard it from the prayer leader, and there is a partial mention. But an individual must go back. And <i>Halakhot Gedolot</i> explains it regarding the prayer leader, because of the burden on the congregation; but an individual goes back.",
+   "h": "2a7f73c1"
+  },
+  "30b:8:1": {
+   "he": "כמה ישהה בין תפלה לתפלה – מי שיש עליו לחזור ולהתפלל או משום דטעה או משום מוספין כמה ישהה בין זו לזו:",
+   "en": "<b>How long should he wait between prayer and prayer?</b> – one who must go back and pray, either because he erred or because of the additional prayer: how long should he wait between this and that?",
+   "h": "799d667a"
+  },
+  "30b:8:2": {
+   "he": "שתתחונן – שתהא דעתו מיושבת לערוך דבריו בלשון תחנה:",
+   "en": "<b>That it be supplicating</b> – that his mind be settled to arrange his words in the language of supplication.",
+   "h": "7683ff1f"
+  },
+  "30b:8:3": {
+   "he": "שתתחולל – לשון חילוי והיא היא אלא בלישנא בעלמא פליגי:",
+   "en": "<b>That it be beseeching</b> – an expression of beseeching; and it is the same, but they disagree merely in the wording.",
+   "h": "0221e845"
+  },
+  "30b:11:1": {
+   "he": "בחדש מלא – כשהחדש שעבר מלא עושין ר\"ח ב' ימים הלכך יכול לאומרה למחר דערבית של מחר ר\"ח גמור יותר מן הראשון:",
+   "en": "<b>In a full month</b> – when the month that passed is full, they make the New Moon two days; therefore he can say it tomorrow, for the evening of tomorrow is a complete New Moon, more than the first.",
+   "h": "cc69cee0"
+  },
+  "30b:12:1": {
+   "he": "מכדי טעמא קאמר – שאין מקדשין את החדש בלילה:",
+   "en": "<b>Now, he states a reason</b> – that one does not sanctify the month at night.",
+   "h": "acf60bef"
+  },
+  "30b:13:1": {
+   "he": "הדרן עלך תפלת השחר",
+   "en": "We will return to you, [chapter] <i>Tefillat HaShaḥar</i>.",
+   "h": "47b1823d"
+  },
+  "30b:17:1": {
+   "he": "גמ' אשתחוה אל היכל קדשך ביראתך – מתוך יראה:",
+   "en": "<b>Gemara: “I will bow toward Your holy Sanctuary in awe of You”</b> – out of awe.",
+   "h": "be8fc2e7"
+  },
+  "30b:19:1": {
+   "he": "מציין נפשיה – מקשט עצמו בבגדיו:",
+   "en": "<b>He adorned himself</b> – he adorned himself with his garments.",
+   "h": "6e1dc0b6"
+  },
+  "30b:19:2": {
+   "he": "עבדו את ה' ביראה – תפלה שהיא לנו במקום עבודה עשו אותה ביראה:",
+   "en": "<b>“Serve the Lord with fear”</b> – prayer, which is for us in place of [Temple] service, perform it with fear.",
+   "h": "b7e08898"
+  },
+  "30b:21:1": {
+   "he": "דהוה קא בדח טובא – יותר מדאי ונראה כפורק עול:",
+   "en": "<b>That he was very merry</b> – excessively, and he appeared as one who throws off the yoke.",
+   "h": "652ceb61"
+  },
+  "30b:23:1": {
+   "he": "בכל עצב יהיה מותר – כשאדם מראה את עצמו עצב יהיה לו שכר:",
+   "en": "<b>“In all sorrow there is profit”</b> – when a person shows himself sorrowful, he will have reward.",
+   "h": "7f5977f5"
+  },
+  "31a:5:1": {
+   "he": "הלכה פסוקה – שאינה צריכה עיון שלא יהא מהרהר בה בתפלתו:",
+   "en": "<b>A decided <i>halakha</i></b> – which does not require study, so that he will not contemplate it in his prayer.",
+   "h": "10b95b94"
+  },
+  "31a:7:1": {
+   "he": "יושבת עליה ז' נקיים – לבד מאותו יום שפוסקת והתורה לא הצריכה ז' נקיים אלא לזבה שנאמר ואם טהרה מזובה ואין זבה אלא הרואה שלשה ימים רצופין בתוך י\"א יום שבין נדה לנדה:",
+   "en": "<b>She sits seven clean days for it</b> – besides that day on which she stops. And the Torah required seven clean days only for a <i>zava</i>, as it is said: “And if she is purified of her flow”; and a <i>zava</i> is only one who sees three consecutive days within the eleven days that are between menstruation and menstruation.",
+   "h": "e4aa8a0d"
+  },
+  "31a:8:1": {
+   "he": "ומכניסה – בבית:",
+   "en": "<b>And brings it in</b> – into the house,",
+   "h": "076a1ef9"
+  },
+  "31a:8:2": {
+   "he": "במוץ שלה – קודם שיזרה אותה שאין מתחייב במעשר מן התורה אלא בראיית פני הבית ומשנמרח בכרי אבל לפני מירוח אין ראיית פני הבית קובעתו דגבי תרומה ומעשר כתיב דגן ראשית דגנך (דברים י״ח:ד׳) והוא המירוח לפיכך כשמכניסה לבית קודם מירוח לא הוקבעה למעשר מן התורה ורבנן הוא דאסרו אכילת קבע בדבר שלא נגמר מלאכתו אבל אכילת עראי לא אסרו ומאכל בהמה עראי הוא דתנן במסכת פאה (פ\"א מ\"ו) מאכיל לבהמה חיה ועוף עד שימרח הלכך בהמתו אוכלת ופטורה אבל איהו אסור באכילת קבע:",
+   "en": "<b>In its chaff</b> – before he winnows it; for he is not obligated in tithe by Torah law except through seeing the front of the house, and once it is smoothed in the pile. But before smoothing, seeing the front of the house does not fix it [for tithe]; for regarding <i>teruma</i> and tithe it is written: “your grain, the first of your grain” (Deuteronomy 18:4), and that is the smoothing. Therefore, when he brings it into the house before smoothing, it is not fixed for tithe by Torah law; and it is the Rabbis who forbade a fixed meal of something whose work is not completed; but a casual meal they did not forbid, and animal food is casual, as we learned in tractate Pe’a (1:6): he may feed a domestic animal, a beast and a bird until it is smoothed. Therefore his animal eats and it is exempt; but he himself is forbidden in a fixed meal.",
+   "h": "b8523656"
+  },
+  "31a:9:1": {
+   "he": "אסור בהנאה ומועלין בו – ואע\"ג דקי\"ל אין מועלין בדמים ילפינן לה מקראי במסכת יומא (דף נט:) ובשחיטת חולין (דף קיז.) ה\"מ כשנשחטו בעזרה דאיכא למימר נתתיו לכם על המזבח לכפר (ויקרא י״ז:י״א) לכפר נתתיו לך ולא למעילה אבל בדם הקזה מועלין כלומר אם נהנה מביא קרבן מעילה והנך הויין הלכות פסוקות שאין עליהן קושיות ותירוצים שיהא צריך להרהר בהן:",
+   "en": "<b>It is forbidden for benefit, and one is liable for misuse of it</b> – and even though we maintain that one is not liable for misuse of blood – we derive it from verses in tractate Yoma (59b) and in the slaughtering of non-sacred animals (Ḥullin 117a) – this applies where they were slaughtered in the courtyard, where one can say: “I have given it to you on the altar to atone” (Leviticus 17:11) – to atone I gave it to you, and not for misuse. But with the blood of bloodletting one is liable for misuse; that is to say, if he benefited, he brings an offering for misuse. And these are decided <i>halakhot</i>, which have no difficulties and resolutions about them that he would need to contemplate.",
+   "h": "19d8e422"
+  },
+  "31a:10:1": {
+   "he": "כמתניתין – מתוך כובד ראש:",
+   "en": "<b>Like our mishna</b> – out of seriousness.",
+   "h": "f6c1d1bd"
+  },
+  "31a:10:2": {
+   "he": "כברייתא – מתוך הלכה פסוקה:",
+   "en": "<b>Like the <i>baraita</i></b> – out of a decided <i>halakha</i>.",
+   "h": "a5d5d0cc"
+  },
+  "31a:11:1": {
+   "he": "שיחה – ליצנות:",
+   "en": "<b>Conversation</b> – frivolity.",
+   "h": "fb10c661"
+  },
+  "31a:11:2": {
+   "he": "מתוך קלות ראש – חילוף של כובד ראש מתוך זחות לב ועתק:",
+   "en": "<b>Out of levity</b> – the opposite of seriousness: out of haughtiness of heart and arrogance.",
+   "h": "16c59faa"
+  },
+  "31a:11:3": {
+   "he": "אלא מתוך שמחה – כגון דברי תנחומים של תורה כגון סמוך לגאולת מצרים או סמוך לתהלה לדוד שהוא של שבח ותנחומין כגון רצון יראיו יעשה שומר ה' את כל אוהביו וכגון מקראות הסדורות בתפלת ערבית כי לא יטוש ה' את עמו וכיוצא בהן:",
+   "en": "<b>But rather out of joy</b> – for example, words of consolation of the Torah: for example, near the redemption from Egypt, or near <i>Tehilla LeDavid</i>, which is of praise and consolation, for example: “He fulfills the will of those who fear Him … the Lord guards all who love Him”; and for example, the verses arranged in the evening prayer: “For the Lord will not forsake His people,” and the like.",
+   "h": "f250d907"
+  },
+  "31a:14:1": {
+   "he": "אלוייה – ליוהו בדרך:",
+   "en": "<b>They accompanied him</b> – they accompanied him on the way.",
+   "h": "72c69306"
+  },
+  "31a:14:2": {
+   "he": "צניתא – דקלים:",
+   "en": "<b>Palms</b> – date palms.",
+   "h": "fb32eeff"
+  },
+  "31a:15:1": {
+   "he": "אדכרתן מילתא כו' – וזה שאומרים מימות אדם הראשון הם שהוא גזר על אותו מקום לישוב דקלים:",
+   "en": "<b>You reminded me of something, etc.</b> – and this that they say: from the days of Adam the first man they are, for he decreed on that place for the settlement of palms.",
+   "h": "4ace4786"
+  },
+  "31a:17:1": {
+   "he": "אם תכין לבם – אז תקשיב אזנך:",
+   "en": "<b>“If You direct their heart”</b> – then “You will cause Your ear to hear.”",
+   "h": "0da65d0d"
+  },
+  "31a:20:1": {
+   "he": "זמנין תלתא – שחרית מנחה וערבית:",
+   "en": "<b>Three times</b> – morning, afternoon and evening.",
+   "h": "ab0e5af3"
+  },
+  "31a:21:1": {
+   "he": "יכול משבא לגולה הוחלה – התפלה הזאת הוחלה כמו נתחלה אבל קודם לכן לא היה רגיל בכך:",
+   "en": "<b>I might have thought that from when he came into exile it began</b> – this prayer began, like “was begun”; but before that he was not accustomed to this.",
+   "h": "af1889f6"
+  },
+  "31a:23:1": {
+   "he": "יכול יהא כוללן – לשלש תפלות הללו בשעה אחת:",
+   "en": "<b>I might have thought he may include them</b> – these three prayers at one time.",
+   "h": "dc89c71d"
+  },
+  "31a:25:1": {
+   "he": "יכול ישאל צרכיו – כגון ברכות דאתה חונן עד ש\"ת ואח\"כ יתפלל שלש ברכות ראשונות שהן של שבח:",
+   "en": "<b>I might have thought he may ask for his needs</b> – for example, the blessings from “You graciously give” until “who hears prayer”; and afterward pray the first three blessings, which are of praise.",
+   "h": "43cfa72c"
+  },
+  "31a:25:2": {
+   "he": "רנה זו תפלה – של שבח:",
+   "en": "<b>“Song” – this is prayer</b> – of praise.",
+   "h": "7b80bd40"
+  },
+  "31a:25:3": {
+   "he": "בקשה – שאלת צרכיו:",
+   "en": "<b>Request</b> – asking for his needs.",
+   "h": "8bae16f2"
+  },
+  "31a:25:4": {
+   "he": "אחר אמת ויציב – קודם ג' ראשונות:",
+   "en": "<b>After “True and firm”</b> – before the first three.",
+   "h": "deb63858"
+  },
+  "31b:3:1": {
+   "he": "שצריך להודיעו – הנחשד צריך לנקות את עצמו ולהודיע את חושדו שאין בו אותו דבר מגונה:",
+   "en": "<b>That he must inform him</b> – the suspected one must clear himself and inform his suspecter that this disgraceful thing is not in him.",
+   "h": "1997de2a"
+  },
+  "31b:4:1": {
+   "he": "לפני בת בליעל – אל תתנני כבת בליעל לחשדני בשכרות:",
+   "en": "<b>Before a daughter of Belial</b> – do not consider me as a daughter of Belial, to suspect me of drunkenness.",
+   "h": "1b6c0e76"
+  },
+  "31b:10:1": {
+   "he": "ואסתתר – אתייחד עם אחרים ויחשדני בעלי:",
+   "en": "<b>And I will seclude myself</b> – I will be alone with others, and my husband will suspect me.",
+   "h": "81d3c984"
+  },
+  "31b:10:2": {
+   "he": "פלסתר – שקר:",
+   "en": "<b>Falsehood</b> – a lie.",
+   "h": "5500558e"
+  },
+  "31b:15:1": {
+   "he": "שלש אמתות – דריש להו לשון מיתה:",
+   "en": "<b>Three [times the verb] “die”</b> – he expounds them as an expression of death.",
+   "h": "5b5e41ad"
+  },
+  "31b:15:2": {
+   "he": "בדקי מיתה – שהאשה נבדקת בהן בשעת הסכנה שאם ימצא בה אחד מהם תמות:",
+   "en": "<b>Examinations of death</b> – for the woman is examined by them at the time of danger; that if one of them is found in her, she will die.",
+   "h": "51b16221"
+  },
+  "31b:15:3": {
+   "he": "נדה וחלה והדלקת נר – של שבת על ג' עברות הללו נשים מתות וטעמא יליף במסכת שבת (ד' לא:):",
+   "en": "<b>Menstruation, <i>ḥalla</i> and the kindling of the lamp</b> – of Shabbat; for these three transgressions women die. And the reason he derives in tractate Shabbat (31b).",
+   "h": "d4ca8812"
+  },
+  "31b:17:1": {
+   "he": "שמובלע בין אנשים – רב דימי מפרש לה לא ארוך ולא גוץ וכו':",
+   "en": "<b>Who blends in among men</b> – Rav Dimi explains it: not tall and not short, etc.",
+   "h": "e57c082e"
+  },
+  "31b:18:1": {
+   "he": "אלם – פי' עב:",
+   "en": "<b>Stout</b> – meaning: thick.",
+   "h": "7846bc39"
+  },
+  "31b:18:2": {
+   "he": "צחור – רו\"ש בלע\"ז:",
+   "en": "<b>Very white</b> – (Old French: <i>ros</i>).",
+   "h": "323a4e6d"
+  },
+  "31b:18:3": {
+   "he": "גיחור – שהוא לבן יותר מדאי:",
+   "en": "<b>Very red</b> – which is excessively white.",
+   "h": "7ed4325b"
+  },
+  "31b:18:4": {
+   "he": "ולא חכם – יותר מדאי שלא יהיה תימה בעיני הבריות ומתוך שנדברין בו שולטת בו עין הרע:",
+   "en": "<b>And not wise</b> – excessively, so that he will not be a wonder in the eyes of people; for because they talk about him, the evil eye rules over him.",
+   "h": "541c3cd7"
+  },
+  "31b:19:1": {
+   "he": "הנצבת עמכה – משמע אף הוא עמה בעמידה:",
+   "en": "<b>“Who stood with you”</b> – it implies that he too was standing with her.",
+   "h": "b09b2c44"
+  },
+  "31b:20:1": {
+   "he": "אל הנער הזה – על זה ולא לאחר מכאן שחטא לעלי ורצה לענשו ולהתפלל שינתן לה בן אחר:",
+   "en": "<b>“For this boy”</b> – for this one, and not after this; for she sinned against Eli, and he wanted to punish her and to pray that another son be given to her.",
+   "h": "5afc7ee4"
+  },
+  "31b:21:1": {
+   "he": "והקריבו הכהנים – אמרו בפרק קמא דחגיגה (ד' יא.) והקריבו זה קבלת הדם:",
+   "en": "<b>“And the priests shall offer”</b> – they said in the first chapter of Ḥagiga (11a): “and they shall offer” – this is the receiving of the blood.",
+   "h": "a1d6bf1f"
+  },
+  "31b:24:1": {
+   "he": "של שבעים שנה – כלומר אפילו נגזר עליו מנעוריו לפי שתענית קשה בשבת לפי שהכל מתענגים בו והוא מתענה:",
+   "en": "<b>Of seventy years</b> – that is to say, even if it was decreed upon him from his youth; because a fast on Shabbat is harsh, for everyone takes pleasure in it and he fasts.",
+   "h": "ccb8b42f"
+  },
+  "31b:25:1": {
+   "he": "תעניתא לתעניתא – יתענה למחר:",
+   "en": "<b>A fast for the fast</b> – he should fast tomorrow.",
+   "h": "60a72848"
+  },
+  "31b:26:1": {
+   "he": "ותתפלל על ה' – כך כתוב הוא במקרא ולא גרסינן הכא אל תקרי:",
+   "en": "<b>“And she prayed upon the Lord”</b> – so it is written in the verse, and we do not read here “do not read.”",
+   "h": "bf3ddbb6"
+  },
+  "31b:27:1": {
+   "he": "שחזר והודה לאליהו – לדבריו הודה לאחר זמן בנבואת נביאים אחרים:",
+   "en": "<b>That he went back and conceded to Elijah</b> – to his words; he conceded after a time, through the prophecy of other prophets.",
+   "h": "1abcfc04"
+  }
+ },
+ "review": {
+  "31b:18:2": "Old French gloss רו״ש rendered as ros; note Rashi's צחור/גיחור glosses seem inverted – check",
+  "30b:13:1": "chapter-end formula (no lemma) – check formatting",
+  "31a:8:2": "long excursus on tithes and smoothing – check",
+  "31b:20:1": "unclear subject in Rashi (שחטא לעלי) – check"
+ }
+}

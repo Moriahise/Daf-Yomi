@@ -1,0 +1,550 @@
+{
+ "work": "rashi",
+ "masechet": "berakhot",
+ "teil": 8,
+ "range": "16-17",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-11",
+ "source": {
+  "title": "Rashi on Berakhot",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "16a:1:1": {
+   "he": "אהלים לנחלים – כנחלים נטיו כאהלים נטע:",
+   "en": "<b>Tents [compared] to streams</b> – “as streams stretched out,” “as tents planted.”",
+   "h": "ef9a92f2"
+  },
+  "16a:1:2": {
+   "he": "אף [אהלים] – בתי מדרשות. אהלים לשון נטיעה נופלת בהם שנאמר ויטע אהלי אפדנו (דניאל יא):",
+   "en": "<b>So too [tents]</b> – study halls. “Tents” – an expression of planting applies to them, as it is said: “and he shall plant the tents of his palace” (Daniel 11:45).",
+   "h": "2869be67"
+  },
+  "16a:3:1": {
+   "he": "קטרין ליה גננא – קושרין לו חופה להשיאו אשה:",
+   "en": "<b>They tie a canopy for him</b> – they tie a wedding canopy for him, to marry him to a wife.",
+   "h": "91247c65"
+  },
+  "16a:4:1": {
+   "he": "יחזור לראש – כגון שהיה יודע שבפרק זה טעה ודלג אבל אינו יודע באיזה מקום בו טעה:",
+   "en": "<b>He should go back to the beginning</b> – for example, he knew that he erred and skipped in this section, but he does not know in which place in it he erred.",
+   "h": "e98078ad"
+  },
+  "16a:4:2": {
+   "he": "בין פרק לפרק – שיודע שגמר הפרשה וצריך להתחיל פרשה אחרת ואינו יודע באיזה מהן:",
+   "en": "<b>Between section and section</b> – he knows that he finished a passage and must begin another passage, and he does not know which of them.",
+   "h": "ef4bd00e"
+  },
+  "16a:4:3": {
+   "he": "יחזור לפרק ראשון – להפסק ראשון והיה אם שמוע:",
+   "en": "<b>He should go back to the first section</b> – to the first break: “And it shall be, if you listen.”",
+   "h": "500333be"
+  },
+  "16a:4:4": {
+   "he": "בין כתיבה לכתיבה – שיודע שצריך לומר וכתבתם ואינו יודע אם ראשון אם שני:",
+   "en": "<b>Between “writing” and “writing”</b> – he knows that he must say “and you shall write,” and he does not know whether [it is] the first or the second.",
+   "h": "cd2835f4"
+  },
+  "16a:5:1": {
+   "he": "וא\"ר יוחנן – לתנא וכו':",
+   "en": "<b>And Rabbi Yoḥanan said</b> – to the <i>tanna</i>, etc.",
+   "h": "9a5434a9"
+  },
+  "16a:5:2": {
+   "he": "סרכיה נקט – אין לטעות מכאן עד אמת ויציב וא\"צ לחזור אלא לאמת שהפרשה שגורה בפיו:",
+   "en": "<b>He follows his usual routine</b> – there is no erring from here until “True and firm,” and he need go back only to “True,” for the passage is fluent in his mouth.",
+   "h": "563216fa"
+  },
+  "16a:7:1": {
+   "he": "מתני' האומנין – שהם עסוקים במלאכתן בראש האילן או בראש הנדבך והגיע זמן ק\"ש קורין לשם מיד:",
+   "en": "<b>Mishna: The craftsmen</b> – who are occupied with their work at the top of a tree or at the top of a row of stones; and [when] the time of the recitation of <i>Shema</i> arrives, they recite there immediately.",
+   "h": "e78c0426"
+  },
+  "16a:7:2": {
+   "he": "נדבך – בנין של אבנים כמו נדבכין די אבן גלל (עזרא ו׳:ד׳):",
+   "en": "<b>A row of stones</b> – a building of stones, like “rows [<i>nidbakhin</i>] of great stones” (Ezra 6:4).",
+   "h": "688d8258"
+  },
+  "16a:7:3": {
+   "he": "מה שאינן רשאין לעשות כן בתפלה – דצלותא רחמי היא ובעי כוונה הלכך אין מתפללין בראש האילן ובראש הנדבך דמסתפי דילמא נפלי דאין יכולין לעמוד שם אלא על ידי הדחק ומחמת בעתותא לא מצי מכווני:",
+   "en": "<b>What they are not permitted to do so in prayer</b> – for prayer is [a plea for] mercy and requires intention. Therefore they do not pray at the top of a tree or at the top of a row of stones, for they are afraid lest they fall; for they can stand there only with difficulty, and because of fright they cannot concentrate.",
+   "h": "30d1f452"
+  },
+  "16a:7:4": {
+   "he": "תנן האומנין קורין בראש האילן – אפי' בזמן שהן עסוקין אלמא לא בעי כוונה:",
+   "en": "<b>We learned: The craftsmen recite at the top of a tree</b> – even at the time that they are occupied; evidently it does not require intention.",
+   "h": "5605aa5e"
+  },
+  "16a:9:1": {
+   "he": "גמ' ומתפללין בראש הזית ובראש התאנה – בזמן שעוסקין בהן מפני שענפיהם מרובים ויכולין לעמוד שם שלא בדוחק ואין שם פחד ליפול לפיכך מתפללין בראשם אבל בשאר אילנות אין מתפללין:",
+   "en": "<b>Gemara: And they pray at the top of an olive tree and at the top of a fig tree</b> – at the time that they are occupied with them, because their branches are many and they can stand there without difficulty, and there is no fear there of falling; therefore they pray at their top. But in other trees they do not pray.",
+   "h": "a1edc567"
+  },
+  "16a:9:2": {
+   "he": "בין כך ובין כך – כלומר בין מתאנה בין משאר אילנות:",
+   "en": "<b>Either way</b> – that is to say, whether from a fig tree or from other trees.",
+   "h": "0835bf0f"
+  },
+  "16a:9:3": {
+   "he": "יורד ומתפלל – דהא אינו משועבד למלאכה שהוא ברשות עצמו:",
+   "en": "<b>He descends and prays</b> – for he is not bound to the work, as he is in his own domain.",
+   "h": "65c71c63"
+  },
+  "16a:9:4": {
+   "he": "לפי שאין דעתו מיושבת עליו – מבעתותו ואם הקלו אצל פועלים מפני בטול מלאכה לא הקלו אצל בעל הבית:",
+   "en": "<b>Because his mind is not settled</b> – from his fright. And if they were lenient regarding workers because of the loss of work, they were not lenient regarding the homeowner.",
+   "h": "6a87bbf0"
+  },
+  "16a:10:1": {
+   "he": "ברה דבת שמואל – בכמה מקומות קרי ליה בר רחל ובת שמואל היתה ונשבית לבין העמים כדאמר בכתובות (דף כג.) ובא עליה אחד ונתעברה הימנו ואח\"כ נתגייר ושמיה איסור כדאמרי' בב\"ב (דף קמט.) רב מרי בריה הורתו שלא בקדושה הוה לכך לא היה נקרא על שם אביו:",
+   "en": "<b>The son of the daughter of Shmuel</b> – in several places he is called the son of Raḥel. And she was the daughter of Shmuel, and was taken captive among the nations, as it says in Ketubot (23a); and one had relations with her and she became pregnant by him, and afterward he converted, and his name was Issur, as we say in Bava Batra (149a): Rav Mari his son – his conception was not in sanctity. Therefore he was not called by his father’s name.",
+   "h": "d0bb101e"
+  },
+  "16a:10:2": {
+   "he": "תנן האומנין קורין בראש האילן – אפ' בזמן שהן עסוקין אלמא לא בעי כוונה:",
+   "en": "<b>We learned: The craftsmen recite at the top of a tree</b> – even at the time that they are occupied; evidently it does not require intention.",
+   "h": "c2275e6f"
+  },
+  "16a:11:1": {
+   "he": "שבטלין ממלאכתן וקורין – כדי שיהו קורין בכוונה רשאין להיבטל ממלאכתן:",
+   "en": "<b>That they stop their work and recite</b> – so that they will recite with intention, they are permitted to stop their work.",
+   "h": "6c73dc20"
+  },
+  "16a:13:1": {
+   "he": "פרק ראשון – פרשת שמע בעי כוונה:",
+   "en": "<b>The first section</b> – the passage of <i>Shema</i> requires intention.",
+   "h": "d63e9d5c"
+  },
+  "16a:14:1": {
+   "he": "קורין את שמע ומברכין לפניה ולאחריה – כתקונה וכן בזמן תפלה:",
+   "en": "<b>They recite <i>Shema</i> and recite blessings before it and after it</b> – in its proper manner, and likewise at the time of prayer.",
+   "h": "88a35c3b"
+  },
+  "16a:14:2": {
+   "he": "אבל אין יורדין לפני התיבה – אינן רשאין ליבטל ממלאכתן ולירד לפני התיבה לעשות שליח צבור שיש שם בטול מלאכה יותר מדאי:",
+   "en": "<b>But they do not go down before the ark</b> – they are not permitted to stop their work and go down before the ark to serve as prayer leader, for there is too much loss of work there.",
+   "h": "185b4db5"
+  },
+  "16a:15:1": {
+   "he": "מעין שמונה עשרה – הביננו לדעת דרכיך כו' שכולל י\"א ברכות בברכה אחת וג' ראשונות וג' אחרונות כהלכתן:",
+   "en": "<b>An abridged form of the eighteen</b> – “Give us understanding to know Your ways,” etc., which includes eleven blessings in one blessing, and the first three and the last three according to their <i>halakha</i>.",
+   "h": "d9985c07"
+  },
+  "16a:15:2": {
+   "he": "הא ר\"ג הא רבי יהושע – דתנן בפרק תפלת השחר (ברכות דף כח:) ר\"ג אומר בכל יום ויום מתפלל אדם י\"ח ברכות רבי יהושע אומר מעין י\"ח:",
+   "en": "<b>This is Rabban Gamliel; that is Rabbi Yehoshua</b> – as we learned in the chapter <i>Tefillat HaShaḥar</i> (Berakhot 28b): Rabban Gamliel says: every single day a person prays eighteen blessings; Rabbi Yehoshua says: an abridged form of the eighteen.",
+   "h": "7559c378"
+  },
+  "16a:17:1": {
+   "he": "עושין בשכרן – שנוטלין שכר פעולתן לבד סעודתן צריכין למהר המלאכה ומתפללין מעין י\"ח:",
+   "en": "<b>Who work for their wages</b> – who take the wage of their work besides their meal; they must hurry the work, and they pray an abridged form of the eighteen.",
+   "h": "946815a1"
+  },
+  "16a:18:1": {
+   "he": "והתניא – בניחותא דיש חלוק בין עושין בשכרן לעושין בסעודתן:",
+   "en": "<b>But it is taught</b> – [said] in agreement, that there is a difference between those who work for their wages and those who work for their meal.",
+   "h": "a029c753"
+  },
+  "16a:18:2": {
+   "he": "ואין מברכין לפניה – שאינה מן התורה:",
+   "en": "<b>And they do not recite a blessing before it</b> – for it is not from the Torah.",
+   "h": "5a940c39"
+  },
+  "16a:18:3": {
+   "he": "אבל מברכין לאחריה – שהיא מן התורה דכתיב ואכלת ושבעת וברכת (לקמן ברכות דף מח:):",
+   "en": "<b>But they recite a blessing after it</b> – for it is from the Torah, as it is written: “and you shall eat and be satisfied, and you shall bless” (below, Berakhot 48b).",
+   "h": "70b1d661"
+  },
+  "16a:18:4": {
+   "he": "וכוללין – שני ברכות באחת שברכת הארץ ובנין ירושלים דומות:",
+   "en": "<b>And they include</b> – two blessings in one; for the blessing of the land and [that of] the building of Jerusalem are similar.",
+   "h": "fc35d868"
+  },
+  "16a:19:1": {
+   "he": "אבל עושין בסעודתן – בשביל האכילה לבדה מתפללין י\"ח:",
+   "en": "<b>But those who work for their meal</b> – for the sake of the food alone, they pray the eighteen.",
+   "h": "41f6a746"
+  },
+  "16a:20:1": {
+   "he": "בשבתך בביתך פרט לעוסק במצוה – כבר פירשתיה בפרק ראשון (דף יא.):",
+   "en": "<b>“When you sit in your house” – excluding one who is engaged in a mitzva</b> – I have already explained it in the first chapter (11a).",
+   "h": "7d29360d"
+  },
+  "16b:5:1": {
+   "he": "רחץ לילה הראשון שמתה אשתו – ונקברה בו ביום ואע\"פ שאבל אסור ברחיצה הוא רחץ כדאמר טעמא אסטניס אני והוא אדם מעונג ומפונק:",
+   "en": "<b>He bathed on the first night that his wife died</b> – and she was buried on that day. And even though a mourner is forbidden to bathe, he bathed, as he stated the reason: I am delicate; and he was a pampered and indulged person.",
+   "h": "d50d715c"
+  },
+  "16b:7:1": {
+   "he": "לא כל הרוצה וכו' – אם לא הוחזק חכם וחסיד לרבים אין זה אלא גאוה שמראה בעצמו שיכול לכוין לבו:",
+   "en": "<b>Not everyone who wishes, etc.</b> – if he has not been established among the many as a Sage and a pious person, this is nothing but arrogance, for he shows of himself that he is able to direct his heart.",
+   "h": "d2d7173b"
+  },
+  "16b:8:1": {
+   "he": "גמ' קסבר אנינות לילה דרבנן – ואע\"פ שהיה ליל יום המיתה וכתיבא אנינות באורייתא דכתיב לא אכלתי באוני ממנו (דברים כ״ו:י״ד) ופחות מיום אחד אינו אנינות דילפי רבנן מואחריתה כיום מר קסבר ר\"ג אין לילה של אחריו עם היום אלא מדרבנן הוא כשאר ימי האבל וגבי אסטניס לא גזור בה רבנן פלוגתייהו דתנאי היא בזבחים (ד' צט:) באנינות לילה אי מדאורייתא אי מדרבנן:",
+   "en": "<b>Gemara: He holds that acute mourning at night is rabbinic</b> – even though it was the night of the day of death. And acute mourning is written in the Torah, as it is written: “I have not eaten of it in my acute mourning” (Deuteronomy 26:14); and less than one day is not acute mourning, as the Rabbis derive from “and its end like a bitter day.” Rabban Gamliel holds that the night after it is not [considered] with the day except by rabbinic law, like the rest of the days of mourning; and regarding a delicate person, the Rabbis did not decree it. It is a dispute of <i>tanna’im</i> in Zevaḥim (99b) whether acute mourning at night is by Torah law or by rabbinic law.",
+   "h": "e76a7ce7"
+  },
+  "16b:10:1": {
+   "he": "אין עומדין עליהם בשורה – כשחוזרים מבית הקברות היו עושים שורות סביב האבל ומנחמין אותו ואין שורה פחותה מעשרה:",
+   "en": "<b>They do not stand in a row for them</b> – when they returned from the cemetery, they would form rows around the mourner and comfort him; and there is no row of less than ten.",
+   "h": "c4232170"
+  },
+  "16b:10:2": {
+   "he": "ברכת אבלים – ברכת רחבה שמברין אותו סעודה ראשונה משל אחרים ומברכין שם ברכת אבלים והיא מפורשת בכתובות פרק ראשון (ד' ח.):",
+   "en": "<b>The mourners’ blessing</b> – the blessing of the square, for they serve him the first meal from what belongs to others, and recite there the mourners’ blessing; and it is explained in Ketubot, the first chapter (8a).",
+   "h": "db234e4b"
+  },
+  "16b:11:1": {
+   "he": "לאנפילון – בית קטן שלפני טרקלין הגדול:",
+   "en": "<b>To the vestibule</b> – a small room in front of the great hall.",
+   "h": "33f00dc8"
+  },
+  "16b:11:2": {
+   "he": "נכוים בפושרים – כלומר סבור הייתי שתבינו דבר ברמז מועט שראיתם אותי סר מעליכם ליכנס לאנפילון:",
+   "en": "<b>Scalded with lukewarm water</b> – that is to say: I thought that you would understand the matter from a slight hint, when you saw me withdraw from you to enter the vestibule.",
+   "h": "2dd7044b"
+  },
+  "16b:12:1": {
+   "he": "הוי – לשון גניחה וצעקה:",
+   "en": "<b>Alas</b> – an expression of groaning and crying out.",
+   "h": "f18c3c4d"
+  },
+  "16b:13:1": {
+   "he": "אין קורין אבות – לישראל:",
+   "en": "<b>One calls “fathers”</b> – for Israel,",
+   "h": "60c347e6"
+  },
+  "16b:13:2": {
+   "he": "אלא לשלשה – אברהם יצחק ויעקב לאפוקי שבטים:",
+   "en": "<b>Only three</b> – Abraham, Isaac and Jacob, to exclude the tribes.",
+   "h": "b6457043"
+  },
+  "16b:13:3": {
+   "he": "אלא לארבע – שרה רבקה רחל ולאה:",
+   "en": "<b>Only four</b> – Sarah, Rebecca, Rachel and Leah.",
+   "h": "c2507772"
+  },
+  "16b:15:1": {
+   "he": "אבא פלוני אמא פלונית – לא בבניהם קאמר אלא בשאר בני אדם כעין שאנו קורין עכשיו מר פלוני מרת פלונית כך היו רגילין לומר אבא פלוני ואמא פלונית:",
+   "en": "<b>Father so-and-so, mother so-and-so</b> – he does not speak of their children, but of other people; just as we now call [people] “Master so-and-so,” “Mistress so-and-so,” so they were accustomed to say “Father so-and-so” and “Mother so-and-so.”",
+   "h": "831c540c"
+  },
+  "16b:17:1": {
+   "he": "כן אברכך – וכמו חלב ודשן. תרי קראי דסמיכי להדדי:",
+   "en": "<b>“So will I bless You”</b> – and “as with fat and marrow” – two verses that are adjacent to one another.",
+   "h": "a03ce37b"
+  },
+  "16b:17:2": {
+   "he": "רננות – שתים:",
+   "en": "<b>“Songs of joy”</b> – two.",
+   "h": "652e5e8b"
+  },
+  "16b:18:1": {
+   "he": "בפורינו – בגורלנו:",
+   "en": "<b>In our lot</b> – in our lot.",
+   "h": "2f2d0840"
+  },
+  "16b:18:2": {
+   "he": "אחרית ותקוה – שתהא אחריתנו טובה ונראה מה שקוינו:",
+   "en": "<b>A future and a hope</b> – that our end should be good, and we should see that for which we hoped.",
+   "h": "415e8c87"
+  },
+  "16b:18:3": {
+   "he": "ותקננו – לשון תקון:",
+   "en": "<b>And establish us</b> – an expression of setting right.",
+   "h": "fb5a8651"
+  },
+  "16b:18:4": {
+   "he": "ונשכים ונמצא יחול לבבנו ליראה את שמך – שלא יתגבר עלינו יצר הרע בהרהור הלילה לסור מאחריך ביום אלא כשנשכים בכל בקר נמצא לבבנו מייחל לך:",
+   "en": "<b>And may we rise early and find the longing of our hearts to fear Your name</b> – that the evil inclination should not overcome us through the thoughts of the night, [so that we] turn away from following You by day; but when we rise early every morning, may we find our heart longing for You.",
+   "h": "2f253f6b"
+  },
+  "16b:18:5": {
+   "he": "ותבא לפניך קורת נפשנו – כלומר ספוק צרכנו וקורת רוחנו:",
+   "en": "<b>And may the satisfaction of our souls come before You</b> – that is to say, the fulfillment of our needs and the contentment of our spirit.",
+   "h": "52adf7bb"
+  },
+  "16b:19:1": {
+   "he": "ותביט ברעתנו – תדע ותתן לבך ברעה הבאה עלינו:",
+   "en": "<b>And look upon our trouble</b> – know and set Your heart on the trouble that comes upon us.",
+   "h": "0b906774"
+  },
+  "16b:23:1": {
+   "he": "מעזי פנים – שלא יתגרו בי:",
+   "en": "<b>From brazen men</b> – that they should not provoke me.",
+   "h": "3ec96f9c"
+  },
+  "16b:23:2": {
+   "he": "ומעזות פנים – שלא יוציאו עלי לעז ממזרות:",
+   "en": "<b>And from brazen women</b> – that they should not spread a slander of illegitimacy about me.",
+   "h": "2db91eb1"
+  },
+  "16b:23:3": {
+   "he": "שאינו בן ברית – שאינו מהול:",
+   "en": "<b>Who is not a member of the covenant</b> – who is not circumcised.",
+   "h": "e5a1d9db"
+  },
+  "16b:24:1": {
+   "he": "ואע\"ג דקיימי קצוצי עליה דרבי – שהיו שוטרים עומדין במצות אנטונינוס להכות ולהנקם בכל העומדים עליו:",
+   "en": "<b>And even though eunuchs were standing over Rabbi</b> – for there were officers standing [there] by the command of Antoninus, to strike and take vengeance on all who rose against him.",
+   "h": "06186953"
+  },
+  "17a:1:1": {
+   "he": "בפמליא של מעלה – בחבורת שרי האומות שכשהשרים של מעלה יש תגר ביניהם תיכף יש קטטה בין האומות כדכתיב ועתה אשוב להלחם עם שר פרס (דניאל י׳:כ׳):",
+   "en": "<b>In the entourage above</b> – in the company of the princes of the nations; for when the princes above have strife between them, immediately there is a quarrel between the nations, as it is written: “and now I will return to fight with the prince of Persia” (Daniel 10:20).",
+   "h": "d8867d47"
+  },
+  "17a:1:2": {
+   "he": "ובפמליא של מטה – בחבורת החכמים:",
+   "en": "<b>And in the entourage below</b> – in the company of the Sages.",
+   "h": "011132bc"
+  },
+  "17a:2:1": {
+   "he": "בקרן אורה – בזוית אורה:",
+   "en": "<b>In a corner of light</b> – in a corner of light.",
+   "h": "113ecfa7"
+  },
+  "17a:2:2": {
+   "he": "ומי מעכב – שאין אנו עושים רצונך:",
+   "en": "<b>And who prevents [us]</b> – so that we do not do Your will?",
+   "h": "f69a69ac"
+  },
+  "17a:2:3": {
+   "he": "שאור שבעיסה – יצר הרע שבלבבנו המחמיצנו:",
+   "en": "<b>The leaven in the dough</b> – the evil inclination in our hearts, which leavens us.",
+   "h": "8c4c0d9a"
+  },
+  "17a:3:1": {
+   "he": "איני כדאי – לא הייתי חשוב והגון להיות נוצר:",
+   "en": "<b>I was not worthy</b> – I was not important and fit to be formed.",
+   "h": "be0629b1"
+  },
+  "17a:3:2": {
+   "he": "ועכשיו שנוצרתי – מה חשיבותי הרי אני כאילו לא נוצרתי:",
+   "en": "<b>And now that I have been formed</b> – what is my importance? I am as though I had not been formed.",
+   "h": "61a8b448"
+  },
+  "17a:3:3": {
+   "he": "ק\"ו – שבמיתתי עפר אני:",
+   "en": "<b>All the more so</b> – for at my death I am dust.",
+   "h": "0518f487"
+  },
+  "17a:3:4": {
+   "he": "מרק – כלה והתם:",
+   "en": "<b>Cleanse</b> – finish and complete.",
+   "h": "077ee02a"
+  },
+  "17a:6:1": {
+   "he": "כי הוה מסיים ספרא דאיוב – על שם שאיוב נפטר בשם טוב:",
+   "en": "<b>When he would complete the book of Job</b> – on account of the fact that Job departed with a good name.",
+   "h": "c726ccb5"
+  },
+  "17a:7:1": {
+   "he": "מרגלא בפומיה – דבר זה רגיל בפיו:",
+   "en": "<b>A pearl in his mouth</b> – this matter was customary in his mouth.",
+   "h": "20199f91"
+  },
+  "17a:8:1": {
+   "he": "אני – העוסק בתורה בריה אני וכן חברי עם הארץ בריה הוא:",
+   "en": "<b>I</b> – who engages in Torah, am a creature, and likewise my fellow, the ignoramus, is a creature.",
+   "h": "b2d02e16"
+  },
+  "17a:8:2": {
+   "he": "אני מלאכתי בעיר – כלומר נוחה מלאכתי ממלאכתו:",
+   "en": "<b>My work is in the city</b> – that is to say, my work is more comfortable than his work.",
+   "h": "567d6cfe"
+  },
+  "17a:8:3": {
+   "he": "מתגדר – מתגדל לתפוס אומנותי:",
+   "en": "<b>Presumes</b> – [does not] make himself great to take hold of my craft.",
+   "h": "da3ae76c"
+  },
+  "17a:8:4": {
+   "he": "ושמא תאמר – הדין עמו שאינו מתגדר במלאכתי שאילו היה תופס אומנותי לא היה לו לב פתוח להרבות בתורה כמותי והיה ממעיט ואין לו שכר:",
+   "en": "<b>And perhaps you will say</b> – he is right that he does not presume to my work; for had he taken hold of my craft, he would not have an open heart to do much in Torah like me, and he would do little and have no reward.",
+   "h": "8dc4b5b0"
+  },
+  "17a:8:5": {
+   "he": "שנינו – שיש לו שכר לממעיט כמו למרבה:",
+   "en": "<b>We learned</b> – that one who does little has a reward like one who does much,",
+   "h": "c285a12d"
+  },
+  "17a:8:6": {
+   "he": "ובלבד שיכוין לבו לשמים – ואצל קרבנות הוא במנחות בסופה:",
+   "en": "<b>Provided that he directs his heart to Heaven</b> – and it is [taught] regarding offerings, at the end of Menaḥot.",
+   "h": "4e3f6a49"
+  },
+  "17a:9:1": {
+   "he": "ערום ביראה – להערים בכל מיני ערמה ליראת בוראו:",
+   "en": "<b>Cunning in fear</b> – to use cunning in all kinds of cunning for the fear of his Creator.",
+   "h": "ee5e88ff"
+  },
+  "17a:11:1": {
+   "he": "תכלית חכמה – עיקרה של תורה שיהא עמה תשובה ומע\"ט:",
+   "en": "<b>The goal of wisdom</b> – the essence of Torah, that there should be with it repentance and good deeds.",
+   "h": "e48200f3"
+  },
+  "17a:11:2": {
+   "he": "העושה שלא לשמה נוח לו שלא נברא – פירוש שאינו לומד כדי לקיים אלא לקנטר דבפרק מקום שנהגו (פסחים דף נ:) אמרינן רבא רמי כתיב עד שמים חסדך וכתיב מעל השמים כאן בעוסק שלא לשמה כו' והתם איירי במקיים כדי שיכבדוהו וכן משמע בירושלמי דפירקין:",
+   "en": "<b>One who does [it] not for its own sake, it would have been better for him had he not been created</b> – meaning: who does not study in order to fulfill, but in order to provoke. For in the chapter <i>Makom SheNahagu</i> (Pesaḥim 50b) we say: Rava raised a contradiction: it is written “Your kindness is great unto the heavens,” and it is written “above the heavens”; here with one who engages not for its own sake, etc. And there it speaks of one who fulfills in order that they honor him. And so it is implied in the Jerusalem [Talmud] on our chapter.",
+   "h": "fbebdb7c"
+  },
+  "17a:12:1": {
+   "he": "ויאכלו וישתו – שבעו מזיו השכינה כאילו אכלו ושתו:",
+   "en": "<b>“And they ate and drank”</b> – they were satiated from the radiance of the Divine Presence, as though they ate and drank.",
+   "h": "52d7edc6"
+  },
+  "17a:13:1": {
+   "he": "גדולה הבטחה – שהרי קראן שאננות ובוטחות:",
+   "en": "<b>Greater is the promise</b> – for it called them “at ease” and “confident.”",
+   "h": "3f787f1e"
+  },
+  "17a:14:1": {
+   "he": "לבי כנישתא – תינוקות של בית רבן היו רגילין להיות למדים לפני רבן בבית הכנסת:",
+   "en": "<b>To the synagogue</b> – schoolchildren were accustomed to study before their teacher in the synagogue.",
+   "h": "38c8df40"
+  },
+  "17a:14:2": {
+   "he": "בי רבנן – בית המדרש ששם שונים משנה וגמרא:",
+   "en": "<b>To the house of the Rabbis</b> – the study hall, where they study Mishna and Talmud.",
+   "h": "8fc9ea02"
+  },
+  "17a:14:3": {
+   "he": "ונטרן לגברייהו – ממתינות לבעליהן ונותנות להם רשות ללכת וללמוד תורה בעיר אחרת:",
+   "en": "<b>And wait for their husbands</b> – they wait for their husbands and give them permission to go and study Torah in another city.",
+   "h": "1125484f"
+  },
+  "17a:15:1": {
+   "he": "מפטרי רבנן – זה מזה שהיה נוטל רשות מחבירו לשוב לביתו ולארצו:",
+   "en": "<b>When the Rabbis took leave</b> – of one another; for he would take leave of his fellow to return to his home and to his land.",
+   "h": "384217bc"
+  },
+  "17a:15:2": {
+   "he": "עולמך תראה בחייך – כל צרכיך תמצא:",
+   "en": "<b>May you see your world in your lifetime</b> – may you find all your needs.",
+   "h": "d0824180"
+  },
+  "17a:15:3": {
+   "he": "פיך ידבר חכמות – בלשון ברכה היו אומרים:",
+   "en": "<b>Your mouth shall speak wisdom</b> – they would say [it] in the form of a blessing.",
+   "h": "b41df95c"
+  },
+  "17a:15:4": {
+   "he": "יישירו – לשון יושר שתהא מבין בתורה כהלכה:",
+   "en": "<b>Shall look straight</b> – an expression of straightness, that you should understand the Torah properly.",
+   "h": "bb748df8"
+  },
+  "17b:2:1": {
+   "he": "כל העולם כולו נזונין בצדקה – בצדקתו של הקב\"ה ולא בזכות שבידן:",
+   "en": "<b>The whole world is sustained by charity</b> – by the charity of the Holy One, Blessed be He, and not by the merit that is in their hand,",
+   "h": "9033bdc5"
+  },
+  "17b:2:2": {
+   "he": "והם נזונין בזרוע – בזכות שבידם ובצדיקים משתעי קרא וקרי להו רחוקים מצדקתו של הקדוש ב\"ה:",
+   "en": "<b>And they are sustained by [their own] arm</b> – by the merit that is in their hand. And the verse speaks of the righteous, and calls them “far from the charity” of the Holy One, Blessed be He.",
+   "h": "f8a26196"
+  },
+  "17b:4:1": {
+   "he": "ופליגא דרב יהודה – דאיהו אמר אבירי לב היינו רשעים:",
+   "en": "<b>And it disagrees with Rav Yehuda</b> – for he said: “the stubborn of heart” are the wicked.",
+   "h": "ccbd8914"
+  },
+  "17b:4:2": {
+   "he": "גובאי – שם אומה היא בבבל ובמסכת קדושין (פ\"ד דף ע:) אמרינן שהיו מן הנתינים:",
+   "en": "<b>Guba’i</b> – it is the name of a nation in Babylonia; and in tractate Kiddushin (chapter 4, 70b) we say that they were from the Gibeonites.",
+   "h": "d97f7325"
+  },
+  "17b:5:1": {
+   "he": "שבחא דאורייתא תרי זימני בשתא – שהיו נאספים שם ישראל באדר לשמוע בהלכות הפסח מדרש דרב אשי ובאלול לשמוע הלכות החג:",
+   "en": "<b>The celebration of the Torah twice a year</b> – for Israel would gather there in Adar to hear the laws of Passover, in the study hall of Rav Ashi, and in Elul to hear the laws of the Festival.",
+   "h": "956cb4e6"
+  },
+  "17b:10:1": {
+   "he": "אמרי אינשי עבידתא הוא דלית ליה – הרואה אותו שאינו עושה מלאכה אינו מבין שמחמת תשעה באב הוא בטל אלא אין לו מלאכה לעשות:",
+   "en": "<b>People say: It is work that he lacks</b> – one who sees him not doing work does not understand that he is idle because of the Ninth of Av, but [thinks] he has no work to do.",
+   "h": "cdd66dda"
+  },
+  "17b:10:2": {
+   "he": "פוק חזי כמה בטלני איכא בשוקא – אף בימי מלאכה:",
+   "en": "<b>Go out and see how many idle people there are in the marketplace</b> – even on workdays.",
+   "h": "7a52dfac"
+  },
+  "17b:11:1": {
+   "he": "הדרן עלך היה קורא",
+   "en": "We will return to you, [chapter] <i>Haya Korei</i>.",
+   "h": "edad5fac"
+  },
+  "17b:12:1": {
+   "he": "מי שמתו כו' פטור מלקרות ק\"ש – לפי שהוא טרוד במחשבת קבורתו והויא דומיא דחתן דפטור משום טירדא דמצוה:",
+   "en": "<b>One whose dead, etc., is exempt from reciting <i>Shema</i></b> – because he is preoccupied with thinking about his burial; and it is similar to a bridegroom, who is exempt because of the preoccupation of a mitzva.",
+   "h": "d1e3def4"
+  },
+  "17b:13:1": {
+   "he": "וחלופיהן – שכן דרך שמתחלפין לשאת לפי שהכל חפצין לזכות בו:",
+   "en": "<b>And their replacements</b> – for so is the way, that they take turns carrying, because everyone wishes to gain merit through it.",
+   "h": "7244015d"
+  },
+  "17b:13:2": {
+   "he": "את שלפני המטה – שיתעסקו בו כשתגיע המטה אצלם:",
+   "en": "<b>Those in front of the bier</b> – who will engage with it when the bier reaches them.",
+   "h": "cb06602c"
+  },
+  "17b:13:3": {
+   "he": "ושלאחר המטה – שנשאוהו כבר:",
+   "en": "<b>And those behind the bier</b> – who have already carried it.",
+   "h": "87ff2202"
+  },
+  "17b:13:4": {
+   "he": "שלפני המטה צורך בהם פטורים – אם צריכים לשאתו פטורים:",
+   "en": "<b>Those in front of the bier, [if] they are needed, are exempt</b> – if they need to carry it, they are exempt.",
+   "h": "e6e68ef3"
+  },
+  "17b:13:5": {
+   "he": "ושלאחר המטה – אף אם צורך בהם חייבים הואיל שכבר יצאו ידי חובתן מן המת:",
+   "en": "<b>And those behind the bier</b> – even if they are needed, they are obligated, since they have already fulfilled their obligation toward the dead.",
+   "h": "cc995809"
+  },
+  "17b:13:6": {
+   "he": "ואלו ואלו פטורין מן התפלה – דלאו דאורייתא היא ורבותינו פירשו לפי שיש להם עוד שהות ולי נראה שאין זה לשון פטור:",
+   "en": "<b>And both these and those are exempt from prayer</b> – for it is not by Torah law. And our teachers explained: because they still have time; but it seems to me that this is not an expression of “exempt.”",
+   "h": "42858e66"
+  },
+  "17b:14:1": {
+   "he": "לשורה – שהיו מנחמין את האבל בהקף שורה סביבותיו בשובם מן הקבר:",
+   "en": "<b>To the row</b> – for they would comfort the mourner by surrounding him in a row when they returned from the grave.",
+   "h": "554f0d31"
+  },
+  "17b:16:1": {
+   "he": "גמ' שאינו מוטל לפניו – כגון הוא בבית אחד והמת בבית אחר:",
+   "en": "<b>Gemara: When he does not lie before him</b> – for example, he is in one house and the dead is in another house.",
+   "h": "ec40c3ec"
+  },
+  "17b:17:1": {
+   "he": "אוכל בבית אחר – דנראה כלועג לרש וכו':",
+   "en": "<b>He eats in another house</b> – for it appears as “mocking the poor,” etc.",
+   "h": "4ec4cda6"
+  },
+  "17b:17:2": {
+   "he": "ואינו מיסב – כדרך המסובים בחשיבות על צדו השמאלית ובמטה:",
+   "en": "<b>And he does not recline</b> – in the manner of those who recline in importance on their left side and on a couch.",
+   "h": "fe667740"
+  },
+  "17b:17:3": {
+   "he": "ואינו מברך – ואינו צריך לברך ברכת המוציא:",
+   "en": "<b>And he does not recite a blessing</b> – and he need not recite the blessing “Who brings forth.”",
+   "h": "c774694e"
+  },
+  "17b:17:4": {
+   "he": "ואינו מזמן – אינו צריך לברך ברכת המזון:",
+   "en": "<b>And he does not invite [others to join in Grace]</b> – he need not recite Grace after Meals.",
+   "h": "66caf4d4"
+  }
+ },
+ "review": {
+  "17a:8:3": "מתגדר – sense supplied from context (\"does not presume\") – check",
+  "17b:11:1": "chapter-end formula (no lemma) – check formatting",
+  "16a:10:1": "genealogy of Rav Mari – check"
+ }
+}

@@ -1,0 +1,648 @@
+{
+ "work": "rashi",
+ "masechet": "berakhot",
+ "teil": 25,
+ "range": "50-51",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-11",
+ "source": {
+  "title": "Rashi on Berakhot",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "50a:1:1": {
+   "he": "אף ברכו – שפיר דמי ומיהו טוב לו להיות בכלל המברכים:",
+   "en": "<b>Even “Bless”</b> – is fine; but it is better for him to be included among those who bless.",
+   "h": "9498c819"
+  },
+  "50a:1:2": {
+   "he": "תנינא – סיעתא לשמואל:",
+   "en": "<b>We learned</b> – a support for Shmuel.",
+   "h": "c9edf0a0"
+  },
+  "50a:1:3": {
+   "he": "ששה נחלקין – אם רצו ליחלק לשתי חבורות ולזמן אלו לעצמן ואלו לעצמן רשאין הן שהרי יש זימון כאן וכאן:",
+   "en": "<b>Six may divide</b> – if they want to divide into two groups and invite, these by themselves and those by themselves, they are permitted, for there is an invitation here and there.",
+   "h": "75e82797"
+  },
+  "50a:2:1": {
+   "he": "ה\"ג ואי אמרת ברכו עדיף אמאי ששה נחלקין – אם ירצו הא מעיקרא יכולין לומר ברכו והשתא תו לא אמרי:",
+   "en": "<b>This is the reading: And if you say “Bless” is preferable, why may six divide?</b> – if they wish; for from the outset they could say “Bless,” and now they can no longer say [it].",
+   "h": "7e9c6131"
+  },
+  "50a:2:2": {
+   "he": "אלא לאו ש\"מ – אף ברכו קאמר מתני' וכיון דמתני' אף ברכו קאמר מסתברא היא שטוב לו לאדם להיות מן המברכים וסייעתא דשמואל וגירסא הכי איתא ששה עד עשרה ואי אמרת ברכו דוקא אמאי ששה נחלקין אלא לאו ש\"מ אף ברכו ש\"מ:",
+   "en": "<b>Rather, learn from it</b> – that the mishna says even “Bless.” And since the mishna says even “Bless,” it is reasonable that it is better for a person to be among those who bless; and [it is] a support for Shmuel. And the reading is thus: “six until ten; and if you say ‘Bless’ precisely, why may six divide? Rather, is it not to be learned from it: even ‘Bless’? Learn from it.”",
+   "h": "a9eb5b28"
+  },
+  "50a:3:1": {
+   "he": "תנ\"ה – דמתני' אף ברכו קאמר:",
+   "en": "<b>It is also taught thus</b> – that the mishna says even “Bless.”",
+   "h": "099c75a3"
+  },
+  "50a:3:2": {
+   "he": "והנקדנין – דווקנין תופסין אותו על שהוציא עצמו מן הכלל:",
+   "en": "<b>And the punctilious</b> – the precise ones take hold of him for having excluded himself from the community.",
+   "h": "f74b7ee2"
+  },
+  "50a:3:3": {
+   "he": "ומטובו הרי זה בור – שממעט בתגמוליו של מקום דמשמע דבר מועט כדי חיים:",
+   "en": "<b>“And from His goodness” – this one is an ignoramus</b> – for he diminishes the bounty of the Omnipresent, for it implies a small thing, enough for life.",
+   "h": "2b836968"
+  },
+  "50a:4:1": {
+   "he": "בשאלה שאני – שהשואל שואל כעני על פתח שאינו מרים ראש לשאול שאלה גדולה:",
+   "en": "<b>In a request it is different</b> – for the one who requests requests like a poor man at a door, who does not raise his head to make a great request.",
+   "h": "b05af1ac"
+  },
+  "50a:4:2": {
+   "he": "הרחב פיך – לשאול כל תאותך:",
+   "en": "<b>“Open your mouth wide”</b> – to request all your desire.",
+   "h": "40b05b20"
+  },
+  "50a:5:1": {
+   "he": "חיים ה\"ז בור – דהוציא עצמו מן הכלל:",
+   "en": "<b>“We live” – this one is an ignoramus</b> – for he excluded himself from the community.",
+   "h": "a21ccbcc"
+  },
+  "50a:5:2": {
+   "he": "מתני איפכא – חיים עדיף שכולל את כל באי עולם:",
+   "en": "<b>They teach the opposite</b> – “we live” is preferable, for it includes all who come into the world.",
+   "h": "ee734f92"
+  },
+  "50a:6:1": {
+   "he": "נברך שאכלנו משלו – משמע שהוא יחידי שהכל אוכלים משלו:",
+   "en": "<b>“Let us bless [Him] of whose [food] we have eaten”</b> – implies that He is unique, that everyone eats of His.",
+   "h": "d438c50d"
+  },
+  "50a:6:2": {
+   "he": "למי שאכלנו משלו – משמע מרובים הן זה זן את זה וזה זן את זה ולפי דבריו מברך את בעל הבית:",
+   "en": "<b>“[Him] of whose [food] we have eaten”</b> – implies that they are many: this one feeds that one and that one feeds this one; and according to his words, he blesses the householder.",
+   "h": "c60b55b5"
+  },
+  "50a:7:1": {
+   "he": "התם מוכחא מילתא – דבמעשה נסים ליכא למימר מרובין:",
+   "en": "<b>There the matter is evident</b> – for regarding performing miracles one cannot say [there are] many.",
+   "h": "bd8cd516"
+  },
+  "50a:9:1": {
+   "he": "כדתנן על המזון שאכלנו – ולא קתני משלו:",
+   "en": "<b>As we learned: “for the food that we have eaten”</b> – and it does not teach “of His.”",
+   "h": "779a424f"
+  },
+  "50a:12:1": {
+   "he": "ואידך – עוברים ממקור נפקא ואנן ממקהלות דרשינן:",
+   "en": "<b>And the other one</b> – fetuses are derived from “source,” and we expound from “in the assemblies.”",
+   "h": "67f18965"
+  },
+  "50a:13:1": {
+   "he": "הלכה כר\"ע – בבהמ\"ז דאחד עשרה ואחד עשרה רבוא:",
+   "en": "<b>The <i>halakha</i> is in accordance with Rabbi Akiva</b> – regarding Grace after Meals, that ten and ten thousand are alike.",
+   "h": "448b0e3e"
+  },
+  "50a:14:1": {
+   "he": "מברכינן תלתא תלתא – ריש גלותא מאריך בסעודתו ואנן כל ג' וג' שגמרו סעודתן מזמנין בקול נמוך ויושבין אחר הברכה עד שגמר ריש גלותא ויזמנו הוא והיושבין אצלו בקול רם ולקמן פריך וניפקו בברכה דריש גלותא:",
+   "en": "<b>We recite the blessing three by three</b> – the Exilarch prolongs his meal, and we, every three who have finished their meal, invite in a low voice and sit after the blessing until the Exilarch finishes, and he and those sitting beside him invite in a loud voice. And below it asks: let them fulfill [their obligation] with the blessing of the Exilarch!",
+   "h": "a5eecc1f"
+  },
+  "50a:14:2": {
+   "he": "שמע ריש גלותא – אם היו מזמנין י' י' היה צריך המברך להגביה קולו וישמע ריש גלותא ויחרה לו שאנו עושין חבורה לעצמנו בפרהסיא אע\"ג דמפקי נפשייהו מידי זמון של הזכרת השם וכי הדר מזמן ריש גלותא בהזכרת השם לאו אינהו נפקי ביה כדאמר רבה תוספאה דאין זמון למפרע אפ\"ה ניחא להו בהכי משום דאוושי כולי עלמא שהיו שם מסובין רבים ואין קול המברך נשמע:",
+   "en": "<b>The Exilarch would hear</b> – if they invited ten by ten, the one reciting the blessing would need to raise his voice, and the Exilarch would hear, and it would anger him that we form a group for ourselves in public. Even though they exclude themselves from the invitation with the mention of the Name, and when the Exilarch then invites with the mention of the Name, they do not fulfill [their obligation] with it, as Rabba Tosfa’a said that there is no retroactive invitation – even so they are content with this, because everyone is noisy, for many were reclining there, and the voice of the one reciting the blessing is not heard.",
+   "h": "69d62cca"
+  },
+  "50a:15:1": {
+   "he": "ובריך לדעתיה – לעצמו בלא זימון:",
+   "en": "<b>And blessed on his own</b> – for himself, without invitation.",
+   "h": "caf199ee"
+  },
+  "50a:15:2": {
+   "he": "למפרע – משבירך וידי זמון לא יצא:",
+   "en": "<b>Retroactively</b> – once he has blessed; and he has not fulfilled [the obligation of] invitation.",
+   "h": "c74b5247"
+  },
+  "50a:16:1": {
+   "he": "פתיא – כלי חרס כדאמר (ע\"ז ד' לג:) הני פתיותא דבי מכסי:",
+   "en": "<b>An earthenware vessel</b> – an earthenware vessel, as it says (Avoda Zara 33b): these earthenware vessels of the customs house.",
+   "h": "8c7dd26f"
+  },
+  "50a:16:2": {
+   "he": "בהדי פלוגתא למה לך – טוב לך לאחוז דברי רבי ישמעאל שאף ר\"ע מודה דכי אמר המבורך טפי עדיף אלא שאין צריך:",
+   "en": "<b>Why do you need [to go] with the dispute?</b> – it is good for you to take hold of the words of Rabbi Yishmael, for even Rabbi Akiva agrees that when he says “the blessed one,” it is more preferable, only that it is not necessary.",
+   "h": "6fa91c82"
+  },
+  "50a:17:1": {
+   "he": "מתני' אינן רשאין ליחלק – דאיתחייבו להו בזמון:",
+   "en": "<b>Mishna: They are not permitted to divide</b> – for they have become obligated in invitation.",
+   "h": "ca7864a2"
+  },
+  "50a:17:2": {
+   "he": "וכן ד' – אין הג' מזמנין והיחיד יחלק מהם דאיהו נמי איקבע בחובת זמון:",
+   "en": "<b>And likewise four</b> – the three do not invite while the individual separates from them; for he too has been fixed in the obligation of invitation.",
+   "h": "188fd3a2"
+  },
+  "50a:17:3": {
+   "he": "ששה נחלקים – כדי זמון לכאן וכדי זמון לכאן:",
+   "en": "<b>Six may divide</b> – enough for invitation here and enough for invitation there.",
+   "h": "986072a0"
+  },
+  "50a:17:4": {
+   "he": "עד עשרה – אבל עשרה אין נחלקים דאיתחייבו להו בזמון הזכרת השם עד שיהא עשרים ואז יחלקו אם ירצו לשתי חבורות:",
+   "en": "<b>Until ten</b> – but ten may not divide, for they have become obligated in an invitation with the mention of the Name, until there are twenty; and then they may divide, if they wish, into two groups.",
+   "h": "2df99af5"
+  },
+  "50a:22:1": {
+   "he": "גמ' ג' שבאו משלש חבורות – וכדמסיים רב חסדא שבאו מג' חבורות של ג' בני אדם בכל חבורה ונתחייבו אלו בזמון ועמד אחד מכל חבורה ונצטרפו שלשה לחבורה אחת חייבין לזמן ואינן רשאין ליחלק שכבר הוקבעו ואפילו לא אכלו אלו השלשה משנצטרפו יחד שכבר גמרו סעודתן עם הראשונים:",
+   "en": "<b>Gemara: Three who came from three groups</b> – and as Rav Ḥisda concludes: who came from three groups of three people in each group, and these became obligated in invitation; and one stood up from each group, and three joined into one group – they are obligated to invite and are not permitted to divide, for they have already been fixed; and even if these three did not eat once they joined together, for they had already finished their meal with the first ones.",
+   "h": "c8087860"
+  },
+  "50b:1:1": {
+   "he": "ולא אמרן אלא דלא אקדימו הנך – חבורות שפרשו אלו מהן ואזמון עלייהו דהני כגון אם היו ארבעה בכל חבורה ונשאר בכל אחת כדי זימון והפורשים הללו היו צריכים לצאת לשוק קודם שגמרו החבורות את סעודתם:",
+   "en": "<b>And we said [this] only where these did not invite first</b> – the groups from which these separated, and invite [counting] them; for example, if there were four in each group, and in each one there remained enough for invitation, and these who separated needed to go out to the marketplace before the groups finished their meal.",
+   "h": "d05bfbac"
+  },
+  "50b:1:2": {
+   "he": "אבל אזמון עלייהו – דהני כגון שנצטרפו אלו עמהם לזימון כדאמ' לעיל קורין לו ומזמנים עליו וברכו החבורות ואלו לא היו שם אלא כדי נברך וברוך הוא ועכשיו הם באים לברך לא מזמני דפרח מינייהו חובת זימון ותו לא הדר עלייהו:",
+   "en": "<b>But [if] they invited [counting] them</b> – these, for example, where these joined with them for the invitation, as we said above: they call him and invite [counting] him; and the groups blessed, and these were there only for “Let us bless” and “Blessed is He”; and now they come to bless – they do not invite, for the obligation of invitation has flown away from them and does not return to them again.",
+   "h": "1d905bd0"
+  },
+  "50b:2:1": {
+   "he": "מטה – טמאה שנגנבה חציה:",
+   "en": "<b>A bed</b> – an impure [bed], half of which was stolen.",
+   "h": "9cafedac"
+  },
+  "50b:3:1": {
+   "he": "אלמא כיון דפלגוה – פקע שם מטה מינה ושם טומאה אע\"ג דהדר הדרוה והרי היא מטה לא הדרה טומאתה הכא נמי כיון דפקע שם שלשה מינייהו בהפרדם ושם זימון ע\"י שזימנו הראשונים עליהם אע\"ג דהדרי לכלל שם שלשה לא הדרי לכלל זימון אבל כי לא אזמון לא פקע חובת זימון מהן אף לפי פרידתם:",
+   "en": "<b>Evidently, since they divided it</b> – the name “bed” was cancelled from it, and the name of impurity; even though they put it back together and it is a bed, its impurity does not return. Here too, since the name “three” was cancelled from them by their separating, and the name of invitation through the first ones inviting [counting] them – even though they return to the category of the name “three,” they do not return to the category of invitation. But when they did not invite, the obligation of invitation is not cancelled from them, even according to their separation.",
+   "h": "9f897e51"
+  },
+  "50b:4:1": {
+   "he": "אם יש שמש ביניהם – שמשמש לשתיהם:",
+   "en": "<b>If there is an attendant between them</b> – who serves both of them,",
+   "h": "7c8735fc"
+  },
+  "50b:4:2": {
+   "he": "שמש מצרפן – אע\"פ שאין אלו רואין את אלו כגון יריעה פרוסה ביניהם:",
+   "en": "<b>The attendant joins them</b> – even though these do not see those; for example, a curtain spread between them.",
+   "h": "7ca43021"
+  },
+  "50b:5:1": {
+   "he": "אין מברכין עליו ב\"פ הגפן – לפי שהיה יינם חזק מאד ואין ראוי לשתיה בלא מים הלכך אכתי לא אשתני למעליותא ולא זז מברכתו הראשונה והרי הוא כענבים וברכתו ב\"פ העץ:",
+   "en": "<b>They do not recite over it “who creates the fruit of the vine”</b> – because their wine was very strong and not fit for drinking without water; therefore it has not yet changed for the better and has not moved from its first blessing, and it is like grapes, and its blessing is “who creates the fruit of the tree.”",
+   "h": "f9940355"
+  },
+  "50b:5:2": {
+   "he": "ונוטלין ממנו לידים – דשם מים עליו דמי פירות בעלמא מקרי:",
+   "en": "<b>And they wash hands with it</b> – for the name “water” is on it; it is called mere fruit juice.",
+   "h": "f77fd450"
+  },
+  "50b:5:3": {
+   "he": "משנתן לתוכו מים – שם יין עליו ואין נוטלין אלא במים. לשון אחר הכי גרסי' יין עד שלא נתן לתוכו מים מברכין עליו ב\"פ העץ ואין נוטלין הימנו לידים משנתן לתוכו מים מברכין עליו בורא פרי הגפן ונוטלין הימנו לידים דברי רבי אליעזר וחכ\"א בין כך ובין כך מברכין עליו ב\"פ הגפן ואין נוטלין ממנו לידים וטעמייהו דרבנן משום הפסד אוכלין כך מצאתי בהלכות גדולות אצל קידוש והבדלה ובדקתי בתוספתא ולא גרסינן בה הכי אלא כמו שהוא בספרים:",
+   "en": "<b>Once he has put water into it</b> – the name “wine” is on it, and one washes only with water. Another version reads thus: “Wine, before he has put water into it, they recite over it ‘who creates the fruit of the tree’ and do not wash hands with it; once he has put water into it, they recite over it ‘who creates the fruit of the vine’ and wash hands with it – the words of Rabbi Eliezer. And the Sages say: either way they recite over it ‘who creates the fruit of the vine’ and do not wash hands with it.” And the reason of the Rabbis is because of the waste of food. So I found in <i>Halakhot Gedolot</i>, regarding <i>kiddush</i> and <i>havdala</i>. And I checked in the <i>Tosefta</i>, and we do not read it thus there, but as it is in the books.",
+   "h": "726a626d"
+  },
+  "50b:6:1": {
+   "he": "כר\"א – דאמר נוטלין הימנו לידים ולא חייש להפסד אוכלין:",
+   "en": "<b>In accordance with Rabbi Eliezer</b> – who said: they wash hands with it, and he is not concerned about the waste of food.",
+   "h": "137914c3"
+  },
+  "50b:8:1": {
+   "he": "למאי חזי – לשתיה דמברכין עליו ברכת היין:",
+   "en": "<b>For what is it fit?</b> – for drinking, so that they recite over it the blessing of wine?",
+   "h": "08a589e1"
+  },
+  "50b:8:2": {
+   "he": "לקורייטי – פיישו\"ן בלע\"ז ובלשון חכמים אנומלית ואלונתית:",
+   "en": "<b>For <i>kuraitei</i></b> – (Old French: <i>poison</i>), and in the language of the Sages <i>anomalin</i> and <i>aluntit</i>.",
+   "h": "8cfb44c1"
+  },
+  "50b:9:1": {
+   "he": "אין מעבירים כוס מלא על הפת – שלא ישפך על הפת ותהא הפת בזויה:",
+   "en": "<b>One does not pass a full cup over bread</b> – lest it spill on the bread and the bread be degraded.",
+   "h": "781171a4"
+  },
+  "50b:10:1": {
+   "he": "פתק – זרק:",
+   "en": "<b>He threw</b> – he threw.",
+   "h": "7eb21f9b"
+  },
+  "50b:10:2": {
+   "he": "דסתנא – אמינישטרישו\"ן בלע\"ז מנה של בשר מבושל:",
+   "en": "<b>A portion</b> – (Old French: <i>amenestraison</i>?), a portion of cooked meat.",
+   "h": "a343ce0e"
+  },
+  "50b:11:1": {
+   "he": "מידי דממאיס – שמתמעך בזריקתו כגון תאנים שבשלו כל צרכם ותותים:",
+   "en": "<b>Something that becomes disgusting</b> – that is squashed when thrown; for example, figs that have fully ripened, and berries.",
+   "h": "081999e1"
+  },
+  "50b:11:2": {
+   "he": "דלא ממאיס – רמון ואגוז וכל דבר קשה:",
+   "en": "<b>That does not become disgusting</b> – a pomegranate and a nut and anything hard.",
+   "h": "d5edcdf2"
+  },
+  "50b:12:1": {
+   "he": "ממשיכין יין בצנורות – משום סימן טוב ואין כאן משום בזיון והפסד לפי שמקבלים אותו בראש פי הצנור בכלי:",
+   "en": "<b>They draw wine through pipes</b> – for a good sign; and there is no [problem of] degradation and waste here, because they receive it at the head of the opening of the pipe in a vessel.",
+   "h": "c74fbd6b"
+  },
+  "50b:12:2": {
+   "he": "בימות החמה – שאין טיט בדרכים:",
+   "en": "<b>In the summer</b> – when there is no mud on the roads.",
+   "h": "b1f17bea"
+  },
+  "50b:12:3": {
+   "he": "אבל לא גלוסקאות – שהרי אף בימות החמה הן נמאסין בזריקתן:",
+   "en": "<b>But not rolls</b> – for even in the summer they become disgusting when thrown.",
+   "h": "3a1b7b1e"
+  },
+  "50b:14:1": {
+   "he": "בולען – בלא ברכה:",
+   "en": "<b>He swallows them</b> – without a blessing.",
+   "h": "8fe9e6ba"
+  },
+  "50b:14:2": {
+   "he": "פולטן – ומברך וחוזר ואוכלן:",
+   "en": "<b>He spits them out</b> – and recites the blessing and eats them again.",
+   "h": "7d6cda4c"
+  },
+  "50b:15:1": {
+   "he": "משקין – בולען שאי אפשר לסלקן לאחד מלוגמיו ולברך ולא לפולטם שמפסידן:",
+   "en": "<b>Liquids</b> – he swallows them; for it is impossible to move them to one of his cheeks and recite the blessing, nor to spit them out, for he wastes them.",
+   "h": "0678cb6f"
+  },
+  "50b:15:2": {
+   "he": "פולטן במידי דלא ממאיס – במה שנתנו בפיו ויכול לחזור ולאוכלו:",
+   "en": "<b>He spits them out, with something that does not become disgusting</b> – with what he put in his mouth, and he can go back and eat it.",
+   "h": "efd23167"
+  },
+  "51a:1:1": {
+   "he": "במידי דלא ממאיס נמי – למה לי פולטן לסלקינהו לצד אחד:",
+   "en": "<b>With something that does not become disgusting too</b> – why need he spit them out? Let him move them to one side!",
+   "h": "40d77bae"
+  },
+  "51a:2:1": {
+   "he": "מי שאכל ושתה ולא ברך – לפניהם קאי אברכת המוציא וברכת היין:",
+   "en": "<b>One who ate and drank and did not recite a blessing</b> – it refers to before them, to the blessing “who brings forth” and the blessing over wine.",
+   "h": "00a3e598"
+  },
+  "51a:2:2": {
+   "he": "מהו שיחזור וכו' – לאחר אכילה ושתיה:",
+   "en": "<b>What is [the law as to whether] he may go back, etc.</b> – after eating and drinking?",
+   "h": "232f1cc9"
+  },
+  "51a:2:3": {
+   "he": "יחזור ויאכל שום אחר – כדי שיסריח יותר כלומר יוסיף על סרחונו ויעשה ברכה לבטלה:",
+   "en": "<b>Shall he go back and eat another garlic?</b> – so that he will smell worse; that is to say, will he add to his stench and make a blessing in vain?",
+   "h": "2fc365e8"
+  },
+  "51a:3:1": {
+   "he": "הלכך – כיון דאם נזכר באמצע יכול לברך אפי' גמר סעודתו נמי יכול לברך:",
+   "en": "<b>Therefore</b> – since if he remembered in the middle he can recite the blessing, even [if] he finished his meal he can also recite the blessing.",
+   "h": "ba33b323"
+  },
+  "51a:3:2": {
+   "he": "על הטבילה – אלמא אע\"ג דטבל הויא ברכה:",
+   "en": "<b>Over immersion</b> – evidently, even though he immersed, there is a blessing.",
+   "h": "75de783a"
+  },
+  "51a:4:1": {
+   "he": "התם מעיקרא לא חזי – דרוב טבילות משום קרי הם ובעלי קריין אסורים בברכות שהם דברי תורה כדאמרינן בפרק מי שמתו (ברכות ד' כ:) ודחוי מעיקרא לאו דחוי הוא ולכי מתקן הדר מברך אבל האי מעיקרא איחזי וכיון דגמ' אידחי והואיל ואידחי אידחי:",
+   "en": "<b>There, from the outset he was not fit</b> – for most immersions are because of a seminal emission, and those who experienced a seminal emission are forbidden in blessings, which are words of Torah, as we say in the chapter <i>Mi SheMeto</i> (Berakhot 20b). And rejected from the outset is not [considered] rejected; and when he is set right, he then recites the blessing. But this one was fit from the outset, and since he finished, he was rejected; and since he was rejected, he was rejected.",
+   "h": "5d43c359"
+  },
+  "51a:5:1": {
+   "he": "אספרגוס – כוס שהיו שותים בכל בקר אליבא ריקנא לרפואה:",
+   "en": "<b><i>Asparagos</i></b> – a cup that they would drink every morning on an empty stomach for healing.",
+   "h": "5b0bdf1e"
+  },
+  "51a:6:1": {
+   "he": "דבחמרא עסקינן – דאמרינן לקמן בשמעתין אספרגוס ללע\"ט יפה ואוקמינן בשל יין וסימן לע\"ט לב עין טחול:",
+   "en": "<b>For we are dealing with wine</b> – for we say below in our discussion: <i>asparagos</i> is good for <i>LeL’AT</i>, and we established it [as referring to that] of wine; and the mnemonic <i>LeL’AT</i>: heart [<i>lev</i>], eye [<i>ayin</i>], spleen [<i>teḥol</i>].",
+   "h": "35b56ffb"
+  },
+  "51a:6:2": {
+   "he": "וכ״ש לבני מעים – קושיא היא כלו' בדחמרא קתני וכ״ש לבני מעים:",
+   "en": "<b>And all the more so for the intestines</b> – it is a difficulty; that is to say, it teaches [about that] of wine, and “all the more so for the intestines”!",
+   "h": "a7477ee8"
+  },
+  "51a:6:3": {
+   "he": "והתניא – לקמן לרמ\"ת קשה אספרגוס של יין וסימן רמ\"ת ראש מעים תחתוניות:",
+   "en": "<b>But it is taught</b> – below: for <i>RaMaT</i> <i>asparagos</i> of wine is harmful; and the mnemonic <i>RaMaT</i>: head [<i>rosh</i>], intestines [<i>me’ayim</i>], lower [orifices] [<i>taḥtoniyot</i>].",
+   "h": "53c33c86"
+  },
+  "51a:7:1": {
+   "he": "כי תניא ההיא – דקתני וכ\"ש לבני מעים:",
+   "en": "<b>When that was taught</b> – which teaches “and all the more so for the intestines” –",
+   "h": "9b82b798"
+  },
+  "51a:7:2": {
+   "he": "ביין מיושן – של ג' שנים כדתנן בבבא בתרא (ד' צח.) ישן משל אשתקד מיושן של שלש שנים:",
+   "en": "<b>[It was] regarding aged wine</b> – of three years, as we learned in Bava Batra (98a): “old” – of last year; “aged” – of three years.",
+   "h": "6e1ed8e4"
+  },
+  "51a:7:3": {
+   "he": "קונם יין שאני טועם – כהקדש יהא עלי יין שאני טועם:",
+   "en": "<b>“<i>Konam</i> be wine that I taste”</b> – let wine that I taste be [forbidden] to me like consecrated property.",
+   "h": "6b7a434a"
+  },
+  "51a:8:1": {
+   "he": "אלא חי – יין חי שאינו מזוג:",
+   "en": "<b>Only undiluted</b> – undiluted wine, which is not mixed.",
+   "h": "2b885ccd"
+  },
+  "51a:8:2": {
+   "he": "אין מפסיקין בו – אלא שותהו בבת אחת:",
+   "en": "<b>One does not pause in it</b> – but drinks it all at once.",
+   "h": "78da42d9"
+  },
+  "51a:8:3": {
+   "he": "ואין סומכין אותו – לאכול אחריו מיד:",
+   "en": "<b>And one does not follow it</b> – with eating immediately after it.",
+   "h": "efdfe778"
+  },
+  "51a:9:1": {
+   "he": "בדחמרא – סמיכתו בפת:",
+   "en": "<b>Of wine</b> – it is followed with bread.",
+   "h": "58b46a05"
+  },
+  "51a:9:2": {
+   "he": "בדשכרא – סמיכתו במינו אם שכר תאנים סומכו בתאנים ואם של תמרים הוא סומכו בתמרים:",
+   "en": "<b>Of beer</b> – it is followed with its own kind: if it is fig beer, he follows it with figs; and if it is of dates, he follows it with dates.",
+   "h": "c6c68ed7"
+  },
+  "51a:11:1": {
+   "he": "לוקה – בחולי:",
+   "en": "<b>He is stricken</b> – with illness.",
+   "h": "ec258f4e"
+  },
+  "51a:11:2": {
+   "he": "בדחמרא – לא ירוק:",
+   "en": "<b>Of wine</b> – he need not spit.",
+   "h": "44e0480e"
+  },
+  "51a:11:3": {
+   "he": "בדשכרא – אם לא רק מים הבאים בפיו אחריו לוקה:",
+   "en": "<b>Of beer</b> – if he did not spit the water that comes into his mouth after it, he is stricken.",
+   "h": "6f4d53f9"
+  },
+  "51a:12:1": {
+   "he": "אפילו בפני המלך – ירוק ואל יסתכן:",
+   "en": "<b>Even before the king</b> – let him spit, and not endanger himself.",
+   "h": "bdf108f3"
+  },
+  "51a:13:1": {
+   "he": "סוריאל – מלאך חשוב לבא לפני הקב\"ה:",
+   "en": "<b>Suriel</b> – an angel important enough to come before the Holy One, Blessed be He.",
+   "h": "402436fe"
+  },
+  "51a:13:2": {
+   "he": "אל תטול חלוקך – שחרית מיד השמש אלא אתה בעצמך טלהו ממקום שהוא שם ותלבשנו:",
+   "en": "<b>Do not take your shirt</b> – in the morning from the hand of the attendant; but you yourself take it from the place where it is and put it on.",
+   "h": "49f975d9"
+  },
+  "51a:13:3": {
+   "he": "תכספית – שם חבורת שדים:",
+   "en": "<b><i>Takhsafit</i></b> – the name of a band of demons.",
+   "h": "c0d8afb5"
+  },
+  "51a:13:4": {
+   "he": "איסתלגנית – שם חבורת מלאכי חבלה:",
+   "en": "<b><i>Istalganit</i></b> – the name of a band of angels of destruction.",
+   "h": "10319aeb"
+  },
+  "51a:13:5": {
+   "he": "אימתי יבא אדם לידי אחד מן הדברים הללו וילכד – רבי ישמעאל עלה לרקיע על ידי שם בברייתא דמעשה מרכבה:",
+   "en": "<b>When will a person come to one of these things and be caught?</b> – Rabbi Yishmael ascended to the firmament by means of a Name, in the <i>baraita</i> of <i>Ma’aseh Merkava</i>.",
+   "h": "25f6a9b9"
+  },
+  "51a:15:1": {
+   "he": "גודא – כותל:",
+   "en": "<b>A wall</b> – a wall.",
+   "h": "8a811f96"
+  },
+  "51a:16:1": {
+   "he": "כוס של ברכה – ברכת המזון:",
+   "en": "<b>The cup of blessing</b> – of Grace after Meals.",
+   "h": "c899cc31"
+  },
+  "51a:16:2": {
+   "he": "הדחה ושטיפה וכו' – כולהו מפרש להו ואזיל:",
+   "en": "<b>Rinsing and washing, etc.</b> – he goes on to explain all of them.",
+   "h": "b31f25c0"
+  },
+  "51a:16:3": {
+   "he": "מן הקרקע – אם ע\"ג קרקע הסב ואם על גבי שלחן מגביהו מן השלחן:",
+   "en": "<b>From the ground</b> – if he reclined on the ground; and if on a table, he raises it from the table.",
+   "h": "2f5be1ab"
+  },
+  "51a:16:4": {
+   "he": "במתנה – דרך דורון וחשיבות:",
+   "en": "<b>As a gift</b> – in the manner of a present and importance.",
+   "h": "2c639bbc"
+  },
+  "51a:16:5": {
+   "he": "לאנשי ביתו – לאשתו:",
+   "en": "<b>To the members of his household</b> – to his wife.",
+   "h": "855babf0"
+  },
+  "51a:17:1": {
+   "he": "חי – שמוזגו במים לאחר שנתנו בכוס חי אבל לברך עליו חי הא אמרן במתני' אין מברכין אי נמי חי בלע\"ז פריש\"ק להביאו מן החבית לשמו:",
+   "en": "<b>Undiluted</b> – that he mixes it with water after he put it in the cup undiluted; but to bless over it undiluted – we said in the mishna that one does not bless. Alternatively, “undiluted” [means] (Old French: <i>fresc</i>): to bring it from the barrel for its sake.",
+   "h": "c09bc742"
+  },
+  "51a:19:1": {
+   "he": "מעטרהו בתלמידים – תלמידיו סובבין אותו כשהוא מברך:",
+   "en": "<b>He crowns him with students</b> – his students surround him when he recites the blessing.",
+   "h": "d69b0baa"
+  },
+  "51a:19:2": {
+   "he": "בנטלי – כוסות:",
+   "en": "<b>With cups</b> – cups.",
+   "h": "ded19de1"
+  },
+  "51a:19:3": {
+   "he": "ובברכת הארץ – כשמגיע לברכת הארץ מוסיף עליה:",
+   "en": "<b>And in the blessing of the land</b> – when he reaches the blessing of the land, he adds to it.",
+   "h": "f3dad214"
+  },
+  "51a:20:1": {
+   "he": "מעטף – בטליתו:",
+   "en": "<b>Wraps himself</b> – in his cloak.",
+   "h": "ae977344"
+  },
+  "51b:1:1": {
+   "he": "אנן נעבד לחומרא – שלא תסייע שמאל לימין בשעת ברכה:",
+   "en": "<b>We will act stringently</b> – that the left should not assist the right at the time of the blessing.",
+   "h": "827640ec"
+  },
+  "51b:7:1": {
+   "he": "שמעה ילתא – שלא ישגר לה כוס של ברכה:",
+   "en": "<b>Yalta heard</b> – that he would not send her the cup of blessing.",
+   "h": "27b50e2e"
+  },
+  "51b:7:2": {
+   "he": "קמה בזיהרא – עמדה בכעס:",
+   "en": "<b>She rose in anger</b> – she stood up in anger.",
+   "h": "a7f10d46"
+  },
+  "51b:7:3": {
+   "he": "כל האי נבגא דברכתא היא – כל יין שבחבית ככוס של ברכה הוא שתי ממנו:",
+   "en": "<b>All this barrel is of blessing</b> – all the wine in the barrel is like the cup of blessing; drink from it.",
+   "h": "6971d6e7"
+  },
+  "51b:7:4": {
+   "he": "נבגא – כוס כמו לשתי מר אנבגא:",
+   "en": "<b>Barrel</b> – a cup, as in “to drink, the Master, from a barrel.”",
+   "h": "c43de900"
+  },
+  "51b:7:5": {
+   "he": "ממהדורי מילי – ממחזירי בעיירות ירבו תמיד דברים:",
+   "en": "<b>From peddlers, words</b> – from those who go around in the towns, words always multiply.",
+   "h": "b2e26ccb"
+  },
+  "51b:7:6": {
+   "he": "ומסמרטוטי כלמי – וממשחקי בגדים בלויים וממורטים ירבו כנים. כנים מתרגמינ' כלמתא:",
+   "en": "<b>And from rags, lice</b> – and from worn-out and threadbare garments, lice multiply. “Lice” we translate <i>kalmeta</i>.",
+   "h": "7dc35d4a"
+  },
+  "51b:8:1": {
+   "he": "אין מסיחין – משאחזו עד שיברך:",
+   "en": "<b>One does not converse</b> – from when he took hold of it until he recites the blessing.",
+   "h": "501eec1c"
+  },
+  "51b:8:2": {
+   "he": "כוס שני – שהוא של זוגות והעומד על שלחנו ושתי זוגות ניזוק על ידי שדים:",
+   "en": "<b>The second cup</b> – which is of pairs; and one who stands at his table and drinks pairs is harmed by demons.",
+   "h": "73a2a00e"
+  },
+  "51b:8:3": {
+   "he": "כפלים – זוגות:",
+   "en": "<b>Double</b> – pairs.",
+   "h": "b357aa4f"
+  },
+  "51b:8:4": {
+   "he": "הכון לקראת – בדברים נאים ולא בדברי פורענות:",
+   "en": "<b>“Prepare to meet”</b> – with pleasant words, and not with words of punishment.",
+   "h": "44e61ec5"
+  },
+  "51b:9:1": {
+   "he": "מסב – במטה דרך הסבה:",
+   "en": "<b>Reclines</b> – on a couch, in the manner of reclining.",
+   "h": "1e2188ba"
+  },
+  "51b:9:2": {
+   "he": "והלכתא בכולהו יושב ומברך:",
+   "en": "And the <i>halakha</i> in all of them [is that] he sits and recites the blessing.",
+   "h": "67721297"
+  },
+  "51b:10:1": {
+   "he": "הדרן עלך שלשה שאכלו",
+   "en": "We will return to you, [chapter] <i>Shelosha She’akhlu</i>.",
+   "h": "4ba5332d"
+  },
+  "51b:11:1": {
+   "he": "אלו דברים וכו' בסעודה – שנחלקו בהלכות סעודה:",
+   "en": "<b>These are the matters, etc., in a meal</b> – that they disagreed about in the laws of the meal.",
+   "h": "0a8135cf"
+  },
+  "51b:11:2": {
+   "he": "מברך על היום – בקידוש שבתות וימים טובים:",
+   "en": "<b>He recites a blessing over the day</b> – in the <i>kiddush</i> of Shabbatot and Festivals.",
+   "h": "4b4d7311"
+  },
+  "51b:12:1": {
+   "he": "ואחר כך מוזגין את הכוס – יין הבא לפני המזון כדאמרינן בפרק כיצד מברכין (ברכות דף מג.) הסבו אע\"פ שנטל כו' הביאו להם יין וכו' וקאמרי ב\"ש נוטלין לידים ואחר כך שותים את הכוס ואוכלים סעודתם בההיא נטילה וב\"ה אומרים מוזגין את הכוס ושותין אותו ואחר כך נוטלין לידים וטעמא דתרוייהו מפרש בגמרא:",
+   "en": "<b>And afterward they pour the cup</b> – the wine that comes before the meal, as we say in the chapter <i>Keitzad Mevarekhin</i> (Berakhot 43a): “they reclined; even though he washed,” etc., “they brought them wine,” etc. And Beit Shammai say: they wash hands and afterward drink the cup, and eat their meal with that washing. And Beit Hillel say: they pour the cup and drink it, and afterward wash hands. And the reason of both of them it explains in the Gemara.",
+   "h": "72fc26f0"
+  },
+  "51b:13:1": {
+   "he": "ומקנח ידיו במפה – מנטילת מים ראשונים:",
+   "en": "<b>And he wipes his hands with the cloth</b> – from the washing of the first water,",
+   "h": "5e296226"
+  },
+  "51b:13:2": {
+   "he": "ומניחה על השולחן – ומקנח בה ידיו תמיד מזוהמת התבשיל:",
+   "en": "<b>And places it on the table</b> – and wipes his hands with it continually from the grease of the cooked dish.",
+   "h": "4fa44af2"
+  },
+  "51b:13:3": {
+   "he": "וב\"ה אומרים – על הכר או על הכסת יניחנה אחרי כן ושם יקנח בה ידיו תמיד וטעמא מפרש בגמ':",
+   "en": "<b>And Beit Hillel say</b> – on the pillow or on the cushion he places it afterward, and there he wipes his hands with it continually. And the reason it explains in the Gemara.",
+   "h": "e83bfe14"
+  },
+  "51b:14:1": {
+   "he": "מכבדין את הבית – מקום שאכלו שם אם הסבו על גבי קרקע מכבדים את הקרקע או אם הסבו על השלחן מכבדין את השלחן משיורי אוכלין שנתפזרו עליו:",
+   "en": "<b>They sweep the house</b> – the place where they ate: if they reclined on the ground, they sweep the ground; or if they reclined at the table, they sweep the table of the remnants of food that were scattered on it.",
+   "h": "d5c35897"
+  },
+  "51b:14:2": {
+   "he": "ואחר כך נוטלין לידים – מים אחרונים:",
+   "en": "<b>And afterward they wash hands</b> – the final water.",
+   "h": "bcae6499"
+  },
+  "51b:15:1": {
+   "he": "נר ומזון – מי שאין לו אלא כוס אחד במוצאי שבת מניחו עד לאחר המזון וסודר עליו נר ומזון ובשמים והבדלה כו':",
+   "en": "<b>Lamp and food</b> – one who has only one cup at the conclusion of Shabbat leaves it until after the meal, and arranges over it: lamp and food and spices and <i>havdala</i>, etc.",
+   "h": "5a611f27"
+  },
+  "51b:17:1": {
+   "he": "אין מברכים על הנר ועל הבשמים של עכו״ם ושל מתים – טעם דכולהו מפרש בגמרא:",
+   "en": "<b>One does not recite a blessing over the lamp and over the spices of gentiles and of the dead</b> – the reason for all of them it explains in the Gemara.",
+   "h": "9dc7d3e5"
+  },
+  "51b:17:2": {
+   "he": "שיאותו – שיהו נהנים ממנו:",
+   "en": "<b>That they benefit</b> – that they benefit from it.",
+   "h": "4c9ec0a8"
+  },
+  "51b:18:1": {
+   "he": "עד כדי שיתעכל המזון – מפרש שיעורא בגמרא:",
+   "en": "<b>Until [the time] that the food is digested</b> – it explains the measure in the Gemara.",
+   "h": "d93b4e2f"
+  },
+  "51b:19:1": {
+   "he": "מברך על היין – בגמרא מפרש פלוגתייהו:",
+   "en": "<b>He recites a blessing over the wine</b> – in the Gemara it explains their dispute.",
+   "h": "8398b921"
+  },
+  "51b:20:1": {
+   "he": "עונין אמן אחר ישראל המברך – אפילו לא שמע אלא סוף ברכה אבל לא לאחר כותי שמא ברך להר גרזים:",
+   "en": "<b>They answer <i>amen</i> after an Israelite who recites a blessing</b> – even if he heard only the end of the blessing; but not after a Samaritan, lest he blessed [in the name of] Mount Gerizim.",
+   "h": "7e161bb5"
+  },
+  "51b:21:1": {
+   "he": "גמ' שהיום גורם ליין שיבא – כוס זה לא בא אלא בשביל שבת לקידוש:",
+   "en": "<b>Gemara: For the day causes the wine to come</b> – this cup came only because of Shabbat, for <i>kiddush</i>.",
+   "h": "49bfc6ad"
+  },
+  "51b:21:2": {
+   "he": "וכבר קדש היום – משקבלו עליו או מצאת הכוכבים:",
+   "en": "<b>And the day has already been sanctified</b> – once they accepted it upon themselves, or [from] the emergence of the stars.",
+   "h": "31c44a84"
+  },
+  "51b:21:3": {
+   "he": "ועדיין יין לא בא – לשלחן וכשם שקודם לכניסה כך קודם לברכה:",
+   "en": "<b>And the wine has not yet come</b> – to the table. And just as it precedes in entering, so it precedes in blessing.",
+   "h": "11604d62"
+  },
+  "51b:22:1": {
+   "he": "שהיין גורם לקדושה שתאמר – שאם אין יין לא מקדשין והמקדש על הפת גם הוא במקום יין וברכת הפת קודמת:",
+   "en": "<b>For the wine causes the sanctification to be said</b> – for if there is no wine, one does not recite <i>kiddush</i>. And one who recites <i>kiddush</i> over bread – it too is in place of wine, and the blessing over bread comes first.",
+   "h": "0a4a6eeb"
+  },
+  "51b:22:2": {
+   "he": "תדיר קודם – נפקא לן במסכת זבחים מהאי קרא דכתיב במוספין מלבד עולת הבקר אשר לעולת התמיד תעשו את אלה מלבד משמע לאחר שהקרבתם התמיד תקריבו המוספין וקא דרשינן אשר לעולת התמיד קרא יתירה למילף דבשביל שהיא תמיד הקדימה הכתוב ומכאן אתה למד לכל התמידין:",
+   "en": "<b>The frequent comes first</b> – we derive it in tractate Zevaḥim from this verse that is written regarding the additional offerings: “besides the burnt offering of the morning, which is for the continual burnt offering, you shall offer these.” “Besides” implies: after you have offered the daily offering, you shall offer the additional offerings. And we expound “which is for the continual burnt offering” – a superfluous verse – to derive that because it is continual, the verse put it first; and from here you learn for all continual offerings.",
+   "h": "3a175b18"
+  }
+ },
+ "review": {
+  "50b:8:2": "Old French gloss פיישו״ן rendered as poison – check",
+  "50b:10:2": "Old French gloss אמינישטרישו״ן – reading uncertain – check",
+  "51a:17:1": "Old French gloss פריש״ק rendered as fresc – check",
+  "50b:5:3": "alternative reading from Halakhot Gedolot rejected by Rashi – check",
+  "51b:9:2": "halakhic note without lemma – check",
+  "51b:10:1": "chapter-end formula (no lemma) – check formatting"
+ }
+}
