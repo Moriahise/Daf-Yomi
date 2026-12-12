@@ -1,0 +1,668 @@
+{
+ "work": "rashi",
+ "masechet": "shabbat",
+ "teil": 32,
+ "range": "64-65",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-12",
+ "source": {
+  "title": "Rashi on Shabbat",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "64a:1:1": {
+   "he": "כלי כלי - בשרצים כתיב כל כלי אשר יעשה מלאכה וגו' ומגופיה דקרא דשרצים לא מצי יליף דאשר יעשה מלאכה לאו כלי תכשיט משמע:",
+   "en": "<b>“Vessel,” “vessel”</b> – regarding creeping animals it is written: “any vessel with which work is done,” etc.; and from the verse of creeping animals itself he cannot derive [it], for “with which work is done” does not imply an ornament.",
+   "h": "f47b9460"
+  },
+  "64a:2:1": {
+   "he": "שק - הוא עשוי מנוצה של עזים שאף על פי שאינו אריג אלא קלע קטן עשה מנוצה של עזים לתלות בו בתי נפש לצואר בתו טמא שדרכו בכך ותכשיט הוא וה\"ק שהוא טמא משום אריג ואע\"פ שאינו אריג:",
+   "en": "<b>Sackcloth</b> – it is made of goats’ hair; for even though it is not woven, but [one] made a small braid of goats’ hair to hang perfume boxes on it at his daughter’s neck, it is impure, for it is the way [to do] so, and it is an ornament. And this is what it says: that it is impure on account of [being] woven, even though it is not woven.",
+   "h": "12a4c4f2"
+  },
+  "64a:2:2": {
+   "he": "קולע ג' נימין כו' - ג' חוטין של מטוה של נוצה של עזים צבועה:",
+   "en": "<b>He braids three strands, etc.</b> – three threads of spun goats’ hair, dyed.",
+   "h": "7d95747c"
+  },
+  "64a:2:3": {
+   "he": "ותולה בצואר בתו - וקליעתה זו היא אריגתו מאחר שהוא טווי כדאמרן גבי תיכי חלילתא בריש פירקין דקרי להו אריג והא דקאמר אע\"פ שאינו אריג כלומר לאו אריג ממש:",
+   "en": "<b>And hangs it on his daughter’s neck</b> – and this braiding of it is its weaving, since it is spun; as we said regarding hollow braids at the beginning of our chapter, which it calls woven. And that which it says “even though it is not woven,” that is to say, not actually woven.",
+   "h": "c5506a21"
+  },
+  "64a:3:1": {
+   "he": "אין לי אלא שק - העשוי ללבוש רועים:",
+   "en": "<b>I have only sackcloth</b> – that is made as the clothing of shepherds.",
+   "h": "7ccbe0fc"
+  },
+  "64a:3:2": {
+   "he": "קילקלי - מסרך של סוס שקורין פייטרא\"ל:",
+   "en": "<b>Crupper</b> – the breast-strap of a horse, which they call (Old French: <i>poitral</i>).",
+   "h": "77162da6"
+  },
+  "64a:3:3": {
+   "he": "חבק - צינגלא של סרגא ואוכף ועושין אותה מנוצה של עזים טווי ואריג:",
+   "en": "<b>Girth</b> – the girth of a saddle-pad and a saddle; and they make it of spun and woven goats’ hair.",
+   "h": "10595901"
+  },
+  "64a:5:1": {
+   "he": "יכול שאני מרבה החבלים והמשיחות - לציא\"ל שעושין למדוד וקולעין מן הנוצה כמו שנתלשה ואינו טווי ולא דמי לקולע שלש נימין דלעיל דהתם טווי הוא וזו היא אריגתו:",
+   "en": "<b>I might [think] that I include the ropes and the cords</b> – (Old French: <span lang=\"he\" dir=\"rtl\">לציא״ל</span>), which they make for measuring, and they braid [them] from the hair as it was plucked, and it is not spun. And it is not similar to one who braids three strands mentioned above, for there it is spun, and that is its weaving.",
+   "h": "a830d07f"
+  },
+  "64a:5:2": {
+   "he": "יכול שאני מרבה כו' - הואיל וכתיב כל:",
+   "en": "<b>I might [think] that I include, etc.</b> – since “all” is written.",
+   "h": "bc53089d"
+  },
+  "64a:5:3": {
+   "he": "ודין הוא שלא נרבה - ולא צריך קרא למעוטי:",
+   "en": "<b>And it is logical that we should not include [them]</b> – and a verse is not needed to exclude [them].",
+   "h": "a8431cbb"
+  },
+  "64a:6:1": {
+   "he": "הן - תמיה הוא וכי דברים כוונים הם:",
+   "en": "<b>Are they [so]?</b> – it is [an expression of] astonishment: are the matters equivalent?",
+   "h": "3cefd167"
+  },
+  "64a:6:2": {
+   "he": "אם היקל בטומאת שרץ שהיא קלה - כלומר אם היקל מלטמא חבלים ומשיחות היקל לך בשרץ שטומאתו קלה טומאת ערב:",
+   "en": "<b>If He was lenient regarding the impurity of creeping animals, which is light</b> – that is to say, if He was lenient [by] not rendering ropes and cords impure, He was lenient with you regarding a creeping animal, whose impurity is light: impurity until evening.",
+   "h": "335dba2e"
+  },
+  "64a:6:3": {
+   "he": "נקל - גם אנחנו בבנין אב זה במת שטומאתו חמורה טומאת ז':",
+   "en": "<b>Shall we be lenient</b> – we too, in this paradigm, regarding a corpse, whose impurity is severe: impurity of seven [days]?",
+   "h": "9c5a3dd3"
+  },
+  "64a:11:1": {
+   "he": "השתא דאתיא גזירה שוה - וכי היכי דיליף מת משרץ למעוטי חבלים ומשיחות יליף נמי שרץ ממת לכל מעשה עזים לרבות קילקלי וחבק:",
+   "en": "<b>Now that the verbal analogy comes</b> – just as he derives a corpse from a creeping animal to exclude ropes and cords, so too he derives a creeping animal from a corpse, [regarding] “all the work of goats,” to include a crupper and a girth.",
+   "h": "4c8895a7"
+  },
+  "64a:12:1": {
+   "he": "אין לי אלא בשרץ - דאו שק התם כתיב:",
+   "en": "<b>I have only regarding a creeping animal</b> – for “or sackcloth” is written there.",
+   "h": "4c40ec23"
+  },
+  "64a:14:1": {
+   "he": "אם ריבה - לטמא דבר הבא מזנב הסוס בטומאת ערב הוא דריבה:",
+   "en": "<b>If He included</b> – to render impure something that comes from the tail of a horse, it is with the impurity until evening that He included [it].",
+   "h": "8cb62fae"
+  },
+  "64a:14:2": {
+   "he": "שהיא מרובה - שכל המגעות טומאת ערב הן בין דשרץ ונבילה ושכבת זרע מגע הזב ומגע טמא מת:",
+   "en": "<b>Which is abundant</b> – for all contacts are [cases of] impurity until evening: whether [contact with] a creeping animal, or a carcass, or semen, contact with a <i>zav</i>, and contact with one impure from a corpse.",
+   "h": "606da64a"
+  },
+  "64a:14:3": {
+   "he": "נרבה אנו בטומאת ז' שכן מועטת היא - שאינה בכל המגעות אלא במגע המת בלבד:",
+   "en": "<b>Shall we include [it] regarding impurity of seven [days], which is limited?</b> – for it does not apply to all contacts, but only to contact with a corpse.",
+   "h": "95a359a4"
+  },
+  "64a:16:1": {
+   "he": "מופנה - צריך שתהא גזירה שוה זו מב' תיבות דבגד ועור מופנין למדרש זה שלא יהו צריכין לגופן ומאחר שמופנין ללמוד גזירה שוה ה\"ל כמאן דכתיב דרשא בקרא בהדיא ואין משיבין עליה:",
+   "en": "<b>Free</b> – this verbal analogy needs to be from two words, “garment” and “leather,” that are free for this exposition, that they are not needed for themselves. And since they are free to learn a verbal analogy, it is as if the exposition were written explicitly in the verse, and one does not refute it.",
+   "h": "589061b9"
+  },
+  "64a:16:2": {
+   "he": "דאי לאו מופנה - אמרינן לגופן באו ולא ילפינן להא מילתא מינייהו:",
+   "en": "<b>For if it were not free</b> – we would say they came for themselves, and we would not derive this matter from them.",
+   "h": "63be60ad"
+  },
+  "64a:16:3": {
+   "he": "דאיכא למיפרך כו' - וה\"ה דמצי למימר הכי אגזירה שוה קמייתא ומיהו אסקי לכולה ברייתא ברישא ופריך אהא דסליק מינה ובשינויא דמשנינן בהא מתרצה נמי קמייתא:",
+   "en": "<b>For one can refute, etc.</b> – and the same is true: he could have said so regarding the first verbal analogy; but he concluded the entire <i>baraita</i> first, and raised a difficulty on that which it concluded with; and with the answer that we give for this, the first is also resolved.",
+   "h": "2e9b3e37"
+  },
+  "64a:17:1": {
+   "he": "לאי - באמת:",
+   "en": "<b><i>Lai</i></b> – truly.",
+   "h": "d38dc84e"
+  },
+  "64a:17:2": {
+   "he": "וכתיב ביה בשכבת זרע - דבגד ועור טמאים הם בו:",
+   "en": "<b>And it is written regarding it, regarding semen</b> – that garment and leather are impure through it.",
+   "h": "e9d923af"
+  },
+  "64a:18:1": {
+   "he": "מצד אחד - הכתובין בשרץ מופנים כדאמרן אבל הכתובין במת אין מופנין:",
+   "en": "<b>From one side</b> – those written regarding a creeping animal are free, as we said; but those written regarding a corpse are not free.",
+   "h": "6ee1cac4"
+  },
+  "64a:18:2": {
+   "he": "הניחא למ\"ד כו' - פלוגתא דרבי ישמעאל ורבנן היא במסכת נדה בהמפלת (נדה דף כב:):",
+   "en": "<b>This works out well according to the one who says, etc.</b> – it is a dispute of Rabbi Yishmael and the Rabbis in tractate Nidda, in [the chapter] <i>HaMapelet</i> (Nidda 22b).",
+   "h": "42f8290a"
+  },
+  "64a:18:3": {
+   "he": "אלא למאן דאמר למידין - אם אין תשובה:",
+   "en": "<b>But according to the one who says one derives</b> – if there is no refutation,",
+   "h": "9da38164"
+  },
+  "64a:18:4": {
+   "he": "ומשיבין - אם יש להשיב:",
+   "en": "<b>And one refutes</b> – if there is [something] with which to refute,",
+   "h": "78a0275c"
+  },
+  "64a:18:5": {
+   "he": "מאי איכא למימר - הרי יש להשיב שכן מטמא בכעדשה:",
+   "en": "<b>What is there to say?</b> – for there is [something] with which to refute: that it renders impure with [the size of] a lentil.",
+   "h": "33fb4db2"
+  },
+  "64a:19:1": {
+   "he": "והנוגע בכל טמא נפש או איש אשר תצא ממנו שכבת זרע:",
+   "en": "“And whoever touches anything impure by a corpse, or a man from whom semen goes out.”",
+   "h": "16d5363b"
+  },
+  "64a:20:1": {
+   "he": "דפוס של דדין - שמונחות בו:",
+   "en": "<b>A mold for the breasts</b> – in which they are placed.",
+   "h": "4c67eb05"
+  },
+  "64a:21:1": {
+   "he": "גיחוך - ליצנות:",
+   "en": "<b>Laughing</b> – frivolity.",
+   "h": "c3b77952"
+  },
+  "64a:22:1": {
+   "he": "לקלקולכם - של מעשה שטים לזנות את בנות מואב שמא כך עשיתם במדין לכך אתם צריכין קרבן:",
+   "en": "<b>For your corruption</b> – of the incident of Shittim, to commit harlotry with the daughters of Moab; perhaps you did so in Midian; therefore you need an offering.",
+   "h": "dacd7b8f"
+  },
+  "64a:22:2": {
+   "he": "לא נפקד - לא נחסר מדת יהודית:",
+   "en": "<b>“Not one is missing”</b> – not one was missing from the standard of Jewish conduct.",
+   "h": "d2e099e2"
+  },
+  "64b:1:1": {
+   "he": "שזנו - לשון מזון שנהנו במראית העין:",
+   "en": "<b>That they fed [<i>zanu</i>]</b> – an expression of food [<i>mazon</i>]: that they benefited from the sight of the eye.",
+   "h": "85de6b10"
+  },
+  "64b:2:1": {
+   "he": "תכשיטין שבחוץ - טבעת:",
+   "en": "<b>External ornaments</b> – a ring.",
+   "h": "b9f98137"
+  },
+  "64b:2:2": {
+   "he": "תכשיטין שבפנים - כומז:",
+   "en": "<b>Internal ornaments</b> – the <i>kumaz</i>.",
+   "h": "6647a000"
+  },
+  "64b:2:3": {
+   "he": "לומר לך המסתכל באצבע - שהיא מקום טבעת כמסתכל במקום כומז שהרי כפרה זו על שנסתכלו בה:",
+   "en": "<b>To tell you that one who gazes at a finger</b> – which is the place of the ring, is like one who gazes at the place of the <i>kumaz</i>; for this atonement is for having gazed at it.",
+   "h": "00d683bb"
+  },
+  "64b:3:1": {
+   "he": "מתני' בחוטי שער - שקולעת בהן שערה:",
+   "en": "<b>Mishna: With threads of hair</b> – with which she braids her hair,",
+   "h": "33b79430"
+  },
+  "64b:3:2": {
+   "he": "בין משלה - תלושין:",
+   "en": "<b>Whether of her own</b> – plucked,",
+   "h": "8a46ded3"
+  },
+  "64b:3:3": {
+   "he": "בין משל בהמה - כגון של סוס:",
+   "en": "<b>Or of an animal</b> – for example, of a horse.",
+   "h": "17dee954"
+  },
+  "64b:4:1": {
+   "he": "שהן תפורין - לסבכה דתו לא שלפא להו לאחוויי:",
+   "en": "<b>That they are sewn</b> – to the hairnet, for she will no longer take them off to show [them].",
+   "h": "9f68474a"
+  },
+  "64b:5:1": {
+   "he": "לחצר - אכבול ופיאה נכרית קאי דאסרו לעיל למיפק בה לרה\"ר ואיצטריך לאשמעינן דלחצר מותר וכבול דסיפא דמתני' לא איפלגו בה אמוראי דלכולי עלמא כיפה של צמר:",
+   "en": "<b>To the courtyard</b> – it refers to the cap and the wig, which they forbade above to go out with into the public domain; and it was necessary to teach us that to the courtyard it is permitted. And regarding the cap of the latter clause of the mishna, the <i>amora’im</i> do not disagree, for according to everyone [it is] a cap of wool.",
+   "h": "8d767838"
+  },
+  "64b:5:2": {
+   "he": "פיאה נכרית - קליעת שער תלושה וצוברתה על שערה עם קליעתה שתראה בעלת שער:",
+   "en": "<b>A wig</b> – a braid of plucked hair; and she heaps it on her hair with her braid, so that she will appear to have [much] hair.",
+   "h": "4a9d243d"
+  },
+  "64b:5:3": {
+   "he": "במוך שבאזנה - שנותנת לבלוע ליחה של צואת האוזן:",
+   "en": "<b>With the cotton that is in her ear</b> – that she puts in to absorb the moisture of the ear wax.",
+   "h": "d1d6fa50"
+  },
+  "64b:5:4": {
+   "he": "שבסנדלה - לתענוג:",
+   "en": "<b>That is in her sandal</b> – for pleasure.",
+   "h": "f7149a2b"
+  },
+  "64b:5:5": {
+   "he": "לנדתה - באותו מקום שיבלע בו הדם ולא יטנף בגדיה:",
+   "en": "<b>For her menstruation</b> – in that place, so that it will absorb the blood and her garments will not become dirty.",
+   "h": "c4abdc09"
+  },
+  "64b:6:1": {
+   "he": "פלפל - פלפל ארוך נותנת אשה בפיה שריחה רע:",
+   "en": "<b>A pepper</b> – a long pepper, a woman whose odor is bad puts [it] in her mouth.",
+   "h": "152851db"
+  },
+  "64b:6:2": {
+   "he": "גלגל מלח - כמו גרגיר מלח לרפואת חולי שינים:",
+   "en": "<b>A lump of salt</b> – like a grain of salt, for healing tooth pain.",
+   "h": "e28398a9"
+  },
+  "64b:6:3": {
+   "he": "שנתנה לתוך פיה - מבעוד יום:",
+   "en": "<b>That she put into her mouth</b> – while it was still day.",
+   "h": "e5ca8682"
+  },
+  "64b:7:1": {
+   "he": "שן תותבת - נותנת בלחייה ממקום אחר והיא של זהב:",
+   "en": "<b>A false tooth</b> – she puts [it] in her jaw from another place, and it is of gold.",
+   "h": "28732cf7"
+  },
+  "64b:7:2": {
+   "he": "רבי מתיר - לצאת בה:",
+   "en": "<b>Rabbi permits</b> – to go out with it.",
+   "h": "71f1af3e"
+  },
+  "64b:7:3": {
+   "he": "וחכמים אוסרין - דכיון דמשונה משאר השינים דילמא מיחייכי עלה ושקלה לה מהתם וממטי לה בידה ובגמרא אמרינן דשל זהב נקט דווקא ל\"א שן תותבת שן של אדם היתה ואהיתירא דלעיל קאי ולאו אפלוגתא דרבי ורבנן והכי קאמר בפלפל ובגלגל מלח ושן תותבת שן של זהב רבי מתיר כו':",
+   "en": "<b>And the Rabbis forbid</b> – for since it is different from the other teeth, perhaps they will laugh at her, and she will take it out from there and carry it in her hand. And in the Gemara we say that it mentions one of gold specifically. Another version: a false tooth – it was a human tooth, and it refers to the permission above, and not to the dispute of Rabbi and the Rabbis; and this is what it says: with a pepper, and with a lump of salt, and a false tooth; a tooth of gold – Rabbi permits, etc.",
+   "h": "24fc4ad1"
+  },
+  "64b:8:1": {
+   "he": "גמ' דלא מאיס - וליכא למימר דמשלפא ליה משום דמחכו עלה וממטי ליה בידיה:",
+   "en": "<b>Gemara: That is not repulsive</b> – and one cannot say that she will take it off because they laugh at her and she will carry it in her hand.",
+   "h": "a584b99a"
+  },
+  "64b:9:1": {
+   "he": "דבת מינה הוא - ולא מינכר ולא מחייכי עלה:",
+   "en": "<b>For it is of her kind</b> – and it is not recognizable, and they will not laugh at her.",
+   "h": "4b658c79"
+  },
+  "64b:10:1": {
+   "he": "ובלבד שלא תצא זקנה - בחוטי שער של ילדה וילדה בשל זקנה דלבנות על שחורות או שחורות על לבנות מאיס ואתי למישלף:",
+   "en": "<b>Provided that an old woman not go out</b> – with threads of hair of a young girl, and a young girl with those of an old woman; for white on black or black on white is repulsive, and she will come to take [them] off.",
+   "h": "7d54ca65"
+  },
+  "64b:12:1": {
+   "he": "כל שאסרו חכמים - בריש פרקין חוטי צמר ופשתן טוטפת ושאר השנויים במשנה שאסור ללכת בהן לרה\"ר:",
+   "en": "<b>Everything that the Sages forbade</b> – at the beginning of our chapter: threads of wool and linen, a frontlet, and the others taught in the mishna, that it is forbidden to go with them into the public domain,",
+   "h": "0104e5ec"
+  },
+  "64b:12:2": {
+   "he": "אסור לצאת לחצר - ואף על גב דשרי לטלטולינהו דתורת כלי עליהן כדאמרן הרי הן ככל הכלים הנטלים בחצר מיהו דרך מלבוש אסור דמרגלה ליה ונפקא ביה לרה\"ר:",
+   "en": "<b>It is forbidden to go out to the courtyard</b> – and even though it is permitted to move them, for they have the status of a vessel, as we said, “they are like all vessels” that may be taken in the courtyard; nevertheless in the manner of wearing it is forbidden, for she will become accustomed to it and go out with it into the public domain.",
+   "h": "48a77fb0"
+  },
+  "64b:12:3": {
+   "he": "חוץ מכבול ופיאה - שמותר לחצר כדתנן במתניתין וטעמא מפרש לקמיה:",
+   "en": "<b>Except for the cap and the wig</b> – which are permitted for the courtyard, as we learned in the mishna; and the reason it explains below.",
+   "h": "9d8e9acb"
+  },
+  "64b:13:1": {
+   "he": "הכל ככבול - כל הנאסרים לא נאסרו אלא לרה\"ר אבל לחצר מותרים ככבול:",
+   "en": "<b>Everything is like the cap</b> – all those that were forbidden were forbidden only for the public domain; but for the courtyard they are permitted, like the cap.",
+   "h": "e176f2d8"
+  },
+  "64b:14:1": {
+   "he": "בשלמא לרב ניחא - מדנקט הני ושבקינהו לאינך דמיתני בהדייהו לאיסורא ברישא דמתניתין מכלל דכולהו אף לחצר באיסורייהו קיימי:",
+   "en": "<b>Granted according to Rav, it works out well</b> – since it mentioned these and left out the others, which are taught with them for prohibition in the first clause of the mishna, it implies that all of them, even for the courtyard, remain in their prohibition.",
+   "h": "c10bc20e"
+  },
+  "64b:15:1": {
+   "he": "כדי שלא תתגנה - התירו לה קצת קישוטים הנאים:",
+   "en": "<b>So that she will not become repulsive</b> – they permitted her some beautiful adornments.",
+   "h": "7da051bb"
+  },
+  "64b:15:2": {
+   "he": "כדתניא - דחשו רבנן להכי:",
+   "en": "<b>As it is taught</b> – that the Rabbis were concerned about this:",
+   "h": "1f6775c9"
+  },
+  "64b:15:3": {
+   "he": "בנדתה - היו דורשין הראשונים כמשמעו כדבר המנודה ומרחיקה מבעלה:",
+   "en": "<b>“In her menstruation [<i>bendata</i>]”</b> – the early ones would expound according to its plain meaning: like something banished [<i>menuda</i>], and she distances herself from her husband.",
+   "h": "1ff14be6"
+  },
+  "64b:15:4": {
+   "he": "שלא תכחול - עיניה:",
+   "en": "<b>That she not paint with kohl</b> – her eyes,",
+   "h": "eb8549b3"
+  },
+  "64b:15:5": {
+   "he": "ולא תפקוס - שרק על פניה טינפאנ\"ל בלע\"ז והוא אדום:",
+   "en": "<b>And not rouge</b> – red paint on her face, (Old French: <span lang=\"he\" dir=\"rtl\">טינפאנ״ל</span>), and it is red.",
+   "h": "b66c9f50"
+  },
+  "64b:15:6": {
+   "he": "תהא בנדתה - בטומאתה:",
+   "en": "<b>Let her be in her menstruation</b> – in her impurity,",
+   "h": "47aee96a"
+  },
+  "64b:15:7": {
+   "he": "עד שתבא במים - לטבול ואע\"פ שעברו ז' שלה ופסק מעיינה:",
+   "en": "<b>Until she comes into water</b> – to immerse; even though her seven [days] have passed and her flow has stopped.",
+   "h": "6e16e308"
+  },
+  "64b:16:1": {
+   "he": "כל שאסרו חכמים משום מראית העין - שלא יחשדוהו באיסור כגון שריון וקסדא ומגפיים או לא יקשור גמלים זה בזה דמיחזי כאזיל לחינגא:",
+   "en": "<b>Everything that the Sages forbade on account of appearances</b> – so that they would not suspect him of a prohibition; for example, armor, helmet, and greaves; or “he may not tie camels to each other,” for it appears like one going to the fair.",
+   "h": "9d6de071"
+  },
+  "64b:17:1": {
+   "he": "ולא בזוג אע\"פ שהוא פקוק - ואינו מוליד קול לא תצא בהמה בו וטעמא פרישנא בפ' במה בהמה (לעיל שבת דף נד:) משום דמיחזי כאזיל לחינגא:",
+   "en": "<b>And not with a bell, even though it is plugged</b> – and does not produce a sound, an animal may not go out with it. And I explained the reason in the chapter <i>Bameh Behema</i> (above, Shabbat 54b): because it appears like one going to the fair.",
+   "h": "dd642721"
+  },
+  "64b:17:2": {
+   "he": "ותניא - בברייתא דבחצר דליכא מראית העין מותר:",
+   "en": "<b>And it is taught</b> – in a <i>baraita</i> that in the courtyard, where there is no [concern of] appearances, it is permitted.",
+   "h": "be5f6017"
+  },
+  "65a:1:1": {
+   "he": "שוטחן בחמה - מי שנשרו כליו בדרך במי גשמים:",
+   "en": "<b>He spreads them out in the sun</b> – one whose garments got wet on the way with rainwater.",
+   "h": "30ffee92"
+  },
+  "65a:1:2": {
+   "he": "אבל לא כנגד העם - שלא יאמרו כבסן בשבת האי תנא סבר דמידי דמשום מראית העין מותר בחדרים:",
+   "en": "<b>But not opposite the people</b> – so that they will not say that he laundered them on Shabbat. This <i>tanna</i> holds that something [forbidden] on account of appearances is permitted in inner rooms.",
+   "h": "46c67b8c"
+  },
+  "65a:1:3": {
+   "he": "אוסרין - כרב:",
+   "en": "<b>Forbid</b> – like Rav.",
+   "h": "7a3829f2"
+  },
+  "65a:5:1": {
+   "he": "עשתה לו בית יד - למוך שבאותו מקום מהו למיסריה דילמא שקלה וממטא לה בידים דלא מאיס לאוחזה בבית יד שלה:",
+   "en": "<b>She made a handle for it</b> – for the cotton that is in that place. What is [the law]? To forbid it, lest she take it and carry it in her hands, for it is not repulsive to hold it by its handle?",
+   "h": "6579e38d"
+  },
+  "65a:5:2": {
+   "he": "עשתה לה בית יד מותר - דלא אמרינן לא מאיס אלא אפילו בבית יד מאיס:",
+   "en": "<b>She made a handle for it, it is permitted</b> – for we do not say it is not repulsive; but even with a handle it is repulsive.",
+   "h": "238d7a89"
+  },
+  "65a:6:1": {
+   "he": "רבי יוחנן נפיק ביה לבי מדרשא - במוך שבאזנו שהיה זקן והיתה לו צואת האוזן מרובה:",
+   "en": "<b>Rabbi Yoḥanan went out with it to the study hall</b> – with the cotton that was in his ear; for he was old, and he had much ear wax.",
+   "h": "214d04cc"
+  },
+  "65a:6:2": {
+   "he": "וחלוקין עליו חבריו - מפני שלא היה קשור באזנו והוא יוצא בו לרה\"ר:",
+   "en": "<b>And his colleagues disagree with him</b> – because it was not tied in his ear, and he went out with it into the public domain.",
+   "h": "0d3d702c"
+  },
+  "65a:6:3": {
+   "he": "והא תני רמי והוא שקשור כו' - וכי קשור מיהא אפילו לרה\"ר מותר ואמאי קאמר לבי מדרשו ולא קאמר לרשות הרבים ומשני דר' יוחנן קשור ולא מיהדק הקשר ולשון ראשון מיושב מזה:",
+   "en": "<b>But Rami taught: And that is when it is tied, etc.</b> – and when it is tied, at any rate, even to the public domain it is permitted. So why does it say “to his study hall,” and does not say “to the public domain”? And he answers that [the cotton of] Rabbi Yoḥanan was tied, but the knot was not fastened tightly. And the first version is settled from this.",
+   "h": "7d892220"
+  },
+  "65a:6:4": {
+   "he": "הא דמיהדק - דר' יוחנן היה תוחב באזנו יפה ומהדק ולא בעי קשירה ודרמי בר יחזקאל בדלא מיהדק ל\"א מתלמידי רבינו הלוי דרבי יוחנן קשור הוה ובית מדרשו סמוך לביתו הוה ולא היתה רה\"ר מפסקת:",
+   "en": "<b>This is where it is fastened tightly</b> – for Rabbi Yoḥanan would insert [it] into his ear well and fasten it tightly, and it did not require tying; and [the case] of Rami bar Yeḥezkel is where it is not fastened tightly. Another version, from the students of our teacher HaLevi: that [the cotton of] Rabbi Yoḥanan was tied, and his study hall was near his house, and the public domain did not separate [between them].",
+   "h": "dcc60853"
+  },
+  "65a:7:1": {
+   "he": "לדורשיני - לחולי השינים:",
+   "en": "<b>For toothache</b> – for illness of the teeth.",
+   "h": "4ad1261c"
+  },
+  "65a:7:2": {
+   "he": "זנגבילא - גינזירו:",
+   "en": "<b>Ginger</b> – ginger.",
+   "h": "87f176a4"
+  },
+  "65a:7:3": {
+   "he": "דרצונא - קנמון:",
+   "en": "<b>Cinnamon stick</b> – cinnamon.",
+   "h": "44dfa99d"
+  },
+  "65a:8:1": {
+   "he": "לא שנו - דחכמים אוסרין אלא של זהב שמשונה במראה משאר שינים ודילמא מבזו לה ושקלה לה בידה וממטיא:",
+   "en": "<b>They taught [this] only</b> – that the Rabbis forbid, only of gold, which is different in appearance from the other teeth; and perhaps they will mock her, and she will take it in her hand and carry it.",
+   "h": "0014234d"
+  },
+  "65a:8:2": {
+   "he": "אבל של כסף - שדומה לשאר השינים דברי הכל מותר לשון רבותי ולי נראה טעמא דשל זהב משום דחשיבא ואתי' לאחויי לכך אסור אבל של כסף לא חשיבא ולא אתי' לאחוויי וללשון רבותי קשיא לי הא דאמר אביי רבי ור\"ש בן אלעזר כו' ואי טעמא דרבנן משום דחייכי עלה הוא מאי שנא רבי דקחשיב ליה רבנן נמי לאו לאחוויי חיישי ויש לתרץ דרבנן מיסר קאסרי מכל מקום ורבי מתיר דקסבר לא חייכו עלה ולא שלפא להו ומיהו ה\"ל למיחש דלמא שלפא לה משום אחוויי אלא לא שלפא משום דאי מחוי לה גנותא היא:",
+   "en": "<b>But of silver</b> – which resembles the other teeth, according to everyone it is permitted; [this is] the language of my teachers. And to me the reason seems [to be] that one of gold is important, and she will come to show [it]; therefore it is forbidden. But one of silver is not important, and she will not come to show [it]. And according to the language of my teachers, that which Abaye said is difficult for me: “Rabbi and Rabbi Shimon ben Elazar, etc.” And if the reason of the Rabbis is because they laugh at her, why is Rabbi different, that he counts him? The Rabbis too are not concerned about showing! And one can resolve: the Rabbis forbid in any case; and Rabbi permits, for he holds that they will not laugh at her and she will not take it off. But he should have been concerned lest she take it off on account of showing; rather, she will not take it off, because if she shows it, it is a disgrace.",
+   "h": "7280fbbb"
+  },
+  "65a:10:1": {
+   "he": "רבי הא דאמרן - דלא חייש דילמא שלפא:",
+   "en": "<b>Rabbi, that which we said</b> – that he is not concerned lest she take it off.",
+   "h": "1d6589cf"
+  },
+  "65a:10:2": {
+   "he": "פוטר בכובלת - ואוקימנא דהאי פוטר מותר לכתחילה הוא ואמר טעמא מאן דרכה למיפק בכובלת אשה שריחה רע ולא שלפא ומחויא גנותה:",
+   "en": "<b>Exempts regarding a perfume ball</b> – and we established that this “exempts” is permitted <i>ab initio</i>; and he gave the reason: whose way is it to go out with a perfume ball? A woman whose odor is bad; and she will not take it off and show her disgrace.",
+   "h": "75721112"
+  },
+  "65a:11:1": {
+   "he": "למטה מן הסבכה - כגון כיפה של צמר:",
+   "en": "<b>Below the hairnet</b> – for example, a cap of wool.",
+   "h": "e1a8626b"
+  },
+  "65a:11:2": {
+   "he": "יוצאה בה - דלא חיישינן דילמא שלפא ומחוויא דמיגלי שערה ומגניא בה שהשבכה נוי הוא לשער:",
+   "en": "<b>She may go out with it</b> – for we are not concerned lest she take it off and show [it], for her hair would be uncovered and she would be disgraced by it; for the hairnet is a beauty for the hair.",
+   "h": "db8fb1bb"
+  },
+  "65a:12:1": {
+   "he": "מתני' סלע - מטבע הוא:",
+   "en": "<b>Mishna: A <i>sela</i></b> – it is a coin.",
+   "h": "a7221080"
+  },
+  "65a:12:2": {
+   "he": "צינית - מפרש בגמ':",
+   "en": "<b>A bunion</b> – it explains in the Gemara.",
+   "h": "eda16548"
+  },
+  "65a:12:3": {
+   "he": "הבנות קטנות - שמנקבות אזניהם ואין עושין נזמים עד שיגדלו ונותנין חוטין או קסמים באזניהם שלא יסתמו אזניהם לוי\"ה:",
+   "en": "<b>Girls</b> – young ones, whose ears they pierce; and they do not make earrings until they grow up, and they put threads or splinters in their ears so that their ears will not close up. [This is] Levi’s [explanation].",
+   "h": "b0d8d644"
+  },
+  "65a:12:4": {
+   "he": "ואפילו - רבותא קאמר דאע\"ג דלאו תכשיט נוי הוא אורחא בהכי ולא משאוי הוא ויש מפרשין חוטין שקולעת בהן שערה דאסרינן לגדולה בריש פרקין התם משום דשכיחא בהו טבילה אבל קטנות דלא שכיחא בהו טבילה שרי ולשון ראשון הגון מזה חדא דקטנות נמי צריכות טבילה לטומאת מגע משום טהרות ואף נדות נמי שכיחות בהו כדתניא (נדה דף לב.) מעשה שהיה והטבילוה קודם לאמה ועוד מדקתני אפי' בקיסמין איכא למישמע דחוטין נמי אאזנים קיימי דאי חוטי הראש לא שייך למיתני אפי' בקסמין:",
+   "en": "<b>And even</b> – it states a novelty: that even though it is not an ornament, it is the way of beauty thus, and it is not a burden. And some explain: threads with which she braids her hair, which we forbid for an adult woman at the beginning of our chapter; there it is because immersion is common with them; but young girls, with whom immersion is not common, it is permitted. And the first version is more fitting than this: one, that young girls too need immersion for impurity of contact on account of pure items; and menstruation too is common with them, as it is taught (Nidda 32a): an incident occurred, and they immersed her before her mother. And further, since it teaches “even with splinters,” one can understand that the threads too refer to the ears; for if [it were] threads of the head, it would not be fitting to teach “even with splinters.”",
+   "h": "a1b7b2d6"
+  },
+  "65a:12:5": {
+   "he": "ערביות - נשים ישראליות שבערב:",
+   "en": "<b>Arab women</b> – Jewish women who are in Arabia.",
+   "h": "83e421d6"
+  },
+  "65a:12:6": {
+   "he": "יוצאות רעולות - דרך ערביות להיות מעוטפות ראשן ופניהם חוץ מן העינים וקרי לה בלשון ערבי רעולות היינו הרעלות דכתיב גבי תכשיטי נשים בספר ישעיה:",
+   "en": "<b>Go out veiled</b> – it is the way of Arab women to be wrapped [around] their heads and faces except for the eyes; and in the Arabic language they call it <i>re’ulot</i>; that is the “veils [<i>har’alot</i>]” that is written regarding the ornaments of women in the book of Isaiah.",
+   "h": "557bb8b6"
+  },
+  "65a:12:7": {
+   "he": "מדיות - נשים ישראליות שבמדי:",
+   "en": "<b>Median women</b> – Jewish women who are in Media.",
+   "h": "be830796"
+  },
+  "65a:12:8": {
+   "he": "פרופות - שמעטפות בטלית ותולה הרצועה בשפתה האחת כנגד צוארה ובשפתה השנית כורכת אבן או אגוז וקושרת הרצועה בכרך ואין הטלית נופל מעליה:",
+   "en": "<b>Clasped</b> – that they wrap themselves in a cloak, and she hangs the strap on its one edge, opposite her neck; and on its second edge she wraps a stone or a nut and ties the strap to the wrapping, and the cloak does not fall off her.",
+   "h": "baf10138"
+  },
+  "65a:12:9": {
+   "he": "פורפת - כמו קרסים דמתרגמינן פורפין כל המחבר בגד לחבירו קרי פריפה:",
+   "en": "<b>She clasps</b> – as “hooks” we translate [into Aramaic] <i>purpin</i>; anything that joins one garment to another is called a clasp.",
+   "h": "9ef75973"
+  },
+  "65a:12:10": {
+   "he": "ובלבד שלא תפרוף לכתחלה בשבת - ובגמ' פריך והאמרת רישא פורפת:",
+   "en": "<b>Provided that she not clasp <i>ab initio</i> on Shabbat</b> – and in the Gemara it asks: but you said in the first clause, “she clasps”!",
+   "h": "80fcf740"
+  },
+  "65a:13:1": {
+   "he": "גמ' בת ארעא - מכה שהיא תחת פרסת הרגל וקושר בה סלע לרפואה:",
+   "en": "<b>Gemara: <i>Bat ar’a</i></b> – a wound that is under the sole of the foot, and he ties a <i>sela</i> on it for healing.",
+   "h": "37cd7c7f"
+  },
+  "65a:14:1": {
+   "he": "דאקושא - שהיא קשה ומגינה על המכה מקוצים ויתדות דרכים:",
+   "en": "<b>Because of its hardness</b> – that it is hard and protects the wound from thorns and stakes of the roads.",
+   "h": "3bf539a0"
+  },
+  "65a:14:2": {
+   "he": "שוכתא - ליחלוחית היוצא מן הכסף ובלע\"ז רוי\"ל ויפה למכה שוכתא כמו דשתך טפי דאלו מציאות (ב\"מ דף כו.) ומשתכין כנחשת דתענית (דף ח.):",
+   "en": "<b>Secretion</b> – the moisture that comes out of the silver, and in Old French (Old French: <i>roïl</i>); and it is good for a wound. <i>Shukhta</i>, as in “its bronze was worn down more” of [the chapter] <i>Elu Metzi’ot</i> (Bava Metzia 26a), and “they rust like bronze” of [tractate] Ta’anit (8a).",
+   "h": "bfecdeb3"
+  },
+  "65a:14:3": {
+   "he": "ליעבד טסא - דכספא טיבעא למה לי אלא משום צורתא דטיבעא מעליא למכה ולאו שוכתא:",
+   "en": "<b>Let him make a plate</b> – of silver; why do I need a coin? Rather, on account of the image of the coin, which is beneficial for the wound, and not the secretion.",
+   "h": "5ce8afc5"
+  },
+  "65a:14:4": {
+   "he": "ליעבד פולסא - עגול של עץ ויצור עליו:",
+   "en": "<b>Let him make a disk</b> – a round piece of wood, and engrave on it.",
+   "h": "f3bb3098"
+  },
+  "65a:14:5": {
+   "he": "אמר אביי ש\"מ - ממתני' דנקט סלע:",
+   "en": "<b>Abaye said: Learn from it</b> – from the mishna, which mentions a <i>sela</i>:",
+   "h": "3342f054"
+  },
+  "65a:14:6": {
+   "he": "כולהו בהדדי מעלו לה - ולהכי נקט סלע דאיתנהו לכולהו אקושא ושוכתא וצורתא:",
+   "en": "<b>All of them together are beneficial for it</b> – and therefore it mentions a <i>sela</i>, which has all of them: hardness, and secretion, and an image.",
+   "h": "5f4072cc"
+  },
+  "65a:15:1": {
+   "he": "לא שביק להו לבנתיה כו' - מפרש לקמן טעמא דכולהו:",
+   "en": "<b>He would not allow his daughters, etc.</b> – below it explains the reason of all of them.",
+   "h": "732f5706"
+  },
+  "65a:15:2": {
+   "he": "גניאן גבי הדדי - לישן זו אצל זו בעודן בתולות:",
+   "en": "<b>To sleep with each other</b> – to sleep one beside the other while they are virgins.",
+   "h": "6556624d"
+  },
+  "65a:15:3": {
+   "he": "מקואות ביומי ניסן - של מים מכונסין או סמוך לנהר וממשיך לתוכן מי הנהר וטובלות שם:",
+   "en": "<b>Ritual baths in the days of Nisan</b> – of collected water, or near the river, and he draws the river water into them, and they immerse there.",
+   "h": "7afd26f6"
+  },
+  "65a:15:4": {
+   "he": "ומפצי ביומי תשרי - שטובלות בפרת ומפני הטיט שלא יהא חציצה נותנות המפץ תחת רגליהן:",
+   "en": "<b>And mats in the days of Tishrei</b> – that they immerse in the Euphrates; and because of the mud, so that there will be no interposition, they put the mat under their feet.",
+   "h": "e9c9f72f"
+  },
+  "65a:16:1": {
+   "he": "דצבעונין - וחייש למישלף ואחוויי:",
+   "en": "<b>Of colors</b> – and he was concerned about taking [them] off and showing [them].",
+   "h": "10fc1732"
+  },
+  "65a:17:1": {
+   "he": "המסוללות - מתחככות משום תאות תשמיש:",
+   "en": "<b>Who rub</b> – rub against each other on account of the desire for intercourse.",
+   "h": "b0c5d99c"
+  },
+  "65b:1:1": {
+   "he": "פסולות לכהונה - לכהן גדול דלא הויא בתולה שלימה דאע\"ג דכהן גדול ביומיה לא הוה הואיל ודרך זנות חשיב ליה לאו אורח ארעא:",
+   "en": "<b>Are unfit for the priesthood</b> – for a High Priest, for she is not a complete virgin. And even though there was no High Priest in his days, since it is considered a way of harlotry, it is not proper conduct.",
+   "h": "417c02b0"
+  },
+  "65b:2:1": {
+   "he": "דלא לילפן גופא נוכראה - ויתאוו לשכב עם איש:",
+   "en": "<b>So that they will not become accustomed to a foreign body</b> – and desire to lie with a man.",
+   "h": "f8ac69f8"
+  },
+  "65b:3:1": {
+   "he": "מטרא במערבא - בארץ ישראל:",
+   "en": "<b>Rain in the West</b> – in the Land of Israel.",
+   "h": "c5a6fbb5"
+  },
+  "65b:3:2": {
+   "he": "סהדא רבה פרת - פרת מעיד בדבר שהוא יורד מארץ ישראל לבבל וגדל ממי הגשמים ויודעין בני בבל שירדו גשמים בהרי ארץ ישראל ושמחים על אחיהם ואבוה דשמואל נמי כרב סבירא ליה דאמר פרת גדל ומימיו מתברכין ע\"י גשמים:",
+   "en": "<b>The great witness is the Euphrates</b> – the Euphrates testifies to the matter, for it descends from the Land of Israel to Babylonia and grows from rainwater; and the people of Babylonia know that rain fell in the mountains of the Land of Israel, and they rejoice for their brothers. And Shmuel’s father too holds like Rav, who said the Euphrates grows and its waters are increased by rain.",
+   "h": "33a8d8ac"
+  },
+  "65b:3:3": {
+   "he": "וסבר שמא ירבו נוטפים - היינו גשמים על הזוחלין הנובעין ותנן במסכת מקואות (פ\"ה מ\"ה) הזוחלין כמעיין והנוטפין כמקוה ושנינו בת\"כ אך מעין ובור מקוה מים יכול מילא על כתפו ועשה מקוה בתחילה יהא טהור ת\"ל מעיין מה מעיין בידי שמים אף מקוה בידי שמים אי מה מעיין מטהר בזוחלין אף מקוה מטהר בזוחלין ת\"ל אך מעיין המעיין מטהר בזוחלין ומקוה מטהר באשבורן ומהו אשבורן דקוו וקיימי לאפוקי שאם הטביל בו כלים דרך זחילתו כשהן נמשכין ויורדים למקוה לא עלתה להם טבילה דבור ומקוה כתיב דקוו וקיימי אבל נובעין מטהרין כמו שהן זוחלין ומושכין מגבוה לנמוך כדרך כל הנהרות הלכך ביומי ניסן שהנהרות גדילים ממי הגשמים של ימי החורף ומהפשרת השלגים חייש שמא ירבו הנוטפין על הזוחלין שניתוספו בנהר מן הגשמים על הזוחלים החיים ובטלו הזוחלין החיים בנוטפים ואין תורת מעיין עליהן לטהר בזוחלין אלא באשבורן ועביד להו מקוואות דקוו וקיימי ואני קבלתי מרבינו הלוי משום דספק זיבות נינהו וזבה טעונה מים חיים ואי אפשר להעמיד שמועתו משום דאמרינן חומר בזב מבזבה שהזב טעון מים חיים וזבה אינה טעונה מים חיים וחזרתי ובדקתי לפרשה וכן נראה בעיני כמו שפירשתי ורובא דעלמא מפרשים נוטפין כשאובין ולאו מילתא היא דתנן הנוטפין כמקוה: דהוו להו שאובין ל\"ג:",
+   "en": "<b>And he held: lest the dripping waters increase</b> – that is, rain, over the flowing waters that spring forth. And we learned in tractate Mikva’ot (5:5): flowing waters are like a spring, and dripping waters are like a ritual bath. And we learned in <i>Torat Kohanim</i>: “but a spring and a pit, a gathering of water” – I might [think] that [if] he filled [water] on his shoulder and made a ritual bath at the outset, it will be pure; the verse states “a spring”: just as a spring is by the hand of Heaven, so too a ritual bath is by the hand of Heaven. If so, just as a spring purifies with flowing [water], so too a ritual bath purifies with flowing [water]? The verse states “but a spring”: a spring purifies with flowing [water], and a ritual bath purifies [only] when collected. And what is “collected”? That it is gathered and standing; to exclude that if he immersed vessels in it in the course of its flowing, when they are drawn and descend into the ritual bath, their immersion is not effective; for “pit” and “gathering” are written, which are gathered and standing. But springs purify as they are flowing and drawn from high to low, in the manner of all rivers. Therefore in the days of Nisan, when the rivers grow from the rainwater of the winter days and from the melting of the snows, he was concerned lest the dripping waters that were added to the river from the rain increase over the living flowing waters, and the living flowing waters are nullified in the dripping waters, and they do not have the status of a spring, to purify with flowing [water], but [only] when collected. And he made ritual baths for them, which are gathered and standing. And I received from our teacher HaLevi: because they are cases of uncertain <i>ziva</i>, and a <i>zava</i> requires living water. But it is impossible to sustain his teaching, because we say: a stringency applies to a <i>zav</i> more than to a <i>zava</i>, for a <i>zav</i> requires living water and a <i>zava</i> does not require living water. And I went back and checked to explain it, and so it seems in my eyes as I explained. And most of the world explains “dripping waters” as drawn [water]; but this is nothing, for we learned: dripping waters are like a ritual bath. “For they are drawn [water]” – we do not read.",
+   "h": "bbc2b551"
+  },
+  "65b:4:1": {
+   "he": "מכיפיה מיברך - משפתו וממקורו ומסלעו סלע מתרגמינן כיפה מכיפיה מיברך ולא ממי הגשמים:",
+   "en": "<b>It is increased from its banks</b> – from its edge and from its source and from its rock; “rock [<i>sela</i>]” we translate [into Aramaic] as <i>kefa</i>; it is increased from its rock, and not from rainwater.",
+   "h": "ee999dd1"
+  },
+  "65b:4:2": {
+   "he": "ופליגא דידיה אדידיה - דשמואל אשמואל:",
+   "en": "<b>And his [statement] contradicts his [other statement]</b> – [the statement] of Shmuel contradicts [that of] Shmuel:",
+   "h": "b82aff1b"
+  },
+  "65b:4:3": {
+   "he": "אין המים מטהרין בזוחלין - אין מטהרין אדם וכלים הטובלין בהן דרך זחילה וצריך להמשיכן למקוה ולטבול במקוה:",
+   "en": "<b>Water does not purify when flowing</b> – it does not purify a person and vessels that immerse in it in the manner of flowing; and he needs to draw them into a ritual bath and immerse in the ritual bath,",
+   "h": "848eb2ad"
+  },
+  "65b:4:4": {
+   "he": "אלא פרת ביומי תשרי - שחדלו הגשמים ורבו הזוחלין עליהם ויש תורת מעיין על נהרות המושכין אלמא סבירא ליה שגדילין ממי הגשמים ואני שמעתי בבכורות מטהרין בזוחלין שהנוטפין שבתוכן מטהרין בריבוי הזוחלין ויתבטלו הנוטפין בהן להיות זב וזבה טובלין בהן בשביל הזוחלין:",
+   "en": "<b>Except the Euphrates in the days of Tishrei</b> – when the rains have stopped and the flowing waters are more numerous than them, and there is the status of a spring on flowing rivers. Evidently he holds that they grow from rainwater. And I heard [regarding the version] in [tractate] Bekhorot, “they purify when flowing”: that the dripping waters that are in them purify through the abundance of the flowing waters, and the dripping waters are nullified in them, so that a <i>zav</i> and a <i>zava</i> may immerse in them on account of the flowing waters.",
+   "h": "dadf3ebf"
+  },
+  "65b:5:1": {
+   "he": "והא אמרת רישא פורפת - וההיא ודאי לכתחלה קאמר בשבת דאי מבעוד יום ולאשמועינן דיוצאה בו בשבת הא תנא רישא מדיות פרופות:",
+   "en": "<b>But you said in the first clause: she clasps!</b> – and that certainly speaks of <i>ab initio</i> on Shabbat; for if [it were] while it was still day, and to teach us that she may go out with it on Shabbat, it already taught in the first clause: “Median women clasped.”",
+   "h": "0086c426"
+  },
+  "65b:5:2": {
+   "he": "סיפא - דקתני לא תפרוף:",
+   "en": "<b>The latter clause</b> – which teaches “she may not clasp”:",
+   "h": "7a54304c"
+  },
+  "65b:5:3": {
+   "he": "אתאן למטבע - דלאו בר טלטול הוא אבל אבן שהקצה לכך ראוי לטלטול:",
+   "en": "<b>We have come to a coin</b> – which may not be moved; but a stone that he designated for this is fit to be moved.",
+   "h": "7bcc919d"
+  },
+  "65b:6:1": {
+   "he": "להוציא לבנה הקטן - לאוכלו:",
+   "en": "<b>To carry out to her young son</b> – to eat it.",
+   "h": "db495a61"
+  },
+  "65b:7:1": {
+   "he": "תיבעי למאן דאמר - פלוגתא בכל כתבי הקדש (לקמן שבת דף קכ.) לובש כל מה שיכול ללבוש דברי רבי מאיר ואפילו עשרה חלוקים זה על זה רבי יוסי אומר שמונה עשר כלים כדרך שהוא לובש בחול:",
+   "en": "<b>Let it be asked according to the one who says</b> – the dispute in [the chapter] <i>Kol Kitvei HaKodesh</i> (below, Shabbat 120a): he puts on everything that he can put on – the statement of Rabbi Meir – and even ten shirts one on top of the other; Rabbi Yosei says: eighteen garments, in the manner that he wears [them] on a weekday.",
+   "h": "00cef311"
+  },
+  "65b:9:1": {
+   "he": "דרך הוצאה בכך - כגון מוכרי כסות מוציאין אותו דרך מלבוש:",
+   "en": "<b>It is the manner of carrying out thus</b> – for example, sellers of clothing carry it out in the manner of wearing.",
+   "h": "9ebcf270"
+  },
+  "65b:10:1": {
+   "he": "מתני' הקיטע - שנקטעה רגלו:",
+   "en": "<b>Mishna: An amputee</b> – whose leg was amputated,",
+   "h": "9198d2c6"
+  },
+  "65b:10:2": {
+   "he": "יוצא בקב שלו - דמנעל דידיה הוא:",
+   "en": "<b>Goes out with his wooden stump</b> – for it is his shoe.",
+   "h": "fbc18a94"
+  }
+ },
+ "review": {
+  "64a:3:2": "Old French gloss פייטרא״ל rendered as poitral – check",
+  "64a:5:1": "Old French gloss לציא״ל left in Hebrew – check",
+  "64b:15:5": "Old French gloss טינפאנ״ל left in Hebrew – check",
+  "65a:14:2": "Old French gloss רוי״ל rendered as roïl – check",
+  "64a:19:1": "verse quotation without lemma – check",
+  "64b:7:3": "two versions – check",
+  "65a:6:4": "version from students of HaLevi – check",
+  "65a:8:2": "Rashi against his teachers – check",
+  "65a:12:4": "Rashi chooses between explanations – check",
+  "65b:3:3": "very long excursus (dripping/flowing water), Rashi against HaLevi and the majority – check",
+  "65b:4:4": "variant from Bekhorot – check"
+ }
+}

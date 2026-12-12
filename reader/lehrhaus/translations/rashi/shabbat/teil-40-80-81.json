@@ -1,0 +1,738 @@
+{
+ "work": "rashi",
+ "masechet": "shabbat",
+ "teil": 40,
+ "range": "80-81",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-12",
+ "source": {
+  "title": "Rashi on Shabbat",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "80a:1:1": {
+   "he": "ב' אותיות בדיו - דיו יבש:",
+   "en": "<b>Two letters in ink</b> – dry ink.",
+   "h": "f6a6b0cc"
+  },
+  "80a:1:2": {
+   "he": "שתי אותיות בקולמוס - כלומר כל היכא דמפיק ליה שיעורו כשתי אותיות:",
+   "en": "<b>Two letters with a quill</b> – that is to say, wherever he carries it out, its measure is like two letters.",
+   "h": "7d2b7021"
+  },
+  "80a:1:3": {
+   "he": "קלמרין - קסת הסופר:",
+   "en": "<b>Inkwell</b> – the scribe’s ink-holder.",
+   "h": "647619d5"
+  },
+  "80a:1:4": {
+   "he": "אות אחת בדיו אות אחת בקולמוס - מי מיצטרפי או לא ואי אמרת תיפוק ליה משום קולמוס לא מחייב עליה משום שהוא טפל לפחות מכשיעור דתנן לקמן (שבת דף צג:) המוציא אוכלין פחות מכשיעור בכלי פטור אף על הכלי מפני שהכלי טפילה לו:",
+   "en": "<b>One letter in ink, one letter with a quill</b> – do they combine or not? And if you say: let it go out [i.e., let him be liable] on account of the quill – he is not liable for it, because it is secondary to [a quantity] less than the measure; for we learned below (Shabbat 93b): one who carries out food less than the measure in a vessel is exempt even for the vessel, because the vessel is secondary to it.",
+   "h": "4b4798f6"
+  },
+  "80a:2:1": {
+   "he": "כשהוא מהלך - שלא עמד לפוש דתהוי הנחת גופו הנחה אפילו הכי חייב דעיקר הנחת דיו על הכתב הוא:",
+   "en": "<b>When he is walking</b> – that he did not stand still to rest, so that the setting down of his body should be a setting down; even so he is liable, for the main setting down of the ink is on the writing.",
+   "h": "0115cb87"
+  },
+  "80a:2:2": {
+   "he": "וחזר והוציא - בהעלם אחד:",
+   "en": "<b>And he again carried out</b> – in one lapse of awareness.",
+   "h": "0ae7f70f"
+  },
+  "80a:2:3": {
+   "he": "חסר שיעור דקמייתא - כשמתייבשת נחסר השיעור ולכי גמרה הוצאה דבעינן לצרופה אין כאן שיעור ב' אותיות:",
+   "en": "<b>The measure of the first is lacking</b> – when it dries, the measure is diminished; and when the carrying out is completed, when we need to combine it, there is no measure of two letters here.",
+   "h": "00233df0"
+  },
+  "80a:3:1": {
+   "he": "ואמאי הא מנחה - וכיון דבהעלם אחד מצטרפי לכי גמרה הוצאה:",
+   "en": "<b>But why? It is resting</b> – and since in one lapse of awareness they combine when the carrying out is completed.",
+   "h": "bbb0d43c"
+  },
+  "80a:3:2": {
+   "he": "כמי שקלטה כלב - דתנן לקמן (שבת דף קב.) הזורק וקלטה כלב פטור דלא הויא הנחה מכחו והכא נמי כי גמרה הוצאה בטלה להנחה קמייתא והויא כמאן דליתא:",
+   "en": "<b>Like one that a dog caught</b> – for we learned below (Shabbat 102a): one who throws and a dog caught it is exempt, for it is not a setting down by his force. Here too, when the carrying out is completed, the first setting down is nullified, and it is as if it does not exist.",
+   "h": "3cc6d754"
+  },
+  "80a:4:1": {
+   "he": "לרבנן - דפליגי לקמן בהזורק ולית להו קלוטה כמו שהונחה אפילו עברה סמוך לקרקע לא מיחייב עד שתנוח על גבי משהו מקום כל שהוא ולא בעינן מקום ד' הואיל ובתוך ג' הוא מ\"מ הנחה כל דהו בעינן:",
+   "en": "<b>According to the Rabbis</b> – who disagree below in [the chapter] <i>HaZorek</i> and do not hold [that] something caught is like something set down: even [if] it passed close to the ground, he is not liable until it rests on some place of any size. And we do not require a place of four [handbreadths], since it is within three; nevertheless, we require some setting down.",
+   "h": "ec0d9a26"
+  },
+  "80a:4:2": {
+   "he": "מעביר - לא צריך הנחה דהא מנחה בידו דידו סמוכה לקרקע:",
+   "en": "<b>One who passes [it]</b> – does not need a setting down, for it rests in his hand, and his hand is close to the ground.",
+   "h": "3e7b269d"
+  },
+  "80a:5:1": {
+   "he": "לשתי רשויות - ושתיהן ר\"ה אלא שיש הפסק ביניהם:",
+   "en": "<b>To two domains</b> – and both of them are a public domain, but there is a separation between them.",
+   "h": "f4f5263a"
+  },
+  "80a:5:2": {
+   "he": "והוא שיש חיוב חטאת ביניהם - שמופסקות ברה\"י אבל אם היה כרמלית מפסיקן כגון קרפף יותר מבית סאתים או בקעה וב' בתים פתוחים אחד לרה\"ר זה ואחד לזה והוציא חצי גרוגרת מבית זה לרשות זה וחצי גרוגרת מבית זה לרשות זה שהיא פתוחה לה חייב דכיון דלא מפסיק לה רה\"י חדא רשותא הוא:",
+   "en": "<b>And that is when there is liability for a sin-offering between them</b> – that they are separated by a private domain. But if a <i>karmelit</i> separates them – for example, an enclosure of more than two <i>beit se’a</i>, or a valley – and two houses, one open to this public domain and one to that one, and he carried out half a dried fig from this house to this domain and half a dried fig from that house to the domain that is open to it, he is liable; for since a private domain does not separate it, it is one domain.",
+   "h": "abadbbfa"
+  },
+  "80a:6:1": {
+   "he": "פיסלא - עץ שוכב לרחבו של רה\"ר וממלא כל רחבו והוציא חצי גרוגרת מביתו מכאן וחצי גרוגרת מכאן:",
+   "en": "<b>A beam</b> – a piece of wood lying across the width of the public domain and filling all its width; and he carried out half a dried fig from his house here and half a dried fig here.",
+   "h": "9f31c000"
+  },
+  "80a:6:2": {
+   "he": "כרשות גיטין דמי - ולענין גיטין פיסלא רשות לנפשיה הוא כדאמרן בהזורק (גטין דף עז:) ההוא גברא דזרק גיטא לדביתהו בחצירו איגנדר גיטא ונפל בפיסלא ואוקי התם שהשאיל לה מקום בחצירו חד מקום מושלי אינשי תרי מקומות לא מושלי אינשי:",
+   "en": "<b>It is like the domain [regarding] bills of divorce</b> – and with regard to bills of divorce, a beam is a domain by itself, as we said in [the chapter] <i>HaZorek</i> (Gittin 77b): a certain man threw a bill of divorce to his wife in his courtyard; the bill of divorce rolled and fell on a beam. And it established there that he lent her a place in his courtyard; one place people lend, two places people do not lend.",
+   "h": "8dd3aecc"
+  },
+  "80a:7:1": {
+   "he": "הא לא כחלי - אלא שתי עינים:",
+   "en": "<b>But they do not paint</b> – [one eye], but two eyes.",
+   "h": "e6d8cedf"
+  },
+  "80a:7:2": {
+   "he": "צנועות - שהולכות מעוטפות ואין מגלות אלא עין אחד לראות וכוחלות אותו:",
+   "en": "<b>Modest women</b> – who go wrapped and uncover only one eye to see, and they paint it.",
+   "h": "b7d0d468"
+  },
+  "80a:7:3": {
+   "he": "בעירניות - בנות כפרים אינן צריכות צניעות כל כך שאין שחוק וקלות ראש מצוי שם ועמה מועטין ואינן מכסין פניהם וכוחלות ב' עיניהם:",
+   "en": "<b>Villagers</b> – village women do not need so much modesty, for laughter and frivolity are not found there, and its people are few; and they do not cover their faces, and they paint their two eyes.",
+   "h": "a38427d6"
+  },
+  "80a:8:1": {
+   "he": "של יין - למעוטי שמן ודבש שהיין זב דרך נקב קטן יותר משמן ודבש:",
+   "en": "<b>Of wine</b> – to exclude oil and honey; for wine flows through a small hole more than oil and honey.",
+   "h": "5129d815"
+  },
+  "80a:9:1": {
+   "he": "שפשף שבראש קנה של ציידין - מושיבין נסר קטן בראש קנה ונותנין עליו דבק והעוף יושב עליה ונדבק בו וצריך ליתן שם הרבה כדי שיהא העוף נדבק בו:",
+   "en": "<b>A <i>shafshaf</i> that is at the end of the reed of hunters</b> – they set a small board at the end of a reed and put glue on it, and the bird sits on it and sticks to it; and they need to put much there so that the bird will stick to it.",
+   "h": "b1bcd7d1"
+  },
+  "80a:11:1": {
+   "he": "לסוד - לטוח בקעים שבו:",
+   "en": "<b>To plaster</b> – to smear its cracks.",
+   "h": "e7481872"
+  },
+  "80b:1:1": {
+   "he": "שיער - יפה לטיט:",
+   "en": "<b>Hair</b> – is good for clay.",
+   "h": "d6cd5a1f"
+  },
+  "80b:1:2": {
+   "he": "ה\"ג טיט כדי לעשות פי כור של צורפי זהב:",
+   "en": "This is the reading: “Clay, the amount to make the mouth of the furnace of goldsmiths.”",
+   "h": "94c24bb9"
+  },
+  "80b:2:1": {
+   "he": "אצבע קטנה - דרכן לסוד את כל הגוף להאדים:",
+   "en": "<b>A little finger</b> – their way is to plaster the whole body, to make it red.",
+   "h": "2a752182"
+  },
+  "80b:2:2": {
+   "he": "שהגיעו לפרקן ולא הגיעו - שהביאו שתי שערות ולא באו לכלל שנים הראויות לכך ומתביישות בדבר:",
+   "en": "<b>That reached their time and did not reach</b> – that they produced two hairs but did not come to the years fit for this, and they are ashamed of the matter.",
+   "h": "0480e7b9"
+  },
+  "80b:2:3": {
+   "he": "טופלות - מושחות:",
+   "en": "<b>They smear</b> – they anoint.",
+   "h": "d735361f"
+  },
+  "80b:2:4": {
+   "he": "אנפיקנון - דתנן במנחות (דף פה:) אין מביאין אנפיקנון הוא שמן זית שלא הביא שליש:",
+   "en": "<b><i>Anpikanon</i></b> – for we learned in Menaḥot (85b): one does not bring <i>anpikanon</i>; that is olive oil that has not reached a third [of its ripening].",
+   "h": "ad998b7d"
+  },
+  "80b:2:5": {
+   "he": "ולמה סכין אותו - היינו שמן המור:",
+   "en": "<b>And why do they anoint with it?</b> – that is, the oil of myrrh.",
+   "h": "015a8e9e"
+  },
+  "80b:3:1": {
+   "he": "טפלה - בסיד:",
+   "en": "<b>She smeared her</b> – with lime.",
+   "h": "759efaf8"
+  },
+  "80b:3:2": {
+   "he": "שקל בה ד' מאות זוזי - שנתייפה וקפצו עליה המהוגנין לה ונתנו (לה) ממון:",
+   "en": "<b>He received for her four hundred <i>zuz</i></b> – for she became beautiful, and suitable [suitors] jumped at her and gave (her) money.",
+   "h": "20e15631"
+  },
+  "80b:3:3": {
+   "he": "השכר משחיר ומרבה שיער:",
+   "en": "Beer blackens and increases hair.",
+   "h": "84acb2c2"
+  },
+  "80b:4:1": {
+   "he": "כלכול צידעא - טינפל\"א וסדין אותה להשכיב השיער:",
+   "en": "<b>The upper temple</b> – (Old French: <i>temple</i>); and they plaster it to lay down the hair.",
+   "h": "376859d9"
+  },
+  "80b:4:2": {
+   "he": "בת צידעתא - למטה הימנה להסיר שיער דק והוא אנדיפי:",
+   "en": "<b>Below the temple</b> – below it, to remove fine hair; and it is <i>andifi</i>.",
+   "h": "85f1c316"
+  },
+  "80b:4:3": {
+   "he": "למימרא דשיעורה דר' יהודה נפיש - בתמיה והא קיימא לן גבי גמי דשיעורה דרבי יהודה זוטר ומחמיר בשיעורי שבת:",
+   "en": "<b>That is to say, the measure of Rabbi Yehuda is large?</b> – in astonishment. But we maintain regarding reed-grass that the measure of Rabbi Yehuda is small, and he is stringent regarding the measures of Shabbat!",
+   "h": "587fc987"
+  },
+  "80b:4:4": {
+   "he": "ומשני נפיש מדר' נחמיה וזוטר מדרבנן - דאמרי לסוד אצבע קטנה:",
+   "en": "<b>And he answers: larger than [that of] Rabbi Neḥemya, and smaller than [that of] the Rabbis</b> – who say: to plaster a little finger.",
+   "h": "cd00c9d4"
+  },
+  "80b:4:5": {
+   "he": "בחבוט - סיד הנימוח במים הרבה דהוא עשוי לסוד כלכול:",
+   "en": "<b>With diluted [lime]</b> – lime that is dissolved in much water, which is made to plaster the upper temple.",
+   "h": "61903787"
+  },
+  "80b:4:6": {
+   "he": "ודברי רבי נחמיה בביצת הסיד - הנגבל במים ועשוי ביצים ביצים מוטנ\"ס בלע\"ז הוא עשוי לסוד אנדיפי ואי ס\"ד אנדיפי נמי שיעור הוא כגון בת צידעא:",
+   "en": "<b>And the words of Rabbi Neḥemya are regarding a lump of lime</b> – that is kneaded with water and made into lumps upon lumps, (Old French: <i>motes</i>); it is made to plaster the <i>andifi</i>. And if it should enter your mind [that] the <i>andifi</i> too [has] a measure like below the temple –",
+   "h": "5322b7be"
+  },
+  "80b:4:7": {
+   "he": "אידי ואידי - כלכול ואנדיפי תרווייהו בסיד חבוט ונמוח סדין אותו:",
+   "en": "<b>This and that</b> – the upper temple and the <i>andifi</i>, both of them they plaster with diluted and dissolved lime.",
+   "h": "97d4b783"
+  },
+  "80b:4:8": {
+   "he": "אנדיפא - כלי חרס ולו שני דדין אחת למעלה ואחת למטה וכשרוצה למלאותו סותם את הדד התחתון ולשון אנדיפי שתי פיות כדתניא (עירובין דף קד.) מעלין בדיופי ובתוספתא גרס באנדיפי:",
+   "en": "<b><i>Andifa</i></b> – an earthenware vessel that has two spouts, one above and one below; and when he wants to fill it, he closes the lower spout. And the expression <i>andifi</i> [means] two mouths, as it is taught (Eruvin 104a): “one may draw up with a <i>diyofi</i>”; and in the <i>Tosefta</i> it reads “with an <i>andifi</i>.”",
+   "h": "5fb090a9"
+  },
+  "80b:5:1": {
+   "he": "אנפרות - הפסד לשום יין בכלי סתום בסיד והיין ממחה הסיד ויוצא:",
+   "en": "<b><i>Anparot</i></b> – loss; for they put wine in a vessel closed with lime, and the wine dissolves the lime and comes out.",
+   "h": "0287fce3"
+  },
+  "80b:5:2": {
+   "he": "שנתות - סימנים כלי חרס גדול ויש בו בליטות בליטות כמין אגוזים קטנים עד כאן לסאה עד כאן לסאתים וסדין אותו בסיד כדי שיהיו לבנות ונכרות:",
+   "en": "<b>Marks</b> – signs: a large earthenware vessel that has protrusions upon protrusions like a kind of small nuts – up to here for a <i>se’a</i>, up to here for two <i>se’a</i> – and they plaster it with lime so that they will be white and recognizable.",
+   "h": "a2b02a57"
+  },
+  "80b:5:3": {
+   "he": "כדתנן - במנחות שנתות היו בהין:",
+   "en": "<b>As we learned</b> – in Menaḥot: there were marks on the <i>hin</i>.",
+   "h": "b0af93f2"
+  },
+  "80b:5:4": {
+   "he": "עד כאן לפר - חצי ההין:",
+   "en": "<b>Up to here for a bull</b> – half a <i>hin</i>.",
+   "h": "91963fd0"
+  },
+  "80b:5:5": {
+   "he": "עד כאן לאיל - שלישית ההין:",
+   "en": "<b>Up to here for a ram</b> – a third of a <i>hin</i>.",
+   "h": "96a95e58"
+  },
+  "80b:5:6": {
+   "he": "עד כאן לכבש - רביעית ההין דכתיב חצי ההין יהיה לפר וגו' כן לשון מורי הזקן מפי אביו ששמע מר' שמעון ורבותי מפרשים אנדיפא כל הגוף ומתוך שאינו עשוי להשכיב השיער אלא להאדים בעי סיד עב:",
+   "en": "<b>Up to here for a lamb</b> – a quarter of a <i>hin</i>; as it is written: “half a <i>hin</i> shall be for a bull,” etc. So is the language of my elder teacher, from the mouth of his father, who heard [it] from Rabbi Shimon. And my teachers explain <i>andifa</i> [as] the whole body; and because it is not made to lay down the hair but to make red, it requires thick lime.",
+   "h": "0ae4239b"
+  },
+  "80b:5:7": {
+   "he": "אנפרות - שאינו סד בו בתו לאחר שקנאו דחייש שמא תמות כי ברתיה דההוא נכרי:",
+   "en": "<b><i>Anparot</i></b> – that he did not plaster his daughter with it after he acquired it, for he was concerned lest she die, like the daughter of that gentile.",
+   "h": "53e49684"
+  },
+  "80b:5:8": {
+   "he": "שנתות - כלומר אבר אבר יטפלנה ואי אפשר בלשון זה ולא נאמר שיטת הש\"ס כן להזכיר אבר אבר בלשון שנתות ויצטרך להביא פירוש לפירושו שנתות היו בהין:",
+   "en": "<b>Marks</b> – that is to say, he should plaster her limb by limb. And this is impossible in this language, and we would not say that the line of reasoning of the Talmud is thus, to mention “limb by limb” in the language of “marks,” and to need to bring an explanation for its explanation: “there were marks on the <i>hin</i>.”",
+   "h": "3fb149ee"
+  },
+  "80b:5:9": {
+   "he": "אפותא - פדחת שלא במקום שיער ולהאדים:",
+   "en": "<b>The forehead [<i>afuta</i>]</b> – the forehead, not in the place of hair, and to make red.",
+   "h": "49806ea1"
+  },
+  "80b:5:10": {
+   "he": "ערעיתא - צירעה:",
+   "en": "<b>A hornet</b> – a hornet.",
+   "h": "960ef8e6"
+  },
+  "80b:5:11": {
+   "he": "באנדיפי - פדחתו:",
+   "en": "<b>On the <i>andifi</i></b> – his forehead.",
+   "h": "9408dc0a"
+  },
+  "80b:5:12": {
+   "he": "מן דיליה דא ליה - מידו היתה זאת לו שלא היה לו לדרוש במרכבה:",
+   "en": "<b>From his own [hand] this came to him</b> – this came to him from his own hand, for he should not have expounded the [account of the] Chariot.",
+   "h": "507cfa03"
+  },
+  "80b:6:1": {
+   "he": "מתני' אדמה - ארזילי\"י:",
+   "en": "<b>Mishna: Earth</b> – (Old French: <i>argile</i>).",
+   "h": "d2473ed2"
+  },
+  "80b:6:2": {
+   "he": "מרצופין - שקין העשוין מקליפת עץ גדול שנושאין בהן פרקמטיא בספינות וחותמין אותם:",
+   "en": "<b>Sacks</b> – sacks made from the bark of a large tree, in which they carry merchandise on ships and seal them.",
+   "h": "25375c7b"
+  },
+  "80b:6:3": {
+   "he": "כחותם האיגרות - שחותמין אותם שלא יקרב איש בהן אלא מי שנשתלחו לו ושיעורא דרבנן זוטר:",
+   "en": "<b>Like the seal of letters</b> – which they seal so that no man will come near them except the one to whom they were sent; and the measure of the Rabbis is small.",
+   "h": "5b862f1a"
+  },
+  "80b:6:4": {
+   "he": "כרישא - קפלוט ושיעוריה זוטר משל כרוב:",
+   "en": "<b>Leek</b> – leek; and its measure is smaller than that of cabbage.",
+   "h": "5eb7063c"
+  },
+  "80b:6:5": {
+   "he": "על מלא כף סיד - בגמרא מפרש כף של סיידין טרואי\"ל בלע\"ז:",
+   "en": "<b>On a full spoon of lime</b> – in the Gemara it explains: the spoon of plasterers, (Old French: <i>truele</i>).",
+   "h": "1e1be10d"
+  },
+  "80b:6:6": {
+   "he": "מרוסס - סדוק סדקין הרבה כמו והכה הבית הגדול רסיסים (עמוס ו׳:י״א):",
+   "en": "<b>Cracked</b> – split with many cracks, as in “and He will strike the great house into fragments [<i>resisim</i>]” (Amos 6:11).",
+   "h": "0d69e5e3"
+  },
+  "80b:6:7": {
+   "he": "ביצה קלה - בגמרא מפרש לה:",
+   "en": "<b>A light egg</b> – in the Gemara it explains it.",
+   "h": "63b37a9a"
+  },
+  "80b:7:1": {
+   "he": "גמ' לא יסוד אדם את ביתו בסיד - לאחר חורבן משום אבילות של ירושלים:",
+   "en": "<b>Gemara: A person may not plaster his house with lime</b> – after the destruction, on account of mourning for Jerusalem.",
+   "h": "dbb6c0fe"
+  },
+  "80b:7:2": {
+   "he": "תבן או חול - שלא יהא לבן כל צרכו:",
+   "en": "<b>Straw or sand</b> – so that it will not be as white as it could be.",
+   "h": "1c3301a6"
+  },
+  "80b:7:3": {
+   "he": "טרכסיד - סיד חזק ומתקשה יותר משאם לא עירב בו:",
+   "en": "<b>Lime plaster</b> – strong lime, and it hardens more than if he had not mixed [sand] into it.",
+   "h": "c177aedc"
+  },
+  "80b:7:4": {
+   "he": "קילקולו זהו תיקונו - דאי לאו דמקלקל ליה ומשחירו לא היה מישתרי הלכך ע\"כ הא דקשיא ליה מעליותא היא לגביה ומשערינן ביה ורבותי מפרשין קילקולו לובן זה תיקונו לענין חוזק ולא נהירא לי דקילקולו זהו תקונו משמע דשם הקלקול מתקנו ולהאי לישנא אין שם הקלקול מתקנו ולמה הוזכר קילקול כאן הכי הוה [ליה] לתרוצי נהי דאשחורי משחיר אחזוקי מחזיק:",
+   "en": "<b>Its damage is its improvement</b> – for were it not that he damages it and blackens it, it would not be permitted. Therefore, perforce, that which hardens it is an improvement with respect to him, and we measure by it. And my teachers explain: its damage of whiteness, this is its improvement with regard to strength. And this is not clear to me; for “its damage is its improvement” implies that the very damage improves it; and according to this version, the damage does not improve it; and why was damage mentioned here? He should have answered thus: granted that it blackens, it strengthens!",
+   "h": "a598ecce"
+  },
+  "80b:8:1": {
+   "he": "קשר עליון - של אמצע היד או קשר תחתון של אמצע האצבע:",
+   "en": "<b>The upper joint</b> – of the middle of the hand, or the lower joint of the middle of the finger.",
+   "h": "ec1b3986"
+  },
+  "80b:9:1": {
+   "he": "טרופה בשמן - שממהרת לבשלה:",
+   "en": "<b>Beaten with oil</b> – for it is cooked quickly.",
+   "h": "72712c71"
+  },
+  "80b:9:2": {
+   "he": "דצילצלתא - עוף קטן:",
+   "en": "<b>Of a <i>tziltzalta</i></b> – a small bird.",
+   "h": "e38ee070"
+  },
+  "80b:9:3": {
+   "he": "כל שיעורי שבת - באוכלין וכל הוצאתן וקצירתן וטחינתן כגרוגרת:",
+   "en": "<b>All the measures of Shabbat</b> – with foods, and all their carrying out and harvesting and grinding, are like a dried fig.",
+   "h": "efbde7c1"
+  },
+  "80b:9:4": {
+   "he": "כגרוגרת - מביצת תרנגולת שהיא ממהרת לבשל ולא כביצה שלימה שעורו:",
+   "en": "<b>Like a dried fig</b> – of a chicken’s egg, which is cooked quickly; and not like a whole egg did they measure it.",
+   "h": "2f122f03"
+  },
+  "81a:1:1": {
+   "he": "מתני' תרווד - כף קולייר:",
+   "en": "<b>Mishna: A ladle</b> – a spoon, (Old French: <i>cuiller</i>).",
+   "h": "4c5f0491"
+  },
+  "81a:1:2": {
+   "he": "חף - קס\"ד דפותחת של חף עצמה ושיעורה נפיש מתרווד:",
+   "en": "<b>A tooth [<i>ḥaf</i>]</b> – it entered his mind that it is the lock of the <i>ḥaf</i> itself, and its measure is larger than a ladle.",
+   "h": "b051dc4e"
+  },
+  "81a:1:3": {
+   "he": "כרכר - עץ יש לאורגין וראשו חד:",
+   "en": "<b>A weaver’s rod</b> – weavers have a piece of wood, and its end is sharp.",
+   "h": "41cfebcb"
+  },
+  "81a:1:4": {
+   "he": "כדי לזרוק בבהמה - דלא טרח איניש למשקל צרור משום עוף להבריחו דבקלא בעלמא דרמי ליה אזיל ליה:",
+   "en": "<b>The amount to throw at an animal</b> – for a person does not trouble to take a pebble on account of a bird, to chase it away, for at a mere sound that he makes at it, it goes away.",
+   "h": "ed24a516"
+  },
+  "81a:2:1": {
+   "he": "גמ' והא קיי\"ל דשיעורא דרבנן נפיש - גבי לעשות תלאי:",
+   "en": "<b>But we maintain that the measure of the Rabbis is large</b> – regarding making a hanger.",
+   "h": "111c5f67"
+  },
+  "81a:2:2": {
+   "he": "חפי פותחת - שינים הקבועים בה ולא היא עצמה ועושים אותם מעצם:",
+   "en": "<b>The teeth of a lock</b> – the teeth that are fixed in it, and not the lock itself; and they make them of bone.",
+   "h": "22c54aa6"
+  },
+  "81a:2:3": {
+   "he": "חפי פותחת טהורין - דכל זמן שלא חברן בה אינן ראויין לכלום:",
+   "en": "<b>The teeth of a lock are pure</b> – for as long as he has not attached them to it, they are not fit for anything.",
+   "h": "7c8c6412"
+  },
+  "81a:2:4": {
+   "he": "טמאין - דכלי עצם ככלי מתכות ופשוטיהן טמאין בהכל שוחטין (חולין דף כה:) ואי משום דמחובר לפותחת וכל המחובר לטהור טהור פותחת יש לה בית קיבול ומקבל מפתח:",
+   "en": "<b>Impure</b> – for bone vessels are like metal vessels, and their simple [forms] are impure, in [the chapter] <i>HaKol Shoḥatin</i> (Ḥullin 25b). And if because it is attached to the lock, and anything that is attached to a pure [vessel] is pure – the lock has a receptacle and receives the key.",
+   "h": "c6fe010e"
+  },
+  "81a:2:5": {
+   "he": "ושל גל - ואם הפותחת הזאת אינה של כלים כגון של שידה ומגדל אלא של גל כמו טרוקי גלי כגון דלתות שערי החצר אע\"פ שחברן בפותחת הואיל וחבור זה בדלת היא ודלת בנין מחובר לקרקע טהורין:",
+   "en": "<b>And of a gate</b> – and if this lock is not of vessels, for example of a chest or a cupboard, but of a gate – as in “the closing of gates” – for example, the doors of the gates of the courtyard: even though he attached them to the lock, since this attachment is to the door, and a door is a building attached to the ground, they are pure.",
+   "h": "fa2fd4b1"
+  },
+  "81a:3:1": {
+   "he": "סכוכית - זכוכית ועל שם שסוכין קרי סכוכית ועל שם שהיא זכה קרי זכוכית:",
+   "en": "<b>Glass [<i>sekhukhit</i>]</b> – glass; on account of the fact that they look through [it], it is called <i>sekhukhit</i>; and on account of the fact that it is clear [<i>zaka</i>], it is called <i>zekhukhit</i>.",
+   "h": "db5d3d46"
+  },
+  "81a:4:1": {
+   "he": "והוא שמרגשת - הבהמה בצרור זה בהכאתו:",
+   "en": "<b>And that is where it feels</b> – the animal, this pebble when it strikes it.",
+   "h": "03cb5bf3"
+  },
+  "81a:5:1": {
+   "he": "שיעורן בכמה - להתחייב עליהן אי נמי לטלטלן בחצר ולהכניסן לבית הכסא ואידי ואידי חד שיעורא הוא דבמידי דחזי להו מיחייב על הוצאתו:",
+   "en": "<b>Their measure, how much?</b> – to be liable for them; alternatively, to move them in the courtyard and to bring them into the privy. And both are one measure; for with something that is fit for them, he is liable for carrying it out.",
+   "h": "1f5ec788"
+  },
+  "81a:5:2": {
+   "he": "כזית כאגוז כביצה - שלש מכניסין לקינוח ומקנח זו אחר זו אחת כזית ואחת כאגוז ואחת כביצה בתחלה מקנח פי הרעי בקטנה להסיר רעי הנדבק שם שהגדולה פוחסת ומלכלך סביבותיו:",
+   "en": "<b>Like an olive, like a nut, like an egg</b> – three they bring in for wiping, and he wipes with one after the other: one like an olive, and one like a nut, and one like an egg. At first he wipes the opening of the excrement with the small one, to remove the excrement that sticks there; for the large one smears and soils around it.",
+   "h": "795f5003"
+  },
+  "81a:5:3": {
+   "he": "טורטני - מאזנים יכניס לשם לשקול:",
+   "en": "<b>A scale</b> – he should bring a scale in there to weigh!",
+   "h": "48800626"
+  },
+  "81a:5:4": {
+   "he": "מלא היד - בין שלשתן או אפילו הן ד' וה' ובין כולן מלא היד:",
+   "en": "<b>A handful</b> – between all three, or even if they are four or five, between all of them a handful.",
+   "h": "6ceac389"
+  },
+  "81a:6:1": {
+   "he": "מקורזלות - ביקועו' שיהיו ראויות לקינוח:",
+   "en": "<b>Jagged</b> – split, so that they will be fit for wiping.",
+   "h": "e0b7f6b1"
+  },
+  "81a:6:2": {
+   "he": "מותר להכניסם - בתוך ד' אמות או בחצר דלא ליתסר לטלטולינהו:",
+   "en": "<b>It is permitted to bring them in</b> – within four cubits, or in the courtyard; that it will not be forbidden to move them.",
+   "h": "63729bd4"
+  },
+  "81a:6:3": {
+   "he": "כאגוז - כל אחת ואחת:",
+   "en": "<b>Like a nut</b> – each one.",
+   "h": "f5d76ea2"
+  },
+  "81a:6:4": {
+   "he": "התם מתני' - פלוגתא דאתרוג מתני' היא במסכת סוכה והיא סדורה בפי התלמידים:",
+   "en": "<b>There it is a mishna</b> – the dispute of the citron is a mishna in tractate Sukka, and it is arranged in the mouth of the students.",
+   "h": "e8604e89"
+  },
+  "81a:6:5": {
+   "he": "והכא ברייתא - ויש הרבה תלמידים שלא שנאוה והוא תולה הידועה בשאינה ידועה:",
+   "en": "<b>And here a <i>baraita</i></b> – and there are many students who did not learn it; and he attaches the known to the unknown.",
+   "h": "8f140a87"
+  },
+  "81a:6:6": {
+   "he": "כך מחלוקת כאן - ולסימנא בעלמא אמרה דלא תשכח לגירסא דברייתא ואם תשכחנה הזכר ממשנתך דאתרוג:",
+   "en": "<b>So is the dispute here</b> – and he said it merely as a mnemonic, so that you will not forget the text of the <i>baraita</i>; and if you forget it, remember [it] from your mishna of the citron.",
+   "h": "d72d6280"
+  },
+  "81a:7:1": {
+   "he": "אבל לא הפאייס - כמו שקל פיסת רגב (סנהדרין דף סד.) שקורין גלישט\"א דהואיל ומיפרכה לא חזי לקינוח ואסורה לטלטל:",
+   "en": "<b>But not a clod</b> – as in “he took a clod [<i>pisat</i>] of earth” (Sanhedrin 64a), which they call (Old French: <i>gleste</i>); for since it crumbles, it is not fit for wiping, and it is forbidden to move it.",
+   "h": "635f564f"
+  },
+  "81a:7:2": {
+   "he": "כרשיני בבלייתא - הכי מיקרו משום שבבל ארץ לחה היא והמחרישה מעלה רגבים:",
+   "en": "<b>Babylonian vetch</b> – they are called thus because Babylonia is a moist land, and the plow brings up clods.",
+   "h": "c3481321"
+  },
+  "81a:7:3": {
+   "he": "למשמש - הנצרך ליפנות ואינו יכול ליפנות אמרינן לקמן בפירקין דממשמש בצרור בנקב והוא נפתח וקא סלקא דעתך דקאמר ובשבת אסור למשמש כלל כדרך שממשמשים בחול:",
+   "en": "<b>To probe</b> – one who needs to relieve himself and cannot relieve himself: we say below in our chapter that he probes with a pebble at the opening, and it opens. And it enters his mind that he says: and on Shabbat it is forbidden to probe at all, in the manner that they probe on a weekday.",
+   "h": "13efb912"
+  },
+  "81a:7:4": {
+   "he": "ליסתכן - דאמר מר (תמיד פ\"א דף כז:) עמוד החוזר מביא אדם לידי הדרוקן:",
+   "en": "<b>He will be endangered</b> – for the Master said (Tamid chapter 1, 27b): a column [of feces] that returns brings a person to dropsy.",
+   "h": "ee2bf3ac"
+  },
+  "81a:7:5": {
+   "he": "ומשני כלאחר יד - האי כדרך דקאמר רבא כדרך הממשמש בחול בלא שינוי משום השרת נימין אבל כלאחר יד כגון אוחז צרור בב' אצבעותיו שפיר דמי:",
+   "en": "<b>And he answers: in an unusual manner</b> – this “in the manner” that Rava says [means] in the manner that one probes on a weekday, without change, on account of removing hair. But in an unusual manner, for example, holding a pebble with his two fingers, it is well.",
+   "h": "acf02234"
+  },
+  "81a:7:6": {
+   "he": "אם יש מקום קבוע לבה\"כ - שאם ישתיירו לו ערבית יקנח בהם שחרית מכניס שם מלא יד:",
+   "en": "<b>If there is a fixed place for the privy</b> – that if some are left over for him in the evening, he will wipe with them in the morning: he brings in a handful there.",
+   "h": "6e8621b7"
+  },
+  "81a:7:7": {
+   "he": "כהכרע - כשיעור המכריע כאגוז נפיש מכזית וזוטר מכביצה:",
+   "en": "<b>Like the deciding [measure]</b> – like the measure that decides: like a nut, which is larger than an olive and smaller than an egg.",
+   "h": "335fef4e"
+  },
+  "81a:7:8": {
+   "he": "מדוכה קטנה - מלאכתה לאיסור אסור לטלטל:",
+   "en": "<b>A small mortar</b> – its function is for a prohibited [purpose]; it is forbidden to move.",
+   "h": "ace8a67d"
+  },
+  "81a:7:9": {
+   "he": "ואם יש עליה עד - קנוח המעיד שעשויה לכך מותר לטלטלה לקינוח:",
+   "en": "<b>And if there is a mark on it</b> – of wiping, which testifies that it is made for this, it is permitted to move it for wiping.",
+   "h": "7a904964"
+  },
+  "81a:8:1": {
+   "he": "תחתוניות - פיג\"ש:",
+   "en": "<b>Lower [leaves]</b> – (Old French: <span lang=\"he\" dir=\"rtl\">פיג״ש</span>).",
+   "h": "86304859"
+  },
+  "81a:8:2": {
+   "he": "לולבי גפנים - אותן פיצולין הגדלין בגפן וקורין וודיל\"ש:",
+   "en": "<b>Vine tendrils</b> – those branchings that grow on the vine, and they call [them] (Old French: <i>vedilles</i>).",
+   "h": "74fef95c"
+  },
+  "81a:8:3": {
+   "he": "מוריגי בהמה - כל בשר שיש בבהמה העשוי כמורג שהוא פגום וחרוקה כמורג חרוץ חדש כלומר כל מקום שאין הבשר חלק כגון קליפת הלשון וכגון החיך שיש בו כמין קוצין וכפגימות וכבית הכוסות:",
+   "en": "<b>The threshing-sledge [parts] of an animal</b> – any flesh in an animal that is made like a threshing sledge, which is notched and serrated, like “a new sharp threshing sledge”: that is to say, any place where the flesh is not smooth, for example, the skin of the tongue, and for example, the palate, which has like a kind of thorns and notches, and like the reticulum.",
+   "h": "e2c368ba"
+  },
+  "81a:8:4": {
+   "he": "שקינח בו חבירו - אסיד ואחרסית נמי קאי:",
+   "en": "<b>That his fellow wiped with</b> – it refers also to lime and to potter’s earth.",
+   "h": "2459c613"
+  },
+  "81a:8:5": {
+   "he": "התולה - שאינו יושב אלמא קינח בו חברו לא חזי לקינוח ורב ששת אמר לעיל אם יש עליה עד מותר:",
+   "en": "<b>One who is suspended</b> – that he does not sit. Evidently [something] that his fellow wiped with is not fit for wiping; and Rav Sheshet said above: if there is a mark on it, it is permitted!",
+   "h": "3a9879a0"
+  },
+  "81a:8:6": {
+   "he": "לח - לא חזי יבש חזי:",
+   "en": "<b>Moist</b> – is not fit; dry is fit.",
+   "h": "8a25d659"
+  },
+  "81a:8:7": {
+   "he": "מצד אחד - באותו צד שקינח בו חבירו לא חזי לקינוח אבל בצד שני חזי:",
+   "en": "<b>From one side</b> – on that side with which his fellow wiped, it is not fit for wiping; but on the second side it is fit.",
+   "h": "42ca31c9"
+  },
+  "81a:8:8": {
+   "he": "דידיה - שהיה קינוח שעליה שלו:",
+   "en": "<b>His own</b> – that the wiping that is on it was his own.",
+   "h": "b21b5bea"
+  },
+  "81a:9:1": {
+   "he": "ונשטשטשו - אותו עד:",
+   "en": "<b>And they were smeared</b> – that mark.",
+   "h": "7d5fe727"
+  },
+  "81a:9:2": {
+   "he": "מהו - מי בטיל לייחוד דידהו או לא:",
+   "en": "<b>What is [the law]?</b> – is their designation nullified or not?",
+   "h": "d0a1f569"
+  },
+  "81a:9:3": {
+   "he": "אי רשומו ניכר מותר - דכיון דמאיס לא חזי לבשמים ולא מיבטל ליה מבית הכסא:",
+   "en": "<b>If its mark is recognizable, it is permitted</b> – for since it is repulsive, it is not fit for spices, and it is not nullified from the privy.",
+   "h": "664b1e89"
+  },
+  "81b:1:1": {
+   "he": "מהו להעלותם אחריו לגג - אם עלה שם לפנות מי חיישינן לטירחא יתירתא או לא:",
+   "en": "<b>What is [the law] regarding bringing them up after him to the roof?</b> – if he went up there to relieve himself, are we concerned about excessive exertion or not?",
+   "h": "55feab00"
+  },
+  "81b:1:2": {
+   "he": "שדוחה את לא תעשה - דכתיב (דברים כ״ב:א׳) והתעלמת מהם פרט לזקן ואינו לפי כבודו והכא נמי טלטול דרבנן אלאו דלא תסור אסמכוה רבנן ובמקום כבוד הבריות נדחה:",
+   "en": "<b>That overrides a prohibition</b> – for it is written (Deuteronomy 22:1): “and hide yourself from them” – excluding an elder, and it is not according to his dignity. And here too, moving is rabbinic; the Rabbis based it on the prohibition of “you shall not turn aside,” and in the place of human dignity it is overridden.",
+   "h": "f8e29dc7"
+  },
+  "81b:1:3": {
+   "he": "משלפניו - קסמין המוטלין על גבי קרקע ולא אמרינן מוקצין נינהו:",
+   "en": "<b>From what is before him</b> – splinters that lie on the ground; and we do not say they are <i>muktze</i>.",
+   "h": "5b786210"
+  },
+  "81b:1:4": {
+   "he": "לחצות - לטול הבשר שבין השינים ולחצות ביניהן:",
+   "en": "<b>To pick</b> – to take the meat that is between the teeth, and to pick between them.",
+   "h": "ada0bccd"
+  },
+  "81b:1:5": {
+   "he": "מן האבוס - שהוא מוכן אלמא העמידו דבריהם במקום כבוד הבריות שפעמים שנראה מבחוץ וגנאי הוא לו:",
+   "en": "<b>From the trough</b> – which is prepared. Evidently they upheld their words in the place of human dignity; for sometimes it is visible from the outside, and it is a disgrace for him.",
+   "h": "edfdc713"
+  },
+  "81b:1:6": {
+   "he": "התם אדם קובע לסעודה - והיה לו להכין שם מאתמול:",
+   "en": "<b>There, a person sets [a place] for a meal</b> – and he should have prepared [it] there from yesterday.",
+   "h": "fe832b2a"
+  },
+  "81b:1:7": {
+   "he": "הכא אדם קובע לבה\"כ - בתמיה פעמים שמוצא אדם שם והולך למקום אחר בית הכסא לא היה מצוי להם בבתיהן שהיו דרין בבתיהן בעלייה מפני דוחק בתים:",
+   "en": "<b>Here, does a person set [a place] for the privy?</b> – in astonishment. Sometimes a person finds [someone] there and goes to another place. A privy was not found for them in their houses, for they lived in their houses in an upper story, because of the crowding of houses.",
+   "h": "1697e5a4"
+  },
+  "81b:2:1": {
+   "he": "בשדה ניר - חרישה ראשונה ועומד לזריעה:",
+   "en": "<b>In a plowed field</b> – the first plowing, and it stands for sowing.",
+   "h": "71daa045"
+  },
+  "81b:2:2": {
+   "he": "משום דוושא - ובשדה חבירו מפני שדש את נירו ומתקשה (את) החרישה:",
+   "en": "<b>On account of trampling</b> – and in the field of his fellow, because he tramples his plowed land, and the plowing becomes hard.",
+   "h": "a42a71f2"
+  },
+  "81b:2:3": {
+   "he": "משום עשבים - שמחמת לחלוחית הניר עשבים עולין על הצרור וכשהוא מקנח בו נתלשים:",
+   "en": "<b>On account of grasses</b> – that on account of the moisture of the plowed land, grasses grow on the pebble; and when he wipes with it, they are detached.",
+   "h": "65a3207e"
+  },
+  "81b:2:4": {
+   "he": "מותר לקנח - דאינו מתכוין לתלוש ומותר דהלכה כר\"ש:",
+   "en": "<b>It is permitted to wipe</b> – for he does not intend to detach, and it is permitted, for the <i>halakha</i> is in accordance with Rabbi Shimon.",
+   "h": "1cf0097d"
+  },
+  "81b:2:5": {
+   "he": "והתולש ממנו - במתכוין חייב דמקום גידולו הוא אע\"פ שהוא צרור ואינו עפר:",
+   "en": "<b>And one who detaches from it</b> – intentionally, is liable; for it is the place of its growth, even though it is a pebble and not earth.",
+   "h": "a7760729"
+  },
+  "81b:2:6": {
+   "he": "שקיל מעילאי - ממקום גבשושית:",
+   "en": "<b>He takes from the upper</b> – from the place of a mound,",
+   "h": "b7f7dcce"
+  },
+  "81b:2:7": {
+   "he": "ושדי לתתאי - למקום גומא ומשוה החרישה והוי תולדה דחורש:",
+   "en": "<b>And throws to the lower</b> – to the place of a pit, and he levels the plowing; and it is a subcategory of plowing.",
+   "h": "939fbbcb"
+  },
+  "81b:2:8": {
+   "he": "בבית - שייך בנין וזה שמשוה גומות בנין הרצפה הוא ובשדה מתקן החרישה:",
+   "en": "<b>In a house</b> – building applies; and this one who levels pits is building the floor. And in a field, he improves the plowing.",
+   "h": "b815296f"
+  },
+  "81b:3:1": {
+   "he": "מדריש לקיש - דאמר מותר לקנח בו ולא אמרינן צרור זה העשבים שעלו מלחלוחית הקרקע הן יוצאין וכשמגביהן הרי הוא כעוקרן מגידוליהן:",
+   "en": "<b>From [the statement of] Reish Lakish</b> – who said it is permitted to wipe with it; and we do not say [regarding] this pebble [that] the grasses that grew from the moisture of the ground come out from it, and when he lifts it, it is as if he uproots them from their growth.",
+   "h": "9c284c71"
+  },
+  "81b:3:2": {
+   "he": "האי פרפיסא - עציץ נקוב שזרעו בו ובתשובת הגאונים מצאתי שעושין חותלות מכפות תמרים וממלאין אותם עפר וזבל בהמה וכ\"ב או ט\"ו יום לפני ר\"ה עושין כל אחד ואחד לשם כל קטן וקטנה שבבית וזורעים לתוכן פול המצרי או קיטנית וקורין לו פורפיסא וצומח ובערב ר\"ה נוטל כל אחד שלו ומחזירו סביבות ראשו שבעה פעמים ואומר זה תחת זה וזה חליפתי וזה תמורתי ומשליכו לנהר:",
+   "en": "<b>This <i>parpisa</i></b> – a perforated pot in which they sowed. And in a responsum of the Geonim I found: that they make baskets from palm branches and fill them with earth and animal dung; and twenty-two or fifteen days before Rosh HaShana they make each one in the name of each boy and girl in the house, and they sow into them Egyptian beans or legumes, and they call it <i>purpisa</i>, and it sprouts. And on the eve of Rosh HaShana each one takes his own and circles it around his head seven times and says: “this in place of this, and this is my exchange, and this is my substitute,” and throws it into the river.",
+   "h": "e68e4747"
+  },
+  "81b:3:3": {
+   "he": "שרי לטלטולי - ולא אמרינן תולש הוא:",
+   "en": "<b>It is permitted to move it</b> – and we do not say he is detaching.",
+   "h": "15fcacc1"
+  },
+  "81b:3:4": {
+   "he": "לצורך - קינוח כבוד הבריות:",
+   "en": "<b>For a need</b> – of wiping, for human dignity.",
+   "h": "c062c0e5"
+  },
+  "81b:3:5": {
+   "he": "חייב משום תולש - דאינו נהנה שוב מריח הקרקע ול\"נ דהאי חייב לאו דווקא אלא אסור משום דדמי לתולש דאי חייב ממש קאמר לצורך היכי שרי רבנן איסור כרת וסקילה משום קינוח ודומה לו במסכת סנהדרין (דף סב.) הבא על הכותית חייב משום נשג\"ז דלאו מדאורייתא היא אלא מדרבנן:",
+   "en": "<b>He is liable on account of detaching</b> – for it no longer benefits from the scent of the ground. And it seems to me that this “he is liable” is not precise, but [it means] it is forbidden because it resembles detaching. For if he meant actually liable, how did the Rabbis permit for a need a prohibition [punishable by] <i>karet</i> and stoning on account of wiping? And similar to it in tractate Sanhedrin (62a): one who has intercourse with a Cuthean woman is liable on account of [the acronym] <i>NaShGaZ</i>, which is not by Torah law but by rabbinic law.",
+   "h": "62136d19"
+  },
+  "81b:4:1": {
+   "he": "משום סכנה - שלא ינתק בו שיני הכרכשא שהיא תלויה בהן:",
+   "en": "<b>On account of danger</b> – lest he tear with it the teeth of the rectum, on which it hangs.",
+   "h": "f0f398e0"
+  },
+  "81b:4:2": {
+   "he": "משום כשפים - כדלקמן בשמעתין:",
+   "en": "<b>On account of sorcery</b> – as below in our discussion.",
+   "h": "715d7e03"
+  },
+  "81b:4:3": {
+   "he": "השרת נימין - שמשיר את השיער מפני שהוא חדוד:",
+   "en": "<b>Removing hair</b> – for it removes the hair, because it is sharp.",
+   "h": "88067b0e"
+  },
+  "81b:4:4": {
+   "he": "דבר שאין מתכוין הוא - ושמעינן ליה לר' יוחנן דאמר דבר שאינו מתכוין מותר לקמן בשמעתין:",
+   "en": "<b>It is something unintended</b> – and we heard from Rabbi Yoḥanan that he said something unintended is permitted, below in our discussion.",
+   "h": "23f34b73"
+  },
+  "81b:4:5": {
+   "he": "לא מיבעיא בחול - שאין איסור טלטול בצרורות דאסור לקנח בחרס משום כשפים שהרי יכול לקנח בצרור:",
+   "en": "<b>It is not necessary [to say] on a weekday</b> – when there is no prohibition of moving pebbles, that it is forbidden to wipe with a shard on account of sorcery, for he can wipe with a pebble.",
+   "h": "afc1cae1"
+  },
+  "81b:4:6": {
+   "he": "אבל בשבת הואיל ואיכא תורת כלי עליו - לחתות בו אור או לחשוף מים מגבא אימא שפיר דמי דמוטב שיקנח בו מלטלטל צרור:",
+   "en": "<b>But on Shabbat, since it has the status of a vessel</b> – to scoop fire with it or to draw water from a pit, say it is well; for it is better that he wipe with it than move a pebble.",
+   "h": "022abaae"
+  },
+  "81b:4:7": {
+   "he": "קמ\"ל - דלא אי משום סכנה אי משום כשפים:",
+   "en": "<b>It teaches us</b> – that no, whether on account of danger or on account of sorcery.",
+   "h": "5e2b2866"
+  },
+  "81b:5:1": {
+   "he": "חופף - מחליק שערו:",
+   "en": "<b>He rubs</b> – he smooths his hair.",
+   "h": "207ceda2"
+  },
+  "81b:5:2": {
+   "he": "ומפספס - קרפיר:",
+   "en": "<b>And separates [it]</b> – (Old French: <i>carpir</i>).",
+   "h": "3167b43d"
+  },
+  "81b:5:3": {
+   "he": "אבל לא סורק - במסרק דודאי משיר שיער ומודה ר' שמעון בפסיק רישיה ולא ימות אבל חופף ומפספס פעמים שאינו משיר וכשמשיר דבר שאין מתכוין מותר:",
+   "en": "<b>But he may not comb</b> – with a comb; for it certainly removes hair, and Rabbi Shimon agrees regarding “cut off its head and will it not die?” But rubbing and separating sometimes do not remove; and when it removes, it is something unintended, and it is permitted.",
+   "h": "2c5abacf"
+  },
+  "81b:6:1": {
+   "he": "מטרוניתא - נכרית היתה:",
+   "en": "<b>A matron</b> – she was a gentile.",
+   "h": "4a3e25ed"
+  },
+  "81b:6:2": {
+   "he": "אמרה מילתא - דכשפים ואסרתה לארבא ולא זזה ממקומה:",
+   "en": "<b>She said a word</b> – of sorcery, and she bound the ship, and it did not move from its place.",
+   "h": "695e7410"
+  },
+  "81b:6:3": {
+   "he": "אמרי אינהו מילתא - על ידי שם טהרה:",
+   "en": "<b>They said a word</b> – by means of a pure name.",
+   "h": "eb78c6c6"
+  }
+ },
+ "review": {
+  "80b:4:1": "Old French gloss טינפל״א rendered as temple – check",
+  "80b:4:6": "Old French gloss מוטנ״ס rendered as motes – check",
+  "80b:6:1": "Old French gloss ארזילי״י rendered as argile – check",
+  "80b:6:5": "Old French gloss טרואי״ל rendered as truele – check",
+  "81a:1:1": "Old French gloss קולייר rendered as cuiller – check",
+  "81a:7:1": "Old French gloss גלישט״א rendered as gleste – check",
+  "81a:8:1": "Old French gloss פיג״ש left in Hebrew – check",
+  "81a:8:2": "Old French gloss וודיל״ש rendered as vedilles – check",
+  "81b:5:2": "Old French gloss קרפיר rendered as carpir – check",
+  "80b:5:6": "andifa/sheniyot: tradition of Rashi's elder teacher vs. his teachers – check",
+  "80b:5:8": "Rashi rejects his teachers' explanation – check",
+  "80b:7:4": "Rashi against his teachers – check",
+  "81b:3:2": "Geonic responsum (kaparot custom) – check",
+  "81b:3:5": "Rashi's own opinion (\"liable\" not precise) – check",
+  "80b:1:2": "reading note without lemma – check",
+  "80b:3:3": "no lemma – check"
+ }
+}
