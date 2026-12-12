@@ -189,7 +189,7 @@ def add_learning(output, editions, caches=None):
         html = html.replace('<div class="reading-actions">', '<div class="reading-actions">' + button(slug, daf, tractate, last, nxt))
         main_anchor = '<div class="guiding-question">'
         essence_anchor = '<section class="lesson-section ben-yehoyada">'
-        if tid in ("niddah", "berakhot", "shabbat", "eruvin") and essence_anchor in html:
+        if tid in ("niddah", "berakhot", "shabbat", "eruvin", "pesachim") and essence_anchor in html:
             main_anchor = essence_anchor
         html = html.replace(main_anchor, button(slug, daf, tractate, last, nxt, " lh-start-main") + main_anchor)
         page.write_text(html)
