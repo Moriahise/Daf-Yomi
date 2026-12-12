@@ -10,7 +10,7 @@ from pyluach import dates
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import daf_calendar as calendar
 from portraits import Document
-from chavruta import add_links, published_sheets
+from chavruta import add_links, published_sheets, write_revisions
 from kollel_pages import add_kollel
 from learn_pages import add_learning
 from lehrhaus.rashi import export as export_rashi
@@ -117,10 +117,10 @@ def build(source,output,now=None, *, sheets=()):
     enriched=add_kollel(output, editions)
     add_links(output, editions, sheets)
     # Guided learning reads only reader/talmud/data (committed); the button appears only where its data exists.
-    # It runs after add_links so the published revision digests (data/chavruta-revisions.json) stay unchanged.
     learning=add_learning(output, editions)
     # Rashi in English as public downloads (downloads/rashi/), from the committed translation files only.
     rashi_downloads=export_rashi(output)
+    write_revisions(output, editions)
     validate(output)
     return {'date':today.isoformat(),'daf':row['label']['en'],'cycle':row['cycle'],'portraits':len(profiles),'public_files':sum(p.is_file() for p in output.rglob('*')),'kollel_pages':enriched,'learn_pages':learning,'rashi_downloads':rashi_downloads}
 

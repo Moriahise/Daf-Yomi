@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from chavruta import add_links, published_sheets
+from chavruta import add_links, published_sheets, write_revisions
 
 
 class ChavrutaLinks(unittest.TestCase):
@@ -40,5 +40,11 @@ class ChavrutaLinks(unittest.TestCase):
                 self.assertIn(base+first+"/",(root/"shiur"/first/"index.html").read_text())
                 self.assertIn(base+"?date=2027-06-09",(root/"shiur"/second/"index.html").read_text())
             self.assertEqual(json.loads((root/"data/chavruta-sheets.json").read_text()), [first])
+            # The guided reader adds markup after the reciprocal links are inserted.
+            page = root/"shiur"/first/"index.html"
+            page.write_text(page.read_text().replace("<main>Test", "<main><button>Learn</button>Test"))
+            write_revisions(root, editions)
+            enriched = hashlib.sha256(b"<main><button>Learn</button>Test</main>\0Sources").hexdigest()
             expected = hashlib.sha256(b"<main>Test</main>\0Sources").hexdigest()
-            self.assertEqual(json.loads((root/"data/chavruta-revisions.json").read_text()),{first:expected,second:expected})
+            self.assertEqual(json.loads((root/"data/chavruta-revisions.json").read_text()),
+                             {first:enriched,second:expected})
