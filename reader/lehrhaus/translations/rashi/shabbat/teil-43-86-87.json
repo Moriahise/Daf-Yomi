@@ -1,0 +1,488 @@
+{
+ "work": "rashi",
+ "masechet": "shabbat",
+ "teil": 43,
+ "range": "86-87",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-12",
+ "source": {
+  "title": "Rashi on Shabbat",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "86a:1:1": {
+   "he": "כטבלא מרובעת - אלמא עגולה לאו ערוגה היא:",
+   "en": "<b>Like a square tablet</b> – evidently a round one is not a bed.",
+   "h": "116af4c2"
+  },
+  "86a:1:2": {
+   "he": "התם - דבעי מרובעת לאחשובה שדה קאמר להתיר ראש תור כו' ולית ליה לר' יוחנן הא דאמר לעיל אין ראש תור בערוגה אי נמי אית ליה מערוגה לערוגה אבל משדה לערוגה יש ראש תור:",
+   "en": "<b>There</b> – where it requires a square, he speaks of considering it a field, to permit the corner of a furrow, etc. And Rabbi Yoḥanan does not hold that which he said above, “there is no corner of a furrow with a bed”; alternatively, he holds [it] from bed to bed, but from a field to a bed there is a corner of a furrow.",
+   "h": "47877009"
+  },
+  "86a:2:1": {
+   "he": "מתני' שהיא טמאה - דיום השלישי אכתי לא מסרחה שכבת זרע וראויה לקלוט ולהיות ולד נוצר הימנה וקרינן שכבת זרע הראוי להזריע:",
+   "en": "<b>Mishna: That she is impure</b> – for on the third day the semen does not yet spoil, and it is fit to be absorbed and for a child to be formed from it; and we call it “semen that is fit to inseminate.”",
+   "h": "0b5ca15e"
+  },
+  "86a:2:2": {
+   "he": "לג' ימים - דהקפיד הכתוב על טומאת קרי במתן תורה וקס\"ד עם יום הפרישה קאמר דבד' בשבת פירשו מנשותיהן וקבלו תורה בשבת שהוא רביעי לאותם ששימשו מטותיה' ברביעי לפני הפרישה וטבלו לילי שבת ולא חש הכתוב אם יפלוטו בשבת דמסרח ואינו שכבת זרע הראוי להזריע אבל אם פלטו ע\"ש בשלישי טמאות לכך הפרישן שלשה ימים:",
+   "en": "<b>For three days</b> – for the verse was particular about the impurity of seminal emission at the giving of the Torah. And it enters his mind [that he] speaks including the day of separation: for on the fourth [day] of the week they separated from their wives, and they received the Torah on Shabbat, which is the fourth to those who had relations on Wednesday before the separation; and they immersed on Friday night, and the verse was not concerned if they would emit on Shabbat, for it spoils and is not semen fit to inseminate. But if they emitted on Shabbat eve, on the third [day], they are impure; therefore He separated them three days.",
+   "h": "616530fa"
+  },
+  "86a:2:3": {
+   "he": "מנין שמרחיצין - דאף ביום ג' מסוכן הוא:",
+   "en": "<b>From where [do we derive] that one may wash</b> – that even on the third day he is in danger.",
+   "h": "d27909ca"
+  },
+  "86a:2:4": {
+   "he": "כמים בקרבו וכשמן בעצמותיו - מקיש סיכה לשתיה:",
+   "en": "<b>“Like water into his innards and like oil into his bones”</b> – it compares anointing to drinking.",
+   "h": "21374b61"
+  },
+  "86a:3:1": {
+   "he": "גמ' רישא - דמתני':",
+   "en": "<b>Gemara: The first clause</b> – of the mishna,",
+   "h": "1c3497d7"
+  },
+  "86a:3:2": {
+   "he": "דלא כר' אלעזר בן עזריה - דאילו לדידי' שמעינן ליה פולטת ביום השלישי טהורה לקמן בברייתא:",
+   "en": "<b>Is not in accordance with Rabbi Elazar ben Azarya</b> – for according to him we heard that [a woman who] emits on the third day is pure, below in a <i>baraita</i>.",
+   "h": "52764330"
+  },
+  "86a:3:3": {
+   "he": "וסיפא - דקתני מרחיצין את המילה כו' ר' אלעזר בן עזריה דהוא אמר לה לקמן בפרק ר' אליעזר:",
+   "en": "<b>And the latter clause</b> – which teaches “one may wash the circumcision, etc.,” is Rabbi Elazar ben Azarya, for he says it below in the chapter <i>Rabbi Eliezer</i>.",
+   "h": "eb6dc355"
+  },
+  "86a:3:4": {
+   "he": "מאן דלא מוקי כתנאי - דדחיק ומוקי מתניתין בתרי טעמי או משבש לה ומפרש לה דלא לאוקמי כתנאי משבש לה ואמר משבשתא היא ותני בה טהורה:",
+   "en": "<b>One who does not establish [it] according to <i>tanna’im</i></b> – who strains and establishes the mishna with two reasons, or corrects it and explains it, so as not to establish it according to [differing] <i>tanna’im</i>: he corrects it and says it is corrupt, and teaches in it “pure.”",
+   "h": "5f3dbfd4"
+  },
+  "86a:3:5": {
+   "he": "ומאן דמוקי לה כתנאי - דניחא ליה לאוקומי כתנאי מלמימר משבשתא היא ומלאוקמי בתרי טעמי מוקי נמי להאי כתנאי ופלוגתא היא בהמפקיד (ב\"מ מא.) גבי חבית דאמר ר' יוחנן מאן דמתרגם לי חבית אליבא דחד תנא מובילנא ליה מאני לבי מסותא ומוקי רישא ר' ישמעאל וסיפא רבי עקיבא ואי הוה בעי הוה מצי לאוקמי בתרי טעמי ובחד תנא ואיכא דמוקי לה התם בחד תנא ומוקי סיפא בשהניחה במקום שאינו מקומה:",
+   "en": "<b>And one who establishes it according to <i>tanna’im</i></b> – for it is easier for him to establish it according to [differing] <i>tanna’im</i> than to say it is corrupt, or to establish it with two reasons: he establishes this one too according to [differing] <i>tanna’im</i>. And it is a dispute in [the chapter] <i>HaMafkid</i> (Bava Metzia 41a) regarding a barrel, where Rabbi Yoḥanan said: “whoever explains for me [the mishna of] the barrel according to one <i>tanna</i>, I will carry his clothes after him to the bathhouse”; and he establishes the first clause [as] Rabbi Yishmael and the latter clause [as] Rabbi Akiva. And if he wished, he could have established it with two reasons and according to one <i>tanna</i>. And there is one who establishes it there according to one <i>tanna</i>, and establishes the latter clause where he put it in a place that is not its place.",
+   "h": "68691e94"
+  },
+  "86a:4:1": {
+   "he": "ביום השלישי - כגון ששמשה בה' ופלטה שכבת זרע בשבת ל\"ש שמשה תחילת ליל חמישי דאישתהי ד' עונות שלמות ליל ה' וה' ליל ו' וו' ל\"ש שמשה יום ה' עם חשיכה דלא אישתהי אלא מקצת ה' וליל ו' וו' דליכא אלא ב' עונות שלמות. העונה או יום או לילה:",
+   "en": "<b>On the third day</b> – for example, that she had relations on Thursday and emitted semen on Shabbat: whether she had relations at the beginning of Thursday night, so that it remained four complete periods – Thursday night and Thursday, Friday night and Friday; or she had relations on Thursday at dark, so that it remained only part of Thursday, and Friday night and Friday, where there are only two complete periods. A period is either a day or a night.",
+   "h": "98e1d825"
+  },
+  "86a:4:2": {
+   "he": "ר' ישמעאל אומר פעמים שהן כו' - בא לחלוק ולומר דפולטת בג' לשימושה טמאה אבל פולטת בד' טהורה ומודינא לך דמקצת היום ככולו דלא הקפידה תורה אלא במנין של הימים ולא במנין העונות:",
+   "en": "<b>Rabbi Yishmael says: Sometimes they are, etc.</b> – he comes to disagree and say that [a woman who] emits on the third [day] after her relations is impure, but [if she] emits on the fourth she is pure; and I agree with you that part of the day is like all of it; for the Torah was particular only about the number of days and not about the number of periods.",
+   "h": "7ddd31d3"
+  },
+  "86a:4:3": {
+   "he": "ופעמים שהם ד' עונות - שלמות שאם שמשה ד' בשבת עם חשיכה פליטתה טמאה עד תחלת שבת:",
+   "en": "<b>And sometimes they are four periods</b> – complete; for if she had relations on Wednesday at dark, her emission is impure until the beginning of Shabbat.",
+   "h": "03e789cb"
+  },
+  "86a:4:4": {
+   "he": "פעמים שהם ה' עונות - כגון שמשה בתחלת היום של ד':",
+   "en": "<b>Sometimes they are five periods</b> – for example, she had relations at the beginning of the day of Wednesday.",
+   "h": "2e7a729a"
+  },
+  "86a:4:5": {
+   "he": "פעמים שהן ו' - כגון שמשה בתחלת ליל ד' בין השמשות:",
+   "en": "<b>Sometimes they are six</b> – for example, she had relations at the beginning of Wednesday night, at twilight.",
+   "h": "16949c02"
+  },
+  "86a:4:6": {
+   "he": "נותנין לה מקצת עונת ו' - להשלים ה' וכל הפולטת בתוך ה' עונות שלמות טמאה:",
+   "en": "<b>They give her part of the sixth period</b> – to complete five; and any [woman] who emits within five complete periods is impure.",
+   "h": "1561f9f4"
+  },
+  "86a:5:1": {
+   "he": "אמרוה - להא אתקפתא דלקמיה:",
+   "en": "<b>They said it</b> – this objection below.",
+   "h": "696e524b"
+  },
+  "86a:5:2": {
+   "he": "בשלמא כו' - פלוגתא דרבנן ור' יוסי בברייתא ומייתי לה בהאי פירקא לקמן דלרבנן בה' בשבת פרשו ולר' יוסי בד' ולכ\"ע בשבת ניתנו עשרת הדברות וכיון דבשבת נתנו ע\"כ בליל שבת טבלו ולא שחרית כדמתרץ לקמן שלא יהו הללו טובלין והללו מהלכין לקבל תורה הלכך בשלמא ר' אלעזר כרבנן דאמרי בחמשה בשבת עבוד פרישה ויש שלא פרשו אלא עם חשיכה ומדטבלו ליל שבת ולא חשו שמא תפלטנה עוד ש\"מ דפולטת בג' טהורה ומקצת היום של תשמיש ככולו:",
+   "en": "<b>Granted, etc.</b> – the dispute of the Rabbis and Rabbi Yosei in a <i>baraita</i>, and he cites it below in this chapter: according to the Rabbis they separated on Thursday, and according to Rabbi Yosei on Wednesday; and according to everyone the Ten Commandments were given on Shabbat. And since they were given on Shabbat, perforce they immersed on Friday night and not in the morning, as he resolves below: so that these would not be immersing while those are walking to receive the Torah. Therefore, granted Rabbi Elazar [holds] like the Rabbis, who say they made the separation on Thursday; and there are some who separated only at dark. And since they immersed on Friday night and were not concerned lest they emit more, learn from it that [a woman who] emits on the third [day] is pure, and part of the day of relations is like all of it.",
+   "h": "9681b0c7"
+  },
+  "86a:5:3": {
+   "he": "ור' ישמעאל - דאומר בג' טמאה בד' טהורה קסבר בד' עבוד פרישה כר' יוסי דהוה ליל שבת רביעי ומיהו יש שלא פירשו עד סמוך לחשיכה וליכא אלא ד' עונות ליל ה' וה' ליל ו' וו' ואפילו הכי משטבלו פליטתן טהורה דלא הקפידה תורה אלא בימים:",
+   "en": "<b>And Rabbi Yishmael</b> – who says on the third she is impure, on the fourth pure – holds that they made the separation on Wednesday, like Rabbi Yosei, so that Friday night was the fourth. But there are some who did not separate until close to dark, and there are only four periods: Thursday night and Thursday, Friday night and Friday. And even so, once they immersed, their emission is pure; for the Torah was particular only about days.",
+   "h": "45ee20f7"
+  },
+  "86a:5:4": {
+   "he": "אלא רבי עקיבא - דאמר כל ה' עונות טמאה אם תפלוט כמאן ומהיכא למד דאעונות קפיד קרא הא ימים כתיב וקיימא לן מקצת היום ככולו:",
+   "en": "<b>But Rabbi Akiva</b> – who said that [within] all five periods she is impure if she emits: in accordance with whom? And from where did he learn that the verse is particular about periods? But “days” is written, and we maintain that part of the day is like all of it!",
+   "h": "515fae02"
+  },
+  "86a:5:5": {
+   "he": "לעולם - ר' עקיבא כר' יוסי וכדרב אדא דאמר משה כל עליותיו בהשכמה עלה וכל ירידותיו בהשכמה הלכך ירידה דכתיב: וירד משה מן ההר אל העם ויקדש את העם דהיינו פרישה בהשכמת רביעי היתה ומדהוזקק להפרישן בהשכמה ש\"מ עד ה' עונות שלמות קפיד קרא:",
+   "en": "<b>Actually</b> – Rabbi Akiva [holds] like Rabbi Yosei, and like Rav Adda, who said: Moses, all his ascents were early in the morning, and all his descents were early in the morning. Therefore the descent that is written, “and Moses went down from the mountain to the people and sanctified the people,” which is the separation, was early on Wednesday. And since he needed to separate them early in the morning, learn from it that the verse is particular about [up to] five complete periods.",
+   "h": "3e35cc31"
+  },
+  "86a:7:1": {
+   "he": "ופרכינן למה ליה למימרא להו - שחרית בלאו הכי נמי לא הוו משמשי:",
+   "en": "<b>And we ask: Why does he need to tell them</b> – [in] the morning? Even without this they would not have relations!",
+   "h": "4bfc7309"
+  },
+  "86a:7:2": {
+   "he": "דקאמר רב הונא - דאין משמשין ביום דכתיב (משלי י״ט:ט״ז) בוזה דרכיו ימות דבעי צניעותא שלא יסתכלו:",
+   "en": "<b>For Rav Huna said</b> – that one does not have relations by day, as it is written (Proverbs 19:16): “he who despises his ways shall die”; for modesty is required, so that they will not look.",
+   "h": "09c80694"
+  },
+  "86a:7:3": {
+   "he": "תלמיד חכם - שהוא צנוע ולא יסתכל סגי ליה במאפיל בטליתו:",
+   "en": "<b>A Torah scholar</b> – who is modest and will not look, it suffices for him to darken with his cloak.",
+   "h": "b82423e2"
+  },
+  "86b:1:1": {
+   "he": "והא טבולי יום נינהו - כיון דלכולהו שמעינן דבלילי שבת טבלו הוו להו טבולי יום כשקבלו תורה שלא היה להם הערב שמש אחר הטבילה וכיון דהכי הוא איכא למימר דמבע\"י טבלו שם ואפ\"ה פליטתן טהורה ובצרי להו חדא עונה אליבא דכולהו:",
+   "en": "<b>But they were [those who] immersed that day</b> – since according to all of them we heard that they immersed on Friday night, they were [those who] immersed that day when they received the Torah, for they did not have sunset after the immersion. And since it is so, one can say that they immersed there while it was still day, and even so their emission is pure; and they lack one period according to all of them.",
+   "h": "77ca330e"
+  },
+  "86b:1:2": {
+   "he": "ראויה קאמינא - ראויה לינתן לטבולי יום וקסברי הני תנאי לא הקפידה תורה על טבולי יום דלא כתיב הערב שמש אלא לענין קדשים הלכך כל ג' ימים האמורים לענין פרישה הוזקקו להיות קודם טבילה ומיהו לא ניתנה לטבולי יום לפי שטבלו מבעו\"י ולא פלטו ואם היו פולטות יחזרו ויטבלו משתחשך אבל לא הוצרכו לכך:",
+   "en": "<b>I said “fit”</b> – fit to be given to [those who] immersed that day. And these <i>tanna’im</i> hold that the Torah was not particular about [those who] immersed that day, for sunset is written only with regard to sacrifices. Therefore all three days stated with regard to separation needed to be before the immersion. But it was not given to [those who] immersed that day, because they immersed while it was still day and did not emit; and if they had emitted, they would immerse again after dark; but they did not need this.",
+   "h": "2e22ff8c"
+  },
+  "86b:2:1": {
+   "he": "וליטבלו בי שמשי וליקבלו תורה בי שמשי - לילי שבת קרי בי שמשא בכל דוכתא מפני שבין השמשות שלו חלוק מכל ימים והוצרך להזכירו בכמה מקומות והכי פריך לר' עקיבא דאמר הקפידה תורה על מנין העונות ולא הקפידה אלא על חמש למה לא קבלוה בלילה מדהמתין עד הבקר איכא למימר שהקפידה על פליטת הלילה ואיכא ו' עונות:",
+   "en": "<b>Let them immerse at twilight and receive the Torah at twilight</b> – Friday night is called <i>bei shimshei</i> everywhere, because its twilight is distinct from all days; and it needed to mention it in several places. And thus he asks according to Rabbi Akiva, who said the Torah was particular about the number of periods, and it was particular only about five: why did they not receive it at night? Since He waited until the morning, one can say that it was particular about the emission of the night, and there are six periods.",
+   "h": "ad9488c6"
+  },
+  "86b:2:2": {
+   "he": "לא בסתר דברתי - במקום ארץ חשך ולילה חשך הוא:",
+   "en": "<b>“I did not speak in secret”</b> – in the place of a land of darkness; and night is darkness.",
+   "h": "f01d7f93"
+  },
+  "86b:2:3": {
+   "he": "ליטבלו בשבתא בצפרא - ולמה הוצרך לירד בהשכמה דיום אי פרשו עם חשכה בד' ויטבלו בשבת שחרית ואם פלטו לאחר טבילה טהורין דהא עברו ה' עונות שלמות ואם פלטו לילי שבת ונטמאו לא איכפת לן וטובלין שחרית דהא בעל קרי טובל ביומו ואת אמרת ניתנה תורה לטבולי יום ויש ספרים דגרסינן ביה תרי לישני וגרסינן הכי לרבי אלעזר לישמשו ביממא דחמשא לר' ישמעאל לישמשו בליליא דחמשא לרבי עקיבא לישמשו ביממא דארבעה ואומר אני שהוא שיבוש והגורסו טעה ולא ידע לפרש מהו שאמר ר' ישמעאל פעמים שהן ה' עונות כו':",
+   "en": "<b>Let them immerse on Shabbat in the morning</b> – and why did he need to go down early in the day? If they separated at dark on Wednesday, and they would immerse on Shabbat morning, and if they emitted after immersion they would be pure, for five complete periods have passed; and if they emitted on Friday night and became impure, it does not matter to us, and they immerse in the morning, for one who had a seminal emission immerses on his day. And you said the Torah was given to [those who] immersed that day! And there are books in which we read two versions, and we read thus: “according to Rabbi Elazar, let them have relations in the day of Thursday; according to Rabbi Yishmael, let them have relations on Thursday night; according to Rabbi Akiva, let them have relations in the day of Wednesday.” And I say that it is a corruption, and the one who reads it erred and did not know how to explain what Rabbi Yishmael said, “sometimes they are five periods, etc.”",
+   "h": "89de6753"
+  },
+  "86b:3:1": {
+   "he": "אבל חכמים אומרים ו' עונות שלמות - סברי להו כר' יוסי דאמר בארבעה עביד פרישה ובהשכמה כר' עקיבא ולית להו שטבלו בלילי שבת אלא סבירא להו דאותן שטבלו לילי שבת ופלטו לאחר טבילה הוצרכו לטבול בשבת שחרית ולפיכך נתעכבה שכינה מליתן עד הבקר ולא משום לא בסתר דברתי לחודיה:",
+   "en": "<b>But the Sages say: six complete periods</b> – they hold like Rabbi Yosei, who said they made the separation on Wednesday, and early in the morning, like Rabbi Akiva. And they do not hold that they immersed on Friday night; but they hold that those who immersed on Friday night and emitted after immersion needed to immerse on Shabbat morning; and therefore the Divine Presence delayed giving [the Torah] until the morning, and not only on account of “I did not speak in secret.”",
+   "h": "4abd3ee5"
+  },
+  "86b:3:2": {
+   "he": "שפירשה מן האשה - כגון פולטת שכבת זרע שקבלה מזכר הוא דאמר ר' אלעזר בן עזריה דבתרי יומי מסרחת מפי שמתחממת בגופה:",
+   "en": "<b>That separated from the woman</b> – for example, [a woman who] emits semen that she received from a male: it is [regarding this] that Rabbi Elazar ben Azarya said that in two days it spoils, because it becomes heated in her body.",
+   "h": "5a5b6e7a"
+  },
+  "86b:3:3": {
+   "he": "אבל פירשה מן האיש - על הבגד מטמאה לעולם:",
+   "en": "<b>But [if] it separated from the man</b> – onto the garment, it renders impure always,",
+   "h": "d47b3db5"
+  },
+  "86b:3:4": {
+   "he": "כל זמן שהיא לחה - ומיהו משיבשה לא מטמיא דתו לא חזיא להזריע:",
+   "en": "<b>As long as it is moist</b> – but once it has dried, it does not render impure, for it is no longer fit to inseminate.",
+   "h": "42804df1"
+  },
+  "86b:3:5": {
+   "he": "מאי לאו שפירשה מן האיש - על הבגד ומטהר לה לחה מסרחת דלא קתני פרט לכשיבשה:",
+   "en": "<b>Is it not that it separated from the man</b> – onto the garment, and he deems it pure [when] moist [and] spoiled; for it does not teach “except when it has dried.”",
+   "h": "b5698e72"
+  },
+  "86b:4:1": {
+   "he": "של ישראל במעי כותית מהו - מי מסרחת בג' ימים כישראלית ואי פלטה ליה בתר ג' טהור הנוגע בטיפה או לא ולהכי נקט שכבת זרע של ישראל דאילו דכותי אמרינן במסכת נדה קריו טהור בפ' בנות כותים (נדה דף לד.):",
+   "en": "<b>Of a Jew in the womb of a Cuthean woman, what is [the law]?</b> – does it spoil in three days like [in] a Jewish woman, and if she emits it after three [days], one who touches the drop is pure, or not? And therefore it mentioned the semen of a Jew; for regarding that of a Cuthean, we say in tractate Nidda that his emission is pure, in the chapter <i>Benot Kutim</i> (Nidda 34a).",
+   "h": "efd39dff"
+  },
+  "86b:4:2": {
+   "he": "דדייגי במצות - לקיים מצות וחרדים בדבר ומתוך דאגה מתחממין כדכתיב (תהילים ל״ט:ד׳) חם לבי בקרבי:",
+   "en": "<b>Who are anxious about mitzvot</b> – to fulfill mitzvot, and they tremble about the matter; and through worry they become heated, as it is written (Psalms 39:4): “my heart was hot within me.”",
+   "h": "5fa33f70"
+  },
+  "86b:4:3": {
+   "he": "חביל - חם:",
+   "en": "<b>Hot</b> – hot.",
+   "h": "2075e109"
+  },
+  "86b:4:4": {
+   "he": "דאית לה פרוזדור - בשר כותלי בית הרחם בולט מן השינים ולחוץ ובית הרחם הוי מן השינים ולפנים:",
+   "en": "<b>For she has a vestibule</b> – the flesh of the walls of the womb protrudes from the “teeth” outward; and the womb is from the “teeth” inward.",
+   "h": "50a8389e"
+  },
+  "86b:4:5": {
+   "he": "אשה אית לה פרוזדור - לפיכך לא שליט בה אויר בגופה ומתחממת:",
+   "en": "<b>A woman has a vestibule</b> – therefore the air does not take hold of her body, and it becomes heated.",
+   "h": "5eb15bf6"
+  },
+  "86b:5:1": {
+   "he": "בו' בחדש כו' - דהא דכתיב ויכסהו הענן ששת ימים ויקרא אל משה ביום השביעי סבירא להו כר' יוסי הגלילי דאמר בפ\"ק דיומא (דף ד.) זה היה מעשה אחר עשרת הדברות ור' יוסי סבירא ליה דמשה וכל ישראל עומדים לקבל עשרת הדברות ולא בא הכתוב אלא לחלק כבוד למשה:",
+   "en": "<b>On the sixth of the month, etc.</b> – for that which is written, “and the cloud covered it six days, and He called to Moses on the seventh day,” they hold like Rabbi Yosei HaGelili, who said in the first chapter of Yoma (4a): this was another incident, after the Ten Commandments. And Rabbi Yosei holds that Moses and all Israel stood to receive the Ten Commandments, and the verse comes only to give honor to Moses.",
+   "h": "0e8e0d58"
+  },
+  "86b:5:2": {
+   "he": "כתיב הכא - הזה הזה לגזירה שוה:",
+   "en": "<b>It is written here</b> – “this,” “this,” for a verbal analogy.",
+   "h": "dd004945"
+  },
+  "86b:5:3": {
+   "he": "מה להלן - זכור את היום הזה בעצמו של יום הזכירה דיציאת מצרים נאמר להו כדכתיב הזה אף כאן בעצמו של יום הזכירה דשבת נאמר להן זכור את יום וגו':",
+   "en": "<b>Just as there</b> – “remember this day”: on the very day of the remembrance of the exodus from Egypt it was said to them, as it is written “this”; so too here, on the very day of the remembrance of Shabbat, “remember the day,” etc., was said to them.",
+   "h": "52002243"
+  },
+  "86b:5:4": {
+   "he": "בקביעא דירחא - באיזה יום הוקבע החדש: משום חולשא דאורחא גרסינן:",
+   "en": "<b>On the fixing of the month</b> – on which day the month was fixed. We read: “on account of the weariness of the journey.”",
+   "h": "d66cdf28"
+  },
+  "86b:5:5": {
+   "he": "בתרי בשבא אמר להו ואתם תהיו לי - ומשה עלה ויקרא אליו כל הענין עד אלה הדברים אשר תדבר וגו' הדברים האלה נאמרו לו למחרת ביאתם כדאמרינן כל עליותיו בהשכמה היו ואפי' למאן דלית ליה בהשכמה ירד דלא אקיש אית ליה בהשכמה עלה דהא בהדיא כתיב קרא:",
+   "en": "<b>On Monday He said to them: “And you shall be to Me”</b> – “and Moses went up, and [God] called to him,” the whole matter until “these are the words that you shall speak,” etc. These words were said to him on the day after their arrival, as we say: all his ascents were early in the morning. And even according to the one who does not hold “he went down early in the morning,” for he does not compare, he holds “he went up early in the morning,” for the verse writes it explicitly.",
+   "h": "f7f00349"
+  },
+  "87a:1:1": {
+   "he": "בתלתא אמר להו מצות הגבלה - שהדברים שנאמרו לו בשני ירד לערב ואמרן לישראל כדכתיב ויבא משה ויקרא לזקני העם וגו' ולמחרת השכים ועלה וישב משה את דברי העם וגו' כדאמר כל עליותיו בהשכמה היו ובו ביום נאמר לו הנה אנכי בא אליך בעב וגו' ומצות הגבלתם דהשמרו לכם עלות בהר אע\"פ שהיא כתובה אחר וקדשתם היום ומחר שהיא מצות פרישה קודם לכן נאמרה דכתיב בההיא עלייה שעלה בשלישי להשיב להקב\"ה דברי העם דנעשה (ונשמע) הנה אנכי בא אליך וסיפא דקרא ויגד משה את דברי העם וגו' וכי מה דברי העם יש כאן אלא מצות הגבלה נאמר לו בו ביום ולקמן תניא לה הכי ולערב אמרה לישראל ולמחרת בד' השכים ועלה והגיד שקבלו עליהם מצות הגבלה ונאמרה לו מצות פרישה וקדשתם היום ומחר ואע\"פ שיש עוד ג' ימים עד יום שבת האמרינן לקמן לר\"י דמשה הוסיף יום אחד מדעתו:",
+   "en": "<b>On Tuesday He told them the mitzva of setting boundaries</b> – for the words that were said to him on Monday, he went down in the evening and said them to Israel, as it is written: “and Moses came and called the elders of the people,” etc. And the next day he rose early and went up, “and Moses returned the words of the people,” etc., as he said: all his ascents were early in the morning. And on that day it was said to him: “behold, I come to you in a thick cloud,” etc. And the mitzva of setting their boundaries, “beware of going up the mountain” – even though it is written after “and sanctify them today and tomorrow,” which is the mitzva of separation, it was said before that. For it is written in that ascent that he went up on Tuesday to return to the Holy One, Blessed be He, the words of the people, “we will do (and we will hear)”: “behold, I come to you”; and the end of the verse: “and Moses told the words of the people,” etc. And what words of the people are there here? Rather, the mitzva of setting boundaries was said to him on that day. And below it is taught thus. And in the evening he said it to Israel, and the next day, on Wednesday, he rose early and went up and told that they had accepted upon themselves the mitzva of setting boundaries; and the mitzva of separation was said to him: “and sanctify them today and tomorrow.” And even though there are still three days until Shabbat, we say below according to Rabbi Yosei that Moses added one day on his own.",
+   "h": "a0d2d968"
+  },
+  "87a:1:2": {
+   "he": "היום ומחר - משמע בה' נאמר לו לפרוש ה' וו':",
+   "en": "<b>“Today and tomorrow”</b> – implies that on Thursday it was said to him to separate [on] Thursday and Friday.",
+   "h": "5d8be66d"
+  },
+  "87a:2:1": {
+   "he": "אמר לך ר' יוסי - לעולם ברביעי נאמר לו לפרוש ד' וה' והוא הוסיף יום אחד והסכים הקב\"ה לדעתו:",
+   "en": "<b>Rabbi Yosei would say to you</b> – actually, on Wednesday it was said to him to separate [on] Wednesday and Thursday; and he added one day, and the Holy One, Blessed be He, agreed with his opinion.",
+   "h": "23b32f07"
+  },
+  "87a:2:2": {
+   "he": "ופירש מן האשה - לגמרי לאחר מתן תורה מיד משפירש עם חביריו שוב לא חזר לתשמיש:",
+   "en": "<b>And he separated from his wife</b> – entirely, after the giving of the Torah, immediately; once he separated with his fellows, he did not return to relations again.",
+   "h": "627c41f5"
+  },
+  "87a:3:1": {
+   "he": "אף היום - צריך להיות לילו עמו והא לא אפשר:",
+   "en": "<b>“Today” too</b> – needs to have its night with it, and that is not possible.",
+   "h": "942d28ae"
+  },
+  "87a:4:1": {
+   "he": "וקבע להם זמן - אימתי ידבר עמהם:",
+   "en": "<b>And He fixed a time for them</b> – when He would speak with them.",
+   "h": "7e420ccf"
+  },
+  "87a:4:2": {
+   "he": "אמרה תורה והיו נכונים וגו' - פירשו מנשותיהן:",
+   "en": "<b>The Torah said: “And be ready,” etc.</b> – separate from your wives.",
+   "h": "7605a248"
+  },
+  "87a:4:3": {
+   "he": "ולא קבע לי זמן - לדבורו שאוכל לפרוש קודם לכן:",
+   "en": "<b>And He did not fix a time for me</b> – for His speech, that I could separate before that.",
+   "h": "dd673aad"
+  },
+  "87a:4:4": {
+   "he": "לאהליכם - להתיר נשותיכם לתשמיש שאסרתי לכם:",
+   "en": "<b>“To your tents”</b> – to permit your wives for relations, which I forbade to you.",
+   "h": "5cbb7fd9"
+  },
+  "87a:5:1": {
+   "he": "בן נכר - מומר שנתנכרו מעשיו לאביו שבשמים:",
+   "en": "<b>“A foreigner”</b> – an apostate, whose deeds have become foreign to his Father in Heaven.",
+   "h": "62b463c0"
+  },
+  "87a:5:2": {
+   "he": "התורה כולה - תלויה בלוחות הללו וישראל מומרים על אחת כמה וכמה שאינם כדי לה:",
+   "en": "<b>The entire Torah</b> – depends on these tablets; and Israel are apostates – how much more so, that they are not worthy of it.",
+   "h": "dbceb64b"
+  },
+  "87a:5:3": {
+   "he": "אשר - אישור שאישרו ושיבחו על שבירתן:",
+   "en": "<b>“That [<i>asher</i>]”</b> – approval [<i>ishur</i>]: that He approved and praised [him] for breaking them.",
+   "h": "f43d86e4"
+  },
+  "87a:6:1": {
+   "he": "ה\"ג והיו נכונים ליום השלישי ול\"ג והיו נכונים לשלשת ימים:",
+   "en": "This is the reading: “and be ready for the third day”; and we do not read “and be ready for three days.”",
+   "h": "61cb8ee0"
+  },
+  "87a:6:2": {
+   "he": "הא אמרן יום אחד הוסיף - והאי קרא דוהיו נכונים ליום השלישי קודשא בריך הוא אמר ליה ומשה אמר להן היו נכונים לשלשת ימים ולא אמר ליום השלישי אלא פירשו ג' ימים וקרא דכתיב ויהי ביום השלישי בהיות הבקר שלישי לימים שלמים שלילן עמם קאמר:",
+   "en": "<b>But we said he added one day</b> – and this verse “and be ready for the third day,” the Holy One, Blessed be He, said to him; and Moses said to them “be ready for three days,” and he did not say “for the third day,” but: separate three days. And the verse that is written, “and it was on the third day, when it was morning,” speaks of the third of complete days whose nights are with them.",
+   "h": "c7feaf3f"
+  },
+  "87a:6:3": {
+   "he": "ת\"ש - דתניא בברייתא הכי שלישי שלישי בחדש היה שלישי בשבת היה ולקמן בעי שלישי קמא למאי ע\"כ במילתא דשלישי קמיירי וקאמר עלה שלישי זה שלישי בחדש:",
+   "en": "<b>Come and hear</b> – that it is taught in a <i>baraita</i> thus: “the third – it was the third of the month, it was the third of the week.” And below he asks: the first “third” – for what? Perforce they are speaking of the matter of the third, and it says about it: this third is the third of the month.",
+   "h": "675f322e"
+  },
+  "87a:6:4": {
+   "he": "קשיא לרבנן - דשמעינן בחד בשבא איקבע ירחא א\"כ על כרחך בתרי בשבת אמר ואתם תהיו בתלתא הגבלה בארבעה פרישה ובשביעי נתנה תורה דהא לכ\"ע בשבת נתנה תורה:",
+   "en": "<b>It is difficult for the Rabbis</b> – for we learn that the month was fixed on Sunday. If so, perforce on Monday He said “and you shall be,” on Tuesday the setting of boundaries, on Wednesday separation, and on the seventh [day] the Torah was given; for according to everyone the Torah was given on Shabbat.",
+   "h": "0f9e5540"
+  },
+  "87a:7:1": {
+   "he": "לכדתניא כו' - והכי קאמר יום שלישי לדברים שהתחיל משה להמשיך לבם של ישראל ולפרש עונשן ומתן שכרן ואותו יום היה שלישי בחדש שלישי בשבת ורבי יוסי קאמר לה:",
+   "en": "<b>As it is taught, etc.</b> – and this is what it says: the third day of the words with which Moses began to draw the heart of Israel and to explain their punishment and the giving of their reward; and that day was the third of the month, the third of the week. And Rabbi Yosei says it.",
+   "h": "9cdbc845"
+  },
+  "87a:7:2": {
+   "he": "וישב ויגד וכי מה אמר הקב\"ה למשה - בין וישב משה דנעשה (ונשמע) לויגד משה שאמר להן לישראל ומה אמרו ישראל למשה על כך שהוצרך משה להגיד למקום והלא לא נאמר בינתים אלא הנה אנכי בא וגו':",
+   "en": "<b>“And he returned” and “and he told” – and what did the Holy One, Blessed be He, say to Moses</b> – between “and Moses returned,” “we will do (and we will hear),” and “and Moses told,” which he said to Israel? And what did Israel say to Moses about this, that Moses needed to tell the Omnipresent? For nothing was stated in between except “behold, I come,” etc.",
+   "h": "747dbfc8"
+  },
+  "87a:8:1": {
+   "he": "זו מצות הגבלה - שאע\"פ שכתובה אחר מצות פרישה בשלישי נאמרה לו והוצרך להשיב שקבלו עליהן:",
+   "en": "<b>This is the mitzva of setting boundaries</b> – for even though it is written after the mitzva of separation, it was said to him on Tuesday, and he needed to reply that they had accepted [it] upon themselves.",
+   "h": "12ee51be"
+  },
+  "87a:8:2": {
+   "he": "עונשה - של תורה:",
+   "en": "<b>Its punishment</b> – of the Torah.",
+   "h": "a13ce55a"
+  },
+  "87a:8:3": {
+   "he": "משבבין - כמו וילך שובב (ישעיהו נ״ז:י״ז) שמונעין מלקבל שאם יקבלו יענשו הדברים הללו משבבין את לבם מן המקום ואף על פי כן קיבלו עליהן:",
+   "en": "<b>They turn away</b> – as in “and he went on turning away [<i>shovav</i>]” (Isaiah 57:17): that they hold back from accepting; for if they accept, they will be punished. These words turn their heart away from the Omnipresent; and even so they accepted [it] upon themselves.",
+   "h": "5f7049c8"
+  },
+  "87a:8:4": {
+   "he": "כגידין - ירק מר:",
+   "en": "<b>Like sinews [<i>gidin</i>]</b> – a bitter vegetable.",
+   "h": "6c2f6b36"
+  },
+  "87a:9:1": {
+   "he": "ששי ששי בחדש כו' - לקמיה בעי ששי קמא למאי דהכא ליכא למימר ששי לאותן דברים דבשלמא שלישי דברייתא לעיל איכא למימר דאיירי בהו דהא כל ג' ימים היה משה מדבר באותן הדברים דעל כרחיך ויגד משה בד' כתיב דברים שקבלו בג':",
+   "en": "<b>The sixth, the sixth of the month, etc.</b> – below he asks: the first “sixth” – for what? For here one cannot say “the sixth of those words.” Granted [regarding] the “third” of the <i>baraita</i> above, one can say that it speaks of them, for all three days Moses was speaking about those words; for perforce “and Moses told” is written on Wednesday, words that they accepted on Tuesday.",
+   "h": "b7f35624"
+  },
+  "87a:9:2": {
+   "he": "קשיא לרבנן - דמשמע דבחד בשבא איקבע ירחא:",
+   "en": "<b>It is difficult for the Rabbis</b> – for it implies that the month was fixed on Sunday.",
+   "h": "392dd100"
+  },
+  "87b:1:1": {
+   "he": "לחנייתן - שהרי בר\"ח חנו והכי קאמר ששי לחנייתן הוא הששי בחדש הוא ששי בשבת:",
+   "en": "<b>For their encampment</b> – for they encamped on the New Moon. And this is what it says: the sixth of their encampment, which is the sixth of the month, is the sixth of the week.",
+   "h": "ef9413ad"
+  },
+  "87b:1:2": {
+   "he": "למסען - אף למסען שביום שבאו למדבר סיני נסעו מרפידים:",
+   "en": "<b>For their journey</b> – also for their journey; for on the day that they came to the wilderness of Sinai, they journeyed from Refidim.",
+   "h": "3336ee03"
+  },
+  "87b:1:3": {
+   "he": "וקא מיפלגי - רב אחא ורבא במצות שבת שנאמר להם במרה אם נצטוו על התחומין בו ביום או לא דכתיב בדברות האחרונות שמור את יום השבת לקדשו כאשר צוך ש\"מ קודם הדברות נצטוו בה:",
+   "en": "<b>And they disagree</b> – Rav Aḥa and Rava, regarding the mitzva of Shabbat that was said to them at Mara: whether they were commanded regarding boundaries on that day or not. For it is written in the latter commandments: “observe the Shabbat day to sanctify it, as [the Lord your God] commanded you”; learn from it that before the commandments they were commanded regarding it.",
+   "h": "6fbc127c"
+  },
+  "87b:1:4": {
+   "he": "ואר\"י במרה - דכתיב שם שם לו חק ומשפט (שמות ט״ו:כ״ה):",
+   "en": "<b>And Rav Yehuda said: At Mara</b> – for it is written there: “there He made for them a statute and an ordinance” (Exodus 15:25).",
+   "h": "b02698e8"
+  },
+  "87b:1:5": {
+   "he": "אתחומין לא איפקוד - הלכך כשנסעו מרפידים נסעו בשבת שלא הוזהרו לילך יותר מאלפים אמה:",
+   "en": "<b>Regarding boundaries they were not commanded</b> – therefore, when they journeyed from Refidim, they journeyed on Shabbat, for they were not warned [against] walking more than two thousand cubits.",
+   "h": "cd588944"
+  },
+  "87b:2:1": {
+   "he": "לערב - לערב משמע לערב הבא:",
+   "en": "<b>In the evening</b> – “in the evening” implies the coming evening.",
+   "h": "8161102a"
+  },
+  "87b:2:2": {
+   "he": "ריש ירחא דאייר שבתא - שהרי ניסן מלא הוא לעולם וריש ירחא דסיון בחד בשבתא:",
+   "en": "<b>The beginning of the month of Iyar was Shabbat</b> – for Nisan is always full, and the beginning of the month of Sivan was on Sunday.",
+   "h": "7f62bf02"
+  },
+  "87b:3:1": {
+   "he": "השלים ניסן - נתמלא בשלשים יום לשון שלם חיסר אייר שהרי אייר חסר כסדרן ומתרמי סיון בחד בשבתא:",
+   "en": "<b>He completed Nisan</b> – it was filled with thirty days, an expression of complete [<i>shalem</i>]. He made Iyar deficient, for Iyar is deficient in their order; and Sivan happens [to begin] on Sunday.",
+   "h": "34fc3991"
+  },
+  "87b:5:1": {
+   "he": "ואותו היום שבת היה שנא' ובקר וראיתם וגו' - שנתרעמו בו ביום על המן כדכתיב וילונו על משה וגו' להמית את כל הקהל הזה ברעב והבטיחם להוריד להם מן למחר וע\"כ בחד בשבת ירד להם מן תחלה שנאמר ששת ימים תלקטוהו וביום השביעי לירידתו שבת לא יהיה בו:",
+   "en": "<b>And that day was Shabbat, as it is stated: “And in the morning you shall see,” etc.</b> – for they complained on that day about the manna, as it is written: “and they murmured against Moses,” etc., “to kill this whole congregation with hunger”; and he promised them to bring down manna for them the next day. And perforce on Sunday the manna first came down for them, as it is stated: “six days you shall gather it, and on the seventh day,” of its coming down, “[the] Shabbat, there shall be none in it.”",
+   "h": "15d8209c"
+  },
+  "87b:5:2": {
+   "he": "ריש ירחא דסיון חד בשבת - כשתשלים לאייר עד ט\"ו ויום ט\"ו ר\"ח סיון:",
+   "en": "<b>The beginning of the month of Sivan was Sunday</b> – when you complete Iyar from the fifteenth, and the fifteenth day [onward], the New Moon of Sivan.",
+   "h": "7e953ad8"
+  },
+  "87b:6:1": {
+   "he": "עשר עטרות - ראשון לעשרה דברים:",
+   "en": "<b>Ten crowns</b> – first for ten things.",
+   "h": "b7ca6d6c"
+  },
+  "87b:6:2": {
+   "he": "ראשון לבריאת עולם - שאחד בשבת היה:",
+   "en": "<b>First of the creation of the world</b> – for it was Sunday.",
+   "h": "f9db49fc"
+  },
+  "87b:6:3": {
+   "he": "ראשון לנשיאים - להקרבת נשיאים לחנוכת הבית:",
+   "en": "<b>First of the princes</b> – for the offering of the princes for the dedication of the House.",
+   "h": "9d647c02"
+  },
+  "87b:6:4": {
+   "he": "ראשון לכהונה - אותו היום שמיני למילואים ועבודה באהרן ובניו ועד עכשיו היה בבכורות:",
+   "en": "<b>First of the priesthood</b> – that day was the eighth [day] of the inauguration, and the service [was] with Aaron and his sons; and until now it was with the firstborn.",
+   "h": "e4b23b64"
+  },
+  "87b:6:5": {
+   "he": "ראשון לעבודה - לסדר עבודת ציבור תמידין ושאר קרבנות של תרומת הלשכה:",
+   "en": "<b>First of the service</b> – for the order of the communal service, the daily offerings and other sacrifices from the donation of the chamber.",
+   "h": "3d94e446"
+  },
+  "87b:6:6": {
+   "he": "לירידת אש - ותצא אש מלפני ה' ותאכל על המזבח וגו' (ויקרא ט׳:כ״ד):",
+   "en": "<b>For the descent of fire</b> – “and fire went out from before the Lord and consumed on the altar,” etc. (Leviticus 9:24).",
+   "h": "1000401e"
+  },
+  "87b:6:7": {
+   "he": "לאכילת קדשים - במחיצה ועד עכשיו היו נאכלים בכל מקום:",
+   "en": "<b>For the eating of sacred food</b> – within the enclosure; and until now they were eaten in any place.",
+   "h": "aa800320"
+  },
+  "87b:6:8": {
+   "he": "לשכון - בישראל שכינה שרתה שם כדכתיב ושכנתי בתוכם מכלל דעד השתא לא שרתה:",
+   "en": "<b>To dwell</b> – the Divine Presence rested there among Israel, as it is written: “and I will dwell among them”; it implies that until now it did not rest.",
+   "h": "6681be4b"
+  },
+  "87b:6:9": {
+   "he": "לברך - ברכת כהנים כדכתיב וישא אהרן את ידיו וגו':",
+   "en": "<b>To bless</b> – the priestly blessing, as it is written: “and Aaron lifted up his hands,” etc.",
+   "h": "ed7761be"
+  },
+  "87b:6:10": {
+   "he": "לאיסור הבמות - מעכשיו נאסרו שהוא ראוי לפתח אהל מועד כדכתיב ואל פתח אהל מועד לא הביאו:",
+   "en": "<b>For the prohibition of the private altars</b> – from now they were forbidden, for it is fit for the entrance of the Tent of Meeting, as it is written: “and to the entrance of the Tent of Meeting he did not bring it.”",
+   "h": "2ecf062a"
+  },
+  "87b:6:11": {
+   "he": "דהאי שתא - שנה השנית ליציאתם הוקם המשכן:",
+   "en": "<b>Of this year</b> – in the second year of their exodus the Tabernacle was set up.",
+   "h": "f43c3edc"
+  },
+  "87b:7:1": {
+   "he": "ד' ימים - כשאתה קובע כל החדשים כסדרן אחד מלא ואחד חסר הוו ארבעה ימים בין תחלת שנה לתחלת שנה אחרת שמנין חדשי לבנה כסדרן שנ\"ד ימים כולן שבועין חוץ מארבעה ימים:",
+   "en": "<b>Four days</b> – when you fix all the months in their order, one full and one deficient, there are four days between the beginning of a year and the beginning of another year; for the number of [days of] the lunar months in their order is 354 days, all of them weeks except for four days.",
+   "h": "a7dc78db"
+  },
+  "87b:7:2": {
+   "he": "ואם היתה שנה מעוברת ה' - דקסבר שני האדרים עבדינן חסרים ופסח דחוי יום אחד לקמן:",
+   "en": "<b>And if it was a leap year, five</b> – for he holds that both Adars are made deficient, and Passover is pushed off one day, below.",
+   "h": "50f06803"
+  },
+  "87b:7:3": {
+   "he": "ז' חסרים עבוד - ולא היו אלא ג' בין פסח לפסח הלכך דאישתקד בה' בשבא ולית ליה דאחרים דאמרי אין מעברין ואין מחסרין שום חדש לצורך אלא לעולם אחד מלא ואחד חסר:",
+   "en": "<b>They made seven deficient</b> – and there were only three [days] between Passover and Passover. Therefore last year’s was on Thursday. And he does not hold [the view] of Aḥerim, who say that one does not make any month full or deficient for a need, but always one full and one deficient.",
+   "h": "3de950fe"
+  }
+ },
+ "review": {
+  "86b:2:3": "Rashi rejects a variant reading as a corruption – check",
+  "86b:1:2": "explanation of \"fit to be given to tevulei yom\" – check",
+  "87a:1:1": "long chronology of Sinai – check",
+  "87a:6:1": "reading note without lemma – check",
+  "86a:3:5": "reference to Bava Metzia 41a – check",
+  "86b:5:4": "includes reading note – check"
+ }
+}
