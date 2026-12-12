@@ -1,0 +1,411 @@
+{
+ "work": "rashi",
+ "masechet": "shabbat",
+ "teil": 21,
+ "range": "42-43",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-12",
+ "source": {
+  "title": "Rashi on Shabbat",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "42a:1:1": {
+   "he": "מותר - שאין מתכיון לכך:",
+   "en": "<b>It is permitted</b> – for he does not intend this.",
+   "h": "487b5f13"
+  },
+  "42a:2:1": {
+   "he": "גחלת של מתכת - שמשליכין לחוץ פסולת של ברזל דלא שייך כבוי בהכי מדאורייתא ומדרבנן אסורה והיכא דאיכא נזקא לרבים לא גזרו על השבות:",
+   "en": "<b>A metal coal</b> – for they throw out the waste of iron [from the forge]; for extinguishing does not apply to this by Torah law, and by rabbinic law it is forbidden. And where there is damage to the public, they did not decree against [rabbinic] prohibitions.",
+   "h": "61efa54e"
+  },
+  "42a:2:2": {
+   "he": "אבל לא של עץ - דאיסורא דאורייתא היא וחייב סקילה:",
+   "en": "<b>But not of wood</b> – for it is a Torah prohibition, and he is liable to stoning.",
+   "h": "628f3db0"
+  },
+  "42a:2:3": {
+   "he": "אפילו של עץ נמי - דהא לרבי שמעון מלאכה שאינה צריכה לגופה פטור עליה וכל כיבוי אינו צריך לגופו חוץ מעושי פחמין או מהבהבי פתילה:",
+   "en": "<b>Even of wood too</b> – for according to Rabbi Shimon, [for] a labor not needed for itself one is exempt; and all extinguishing is not needed for itself, except [for] those who make charcoal or singe a wick.",
+   "h": "a8afbbfc"
+  },
+  "42a:3:1": {
+   "he": "הלכך - כיון דאמרת לא גזרו שבות דכיבוי מתכת במקום נזקא דרבים:",
+   "en": "<b>Therefore</b> – since you said they did not decree against the [rabbinic] prohibition of extinguishing metal in a place of public damage,",
+   "h": "a3d0c28b"
+  },
+  "42a:3:2": {
+   "he": "קוץ ברשות הרבים מוליכו פחות פחות מד' אמות - עד שיסלקנו לצידי רשות הרבים דאיסורא דרבנן הוא:",
+   "en": "<b>A thorn in the public domain, he carries it less than four cubits at a time</b> – until he removes it to the sides of the public domain; for it is a rabbinic prohibition.",
+   "h": "71a16438"
+  },
+  "42a:3:3": {
+   "he": "ובכרמלית - דטלטול דידיה דרבנן:",
+   "en": "<b>And in a <i>karmelit</i></b> – for moving [an object] in it is rabbinic,",
+   "h": "c38ad344"
+  },
+  "42a:3:4": {
+   "he": "אפילו טובא - יעבירנו בעקירה אחת:",
+   "en": "<b>Even a great distance</b> – he may carry it with one lifting.",
+   "h": "4a6ccf2d"
+  },
+  "42a:4:1": {
+   "he": "חמין לתוך צונן - דקסבר תתאה גבר ואין החמין מרתיחין את הצונן אלא מפשירין:",
+   "en": "<b>Hot into cold</b> – for he holds that the lower [substance] prevails, and the hot water does not boil the cold, but warms [it].",
+   "h": "a86b2945"
+  },
+  "42a:4:2": {
+   "he": "ולא צונן לתוך חמין - שהתחתונים מרתיחים את העליונים דתתאה גבר:",
+   "en": "<b>But not cold into hot</b> – for the lower ones heat the upper ones, for the lower prevails.",
+   "h": "71018f01"
+  },
+  "42a:4:3": {
+   "he": "בכוס - דלשתיה קבעי להו ולא ניחא ליה שיחומו הרבה ועוד דכלי שני הוא:",
+   "en": "<b>In a cup</b> – for he wants them for drinking, and it is not agreeable to him that they become very hot; and further, it is a secondary vessel.",
+   "h": "a5e30b44"
+  },
+  "42a:4:4": {
+   "he": "אוסר - אפילו חמין לתוך צונן:",
+   "en": "<b>Forbids</b> – even hot into cold.",
+   "h": "ef69c1d5"
+  },
+  "42a:5:1": {
+   "he": "ספל הרי הוא כאמבטי' - ואף על גב דכלי שני הוא הואיל ולאו לשתיה אלא לרחיצה אסירי דניחא ליה שיחמו הרבה וגזרינן:",
+   "en": "<b>A basin is like a tub</b> – and even though it is a secondary vessel, since it is not for drinking but for washing, they are forbidden; for it is agreeable to him that they become very hot, and we decree.",
+   "h": "9592b61f"
+  },
+  "42a:5:2": {
+   "he": "אלא בשבת רחיצה בחמין ליכא - בתמיה דהא לרבי שמעון אפילו חמין לתוך צונן אסור לא משכחת חמין שהוחמו ואפילו מע\"ש שלא יהיו צריכין להפיג רתיחתן ואם כן לא ירחוץ אפילו פניו ידיו ורגליו בחמין:",
+   "en": "<b>But on Shabbat there is no washing with hot water?</b> – in astonishment. For according to Rabbi Shimon, even hot into cold is forbidden; you will not find hot water that was heated, even before Shabbat, that will not need [cold water] to dissipate its boiling heat; and if so, he may not wash even his face, his hands, and his feet with hot water.",
+   "h": "43ba9249"
+  },
+  "42a:6:1": {
+   "he": "מי סברת ר' שמעון אסיפא קאי - דלא שרי ת\"ק אלא חמין לתוך צונן ואתא איהו ואסר אף חמין לתוך צונן:",
+   "en": "<b>Do you hold that Rabbi Shimon refers to the latter clause?</b> – that the first <i>tanna</i> permits only hot into cold, and he comes and forbids even hot into cold?",
+   "h": "6177662b"
+  },
+  "42a:6:2": {
+   "he": "ארישא קאי - לשתיה וצונן לתוך חמין דקשרו ב\"ה קאסר:",
+   "en": "<b>He refers to the first clause</b> – for drinking; and cold into hot, which Beit Hillel permit, he forbids.",
+   "h": "3d734b42"
+  },
+  "42a:8:1": {
+   "he": "מתני' שהעבירן - מן האור:",
+   "en": "<b>Mishna: That he removed them</b> – from the fire.",
+   "h": "345b91d1"
+  },
+  "42a:8:2": {
+   "he": "מרותחין - בין השמשות:",
+   "en": "<b>Boiling</b> – at twilight.",
+   "h": "fad47ff5"
+  },
+  "42a:8:3": {
+   "he": "לא יתן לתוכן תבלין - משתחשך דכלי ראשון כל זמן שרותח מבשל:",
+   "en": "<b>He may not put spices into them</b> – once it is dark; for a primary vessel, as long as it is boiling, cooks.",
+   "h": "de31fa03"
+  },
+  "42b:1:1": {
+   "he": "אבל נותן הוא לתוך הקערה - דכלי שני אינו מבשל:",
+   "en": "<b>But he may put [them] into the bowl</b> – for a secondary vessel does not cook.",
+   "h": "12f6372a"
+  },
+  "42b:1:2": {
+   "he": "תמחוי - כעין קערה גדולה שמערה כל האילפס לתוכה ומשם מערה לקערות:",
+   "en": "<b>Serving dish</b> – like a large bowl, into which he empties the whole pan, and from there he empties into the bowls.",
+   "h": "3408a94c"
+  },
+  "42b:1:3": {
+   "he": "ר' יהודה אומר לכל וכו' - בגמ' מפרש אהי קאי אכלי ראשון או אכלי שני:",
+   "en": "<b>Rabbi Yehuda says: Into everything, etc.</b> – in the Gemara it explains to which it refers: to a primary vessel or to a secondary vessel.",
+   "h": "41944c0d"
+  },
+  "42b:1:4": {
+   "he": "חוץ מדבר שיש בו חומץ או ציר - שהן מבשלין את התבלין כשהן רותחין:",
+   "en": "<b>Except for something that has vinegar or brine in it</b> – for they cook the spices when they are boiling.",
+   "h": "4c1c66fa"
+  },
+  "42b:1:5": {
+   "he": "ציר - הנוטף מן הדגים כשכובשים אותן במכבש:",
+   "en": "<b>Brine</b> – that which drips from the fish when they press them in a press.",
+   "h": "4c81090f"
+  },
+  "42b:2:1": {
+   "he": "גמ' ארישא קאי - אאילפס דקא אסר ת\"ק וקאמר ר' יהודה לכל אילפסין הוא נותן דכלי ראשון לא מבשל:",
+   "en": "<b>Gemara: It refers to the first clause</b> – to the pan, which the first <i>tanna</i> forbids; and Rabbi Yehuda says: into all pans he may put [them], for a primary vessel does not cook.",
+   "h": "f223c9ea"
+  },
+  "42b:2:2": {
+   "he": "או דילמא אסיפא קאי - אקערה ותמחוי דקא שרי ת\"ק וקא אמר ליה רבי יהודה בכל קערות ותמחויין מודינא לך חוץ מדבר שיש בו חומץ ואפילו כלי שני נמי לא:",
+   "en": "<b>Or perhaps it refers to the latter clause</b> – to the bowl and the serving dish, which the first <i>tanna</i> permits; and Rabbi Yehuda says to him: regarding all bowls and serving dishes I agree with you, except for something that has vinegar in it; and even a secondary vessel, no.",
+   "h": "8b722d4a"
+  },
+  "42b:5:1": {
+   "he": "דבכלי ראשון נמי לא בשלה - ומותר ליתן ואפילו בכלי ראשון משהעבירו מן האור:",
+   "en": "<b>For in a primary vessel too it does not cook</b> – and it is permitted to put [it], even in a primary vessel, once he removed it from the fire.",
+   "h": "e8ebafe0"
+  },
+  "42b:6:1": {
+   "he": "מתני' אין נותנין - בשבת:",
+   "en": "<b>Mishna: One may not put</b> – on Shabbat",
+   "h": "034ffdf4"
+  },
+  "42b:6:2": {
+   "he": "כלי תחת הנר - לקבל בו שמן המטפטף משום דשמן מוקצה הוא וקסבר אין כלי ניטל בשבת אלא לצורך דבר הניטל אי נמי קסבר אסור לבטל כלי מהיכנו להושיב כלי במקום שלא יוכל עוד ליטלו (משום) דהוי כקובע לו מקום ומחברו בטיט ודמי למלאכה וכלי זה משיפול בו השמן המוקצה יהא אסור לטלטלו:",
+   "en": "<b>A vessel under the lamp</b> – to receive in it the oil that drips, because the oil is <i>muktze</i>; and he holds that a vessel may be moved on Shabbat only for the sake of something that may be moved. Alternatively, he holds that it is forbidden to nullify a vessel from its readiness: to set a vessel in a place where he will no longer be able to take it, for it is as if he fixes a place for it and attaches it with clay, and it resembles a labor; and this vessel, once the <i>muktze</i> oil falls into it, will be forbidden to move.",
+   "h": "77b373bf"
+  },
+  "42b:6:3": {
+   "he": "מותר - להניחה שם:",
+   "en": "<b>It is permitted</b> – to leave it there.",
+   "h": "82751b1f"
+  },
+  "42b:6:4": {
+   "he": "ואין ניאותין - נהנין:",
+   "en": "<b>And one may not derive benefit</b> – benefit.",
+   "h": "d991a886"
+  },
+  "42b:7:1": {
+   "he": "גמ' אע\"פ שאמרו אין נותנין כלי תחת תרנגולת לקבל ביצתה - כשהיא מטילתה במקום מדרון שמא תתגלגל ותשבר ומדיוקא דמתניתין שמעינן לה דדמי לנותן כלי תחת הנר לקבל בו שמן:",
+   "en": "<b>Gemara: Even though they said one may not put a vessel under a hen to receive its egg</b> – when it lays it on a slope, lest it roll and break. And from the inference of our mishna we learn it, for it resembles putting a vessel under a lamp to receive oil in it.",
+   "h": "4ef6d055"
+  },
+  "42b:7:2": {
+   "he": "אבל כופה עליה כלי - ולא תימא אין כלי ניטל אלא לצורך דבר הניטל:",
+   "en": "<b>But he may overturn a vessel over it</b> – and do not say: a vessel may be moved only for the sake of something that may be moved.",
+   "h": "0259d78a"
+  },
+  "42b:7:3": {
+   "he": "באשפה - ויש לחוש שמא תשבר ברגלי אדם וכופה עליה כלי:",
+   "en": "<b>On a dung heap</b> – and there is reason to be concerned lest it break under people’s feet; and he overturns a vessel over it.",
+   "h": "f7d80ba4"
+  },
+  "42b:7:4": {
+   "he": "והצלה מצויה התירו - לטלטל כלי לצרכה ואף על פי שהביצה דבר שאינו ניטל בשבת:",
+   "en": "<b>And for a common [need of] rescue they permitted</b> – to move a vessel for its sake, even though the egg is something that may not be moved on Shabbat.",
+   "h": "0ef0506a"
+  },
+  "42b:7:5": {
+   "he": "שאינה מצויה - כגון מדרון וטיפטוף דשמן דמתני': נשברה לו חבית של טבל גרסינן:",
+   "en": "<b>That is not common</b> – for example, a slope, and the dripping of oil of the mishna. “A barrel of untithed produce broke” – we read [this].",
+   "h": "5d9db215"
+  },
+  "42b:8:1": {
+   "he": "מביא כלי - ואף על גב דטבל דבר שאינו ניטל הוא וחבית לא שכיחא דפקעה:",
+   "en": "<b>He brings a vessel</b> – even though untithed produce is something that may not be moved, and it is not common for a barrel to burst.",
+   "h": "0c135eeb"
+  },
+  "42b:8:2": {
+   "he": "גולפי - חביות:",
+   "en": "<b>Jugs</b> – barrels.",
+   "h": "0ceff2b6"
+  },
+  "42b:9:1": {
+   "he": "נותנין כלי - מתניתין היא ומותיב ליה מינה:",
+   "en": "<b>One may put a vessel</b> – it is a mishna, and he raises an objection to him from it.",
+   "h": "407c0817"
+  },
+  "42b:9:2": {
+   "he": "ניצוצות - שלהבת הנוטפת מן הנר כדי שלא ידלק מה שתחתיה ואע\"ג דניצוצות לא מיטלטלי ולא שכיחי:",
+   "en": "<b>Sparks</b> – the flame that drips from the lamp, so that what is beneath it will not catch fire; even though sparks may not be moved and are not common.",
+   "h": "266c52ad"
+  },
+  "43a:1:1": {
+   "he": "איתיביה כופין קערה - של חרס על גבי הנר כו':",
+   "en": "<b>He raised an objection to him: One may overturn a bowl</b> – of earthenware over the lamp, etc.",
+   "h": "3ee51d5e"
+  },
+  "43a:1:2": {
+   "he": "גחיני - נמוכין:",
+   "en": "<b>Low</b> – low.",
+   "h": "24ade9cf"
+  },
+  "43a:2:1": {
+   "he": "וכן קורה שנשברה כו' - משנה היא לקמן:",
+   "en": "<b>And likewise a beam that broke, etc.</b> – it is a mishna below.",
+   "h": "44374f88"
+  },
+  "43a:2:2": {
+   "he": "שנשברה - בשבת:",
+   "en": "<b>That broke</b> – on Shabbat.",
+   "h": "6d8aeab9"
+  },
+  "43a:2:3": {
+   "he": "ארוכות המטה - לימונ\"ש:",
+   "en": "<b>The long sides of the bed</b> – (Old French: <i>limons</i>).",
+   "h": "0934e199"
+  },
+  "43a:2:4": {
+   "he": "בספסל - דכלי הוא ומותר לטלטלו:",
+   "en": "<b>With a bench</b> – for it is a vessel and it is permitted to move it.",
+   "h": "cec887dc"
+  },
+  "43a:2:5": {
+   "he": "בכשורי חדתי - שלא נבדקו עדיין וכשמכביד משא הבית עליהן שהיו טחין על גגותיהן בטיט שכיחי דפקעי:",
+   "en": "<b>With new beams</b> – that have not yet been tested; and when the load of the house weighs upon them – for they would plaster their roofs with clay – it is common that they burst.",
+   "h": "e98be11f"
+  },
+  "43a:3:1": {
+   "he": "תחת הדלף - לקבלו:",
+   "en": "<b>Under the leak</b> – to receive it.",
+   "h": "3907ad26"
+  },
+  "43a:4:1": {
+   "he": "טעמא דרב חסדא - דאין נותנין כלי תחת התרנגולת:",
+   "en": "<b>The reason of Rav Ḥisda</b> – that one may not put a vessel under a hen,",
+   "h": "6dd82a90"
+  },
+  "43a:4:2": {
+   "he": "מפני שמבטל כלי מהיכנו - שהיה מוכן מתחלה לטלטלו ועכשיו עושהו מוקצה:",
+   "en": "<b>Is because he nullifies a vessel from its readiness</b> – for it was ready at first to be moved, and now he makes it <i>muktze</i>.",
+   "h": "b17ed8ef"
+  },
+  "43a:5:1": {
+   "he": "מוכן הוא - שאין בו מוקצה אלא איסורו ואם בא אחד ועבר על דברי חכמים שאסרו לתרום בשבת ותיקנו מתוקן ומותר לטלטלו ולאוכלו הלכך לאו מבטל כלי מהיכנו חשיב ליה:",
+   "en": "<b>It is ready</b> – for it has no [status of] <i>muktze</i>, only its prohibition; and if someone came and transgressed the words of the Sages, who forbade separating <i>teruma</i> on Shabbat, and rectified it, it is rectified, and it is permitted to move it and to eat it. Therefore it is not considered nullifying a vessel from its readiness.",
+   "h": "5d66e8af"
+  },
+  "43a:6:1": {
+   "he": "אין בהן ממש - ומותר ליטלן אחר שנפלו לתוכו:",
+   "en": "<b>They have no substance</b> – and it is permitted to take it after they have fallen into it.",
+   "h": "a9ce813a"
+  },
+  "43a:7:1": {
+   "he": "וכן קורה כו' - קס\"ד שמהדקו שם ואינו יכול שוב ליטלו:",
+   "en": "<b>And likewise a beam, etc.</b> – it entered his mind that he wedges it in there and can no longer take it.",
+   "h": "e094349a"
+  },
+  "43a:8:1": {
+   "he": "הראוי - לשתיה כל אלו משניות הן:",
+   "en": "<b>That which is fit</b> – for drinking. All these are mishnayot.",
+   "h": "d7418877"
+  },
+  "43a:9:1": {
+   "he": "כל בין השמשות - אבל נתנו שם משחשיכה מותר ליטלו אם אין האפרוחים עליו:",
+   "en": "<b>All of twilight</b> – but [if] he put it there once it was dark, it is permitted to take it, if the chicks are not on it.",
+   "h": "8c19b962"
+  },
+  "43a:10:1": {
+   "he": "בצריך למקומו - להשתמש במקום הכלי ומתוך שיכול ליטלו לצורך מקומו מוליכו למקום שירצה:",
+   "en": "<b>When he needs its place</b> – to use the place of the vessel; and since he can take it for the sake of its place, he carries it to wherever he wishes.",
+   "h": "595d5f84"
+  },
+  "43a:11:1": {
+   "he": "לכסות בה את הכלי - לסתום פי צלוחית:",
+   "en": "<b>To cover the vessel with it</b> – to stop up the mouth of a flask.",
+   "h": "b9360a8c"
+  },
+  "43a:12:1": {
+   "he": "על גבי אבנים - מפני הגשמים שלא ימחו או לא יקבלו סיד מאחר ששרויות במים:",
+   "en": "<b>On stones</b> – because of the rain, so that they will not dissolve, or will not take up plaster, since they are soaked in water.",
+   "h": "c6fe4d9e"
+  },
+  "43a:12:2": {
+   "he": "מקורזלות - ראשן חד וראויות לקינוח דהוי דבר הניטל:",
+   "en": "<b>Rounded</b> – their end is sharp, and they are fit for wiping, so that it is something that may be moved.",
+   "h": "10ab258b"
+  },
+  "43a:13:1": {
+   "he": "למיזגא - להשען שכל הסבתן כך היתה יושב קצת ונשען קצת על שמאלו:",
+   "en": "<b>To recline</b> – to lean; for all their reclining was thus: he sat a little and leaned a little on his left.",
+   "h": "33cd1518"
+  },
+  "43b:1:1": {
+   "he": "דאיכא דבש - דבר הניטל:",
+   "en": "<b>Where there is honey</b> – something that may be moved.",
+   "h": "467551ae"
+  },
+  "43b:1:2": {
+   "he": "שתי חלות - כל הכוורת עושין אותה הדבורים חלות חלות של צפיחית דבש ושעוה וכשרודים אותן מניחין בה שתים שיתפרנסו מהן הדבורים כל ימות הגשמים כדתנן בהמוכר את הספינה (ב\"ב פ.) הלוקח חלות כוורתו של חבירו מניח שתי חלות דסתמא לא מכרן:",
+   "en": "<b>Two combs</b> – the bees make the entire hive combs upon combs of wafers of honey and wax; and when they scrape them out, they leave two in it, so that the bees will be sustained from them all the days of the rainy season, as we learned in [the chapter] <i>HaMokher et HaSefina</i> (Bava Batra 80a): one who buys the combs of his fellow’s hive leaves two combs, for unspecified, he did not sell them.",
+   "h": "f8b2a08b"
+  },
+  "43b:1:3": {
+   "he": "מוקצות נינהו - לדבורים הדר הוה ליה דבר שאינו ניטל ואפ\"ה מטלטלין מחצלת להצלתן:",
+   "en": "<b>They are designated</b> – for the bees; so it is something that may not be moved; and even so one may move a mat to save them.",
+   "h": "a3460e18"
+  },
+  "43b:1:4": {
+   "he": "דחשיב עלייהו - מאתמול לאכילה:",
+   "en": "<b>That he had them in mind</b> – from yesterday, for eating.",
+   "h": "56770744"
+  },
+  "43b:3:1": {
+   "he": "ומני - היא שהצרכת לתרוצה כשחישב וקתני דדבר שאין מתכוין מותר כר\"ש:",
+   "en": "<b>And who is it?</b> – that you needed to resolve it [as speaking of] when he had [them] in mind, and it teaches that something unintended is permitted, in accordance with Rabbi Shimon.",
+   "h": "8f831460"
+  },
+  "43b:3:2": {
+   "he": "אי ר\"ש - אמר למה לי לאוקמיה בשחישב:",
+   "en": "<b>If Rabbi Shimon</b> – he said: why do I need to establish it [as speaking of] when he had [them] in mind?",
+   "h": "63d2b758"
+  },
+  "43b:3:3": {
+   "he": "שלא יעשנו כמצודה - שלא יכסנה כולה אלא דנשבוק רווחא שיוכלו לצאת כי היכי דלא ליתצדו בהאי כיסוי ממילא ואע\"ג דלא מיכוין למיצד אסור:",
+   "en": "<b>So that he not make it like a trap</b> – so that he not cover it entirely, but should leave space, so that they can go out; so that they will not be trapped by this covering by itself. And even though he does not intend to trap, it is forbidden.",
+   "h": "0e47a0e4"
+  },
+  "43b:4:1": {
+   "he": "רב אשי אמר - לעולם דאיכא דבש טובא ודקשיא לך ימות הגשמים מי קתני בה ימות הגשמים:",
+   "en": "<b>Rav Ashi said</b> – actually [it is] where there is much honey; and as for what was difficult for you, “the rainy season” – does it teach “the rainy season” in it?",
+   "h": "9ffea00e"
+  },
+  "43b:5:1": {
+   "he": "לשמעתיך - דאין כלי ניטל אלא לדבר הניטל:",
+   "en": "<b>For your teaching</b> – that a vessel may be moved only for something that may be moved.",
+   "h": "9c72f767"
+  },
+  "43b:6:1": {
+   "he": "מת המוטל בחמה - ויש לחוש שמא ימהר להסריח:",
+   "en": "<b>A corpse lying in the sun</b> – and there is reason to be concerned lest it quickly begin to smell.",
+   "h": "baf7b194"
+  },
+  "43b:6:2": {
+   "he": "ויושבין בצדו - ע\"ג הקרקע כדי שיצטערו מחום הקרקע ויצטרכו להביא מטות לישב עליהן והמטות יהיו למחיצה כדמסיים ואזיל:",
+   "en": "<b>And they sit beside it</b> – on the ground, so that they will suffer from the heat of the ground and will need to bring beds to sit on; and the beds will serve as a partition, as it goes on to conclude.",
+   "h": "046bcf09"
+  },
+  "43b:6:3": {
+   "he": "חם להם למטה - מן הקרקע שרתחו חמה:",
+   "en": "<b>It is hot for them below</b> – from the ground, which the sun has heated.",
+   "h": "4abf8d24"
+  },
+  "43b:6:4": {
+   "he": "ופורסין - על ראשן לצל:",
+   "en": "<b>And they spread</b> – over their heads for shade.",
+   "h": "513ecf1b"
+  },
+  "43b:6:5": {
+   "he": "זה זוקף מטתו - שתהא המחצלת מונחת עליה וכן זה נמצאת מחיצה עשויה מאליה ולכשירצו נשמטין והולכין להם ודוקא נקט חם להם מלמטה ברישא שיביאו המטות לישיבה ברישא והדר מחצלת לפרוש עליהן לצל ואוחזין אותה בידיהן עד לאחר שעה שיזקפום וישמטום דהוה ליה כי ההוא דאמרינן (עירובין דף קא.) האי מדורתא מלמעלה למטה שרי אבל לאתויי מעיקרא מטות לצורך האהל לא דהוה ליה מלמטה למעלה כדרך בנין וקי\"ל אין עושין אהל עראי בתחילה בשבת:",
+   "en": "<b>This one stands his bed up</b> – so that the mat will be resting on it, and likewise that one; it turns out that a partition is made by itself; and when they wish, they slip away and go off. And it mentions “it is hot for them below” first precisely, so that they will bring the beds for sitting first, and afterward the mat to spread over them for shade; and they hold it in their hands until after they stand [the beds] up, and they slip away. For it is like that which we say (Eruvin 101a): this bonfire – from above to below is permitted. But to bring beds at the outset for the sake of the tent, no; for it is from below to above, in the manner of building; and we maintain that one may not make a temporary tent at the outset on Shabbat.",
+   "h": "a6b8624a"
+  },
+  "43b:7:1": {
+   "he": "הופכו ממטה למטה - עד שמגיע לצל:",
+   "en": "<b>He turns it over from bed to bed</b> – until it reaches the shade.",
+   "h": "518fd46b"
+  },
+  "43b:7:2": {
+   "he": "מן הצד - כלאחר יד:",
+   "en": "<b>From the side</b> – in an unusual manner.",
+   "h": "f12636ea"
+  },
+  "43b:8:1": {
+   "he": "אי דליכא - והאי מצילין דקאמר ר' יהודה בן לקיש דמטלטל ליה להדיא הוא:",
+   "en": "<b>If there is not</b> – and this “one may save” that Rabbi Yehuda ben Lakish said is moving it outright.",
+   "h": "721d28f2"
+  },
+  "43b:8:2": {
+   "he": "מאי טעמא דר' יהודה - אלא לאו מן הצד הוא דקשרי:",
+   "en": "<b>What is the reason of Rabbi Yehuda?</b> – rather, is it not [moving] from the side that they permit?",
+   "h": "67d8b513"
+  }
+ },
+ "review": {
+  "43a:2:3": "Old French gloss לימונ״ש rendered as limons – check",
+  "42b:7:5": "includes reading note \"נשברה לו חבית של טבל גרסינן\" – check",
+  "43b:6:5": "long explanation of temporary tent (from above to below) – check",
+  "42b:6:2": "two reasons (muktze, nullifying a vessel) – check"
+ }
+}

@@ -1,0 +1,564 @@
+{
+ "work": "rashi",
+ "masechet": "shabbat",
+ "teil": 9,
+ "range": "18-19",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-12",
+ "source": {
+  "title": "Rashi on Shabbat",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "18a:1:1": {
+   "he": "עם השמש - בעוד החמה זורחת:",
+   "en": "<b>With the sun</b> – while the sun is still shining.",
+   "h": "8d81ea68"
+  },
+  "18a:1:2": {
+   "he": "כלי לבן - שהוא קשה לכבס וצריך ג' ימים ומחמירין על עצמן כב\"ש:",
+   "en": "<b>A white garment</b> – which is difficult to launder and needs three days; and they are stringent with themselves in accordance with Beit Shammai.",
+   "h": "807b72c7"
+  },
+  "18a:1:3": {
+   "he": "שטוענין - את הזיתים בקורות בית הבד ואת הענבים בעיגולי הגת שלא היו עוצרין אותן בגלגל כמו שלנו אלא טוענין אותן בקורות כבדין והני דגת קרי עיגולין שהיו דפין עבין עשוין כעיגולין ושוין שטוענין אותן מבעוד יום והמשקה הולך וזב כל השבת ובגמרא (דף יט.) פריך מאי שנא דלא פליגי ב\"ש בהא ומפרש משום דאי נמי עביד להו בשבת ליכא חיוב חטאת דכי אמרי' סחיטת זיתים וענבים אב מלאכה בפ' חבית שנשברה (לקמן שבת דף קמג:) הני מילי בזיתים וענבים שלא ריסקן מבעוד יום דהוה ליה מפרק דבר ממשאו הגדל בתוכו והיא תולדה דדש אבל הכא אין נותנין קורה על גבי זיתים עד שטוחנין תחלה בריחים וכן ענבים דורכין אותן תחלה ברגל ובלאו קורה נמי משקה נפיק ממילא אלא דלא נפיק שפיר כי השתא ולא דמי לדש:",
+   "en": "<b>That they load</b> – the olives with the beams of the olive press, and the grapes with the round boards of the winepress. For they did not press them with a wheel like ours, but loaded them with heavy beams; and those of the winepress it calls round boards, for they were thick boards made like circles. “And they agree that they load them while it is still day,” and the liquid goes on flowing all of Shabbat. And in the Gemara (19a) it asks: why is it different that Beit Shammai do not disagree regarding this? And it explains: because even if he does them on Shabbat, there is no liability to a sin offering. For when we say that squeezing olives and grapes is a primary labor, in the chapter <i>Ḥavit SheNishbera</i> (below, Shabbat 143b), this applies to olives and grapes that he did not crush while it was still day, for this is extracting a thing from the shell in which it grows, and it is a subcategory of threshing. But here they do not put a beam on the olives until they first grind them in a mill; and likewise grapes, they first tread them with the foot; and without the beam too the liquid comes out by itself, only it does not come out well as now; and it is not similar to threshing.",
+   "h": "627049a7"
+  },
+  "18a:2:1": {
+   "he": "גמ' מאי שנא בכולהו כו' ל\"ג לה הכא אלא לקמן במשנה ושוין שטוענין:",
+   "en": "Gemara: “Why is it different in all of them,” etc. – we do not read it here, but below, at the mishna “and they agree that they load.”",
+   "h": "5425c407"
+  },
+  "18a:2:2": {
+   "he": "מאן תנא נתינת מים לדיו - ואע\"פ שלא גיבל הדיו זו היא שרייתן והוי לישה דידיה בהכי ומיחייב משום לש דהא מתני' ליכא גבול ואפליגו בה מבעוד יום מכלל דבשבת חייב חטאת הוא:",
+   "en": "<b>Who is the <i>tanna</i> [who holds that] putting water into ink</b> – even though he did not knead the ink – this is their soaking, and this is its kneading, and he is liable for kneading; for in the mishna there is no kneading, and they disagreed about it while it is still day; by implication, on Shabbat he is liable to a sin offering.",
+   "h": "7daf4378"
+  },
+  "18a:2:3": {
+   "he": "האחרון חייב - משום לש שהוא אב מלאכה:",
+   "en": "<b>The last is liable</b> – for kneading, which is a primary labor.",
+   "h": "3747dc98"
+  },
+  "18a:4:1": {
+   "he": "אפר - לאו בר גיבול הוא:",
+   "en": "<b>Ash</b> – is not kneadable.",
+   "h": "dae480a9"
+  },
+  "18a:4:2": {
+   "he": "עפר - בר גיבול הוא לטיט של בנין:",
+   "en": "<b>Earth</b> – is kneadable, into mortar for building.",
+   "h": "59919f28"
+  },
+  "18a:4:3": {
+   "he": "והא תניא - תרתי מתניתא חדא דאפר וחדא דעפר:",
+   "en": "<b>But it is taught</b> – two <i>baraitot</i>, one about ash and one about earth.",
+   "h": "d7b5e6bf"
+  },
+  "18a:4:4": {
+   "he": "מידי גבי הדדי תנינהו - חדא תניא ר' חייא וחדא תניא רבי אושעיא וחדא מינייהו תניא לעפר בלשון אפר:",
+   "en": "<b>Did one teach them together?</b> – Rabbi Ḥiyya taught one and Rabbi Oshaya taught one, and one of them taught earth with the term “ash.”",
+   "h": "e84f2d1c"
+  },
+  "18a:5:1": {
+   "he": "פותקין - פותחין עושין נגר קטן משפת המעין לגנה:",
+   "en": "<b>They open</b> – they open, making a small channel from the edge of the spring to the garden.",
+   "h": "77d463c8"
+  },
+  "18a:5:2": {
+   "he": "מוגמר - לבונה ומיני בשמים נותנין על האש ומעשנין הבגדים שיהא ריחן נודף:",
+   "en": "<b>Incense</b> – frankincense and kinds of spices they put on the fire and smoke the garments, so that their smell will be fragrant.",
+   "h": "357b6acb"
+  },
+  "18a:5:3": {
+   "he": "גפרית - תחת כלי כסף שמציירין בהם פרחים וצורות בחרט ומעשנן בגפרית והן משחירות וניכרות וקורין נייל\"ר:",
+   "en": "<b>Sulfur</b> – under silver vessels on which they engrave flowers and forms with a stylus, and they smoke them with sulfur, and they become black and recognizable; and they call it (Old French: <i>nieler</i>).",
+   "h": "6a34b7ff"
+  },
+  "18a:5:4": {
+   "he": "קילור - תחבושת שקורין לוז\"א:",
+   "en": "<b>Eye salve</b> – a bandage which is called (Old French: <span lang=\"he\" dir=\"rtl\">לוז״א</span>).",
+   "h": "18e86b15"
+  },
+  "18a:5:5": {
+   "he": "ואספלנית - רטייה:",
+   "en": "<b>And a compress</b> – a plaster.",
+   "h": "aa7262c4"
+  },
+  "18a:5:6": {
+   "he": "ברחיים של מים - וכ\"ש ברחיים של יד ושל חמור דאדם מצווה על שביתת בהמתו:",
+   "en": "<b>With a water mill</b> – and all the more so with a hand mill or a donkey mill, for a person is commanded regarding the resting of his animal.",
+   "h": "8b1209f3"
+  },
+  "18a:5:7": {
+   "he": "שיטחנו מבעוד יום - מפני שמשמעת את הקול ואוושא מילתא בשבת ואיכא זילותא:",
+   "en": "<b>That they grind while it is still day</b> – because it makes a sound, and the matter becomes publicized on Shabbat, and there is disrespect.",
+   "h": "4b77f076"
+  },
+  "18a:6:1": {
+   "he": "לרבות שביתת כלים - דכתיב לעיל מינה למען ינוח שורך וחמורך וגו':",
+   "en": "<b>To include the resting of vessels</b> – for it is written before it: “so that your ox and your donkey may rest,” etc.",
+   "h": "6eab11b3"
+  },
+  "18a:7:1": {
+   "he": "והשתא דאמרת בית הלל אית להו שביתת כלים - דהא על כרחיך האי מתניתא בית הלל מדשרי בהנך וקתני דרחיים אסור משום שביתת כלים:",
+   "en": "<b>And now that you said Beit Hillel hold [there is] resting of vessels</b> – for perforce this <i>baraita</i> is Beit Hillel, since it permits these and teaches that a mill is forbidden because of the resting of vessels –",
+   "h": "8c972955"
+  },
+  "18a:7:2": {
+   "he": "מוגמר וגפרית אמאי שרו - וה\"ה לכל הנך דמתני' הרי המוגמר מונח בערדסקאות ונמצא כלי עושה מלאכה:",
+   "en": "<b>Incense and sulfur, why do they permit?</b> – and the same is true for all those of the mishna: the incense is placed in pans, and it turns out that a vessel does labor!",
+   "h": "0377f0ee"
+  },
+  "18a:7:3": {
+   "he": "לא קא עביד הכלי שום מעשה - אלא מונח על הארץ והן בתוכו אבל הרחיים עבדי מעשה ולב\"ש כיון דמונחין בגווה היינו מעשה דיליה:",
+   "en": "<b>The vessel does not perform any action</b> – but it is placed on the ground and they are in it. But the mill performs an action. And according to Beit Shammai, since they are placed in it, this is its action.",
+   "h": "0d702b21"
+  },
+  "18a:7:4": {
+   "he": "מצודות דקא עבדי מעשה - שהפח נקשר ותופס העוף וכן יקוש שפושטים לחיות ללוכדן ברגלים כשנוגעין בו קופץ ומתחבר מאליו ולוכד:",
+   "en": "<b>Traps, which perform an action</b> – for the trap is tied and catches the bird; and likewise a snare that they spread for animals to catch them by the feet: when they touch it, it springs and closes by itself and catches.",
+   "h": "087740c9"
+  },
+  "18a:7:5": {
+   "he": "בלחי - חכה שקורין איימ\"א שהדג בולעו ומהדקו והכלי אינו זז ממקומו:",
+   "en": "<b>With a hook</b> – a fishhook, which is called (Old French: <i>aim</i>), which the fish swallows and it holds it tightly, and the vessel does not move from its place.",
+   "h": "08b7acfe"
+  },
+  "18a:7:6": {
+   "he": "וקוקרי - שעושין סלים פיה אחד רחב ופיה השני קצר מאד והדג (ס\"א והחיה) נכנס שם ומוציא ראשו בפי הקצר ואין גופו יכול לצאת וכשבא להחזיר ראשו לפנים ראשי קרומות נכנסין לו תחת לחיו דהשתא לא עביד כלי מידי:",
+   "en": "<b>And fish traps</b> – that they make baskets, one opening wide and the other opening very narrow, and the fish (another version: and the animal) enters there and puts its head out through the narrow opening, and its body cannot go out; and when it comes to bring its head back inside, the ends of the reeds enter under its jaw. For now the vessel does nothing.",
+   "h": "3f3eeffc"
+  },
+  "18a:8:1": {
+   "he": "והשתא דאמרת כו' ב\"ש היא - והא דריחים ב\"ש וב\"ש לא שני להו בין היכא דעביד כלי מעשה בין היכא דלא עביד דהא אסרי באונין דמתני' וכיון דב\"ש היא:",
+   "en": "<b>And now that you said, etc., it is Beit Shammai</b> – and that [statement] of the mill is Beit Shammai; and Beit Shammai do not distinguish between where the vessel performs an action and where it does not, for they forbid regarding the flax bundles of the mishna. And since it is Beit Shammai –",
+   "h": "615dc9a1"
+  },
+  "18b:1:1": {
+   "he": "מוגמר וגפרית מ\"ט שרו - הא מנחי בכלים:",
+   "en": "<b>Incense and sulfur – what is the reason they permit?</b> – but they are placed in vessels!",
+   "h": "a5eca3d3"
+  },
+  "18b:1:2": {
+   "he": "כגון דמנחי מוגמר וגפרית בארעא - ולא בכלי:",
+   "en": "<b>For example, where they placed incense and sulfur on the ground</b> – and not in a vessel.",
+   "h": "966e03db"
+  },
+  "18b:1:3": {
+   "he": "גיגית - שהשכר בתוכו ואי אפשר לשופכו לארץ והשעורין נשורין כל השבת יותר מח' ימים והשבת בכלל וכן נר הדולק בשבת וכן קדרה שעל גבי כירה שאי אפשר שלא תצטמק בשבת וכן שפוד המונח בתנור כדתנן (דף יט:) משלשלין את הפסח ולא פליגי ב\"ש:",
+   "en": "<b>A vat</b> – in which the beer is, and it is impossible to pour it on the ground; and the barley soaks all of Shabbat, more than eight days, Shabbat included. And likewise a lamp burning on Shabbat; and likewise a pot on a stove, which cannot but reduce on Shabbat; and likewise a spit placed in the oven, as we learned (19b): they lower the Paschal offering [into the oven], and Beit Shammai do not disagree.",
+   "h": "b237436f"
+  },
+  "18b:1:4": {
+   "he": "בדמפקר להו - לכלים ושוב אינו מצווה על שביתתן:",
+   "en": "<b>Where he renounced ownership of them</b> – of the vessels, and he is no longer commanded regarding their resting.",
+   "h": "b0a8ffd1"
+  },
+  "18b:2:1": {
+   "he": "עססיות ותורמסין - מיני קטניות וצריכין בישול יותר:",
+   "en": "<b>Vetch and lupines</b> – kinds of legumes, and they need more cooking.",
+   "h": "415ce10c"
+  },
+  "18b:2:2": {
+   "he": "בכדי שיעשו - כדי שלא יהנה ממלאכת שבת:",
+   "en": "<b>Enough time to be made</b> – so that he will not benefit from labor on Shabbat.",
+   "h": "781145a6"
+  },
+  "18b:2:3": {
+   "he": "יחתה בגחלים - למהר בישולן:",
+   "en": "<b>He will rake the coals</b> – to hasten their cooking.",
+   "h": "b06da7ae"
+  },
+  "18b:3:1": {
+   "he": "סליק בהו קוטרא - של עצים ומשחיר הבגדים ועשן העצים קשה להם וכן בגפרית:",
+   "en": "<b>The smoke rises with them</b> – of the wood, and blackens the garments; and the smoke of the wood is harmful to them; and likewise with sulfur.",
+   "h": "57bffab4"
+  },
+  "18b:3:2": {
+   "he": "לא מגלי - משטח פי תנור וליכא למגזר שמא יחתה בגחלים:",
+   "en": "<b>They do not uncover</b> – the opening of the oven is plastered, and there is no [reason] to decree lest he rake the coals.",
+   "h": "88e181a5"
+  },
+  "18b:3:3": {
+   "he": "לגזור - שמא יחתה בגחלים:",
+   "en": "<b>Let us decree</b> – lest he rake the coals.",
+   "h": "47a28569"
+  },
+  "18b:3:4": {
+   "he": "עקורה - מעל האור:",
+   "en": "<b>Removed</b> – from the fire.",
+   "h": "74d89116"
+  },
+  "18b:3:5": {
+   "he": "מגיס - מהפך בה ובמבושל הוי בישול:",
+   "en": "<b>Stirs</b> – he turns it over; and with something cooked it is cooking.",
+   "h": "ec5c8436"
+  },
+  "18b:3:6": {
+   "he": "וטוחה - מכוסה בכיסוי שלה וטוחה בטיט סביב דכולי האי לא טרח ומידכר:",
+   "en": "<b>And plastered</b> – covered with its lid and plastered with mud all around; for he does not go to so much trouble, and he will remember.",
+   "h": "39e17958"
+  },
+  "18b:4:1": {
+   "he": "והשתא דאמר מר - דהנחת קדרה לא אסירא אלא משום חתייה:",
+   "en": "<b>And now that the Master said</b> – that placing a pot is forbidden only because of raking –",
+   "h": "423bf848"
+  },
+  "18b:4:2": {
+   "he": "האי קדר' חייתא שפיר דמי - להשהותה לכתחלה מבעוד יום בתנור והיא מתבשלת כל הלילה דודאי חייתא לאו אדעתא למיכלה לאורתא אנחה התם ומשום למחר לא אתי לחתויי שהרי יש לה שהות גדול ולא דמי לעססיות ותורמסין שאין כל הלילה והיום די להן:",
+   "en": "<b>This raw pot is fine</b> – to leave it <i>ab initio</i> while it is still day in the oven, and it cooks all night; for certainly [with] a raw one he did not place it there with the intention to eat it in the evening; and because of tomorrow he will not come to rake, for it has much time. And it is not similar to vetch and lupines, for which all the night and the day are not enough.",
+   "h": "2aee843d"
+  },
+  "18b:4:3": {
+   "he": "ובשיל שפיר דמי - מבושלת כל צרכה שפיר דמי להניחה דלא בעי חיתוי:",
+   "en": "<b>And cooked is fine</b> – fully cooked, it is fine to place it, for it does not need raking.",
+   "h": "d74594b1"
+  },
+  "18b:4:4": {
+   "he": "שדא ביה גרמא חייא - דלאו דעתיה למיכליה לאורתא:",
+   "en": "<b>He threw a raw bone into it</b> – for he does not intend to eat it in the evening.",
+   "h": "e8b6a798"
+  },
+  "18b:5:1": {
+   "he": "גדיא - קשי ליה זיקא:",
+   "en": "<b>A kid</b> – the wind is harmful to it.",
+   "h": "fae0b772"
+  },
+  "18b:5:2": {
+   "he": "שריק - פי התנור בטיט סביב כיסוי אינו מוכן לחתות:",
+   "en": "<b>Sealed</b> – the opening of the oven with mud all around; [with] a cover, it is not ready to rake.",
+   "h": "341c4711"
+  },
+  "18b:5:3": {
+   "he": "ברחא - איל גדול לא קשיא ליה זיקא ואתי לגלויי פי התנור ליטול כיסויו לחתות:",
+   "en": "<b>A ram</b> – a large ram, the wind is not harmful to it, and he will come to uncover the opening of the oven, to take its cover to rake.",
+   "h": "e80cbfdf"
+  },
+  "18b:5:4": {
+   "he": "דגדיא ולא שריק - איכא חדא לאיסורא וחדא להיתרא:",
+   "en": "<b>Of a kid and not sealed</b> – there is one for prohibition and one for permission.",
+   "h": "f169d412"
+  },
+  "18b:6:1": {
+   "he": "בבשרא אגומרי - שאינו בתנור דאפילו כיסוי ליכא ומוכן להפוך בו ולחתות:",
+   "en": "<b>With meat on coals</b> – that is not in the oven, where there is not even a cover, and it is ready to turn it and to rake.",
+   "h": "b03592ec"
+  },
+  "18b:7:1": {
+   "he": "לא ישאלנו - שאלה דבר החוזר בעין הלואה בדבר הניתן להוצאה:",
+   "en": "<b>He should not lend it to him</b> – <i>she’ela</i> is something that returns intact; <i>halva’a</i> is with something that is given to be spent.",
+   "h": "dd399330"
+  },
+  "18b:7:2": {
+   "he": "אלא כדי שיגיע - הנכרי לביתו מבעוד יום ואע\"ג דבדידיה קטרח מחמירין ב\"ש דמיחלף בשלוחו:",
+   "en": "<b>Except so that he can reach</b> – the gentile, his house while it is still day. And even though he toils for his own [interest], Beit Shammai are stringent, for he may be mistaken for his agent.",
+   "h": "2326eb5a"
+  },
+  "18b:7:3": {
+   "he": "בית הסמוך לחומה - של עיר אחרת שהנכרי דר שם שהרי יכול להניחו שם:",
+   "en": "<b>A house adjacent to the wall</b> – of another city where the gentile lives, for he can leave it there.",
+   "h": "96d824d7"
+  },
+  "18b:7:4": {
+   "he": "מפתח ביתו - של ישראל:",
+   "en": "<b>From the entrance of his house</b> – of the Jew.",
+   "h": "ca6b8e5d"
+  },
+  "18b:7:5": {
+   "he": "הן הן דברי כו' - לא בא ר\"ע לחלוק על ב\"ה אלא לחלוק על תנא בן מחלוקתו שאמר אליבא דב\"ה לבית הסמוך לחומה ובא ר\"ע לומר לא אמרו ב\"ה כן אלא כו':",
+   "en": "<b>These are the words of, etc.</b> – Rabbi Akiva did not come to disagree with Beit Hillel, but to disagree with the <i>tanna</i> his disputant, who said according to Beit Hillel “to a house adjacent to the wall”; and Rabbi Akiva came to say: Beit Hillel did not say so, but, etc.",
+   "h": "50101158"
+  },
+  "19a:1:1": {
+   "he": "כותח הבבלי - נותנין בו חמץ כדאמרי' באלו עוברין ואינו עשוי לאכול יחד אלא לטבול בו ואינו כלה עד זמן מרובה:",
+   "en": "<b>Babylonian <i>kutaḥ</i></b> – they put leaven in it, as we say in [the chapter] <i>Elu Overin</i>; and it is not made to be eaten together, but to dip in it, and it is not finished until a long time.",
+   "h": "e7673e73"
+  },
+  "19a:1:2": {
+   "he": "שלשים יום - משמתחילין לדרוש בהלכות הפסח חלה אזהרת פסח עליו:",
+   "en": "<b>Thirty days</b> – from when they begin to expound the laws of Passover, the warning of Passover takes effect on him.",
+   "h": "64fa70e5"
+  },
+  "19a:2:1": {
+   "he": "כלב - רמי עליה לזונו:",
+   "en": "<b>A dog</b> – it is incumbent upon him to feed it.",
+   "h": "f6c66148"
+  },
+  "19a:4:1": {
+   "he": "לא ישכיר אדם כליו - לעשות בהן מלאכה בע\"ש דנראה שמשכירו לו לצורך השבת:",
+   "en": "<b>A person should not rent out his vessels</b> – to do work with them on Shabbat eve; for it appears that he rents them to him for the sake of Shabbat.",
+   "h": "8a9b6c9e"
+  },
+  "19a:4:2": {
+   "he": "שלא נמצא כתב ידו - שלא יוליכנו בשבת:",
+   "en": "<b>That his handwriting not be found</b> – that he not carry it on Shabbat.",
+   "h": "0b0e94b9"
+  },
+  "19a:5:1": {
+   "he": "אלא אם כן קצץ לו דמים - דכיון דקוצץ לו דמים בדידיה טרח וב\"ש לא מודו בקצץ דאפילו בקצץ פליגי דהא לא עדיף ממוכר ומשאיל ונותן מתנה אלא מילתא דב\"ה אשמעינן דבדלא קוצץ לא פליגי דאסור:",
+   "en": "<b>Unless he fixed a wage for him</b> – for since he fixed a wage for him, he toils for his own [interest]. And Beit Shammai do not agree regarding fixing [a wage], for even regarding fixing they disagree; for it is no better than one who sells and lends and gives a gift. But it teaches us the matter of Beit Hillel: that where he did not fix [a wage], they do not disagree that it is forbidden.",
+   "h": "d89fabb3"
+  },
+  "19a:5:2": {
+   "he": "לביתו - של מי שנשתלח לו:",
+   "en": "<b>To his house</b> – of the one to whom it was sent.",
+   "h": "b512f57e"
+  },
+  "19a:5:3": {
+   "he": "לבית הסמוך - לחומת העיר שנשתלח שם:",
+   "en": "<b>To the adjacent house</b> – to the wall of the city to which it was sent.",
+   "h": "0b90ddcf"
+  },
+  "19a:6:1": {
+   "he": "והלא קצץ - ואמאי אסרי ב\"ה הא אינהו שרו לעיל:",
+   "en": "<b>But he fixed [a wage]</b> – so why do Beit Hillel forbid? They permitted above!",
+   "h": "5ef73372"
+  },
+  "19a:7:1": {
+   "he": "והא אמרת רישא אין משלחין - אא\"כ. קצץ:",
+   "en": "<b>But you said in the first clause: one may not send</b> – unless he fixed [a wage].",
+   "h": "0da1a146"
+  },
+  "19a:7:2": {
+   "he": "דואר - שלטון העיר ולו רגילין לשלוח איגרות:",
+   "en": "<b>A postmaster</b> – the ruler of the city, and to him they are accustomed to send letters.",
+   "h": "3e790c73"
+  },
+  "19a:7:3": {
+   "he": "שכיחא במתא - משלחין בלא קוצץ בכדי שיגיע השליח למר לבית הדואר ולמר לבית הסמוך לחומה ורישא דאין משלחין בלא קוצץ כלל דלא קביע במתא ואם לא ימצאנו יהא צריך לילך אחריו בשבת:",
+   "en": "<b>Is common in the city</b> – one may send without fixing [a wage], enough time for the messenger to reach – according to one Master, the house of the postmaster; and according to the other Master, the house adjacent to the wall. And the first clause, that one may not send without fixing at all, [is where] he is not fixed in the city, and if he does not find him, he will need to go after him on Shabbat.",
+   "h": "56eb3b7d"
+  },
+  "19a:8:1": {
+   "he": "מפליגין - מפרישין מן היבשה לים וזהו לשון [הפלגת] ספינה על שם שמפליג עצמו מן היישוב ומרבינו יעקב שמעתי בעירובין שאמצעיתו של ים נקרא פילגוס ואף בלשון לעז פילגס:",
+   "en": "<b>They set sail</b> – they depart from the dry land to the sea; and this is the expression “sailing” [<i>haflagat</i>] of a ship, on account of the fact that it distances itself from the settlement. And from our teacher Ya’akov I heard in Eruvin that the middle of the sea is called <i>pelagos</i>, and in the vernacular too <i>pelagus</i>.",
+   "h": "b3e76783"
+  },
+  "19a:8:2": {
+   "he": "ופוסק - עם הנכרי ע\"מ לשבות ואין צריך לשבות:",
+   "en": "<b>And stipulates</b> – with the gentile, on condition to rest; and he need not rest.",
+   "h": "a2bbfd63"
+  },
+  "19a:8:3": {
+   "he": "ומצור לצידן - אין אלא מהלך יום ובע\"ש היה שם יום השוק כדאמרינן בפסחים במקום שנהגו (פסחים דף נ:):",
+   "en": "<b>And from Tyre to Sidon</b> – it is only a day’s journey; and on Shabbat eve there was the market day there, as we say in Pesaḥim, [the chapter] <i>Makom SheNahagu</i> (Pesaḥim 50b).",
+   "h": "1c528275"
+  },
+  "19a:10:1": {
+   "he": "ומדבריהם למדנו כו' - ונפקא מינה לשכר הכובס:",
+   "en": "<b>And from their words we learned, etc.</b> – and the practical difference is for the wage of the launderer.",
+   "h": "75f3e1c9"
+  },
+  "19a:11:1": {
+   "he": "לקצרא - כובס:",
+   "en": "<b>To the launderer</b> – a launderer.",
+   "h": "76627efe"
+  },
+  "19a:11:2": {
+   "he": "כמה בעית עלויה - בשכר כיבוס:",
+   "en": "<b>How much do you want for it?</b> – as the wage for laundering.",
+   "h": "8a84852d"
+  },
+  "19a:11:3": {
+   "he": "כבר קדמוך רבנן - שלמדונו שהלבנים קשים לכבסן יותר מן הצבועים:",
+   "en": "<b>The Rabbis have already preceded you</b> – for they taught us that white [garments] are more difficult to launder than dyed ones.",
+   "h": "0a47f144"
+  },
+  "19a:11:4": {
+   "he": "לימשחיה - ימדדנו בנתינתו ובחזירתו:",
+   "en": "<b>Let him measure it</b> – let him measure it when giving it and when returning it.",
+   "h": "890f682c"
+  },
+  "19a:11:5": {
+   "he": "דכווצי - ברותחין:",
+   "en": "<b>That shrank</b> – in boiling [water].",
+   "h": "0c2d9c5f"
+  },
+  "19a:13:1": {
+   "he": "דאתי ממילא - כגון משקין הללו שנסחטים מאליהם ובלבד שיתחיל מבעוד יום:",
+   "en": "<b>That comes by itself</b> – for example, these liquids that are squeezed by themselves, provided that he begins while it is still day.",
+   "h": "f272a51f"
+  },
+  "19a:13:2": {
+   "he": "בוסר - ענבים בתחילתן כשהן דקים מוציא מהן משקין לטבל בו בשר לפי שהוא חזק וקרוב להחמיץ:",
+   "en": "<b>Unripe grapes</b> – grapes at their beginning, when they are small; he extracts liquids from them to dip meat in, because it is strong and close to sour.",
+   "h": "3a1dc8a5"
+  },
+  "19a:13:3": {
+   "he": "מלילות - שבולין שלא בשלו כל צרכן מרסקן וטוענן באבנים ומשקה זב מהן ומטבל בו:",
+   "en": "<b>Ears of grain</b> – ears that did not fully ripen: he crushes them and loads them with stones, and liquid flows from them, and he dips in it.",
+   "h": "5f02c2ea"
+  },
+  "19a:13:4": {
+   "he": "יגמור - מאחר שרסקן וצברם בכובד יניחם בכלים ויצאו מעצמן ומותר לכתחילה:",
+   "en": "<b>Let it be completed</b> – after he crushed them and piled them under a weight, he places them in vessels and [the liquids] come out by themselves; and it is permitted <i>ab initio</i>.",
+   "h": "cb909ded"
+  },
+  "19b:1:1": {
+   "he": "לא יגמור - אסור להניחם מבעוד יום תחת כובדן כדי לגמור משתחשך:",
+   "en": "<b>It should not be completed</b> – it is forbidden to place them while it is still day under their weight in order to complete [the process] once it has grown dark.",
+   "h": "dfb9d478"
+  },
+  "19b:1:2": {
+   "he": "ור' אלעזר אומר - הוא ר' אלעזר בן פדת דהוא אמורא:",
+   "en": "<b>And Rabbi Elazar says</b> – he is Rabbi Elazar ben Pedat, who is an <i>amora</i>.",
+   "h": "fe6e2036"
+  },
+  "19b:1:3": {
+   "he": "ר' אלעזר היא - הוא ר' אלעזר בן שמוע סתם ר' אלעזר של משנה וברייתא:",
+   "en": "<b>It is Rabbi Elazar</b> – he is Rabbi Elazar ben Shamua, the unqualified Rabbi Elazar of the Mishna and <i>baraita</i>.",
+   "h": "f2f75782"
+  },
+  "19b:1:4": {
+   "he": "חלות דבש - שהכוורת רודה ועשויין כמין חלות של שעוה והדבש בתוכן:",
+   "en": "<b>Honeycombs</b> – which the beehive yields, and they are made like a kind of wax cakes, and the honey is inside them.",
+   "h": "74aa74ea"
+  },
+  "19b:1:5": {
+   "he": "שריסקן - כותתן:",
+   "en": "<b>That he crushed them</b> – he pounded them.",
+   "h": "c9dda1ca"
+  },
+  "19b:1:6": {
+   "he": "אסורין - לאותו שבת באכילה: דבש לאחר שזב מן החלות נמי אוכלא הוא הלכך ליכא למיגזר ביה שמא יסחוט משתחשך דלא שייכא ביה סחיטה:",
+   "en": "<b>Are forbidden</b> – to eat on that Shabbat. Honey, after it flows from the combs, is also food; therefore there is no [reason] to decree regarding it lest he squeeze once it has grown dark, for squeezing does not apply to it.",
+   "h": "259b54ac"
+  },
+  "19b:2:1": {
+   "he": "הכא - זיתים וענבים דמתני' דמעיקרא אוכלא והשתא משקה איכא למיגזר שמא יסחוט משתחשך דהא ודאי סחיטה היא:",
+   "en": "<b>Here</b> – the olives and grapes of the mishna, which at first are food and now are liquid; there is [reason] to decree lest he squeeze once it has grown dark, for this is certainly squeezing.",
+   "h": "641cec56"
+  },
+  "19b:3:1": {
+   "he": "ור' יוסי בר' חנינא - הך ברייתא דקתני דפליג ר' אלעזר אף בזיתים ובענבים לא הוה שמיע ליה ומההיא דחלות דבש שהיא משנה בפרק חבית שנשברה לא הוי מצי לדמויה למתני' משום פירכא דלעיל:",
+   "en": "<b>And Rabbi Yosei son of Rabbi Ḥanina</b> – had not heard this <i>baraita</i> that teaches that Rabbi Elazar disagrees even regarding olives and grapes; and from that [case] of honeycombs, which is a mishna in the chapter <i>Ḥavit SheNishbera</i>, he could not compare it to the mishna because of the refutation above.",
+   "h": "541c2b98"
+  },
+  "19b:3:2": {
+   "he": "במחוסרין דיכה כ\"ע לא פליגי - דאסירי דטעינתן היא גומרת ונמצא הכל עשוי בשבת:",
+   "en": "<b>Where they lack pounding, all agree</b> – that they are forbidden; for their loading completes [the process], and it turns out that everything is done on Shabbat.",
+   "h": "139bafa2"
+  },
+  "19b:3:3": {
+   "he": "שחיקה - יותר מדיכה לשון או דכו במדוכה (במדבר י״א:ח׳) ורבותי גורסין כי פליגי במחוסרין סחיטה שנידוכו יפה ואין טעינתן גומרת אלא סחיטה ולמאן דגריס שחיק' טעינתן שוחקתן והני דמתני' מחוסרין דיכה הן וטעינתן היא דיכתן היא שוחקתן היא סוחטתן ובהא ר' ישמעאל מודה דאסור:",
+   "en": "<b>Grinding</b> – more than pounding; an expression of “or pounded [them] in a mortar” (Numbers 11:8). And my teachers read: “when they disagree, it is where they lack squeezing,” that they were well pounded, and their loading does not complete [the process] except squeezing. And according to the one who reads “grinding”: their loading grinds them; and those of the mishna lack pounding, and their loading is their pounding, is their grinding, is their squeezing; and regarding this Rabbi Yishmael agrees that it is forbidden.",
+   "h": "f2d37bca"
+  },
+  "19b:4:1": {
+   "he": "שמן של בדדין - איידי דאיירי בבית הבד נקט ליה שמן המשתייר בזויות הבד תחת הטעינה והוא ניתן לבדדין וכן מחצלות של בדדין שמכסין בהן את הזיתים:",
+   "en": "<b>Oil of the olive-press workers</b> – because it is speaking of the olive press, it mentions it: the oil that remains in the corners of the press under the load, and it is given to the olive-press workers; and likewise the mats of the olive-press workers, with which they cover the olives.",
+   "h": "0ca07d9c"
+  },
+  "19b:4:2": {
+   "he": "רב אסר - לטלטולי משום מוקצה דרב סבר כר' יהודה במוקצה ושמואל סבר כר\"ש דלית ליה מוקצה והכי אמרינן במי שהחשיך:",
+   "en": "<b>Rav forbade</b> – moving them, because of <i>muktze</i>; for Rav holds in accordance with Rabbi Yehuda regarding <i>muktze</i>, and Shmuel holds in accordance with Rabbi Shimon, who does not hold [the prohibition of] <i>muktze</i>; and so we say in [the chapter] <i>Mi SheHeḥshikh</i>.",
+   "h": "e07787ab"
+  },
+  "19b:4:3": {
+   "he": "כרכי דזוזי - זוג של מחצלות שמכסים בהן את פרגמטיא של ספינה וזוזי לשון זוג לפי שהן שתים ועשויות כאהל ובתשובות הגאונים מצאתי כרכי דזיווי ומפרש שהוא לשון ספינה בלשון ארמי:",
+   "en": "<b>Pairs of mats</b> – a pair of mats with which they cover the merchandise of a ship. And <i>zuzei</i> is an expression of pair, because they are two and made like a tent. And in the responsa of the Ge’onim I found <i>karkhei de-zivei</i>, and they explain that it is an expression of ship in the Aramaic language.",
+   "h": "33121fed"
+  },
+  "19b:4:4": {
+   "he": "עז - העומדת לחלבה:",
+   "en": "<b>A goat</b> – that stands for its milk.",
+   "h": "5a8f29b1"
+  },
+  "19b:4:5": {
+   "he": "וכן רחל - העומדת לגיזתה:",
+   "en": "<b>And likewise a ewe</b> – that stands for its fleece.",
+   "h": "7c29be9c"
+  },
+  "19b:4:6": {
+   "he": "ותורא דרידיא - העומד לחרישה:",
+   "en": "<b>And a plow ox</b> – that stands for plowing.",
+   "h": "2e13a84e"
+  },
+  "19b:4:7": {
+   "he": "ותמרי דעיסקא - העומדין להוליכן לסחורה למקום אחר:",
+   "en": "<b>And dates of business</b> – that stand to be taken for trade to another place.",
+   "h": "a6990c3c"
+  },
+  "19b:4:8": {
+   "he": "פלוגתא דר' יהודה כו' - דלר' יהודה דאית ליה מוקצה בפרק אחרון (דף קנו:) אסור לשוחטן ביום טוב אלא אם כן הזמינן מבעוד יום ולר' שמעון שרו:",
+   "en": "<b>The dispute of Rabbi Yehuda, etc.</b> – for according to Rabbi Yehuda, who holds [the prohibition of] <i>muktze</i> in the last chapter (156b), it is forbidden to slaughter them on a Festival unless he designated them while it was still day; and according to Rabbi Shimon they are permitted.",
+   "h": "352c8a44"
+  },
+  "19b:5:1": {
+   "he": "חרתא - שם מקום:",
+   "en": "<b>Ḥarta</b> – the name of a place.",
+   "h": "270abd61"
+  },
+  "19b:5:2": {
+   "he": "דארגיז - אדם אחד היה אמגושי שבנה לאותה העיר ורב המנונא דר בה ועדיין מערת קבורתו קיימת שם כך מצאתי בתשובה:",
+   "en": "<b>De-Argiz</b> – there was a man, a Magus, who built that city, and Rav Hamnuna lived in it; and his burial cave still exists there. So I found in a responsum.",
+   "h": "ec1346c0"
+  },
+  "19b:5:3": {
+   "he": "והא כר' שמעון סבירא לן - השתא כדלקמן ואמאי שמתיה:",
+   "en": "<b>But we hold in accordance with Rabbi Shimon</b> – now, as below; so why did he excommunicate him?",
+   "h": "2f7b09e3"
+  },
+  "19b:5:4": {
+   "he": "חד מציל - אוכלין ומשקין מפני הדליקה הרבה לחצר המעורבת:",
+   "en": "<b>One saves</b> – much food and drink from the fire, to a courtyard that has an <i>eruv</i>,",
+   "h": "01f00cd1"
+  },
+  "19b:5:5": {
+   "he": "בחד מנא - כדתנן מצילין סל מלא ככרות ואע\"ג שיש בו מאה סעודות:",
+   "en": "<b>In one vessel</b> – as we learned: they save a basket full of loaves, even though it has a hundred meals in it.",
+   "h": "6764d23d"
+  },
+  "19b:5:6": {
+   "he": "וחד מציל בארבע וחמש מאני - אלא שמקפלן כולן לתוך כלי גדול ונושאן בפעם אחת:",
+   "en": "<b>And one saves in four or five vessels</b> – only he gathers them all into a large vessel and carries them at once.",
+   "h": "24634450"
+  },
+  "19b:5:7": {
+   "he": "וקא מיפלגי כו' - בפרק כל כתבי הקדש:",
+   "en": "<b>And they disagree, etc.</b> – in the chapter <i>Kol Kitvei HaKodesh</i>.",
+   "h": "d52d32b2"
+  },
+  "19b:6:1": {
+   "he": "מתני' חררה - עוגת רצפים (מלכים א י״ט:ו׳) פוגאר\"ה בלע\"ז:",
+   "en": "<b>Mishna: A flat cake</b> – a cake [baked on] hot stones (I Kings 19:6), (Old French: <i>fogace</i>).",
+   "h": "fbba2553"
+  },
+  "19b:6:2": {
+   "he": "יקרמו - כמו קרום קרושטי\"ן בלע\"ז:",
+   "en": "<b>Form a crust</b> – like a crust, (Old French: <i>crostine</i>).",
+   "h": "328de766"
+  },
+  "19b:6:3": {
+   "he": "התחתון - מפרש בגמרא:",
+   "en": "<b>The bottom</b> – it explains in the Gemara.",
+   "h": "8667afac"
+  },
+  "19b:6:4": {
+   "he": "משלשלין את הפסח כו' - והוא נצלה והולך משתחשך ואע\"ג דבעלמא אין צולין כדאמרן הכא שרי דבני חבורה זריזין הן ומדכרי אהדדי ולא אתו לחתויי בגחלים:",
+   "en": "<b>They lower the Paschal offering, etc.</b> – and it goes on roasting once it has grown dark. And even though elsewhere one may not roast, as we said, here it is permitted; for the members of the group are diligent and remind one another, and they will not come to rake the coals.",
+   "h": "1e6f399b"
+  },
+  "19b:6:5": {
+   "he": "ומאחיזין את האור - מעט מעט בעצים של מדורת בית המוקד שהיתה בעזרה והיא מתבערת והולכת משתחשך ולא חיישינן שמא יהו כהנים צריכין להבעירה משתחשך כדמפרש בגמרא:",
+   "en": "<b>And they kindle the fire</b> – little by little, with the wood of the bonfire of the Chamber of the Hearth that was in the courtyard; and it goes on burning once it has grown dark. And we are not concerned lest the priests need to kindle it once it has grown dark, as it explains in the Gemara.",
+   "h": "ea0b5def"
+  },
+  "19b:6:6": {
+   "he": "בית המוקד - לשכה גדולה היא שהכהנים מתחממין שם במדורת אש הנסקת תמיד מפני שמהלכין יחפים על רצפת שיש בעזרה כדאמרי' בזבחים (פ\"ב דף כד.) הואיל ורצפה מקודשת דכתיב ביום ההוא קדש המלך את תוך החצר וכלי שרת מקודשין דכתיב וימשחם ויקדש אותם מה כלי שרת לא יהא דבר חוצץ בינו לבין כלי שרת אף רצפה לא יהא דבר חוצץ בינו לבין הרצפה:",
+   "en": "<b>The Chamber of the Hearth</b> – it is a large chamber where the priests warm themselves at a bonfire that is constantly kindled, because they walk barefoot on the marble floor in the courtyard, as we say in Zevaḥim (chapter 2, 24a): since the floor is sanctified, as it is written: “On that day the king sanctified the middle of the courtyard”; and the service vessels are sanctified, as it is written: “and he anointed them and sanctified them.” Just as with service vessels, nothing should interpose between him and the service vessels, so too with the floor, nothing should interpose between him and the floor.",
+   "h": "4d23c05b"
+  }
+ },
+ "review": {
+  "18a:5:3": "Old French gloss נייל״ר rendered as nieler – check",
+  "18a:5:4": "Old French gloss לוז״א left in Hebrew – check",
+  "18a:7:5": "Old French gloss איימ״א rendered as aim – check",
+  "19b:6:1": "Old French gloss פוגאר״ה rendered as fogace – check",
+  "19b:6:2": "Old French gloss קרושטי״ן rendered as crostine – check",
+  "18a:1:3": "long explanation (pressing olives/grapes) – check",
+  "19b:3:3": "two readings (דיכה/שחיקה/סחיטה) – check"
+ }
+}

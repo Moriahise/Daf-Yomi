@@ -1,0 +1,491 @@
+{
+ "work": "rashi",
+ "masechet": "shabbat",
+ "teil": 7,
+ "range": "14-15",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-12",
+ "source": {
+  "title": "Rashi on Shabbat",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "14a:1:1": {
+   "he": "לא מטמו - את התרומה להיות שניה והיא תחזור ותפסול אחרים:",
+   "en": "<b>They do not render impure</b> – the <i>teruma</i>, to be second-degree, so that it would then disqualify others.",
+   "h": "261c2d82"
+  },
+  "14a:1:2": {
+   "he": "האוכל אוכל ראשון - נעשה גופו ראשון ומטמא את התרומה להיות שנייה והיא תחזור ותפסול שלישי:",
+   "en": "<b>One who eats first-degree food</b> – his body becomes first-degree and renders the <i>teruma</i> impure, to be second-degree, and it then disqualifies a third.",
+   "h": "c1a2a072"
+  },
+  "14a:1:3": {
+   "he": "שני - פוסל ואינו מטמא:",
+   "en": "<b>Second-degree</b> – disqualifies, but does not render impure.",
+   "h": "df2b4fc3"
+  },
+  "14a:1:4": {
+   "he": "שלישי - אינו פוסל תרומה במגעו אבל הקדשים פוסל ובפ\"ב דשחיטת חולין מפרש טעמא דתרוייהו:",
+   "en": "<b>Third-degree</b> – does not disqualify <i>teruma</i> by its touch, but disqualifies consecrated food. And in the second chapter of the slaughtering of non-sacred animals it explains the reason for both of them.",
+   "h": "640d14b8"
+  },
+  "14a:1:5": {
+   "he": "ר' יהושע אומר האוכל אוכל ראשון הוי שני וכן האוכל אוכל שני הוי שני - והתם מפרש טעמא מצינו שהשני עושה שני ע\"י משקין דמשקין אפי' הן שניים נעשין תחלה ועושין מגען שני ואף כאן החמירו בשני לעשות האוכלו כיוצא בו:",
+   "en": "<b>Rabbi Yehoshua says: One who eats first-degree food becomes second-degree, and likewise one who eats second-degree food becomes second-degree</b> – and there it explains the reason: we find that second-degree makes second-degree by means of liquids, for liquids, even if they are second-degree, become first-degree and make what they touch second-degree; and here too they were stringent with second-degree, to make the one who eats it like it.",
+   "h": "3db1f17a"
+  },
+  "14a:1:6": {
+   "he": "שלישי שני לקדש - האוכל אוכל שלישי עושה גופו שני לקדש והתם מפרש טעמא דהאי אוכל שלישי חולין שנעשו על טהרת תרומה הוא וטהרתן טומאה היא אצל הקדש הלכך שמירה דידה לאו שמירה היא לענין קודש וחיישינן באוכל שלישי דידיה דילמא ראשון הוא והאוכלו שני:",
+   "en": "<b>Third-degree – second-degree for consecrated food</b> – one who eats third-degree food makes his body second-degree for consecrated food. And there it explains the reason: that this third-degree food is non-sacred food prepared according to the purity of <i>teruma</i>, and their purity is impurity with respect to consecrated food. Therefore its guarding is not guarding with regard to consecrated food, and we are concerned about his third-degree food, lest it is first-degree, and the one who eats it [becomes] second-degree.",
+   "h": "03c93c7b"
+  },
+  "14a:1:7": {
+   "he": "בחולין שנעשו על טהרת תרומה - כלומר באיזו חולין אתה מוצא אוכל שלישי בחולין שנעשו על טהרת תרומה דאילו חולין גרידא לא משכחת בהו שלישי:",
+   "en": "<b>With non-sacred food prepared according to the purity of <i>teruma</i></b> – that is to say, in which non-sacred food do you find third-degree food? In non-sacred food prepared according to the purity of <i>teruma</i>; for with mere non-sacred food you do not find third-degree.",
+   "h": "137b2553"
+  },
+  "14a:2:1": {
+   "he": "מאי טעמא גזור - באדם האוכל שיהא טמא:",
+   "en": "<b>What is the reason they decreed</b> – regarding a person who eats, that he be impure?",
+   "h": "2b819153"
+  },
+  "14a:2:2": {
+   "he": "ופסיל להו - והתורה הזהירה על התרומה לשמרה בטהרה דכתיב (במדבר י״ח:ח׳) את משמרת תרומתי לפיכך גזרו באוכל אוכלין טמאין שלא יהא רגיל אצל תרומה:",
+   "en": "<b>And he disqualifies them</b> – and the Torah warned about <i>teruma</i>, to guard it in purity, as it is written (Numbers 18:8): “the charge of My <i>terumot</i>.” Therefore they decreed regarding one who eats impure foods, so that he would not be accustomed near <i>teruma</i>.",
+   "h": "7b7709c4"
+  },
+  "14a:3:1": {
+   "he": "הא שכיחא - שאדם שותה עם אכילתו:",
+   "en": "<b>This is common</b> – that a person drinks with his eating.",
+   "h": "fdaa5c77"
+  },
+  "14a:3:2": {
+   "he": "והא לא שכיחא - שיהא אוכל עם שתייתו:",
+   "en": "<b>And this is not common</b> – that he eats with his drinking.",
+   "h": "4869dd23"
+  },
+  "14a:4:1": {
+   "he": "ה\"ג היו טובלין במי מערה סרוחים מכונסין - שיש בה מ' סאה מי גשמים שהם כשרים לכל טמא חוץ מזב לבדו דכתיב ביה מים חיים:",
+   "en": "<b>This is the reading: They would immerse in the water of a cave, putrid and gathered</b> – which has forty <i>se’a</i> of rainwater, which are fit for every impure person except a <i>zav</i> alone, regarding whom “living water” is written.",
+   "h": "440f2e25"
+  },
+  "14a:4:2": {
+   "he": "והיו נותנין עליהן - על גופן מים שאובין להעביר סרחון המקוה:",
+   "en": "<b>And they would put on them</b> – on their bodies, drawn water, to remove the stench of the ritual bath.",
+   "h": "7b30b28b"
+  },
+  "14a:4:3": {
+   "he": "התחילו - הטובלין ועשו השאובין קבע לפיכך גזרו על השאובין טומאה לטמא אדם אחר טבילתו אבל אין מטמא שום אוכל ומשקה אלא אם כן נטמאו בשרץ:",
+   "en": "<b>They began</b> – those who immersed, and they made the drawn [water] fixed. Therefore they decreed impurity on drawn water, to render a person impure after his immersion; but it does not render impure any food or liquid unless they became impure through a creeping animal.",
+   "h": "58191edc"
+  },
+  "14a:5:1": {
+   "he": "לא אלו - דמקוה לבדה מטהרין אלא אלו ואלו מטהרין דמתוך שהורגלו הכל בכך לא היו יודעין שלהעביר הזוהמא היו השאובין באין אלא לטהר:",
+   "en": "<b>Not these</b> – that the ritual bath alone purifies, but both these and those purify; for since everyone became accustomed to this, they did not know that the drawn water came to remove the filth, [but thought] to purify.",
+   "h": "1e9213b6"
+  },
+  "14a:5:2": {
+   "he": "מאי נפקא לן מינה - כיון שכולן טובלין תחלה במקוה מאי איכפת לרבנן אם עשאוה הטובלין קבע אחר טבילה:",
+   "en": "<b>What practical difference is there for us?</b> – since all of them immerse first in the ritual bath, what does it matter to the Rabbis if the immersers made it fixed after immersion?",
+   "h": "e28faa23"
+  },
+  "14a:5:3": {
+   "he": "אלא אלו מטהרין - וחיישינן דילמא אתי לבטולי תורת מקוה וטובלין בשאובין והתורה אמרה אך מעין ובור מקוה מים וגו' (ויקרא י״א:ל״ו):",
+   "en": "<b>Rather, these purify</b> – and we are concerned lest they come to nullify the law of the ritual bath, and immerse in drawn water; and the Torah said: “only a spring or a pit, a gathering of water,” etc. (Leviticus 11:36).",
+   "h": "c2a010cf"
+  },
+  "14a:6:1": {
+   "he": "מ\"ט - הא לאו לאחר טבילה הוה:",
+   "en": "<b>What is the reason?</b> – this is not after immersion!",
+   "h": "030b7a6b"
+  },
+  "14a:6:2": {
+   "he": "אי לאו - דגזור אף על הטהור לא קיימא גזירה הבא אחר טבילה דאמרי מ\"ש האי מהאי:",
+   "en": "<b>If not</b> – that they decreed even regarding a pure person, the decree regarding one who comes after immersion would not stand; for they would say: what is the difference between this and that?",
+   "h": "87092656"
+  },
+  "14a:7:1": {
+   "he": "לידי פסידא - עכברים מצויין אצל אוכלין ומפסידים את הספר אבל בחולין לא הוצרכו לגזור דבלאו הכי נמי לא היו נותנין חול אצל קדש:",
+   "en": "<b>To loss</b> – mice are found near foods, and they ruin the book. But regarding non-sacred food they did not need to decree, for even without this they would not put non-sacred near sacred.",
+   "h": "dd2cc6f8"
+  },
+  "14a:8:1": {
+   "he": "עסקניות הן - ונוגעין בבשרו ובמקום טנופת וגנאי לתרומה בכך ונמאס לאוכלין כשנוגע בה בידים מסואבות ורבותינו מפרשים חיישינן שמא נגעו [ידיו] בטומאה [ונטמא] וקשיא לי אם כן ניחוש שמא נגע באב הטומאה ונמצא ראשון ויטמאנה ועוד מאי שנא ידים לחודייהו בכל גופו נגזור לפסול תרומה שמא נגעו ידיו בטומאה ונטמא כל גופו ועוד לא תסגי להו בנטילה אלא בטבילה:",
+   "en": "<b>They are busy</b> – and they touch his flesh and a place of filth, and it is a disgrace for <i>teruma</i>, and it becomes disgusting to those who eat [it] when he touches it with defiled hands. And our teachers explain: we are concerned lest [his hands] touched impurity [and became impure]. And it is difficult for me: if so, let us be concerned lest he touched a primary source of impurity and turns out to be first-degree, and renders it impure! And further, why are the hands alone different? Let us decree regarding his whole body to disqualify <i>teruma</i>, lest his hands touched impurity and his whole body became impure! And further, washing would not suffice for them, but [only] immersion.",
+   "h": "ad61d988"
+  },
+  "14a:8:2": {
+   "he": "ספר תורה ערום - אלא על ידי מטפחת:",
+   "en": "<b>A Torah scroll naked</b> – but [only] by means of a cloth.",
+   "h": "d0d572e7"
+  },
+  "14a:9:1": {
+   "he": "אילימא הא - דסתם ידים גזור ברישא:",
+   "en": "<b>If we say this</b> – that they decreed regarding ordinary hands first,",
+   "h": "91f4f3bd"
+  },
+  "14b:1:1": {
+   "he": "הא תו למה לי - הך מי נפקא מכלל סתם ידים:",
+   "en": "<b>Why do I need this further?</b> – does this not emerge from the general [law] of ordinary hands?",
+   "h": "c2ac23e0"
+  },
+  "14b:1:2": {
+   "he": "אלא הא גזור ברישא - דסתם ידים לא גזרו (סמוך) לנטילתן מגע לתרומה:",
+   "en": "<b>Rather, this they decreed first</b> – that regarding ordinary hands they did not decree, (close) to their washing, [regarding] touching <i>teruma</i>.",
+   "h": "b22b4b7d"
+  },
+  "14b:2:1": {
+   "he": "ובא השמש וטהר - ומקמי הכא לא ואוקמינן להאי קרא בתרומה ביבמות בפרק הערל (יבמות ד' עד:) ואפילו לנגיעה אשכחן קרא התם כל כלי אשר יעשה מלאכה בהם במים וגו' והאי נגיעה היא ובעינן הערב שמש אלמא פסיל בנגיעה דאי לא פסיל למאי קרי ליה וטהר השתא מכלל דמעיקרא לא הוי טהור גמור והאי כלי לאו בר אכילה הוא ומיהו טמויי לא מטמינן דהא לאו טמא איקרי:",
+   "en": "<b>“And the sun sets and he is pure”</b> – but before this, no. And we establish this verse regarding <i>teruma</i>, in Yevamot, in the chapter <i>HeArel</i> (Yevamot 74b). And even for touching we find a verse there: “every vessel with which work is done, in water,” etc.; and this is touching, and we require sunset. Evidently he disqualifies by touching; for if he did not disqualify, why does it call him “pure” now? By implication, at first he was not completely pure. And this vessel is not something eaten. But rendering impure, we do not render impure, for he is not called impure.",
+   "h": "e3fea13c"
+  },
+  "14b:2:2": {
+   "he": "סמי מכאן - הסר מכאן:",
+   "en": "<b>Remove from here</b> – take away from here.",
+   "h": "364bde34"
+  },
+  "14b:3:1": {
+   "he": "מחמת שרץ - שנטמאו בשרץ:",
+   "en": "<b>Because of a creeping animal</b> – that became impure through a creeping animal.",
+   "h": "0da82a0e"
+  },
+  "14b:3:2": {
+   "he": "דאורייתא היא - שהמשקין ראשון והאוכל שני ופוסל תרומה להיות שלישי:",
+   "en": "<b>It is by Torah law</b> – that the liquids are first-degree and the food second-degree, and it disqualifies <i>teruma</i> to be third-degree.",
+   "h": "1eb3e121"
+  },
+  "14b:3:3": {
+   "he": "דכתיב וכל משקה וגו' - ואע\"ג דהאי במשקין הבאין מחמת אויר כלי חרס כתיב דהא כתיב לעיל מיניה כל אשר בתוכו יטמא מכל האוכל כלומר אם יש בתוכו אוכלין או משקין והני שניים נינהו שהכלי היה ראשון והם שניים ואוכל הנוגע בהן אינו פוסל את התרומה (א\"ה) הא גמרינן משקין הבאין מחמת שרץ מנייהו בק\"ו ובפ\"ק דפסחים (דף יח:) וכיון דמקבלי טומאה מדאורייתא ממילא עבדי לאוכל שני דהכי גמרינן סדר טומאה התם דמשקה מטמא אוכל ואוכל משקה דלא משכחת רביעי בקדש אלא בהכי דהא אין טומאה עושה כיוצא בה לא להיות אוכל מטמא אוכל ולא משקה מטמא משקה ולא אוכל ומשקה מטמאין כלים דאין כלי מיטמא אלא באב הטומאה:",
+   "en": "<b>As it is written: “And every liquid,” etc.</b> – and even though this is written regarding liquids that come because of the airspace of an earthenware vessel – for it is written before it: “whatever is inside it shall be impure, of all food,” that is to say, if there are foods or liquids inside it, and these are second-degree, for the vessel was first-degree and they are second-degree, and food that touches them does not disqualify <i>teruma</i> – we derive liquids that come because of a creeping animal from them by <i>a fortiori</i> [inference], in the first chapter of Pesaḥim (18b). And since they receive impurity by Torah law, they automatically make food second-degree; for so we derive the order of impurity there: that liquid renders food impure, and food [renders] liquid [impure]; for you do not find fourth-degree in consecrated food except in this way. For impurity does not make its like: neither food rendering food impure, nor liquid rendering liquid impure; nor do food and liquid render vessels impure, for a vessel becomes impure only through a primary source of impurity.",
+   "h": "7ec1c602"
+  },
+  "14b:3:4": {
+   "he": "מחמת ידים - לפני נטילה דגזרו רבנן בידים וכן בשאר כל פוסלי תרומה השנויין לטמא משקין להיות תחלה:",
+   "en": "<b>Because of hands</b> – before washing, for the Rabbis decreed regarding hands; and likewise with all the other [things] that disqualify <i>teruma</i>, which are taught [as] rendering liquids impure to be first-degree.",
+   "h": "19e57ac9"
+  },
+  "14b:3:5": {
+   "he": "גזירה משום משקין הבאים מחמת שרץ - דאשכחן בהן שהן ראשונים דאורייתא והא דגזור בכל טומאת משקין להיות תחלה ולא גזור נמי באוכלין גזירה משום אוכל הבא מחמת שרץ היינו טעמא דאחמיר רבנן במשקין משום דעלולין לקבל טומאה שאינן צריכין תיקון הכשר להביאן לידי טומאה אבל אוכלין צריכין תיקון נתינת מים להכשירן לקבלת טומאה כל הכשר שבש\"ס לשון תיקון:",
+   "en": "<b>A decree because of liquids that come because of a creeping animal</b> – for we find regarding them that they are first-degree by Torah law. And that they decreed regarding all impurity of liquids that they be first-degree, and did not also decree regarding foods – a decree because of food that comes because of a creeping animal – this is the reason: the Rabbis were stringent with liquids because they are prone to receive impurity, for they do not need the preparation of rendering susceptible to bring them to impurity; but foods need the preparation of putting water [on them] to render them susceptible to receive impurity. Every <i>hekhsher</i> in the Talmud is an expression of preparation.",
+   "h": "5632eee4"
+  },
+  "14b:4:1": {
+   "he": "משקה הזב - היוצא ממנו רוקו וזוב ומימי רגליו:",
+   "en": "<b>The liquid of a <i>zav</i></b> – that comes out of him: his saliva, and discharge, and his urine.",
+   "h": "f571fd26"
+  },
+  "14b:4:2": {
+   "he": "וכי ירוק הזב וגו' - וכבס בגדיו אלמא אב הטומאה הוא לטמא אדם ובגדים דהיינו כלים ושאר משקין היוצאין ממנו גמרינן מרוק מה רוק מתאסף תחלה ואח\"כ יוצא אף כל מתעגל ויוצא כגון מימי רגליו:",
+   "en": "<b>“And if the <i>zav</i> spits,” etc.</b> – “and he shall wash his garments”; evidently it is a primary source of impurity, to render a person and garments, that is, vessels, impure. And the other liquids that come out of him we derive from saliva: just as saliva gathers first and afterward comes out, so too anything that gathers and comes out, for example his urine.",
+   "h": "a1eca8f4"
+  },
+  "14b:4:3": {
+   "he": "מה שביד טהור טמאתי לך - אינו צריך כאן דטומאת משא ילפינן מיניה לרוק במסכת נדה (פ\"ז דף נה:):",
+   "en": "<b>What is in the hand of the pure I rendered impure for you</b> – it is not needed here; for we derive impurity by carrying from it for saliva, in tractate Nidda (chapter 7, 55b).",
+   "h": "8a3d0400"
+  },
+  "14b:4:4": {
+   "he": "אלא בבאין מחמת שרץ - דלאו אב הטומאה הן והכלי אינו מקבל טומאה אלא מאב הטומאה כדתניא בפסחים (דף כ.) יכול יהו כל הכלים מיטמאים מאויר כלי חרס ת\"ל מכל האוכל וגו' אוכל ומשקה מיטמא מאויר כלי חרס כו' אלמא לא אתי כלי טמא ומטמא ליה וכ\"ש אוכל ומשקה וגזור רבנן דליטמא לענין תרומה משום משקה זב וזבה שהן אב הטומאה:",
+   "en": "<b>Rather, with those that come because of a creeping animal</b> – for they are not a primary source of impurity, and a vessel receives impurity only from a primary source of impurity, as it is taught in Pesaḥim (20a): I might have thought all vessels become impure from the airspace of an earthenware vessel; the verse states: “of all food,” etc. – food and liquid become impure from the airspace of an earthenware vessel, etc. Evidently an impure vessel does not come and render it impure, and all the more so food and liquid. And the Rabbis decreed that it become impure with regard to <i>teruma</i>, because of the liquid of a <i>zav</i> and a <i>zava</i>, which are a primary source of impurity.",
+   "h": "2f08c75d"
+  },
+  "14b:5:1": {
+   "he": "על ארץ העמים - ומשום ספק קברות שלהן דנכרי מטמא במגע ובמשא ואהל לרבנן ולרבי שמעון נמי דאמר אין מטמאין באהל מטמאין הן במגע ובמשא ורקב:",
+   "en": "<b>On the land of the nations</b> – and because of the doubt of their graves; for a gentile renders impure by touch, by carrying and by tent according to the Rabbis; and according to Rabbi Shimon too, who says they do not render impure by tent, they render impure by touch and by carrying and by decomposed matter.",
+   "h": "05101a0b"
+  },
+  "14b:5:2": {
+   "he": "ועל כלי זכוכית - דלא כתיב באורייתא טומאה:",
+   "en": "<b>And on glass vessels</b> – for impurity is not written [regarding them] in the Torah.",
+   "h": "dc1559ee"
+  },
+  "14b:5:3": {
+   "he": "תיקן כתובה - שיהא כותב לה כל נכסי אחראין לכתובה לפי שהיה מייחד לה כתובתה וכשהיה כועס עליה אומר לה טלי כתובתיך וצאי בכתובות בסוף האשה שנפלו (כתובות דף פב:):",
+   "en": "<b>He instituted the <i>ketuba</i></b> – that he should write for her: all my property is surety for the <i>ketuba</i>; because he would set aside her <i>ketuba</i> for her, and when he became angry with her he would say to her: take your <i>ketuba</i> and go out. In Ketubot, at the end of [the chapter] <i>HaIsha SheNaflu</i> (Ketubot 82b).",
+   "h": "80d75cd0"
+  },
+  "14b:5:4": {
+   "he": "וגזרו טומאה על כלי מתכות - לקמן מפרש:",
+   "en": "<b>And they decreed impurity on metal vessels</b> – below it explains.",
+   "h": "11783665"
+  },
+  "14b:6:1": {
+   "he": "שמאי וסיעתו כו' - והם עצמן היו עם תלמידיהם במחלוקת של י\"ח דבר:",
+   "en": "<b>Shammai and his company, etc.</b> – and they themselves were with their students in the dispute of the eighteen matters.",
+   "h": "c474fae1"
+  },
+  "14b:6:2": {
+   "he": "ובי\"ח דבר נחלקו - כלומר אותם י\"ח שגזרו במחלוקת היו אלא שנמנו ונמצאו ב\"ש רבים:",
+   "en": "<b>And regarding eighteen matters they disagreed</b> – that is to say, those eighteen that they decreed were in dispute; only they voted and Beit Shammai were found to be more numerous.",
+   "h": "c52ac6b3"
+  },
+  "14b:6:3": {
+   "he": "שלשה מקומות - לקמן מפרש:",
+   "en": "<b>Three places</b> – below it explains.",
+   "h": "71be534e"
+  },
+  "14b:6:4": {
+   "he": "לתלות - תרומה על מגען לא אוכלין ולא שורפין:",
+   "en": "<b>To suspend</b> – <i>teruma</i> on their touch, neither eating nor burning [it].",
+   "h": "6961f798"
+  },
+  "14b:6:5": {
+   "he": "לשריפה - שיהיו שורפין תרומה עליהן:",
+   "en": "<b>For burning</b> – that they burn <i>teruma</i> because of them.",
+   "h": "a92c824d"
+  },
+  "14b:7:1": {
+   "he": "שלמה גזר - דכתיב (קהלת י״ב:ט׳) ואיזן וחקר שעשה אזנים לתורה כלומר סייג והרחקה ככפיפה זו שנוטלין אותה באזנים ואין נוגעין בה:",
+   "en": "<b>Solomon decreed</b> – as it is written (Ecclesiastes 12:9): “and he weighed [<i>izen</i>] and sought out,” that he made handles [<i>oznayim</i>] for the Torah; that is to say, a fence and a distancing, like this basket that they take by the handles without touching it.",
+   "h": "dee3f760"
+  },
+  "14b:7:2": {
+   "he": "עירובין - אזנים להוצאת שבת שאסור להוציא מרשותו לרשות חבירו ואע\"פ ששניהם רה\"י:",
+   "en": "<b><i>Eruvin</i></b> – handles for carrying out on Shabbat; that it is forbidden to carry out from his domain to his fellow’s domain, even though both of them are a private domain.",
+   "h": "358fb6fd"
+  },
+  "15a:2:1": {
+   "he": "ולמחר הושוו - שחזרו בהן ב\"ה:",
+   "en": "<b>And the next day they were made equal</b> – for Beit Hillel retracted.",
+   "h": "8328383b"
+  },
+  "15a:3:1": {
+   "he": "קב ומחצה - ירושלמי' שהן ז' לוגין וביצה וחומש ביצה למדה מדברית והוא עומר לגלגולת עשירית האיפה שחייב בחלה כדכתיב עריסותיכם כדי עיסת מדבר והוסיפו שתות בירושלים נמצא שש מדבריות נכנסות בחמש ירושלמיות ולוג הנשאר וביצה וחומש ביצה עולין ללוג ירושלמי שהלוג מדברי ששה ביצים נכנסין בחמשה ביצים גדולים נמצא הלוג חסר ביצה גדולה תן ביצה וחומש ביצה תחת ביצה גדולה שהחומש הוא שתות מלבר [נוסף] על הביצה נמצאו ששה ביצים גדולים שהן לוג גדול הרי הן ששה לוגים ירושלמי' דהן קב ומחצה:",
+   "en": "<b>A <i>kav</i> and a half</b> – of Jerusalem [measure], which are seven <i>log</i>, an egg and a fifth of an egg, in the measure of the wilderness. And this is an <i>omer</i> per head, a tenth of an <i>efa</i>, which is obligated in <i>ḥalla</i>, as it is written: “your dough” – enough for the dough of the wilderness. And they added a sixth in Jerusalem; it turns out that six of the wilderness go into five of Jerusalem. And the <i>log</i> that remains, and an egg and a fifth of an egg, amount to a Jerusalem <i>log</i>; for the wilderness <i>log</i> is six eggs, which go into five large eggs; it turns out that the <i>log</i> lacks a large egg. Put an egg and a fifth of an egg in place of a large egg, for the fifth is a sixth [counted] from outside, [added] to the egg; it turns out there are six large eggs, which are a large <i>log</i>. Thus they are six Jerusalem <i>log</i>, which are a <i>kav</i> and a half.",
+   "h": "52bd9d8e"
+  },
+  "15a:3:2": {
+   "he": "משהגדילו המדות - היא מדת צפורי שעודפ' שתות על ירושלמית נמצאו הו' לוגין ה':",
+   "en": "<b>Once the measures were enlarged</b> – that is the measure of Tzippori, which exceeds the Jerusalem one by a sixth; it turns out that the six <i>log</i> are five.",
+   "h": "8b3070b7"
+  },
+  "15a:3:3": {
+   "he": "ה' רבעים - לוגין שהן רביעית הקב:",
+   "en": "<b>Five quarters</b> – <i>log</i>, which are a quarter of a <i>kav</i>.",
+   "h": "7440549a"
+  },
+  "15a:3:4": {
+   "he": "חמשה ועוד חייבין - דסבר ר' יוסי מדה מדברית היו ביצים גדולים משלנו והכי נמי א\"ר יוסי בעירובין בפרק כיצד משתתפין (עירובין דף פג:) כמה שיעור חצי פרס שני ביצים שוחקות והתם מפרש האי ועוד אחד מכ' בביצה לכל ביצה:",
+   "en": "<b>Five and a bit are obligated</b> – for Rabbi Yosei holds that the wilderness measure had eggs larger than ours. And so Rabbi Yosei also said in Eruvin, in the chapter <i>Keitzad Mishtatfin</i> (Eruvin 83b): how much is the measure of half a <i>peras</i>? Two eggs less a bit. And there it explains this “bit”: one twentieth of an egg for each egg.",
+   "h": "e0b43a8c"
+  },
+  "15a:4:1": {
+   "he": "הין - י\"ב לוג:",
+   "en": "<b>A <i>hin</i></b> – twelve <i>log</i>.",
+   "h": "65e3e03f"
+  },
+  "15a:4:2": {
+   "he": "פוסלין - אם נפלו לתוכן קודם שנשלם אבל אם נשלם שוב אינו נפסל ואפילו המשיך לתוכן אחרי כן אלף סאה:",
+   "en": "<b>Disqualify</b> – if they fell into it before it was completed; but if it was completed, it is no longer disqualified, even if he afterward drew into it a thousand <i>se’a</i>.",
+   "h": "8d23c03d"
+  },
+  "15a:4:3": {
+   "he": "שחייב אדם כו' - כלומר הין אינו לשון משנה אלא לשון תורה אלא כך שמעה מפי שמעיה ואבטליון ורבותי מפרשין [בלשון] משה רבינו ולבי מגמגם שהרי בכמה מקומות לא הקפיד על כך:",
+   "en": "<b>For a person is obligated, etc.</b> – that is to say, <i>hin</i> is not the language of the Mishna but the language of the Torah; but so he heard it from the mouth of Shemaya and Avtalyon. And my teachers explain: [in the language of] Moses our teacher. And my heart hesitates, for in several places he was not particular about this.",
+   "h": "21b7f131"
+  },
+  "15a:4:4": {
+   "he": "שני גרדיים משער האשפות - במסכת עדיות מפ' למה הוזכר שם אומנותם ושם מקומם לומר שלא ימנע אדם עצמו מבית המדרש שאין לך אומנות פחותה מגרדי שאין מעמידין ממנו לא כהן גדול ולא מלך כדאמרינן בקדושין (דף פב.) ואין שער בירושלים פחות משער האשפות והכריעו בעדותן כל חכמי ישראל:",
+   "en": "<b>Two weavers from the Dung Gate</b> – in tractate Eduyot it explains why their craft and their place were mentioned: to say that a person should not keep himself away from the study hall; for there is no craft lower than a weaver, from whom they appoint neither a High Priest nor a king, as we say in Kiddushin (82a); and there is no gate in Jerusalem lower than the Dung Gate; and all the Sages of Israel decided according to their testimony.",
+   "h": "6eaeb410"
+  },
+  "15a:5:1": {
+   "he": "כל הנשים - הרואות דם:",
+   "en": "<b>All women</b> – who see blood:",
+   "h": "cbfe3d45"
+  },
+  "15a:5:2": {
+   "he": "דיין שעתן - לטמא טהרות משעת ראייתן ואילך:",
+   "en": "<b>Their time suffices for them</b> – to render pure items impure from the time of their sighting onward.",
+   "h": "aa2400a0"
+  },
+  "15a:5:3": {
+   "he": "מפקידה לפקידה - למפרע בדקה היום ומצאתה טהורה ובדקה לסוף שבוע ומצאתה טמאה חוששין למגעה מבדיקה ראשונה ואילך שמא עם סילוק ידיה ראתה:",
+   "en": "<b>From examination to examination</b> – retroactively: she examined herself today and found herself pure, and examined herself at the end of a week and found herself impure – we are concerned about her touch from the first examination onward, lest she saw as soon as her hands were removed.",
+   "h": "be509b2b"
+  },
+  "15a:5:4": {
+   "he": "מעת לעת ממעט על יד מפקידה לפקידה - שני זמנים הוזכרו בה למפרע להלך אחר הקל שבהן אם מפקידה לפקידה יתר על מעת לעת הלך אחר מעת לעת ואם מעת לעת יתר על מפקידה לפקידה הלך אחר הפקידה:",
+   "en": "<b>Twenty-four hours reduces from [the period] from examination to examination</b> – two periods are mentioned regarding her retroactively, to follow the lenient one of them: if from examination to examination is more than twenty-four hours, follow twenty-four hours; and if twenty-four hours is more than from examination to examination, follow the examination.",
+   "h": "f4303ded"
+  },
+  "15a:5:5": {
+   "he": "ממעט על יד - ממעט אחריו:",
+   "en": "<b>Reduces</b> – reduces after it.",
+   "h": "3bb86a46"
+  },
+  "15a:6:1": {
+   "he": "לסמוך - פלוגתא היא דב\"ש וב\"ה גבי מביאין נדרים ונדבות וסומכין ביום טוב:",
+   "en": "<b>To lean</b> – it is a dispute of Beit Shammai and Beit Hillel regarding bringing vow offerings and gift offerings and leaning [on them] on a Festival.",
+   "h": "c349cbfc"
+  },
+  "15a:6:2": {
+   "he": "כי קאמר רב הונא היכא דליכא פלוגתא דרבוותא - שלש מקומות שאמר רב הונא לא נחלקו בהן רבותיהן הראשונים אבל סמיכה כל האבות ב\"ד והנשיאים מיוסי בן יועזר עד הלל נחלקו בה במסכת חגיגה:",
+   "en": "<b>When Rav Huna said, it was where there is no dispute of their teachers</b> – the three places that Rav Huna said, their first teachers did not disagree about them. But leaning – all the fathers of the court and the <i>nesi’im</i>, from Yosei ben Yo’ezer until Hillel, disagreed about it, in tractate Ḥagiga.",
+   "h": "7898f190"
+  },
+  "15a:7:1": {
+   "he": "הבוצר - ענבים לדורכן בגת דאילו הבוצר לצימוקין משקה היוצא מהם אין מכשירים דלא ניחא ליה:",
+   "en": "<b>One who harvests</b> – grapes, to tread them in the winepress; for one who harvests for raisins, the liquid that comes out of them does not render susceptible, for he is not pleased [with it].",
+   "h": "fdfdd30a"
+  },
+  "15a:7:2": {
+   "he": "שמאי אומר הוכשרו - ביין הנדלף מהן על גביהן ואע\"ג דאזיל לאיבוד לארץ ששותת מן הסלים גזירה שמא יבצרנו בקופות מזופפות כדמפרש לקמיה (דף יז.):",
+   "en": "<b>Shammai says: They have been rendered susceptible</b> – by the wine that drips from them onto them, even though it goes to waste on the ground, for it flows from the baskets – a decree lest he harvest them in tarred baskets, as it explains below (17a).",
+   "h": "4a17ffbb"
+  },
+  "15a:7:3": {
+   "he": "הא שתיק ליה הלל - ולא עמד במחלוקתו כדתניא בפרקין (שם) אותו היום היה הלל כפוף כו':",
+   "en": "<b>But Hillel was silent about it</b> – and he did not stand in his dispute, as it is taught in our chapter (ibid.): that day Hillel was humbled, etc.",
+   "h": "caebb6a6"
+  },
+  "15a:9:1": {
+   "he": "המלכות - הרשעה רומי:",
+   "en": "<b>The government</b> – the wicked [government of] Rome.",
+   "h": "e62d87cd"
+  },
+  "15a:9:2": {
+   "he": "פשטה - התחילו לכובשן:",
+   "en": "<b>Spread out</b> – they began to conquer them.",
+   "h": "2e9bc1b9"
+  },
+  "15a:10:1": {
+   "he": "הלל ושמעון - רבן שמעון בנו של הלל היה:",
+   "en": "<b>Hillel and Shimon</b> – Rabban Shimon was the son of Hillel.",
+   "h": "65abfee9"
+  },
+  "15a:10:2": {
+   "he": "ורבן גמליאל - הוא רבן גמליאל הזקן:",
+   "en": "<b>And Rabban Gamliel</b> – he is Rabban Gamliel the Elder.",
+   "h": "56859af4"
+  },
+  "15a:10:3": {
+   "he": "ושמעון - הוא רבי שמעון הנהרג עם הרוגי מלכות והוא היה אביו של ר\"ג דצעריה לרבי יהושע בן חנניה (ברכות פ\"ד דף כז:) ושעשה מחלוקת עם ר\"א בן הורקנוס (ב\"מ פ\"ד דף נט:):",
+   "en": "<b>And Shimon</b> – he is Rabbi Shimon who was killed with those killed by the government; and he was the father of Rabban Gamliel who distressed Rabbi Yehoshua ben Ḥananya (Berakhot, chapter 4, 27b), and who made a dispute with Rabbi Eliezer ben Hyrcanus (Bava Metzia, chapter 4, 59b).",
+   "h": "bb42d61b"
+  },
+  "15a:10:4": {
+   "he": "בפני הבית - בעוד הבית קיים:",
+   "en": "<b>Before the House</b> – while the Temple was still standing.",
+   "h": "d787cb41"
+  },
+  "15a:10:5": {
+   "he": "ק' שנה - אחרונים שלפני החורבן התחיל נשיאותו של הלל ופרנסו אלו ארבע דורות ק' שנה אלמא הלל קודם לחורבן ק' שנה:",
+   "en": "<b>A hundred years</b> – the last before the destruction: the presidency of Hillel began, and these four generations led for a hundred years. Evidently Hillel was a hundred years before the destruction.",
+   "h": "a4f1bdd1"
+  },
+  "15a:10:6": {
+   "he": "ואילו יוסי בן יועזר - קדים להלל כמה דורות במסכת אבות:",
+   "en": "<b>Whereas Yosei ben Yo’ezer</b> – preceded Hillel by several generations, in tractate Avot.",
+   "h": "aa565fcb"
+  },
+  "15b:1:1": {
+   "he": "אתו אינהו - יוסי ויוסי:",
+   "en": "<b>They came</b> – Yosei and Yosei;",
+   "h": "50361df8"
+  },
+  "15b:1:2": {
+   "he": "גזור אגושא לשרוף - תרומה הנוגעת בגוש העפר:",
+   "en": "<b>They decreed regarding a clod, to burn</b> – <i>teruma</i> that touches the clod of earth,",
+   "h": "4ae5d13a"
+  },
+  "15b:1:3": {
+   "he": "ואאוירא לתלות - תרומה הנכנסת באוירא ואין דבר מפסיק בינתים כגון שידה פרוצה מתחתיה:",
+   "en": "<b>And regarding airspace, to suspend</b> – <i>teruma</i> that enters into the airspace with nothing interposing in between; for example, a chest open at its bottom.",
+   "h": "68dd4a8a"
+  },
+  "15b:4:1": {
+   "he": "ואכתי - אגושא לשרוף באושא גזור:",
+   "en": "<b>And still</b> – regarding a clod, to burn, they decreed in Usha.",
+   "h": "f9ba26df"
+  },
+  "15b:4:2": {
+   "he": "על ספק בית הפרס - כלומר על ספקו של בית הפרס כגון תרומה שנכנסת לבית הפרס דהוא שדה שאבד בה קבר היינו ספק דלא ידעינן אם האהילה על הקבר אם לאו:",
+   "en": "<b>Regarding the doubt of a <i>beit haperas</i></b> – that is to say, regarding the doubt of a <i>beit haperas</i>; for example, <i>teruma</i> that enters a <i>beit haperas</i>, which is a field in which a grave was lost. This is a doubt, for we do not know whether it overhung the grave or not.",
+   "h": "5d465173"
+  },
+  "15b:4:3": {
+   "he": "ועל ספיקו של עפר ארץ העמים - דכל עפר ארץ העמים מספקא לן בקבר של מת:",
+   "en": "<b>And regarding the doubt of the earth of the land of the nations</b> – for regarding all the earth of the land of the nations we are in doubt regarding a grave of a dead person.",
+   "h": "2fadebe5"
+  },
+  "15b:4:4": {
+   "he": "ועל ספיקו של בגדי עם הארץ - דכולהו מספקא לן שמא ישבה עליהם אשתו נדה כדתנן (חגיגה דף יח:) בגדי ע\"ה מדרס לפרושים:",
+   "en": "<b>And regarding the doubt of the garments of an ignoramus</b> – for we are in doubt regarding all of them, lest his menstruating wife sat on them; as we learned (Ḥagiga 18b): the garments of an ignoramus are [impure as] <i>midras</i> for <i>perushim</i>.",
+   "h": "09f1ee6c"
+  },
+  "15b:4:5": {
+   "he": "ועל ספק כלים הנמצאים - דלא ידעינן אם טמאים הן:",
+   "en": "<b>And regarding the doubt of vessels that are found</b> – for we do not know whether they are impure.",
+   "h": "85ed8071"
+  },
+  "15b:4:6": {
+   "he": "ספק רוקין - כל רוקין מספקא לן דדילמא דזב נינהו:",
+   "en": "<b>The doubt of spittle</b> – we are in doubt regarding all spittle, lest it is of a <i>zav</i>.",
+   "h": "f423266f"
+  },
+  "15b:4:7": {
+   "he": "ועל ספק מי רגלי אדם - הך ספק לא דמי להנך דלעיל אלא אפי' מספקא לן אם מי רגלי אדם הן אם מי רגלי בהמה הן דאיכא תרי ספיקי לקולא דאם תמצי לומר דאדם שמא טהור:",
+   "en": "<b>And regarding the doubt of human urine</b> – this doubt is not similar to those above; but even [where] we are in doubt whether it is human urine or animal urine; for there are two doubts toward leniency: for if you say it is human, perhaps he is pure.",
+   "h": "18ac0b72"
+  },
+  "15b:4:8": {
+   "he": "שכנגד מי רגלי בהמה - רבותא אשמעינן דלא תימא מדהני דבהמה הני נמי דבהמה:",
+   "en": "<b>That is opposite animal urine</b> – it teaches us a novelty: that you should not say, since these are of an animal, these too are of an animal.",
+   "h": "f28932b8"
+  },
+  "15b:4:9": {
+   "he": "ודאי מגען וספק טומאתן - יודע ודאי שנגע בהן תרומה אבל אינו יודע אם הם טמאים אם לאו כדמפרש בכולהו:",
+   "en": "<b>Their touch is certain and their impurity is doubtful</b> – he knows for certain that <i>teruma</i> touched them, but he does not know whether they are impure or not, as it explains in all of them.",
+   "h": "584c0a9e"
+  },
+  "15b:5:1": {
+   "he": "שורפים - והיינו אגושא:",
+   "en": "<b>They burn</b> – and this is regarding a clod.",
+   "h": "30ebbc4c"
+  },
+  "15b:6:1": {
+   "he": "באושא התקינו - כמה שנים אחר חורבן כדאמרינן בר\"ה (פ\"ד דף לא.) גבי י' מסעות נסעה שכינה:",
+   "en": "<b>In Usha they instituted</b> – some years after the destruction, as we say in Rosh HaShana (chapter 4, 31a) regarding the ten journeys that the Divine Presence journeyed.",
+   "h": "a56ca3c6"
+  },
+  "15b:7:1": {
+   "he": "ואלו חוצצין - לגבי טבילה: הזפת והמור גרסינן:",
+   "en": "<b>And these interpose</b> – with regard to immersion. “Pitch and myrrh” we read.",
+   "h": "77f9609b"
+  },
+  "15b:7:2": {
+   "he": "בכלי זכוכית - שהן חלקין ואין אדם מקפיד על טיט ודבר אחר הנדבק בהן לפי שנופל מאיליו והני הוא דמדבקי טובא וקפיד עלייהו ואין חוצץ אלא דבר המקפיד עליו:",
+   "en": "<b>On glass vessels</b> – for they are smooth, and a person is not particular about mud and anything else that sticks to them, because it falls off by itself; and these stick a great deal, and he is particular about them. And only something about which one is particular interposes.",
+   "h": "65e19361"
+  },
+  "15b:8:1": {
+   "he": "כגון שנקבו - וטהרו מתורת כלי חרס דכלי חרס שבירתו מטהרתו:",
+   "en": "<b>For example, where they were perforated</b> – and became pure from the law of earthenware vessels; for an earthenware vessel, its breaking purifies it.",
+   "h": "f2bf3c5d"
+  },
+  "15b:8:2": {
+   "he": "והטיף לתוכו אבר - דחשיב ליה ככלי מתכות דכל קבלת טומאתו משום אבר המעמידו הלכך אית ליה טהרה במקוה:",
+   "en": "<b>And he poured lead into it</b> – for it is considered like a metal vessel, for all its receiving of impurity is because of the lead that holds it together; therefore it has purification in a ritual bath.",
+   "h": "12f4098f"
+  },
+  "15b:8:3": {
+   "he": "מטמא - ולא אמרינן בטיל ליה מתורת כלי כשאר כלי חרס הנשבר דקסבר הלך אחר המעמיד ותורת כלי מתכות עליו:",
+   "en": "<b>It renders impure</b> – and we do not say it is nullified from the law of a vessel like other broken earthenware vessels; for he holds: follow that which holds it together, and the law of metal vessels is upon it.",
+   "h": "2eb9fc6c"
+  },
+  "15b:9:1": {
+   "he": "אלא מעתה - הואיל ושוינהו ככלי חרס:",
+   "en": "<b>Rather, now</b> – since they made them equal to earthenware vessels.",
+   "h": "661ec49e"
+  }
+ },
+ "review": {
+  "14a:8:1": "Rashi rejects his teachers' explanation – check",
+  "14b:3:3": "long purity-order explanation – check",
+  "15a:3:1": "measure computation (wilderness vs. Jerusalem log) – check",
+  "15a:4:3": "Rashi doubts his teachers – check"
+ }
+}
