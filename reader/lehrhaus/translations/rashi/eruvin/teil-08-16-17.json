@@ -1,0 +1,587 @@
+{
+ "work": "rashi",
+ "masechet": "eruvin",
+ "teil": 8,
+ "range": "16-17",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-13",
+ "source": {
+  "title": "Rashi on Eruvin",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "16a:1:1": {
+   "he": "עביטין - כר שתחת אוכף הגמל כדמתרגמינן (בראשית ל״א:ל״ד) בכר הגמל בעביטא דגמלא:",
+   "en": "<b>Saddle cushions</b> – a cushion that is under the saddle of a camel, as we translate (Genesis 31:34) “in the camel’s cushion” [in Aramaic] as <i>be’avita degamla</i>.",
+   "h": "8e36dcd6"
+  },
+  "16a:1:2": {
+   "he": "שליפין - משואות:",
+   "en": "<b>Saddlebags</b> – loads.",
+   "h": "383d0cd0"
+  },
+  "16a:1:3": {
+   "he": "קולחות - קלחי ירקות:",
+   "en": "<b>Stalks</b> – stalks of vegetables.",
+   "h": "49de12d7"
+  },
+  "16a:3:1": {
+   "he": "נמצאת אתה אומר כו' - רישא במס' כלאים (פ\"ד משנה ד) תנינן לה:",
+   "en": "<b>It turns out you say, etc.</b> – the first clause we learned in tractate Kilayim (4:4).",
+   "h": "27937ba3"
+  },
+  "16a:3:2": {
+   "he": "כל שהוא פחות מג' - כל גדר העשוי בקנים עומדין פחות מרוחב ג':",
+   "en": "<b>Any that is less than three</b> – any fence made of standing reeds less than three in width:",
+   "h": "9d35636e"
+  },
+  "16a:3:3": {
+   "he": "צריך שלא יהא בין זה לזה ג' כדי שלא יזדקר הגדי בבת ראש - כלומר להדיא בלא עכוב דדקירת גדי מבטל לה מתורת לבוד ואם אין בין זה לזה שלשה אפילו פרוץ מרובה על העומד כגון קנים של שתי אצבעות וריוח ב' טפחים בין זה לזה כשר דכל ריוח פחות מג' אמרי' לבוד וכולו הוי עומד:",
+   "en": "<b>There must not be between this one and that one three, so that a young goat will not leap [through] headlong</b> – that is to say, directly, without hindrance; for the leaping of a goat cancels it from the status of <i>lavud</i>. And if there are not three between this one and that one, even [if] the breached is more than the standing, for example reeds of two fingerbreadths and a space of two handbreadths between this one and that one, it is valid; for [with] any space less than three we say <i>lavud</i>, and all of it is standing.",
+   "h": "fe397d6b"
+  },
+  "16a:4:1": {
+   "he": "ומג' ועד ד' - ולא ד' בכלל:",
+   "en": "<b>And from three up to four</b> – and four not included:",
+   "h": "259b959f"
+  },
+  "16a:4:2": {
+   "he": "צריך שלא יהא בין זה לזה כמלואו - וכל כמה דלא הוי כמלואו אע\"ג דהוי ריוח שלשה כיון דעומד רבה עליו ליכא למימר אתי אוירא דהאי גיסא ודהאי גיסא ומבטל ליה והוו להו פתחים:",
+   "en": "<b>There must not be between this one and that one [a space] equal to its full [width]</b> – and as long as it is not equal to its full [width], even though there is a space of three, since the standing is more than it, one cannot say the air of this side and of that side comes and nullifies it and they are entrances.",
+   "h": "35add2c9"
+  },
+  "16a:4:3": {
+   "he": "ואם היה פרוץ כו' - לקמן מתרץ לה אם היה פרוץ כעומד הוה ליה למיתני:",
+   "en": "<b>And if the breached was, etc.</b> – further on he explains it: “if the breached was equal to the standing” it should have taught.",
+   "h": "461b9ebe"
+  },
+  "16a:4:4": {
+   "he": "אף כנגד העומד אסור - לזרוע דלא אלים עומד בפחות מד' למישרי כנגדו היכא דפרוץ רבה עליו:",
+   "en": "<b>Even opposite the standing it is forbidden</b> – to sow; for standing [portions] less than four are not strong [enough] to permit opposite them where the breached is more than them.",
+   "h": "220d5b11"
+  },
+  "16a:5:1": {
+   "he": "ועד עשר - ועשר בכלל אבל יותר מי' כגון עומד י\"ב או ט\"ו לא מצי למיתני שיעור פירצתו במלואו דאפילו בציר ממלואו דאיכא פירצה יותר מעשרה מיתסר כולו כדתני סיפא:",
+   "en": "<b>And up to ten</b> – and ten included. But more than ten, for example standing of twelve or fifteen, it cannot teach the measure of its breach as “its full [width]”; for even less than its full [width], where there is a breach of more than ten, all of it is forbidden, as the last clause teaches.",
+   "h": "45f32a61"
+  },
+  "16a:5:2": {
+   "he": "כנגד העומד מותר - הואיל והיקף חשוב הוא וה\"ה אם היה פרוץ מרובה ולקמן מתרץ לה הרי כאן שלש מדות במדה ראשונה דקנים פחותים מג' לא קפדינן אמלואו כיון דמלואו לא הוי פירצה שלשה ואפי' איותר ממלואו לא קפדינן עד דאיכא פירצה שלשה ובמדה שניה קפדינן אמלואו דהא איכא שיעור פירצה למיהוי קרוי אויר ואתי אויר המרובה ומבטל לעומד דאפילו כנגדו אינו מתיר ובמדה שלישית דאיכא עומד חשוב אויר לא מבטל לה לגמרי ומתיר מיהא כנגדה:",
+   "en": "<b>Opposite the standing it is permitted</b> – since it is a significant enclosure; and the same is true if the breached was more, and further on he explains it. Thus there are here three measures. In the first measure, of reeds less than three, we are not particular about its full [width], since its full [width] is not a breach of three; and even about more than its full [width] we are not particular, until there is a breach of three. And in the second measure we are particular about its full [width], for there is the measure of a breach to be called air, and the greater air comes and nullifies the standing, so that it does not permit even opposite it. And in the third measure, where there is significant standing, the air does not nullify it entirely, and it permits at least opposite it.",
+   "h": "446d7577"
+  },
+  "16a:5:3": {
+   "he": "ואם היה עומד מרובה כו' - אכולה קאי ואפילו אעומד מג' ועד ד' דהא קתני בה נמי צריך שלא יהא בין זה לזה כמלואו הא בציר ממלואו שרי:",
+   "en": "<b>And if the standing was more, etc.</b> – it refers to all of them, even to the standing from three up to four; for it teaches regarding it too, “there must not be between this one and that one [a space] equal to its full [width],” thus less than its full [width] is permitted.",
+   "h": "c9d9a06a"
+  },
+  "16a:6:1": {
+   "he": "נפרצה ביותר מי' אסור - ואפי' כולו עומד:",
+   "en": "<b>[If] it was breached by more than ten, it is forbidden</b> – even [if] all of it is standing.",
+   "h": "13eb4128"
+  },
+  "16a:6:2": {
+   "he": "היו שם קנים הדוקרנין - משופין כדקר נעוצין בארץ ועשה להן פאה קלועה מלמעלה מזה לזה:",
+   "en": "<b>[If] there were pointed reeds there</b> – sharpened like a point, inserted in the ground, and he made a braided strip for them above, from this one to that one:",
+   "h": "00f1e648"
+  },
+  "16a:6:3": {
+   "he": "אפי' ביותר מעשר אמות מותר - דצורת הפתח מהניא בכלאים אף ליותר מעשר:",
+   "en": "<b>Even more than ten cubits is permitted</b> – for the form of a doorway helps regarding <i>kilayim</i> even for more than ten.",
+   "h": "eca4b809"
+  },
+  "16a:8:1": {
+   "he": "מאי מלואו נכנס ויוצא - והכי משמע ברייתא כל שהוא ג' ומג' ועד ד' צריך שלא יהא בין זה לזה מילואו נכנס ויוצא שלא יהא פרוץ כעומד בנכנס ויוצא דהוה ליה פרוץ מרובה ואם היה פרוץ מרובה על העומד אף כנגד העומד אסור הואיל והוקף בדבר שאינו חשוב שאין בו רוחב ד':",
+   "en": "<b>What is “its full [width]”? [Where] it goes in and out</b> – and so the <i>baraita</i> implies: any that is three, and from three up to four, there must not be between this one and that one its full [width] going in and out – that the breached should not be equal to the standing [in a way that it] goes in and out, for then the breached is more. And if the breached was more than the standing, even opposite the standing it is forbidden, since it was enclosed with something not significant, which does not have a width of four.",
+   "h": "e2f5a47a"
+  },
+  "16a:12:1": {
+   "he": "איידי דתנא רישא פרוץ מרובה על העומד - אסור דלא סגיא דלא קתני לה לגלויי אמלואו דלאו מצומצם קאמר דקמ\"ל הא כעומד מותר אף כנגד הפרוץ:",
+   "en": "<b>Since it taught in the first clause “the breached more than the standing”</b> – is forbidden; for it could not but teach it, to reveal regarding “its full [width]” that it does not speak of exactness, for it teaches us that [if it is] equal to the standing it is permitted even opposite the breached.",
+   "h": "c2da3366"
+  },
+  "16a:12:2": {
+   "he": "תנא סיפא עומד מרובה על הפרוץ - אע\"ג דלא איצטריך ליה דהא מגופה שמעת מינה דאפי' יש עומד כפרוץ שרי מדתנא ליה שלא יהא פרוץ כעומד ותרצינן לה בנכנס ויוצא הא בצמצום שרי וכ\"ש עומד מרובה על הפרוץ אלא משום רישא תנא סיפא ולא משום למידק מינה הא כפרוץ אסור:",
+   "en": "<b>It taught in the last clause “the standing more than the breached”</b> – even though it did not need it; for from [the clause] itself you learn from it that even [where] the standing is equal to the breached it is permitted, since it taught that “the breached should not be equal to the standing,” and we explained it as “going in and out”; thus with exactness it is permitted, and all the more so the standing more than the breached. But on account of the first clause it taught the last clause, and not in order to infer from it [that if it is] equal to the breached it is forbidden.",
+   "h": "626e5351"
+  },
+  "16a:13:1": {
+   "he": "רישא לרב הונא לא קשיא איידי דבעי למיתני סיפא עומד מרובה על הפרוץ - מותר דלא סגי דלא קתני לה דקמ\"ל הא כפרוץ אסור:",
+   "en": "<b>The first clause is not difficult for Rav Huna: since it wanted to teach in the last clause “the standing more than the breached”</b> – is permitted; for it could not but teach it, for it teaches us [that if it is] equal to the breached it is forbidden.",
+   "h": "75a8969f"
+  },
+  "16a:13:2": {
+   "he": "תני נמי רישא פרוץ מרובה על העומד - אע\"ג דלא איצטריך דהא אפי' כעומד נמי אסור:",
+   "en": "<b>It also taught in the first clause “the breached more than the standing”</b> – even though it was not needed; for even [if it is] equal to the standing it is also forbidden.",
+   "h": "c19c0005"
+  },
+  "16a:14:1": {
+   "he": "בשלמא לרב פפא - דאמר פרוץ כעומד מותר:",
+   "en": "<b>Granted according to Rav Pappa</b> – who said the breached equal to the standing is permitted:",
+   "h": "f9265f57"
+  },
+  "16a:14:2": {
+   "he": "משום הכי לא עריב - ג' בהדי פחות מג' ולמיתני כל שהוא פחות מג' וג' צריך שלא יהא בין זה לזה ג' דלא מצי למימר צריך שלא יהא בין זה לזה ג' דכיון דעומד ג' לא איכפת לן אי פרוץ נמי ג' דהא פרוץ כעומד מותר ומשום הכי אפסקיה לאתנייה גבי פחות מד' למיתנא ביה כמלואו דליהוי משמע בנכנס ויוצא:",
+   "en": "<b>Because of this it did not combine</b> – three with less than three, to teach: any that is less than three, and three, there must not be between this one and that one three. For it could not say “there must not be between this one and that one three”; for since the standing is three, it does not matter to us if the breached is also three, for the breached equal to the standing is permitted. And because of this it separated it, to teach it with less than four, to teach regarding it “its full [width],” which would imply going in and out.",
+   "h": "156b9262"
+  },
+  "16a:15:1": {
+   "he": "אלא לרב הונא - דאמר פרוץ כעומד אסור אפי' כנגד העומד:",
+   "en": "<b>But according to Rav Huna</b> – who said the breached equal to the standing is forbidden even opposite the standing:",
+   "h": "a33b5417"
+  },
+  "16a:15:2": {
+   "he": "ליערב - ג' בהדי פחות מג' וליתני צריך שלא יהא בין זה לזה ג' טפחים:",
+   "en": "<b>Let it combine</b> – three with less than three, and teach: there must not be between this one and that one three handbreadths.",
+   "h": "7defd064"
+  },
+  "16a:16:1": {
+   "he": "משום דלא דמי - פסולא דפחות מג' לפסולא דג' דפסולא דפחות מג' לא הוי מצי למיתלי בפרוץ מרובה על העומד דכל כמה דלא הוי פרוץ ג' אע\"ג דעומד טפח ופרוץ טפחיים כשר ומכי מטא פרוץ לשלשה אשמעי' דבהכי מקרי פרוץ משום יזדקר גדי:",
+   "en": "<b>Because it is not similar</b> – the invalidity of less than three to the invalidity of three. For the invalidity of less than three he could not attribute to the breached more than the standing; for as long as there is not a breach of three, even though the standing is a handbreadth and the breached two handbreadths, it is valid. And when the breached reaches three, it teaches us that with this it is called breached, on account of the leaping of a goat.",
+   "h": "90b7f6d6"
+  },
+  "16a:16:2": {
+   "he": "פסולא דסיפא - היכא דעומד ג' לא מיפסל משום דיקור גדי דאי הוה עומד מרובה לא הוה חיישינן לגדי אלא משום מאי מיפסיל בפרוץ ג' משום דהוי פרוץ כעומד ותנא לאגמורי מדות דמחיצה קאתי ומכי מצי לחדושי טעמיה ומתלייה בפסולא אחרינא תנייה:",
+   "en": "<b>The invalidity of the last clause</b> – where the standing is three, it is not invalidated on account of the leaping of a goat; for if the standing were more, we would not be concerned about the goat. But on account of what is it invalidated with a breach of three? Because the breached is equal to the standing. And the <i>tanna</i> comes to teach the measures of a partition; and when he could innovate its reason and attribute it to another invalidity, he taught it.",
+   "h": "47aa49b9"
+  },
+  "16a:17:1": {
+   "he": "פחות מג' מני רבנן היא - מדקא מפליג בין פחות מג' לג' ש\"מ רבנן היא דמפלגי נמי בין פחות מג' לג':",
+   "en": "<b>Less than three – whose [view] is it? It is the Rabbis</b> – since it distinguishes between less than three and three, learn from it [that] it is the Rabbis, who also distinguish between less than three and three.",
+   "h": "5d0cb136"
+  },
+  "16a:18:1": {
+   "he": "אימא סיפא כל שהוא ג' ומג' ועד ד' - מדקא מפליג בין פחות מד' לד' דקאמר פחות מד' אם פרוץ יתר עליו אף כנגד העומד אסור וד' גופיה קתני סיפא דמתיר כנגדו ואף על גב דפרוץ יתר עליו ש\"מ רבן שמעון בן גמליאל היא:",
+   "en": "<b>Say the last clause: any that is three, and from three up to four</b> – since it distinguishes between less than four and four, for it says [that with] less than four, if the breached is more than it, even opposite the standing is forbidden; and four itself the last clause teaches, that it permits opposite it even though the breached is more than it – learn from it [that] it is Rabban Shimon ben Gamliel.",
+   "h": "eab78cee"
+  },
+  "16b:1:1": {
+   "he": "אתאן לרשב\"ג וכו' - כלומר עד ד' ולא ד' בכלל דהא תנא בבא אחריתי כל שהוא ד' ומד' עד י' אמות. אתאן לרשב\"ג דקא מפליג נמי בין פחות מד' לד':",
+   "en": "<b>We have come to Rabban Shimon ben Gamliel, etc.</b> – that is to say, up to four and four not included; for it taught another clause, “any that is four, and from four up to ten cubits.” We have come to Rabban Shimon ben Gamliel, who also distinguishes between less than four and four.",
+   "h": "026c1c69"
+  },
+  "16b:1:2": {
+   "he": "ה\"ג דאי רבנן מג' ועד ד' ג' וד' חד הוא - מג' ועד ד' בתמיה היכי מפליג ד' מג' דקתני עד ולא עד בכלל דתני סיפא כל שהוא ד' כו' הא לרבנן ג' וד' חד הוא:",
+   "en": "<b>This is the reading: “For if the Rabbis, ‘from three up to four’ – three and four are one”</b> – “from three up to four,” in astonishment: how does it distinguish four from three, for it teaches “up to” and not “up to and including,” since the last clause teaches “any that is four, etc.”? But according to the Rabbis three and four are one.",
+   "h": "b217c00e"
+  },
+  "16b:3:1": {
+   "he": "הני מילי למעלה - כעין קורה:",
+   "en": "<b>These words [apply] above</b> – like a cross beam.",
+   "h": "905ed940"
+  },
+  "16b:8:1": {
+   "he": "מתני' מקיפין ג' חבלים - אשיירא שחנתה בבקעה קאי:",
+   "en": "<b>Mishna: One may surround [the area] with three ropes</b> – it refers to a caravan that encamped in a valley.",
+   "h": "8ea487f4"
+  },
+  "16b:8:2": {
+   "he": "זה למעלה מזה - על גבי יתדות סביב מן התחתון לקרקע פחות מג' והוי כולו עומד דכלבוד דמי וממנו לאמצעי פחות מג' הרי ששה עומד פחות ב' משהויין בשני האוירין ומאמצעי לעליון פחות משלשה הרי בשלשה אוירין תשעה עומד פחות שלשה משהויין:",
+   "en": "<b>One above the other</b> – on top of pegs all around: from the lower one to the ground less than three, and all of it is standing, for it is like <i>lavud</i>; and from it to the middle one less than three: that is six standing, less two minimal [amounts of rope] in the two airspaces; and from the middle one to the upper one less than three: that is, in three airspaces nine standing, less three minimal [amounts].",
+   "h": "fc788483"
+  },
+  "16b:9:1": {
+   "he": "שיעור עובי החבלים יותר על טפח - שלשה משהויין כדי שיהו הכל עשרה טפחים:",
+   "en": "<b>The measure of the thickness of the ropes is more than a handbreadth</b> – three minimal [amounts], so that all of it will be ten handbreadths.",
+   "h": "24339c7f"
+  },
+  "16b:10:1": {
+   "he": "ומקיפין בקנים - נעוצים ועומדים זו היא מחיצה של שתי אבל של חבלים הויא מחיצה של ערב:",
+   "en": "<b>And one may surround [the area] with reeds</b> – inserted and standing; this is a partition of warp. But [the partition] of ropes is a partition of woof.",
+   "h": "71a84286"
+  },
+  "16b:11:1": {
+   "he": "בשיירא דברו - הקילו אצלו שאינן צריכים אלא או שתי או ערב שתי כגון קנים ערב כגון חבלים אבל ליחיד לא הקילו עד שיהא בה שתי וערב:",
+   "en": "<b>They spoke regarding a caravan</b> – they were lenient regarding it, that they need only either warp or woof: warp, for example reeds; woof, for example ropes. But for an individual they were not lenient, until it has warp and woof.",
+   "h": "f2c0d824"
+  },
+  "16b:12:1": {
+   "he": "כל מחיצה שאינה כו' - רבי יוסי פליג עליה דאבוה דמתניתין וקאמר דאפילו לשיירא בעינן שתי וערב:",
+   "en": "<b>Any partition that is not, etc.</b> – Rabbi Yosei disagrees with his father of the mishna, and says that even for a caravan we require warp and woof.",
+   "h": "c6b330a1"
+  },
+  "16b:12:2": {
+   "he": "אחד משני דברים - או שתי או ערב:",
+   "en": "<b>One of two things</b> – either warp or woof.",
+   "h": "a00df959"
+  },
+  "16b:13:1": {
+   "he": "גמ' הרי אמרו עומד מרובה על הפרוץ בשתי הוי עומד - אע\"ג דאיכא פרצות כדתנן לעיל ולא יהו פרצות יתירות על הבנין וסתם כלי בהמה של שתי הוא שעומד על גבי קרקע:",
+   "en": "<b>Gemara: They said: the standing more than the breached, with warp, is standing</b> – even though there are breaches, as we learned above: “and the breaches should not be more than the building.” And an ordinary pen for animals is of warp, which stands on the ground.",
+   "h": "2cc9cc52"
+  },
+  "16b:13:2": {
+   "he": "בערב מאי - מחבלים דמתני' ליכא למילף הכשירה דהתם כולו עומד הוא דכלבוד דמי:",
+   "en": "<b>With woof, what [is the law]?</b> – from the ropes of the mishna one cannot learn its validity; for there all of it is standing, for it is like <i>lavud</i>.",
+   "h": "d28d964b"
+  },
+  "16b:15:1": {
+   "he": "לעביד - אויר האחד פחות משלשה וחבל משהו וכן שני דהוי להו ששה עומד והאויר השלישי פחות מארבעה וחבל משהו ותיתכשר פירצת הד' בעומד של ששה:",
+   "en": "<b>Let him make</b> – one airspace less than three and a rope of minimal size, and likewise a second, so that they are six standing; and the third airspace less than four, and a rope of minimal size; and let the breach of four be validated by the standing of six.",
+   "h": "b862a58b"
+  },
+  "16b:16:1": {
+   "he": "שהגדיים בוקעין בה - ואפילו למעלה ממנו עומד י' טפחים שלימין הא קיימא לן מחיצה תלויה אינה מתרת:",
+   "en": "<b>That young goats break through it</b> – and even [if] above it the standing is ten full handbreadths; for we hold a hanging partition does not permit.",
+   "h": "da700010"
+  },
+  "16b:17:1": {
+   "he": "עילאי - באויר השלישי שהוא עליון:",
+   "en": "<b>The upper one</b> – in the third airspace, which is the upper one.",
+   "h": "7f5c5440"
+  },
+  "16b:17:2": {
+   "he": "אתי אוירא - דמן החבל ולרקיע:",
+   "en": "<b>The air comes</b> – from the rope to the sky,",
+   "h": "fdb226d1"
+  },
+  "16b:17:3": {
+   "he": "ודהאי גיסא - שממנו ולאמצעי דהוי נמי אויר כיון דהוי יותר משלשה ומבטיל ליה לחבל ואין כאן אלא ו' תחתונים:",
+   "en": "<b>And [the air] of this side</b> – from it to the middle one, which is also air, since it is more than three; and it nullifies the rope, and there are here only the lower six.",
+   "h": "8e00f74b"
+  },
+  "16b:18:1": {
+   "he": "ואי מוקי לה באמצעי - אין כאן עומד מרובה על הפרוץ אלא אם כן תצרף שתי רוחות לבטלו:",
+   "en": "<b>And if you establish it with the middle one</b> – there is here no standing more than the breached, unless you combine two sides to nullify it.",
+   "h": "4bed886a"
+  },
+  "16b:19:1": {
+   "he": "אלא - כיון דלא משכחת לה רב המנונא הכי קמיבעיא ליה:",
+   "en": "<b>Rather</b> – since you cannot find it [so], Rav Hamnuna asks it thus:",
+   "h": "ff7c5c7c"
+  },
+  "16b:19:2": {
+   "he": "ושבק בה ד' - שלימין למעלה ומשהו למטה:",
+   "en": "<b>And left in it four</b> – full ones above, and a minimal [amount] below,",
+   "h": "27c98a94"
+  },
+  "16b:19:3": {
+   "he": "ואוקמיה - להך גיסא דמשהו פחות מג' סמוך לקרקע דהשתא הוה ליה עומד מרובה על הפרוץ מרוח אחת ואוירא דהאי גיסא ודהאי גיסא נמי ליכא למימר הואיל ועומד מרובה על האויר דתותיה מיניה:",
+   "en": "<b>And set it up</b> – on this side, that the minimal [amount] is less than three near the ground. For now there is standing more than the breached on one side; and [that] the air of this side and of that side [nullifies it] one cannot say, since the standing is more than the air that is beneath it.",
+   "h": "41420551"
+  },
+  "16b:20:1": {
+   "he": "מחיצה תלויה מיבעיא ליה - מחצלת עשרה שהגביהה מן הקרקע שלשה או יותר מיבעיא ליה לרב המנונא אי מבטל העומד לפרוץ שמתחתיו הואיל ופחות ממנו או לא:",
+   "en": "<b>He asks about a hanging partition</b> – a mat of ten that he raised from the ground three or more: Rav Hamnuna asks whether the standing nullifies the breached that is beneath it, since it is less than it, or not.",
+   "h": "cb446b73"
+  },
+  "16b:20:2": {
+   "he": "אלא במים - להתיר למלאות כגון גזוזטרא שהיא למעלה מן המים בפרק כיצד משתתפין (לקמן עירובין ד' פז:):",
+   "en": "<b>Except with water</b> – to permit filling, for example a balcony that is above the water, in the chapter <i>Keitzad Mishtatfin</i> (below, Eruvin 87b).",
+   "h": "2be5f5fe"
+  },
+  "16b:21:1": {
+   "he": "כל מחיצות שבת - בהנך מחיצות רעועות שהן דשתי או דערב קאמר שהתירום לרבים ע\"י הדחק:",
+   "en": "<b>All partitions of Shabbat</b> – it speaks of these unstable partitions that are of warp or of woof, which they permitted for the many under duress.",
+   "h": "dc8254f6"
+  },
+  "16b:21:2": {
+   "he": "לא התירום ליחיד - אי הקיף בהן יותר מבית סאתים ואף על גב שהוקף לדירה שהרי לדור בהן בלילי שבת הקיפום מערב שבת הא בית סאתים מיהא שרי:",
+   "en": "<b>They did not permit them for an individual</b> – if he enclosed with them more than [an area of] two <i>se’a</i>, even though it was enclosed for dwelling; for they enclosed them on Shabbat eve to dwell in them on the nights of Shabbat. But [an area of] two <i>se’a</i> at least is permitted.",
+   "h": "fb9cd106"
+  },
+  "16b:22:1": {
+   "he": "ליתן להן כל צרכן - דהא דקאמר רבי יהודה בשיירא דברו ולא ליחיד ליתן לו כל צרכו בהנך מחיצות קאמר אבל בית סאתים ודאי יהבינן ליה הואיל ולדירה הקיפה ובהא שיירא עדיפא. דיהבינן להו כל צרכן:",
+   "en": "<b>To give them all their needs</b> – for this that Rabbi Yehuda said, “they spoke regarding a caravan and not regarding an individual,” he said [regarding] giving him all his needs with these partitions; but [an area of] two <i>se’a</i> we certainly give him, since he enclosed it for dwelling. And in this a caravan is preferable, that we give them all their needs.",
+   "h": "9de27a2c"
+  },
+  "16b:24:1": {
+   "he": "לחבלים - מותר בהיקף חבלים אע\"פ שאין כאן אלא ערב:",
+   "en": "<b>For ropes</b> – it is permitted with an enclosure of ropes, even though there is here only woof.",
+   "h": "bafad786"
+  },
+  "16b:24:2": {
+   "he": "נותנים לו בית סאתים - במחיצה זו אבל במחיצה מעלייתא כמה דבעי:",
+   "en": "<b>They give him [an area of] two <i>se’a</i></b> – with this partition; but with a proper partition, as much as he wants.",
+   "h": "a85964ae"
+  },
+  "16b:25:1": {
+   "he": "שלא יהא בית סאתים פנוי - שלא יקיפו יותר מכדי צרכן בית סאתים:",
+   "en": "<b>That there should not be [an area of] two <i>se’a</i> vacant</b> – that they should not enclose more than their needs by [an area of] two <i>se’a</i>.",
+   "h": "5c1e5c79"
+  },
+  "16b:26:1": {
+   "he": "ליתן להם כל צרכן - הא דקאמר רבי יוסי דמתני' דאינה מחיצה אינה מחיצה לכל צרכן אבל מחיצה היא לבית סאתים לאחד ולבית שש לשיירא:",
+   "en": "<b>To give them all their needs</b> – this that Rabbi Yosei of the mishna says, that it is not a partition, it is not a partition for all their needs; but it is a partition for [an area of] two <i>se’a</i> for one, and for [an area of] six for a caravan.",
+   "h": "6b2f401c"
+  },
+  "17a:1:1": {
+   "he": "רישא רבי יוסי ברבי יהודה - דקאמר יחיד בית סאתים דאי רבנן אפי' ליחיד כל צרכו יהבינן:",
+   "en": "<b>The first clause is Rabbi Yosei son of Rabbi Yehuda</b> – who said: an individual, [an area of] two <i>se’a</i>; for if the Rabbis, even to an individual we give all his needs.",
+   "h": "46ab24d6"
+  },
+  "17a:2:1": {
+   "he": "אין משום דקאי אבוה בשיטתיה - גבי יחיד קאמר רבי יהודה נמי דאין נותנין לו אלא בית סאתים במחיצת שתי או ערב:",
+   "en": "<b>Yes, because his father stands in his approach</b> – regarding an individual Rabbi Yehuda also says that they give him only [an area of] two <i>se’a</i> with a partition of warp or woof.",
+   "h": "c48db0ce"
+  },
+  "17a:3:1": {
+   "he": "שלשה בחמש אסורין - כלומר פעמים ג' אנשים אסורין אפילו בחמש סאין ופעמים שמותרים אפילו בשבע:",
+   "en": "<b>Three [people] with five are forbidden</b> – that is to say, sometimes three people are forbidden even with five <i>se’a</i>, and sometimes they are permitted even with seven.",
+   "h": "ddffeefe"
+  },
+  "17a:3:2": {
+   "he": "אורייתא נביאי וכתיבי - שבועה הוא:",
+   "en": "<b>[By] the Torah, the Prophets and the Writings</b> – it is an oath.",
+   "h": "8746fe03"
+  },
+  "17a:4:1": {
+   "he": "הוצרכו לשש והקיפו לשבע - שתי בלא ערב מותרין דליכא בית סאתים פנוי:",
+   "en": "<b>They needed six and enclosed seven</b> – warp without woof, they are permitted; for there is no [area of] two <i>se’a</i> vacant.",
+   "h": "0f3d7a95"
+  },
+  "17a:4:2": {
+   "he": "לא הוצרכו אלא לה' והקיפו לז' אפי' בה' נמי אסורין - דהשתא לא מהני מחיצות הואיל והוקפו לבית סאתים יותר מכדי צרכן:",
+   "en": "<b>They needed only five and enclosed seven: even with five they are also forbidden</b> – for now the partitions do not help, since they enclosed [an area of] two <i>se’a</i> more than their needs.",
+   "h": "e61915c6"
+  },
+  "17a:4:3": {
+   "he": "מאי לאו פנוי מאדם - כגון שלשה שהקיפו ח' סאים דכי יהבת לכל חד בית סאתים אכתי פשו להו בית סאתים פנוי בלא בעלים אבל ז' לא דכי יהבת בית סאתים לכל חד לא פש ליה אלא חד בית סאה בלא בעלים:",
+   "en": "<b>Is it not vacant of people?</b> – for example three who enclosed eight <i>se’a</i>; for when you give each one [an area of] two <i>se’a</i>, there still remains for them [an area of] two <i>se’a</i> vacant, without owners. But seven, no; for when you give each one [an area of] two <i>se’a</i>, only one [area of a] <i>se’a</i> remains without owners.",
+   "h": "6c43b0d1"
+  },
+  "17a:4:4": {
+   "he": "לא פנוי מכלים - כלומר שיש בין המחיצות בית סאתים פנוי שלא היו צריכין לו ואע\"ג דאינהו שלשה אם אין צריכין אלא לבית סאתים והקיפו ד' סאין נמי בטלי מחיצות:",
+   "en": "<b>No, vacant of vessels</b> – that is to say, that there is between the partitions [an area of] two <i>se’a</i> vacant that they did not need. And even though they are three, if they need only [an area of] two <i>se’a</i> and enclosed four <i>se’a</i>, the partitions are also nullified.",
+   "h": "5c075734"
+  },
+  "17a:6:1": {
+   "he": "ומת אחד מהן - ביום השבת:",
+   "en": "<b>And one of them died</b> – on the day of Shabbat.",
+   "h": "e6f6b358"
+  },
+  "17a:6:2": {
+   "he": "וניתוספו עליהן - בשבת:",
+   "en": "<b>And [others] were added to them</b> – on Shabbat.",
+   "h": "537c5849"
+  },
+  "17a:6:3": {
+   "he": "שבת גורמת - שלשה ומת אחד מהן הואיל וגורמת שבת להתיר מותרין השנים אפי' לר' יהודה שנים והקיפו יותר מבית סאתים אע\"פ שניתוספו עליהן דיורין אסורין לרבי יהודה הואיל וכשנכנסה שבת גרמה לאיסור:",
+   "en": "<b>Shabbat causes</b> – three, and one of them died: since Shabbat causes [it] to permit, the two are permitted, even according to Rabbi Yehuda. Two who enclosed more than [an area of] two <i>se’a</i>, even though residents were added to them, are forbidden according to Rabbi Yehuda, since when Shabbat entered it caused prohibition.",
+   "h": "b1b823be"
+  },
+  "17a:6:4": {
+   "he": "דיורין גורמין - ג' ומת אחד מהן דבצרי דיורין אסורין אם הקיפו יותר מבית סאתים שנים ונתוספו עליהן מותרין דאיכא דיורין:",
+   "en": "<b>Residents cause</b> – three, and one of them died: since the residents decreased, they are forbidden if they enclosed more than [an area of] two <i>se’a</i>. Two, and [others] were added to them: they are permitted, for there are residents.",
+   "h": "5e5d9475"
+  },
+  "17a:7:1": {
+   "he": "עירב דרך הפתח ונסתם הפתח - אם היו ב' חצרות ופתח ביניהם ועירבו דרך הפתח ונסתם הפתח או אם היו ב' חנויות ופתח ביניהם דעירבו על דעת הפתח ועכשיו נסתם בשבת שנפלה כנגדו מפולת:",
+   "en": "<b>He made an <i>eruv</i> by way of the entrance, and the entrance was sealed</b> – if there were two courtyards with an entrance between them, and they made an <i>eruv</i> by way of the entrance, and the entrance was sealed; or if there were two shops with an entrance between them, that they made an <i>eruv</i> on account of the entrance, and now it was sealed on Shabbat, for a collapse fell opposite it:",
+   "h": "6d659aa1"
+  },
+  "17a:7:2": {
+   "he": "מהו - מי שרי לאשתמושי דרך שאר חלונות הפחותות מד' שאין ראויות לעירוב כדאמרי' בפ' חלון (לקמן עירובין דף עו.):",
+   "en": "<b>What [is the law]?</b> – is it permitted to make use by way of the other windows, which are less than four, which are not fit for an <i>eruv</i>, as we say in the chapter <i>Ḥalon</i> (below, Eruvin 76a)?",
+   "h": "438a75b6"
+  },
+  "17a:8:1": {
+   "he": "חצר שנפרצה - בשבת:",
+   "en": "<b>A courtyard that was breached</b> – on Shabbat,",
+   "h": "f52c1468"
+  },
+  "17a:8:2": {
+   "he": "משני רוחותיה - מפרש בפרק כל גגות (שם ד' צד:) מאי טעמא נקט מב' רוחותיה:",
+   "en": "<b>On two of its sides</b> – it explains in the chapter <i>Kol Gaggot</i> (94b) for what reason it mentioned “on two of its sides.”",
+   "h": "97f0ac01"
+  },
+  "17a:8:3": {
+   "he": "שניטלה קורתו או לחיו - בשבת:",
+   "en": "<b>Whose cross beam or side post was removed</b> – on Shabbat:",
+   "h": "3525ae40"
+  },
+  "17a:8:4": {
+   "he": "מותרין לאותה שבת - דאמרי' הואיל והותרה הותרה:",
+   "en": "<b>They are permitted for that Shabbat</b> – for we say: since it was permitted, it was permitted.",
+   "h": "7c1f34f2"
+  },
+  "17a:9:1": {
+   "he": "רבי יוסי אומר אם מותרין כו' - ומפרשינן בפ' כל גגות (שם ד' צה.) דר' יוסי לאיסור והכי קאמר כשם שאסורים לעתיד לבא כך אסורין לאותה שבת אלמא לא אמרי' הואיל והותרה הותרה כדרבי יצחק:",
+   "en": "<b>Rabbi Yosei says: If they are permitted, etc.</b> – and we explain in the chapter <i>Kol Gaggot</i> (95a) that Rabbi Yosei [speaks] to prohibit, and this is what he says: just as they are forbidden in the future, so they are forbidden for that Shabbat. Evidently we do not say “since it was permitted, it was permitted,” like Rabbi Yitzḥak.",
+   "h": "a0c44066"
+  },
+  "17a:13:1": {
+   "he": "היינו תנא קמא - רבנן קמאי דאמרי לא דברו בשיירא אלא בהווה ולעולם יחיד נמי מותר:",
+   "en": "<b>That is the first <i>tanna</i></b> – the first Rabbis, who say: they spoke of a caravan only [because it is] the usual case, but actually an individual is also permitted.",
+   "h": "c0fcb25a"
+  },
+  "17a:14:1": {
+   "he": "איכא בינייהו יחיד ביישוב - דתנא קמא דקאמר לא דברו בשיירא אלא בהווה ולעולם יחיד נמי מותר יחיד דומיא דשיירא דבדרך ולא ביישוב הואיל ויכול לעשות מחיצה הוגנת ורבנן בתראי אמילתיה דרבי יוסי ב\"ר יהודה קא מהדרי דקאמר איהו אינה מחיצה לא בדרך ולא ביישוב ואמרי ליה רבנן אחד משני דברים או שתי או ערב מחיצה היא אחד יחיד ואחד רבים בין בדרך בין ביישוב:",
+   "en": "<b>There is [a difference] between them: an individual in a settlement</b> – for the first <i>tanna</i>, who said “they spoke of a caravan only [because it is] the usual case, but actually an individual is also permitted,” [means] an individual similar to a caravan, which is on the road and not in a settlement, since [there] he can make a proper partition. And the latter Rabbis respond to the statement of Rabbi Yosei son of Rabbi Yehuda, who said: it is not a partition, neither on the road nor in a settlement. And the Rabbis said to him: one of two things – either warp or woof – is a partition, both [for] an individual and [for] the many, whether on the road or in a settlement.",
+   "h": "d5c9b039"
+  },
+  "17a:15:1": {
+   "he": "מתני' במחנה - היוצאת למלחמה:",
+   "en": "<b>Mishna: In a camp</b> – that goes out to war.",
+   "h": "93af912f"
+  },
+  "17a:15:2": {
+   "he": "מביאין עצים - ואין חוששין לגזל:",
+   "en": "<b>They bring wood</b> – and they are not concerned about robbery.",
+   "h": "12e9a8d9"
+  },
+  "17a:15:3": {
+   "he": "ומלערב - עירובי חצירות אם הקיפו אלו ואלו ומחיצה מפסקת ביניהם ויש שם פתח אין צריכין לערב:",
+   "en": "<b>And from making an <i>eruv</i></b> – a merging of courtyards: if these and those enclosed [their areas], and a partition separates between them, and there is an entrance there, they do not need to make an <i>eruv</i>.",
+   "h": "73ec4379"
+  },
+  "17a:16:1": {
+   "he": "גמ' למלחמת הרשות - סתם מלחמת רשות ממלחמת יהושע ואילך שהיא היתה מלחמת מצוה:",
+   "en": "<b>Gemara: For an optional war</b> – an ordinary optional war, from the war of Joshua onward; for that was a war of <i>mitzva</i>.",
+   "h": "d1567347"
+  },
+  "17a:16:2": {
+   "he": "עצים יבשים - וכל שכן לחים:",
+   "en": "<b>Dry wood</b> – and all the more so moist.",
+   "h": "c1504ec8"
+  },
+  "17a:17:1": {
+   "he": "עשרה תנאים - בבא קמא בפ' מרובה (בבא קמא דף פ.):",
+   "en": "<b>Ten conditions</b> – in Bava Kamma, in the chapter <i>Merubeh</i> (Bava Kamma 80b).",
+   "h": "58fe885b"
+  },
+  "17a:17:2": {
+   "he": "שיהו מרעין בחורשין - שיהא כל אדם מוליך בהמותיו לרעות ביער של חברו ולא יקפיד בעל היער משום דלאו לקצירה קאי:",
+   "en": "<b>That they may graze in forests</b> – that every person may lead his animals to graze in the forest of his fellow, and the owner of the forest should not object, because it does not stand for cutting.",
+   "h": "96bb91c2"
+  },
+  "17a:19:1": {
+   "he": "הכא בתלושין - אע\"פ שתלשום הבעלים לצרכן להיסק ויש בהם משום גזל אצל אחרים מותר לאנשי מחנה:",
+   "en": "<b>Here, with detached [wood]</b> – even though the owners detached them for their own needs, for kindling, and there is with them [a prohibition] of robbery with regard to others, it is permitted to the people of the camp.",
+   "h": "7b2f59dc"
+  },
+  "17a:21:1": {
+   "he": "מת מצוה קונה מקומו - אחד מי' תנאין שהתנה יהושע הוא:",
+   "en": "<b>A corpse with no one to bury it acquires its place</b> – it is one of the ten conditions that Joshua stipulated.",
+   "h": "04d8f547"
+  },
+  "17b:1:1": {
+   "he": "דאית ליה קוברין - שיש לו יורשין:",
+   "en": "<b>That has buriers</b> – that he has heirs.",
+   "h": "3259f23c"
+  },
+  "17b:2:1": {
+   "he": "באיסרטיא - דרך כבושה:",
+   "en": "<b>On a highway</b> – a paved road.",
+   "h": "4f314c5d"
+  },
+  "17b:2:2": {
+   "he": "מפניהו - ואי סלקא דעתך קנה מקומו היכי מצי למשקליה מהתם:",
+   "en": "<b>Let him move it</b> – and if it enters your mind that it acquired its place, how can one take it from there?",
+   "h": "fb10233d"
+  },
+  "17b:4:1": {
+   "he": "במת מוטל על המיצר - שמושכב ברוחב הדרך ממיצר למיצר מתוך שניתן רשות לפנותו מפני כהנים ועושי טהרות שלא יאהילו עליו מפניהו לכל רוח שירצה:",
+   "en": "<b>Regarding a corpse lying across the border</b> – that it is lying along the width of the road, from border to border. Since permission was given to clear it [out of the way] on account of priests and those who handle pure [food], so that they will not overshadow it, one moves it to any side he wishes.",
+   "h": "59a6e3de"
+  },
+  "17b:6:1": {
+   "he": "שמלח סדומית יש כו' - ואמור רבנן (ברכות דף מ.) אחר כל אכילתך אכול מלח ומשום מלח שטבל בו אצבעו תיקנו מים אחרונים:",
+   "en": "<b>For there is Sodomite salt, etc.</b> – and the Rabbis said (Berakhot 40a): after all your eating, eat salt; and on account of the salt in which he dipped his finger, they instituted the final waters.",
+   "h": "9db4b6be"
+  },
+  "17b:7:1": {
+   "he": "כי קורטא בכורא - בכור מלח יש מעט מאותו מלח סדומית כמין קורט קטן:",
+   "en": "<b>Like a grain in a <i>kor</i></b> – in a <i>kor</i> of salt there is a little of that Sodomite salt, like a kind of small grain.",
+   "h": "52192751"
+  },
+  "17b:7:2": {
+   "he": "כייל מלחא מאי - מדד מלח לחמרים צריך ליטול ידיו או לא:",
+   "en": "<b>One who measures salt – what [is the law]?</b> – one who measured salt for donkey drivers: does he need to wash his hands or not?",
+   "h": "283db150"
+  },
+  "17b:7:3": {
+   "he": "כל שכן - דצריך:",
+   "en": "<b>All the more so</b> – that he needs [to wash].",
+   "h": "13bb75a1"
+  },
+  "17b:8:1": {
+   "he": "אכסניא - חיל הבא למלך ישראל להלחם על אויביהם וישראלים הם:",
+   "en": "<b>A billeted troop</b> – an army that comes to the king of Israel to fight against their enemies, and they are Jews.",
+   "h": "d147d6b6"
+  },
+  "17b:8:2": {
+   "he": "דמאי - ספק מעושר ספק אינו מעושר דרוב עמי הארץ מעשרין הן וחומרא דרבנן היא וגבי הנך אקילו רבנן:",
+   "en": "<b><i>Demai</i></b> – doubtful whether it is tithed or not tithed; for most of the common people tithe, and it is a stringency of the Rabbis; and with regard to these the Rabbis were lenient.",
+   "h": "27344987"
+  },
+  "17b:10:1": {
+   "he": "לוקין על עירובי תחומין - דכתיב אל יצא איש ממקומו ומהכא ילפינן תחומין בפ' מי שהוציאוהו (לקמן עירובין דף נא.):",
+   "en": "<b>They are flogged for the Shabbat limits</b> – for it is written, “let no man go out of his place” (Exodus 16:29); and from here we derive the Shabbat limits, in the chapter <i>Mi SheHotziuhu</i> (below, Eruvin 51a).",
+   "h": "999f0ec2"
+  },
+  "17b:11:1": {
+   "he": "(שבאל) - לאו שניתן לאזהרת מיתת ב\"ד הוא דס\"ד אל יוציא הוא ונפקא לן הוצאה מרשות לרשות מיניה וההיא אב מלאכה היא וממיתין עליה:",
+   "en": "<b>(That “let not”)</b> – it is a prohibition given as a warning for execution by the court; for it enters your mind [that it reads] “let not [a man] carry out,” and we derive from it carrying out from domain to domain; and that is a primary category of labor, and they execute for it.",
+   "h": "c194d1db"
+  },
+  "17b:12:1": {
+   "he": "וכל לאו שניתן לאזהרת - שלא יעשה כן שמתחייב עליו מיתת ב\"ד אין לוקין עליו אפי' לא התרו בו למיתה והתרו בו למלקות דהשתא לא מיקטיל אפי' הכי לא לקי דלאזהרת מיתה ניתן ולא למלקות:",
+   "en": "<b>And any prohibition that was given as a warning</b> – not to do so, for which one is liable to execution by the court, one is not flogged for it; even [if] they did not warn him regarding execution and they warned him regarding flogging, so that now he is not killed – even so he is not flogged; for it was given as a warning for death and not for flogging.",
+   "h": "76e4d39d"
+  },
+  "17b:13:1": {
+   "he": "אל יצא כתיב - ואין כאן לשון הוצאת משוי:",
+   "en": "<b>“Let [no man] go out” is written</b> – and there is here no expression of carrying out a load.",
+   "h": "5811d5d3"
+  },
+  "17b:15:1": {
+   "he": "מתני' עושין פסין לביראות - שברשות הרבים וביראות עצמן רשות היחיד הן שעמוקים עשרה ואין יכול למלאות מהן ועושים פסין אלו להכין להן היקף שיהו הפסין הללו עושין את סביבות הבור רשות היחיד וימלא ויוציא ויניח שם ותיכנס בהמתו וישקנה:",
+   "en": "<b>Mishna: One may make strips for wells</b> – that are in the public domain. And the wells themselves are a private domain, for they are ten deep, and one cannot fill from them. And they make these strips to prepare an enclosure for them, so that these strips make the surroundings of the cistern a private domain; and he may fill and take [the water] out and place it there, and his animal may enter, and he may give it to drink.",
+   "h": "9ba74e1f"
+  },
+  "17b:16:1": {
+   "he": "דיומדין - עמודין הנראין כשנים שעשוי כמרזב שלנו וכשנועצו בקרקע לפאת דרומית מערבית נוטה דופנו אחד למזרח וצידו אחד לצפון והשני לפאת מערבית צפונית נוטה צידו אחד למזרח וצידו אחד לדרום וכשנותן ארבעתן לד' הפיאות נמצא לכל רוח ב' אמות דופן אמה כנגד אמה והריוח בינתים:",
+   "en": "<b>Corner pieces</b> – pillars that look like two, that are made like our gutter. And when he inserts it in the ground at the southwest corner, one of its walls inclines to the east and one of its sides to the north; and the second, at the northwest corner, one of its sides inclines to the east and one of its sides to the south. And when he places all four at the four corners, it turns out that each side has two cubits of wall, a cubit opposite a cubit, and the space in between.",
+   "h": "578f05af"
+  },
+  "17b:16:2": {
+   "he": "פשוטין - באמצע נותן לכל רוח לוח רחבה אמה ובגמרא מפרש באיזה בור בעי ר' מאיר פשוטין דהא מודה ר' מאיר שיכול להניח י' אמות ריוח בינתים כדמפרש ואזיל:",
+   "en": "<b>Straight [boards]</b> – in the middle he places on each side a board a cubit wide. And in the Gemara it explains for which cistern Rabbi Meir requires straight [boards]; for Rabbi Meir agrees that one may leave ten cubits of space between them, as it goes on to explain.",
+   "h": "21927feb"
+  },
+  "17b:17:1": {
+   "he": "וביניהם שתי רבקות וכו' - דהיינו עשר אמות כדמפרש בגמרא ואם פחות כ\"ש שהוא יפה:",
+   "en": "<b>And between them two teams, etc.</b> – which is ten cubits, as it explains in the Gemara; and if less, all the more so it is good.",
+   "h": "b592b3d9"
+  },
+  "17b:18:1": {
+   "he": "קשורות - חומרא הוא למעט מריוח שבינתים:",
+   "en": "<b>Tied</b> – it is a stringency, to reduce the space in between.",
+   "h": "5f1c397a"
+  },
+  "17b:18:2": {
+   "he": "ולא מותרות - בגמרא פריך היינו קשורות:",
+   "en": "<b>And not released</b> – in the Gemara it asks: this is [the same as] “tied.”",
+   "h": "496c1966"
+  },
+  "17b:18:3": {
+   "he": "אחת נכנסת ואחת יוצאת - קולא הוא דלא בעינן עשר מצומצמות אלא שוחקות:",
+   "en": "<b>One going in and one going out</b> – it is a leniency, that we do not require ten exact [cubits], but loose.",
+   "h": "1d6af89d"
+  },
+  "17b:19:1": {
+   "he": "מותר להקריב - פסים לבאר ולעשות ההיקף קצר:",
+   "en": "<b>It is permitted to bring near</b> – the strips to the well, and to make the enclosure short,",
+   "h": "7c773c3e"
+  },
+  "17b:19:2": {
+   "he": "ובלבד שתהא - משפת הבאר עד בין הפסין כדי ראשה ורובה של פרה אבל בציר מהכי לא דילמא ממשיך אחר פרתו ומפיק לדוולא חוץ למחיצה וקא מפיק מרשות היחיד לרשות הרבים:",
+   "en": "<b>Provided that there is</b> – from the edge of the well up to between the strips, [room] for the head and the majority [of the body] of a cow. But less than this, no; lest he pull [the bucket] after his cow and take the bucket out beyond the partition, and he carries out from the private domain to the public domain.",
+   "h": "b7c5c717"
+  }
+ },
+ "review": {
+  "16a:1:2": "שליפין – משואות, rendering \"loads\" uncertain – check",
+  "16a:5:2": "long explanation (three measures) – check",
+  "16a:16:1": "long explanation – check",
+  "16a:16:2": "long explanation – check",
+  "16b:1:2": "reading note (ה\"ג) – check",
+  "16b:8:2": "calculation of ropes and airspaces – check",
+  "17a:14:1": "long explanation – check",
+  "17b:11:1": "lemma in parentheses in Hebrew – check",
+  "17b:16:1": "description of corner pieces (gutter shape) – check",
+  "17a:3:2": "oath formula – check"
+ }
+}

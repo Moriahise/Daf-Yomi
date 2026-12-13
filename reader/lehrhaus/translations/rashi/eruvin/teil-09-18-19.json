@@ -1,0 +1,600 @@
+{
+ "work": "rashi",
+ "masechet": "eruvin",
+ "teil": 9,
+ "range": "18-19",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-13",
+ "source": {
+  "title": "Rashi on Eruvin",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "18a:1:1": {
+   "he": "להרחיק כל שהוא - כל מה שבלבו לעשות היקף גדול:",
+   "en": "<b>To distance [them] any amount</b> – as much as he has in his heart to make a large enclosure.",
+   "h": "c45865fd"
+  },
+  "18a:1:2": {
+   "he": "ובלבד שירבה בפסין - דכל כמה דמרחיק מבור מגדיל ריוח שבין דיומד לדיומד וצריך להרבות בפסין עד שלא יהא בין פשוט לפשוט ובין פשוט לדיומד יותר מי' אמות לר' מאיר או מי\"ג אמה ושליש לרבי יהודה:",
+   "en": "<b>Provided that he increases the strips</b> – for as much as he distances [them] from the cistern, he enlarges the space between corner piece and corner piece; and he needs to increase the strips until there is not between straight [board] and straight [board], and between a straight [board] and a corner piece, more than ten cubits according to Rabbi Meir, or thirteen and a third cubits according to Rabbi Yehuda.",
+   "h": "150e4472"
+  },
+  "18a:2:1": {
+   "he": "לגינה ולקרפף - שאין הקיפן לדירה קרפף היקף גדול חוץ לעיר להכניס שם עצים לאוצר:",
+   "en": "<b>For a garden and for an enclosure</b> – whose enclosing is not for dwelling. An enclosure (<i>karpef</i>) is a large enclosed area outside the city, to bring wood there for storage.",
+   "h": "fd64c42f"
+  },
+  "18a:2:2": {
+   "he": "אבל אם היה דיר - של בהמות שעושין בשדות היום כאן והיום כאן כדי לזבל' בגללי הבהמות:",
+   "en": "<b>But if it was a pen</b> – of animals, which they make in the fields, today here and today there, in order to fertilize it with the dung of the animals:",
+   "h": "efe2dc88"
+  },
+  "18a:2:3": {
+   "he": "סהר - לבהמות של עיר:",
+   "en": "<b>A stockade</b> – for the animals of the city.",
+   "h": "fe8fbc2f"
+  },
+  "18a:2:4": {
+   "he": "מוקצה - רחבה שאחורי הבתים:",
+   "en": "<b>A backyard</b> – an open area that is behind the houses.",
+   "h": "283b7e2a"
+  },
+  "18a:2:5": {
+   "he": "וחצר - שלפני הבתים דכל הני הקיפן לדירה הוא והני פסי ביראות נמי הואיל ומימיהן ראויין לשתיית אדם תשמיש דירה מעלייתא הוא:",
+   "en": "<b>And a courtyard</b> – that is before the houses. For all these, their enclosing is for dwelling. And these strips of wells too, since their water is fit for human drinking, are a proper use of dwelling.",
+   "h": "d21df623"
+  },
+  "18a:3:1": {
+   "he": "גמ' חבלים לשיירא - כדתנן בפ\"ק (דף טז:) מקיפין שלשה חבלים דכולה עומד הוא אבל פסין לשיירא לא דהוי פרוץ מרובה ולא הותר אלא לבור משום בהמת עולי רגלים כדמפרש לקמן:",
+   "en": "<b>Gemara: Ropes for a caravan</b> – as we learned in the first chapter (16b): one may surround [the area] with three ropes; for all of it is standing. But strips for a caravan, no; for it is breached more, and it was permitted only for a cistern, on account of the animals of the pilgrims, as it explains further on.",
+   "h": "3cf172c2"
+  },
+  "18a:4:1": {
+   "he": "בור - מים מכונסין ועבידי דפסקי ומשום הכי אסר חנניא דזמנין דפסקי מיא ובטלי מחיצות ולא הותרו פסי ביראות אלא מפני מימיהן של בהמת עולי רגלים:",
+   "en": "<b>A cistern</b> – collected water, which tends to cease; and because of this Ḥananya prohibited [it], for sometimes the water ceases and the partitions are nullified. And the strips of wells were permitted only on account of their water for the animals of the pilgrims.",
+   "h": "5165ed4c"
+  },
+  "18a:4:2": {
+   "he": "באר - מים חיים וביראות דמתניתין מדלא קתני בורות במים חיים קאמר:",
+   "en": "<b>A well</b> – living water. And the “wells” of our mishna – since it did not teach “cisterns” – it speaks of living water.",
+   "h": "cba31504"
+  },
+  "18a:7:1": {
+   "he": "בור הרבים - אי פסקי מיא מדכרי אהדדי ולא מטלטלי התם:",
+   "en": "<b>A public cistern</b> – if the water ceases, they remind one another and do not carry there.",
+   "h": "73b04bac"
+  },
+  "18a:7:2": {
+   "he": "באר היחיד - דלא פסקי מיא:",
+   "en": "<b>A well of an individual</b> – whose water does not cease.",
+   "h": "7ccf1a27"
+  },
+  "18a:8:1": {
+   "he": "לבורות לא - ואפילו דרבים:",
+   "en": "<b>For cisterns, no</b> – and even of the public.",
+   "h": "5cb34b03"
+  },
+  "18a:9:1": {
+   "he": "מכונסין דלא פסיקא ליה - דאיכא בור הרבים דמהני ואיכא בור דיחיד דלא מהני לא קתני:",
+   "en": "<b>Collected [water], which is not clear-cut for it</b> – for there is a public cistern, for which it helps, and there is a cistern of an individual, for which it does not help, it did not teach.",
+   "h": "eda178ad"
+  },
+  "18a:10:1": {
+   "he": "ואילו הכא ביראות קתני - דמשמע תרי חד דרבים וחד דיחיד:",
+   "en": "<b>Whereas here it teaches “wells”</b> – which implies two: one of the public and one of an individual.",
+   "h": "8d8c7aa3"
+  },
+  "18a:11:1": {
+   "he": "ביראות דעלמא - אכל ביראות קאי ולעולם דרבים:",
+   "en": "<b>Wells in general</b> – it refers to all wells, and actually [those] of the public.",
+   "h": "b330b572"
+  },
+  "18a:14:1": {
+   "he": "השיתין - מיני תאנים רעות כדאמר במס' ברכות (דף מ:):",
+   "en": "<b>The <i>shitin</i></b> – kinds of poor figs, as it says in tractate Berakhot (40b).",
+   "h": "686e5f79"
+  },
+  "18a:14:2": {
+   "he": "פטורין - מן הדמאי דכיון דרעות הן לא חס עלייהו עם הארץ ועישרן:",
+   "en": "<b>Are exempt</b> – from [the law of] <i>demai</i>; for since they are poor, the common person did not spare them, and tithed them.",
+   "h": "1e463b3f"
+  },
+  "18a:14:3": {
+   "he": "חוץ מן הדיופרא - שהוא חשוב:",
+   "en": "<b>Except for the <i>diufra</i></b> – for it is significant.",
+   "h": "0f2aa0ea"
+  },
+  "18a:14:4": {
+   "he": "דיו פירות - טוענין ב' פעמים בשנה:",
+   "en": "<b>Two fruits</b> – they bear [fruit] twice a year.",
+   "h": "9da9403c"
+  },
+  "18a:15:1": {
+   "he": "אחור וקדם צרתני - מלפנים ומאחור צרת לי צורת פנים:",
+   "en": "<b>“Behind and before You have formed me”</b> (Psalms 139:5) – in front and behind You formed for me the form of a face.",
+   "h": "acdae0dd"
+  },
+  "18a:15:2": {
+   "he": "הצלע - בין לרב בין לשמואל לשון צדדין כמו ולצלע המשכן השנית (שמות כו):",
+   "en": "<b>The rib</b> – both according to Rav and according to Shmuel, an expression of sides, like “and for the second side (<i>tzela</i>) of the Tabernacle” (Exodus 26:20).",
+   "h": "0be53999"
+  },
+  "18a:15:3": {
+   "he": "פרצוף - חילקו לשנים שהיה זכר מכאן ונקבה מכאן:",
+   "en": "<b>A face</b> – He divided it into two; for it was male on this side and female on this side.",
+   "h": "6fb5785f"
+  },
+  "18a:15:4": {
+   "he": "זנב - היה לו לאדם הראשון ונטלו ממנו וברא את חוה:",
+   "en": "<b>A tail</b> – the first man had [one], and He took it from him and created Eve.",
+   "h": "932a7d56"
+  },
+  "18a:16:1": {
+   "he": "מאי אחור וקדם צרתני - דמשמע ב' צורות:",
+   "en": "<b>What is “behind and before You have formed me”?</b> – which implies two forms.",
+   "h": "197c3d15"
+  },
+  "18a:19:1": {
+   "he": "מאדם ועד בהמה - אדם הוזכר בפורענות תחילה:",
+   "en": "<b>“From man to beast”</b> (Genesis 6:7) – man was mentioned first in punishment.",
+   "h": "f3ec7e6d"
+  },
+  "18a:20:1": {
+   "he": "ה\"ג היינו דכתיב וייצר בתרין יודין דמשמע ב' צורות:",
+   "en": "<b>This is the reading: This is as it is written, “And He formed” (<i>vayyitzer</i>) with two <i>yod</i>s</b> (Genesis 2:7), which implies two forms.",
+   "h": "5a5fe4f1"
+  },
+  "18a:21:1": {
+   "he": "אוי לי מיצרי - שמצערני אם אעשה רצון יוצרי:",
+   "en": "<b>Woe is me from my inclination (<i>yitzri</i>)</b> – for it troubles me if I do the will of my Creator.",
+   "h": "e6bee63b"
+  },
+  "18a:21:2": {
+   "he": "אוי לי מיוצרי - אם אעשה רצון יצרי:",
+   "en": "<b>Woe is me from my Creator (<i>yotzri</i>)</b> – if I do the will of my inclination.",
+   "h": "48b072fa"
+  },
+  "18a:22:1": {
+   "he": "זכר ונקבה בראם - משמע מתחילת בריאתו היה זכר ונקבה זכר מצד זה ונקבה מצד זה:",
+   "en": "<b>“Male and female He created them”</b> (Genesis 5:2) – implies that from the beginning of his creation he was male and female: male on this side and female on this side.",
+   "h": "3fc01ddf"
+  },
+  "18a:23:1": {
+   "he": "ברא אותו - משמע חד:",
+   "en": "<b>“He created him”</b> (Genesis 1:27) – implies one.",
+   "h": "87f7d254"
+  },
+  "18a:26:1": {
+   "he": "ויבן - משמע שהיתה מחוסרת בנין:",
+   "en": "<b>“And He built”</b> (Genesis 2:22) – implies that she lacked building.",
+   "h": "6d2facc7"
+  },
+  "18a:26:2": {
+   "he": "מאי ויבן - בנויה ועומדת היתה:",
+   "en": "<b>What is “and He built”?</b> – she was [already] built and standing.",
+   "h": "26bbf47b"
+  },
+  "18a:27:1": {
+   "he": "שקילעה - קליעת שיער:",
+   "en": "<b>That He braided</b> – a braiding of hair.",
+   "h": "efb5dcf9"
+  },
+  "18b:1:1": {
+   "he": "אוצר רחב מלמטה וקצר מלמעלה - שאם היה רחב מלמעלה כשהוא ממלאו מכביד משאוי הפירות על הכתלים ומטה אותם:",
+   "en": "<b>A storehouse is wide below and narrow above</b> – for if it were wide above, when one fills it the load of the produce weighs on the walls and makes them lean.",
+   "h": "2211d3c7"
+  },
+  "18b:1:2": {
+   "he": "רחבה מלמטה - חלל בית הרחם שלה:",
+   "en": "<b>Wide below</b> – the cavity of her womb.",
+   "h": "cb57450e"
+  },
+  "18b:2:1": {
+   "he": "שושבינות - שנשתדל בחיתונו לשמחו ולהתעסק בצרכי סעודת חופה:",
+   "en": "<b>Groomsmanship</b> – that He exerted Himself at his wedding to make him rejoice and to occupy Himself with the needs of the wedding feast.",
+   "h": "7a54ae01"
+  },
+  "18b:3:1": {
+   "he": "סגי - מהלך:",
+   "en": "<b>Walks</b> – walks.",
+   "h": "a842844b"
+  },
+  "18b:3:2": {
+   "he": "ואפילו היא אשתו - שהוא גנאי לו:",
+   "en": "<b>And even [if] she is his wife</b> – for it is a disgrace for him.",
+   "h": "d5f14f52"
+  },
+  "18b:3:3": {
+   "he": "נזדמנה לו על הגשר - והיא מהלכת לפניו:",
+   "en": "<b>[If] she happened upon him on a bridge</b> – and she is walking in front of him:",
+   "h": "2589f35f"
+  },
+  "18b:3:4": {
+   "he": "יסלקנה לצדדין - ויעבור לפניה:",
+   "en": "<b>He should move her to the side</b> – and pass in front of her.",
+   "h": "3c92c34b"
+  },
+  "18b:3:5": {
+   "he": "בנהר - דמדליא למנא ומסתכל בבשרה ובאשת איש קאמר:",
+   "en": "<b>In a river</b> – for she raises her garments, and he looks at her flesh; and it speaks of a married woman.",
+   "h": "8972281e"
+  },
+  "18b:4:1": {
+   "he": "המרצה - מונה:",
+   "en": "<b>One who counts out</b> – counts.",
+   "h": "b397ae61"
+  },
+  "18b:4:2": {
+   "he": "יד ליד - המרצה מיד ליד אפי' הוא כמו משה שקבל תורה מיד הקב\"ה לידו:",
+   "en": "<b>Hand to hand</b> – one who counts out from hand to hand – even if he is like Moses, who received the Torah from the hand of the Holy One, Blessed be He, into his hand.",
+   "h": "b4ab97ba"
+  },
+  "18b:5:1": {
+   "he": "עם הארץ היה - דלא גמר דרך ארץ דמתני' דקתני לעיל לא יהלך אדם אפילו אחרי אשתו:",
+   "en": "<b>He was an ignoramus</b> – who did not learn the proper conduct of the <i>baraita</i> that teaches above: a person should not walk even behind his wife.",
+   "h": "311171a4"
+  },
+  "18b:6:1": {
+   "he": "אלקנה - נביא היה כדתניא בסדר עולם ויבא איש האלהים אל עלי זה אלקנה י' נביאים נקראו איש האלהים והוא א' מהם וליכא למימר עם הארץ היה:",
+   "en": "<b>Elkanah</b> – was a prophet, as it is taught in Seder Olam: “And a man of God came to Eli” (I Samuel 2:27) – this is Elkanah. Ten prophets were called “man of God,” and he is one of them; and one cannot say he was an ignoramus.",
+   "h": "27bebc7c"
+  },
+  "18b:8:1": {
+   "he": "ולמאי דקאמר רב נחמן - דהאי אחרי אחרי ממש קאמר:",
+   "en": "<b>And according to what Rav Naḥman says</b> – that this “after” means actually behind:",
+   "h": "cbb7ce72"
+  },
+  "18b:8:2": {
+   "he": "בי רב - מקרא [שקורין] תינוקות של בית רבן:",
+   "en": "<b>In the house of the teacher</b> – the Scripture that the schoolchildren read.",
+   "h": "03e37c8f"
+  },
+  "18b:9:1": {
+   "he": "ולא אחרי אשה - אשת איש:",
+   "en": "<b>And not behind a woman</b> – a married woman.",
+   "h": "3f8d4cd0"
+  },
+  "18b:9:2": {
+   "he": "ולא אחרי עבודת גלולים - שמא ימשך אחריה וכתיב הרחק מעליה דרכך ואמרי' (ע\"ז דף יז.) זו האפיקורסות:",
+   "en": "<b>And not behind idol worship</b> – lest he be drawn after it; and it is written, “remove your way far from her” (Proverbs 5:8), and we say (Avoda Zara 17a): this is heresy.",
+   "h": "dc072ba0"
+  },
+  "18b:9:3": {
+   "he": "ולא אחורי בית הכנסת בשעה שהציבור מתפללין - שנראה ככופר שעומד מאחריה ואינו נכנס:",
+   "en": "<b>And not behind a synagogue at the time that the congregation is praying</b> – for he appears like a heretic, who stands behind it and does not enter.",
+   "h": "455a75dd"
+  },
+  "18b:10:1": {
+   "he": "בנדוי - שישב מאה ושלשים שנה נזוף מפני שגער בו הקב\"ה דכתיב המן העץ וגו' וקללו:",
+   "en": "<b>In ostracism</b> – that he sat a hundred and thirty years under rebuke, because the Holy One, Blessed be He, rebuked him, as it is written, “Have you eaten of the tree,” etc. (Genesis 3:11), and cursed him.",
+   "h": "e719b19a"
+  },
+  "18b:11:1": {
+   "he": "זרזי תאנה - חגורות ומתרגמינן זרזין (בראשית ג):",
+   "en": "<b>Belts of fig [leaves]</b> – girdles; and we translate [“girdles” in Aramaic as] <i>zirzin</i> (Genesis 3:7).",
+   "h": "08ef88e1"
+  },
+  "18b:12:1": {
+   "he": "שכבת זרע דחזיא לאונסיה - נעשה שידין ורוחין ולילין מיני מזיקין:",
+   "en": "<b>Semen that he emitted involuntarily</b> – became demons, spirits and <i>lilin</i>, kinds of harmful beings.",
+   "h": "be702d0d"
+  },
+  "18b:13:1": {
+   "he": "אומרים מקצת שבחו כו' - כלומר דרך ארץ הוא שאע\"פ שאדם משבח את חברו שלא בפניו הרבה אין מרבה בשבחו לפניו מפני שנראה כמחניף:",
+   "en": "<b>One recounts part of his praise, etc.</b> – that is to say, it is proper conduct that even though a person praises his fellow much not in his presence, he does not increase his praise in his presence, because he appears like a flatterer.",
+   "h": "d1186874"
+  },
+  "18b:13:2": {
+   "he": "בפניו - כתיב צדיק:",
+   "en": "<b>In his presence</b> – “righteous” is written (Genesis 7:1).",
+   "h": "f680127a"
+  },
+  "18b:14:1": {
+   "he": "שלא בפניו - כתיב צדיק תמים:",
+   "en": "<b>Not in his presence</b> – “a righteous man, perfect” is written (Genesis 6:9).",
+   "h": "1102b8e2"
+  },
+  "18b:15:1": {
+   "he": "טרף בפיה - מאמר פיה ביקשה שיהא זית טרף שלה והיינו מזון:",
+   "en": "<b>“Plucked” in her mouth</b> (Genesis 8:11) – with the speech of her mouth she requested that the olive be her prey, and that is food.",
+   "h": "41fdfff6"
+  },
+  "18b:15:2": {
+   "he": "בשר ודם - נח:",
+   "en": "<b>Flesh and blood</b> – Noah.",
+   "h": "c33f884c"
+  },
+  "18b:16:1": {
+   "he": "ולא אמר איה אלוה עושי - לא הוצרך להתאונן ולומר איה עושי והריני חרב מי שנותן זמירות של תורה בלילה ולהכי נקט לילה שהקול נשמע מרחוק:",
+   "en": "<b>“But none says: Where is God my Maker”</b> (Job 35:10) – he did not need to complain and say: where is my Maker? Behold, I am destroyed – He who gives songs of Torah at night. And he therefore mentioned night, for the voice is heard from afar.",
+   "h": "5659a539"
+  },
+  "18b:17:1": {
+   "he": "מיום שחרב בית המקדש - ופסקו הכהנים מלברך בשם המפורש כדאמר באין דורשין שהיו מברכין בשם המפורש:",
+   "en": "<b>From the day that the Temple was destroyed</b> – and the priests ceased to bless with the explicit Name, as it says in [the chapter] <i>Ein Dorshin</i>, that they would bless with the explicit Name.",
+   "h": "c6658710"
+  },
+  "18b:17:2": {
+   "he": "דיו לעולם שישתמש בשם ב' אותיות - בין לשבח לפניו בין לברך איש את חבירו דכתיב כל הנשמה תהלל יה כלומר זה השם שכל הנשמה כולה ראוי להשתמש בו מכלל דשם בן ארבע אותיות ושם המפורש לא לכל הנשמה ניתן אלא לכהנים בלבד: דכתיב (דברים י׳:ח׳) ולברך בשמו וכתי' (במדבר ו׳:כ״ז) ושמו את שמי המיוחד לי:",
+   "en": "<b>It is enough for the world to use the Name of two letters</b> – whether to praise before Him or for a man to bless his fellow, as it is written: “Let everything that has breath praise <i>Yah</i>” (Psalms 150:6) – that is to say, this is the Name that everything that has breath is fit to use. By inference, the Name of four letters and the explicit Name were not given to everything that has breath, but to the priests alone, as it is written (Deuteronomy 10:8): “and to bless in His Name,” and it is written (Numbers 6:27): “and they shall put My Name” – that is special to Me.",
+   "h": "5aca8aab"
+  },
+  "18b:18:1": {
+   "he": "נתקללו שכיניה - מקללתה:",
+   "en": "<b>Her neighbors were cursed</b> – by her curse.",
+   "h": "ccf910b8"
+  },
+  "18b:18:2": {
+   "he": "נתברכו שכיניה - מקללתה:",
+   "en": "<b>Her neighbors were blessed</b> – by her curse.",
+   "h": "bec43155"
+  },
+  "18b:18:3": {
+   "he": "למורש קיפוד - ושם הולכות החיות רעות ומזיקות מקומות הסמוכות לה דאוי לרשע ואוי לשכינו [סוכה נו:]:",
+   "en": "<b>“A possession for the hedgehog”</b> (Isaiah 14:23) – and there wild animals go, and they harm the places adjacent to it; for woe to the wicked and woe to his neighbor (Sukkah 56b).",
+   "h": "61836478"
+  },
+  "19a:1:1": {
+   "he": "למטעי כרם - ויהנו שכיניה ושבח הוא לה שנזכרת לטובה:",
+   "en": "<b>For planting a vineyard</b> – and her neighbors will benefit; and it is a praise for her, that she is mentioned for good.",
+   "h": "b0668b9d"
+  },
+  "19a:2:1": {
+   "he": "חכה - עץ שפותח פיו שלא יכול לדבר:",
+   "en": "<b>A bit</b> – a piece of wood that opens his mouth, so that he cannot speak.",
+   "h": "e495f439"
+  },
+  "19a:3:1": {
+   "he": "לך דומיה - הכל שותקין כנגדך: שדומה עליו כו' נוחין לו יסורין שמקבלן מאהבה:",
+   "en": "<b>“For You silence [is praise]”</b> (Psalms 65:2) – all are silent before You. That he is silent about it, etc.: sufferings are pleasant to him, for he receives them with love.",
+   "h": "9351bc7b"
+  },
+  "19a:3:2": {
+   "he": "שדומה עליו כו' נוחין לו יסורין שמקבלן מאהבה:",
+   "en": "<b>That he is silent about it, etc.</b> – sufferings are pleasant to him, for he receives them with love.",
+   "h": "724f1cf8"
+  },
+  "19a:3:3": {
+   "he": "ולך ישולם נדר - אותה דומיה שהוא דומה ביסורין דומה לו כשילום נדר:",
+   "en": "<b>“And to You the vow shall be paid”</b> (Psalms 65:2) – that silence with which he is silent in sufferings is like the payment of a vow to Him.",
+   "h": "b34310ba"
+  },
+  "19a:4:1": {
+   "he": "מעין ישיתוהו - כמעין של שיתין נקב שבבנין המזבח שניסוך היין של ספלים יורד לתוכו כל השנה כדאמרי' בלולב וערבה (סוכה מט.):",
+   "en": "<b>“They make it a spring”</b> (Psalms 84:7) – like the spring of the <i>shitin</i>, the hole that is in the structure of the altar, into which the wine libation of the basins descends all year, as we say in [the chapter] <i>Lulav VaArava</i> (Sukkah 49a).",
+   "h": "101dbebd"
+  },
+  "19a:6:1": {
+   "he": "הפושעי' בי - עדיין ואפי' בשעת תולעתם ואשם:",
+   "en": "<b>Who transgress against Me</b> – still, and even at the time of their worm and fire.",
+   "h": "754b3377"
+  },
+  "19a:8:1": {
+   "he": "דא\"כ - דהא דר\"ל בפושעי ישראל מוקי לה להאי קרא דכתיב ואשם לא תכבה קשיא דידיה אדידיה:",
+   "en": "<b>For if so</b> – for [the statement] of Reish Lakish establishes this verse, in which “and their fire shall not be quenched” is written, regarding the transgressors of Israel: his [statement] contradicts his [statement].",
+   "h": "dff2be18"
+  },
+  "19a:10:1": {
+   "he": "ולא מבשקר - איננו מכירו שהוא יהודי דמשכה ערלתו ודומה לו כמי שאינו נימול:",
+   "en": "<b>And does not recognize him</b> – he does not recognize him as a Jew, for he stretched his foreskin, and he resembles one who is not circumcised.",
+   "h": "09d7c39d"
+  },
+  "19a:11:1": {
+   "he": "המוציא והמעלה - המוציא אתכם מארץ מצרים (ויקרא כ״ב:ל״ג) וכן המעלה אתכם מארץ מצרים (שם יא):",
+   "en": "<b>“Who brought out” and “who brought up”</b> – “who brought you out of the land of Egypt” (Leviticus 22:33), and likewise “who brought you up out of the land of Egypt” (Leviticus 11:45).",
+   "h": "db569811"
+  },
+  "19a:11:2": {
+   "he": "דפשעי - בחייהם:",
+   "en": "<b>Who transgress</b> – in their lifetime.",
+   "h": "49121a4e"
+  },
+  "19a:13:1": {
+   "he": "מבטן שאול - יונה בן אמתי קאמר ליה:",
+   "en": "<b>“From the belly of the netherworld”</b> (Jonah 2:3) – Jonah son of Amittai says it.",
+   "h": "2da460e4"
+  },
+  "19a:15:1": {
+   "he": "בדבי רבן יוחנן בן זכאי - ברייתא שנסדרה בבית מדרשו כעין תוספתא שסידר ר' חייא ור' אושעיא:",
+   "en": "<b>In [the school] of the house of Rabban Yoḥanan ben Zakkai</b> – a <i>baraita</i> that was arranged in his study hall, like the Tosefta that Rabbi Ḥiyya and Rabbi Oshaya arranged.",
+   "h": "29de277a"
+  },
+  "19a:15:2": {
+   "he": "ציני - דקלים:",
+   "en": "<b>Tzinei</b> – palms.",
+   "h": "886ef4cd"
+  },
+  "19a:15:3": {
+   "he": "כשרין - ללולב:",
+   "en": "<b>Are valid</b> – for a <i>lulav</i>.",
+   "h": "ab3aed5f"
+  },
+  "19a:16:1": {
+   "he": "טיט היון - הוא רפש לטבוע בו ובלע\"ז פנ\"ק וסתם טיט היינו שראוי לבנין:",
+   "en": "<b>“Miry clay”</b> (Psalms 40:3) – it is mud in which to sink; and in the vernacular (Old French: <i>fanc</i>). And ordinary clay is that which is fit for building.",
+   "h": "6e54ff3f"
+  },
+  "19a:16:2": {
+   "he": "שחת ובאר שחת - חדא מילתא היא:",
+   "en": "<b>“Pit” and “pit of destruction”</b> – are one thing.",
+   "h": "db39114d"
+  },
+  "19a:18:1": {
+   "he": "על עסקי הנם - עריות:",
+   "en": "<b>On account of the matters of Hinnom</b> – forbidden sexual relations.",
+   "h": "16e8071d"
+  },
+  "19a:19:1": {
+   "he": "תפתה - גיהנם דכתיב בההוא קרא מדורתה אש ועצים הרבה:",
+   "en": "<b>Tofteh</b> – Gehenna; for it is written in that verse: “its pyre is fire and much wood” (Isaiah 30:33).",
+   "h": "88dabc05"
+  },
+  "19a:20:1": {
+   "he": "בית שאן פיתחו - שפירותיו מתוקין מכל ארץ ישראל:",
+   "en": "<b>Beit She’an is its entrance</b> – for its fruits are sweeter than all of Eretz Yisrael.",
+   "h": "68bc2d5d"
+  },
+  "19a:20:2": {
+   "he": "משתבח בפירות דעבר ימינא - משתבח בפירות של עבר הנהר פרת בדרומו:",
+   "en": "<b>He praised the fruits of the right bank</b> – he praised the fruits of the bank of the Euphrates River, in its south.",
+   "h": "637d97af"
+  },
+  "19a:23:1": {
+   "he": "רבקה נכנסת ורבקה יוצאת - ולא פרה נכנסת ופרה יוצאת דא\"כ לא הוו להו קשורות:",
+   "en": "<b>A team going in and a team going out</b> – and not a cow going in and a cow going out; for if so, they would not be tied.",
+   "h": "b70e3847"
+  },
+  "19a:23:2": {
+   "he": "כמה ראשה ורובה של פרה - שנתנו חכמים שיעור להרחקת פסין מן הבור שיהו רחוקין כדי ראשה ורובה כדתנן במתני':",
+   "en": "<b>How much is the head and the majority [of the body] of a cow?</b> – which the Sages gave as a measure for distancing the strips from the cistern, that they should be distant [the size of] its head and the majority [of its body], as we learned in the mishna.",
+   "h": "07e71393"
+  },
+  "19b:1:1": {
+   "he": "שהן כעשר - אמות ששה בקר ולקמן פריך מאי כעשר הא עשר מכוונות הן:",
+   "en": "<b>Which are like ten</b> – cubits, six cattle. And further on it asks: what is “like ten”? They are exactly ten.",
+   "h": "2cdfdd13"
+  },
+  "19b:1:2": {
+   "he": "כי\"ג וי\"ד - שמונה בקר יצאו מכלל שלש עשרה ולכלל י\"ד לא באו די\"ג אמה ושליש הן:",
+   "en": "<b>Like thirteen and fourteen</b> – eight cattle exceed thirteen and do not reach fourteen; for they are thirteen and a third cubits.",
+   "h": "138b3306"
+  },
+  "19b:4:1": {
+   "he": "בבור רחב שמונה - אפי' לר\"מ לא בעינן פשוטין דכי מרחיק כדי ראשה ורובה דהיינו שתי אמות לכל רוח נמצא החלל שבין ב' המחיצות שתים עשרה אמה והפסין רחבן אמה לכל רוח זה כנגד זה נמצא בין פס לפס שיעור פתח עשר אמות ור' מאיר בהכי שרי:",
+   "en": "<b>Regarding a cistern eight wide</b> – even according to Rabbi Meir we do not require straight [boards]. For when he distances [them by] its head and the majority [of its body], that is two cubits on each side, it turns out the space between the two partitions is twelve cubits; and the strips are a cubit wide on each side, one opposite the other. It turns out that between strip and strip [is] the measure of an entrance, ten cubits; and Rabbi Meir permits with this.",
+   "h": "e3b5fa44"
+  },
+  "19b:5:1": {
+   "he": "בבור שתים עשרה - דכי מרחיק שתי אמות מכאן וכנגדם מכאן יש חלל המחיצה י\"ו אמה ומהן שתי אמות עומד הרי בין זה לזה י\"ד פרוץ וכולי האי לא שרי רבי יהודה ובעינן פשוטין לכל צד דמכל צד וצד איכא י\"ד אמות ולקמן מפרש היכא משוי להו:",
+   "en": "<b>Regarding a cistern of twelve</b> – for when he distances two cubits here and opposite them there, the space of the partition is sixteen cubits, and of them two cubits [are] standing: that is, between this one and that one fourteen breached. And so much Rabbi Yehuda does not permit, and we require straight [boards] on each side; for on each and every side there are fourteen cubits. And further on it explains where he places them.",
+   "h": "5662e690"
+  },
+  "19b:7:1": {
+   "he": "תנינא - לדרב פפא במתני' . דקתני לר' מאיר ששה בקר ולרבי יהודה שמונה בקר וממילא שמעינן דר\"מ שרי בהבדלת עשר ור' יהודה שרי בהבדלת שלש עשרה אמה ושליש וכי קבעי ר' מאיר פשוטין ביותר מעשר קאמר:",
+   "en": "<b>We learned it</b> – [the statement] of Rav Pappa, in the mishna, which teaches: according to Rabbi Meir six cattle and according to Rabbi Yehuda eight cattle. And by itself we learn that Rabbi Meir permits with a separation of ten, and Rabbi Yehuda permits with a separation of thirteen and a third cubits; and when Rabbi Meir requires straight [boards], he speaks of more than ten.",
+   "h": "af233679"
+  },
+  "19b:8:1": {
+   "he": "רב פפא הך ברייתא - דתנא שיעורא דעובי הפרות לא שמיע ליה ובמתני' לא פריש להו ואתא רב פפא לפרושי לך מתניתין דשיעורא דר' מאיר עשר אמות ודר' יהודה שלש עשרה אמה ושליש והסכים רב פפא מדעתו למה ששנינו בברייתא דראשה ורובה שתי אמו' ועוביה אמה ושני שלישי אמה:",
+   "en": "<b>Rav Pappa [did not hear] this <i>baraita</i></b> – which teaches the measure of the thickness of the cows, he did not hear; and in the mishna it is not explained. And Rav Pappa came to explain the mishna to you, that the measure of Rabbi Meir is ten cubits and that of Rabbi Yehuda thirteen and a third cubits; and Rav Pappa agreed on his own with what we learned in the <i>baraita</i>, that its head and the majority [of its body] are two cubits, and its thickness a cubit and two thirds of a cubit.",
+   "h": "1a41d3a2"
+  },
+  "19b:9:1": {
+   "he": "האריך בדיומדיין - יותר מאמה לכל צד עד שהעמיד ריוח שבינתים על עשר אמות:",
+   "en": "<b>He lengthened the corner pieces</b> – more than a cubit on each side, until he brought the space in between to ten cubits.",
+   "h": "7ac2aeb1"
+  },
+  "19b:9:2": {
+   "he": "מהו - דווקא פשוטין קאמר דכיון דהרחיקן יותר משיעור חכמים בעינן היכר ביני ביני ולא סגי בהארכת דיומדין אלא מרחיק פורתא מן הפס ונותן שם פשוט וכן לאידך גיסא משום דליהוי היכירא או דילמא כיון דסוף סוף עשר ריוח הוא דאיכא לא מיתסר:",
+   "en": "<b>What [is the law]?</b> – did he say specifically straight [boards]? For since he distanced them more than the measure of the Sages, we require a distinction in between, and the lengthening of the corner pieces does not suffice; but he distances a little from the strip and places a straight [board] there, and likewise on the other side, so that there will be a distinction. Or perhaps, since in the end there is [only] ten [cubits of] space, it is not forbidden?",
+   "h": "71c05f5f"
+  },
+  "19b:14:1": {
+   "he": "לר' יהודה - דלא אדכר פשוטין הי עדיפא ליה פשוטין עדיפי ליה ומרוחקין מן הדיומדין י\"ג אמה למיהוי היכירא ביני ביני ולא סגי בהארכת דיומדין או הארכת דיומדין עדיפא דלא ליתי אוירא דהאי גיסא ודהאי גיסא ולבטלה:",
+   "en": "<b>According to Rabbi Yehuda</b> – who did not mention straight [boards]: which is preferable to him? Are straight [boards] preferable to him, distanced thirteen cubits from the corner pieces, so that there will be a distinction in between, and the lengthening of the corner pieces does not suffice? Or is the lengthening of the corner pieces preferable, so that the air of this side and of that side will not come and nullify it?",
+   "h": "50738b4a"
+  },
+  "19b:15:1": {
+   "he": "כמה הן מקורבין - לבור:",
+   "en": "<b>How near are they</b> – to the cistern?",
+   "h": "909a6ae5"
+  },
+  "19b:15:2": {
+   "he": "אפילו כור - ובלבד שירבה בפסין:",
+   "en": "<b>Even a <i>kor</i></b> – provided that he increases the strips.",
+   "h": "ce5bb3e6"
+  },
+  "19b:16:1": {
+   "he": "יותר מבית סאתים אסור - שזה שיעור היקף שלא כתיקנו:",
+   "en": "<b>More than [an area of] two <i>se’a</i> is forbidden</b> – for this is the measure of an enclosure not [made] properly.",
+   "h": "cce0bad3"
+  },
+  "19b:16:2": {
+   "he": "דיר - מוקף לדירה שהרועה דר שם בלילה:",
+   "en": "<b>A pen</b> – enclosed for dwelling, for the shepherd dwells there at night.",
+   "h": "160dea8f"
+  },
+  "19b:17:1": {
+   "he": "זו מחיצה - שלימה היא:",
+   "en": "<b>This is a partition</b> – it is complete.",
+   "h": "ef3eff59"
+  },
+  "19b:17:2": {
+   "he": "ואלו פסין הן - ובין כל אחד ואחד שלש עשרה אמות ואין עומד אלא פס אמה בין כל שלש עשרה ושלש עשרה אלמא לרבי יהודה פשוטין עביד דאי בדיומדין מאריך הא מחיצה היא:",
+   "en": "<b>And these are strips</b> – and between each one thirteen cubits, and there is standing only a strip of a cubit between each thirteen and thirteen. Evidently, according to Rabbi Yehuda he makes straight [boards]; for if he lengthens the corner pieces, it is a partition.",
+   "h": "b4b85b68"
+  },
+  "19b:19:1": {
+   "he": "ופירצתה - אוסרת ביותר מעשר:",
+   "en": "<b>And its breach</b> – prohibits with more than ten.",
+   "h": "1c0f77d9"
+  },
+  "19b:19:2": {
+   "he": "ואלו תורת פסין עליהן - ויש י\"ג אמה בין הארכה להארכה הלכך ביותר מבית סאתים לא מיתכשר:",
+   "en": "<b>And these have the status of strips</b> – and there are thirteen cubits between lengthening and lengthening; therefore with more than [an area of] two <i>se’a</i> it is not valid.",
+   "h": "cde7aca7"
+  },
+  "19b:20:1": {
+   "he": "תל המתלקט י' - טפחים:",
+   "en": "<b>A mound that rises ten</b> – handbreadths,",
+   "h": "b46e56e4"
+  },
+  "19b:20:2": {
+   "he": "מתוך ד' - אמות תל משופע אבל מדרונו זקוף קודם שימשך ד' אמות עלה ונתלקט גובהו לי' טפחים וקי\"ל בהזורק במס' שבת (דף ק.) דלענין שבת הוי רשות היחיד הכא מאי אי קאי במקום א' מן הדיומדין מי הוי כדיומד או לא ולהכי נקט מתוך ד' שאם היה מדרונו משופע יפה ואינו מתלקט לגובה עשרה עד שימשך יותר מד' אמות ואפי' עלה גובהו לשפוע לעשר אמות ארעא סמיכתא היא:",
+   "en": "<b>Within four</b> – cubits: a sloping mound, but its slope is steep, [so that] before it extends four cubits it rises and its height gathers to ten handbreadths. And we hold in [the chapter] <i>HaZorek</i> in tractate Shabbat (100a) that with regard to Shabbat it is a private domain. Here, what [is the law]? If it stands in the place of one of the corner pieces, is it like a corner piece or not? And therefore it mentioned “within four”; for if its slope were gently sloping and it did not rise to a height of ten until it extended more than four cubits – even [if] its height rose on a slope over ten cubits – it is adjacent ground.",
+   "h": "567cf76a"
+  },
+  "19b:21:1": {
+   "he": "מרובעת - אמה על אמה ואינה מחוסרת אלא חליקה שינטל עובי שבינתים ותיעשה כמרזב דופן לכאן ודופן לכאן:",
+   "en": "<b>Square</b> – a cubit by a cubit; and it lacks only hollowing, that the thickness in between be removed and it be made like a gutter, a wall here and a wall here.",
+   "h": "b4e598bc"
+  },
+  "19b:22:1": {
+   "he": "עגולה - מחוסרת חקיקה לחקוק וליטול בליטת עיגול ולהשוות אמצעה לפיאותיה ותהא מרובעת ועדיין היא מחוסרת חליקה:",
+   "en": "<b>Round</b> – it lacks carving, to carve and remove the protrusion of the curve and to make its middle even with its corners, so that it will be square; and it still lacks hollowing.",
+   "h": "d2702312"
+  },
+  "19b:23:1": {
+   "he": "אמרי' נמי תרי רואין - לר' ישמעאל ותל נמי כאבן עגולה דמי לתנא קמא לא אמרינן תרי רואין:",
+   "en": "<b>We also say two “we view”</b> – according to Rabbi Yishmael; and a mound too is like a round stone. According to the first <i>tanna</i> we do not say two “we view.”",
+   "h": "b8712cc3"
+  },
+  "19b:24:1": {
+   "he": "חיצת קנים - שעשאה לכאן ולכאן כעין דיומד:",
+   "en": "<b>A fence of reeds</b> – that he made it [extend] here and here, like a corner piece.",
+   "h": "82fc8fe6"
+  },
+  "19b:26:1": {
+   "he": "גודריתא דקני - קנים מחוברים הרבה בעץ א' סמוך לארץ ומלמעלה הן מתפרשין:",
+   "en": "<b>A cluster of reeds</b> – many reeds joined in one stalk near the ground, and above they spread apart.",
+   "h": "122dd27a"
+  },
+  "19b:27:1": {
+   "he": "תרי גווני אילן - אשמעי' אילן שלם דאיכא למימר יחלק ויחקק ואשמעי' האי אע\"ג דליכא למימר הכי שרי הואיל ותחתיו אחד הוא כדיומד אבל קנה פחות מג' לא:",
+   "en": "<b>Two kinds of tree</b> – it teaches us [regarding] a whole tree, where one can say “let it be split and carved”; and it teaches us [regarding] this one, that even though one cannot say so, it is permitted, since beneath it is one, like a corner piece. But a reed less than three, no.",
+   "h": "2f9c1d7e"
+  },
+  "19b:28:1": {
+   "he": "מאי לאו גודריתא דקני - וש\"מ דאע\"ג דאין עוביו ד' בגובה עשרה אמרינן רואין:",
+   "en": "<b>Is it not a cluster of reeds?</b> – and learn from it that even though its thickness is not four at a height of ten, we say “we view.”",
+   "h": "c909b210"
+  },
+  "19b:29:1": {
+   "he": "לא קנה קנה פחות מג' - דעשוי כדיומד ממש ובלא רואין איכא תיקון מעליא:",
+   "en": "<b>No, a reed – a reed less than three</b> – which is made actually like a corner piece; and without “we view” there is a proper remedy.",
+   "h": "a803e29f"
+  }
+ },
+ "review": {
+  "19a:16:1": "Old French פנ״ק rendered as fanc – check",
+  "19a:3:1": "Hebrew contains a second lemma (שדומה עליו) duplicated in 19a:3:2 – check",
+  "18a:20:1": "reading note (ה\"ג) – check",
+  "18b:17:2": "long explanation (Divine Names) – check",
+  "19b:20:2": "long explanation – check",
+  "19b:5:1": "calculation – check",
+  "19b:4:1": "calculation – check",
+  "18b:3:1": "lemma and gloss identical in English (סגי – מהלך) – check"
+ }
+}
