@@ -1,0 +1,567 @@
+{
+ "work": "rashi",
+ "masechet": "shabbat",
+ "teil": 74,
+ "range": "148-149",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-13",
+ "source": {
+  "title": "Rashi on Shabbat",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "148a:1:1": {
+   "he": "הלכה מחזירין את השבר - סבירא ליה לשמואל מחזירין תנן:",
+   "en": "<b>The <i>halakha</i> is: one may set a fracture</b> – Shmuel holds: we learned “one may set.”",
+   "h": "3f0cb309"
+  },
+  "148a:1:2": {
+   "he": "אדא דיילא - מנשטר\"ל ממונה:",
+   "en": "<b>Adda the steward</b> – (Old French: <i>menestral</i>), an official.",
+   "h": "a32e8c3d"
+  },
+  "148a:1:3": {
+   "he": "גרביה - קח בגדו עד שיבא:",
+   "en": "<b>Seize his [garment]</b> – take his garment until he comes.",
+   "h": "a724433a"
+  },
+  "148a:1:4": {
+   "he": "אתא - רבה אשכחיה לרב יהודה כו':",
+   "en": "<b>He came</b> – Rabba found Rav Yehuda, etc.",
+   "h": "0ba6c1f3"
+  },
+  "148a:1:5": {
+   "he": "הא חנא דידן - ממקומנו הוא ולא שמענו זאת מפיו עד הנה:",
+   "en": "<b>This Ḥana is ours</b> – he is from our place, and we have not heard this from his mouth until now.",
+   "h": "ea29b96b"
+  },
+  "148a:1:6": {
+   "he": "ולאו בדינא גרבתיך - בתמיה שאילו לא באת לא למדנו:",
+   "en": "<b>And did I not seize you lawfully?</b> – in astonishment: for had you not come, we would not have learned [it].",
+   "h": "a0159a0d"
+  },
+  "148a:2:1": {
+   "he": "שניא ליה ידיה - נשתנית ידו ממקומה אשולשיינ\"ר בלע\"ז:",
+   "en": "<b>His hand was displaced</b> – his hand was displaced from its place, (Old French: <span lang=\"he\" dir=\"rtl\">אשולשיינ״ר</span>) in the vernacular.",
+   "h": "8cbbe397"
+  },
+  "148a:2:2": {
+   "he": "הכי מאי - היה עושה בענינים הרבה ושואל:",
+   "en": "<b>Like this, what?</b> – he would do [it] in many ways and ask.",
+   "h": "bdbe1d9e"
+  },
+  "148a:3:1": {
+   "he": "בחדא מחיתא מחיתנהו - באריגה אחת ארגתו:",
+   "en": "<b>He wove them in one weaving</b> – he wove it in one weaving.",
+   "h": "786094e9"
+  },
+  "148a:3:2": {
+   "he": "היכא דאיתמר - דמתניתין לאו דוקא תנן איתמר:",
+   "en": "<b>Where it was stated</b> – that the mishna is not precise, it was stated.",
+   "h": "dbc66af6"
+  },
+  "148a:5:1": {
+   "he": "מתני' שואל. שלא יאמר הלויני - מפרש בגמרא:",
+   "en": "<b>Mishna: He may ask. That he should not say: Lend me</b> – it is explained in the Gemara.",
+   "h": "835a4063"
+  },
+  "148a:5:2": {
+   "he": "שחל להיות בשבת - ולא נזכר מע\"ש לקנות:",
+   "en": "<b>That occurred on Shabbat</b> – and he did not remember on Friday to buy.",
+   "h": "49328227"
+  },
+  "148a:5:3": {
+   "he": "לאחר יו\"ט - ליום שלישי:",
+   "en": "<b>After the Festival</b> – on the third day.",
+   "h": "c63f44c6"
+  },
+  "148a:6:1": {
+   "he": "גמ' הלויני - משמע לזמן מרובה וקיי\"ל במסכת מכות (דף ג:) סתם הלואה ל' יום ואתי מלוה זה לכתוב על פנקסו כך וכך הלויתי כדי שלא ישכח:",
+   "en": "<b>Gemara: Lend me</b> – implies for a long time; and we hold in tractate Makkot (3b): an unspecified loan is thirty days. And this lender will come to write in his ledger, “such and such I lent,” so that he will not forget.",
+   "h": "f7ab3fc8"
+  },
+  "148a:7:1": {
+   "he": "א\"ל וכיון דבחול נמי זימנין דבעי למימר הלויני ואמר השאילני ולא קפיד עליה - והויא הלואה:",
+   "en": "<b>He said to him: And since on a weekday too, sometimes he needs to say “lend me” and says “let me borrow,” and he is not particular about it</b> – and it is a loan:",
+   "h": "ef435fed"
+  },
+  "148a:7:2": {
+   "he": "בשבת נמי - כי אמר השאילני סבר דהלואה היא ואתי למכתב ומאי היכר איכא:",
+   "en": "<b>On Shabbat too</b> – when he says “let me borrow,” he thinks that it is a loan and will come to write; and what distinction is there?",
+   "h": "f606f561"
+  },
+  "148a:7:3": {
+   "he": "ה\"ג א\"ל בשבת כיון דהשאילני שרו ליה רבנן הלויני לא שרו ליה מינכרא מילתא ולא אתי למכתב:",
+   "en": "<b>This is the reading: “He said to him: On Shabbat, since the Rabbis permitted him ‘let me borrow’ [and] did not permit him ‘lend me,’ the matter is recognizable, and he will not come to write.”</b>",
+   "h": "c41a468f"
+  },
+  "148a:8:1": {
+   "he": "אמרו רבנן - במסכת ביצה:",
+   "en": "<b>The Rabbis said</b> – in tractate Beitza:",
+   "h": "e99f9ff7"
+  },
+  "148a:8:2": {
+   "he": "כל כמה דאפשר לשנויי משנינן - דאמרינן המביא כדי יין לא יביאם בסל ובקופה כו':",
+   "en": "<b>As much as it is possible to change, we change</b> – for we say: one who brings jugs of wine should not bring them in a basket or in a hamper, etc.",
+   "h": "29d67a3b"
+  },
+  "148b:1:1": {
+   "he": "ואתי לידי סחיטה - ודקאמר במסכת ביצה ניפרוס סודרא עלויה כו' [התם] בדבר יבש קא מיירי:",
+   "en": "<b>And he will come to squeezing</b> – and this that it says in tractate Beitza, “let him spread a cloth over it,” etc., [there] it speaks of a dry thing.",
+   "h": "59a10620"
+  },
+  "148b:1:2": {
+   "he": "בנכתמא - כיסוי:",
+   "en": "<b>With a lid</b> – a cover.",
+   "h": "1538d298"
+  },
+  "148b:1:3": {
+   "he": "זימנין דמיפסק כו' - כיון דמצרכת ליה כיסוי קטר ליה בכד וזימנין דמיפסק ואתי למקטריה והיא קשר של קיימא דאסור מדאורייתא:",
+   "en": "<b>Sometimes it breaks, etc.</b> – since you require him [to use] a cover, he ties it to the jug; and sometimes it breaks and he will come to tie it, and it is a permanent knot, which is forbidden by Torah law.",
+   "h": "cefa658d"
+  },
+  "148b:2:1": {
+   "he": "אין מספקין - כף אל כף משום אבל:",
+   "en": "<b>One may not clap</b> – palm against palm, on account of mourning.",
+   "h": "035f2968"
+  },
+  "148b:2:2": {
+   "he": "מטפחין - על הלב:",
+   "en": "<b>Strike</b> – on the heart.",
+   "h": "4c25a580"
+  },
+  "148b:2:3": {
+   "he": "מרקדין - לשמחה וטעמא מפרש במסכת ביצה שמא יתקן כלי שיר:",
+   "en": "<b>Dance</b> – for joy. And the reason is explained in tractate Beitza: lest he repair a musical instrument.",
+   "h": "2ec3e2e6"
+  },
+  "148b:2:4": {
+   "he": "אפומא דלחייא - לפי שאין ניכר כל כך בין מבוי לרה\"ר:",
+   "en": "<b>At the mouth of the side-post</b> – because it is not so recognizable [what is the difference] between an alleyway and the public domain.",
+   "h": "32c6d0eb"
+  },
+  "148b:2:5": {
+   "he": "ואתי לאתויי - חפץ המתגלגל תוך ד' אמות: ומגנדר חצביהן ומייתין ליה ל\"ג:",
+   "en": "<b>And he will come to carry</b> – an object that rolls within four cubits. “And they roll their pitchers and bring it,” we do not read.",
+   "h": "a73d52d9"
+  },
+  "148b:4:1": {
+   "he": "בשבת הוא דאסור - לומר הלויני משום מכתב:",
+   "en": "<b>On Shabbat it is forbidden</b> – to say “lend me,” on account of writing.",
+   "h": "5d9ddc5a"
+  },
+  "148b:4:2": {
+   "he": "הא בחול שרי - ולא חיישינן לרבית ואף על גב דבלשון הלואה קאמר ליה:",
+   "en": "<b>But on a weekday it is permitted</b> – and we are not concerned about interest, even though he says to him in the language of a loan.",
+   "h": "170935de"
+  },
+  "148b:5:1": {
+   "he": "באתרא דקיץ דמייהו - דככרות לא אתי לידי רבית שאם יוקירו יתן דמיהן:",
+   "en": "<b>In a place where their price is fixed</b> – for loaves will not come to interest; for if they become expensive, he will give their price.",
+   "h": "dd6cfe81"
+  },
+  "148b:6:1": {
+   "he": "לא ניתנה ליתבע - בב\"ד שאין ב\"ד נזקקין לה לעולם:",
+   "en": "<b>It was not given to be claimed</b> – in court; for the court never attends to it.",
+   "h": "407abc82"
+  },
+  "148b:7:1": {
+   "he": "בדינא ודיינא - לא לבא לדין ולא לברור דיין ולהטריח את עצמו:",
+   "en": "<b>Through judgment and judge</b> – neither to come to judgment, nor to choose a judge and trouble himself.",
+   "h": "debad996"
+  },
+  "148b:8:1": {
+   "he": "השוחט את הפרה וחילקה בראש השנה - של מוצאי שביעית ללוקחים ובהקפה וקיי\"ל שביעית משמטת בסופה דכתיב מקץ:",
+   "en": "<b>One who slaughters the cow and divided it on Rosh HaShana</b> – of the conclusion of the Sabbatical Year, to buyers and on credit. And we hold that the Sabbatical Year cancels [debts] at its end, as it is written: “at the end.”",
+   "h": "433513df"
+  },
+  "148b:8:2": {
+   "he": "אם היה חדש - אלול מעובר ועשו ראש השנה שני ימים משמט דיום טוב ראשון של סוף שביעית היה ונמצאת זו הלואת שביעית ואם לאו הויא לה הלואת מוצאי שביעית ואינו משמט:",
+   "en": "<b>If the month was full</b> – Elul was intercalated, and they made Rosh HaShana two days, it cancels; for the first Festival day was of the end of the Sabbatical Year, and it turns out that this is a loan of the Sabbatical Year. And if not, it is a loan of the conclusion of the Sabbatical Year, and it does not cancel.",
+   "h": "2dc0e10c"
+  },
+  "148b:9:1": {
+   "he": "ל\"ג אי אמרת בשלמא כו' ה\"ג ואם לא ניתנה ליתבע מאי משמט הואיל ואין ב\"ד נזקקין לכופו שמוטה היא ועומדת:",
+   "en": "<b>We do not read “granted if you say, etc.”; this is the reading: “And if it was not given to be claimed, what does it cancel?”</b> – since the court does not attend to compel him, it stands cancelled.",
+   "h": "22796a19"
+  },
+  "148b:9:2": {
+   "he": "דחול הוא - שהרי חדש מעובר ולא הוי יו\"ט עד למחר הלכך אי לאו דשביעית הוא הוה גבי:",
+   "en": "<b>For it is a weekday</b> – for the month is intercalated, and it is not a Festival until the next day. Therefore, were it not for the Sabbatical Year, he would collect.",
+   "h": "509b2060"
+  },
+  "148b:10:1": {
+   "he": "אם לאו אינו משמט - אלמא ניתנה ליתבע ומשני מאי אינו משמט דאי יהיב ליה שקיל:",
+   "en": "<b>And if not, it does not cancel</b> – evidently it was given to be claimed. And it answers: what is “it does not cancel”? That if he gives it to him, he takes [it].",
+   "h": "d14fcf49"
+  },
+  "148b:11:1": {
+   "he": "מכלל דרישא אי יהיב ליה לא שקיל - בתמיה:",
+   "en": "<b>By inference, in the first clause, if he gives it to him he does not take [it]?</b> – in astonishment.",
+   "h": "ec60c557"
+  },
+  "148b:11:2": {
+   "he": "רישא - דהלואת שביעית היא אי נמי יהיב ליה לוה צריך למימר ליה מלוה משמט אני:",
+   "en": "<b>The first clause</b> – which is a loan of the Sabbatical Year: even if the borrower gives it to him, the lender needs to say to him: I cancel [it].",
+   "h": "43b97f50"
+  },
+  "148b:12:1": {
+   "he": "ואם אמר - לוה אעפ\"כ איני חפץ שישמטו יקבל ממנו:",
+   "en": "<b>And if he said</b> – the borrower: even so, I do not want that they be cancelled – he may accept [it] from him.",
+   "h": "1c680644"
+  },
+  "148b:12:2": {
+   "he": "דבר השמטה - אפילו מקבל חובו יזכיר לו שמיטה בדבורו:",
+   "en": "<b>“The matter of the cancellation”</b> – even [when] he receives his debt, let him mention to him the cancellation in his speech.",
+   "h": "d5b5cc3f"
+  },
+  "148b:13:1": {
+   "he": "שקיל משכונא - בשעת הלואה מהלואת יו\"ט:",
+   "en": "<b>He takes a pledge</b> – at the time of the loan, from a loan of a Festival.",
+   "h": "dbd3463a"
+  },
+  "148b:13:2": {
+   "he": "מערים איערומי - לאחר י\"ט לוקח ממנו שום חפץ ומעכבו:",
+   "en": "<b>He uses a stratagem</b> – after the Festival he takes some object from him and holds it.",
+   "h": "8dfc9800"
+  },
+  "148b:14:1": {
+   "he": "פסחו בשבת - אם חל י\"ד בשבת:",
+   "en": "<b>His Paschal offering on Shabbat</b> – if the fourteenth occurred on Shabbat.",
+   "h": "b6fa1087"
+  },
+  "148b:14:2": {
+   "he": "וחגיגתו ביו\"ט - ביום הקרבתה מותר להקדיש ואע\"ג דתנן אלו הן משום שבות אין מקדישין הני כיון דהקרבתן דוחה קדושתן דוחה:",
+   "en": "<b>And his festival offering on a Festival</b> – on the day of its offering it is permitted to consecrate; and even though we learned: “these are [forbidden] on account of a rabbinic prohibition: one may not consecrate” – these, since their offering overrides, their consecration overrides.",
+   "h": "16a813cb"
+  },
+  "148b:15:1": {
+   "he": "בממנה אחרים עמו - כדכתיב (שמות יב ד) במכסת נפשות:",
+   "en": "<b>Where he counts others with him</b> – as it is written (Exodus 12:4): “according to the number of souls.”",
+   "h": "b3b3e98a"
+  },
+  "148b:15:2": {
+   "he": "על פסחו - שהיה קדוש ועומד מאתמול:",
+   "en": "<b>On his Paschal offering</b> – which was consecrated and standing since yesterday.",
+   "h": "c50f92bc"
+  },
+  "148b:17:1": {
+   "he": "אקדושי - מקדיש ליה רועה מע\"ש שהרי יודע שזה סומך עליו:",
+   "en": "<b>To consecrate</b> – the shepherd consecrates it on Friday, for he knows that this one relies on him.",
+   "h": "0e7768e4"
+  },
+  "148b:17:2": {
+   "he": "עילוי - מעלה בעלמא שיקדישו בעלים:",
+   "en": "<b>Raising</b> – merely raising, that the owners should consecrate.",
+   "h": "9886751a"
+  },
+  "148b:18:1": {
+   "he": "הא - דקתני אין מקדישין בחובות שאין קבוע להן זמן קאי שאין הקרבתן דוחה שבת:",
+   "en": "<b>This</b> – which teaches “one may not consecrate,” refers to obligations that have no fixed time, whose offering does not override Shabbat.",
+   "h": "badb2c1f"
+  },
+  "148b:19:1": {
+   "he": "מתני' פרפרותיו - מיני מעדנים:",
+   "en": "<b>Mishna: His dainties</b> – kinds of delicacies.",
+   "h": "eee8eeaa"
+  },
+  "148b:19:2": {
+   "he": "אבל לא מן הכתב - אם כתב מע\"ש כך וכך אורחים פלוני ופלוני זמנתי כדי שלא ישכחם לא יקרא באותו כתב בשבת ובגמ' מפרש טעמא:",
+   "en": "<b>But not from writing</b> – if he wrote on Friday, “such and such guests, so-and-so and so-and-so I invited,” so that he will not forget them, he may not read from that writing on Shabbat. And in the Gemara it explains the reason.",
+   "h": "7be89854"
+  },
+  "148b:19:3": {
+   "he": "מפיס - לשון פייס מטיל פייס לחלק מי מגיע כל מנה ומנה:",
+   "en": "<b>He casts lots</b> – a term of <i>payis</i>: he casts a lot to divide who gets each and every portion.",
+   "h": "ade8b632"
+  },
+  "148b:19:4": {
+   "he": "ובלבד שלא יתכוין לעשות כו' - שיהו המנות שוות ולא תהא אחת גדולה ואחת קטנה לזכות בגדולה הזוכה ע\"פ הגורל והמתחייב ע\"פ הגורל לקטנה יטלנה ובגמ' מפרש טעמא:",
+   "en": "<b>Provided that he does not intend to make, etc.</b> – that the portions should be equal, and there should not be one large and one small, that the one who wins by the lot should win the large one, and the one who loses by the lot should take the small one. And in the Gemara it explains the reason.",
+   "h": "97c65967"
+  },
+  "148b:19:5": {
+   "he": "חלשים - גורלות:",
+   "en": "<b>Lots</b> – lots.",
+   "h": "d447b446"
+  },
+  "148b:19:6": {
+   "he": "על הקדשים - בין הכהנים:",
+   "en": "<b>Over sacrificial [meat]</b> – among the priests.",
+   "h": "1e8f40ea"
+  },
+  "148b:19:7": {
+   "he": "אבל לא על המנות - בגמרא מפרש:",
+   "en": "<b>But not over the portions</b> – it is explained in the Gemara.",
+   "h": "4a669d85"
+  },
+  "149a:1:1": {
+   "he": "גמ' מ\"ט - אבל לא מן הכתב:",
+   "en": "<b>Gemara: What is the reason</b> – [of] “but not from writing”?",
+   "h": "d28e6755"
+  },
+  "149a:1:2": {
+   "he": "שמא ימחוק - מן האורחין שיראה שלא הכין להם כל צרכם ויתחרט שזימן יותר מן הראוי וימחוק מן הכתב כדי שלא יקראם השמש: כל הני שמא יקרא בשטרי הדיוטות של מקח וממכר קאמר:",
+   "en": "<b>Lest he erase</b> – some of the guests, when he sees that he did not prepare for them all their needs, and he regrets that he invited more than appropriate, and erases from the writing so that the attendant will not call them. All these “lest he read” – it speaks of ordinary documents of buying and selling.",
+   "h": "81454c66"
+  },
+  "149a:2:1": {
+   "he": "דכתב - מניינא אכותל בדיו:",
+   "en": "<b>That he wrote</b> – a count on the wall in ink.",
+   "h": "78d99adc"
+  },
+  "149a:2:2": {
+   "he": "ומידלי - שאינו מגיע לשם למחוק: (אפילו גבוה שאינו מגיע לשם למחוק):",
+   "en": "<b>And it is high</b> – that he does not reach there to erase. (Even high, that he does not reach there to erase.)",
+   "h": "cca20645"
+  },
+  "149a:3:1": {
+   "he": "אפילו גבוה - שאינו מגיע שם להטות הנר אסור דהואיל ונמוך אסור גבוה נמי אסור שלא תחלוק:",
+   "en": "<b>Even high</b> – that he does not reach there to tilt the lamp, it is forbidden; for since low is forbidden, high is also forbidden, so that you do not distinguish.",
+   "h": "18316149"
+  },
+  "149a:4:1": {
+   "he": "ומיתתי - שנמוך ויכול להגיע שם ולמחוק:",
+   "en": "<b>And it is low</b> – that it is low and he can reach there and erase.",
+   "h": "dc337870"
+  },
+  "149a:4:2": {
+   "he": "גודא - כותל:",
+   "en": "<b>A wall</b> – a wall.",
+   "h": "8a811f96"
+  },
+  "149a:5:1": {
+   "he": "ולמ\"ד שמא יקרא - היכא דליכא למיחש לשמא יקרא ליחוש לשמא ימחוק:",
+   "en": "<b>And according to the one who says “lest he read”</b> – where there is no concern of “lest he read,” let him be concerned about “lest he erase.”",
+   "h": "ef13b71f"
+  },
+  "149a:5:2": {
+   "he": "דחייק - בסכין בתוך העץ בטבלא שאין נוחה למחוק ואדהכי מדכר וליכא למיחש למחוק:",
+   "en": "<b>That he engraved</b> – with a knife into the wood on a board, which is not easy to erase; and in the meantime he remembers, and there is no concern of erasing.",
+   "h": "ad854a18"
+  },
+  "149a:6:1": {
+   "he": "פינקס - כעין לוחות של סוחרים:",
+   "en": "<b>A ledger</b> – like tablets of merchants.",
+   "h": "7d9d33be"
+  },
+  "149a:6:2": {
+   "he": "כמה בפנים וכמה בחוץ - את מי ומי אושיב בפנים במקום המכובד ואת מי ומי אושיב בחוץ שאינה כל כך ספונין:",
+   "en": "<b>How many inside and how many outside</b> – whom and whom I will seat inside in the honored place, and whom and whom I will seat outside, which is not so protected.",
+   "h": "79d2e277"
+  },
+  "149a:6:3": {
+   "he": "אבל לא מכתב שעל גבי טבלא ופינקס - דגודא בשטרא לא מיחלף אבל טבלא ופינקס מיחלף:",
+   "en": "<b>But not from writing that is on a board and a ledger</b> – for a wall is not interchanged with a document; but a board and a ledger are interchanged.",
+   "h": "19e4d5d2"
+  },
+  "149a:7:1": {
+   "he": "[דכתיב מיכתב - כתב של דיו]:",
+   "en": "<b>[That it is written in writing – writing of ink].</b>",
+   "h": "3f8f9dd8"
+  },
+  "149a:8:1": {
+   "he": "אלא לעולם דכתב אכותל ומידלי - שאינו יכול למחוק ולשמא יקרא לא חיישינן דגודא בשטרא לא מיחלף ודקשיא לך דאע\"ג דמידלי ליתסרי כדרבה דאמר גבי נר אפילו י' בתים:",
+   "en": "<b>Rather, actually, where he wrote on the wall and it is high</b> – that he cannot erase; and regarding “lest he read” we are not concerned, for a wall is not interchanged with a document. And as for what is difficult for you, that even though it is high it should be forbidden, like Rabba, who said regarding a lamp “even ten houses” –",
+   "h": "ad8bd388"
+  },
+  "149a:8:2": {
+   "he": "דרבה תנאי היא - דאיכא דחייש לשלא תחלוק באיסור שבת דרבנן ואיכא דמפליג:",
+   "en": "<b>[That] of Rabba is [a dispute of] <i>tanna’im</i></b> – for there are those who are concerned that you not distinguish in a rabbinic Shabbat prohibition, and there are those who distinguish.",
+   "h": "0512167e"
+  },
+  "149a:9:1": {
+   "he": "ליחוש לשמא ימחוק - דהא ר' אחא כותל דוקא נקט ואי מתתי מה לי כותל מה לי אגרת:",
+   "en": "<b>Let him be concerned lest he erase</b> – for Rabbi Aḥa mentioned a wall specifically; and if it is low, what is [the difference] to me [between] a wall [and] a letter?",
+   "h": "7fcda89d"
+  },
+  "149a:10:1": {
+   "he": "אין רואין במראה - מירואיי\"ר לפי שהרואה במראה אינו צריך אלא לתקן שערות ראשו וזקנו הלכך חיישי' שמא יראה נימין המדולדלות שאינן שוות עם שאר השער ויגלחן:",
+   "en": "<b>One may not look in a mirror</b> – (Old French: <i>mireoir</i>); because one who looks in a mirror needs only to arrange the hair of his head and his beard. Therefore we are concerned lest he see hanging hairs that are not even with the rest of the hair, and he will shave them.",
+   "h": "5dd90050"
+  },
+  "149a:11:1": {
+   "he": "דאדהכי והכי - שילך להביא תער או מספרים:",
+   "en": "<b>For in the meantime</b> – that he goes to bring a razor or scissors,",
+   "h": "f756baf1"
+  },
+  "149a:11:2": {
+   "he": "מדכר - שהוא שבת:",
+   "en": "<b>He remembers</b> – that it is Shabbat.",
+   "h": "8b56ffcb"
+  },
+  "149a:12:1": {
+   "he": "של מתכת - שאינו צריך להביא מספרים שהיא עצמה מגלחת השער:",
+   "en": "<b>Of metal</b> – that he does not need to bring scissors, for it itself shaves the hair.",
+   "h": "409b977a"
+  },
+  "149a:13:1": {
+   "he": "כתב המהלך תחת הצורה ותחת הדיוקנאות - כגון בני אדם המציירים בכותל חיות משונות או דיוקנות של בני אדם של מעשים כגון מלחמת דוד וגלית וכותבין תחתיה זו צורת חיה פלונית וזו דיוקנית פלוני ופלונית:",
+   "en": "<b>Writing that runs under the image and under the portraits</b> – for example people who paint on the wall strange animals or portraits of people of events, for example the war of David and Goliath, and write beneath it: this is the image of such-and-such an animal, and this is the portrait of so-and-so.",
+   "h": "8782234e"
+  },
+  "149a:13:2": {
+   "he": "אסור לקרותו בשבת - שמא יקרא בשטרי הדיוטות:",
+   "en": "<b>It is forbidden to read it on Shabbat</b> – lest he read ordinary documents.",
+   "h": "92c8b7be"
+  },
+  "149a:13:3": {
+   "he": "אל מדעתכם - אל אשר אתם עושי' מדעת לבבכם וחלל שלכם. אלילים לשון חללים:",
+   "en": "<b>“Do not [turn] to your own minds”</b> – to that which you make from the mind of your heart and [is] your profanation. <i>Elilim</i> [idols] is a term of <i>ḥalalim</i> [profane].",
+   "h": "626f3f73"
+  },
+  "149a:14:1": {
+   "he": "עם בניו ובני ביתו אין עם אחר לא - מדלא תנא ומפיס על המנות:",
+   "en": "<b>With his sons and members of his household, yes; with another, no</b> – since it did not teach “and he casts lots over the portions.”",
+   "h": "46805846"
+  },
+  "149a:14:2": {
+   "he": "משום לווין ופורעין - דגזור בהו רבנן שמא יכתוב:",
+   "en": "<b>On account of borrowing and repaying</b> – for the Rabbis decreed regarding them, lest he write.",
+   "h": "1f5c09a0"
+  },
+  "149a:14:3": {
+   "he": "המקפידין - שאין מוחלים ומוותרין זה לזה:",
+   "en": "<b>Those who are particular</b> – who do not forgo and concede to each other.",
+   "h": "f1f3cfc5"
+  },
+  "149b:1:1": {
+   "he": "וכדברי (בית) הלל - דחייש שמא יוקירו חיטי בהלואת ככרות אף משום רבית:",
+   "en": "<b>And according to the words of (Beit) Hillel</b> – who is concerned lest wheat become expensive, in a loan of loaves, also on account of interest.",
+   "h": "74167ccc"
+  },
+  "149b:2:1": {
+   "he": "בניו ובני ביתו נמי - ליחוש לרבית וכל הני:",
+   "en": "<b>His sons and members of his household too</b> – let him be concerned about interest and all these.",
+   "h": "cdffe65c"
+  },
+  "149b:2:2": {
+   "he": "בניו ובני ביתו - הסמוכים על שלחנו דכיון דהכל משלו אין כאן רבית:",
+   "en": "<b>His sons and members of his household</b> – who are dependent on his table; for since everything is his, there is no interest here.",
+   "h": "194eb828"
+  },
+  "149b:2:3": {
+   "he": "להלוות - משלו:",
+   "en": "<b>To lend</b> – from his own.",
+   "h": "fa9584af"
+  },
+  "149b:2:4": {
+   "he": "להטעימן טעם רבית - שידעו כמה קשה אלמא כיון דמשלו הוא אין כאן איסור רבית והלכך גבי מדה ומשקל ומנין נמי לאו קפידא הוא אלא להשוותם בלא קנאה:",
+   "en": "<b>To give them a taste of interest</b> – so that they will know how harsh it is. Evidently, since it is his own, there is no prohibition of interest here. And therefore regarding measure and weight and number too, it is not [a matter of] particularity, but to make them equal without jealousy.",
+   "h": "95fef6b5"
+  },
+  "149b:3:1": {
+   "he": "אי הכי מנה גדולה כנגד מנה קטנה נמי - דמוקמינן טעמא לקמן משום קוביא ואפי' בחול אסור וכיון דהכל משלו אמאי אסור להטעימן טעמא קוביא בעלמא הוא:",
+   "en": "<b>If so, a large portion against a small portion too</b> – for we establish the reason further on as on account of gambling, and even on a weekday it is forbidden. And since everything is his, why is it forbidden? To give them a taste – it is mere gambling.",
+   "h": "b4109cb8"
+  },
+  "149b:4:1": {
+   "he": "מאי טעמא מותר - ולא חייש לקוביא:",
+   "en": "<b>What is the reason it is permitted?</b> – and he is not concerned about gambling.",
+   "h": "089e263e"
+  },
+  "149b:4:2": {
+   "he": "כדרב יהודה אמר רב - דלהטעימן בעלמא הוא:",
+   "en": "<b>Like Rav Yehuda said [in the name of] Rav</b> – that it is merely to give them a taste.",
+   "h": "4de26bc8"
+  },
+  "149b:4:3": {
+   "he": "עם אחר לא כדרב יהודה אמר שמואל - דכיון דמקפידין עוברין משום מדה ומשקל ומנין:",
+   "en": "<b>With another, no – like Rav Yehuda said [in the name of] Shmuel</b> – for since they are particular, they transgress on account of measure and weight and number.",
+   "h": "1a16adab"
+  },
+  "149b:4:4": {
+   "he": "משום קוביא - דגזל הוא דאסמכתא לא קניא והא אסמכתא דסמיך על הגורל אם יפול גורל אמנה הגדולה אזכה בה ולפיכך תלה עצמו אף לגורל הקטנה על הספק ואילו יודע מתחלה שכן לא היה מתרצה:",
+   "en": "<b>On account of gambling</b> – for it is robbery, for an <i>asmakhta</i> does not acquire. And this is an <i>asmakhta</i>: that he relies on the lot – if the lot falls on the large portion, I will win it; and therefore he made himself dependent even on the lot of the small one, on the doubt. But if he knew from the beginning that it would be so, he would not have agreed.",
+   "h": "8da9c803"
+  },
+  "149b:5:1": {
+   "he": "של חול - של קדשים של אתמול:",
+   "en": "<b>Of a weekday</b> – of sacrificial [meat] of yesterday.",
+   "h": "6cf134ce"
+  },
+  "149b:5:2": {
+   "he": "כמריבי כהן - ככהנים אלו שהם בעלי מריבה:",
+   "en": "<b>“Like those who quarrel with a priest”</b> – like these priests, who are quarrelsome.",
+   "h": "a61697fa"
+  },
+  "149b:5:3": {
+   "he": "אפי' דחול נמי - לישתרי להו להפיס ביו\"ט כי היכי דלא לינצו:",
+   "en": "<b>Even of a weekday too</b> – let it be permitted for them to cast lots on a Festival, so that they will not quarrel.",
+   "h": "256484de"
+  },
+  "149b:6:1": {
+   "he": "זה בכה - אני אפתנו בכה:",
+   "en": "<b>“This one in this way”</b> – I will entice him in this way.",
+   "h": "d8753975"
+  },
+  "149b:8:1": {
+   "he": "שבעת קלון - בנבוכדנצר משתעי שהיה מטיל משכב זכור על המלכים וכשהגיע יומו של צדקיהו נמשכה ערלתו ג' מאות אמה והיינו שבעת קלון:",
+   "en": "<b>“You are filled with shame”</b> – it speaks of Nebuchadnezzar, who would impose male intercourse on the kings; and when the day of Zedekiah arrived, his foreskin was stretched three hundred cubits. And that is “you are filled with shame.”",
+   "h": "ab1f4226"
+  },
+  "149b:8:2": {
+   "he": "חדא דכוליה קרא בנבוכדנצר כתיב - שפיר מצית לאוקמי כוליה בנבוכדנצר וה\"ק שתה גם אתה כאותם שהיית מקלה אותן והערל והתערל והתגנה:",
+   "en": "<b>One, that the whole verse is written regarding Nebuchadnezzar</b> – you can properly establish all of it regarding Nebuchadnezzar; and this is what it says: “drink you too,” like those whom you would disgrace, “and be uncircumcised” [<i>vehe’arel</i>] – and become disgraced.",
+   "h": "cb816ebe"
+  },
+  "149b:8:3": {
+   "he": "בשעה שעשה לו כו' - לקמן היא מדקאמר לאותו צדיק ש\"מ אנוס היה:",
+   "en": "<b>At the time that he did to him, etc.</b> – it is further on; since it says “to that righteous man,” learn from it that he was coerced.",
+   "h": "f7805410"
+  },
+  "149b:9:1": {
+   "he": "ענוש לצדיק לא טוב - צדיק המעניש לא טוב וכיון דאינו טוב הרי הוא רע:",
+   "en": "<b>“To punish the righteous is not good”</b> – a righteous man who punishes is not good; and since he is not good, he is evil.",
+   "h": "d27b69ea"
+  },
+  "149b:9:2": {
+   "he": "וכתיב לא יגורך רע - אלמא אינו נכנס במחיצתו:",
+   "en": "<b>And it is written: “evil shall not dwell with You”</b> – evidently it does not enter His precinct.",
+   "h": "6428b507"
+  },
+  "149b:10:1": {
+   "he": "חולש על גוים - בנבוכדנצר כתיב:",
+   "en": "<b>“Who weakens the nations”</b> – it is written regarding Nebuchadnezzar.",
+   "h": "c30784fa"
+  },
+  "149b:12:1": {
+   "he": "ושעירים ירקדו שם - ולא אנשים ובשביל הבריות מסתלקין המזיקין ונמצא מבטל גזירת המלך:",
+   "en": "<b>“And satyrs shall dance there”</b> – and not people. And on account of people, the harmful spirits withdraw, and it turns out that he nullifies the king’s decree.",
+   "h": "dc08142a"
+  },
+  "149b:13:1": {
+   "he": "המסיבה - מלכים שהיו מסובין ויושבין לפניו:",
+   "en": "<b>The gathering</b> – kings who were reclining and sitting before him.",
+   "h": "f6ed5fd6"
+  },
+  "149b:14:1": {
+   "he": "גם אתה חולית כמונו אלינו וגו' - ביורדי גיהנם כתיב דכתיב לעיל מיניה שאול מתחת רגזה לך לקראת בואך וגו':",
+   "en": "<b>“You too have become weak like us; to us,” etc.</b> – it is written regarding those who go down to Gehenna; for it is written just before it: “the netherworld from beneath is moved for you, to meet you at your coming,” etc.",
+   "h": "de0005f9"
+  },
+  "149b:14:2": {
+   "he": "חולית כמונו אלינו נמשלת - לשון ממשלה:",
+   "en": "<b>“You have become weak like us; to us you have been likened [<i>nimshalta</i>]”</b> – a term of rule [<i>memshala</i>].",
+   "h": "e53b5553"
+  },
+  "149b:14:3": {
+   "he": "נעמת - סבור אתה להיות בנועם מן האחרים:",
+   "en": "<b>“Pleasant [<i>na’amta</i>]”</b> – you thought to be in pleasantness more than the others.",
+   "h": "3dbd9534"
+  }
+ },
+ "review": {
+  "148a:1:2": "Old French gloss מנשטר״ל rendered as menestral – check",
+  "148a:2:1": "Old French gloss אשולשיינ״ר left in Hebrew – check",
+  "149a:10:1": "Old French gloss מירואיי״ר rendered as mireoir – check",
+  "148a:7:3": "reading note only – check",
+  "148b:9:1": "reading note as lemma – check",
+  "148b:2:5": "\"we do not read\" at end – check",
+  "149a:2:2": "parenthetical duplicate in Hebrew – check",
+  "149a:7:1": "whole comment in brackets in Hebrew – check",
+  "149b:8:1": "aggada (Nebuchadnezzar and Zedekiah) – check tone",
+  "149b:4:4": "asmakhta explanation – check"
+ }
+}

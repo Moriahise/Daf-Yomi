@@ -1,0 +1,574 @@
+{
+ "work": "rashi",
+ "masechet": "shabbat",
+ "teil": 72,
+ "range": "144-145",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-13",
+ "source": {
+  "title": "Rashi on Shabbat",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "144a:1:1": {
+   "he": "מחמיר אני בחלב - לטמאו אף שלא לרצון מבדם:",
+   "en": "<b>I am stringent regarding milk</b> – to render it impure even unwillingly, more than blood.",
+   "h": "f7148107"
+  },
+  "144a:1:2": {
+   "he": "שהחולב - לרפואת הבהמה שלא יזיקנה חלבה טמא דהא לרצון הוא והמקיז דם לבהמתו לרפואה טהור דדם מגפתה היא והואיל והחולב לרפואה טמא אף הנוטף שלא לרצון טמא:",
+   "en": "<b>For one who milks</b> – for the healing of the animal, so that its milk will not harm it: [the milk] is impure, for it is willingly. And one who lets blood from his animal for healing, [the blood] is pure, for it is the blood of its wound. And since one who milks for healing [makes it] impure, even what drips unwillingly is impure.",
+   "h": "465f2cb5"
+  },
+  "144a:1:3": {
+   "he": "אמרו לו - אינו דומה שלא לרצון ליוצא לרצון שהרי סלי זיתים וענבים יוכיחו שהמשקה כו':",
+   "en": "<b>They said to him</b> – unwillingly is not similar to what comes out willingly; for baskets of olives and grapes prove that the liquid, etc.",
+   "h": "601cc436"
+  },
+  "144a:2:1": {
+   "he": "שלא לרצון בסתמא - וקתני טהורין דלא חשיב משקה אי רבי יהודה קאמר לה קשיא ואי רבנן קאמרי כל שכן טהורין לרבי יהודה דהא מידי דלרבנן משקה הוא לרבי יהודה לאו משקה הוא וכ\"ש מידי דלרבנן לאו משקה והשתא ומה זיתים וענבים כו' והוא הדין מצי למירמי נמי זיתים וענבים אזיתים וענבים דקתני לעיל דמודה בהו רבי יהודה דאף לאוכלין היוצא מהן אסור אלא הא אלימא ליה לאקשויי דתותים ורמונים דלאו בני סחיטה נינהו קתני לעיל דסתם אסור והכא קתני דאפי' זיתים וענבים סתמא לאו למשקה:",
+   "en": "<b>Unwillingly, unspecified</b> – and it teaches that they are pure, for it is not considered a liquid. If Rabbi Yehuda says it, it is difficult. And if the Rabbis say it, all the more so they are pure according to Rabbi Yehuda; for something that is a liquid according to the Rabbis is not a liquid according to Rabbi Yehuda, and all the more so something that is not a liquid according to the Rabbis. And now: just as olives and grapes, etc. And the same is true that he could have contrasted olives and grapes against olives and grapes, which it teaches above, that Rabbi Yehuda agrees regarding them that even [if brought in] for food, what comes out of them is forbidden. But this was stronger for him to raise the difficulty: for mulberries and pomegranates, which are not subject to squeezing, it teaches above that unspecified is forbidden; and here it teaches that even olives and grapes unspecified are not for liquid.",
+   "h": "7e76080a"
+  },
+  "144a:3:1": {
+   "he": "דגלי דעתיה - בהדיא ואמר לא ניחא לי והוי גילוי דעתא טפי מהכניסו לאוכלין:",
+   "en": "<b>For he revealed his mind</b> – explicitly, and said: I am not pleased. And it is a greater revealing of the mind than bringing it in for food.",
+   "h": "2c9f5081"
+  },
+  "144a:3:2": {
+   "he": "ואיבעית אימא שאני סלי זיתים וענבים וכו' - ודווקא נקט סלין שהמשקה הנוטף מהן נופל לארץ והולך לאיבוד הלכך סתמא לא ניחא ליה:",
+   "en": "<b>And if you wish, say: Baskets of olives and grapes are different, etc.</b> – and it mentioned baskets specifically, for the liquid that drips from them falls on the ground and goes to waste. Therefore, unspecified, he is not pleased.",
+   "h": "717fe940"
+  },
+  "144a:3:3": {
+   "he": "אפקורי מפקיר - לההוא משקה אבל שאר כלים אפילו תותים ורמונים אימא לך סתמא למשקה:",
+   "en": "<b>He renounces ownership</b> – of that liquid. But other vessels, even mulberries and pomegranates, I will say to you: unspecified [they are] for liquid.",
+   "h": "06e9eae6"
+  },
+  "144b:1:1": {
+   "he": "בפגעין - פרונ\"ש בלע\"ז ולהוציא מימיהן לשתות:",
+   "en": "<b>With <i>pagin</i></b> – (Old French: <i>prunes</i>) in the vernacular; and to extract their juice to drink.",
+   "h": "1887a7ba"
+  },
+  "144b:1:2": {
+   "he": "ופרשין - קויידונ\"ץ:",
+   "en": "<b>And quinces</b> – (Old French: <i>coidonz</i>).",
+   "h": "1b82d155"
+  },
+  "144b:1:3": {
+   "he": "ובעוזרדין - קורמ\"ש דלאו אורחייהו בהכי ואין כאן משום דש:",
+   "en": "<b>And with sorb apples</b> – (Old French: <i>cormes</i>); for it is not their way thus, and there is no [issue of] threshing here.",
+   "h": "b63002c0"
+  },
+  "144b:1:4": {
+   "he": "אבל לא ברמונים - דאורחייהו בהכי:",
+   "en": "<b>But not with pomegranates</b> – for it is their way thus.",
+   "h": "893a3cdb"
+  },
+  "144b:1:5": {
+   "he": "ושל בית מנשיא - היו רגילין לסחוט רמונים בחול אלמא איכא דסחיט להו הלכך בשבת אסור:",
+   "en": "<b>And those of the house of Menashya</b> – were accustomed to squeeze pomegranates on a weekday. Evidently there are those who squeeze them; therefore on Shabbat it is forbidden.",
+   "h": "64145c13"
+  },
+  "144b:2:1": {
+   "he": "אלא מאי אית לך למימר - לר' יהודה כיון דלאו בני סחיטה כו' וכי היכי דלרבי יהודה שרי לכתחילה מהאי טעמא מהשתא אפי' תימא רבנן ושרו ליה מהאי טעמא:",
+   "en": "<b>Rather, what do you have to say</b> – according to Rabbi Yehuda: since they are not subject to squeezing, etc. And just as according to Rabbi Yehuda it is permitted at the outset for this reason, now even say [according to] the Rabbis, and they permit it for this reason.",
+   "h": "edce3b9f"
+  },
+  "144b:4:1": {
+   "he": "מנשיא תנא הוא - בתמיה וכי איהו פליג למימר דבשבת אסור דתימא הלכתא כוותיה והא לא הוזכר אלא לדברי התנא לראיה דהאי תנא הוא סבר כוותיה:",
+   "en": "<b>Is Menashya a <i>tanna</i>?</b> – in astonishment: and does he disagree, to say that on Shabbat it is forbidden, that you should say the <i>halakha</i> is in accordance with him? But he is mentioned only in the words of the <i>tanna</i>, as proof that this <i>tanna</i> holds like him.",
+   "h": "962e70c0"
+  },
+  "144b:4:2": {
+   "he": "וכ\"ת - הא דאמר הלכה כשל בית מנשיא ה\"ק הלכה כהאי תנא דאסר ברימונים הואיל וקאי מנשיא כוותיה דסוחטין רימונים בחול אלמא בני סחיטה נינהו:",
+   "en": "<b>And if you say</b> – this that he said “the <i>halakha</i> is in accordance with [those of] the house of Menashya,” this is what he says: the <i>halakha</i> is in accordance with this <i>tanna</i>, who prohibits with pomegranates, since Menashya stands like him, that they squeeze pomegranates on a weekday; evidently they are subject to squeezing.",
+   "h": "f14be6b4"
+  },
+  "144b:4:3": {
+   "he": "הוי רובא דעלמא - דמשום איהו לחודיה נשווי דרך רמונים לסחיטה:",
+   "en": "<b>Is he the majority of the world?</b> – that on account of him alone we should make the way of pomegranates for squeezing?",
+   "h": "825f0b98"
+  },
+  "144b:5:1": {
+   "he": "קוצים - קרדונ\"ש:",
+   "en": "<b>Thorns</b> – (Old French: <i>chardons</i>).",
+   "h": "d8be60c6"
+  },
+  "144b:5:2": {
+   "he": "מקדש - את התבואה משום כלאים דזריעה הוא:",
+   "en": "<b>He sanctifies</b> – the grain, on account of <i>kilayim</i>; for it is sowing.",
+   "h": "4eb2f852"
+  },
+  "144b:5:3": {
+   "he": "ואמר רבי חנינא כו' - אלמא משום חד מקום דאחשבינהו משוינן להו דבר חשוב:",
+   "en": "<b>And Rabbi Ḥanina said, etc.</b> – evidently, on account of one place that considered them significant, we make them a significant thing.",
+   "h": "71700107"
+  },
+  "144b:6:1": {
+   "he": "אתרא - הוא וחשיבות דרבים הוי חשיבותא:",
+   "en": "<b>It is a place</b> – and the significance of many is significance.",
+   "h": "2124578f"
+  },
+  "144b:6:2": {
+   "he": "הכא - חד גברא לחודיה הוא נימא בטלה דעתו:",
+   "en": "<b>Here</b> – he is one man alone; let us say his mind is nullified.",
+   "h": "59049221"
+  },
+  "144b:7:1": {
+   "he": "אלא היינו טעמא - דרב נחמן דאמר הלכה אין סוחטין:",
+   "en": "<b>Rather, this is the reason</b> – of Rav Naḥman, who said the <i>halakha</i> is: one may not squeeze.",
+   "h": "b1a7794e"
+  },
+  "144b:7:2": {
+   "he": "כרב חסדא - אע\"ג דלעלמא לא חשיב כיון דאחשיב איהו הוי לדידיה משקה והכי מפרש רב נחמן לברייתא דלעיל סוחטין בפגעין ובפרישין למתק הפרי ולא לצורך המשקה אבל לא ברימונים ואפילו למתקן דשל בית מנשיא היו סוחטין בחול לצורך משקה הלכך בשבת אסור אפי' למתק הואיל ואיכא חד דעביד לשם משקה ולא משום דמנשיא רובא דעלמא אלא חיישינן אי שרית ליה למתק אתי למעבד לשום משקה וכיון דאיהו מחשב ליה הוי משקה ומיחייב אבל בפגעין ליכא למיחש דאין אדם עושה אותו למשקה:",
+   "en": "<b>Like Rav Ḥisda</b> – even though for the world it is not significant, since he considered it significant, for him it is a liquid. And so Rav Naḥman explains the <i>baraita</i> above: one may squeeze <i>pagin</i> and quinces to sweeten the fruit, and not for the need of the liquid; but not pomegranates, even to sweeten them; for those of the house of Menashya would squeeze on a weekday for the need of a liquid. Therefore on Shabbat it is forbidden even to sweeten, since there is one who does it for the sake of a liquid. And not because Menashya is the majority of the world; but we are concerned that if you permit him to sweeten, he will come to do [it] for the sake of a liquid; and since he considers it [significant], it is a liquid, and he is liable. But with <i>pagin</i> there is no [reason] to be concerned, for a person does not make it for a liquid.",
+   "h": "d968bad2"
+  },
+  "144b:7:3": {
+   "he": "בשינוי מראה - לא בשלשת לוגין דלא הוזכרו שלש לוגין אלא במים שאובין אבל שאר משקין לא פסלי אא\"כ נשתנה מראה המקוה על ידיהן:",
+   "en": "<b>With a change of appearance</b> – not with three <i>log</i>; for three <i>log</i> were mentioned only regarding drawn water. But other liquids do not disqualify unless the appearance of the ritual bath changed through them.",
+   "h": "52781675"
+  },
+  "144b:8:1": {
+   "he": "רב פפא אמר - טעמא דתרדין לאו משום חשיבותא דאחשבינהו הוא ולעולם לאו משקה נינהו והא דמפסיל משום דכל דבר שאין עושין ממנו מקוה שאינו מים או שלג או ברד פוסל את המקוה בשינוי מראה:",
+   "en": "<b>Rav Pappa said</b> – the reason for beets is not because of the significance that they considered them, and actually they are not a liquid. And this, that it disqualifies, is because anything from which one does not make a ritual bath, which is not water or snow or hail, disqualifies the ritual bath with a change of appearance.",
+   "h": "54046486"
+  },
+  "144b:9:1": {
+   "he": "נפל לתוכו - של מקוה יין או חומץ או מוחל והוא כמין מים וזב מן הזיתים וג' מינים יש בו כשטוענן מתחילה במעטן להתחמם ולהתבשל מאיליהן מוחל זב מהן והוא צלול כמים ולאחר שעמדו ימים ודחקו זה את זה חוזר מוחל לזוב מהן והוא קרוב להיות כשמן ולאחר שעצרן להוציא שמנן בבית הבד ומשתהה התפוח של גפת בעקלים שהוא אגוד בהן בבית הבד חוזר מוחל וזב מהן:",
+   "en": "<b>[If] fell into it</b> – into a ritual bath, wine or vinegar or <i>moḥal</i>. And it is like water and flows from the olives, and there are three kinds of it: when he loads them at first into the vat to warm and ripen by themselves, <i>moḥal</i> flows from them, and it is clear as water. And after they stood days and pressed each other, <i>moḥal</i> again flows from them, and it is close to being like oil. And after he pressed them to extract their oil in the press house, and the mass of pulp remains in the baskets in which it is bound in the press house, <i>moḥal</i> again flows from them.",
+   "h": "954caf48"
+  },
+  "144b:9:2": {
+   "he": "מאן תנא דמוחל משקה הוא - קס\"ד דאין מקוה נפסל אלא על ידי משקה ואפילו בשינוי מראה:",
+   "en": "<b>Who taught that <i>moḥal</i> is a liquid?</b> – it enters his mind that a ritual bath is disqualified only through a liquid, and even with a change of appearance.",
+   "h": "3d66cf13"
+  },
+  "144b:9:3": {
+   "he": "בתחילה - בתחילת טעינתן של זיתים:",
+   "en": "<b>At first</b> – at the beginning of the loading of the olives.",
+   "h": "97f10341"
+  },
+  "144b:10:1": {
+   "he": "מעקול בית הבד - לאחר שנסחט שמנו או לפני סחיטתו:",
+   "en": "<b>From the basket of the press house</b> – after its oil was squeezed, or before its squeezing.",
+   "h": "39d417e1"
+  },
+  "144b:11:1": {
+   "he": "מאי בינייהו - במאי פליגי הואיל ותרוייהו מודו דמוחל היוצא בתחילה טהור והיוצא מעקל בית הבד טמא באיזה מוחל נחלקו דלמר הוי משקה וטמא ולמר לא הוי משקה וטהור:",
+   "en": "<b>What is [the difference] between them?</b> – in what do they disagree? Since both of them agree that <i>moḥal</i> that comes out at first is pure, and what comes out of the basket of the press house is impure – regarding which <i>moḥal</i> did they disagree, that according to one master it is a liquid and impure, and according to one master it is not a liquid and pure?",
+   "h": "c02a2b45"
+  },
+  "144b:11:2": {
+   "he": "דאתי בתר איצצתא - לאחר שהתחילו להתחמם ודחקו זה את זה ונשתהה הכומר ימים:",
+   "en": "<b>That comes after the pressing</b> – after they began to warm and pressed each other, and the pile remained days.",
+   "h": "e349a617"
+  },
+  "144b:11:3": {
+   "he": "רבא אמר - קמייתא דקתני מוחל פוסל מקוה דברי הכל הוא ומשום דהוי כו':",
+   "en": "<b>Rava said</b> – the first one, which teaches “<i>moḥal</i> disqualifies a ritual bath,” is according to all, and because it is, etc.",
+   "h": "37b12d6c"
+  },
+  "144b:12:1": {
+   "he": "לתוך הקדרה - של תבשיל לתקנו דמוכחא מילתא דלאו למשקה בעי ליה אלא לאוכל ואין זה דרך פריקתו והוי כמפריד אוכל מאוכל:",
+   "en": "<b>Into the pot</b> – of a dish, to improve it; for the matter is evident that he does not want it for a liquid but for food, and this is not the manner of its extracting, and it is like separating food from food.",
+   "h": "1731424d"
+  },
+  "144b:12:2": {
+   "he": "אבל לא לתוך הקערה - דזמנין דלמשקה קאי ואף על גב דבקערה לא שתי איניש לא מוכחא מילתא ואיכא איסור:",
+   "en": "<b>But not into the bowl</b> – for sometimes it stands for a liquid; and even though a person does not drink from a bowl, the matter is not evident, and there is a prohibition.",
+   "h": "8bd9c967"
+  },
+  "144b:12:3": {
+   "he": "אלמא - מדקאמר סוחט לתוך הקדרה קסבר כו':",
+   "en": "<b>Evidently</b> – since he said “he squeezes into the pot,” he holds, etc.",
+   "h": "d2a6e5c7"
+  },
+  "144b:13:1": {
+   "he": "החלב טמא - שהזב מטמא כל דבר במשא והרי היסט הקילוח ולא קמפליג בין לתוך הקדרה בין לתוך הכוס:",
+   "en": "<b>The milk is impure</b> – for the <i>zav</i> renders everything impure by carrying, and he moved the stream. And it does not distinguish between into the pot and into the cup.",
+   "h": "c6ca4f1b"
+  },
+  "144b:13:2": {
+   "he": "ואי אמרת אוכל הוא - הא אין אוכל מקבל טומאה שלא בהכשר והאי במאי איתכשר:",
+   "en": "<b>And if you say it is food</b> – food does not receive impurity without being rendered susceptible; and this, by what was it rendered susceptible?",
+   "h": "599f97d0"
+  },
+  "144b:14:1": {
+   "he": "כדאמר רבי יוחנן - במסכת כריתות גבי האשה שנטף חלב מדדיה:",
+   "en": "<b>As Rabbi Yoḥanan said</b> – in tractate Keritot, regarding a woman from whose breasts milk dripped.",
+   "h": "7c5c8bb5"
+  },
+  "144b:14:2": {
+   "he": "בטיפה המלוכלכת על פי הדד - טיפה ראשונה מלכלכת בה פי הדד בדעת ונוחה ליחלב וההיא הוי משקה כסתם חלב דלא לאוכל בעי ליה:",
+   "en": "<b>With the drop that soils the mouth of the teat</b> – the first drop, with which the mouth of the teat is soiled knowingly, and it is pleasing [for him] to milk; and that is a liquid, like ordinary milk, for he does not want it for food.",
+   "h": "57b5d9dc"
+  },
+  "145a:1:1": {
+   "he": "טמא מת שסחט זיתים וענבים כביצה מכוונת טהור - משנה היא במסכת טהרות ומפרש בה בהדיא ובלבד שלא יגע במשקה שאינו נוגע אלא באוכל וכיון דכביצה מכוונת הוא לכי סחיט טיפה קמייתא חסר ליה מכביצה ואין האוכל אע\"פ שהוא טמא מטמא המשקה שאין אוכל מטמא אחרים בפחות מכביצה אבל אם היה נוגע במשקה איטמי ליה משקה מטיפה ראשונה שהמשקה מקבל טומאה בכל שהוא וה\"נ תני בה בהדיא יותר מכביצה טמא שכיון שיצאה טיפה ראשונה נטמאה בכביצה וטמא מת דווקא נקט שאינו מטמא בהיסט וה\"ה לטמא שרץ וכל טמאי מגע וטמא מת לרבותא נקט דהוי אב הטומאה משום דקתני סיפא אבל זב שסוחט זיתים וענבים אפי' גרגיר יחידי טמא שכיון שיצאה טיפה ראשונה נטמא המשקה במשא הזב:",
+   "en": "<b>One impure from a corpse who squeezed olives and grapes, exactly an egg-bulk, it is pure</b> – it is a mishna in tractate Teharot, and it explains in it explicitly: provided that he does not touch the liquid, that he touches only the food. And since it is exactly an egg-bulk, when he squeezes the first drop, it lacks from an egg-bulk; and the food, even though it is impure, does not render the liquid impure, for food does not render others impure in less than an egg-bulk. But if he touched the liquid, the liquid would become impure from the first drop; for liquid receives impurity in any amount. And so too it teaches in it explicitly: more than an egg-bulk, it is impure; for once the first drop came out, it became impure through the egg-bulk. And it mentioned one impure from a corpse specifically, for he does not render impure by moving; and the same is true of one impure from a creeping animal and all those impure by contact. And one impure from a corpse it mentioned as a novelty, for he is a primary source of impurity; because it teaches in the latter clause: but a <i>zav</i> who squeezes olives and grapes, even a single grape, it is impure; for once the first drop came out, the liquid became impure through the carrying of the <i>zav</i>.",
+   "h": "2c792bfc"
+  },
+  "145a:1:2": {
+   "he": "ואי אמרת כו' - דקס\"ד אפי' סוחט לתוך הקדירה:",
+   "en": "<b>And if you say, etc.</b> – for it enters his mind: even one who squeezes into the pot.",
+   "h": "fdf37c11"
+  },
+  "145a:2:1": {
+   "he": "כתנאי - משקה הבא לאוכל אוכל הוא או משקה הוא:",
+   "en": "<b>Like <i>tanna’im</i></b> – liquid that comes for food: is it food or is it liquid?",
+   "h": "4dbb0e80"
+  },
+  "145a:2:2": {
+   "he": "המחליק בענבים - נחתום המחליק פני ככרותיו בענבים שסוחט המשקה על הככר:",
+   "en": "<b>One who smooths with grapes</b> – a baker who smooths the face of his loaves with grapes, that he squeezes the liquid on the loaf.",
+   "h": "d97dcd00"
+  },
+  "145a:2:3": {
+   "he": "הוכשר - האוכל הענבים הוכשרו:",
+   "en": "<b>It is rendered susceptible</b> – the food; the grapes were rendered susceptible.",
+   "h": "d7a242f0"
+  },
+  "145a:2:4": {
+   "he": "הבא - לצורך אוכל כגון שסחטן לשם הפת:",
+   "en": "<b>That comes</b> – for the need of food, for example where he squeezed them for the sake of the bread.",
+   "h": "07d66a5f"
+  },
+  "145a:3:1": {
+   "he": "ה\"ג דכ\"ע משקה הבא לאוכל לאו אוכל הוא - אלא משקה הוא והיינו טעמא דמ\"ד לא הוכשר שמתחילה נסחט אדעתא דאזיל לאיבוד שהאור שואבו ושורפו:",
+   "en": "<b>This is the reading: “According to all, liquid that comes for food is not food”</b> – but it is liquid. And this is the reason of the one who said it is not rendered susceptible: for from the outset it was squeezed with the intention that it goes to waste, for the fire absorbs it and burns it.",
+   "h": "e39fd7e1"
+  },
+  "145a:3:2": {
+   "he": "המפצע בזיתים - בלציי\"ר כדי שיהיו רכין:",
+   "en": "<b>One who cracks olives</b> – (Old French: <span lang=\"he\" dir=\"rtl\">בלציי״ר</span>), so that they will be soft.",
+   "h": "cf54937f"
+  },
+  "145a:3:3": {
+   "he": "הוכשר - דניחא ליה במשחא דטייף עלייהו שמתוך כך הם מרבים טעם:",
+   "en": "<b>It is rendered susceptible</b> – for he is pleased with the oil that drips on them; for through this they increase flavor.",
+   "h": "727c57ef"
+  },
+  "145a:3:4": {
+   "he": "לסופתן במלח - שמתוך שהן קשין אין המלח נדבק בהן ומפצעם לרככן מבחוץ מעט:",
+   "en": "<b>To rub them with salt</b> – for because they are hard the salt does not stick to them; and he cracks them to soften them a little on the outside.",
+   "h": "05dcc1e9"
+  },
+  "145a:3:5": {
+   "he": "לא הוכשר - דלא מכוין למשקה דידהו דליעקר:",
+   "en": "<b>It is not rendered susceptible</b> – for he does not intend their liquid, which is to be uprooted [as waste].",
+   "h": "29537bf1"
+  },
+  "145a:4:1": {
+   "he": "לידע אם הגיעו זיתיו למסוק - צריך הוא לראות אם שומנו נוח לצאת מיהו המשקה אזיל לאיבוד:",
+   "en": "<b>To know whether his olives have reached [the time of] harvest</b> – he needs to see whether its oil comes out easily; but the liquid goes to waste.",
+   "h": "04993929"
+  },
+  "145a:5:1": {
+   "he": "הני תנאי - דמפצע ודאי במשקה העומד לאיבוד פליגי כדאמרי' אבל תנאי דמחליק לאו בעומד לאיבוד פליגי דלאו לאיבוד אזל שהרי לצחצח האוכל נתנו והרי מצחצחו אלא במשקה העומד לצחצחו לאוכל קא מיפלגי דא\"נ משקה הבא לאוכל משקה הוא ה\"מ היכא דקא שריף ליה א\"נ שטר ביה ריפתא דתורת משקה עביד אבל לצחצחו פליגי:",
+   "en": "<b>These <i>tanna’im</i></b> – of cracking certainly disagree regarding liquid that stands to go to waste, as we said. But the <i>tanna’im</i> of smoothing do not disagree regarding [liquid] that stands to go to waste; for it does not go to waste, for he put it to make the food shine, and it makes it shine. Rather, they disagree regarding liquid that stands to make the food shine. For even if liquid that comes for food is liquid, this applies where he sips it, or alternatively dips bread in it, for he uses it as a liquid. But [regarding] making it shine, they disagree.",
+   "h": "b4730056"
+  },
+  "145a:6:1": {
+   "he": "ודג לצירו - סחיטת דג להוציא צירו לאו משקה הוא אלא אוכלין:",
+   "en": "<b>And fish for its brine</b> – squeezing fish to extract its brine is not a liquid, but food.",
+   "h": "09fa4cdd"
+  },
+  "145a:7:1": {
+   "he": "כבשין - ירק חי כבוש ביין וחומץ:",
+   "en": "<b>Pickles</b> – raw vegetables pickled in wine and vinegar.",
+   "h": "7587b674"
+  },
+  "145a:7:2": {
+   "he": "לגופו - אם לאכול הכבשים סוחטן ממשקה הצף עליהן והנבלע בהן מותר לכתחילה דלא מפרק הוא הואיל ולאו למשקה הוא צריך:",
+   "en": "<b>For itself</b> – if, to eat the pickles, he squeezes them of the liquid that floats on them and is absorbed in them, it is permitted at the outset; for he is not extracting, since he does not need it for liquid.",
+   "h": "d8b75bcd"
+  },
+  "145a:7:3": {
+   "he": "פטור - שאין זה מפרק שאין המשקה הזה יוצא מן הכבשים שלא גדל בתוכן אבל אסור אטו זיתים וענבים:",
+   "en": "<b>He is exempt</b> – for this is not extracting, for this liquid does not come out of the pickles, for it did not grow within them. But it is forbidden on account of olives and grapes.",
+   "h": "75a437e3"
+  },
+  "145a:8:1": {
+   "he": "שלקות - אפילו למימיהן לאו משקה נינהו אלא אוכל:",
+   "en": "<b>Boiled vegetables</b> – even for their water, they are not liquid but food.",
+   "h": "ddd85b59"
+  },
+  "145a:8:2": {
+   "he": "למימיהן פטור אבל אסור - והא שלקות דומיא דדג לצירן הוא ולא שרי ליה שמואל לכתחילה:",
+   "en": "<b>For their water, he is exempt but it is forbidden</b> – but boiled vegetables are similar to fish for their brine, and Shmuel did not permit it at the outset.",
+   "h": "612b2d78"
+  },
+  "145a:9:1": {
+   "he": "עיני ראו ולא זר - הא דבעינא למימר לך דמשמיה דרב איתמר:",
+   "en": "<b>My eyes saw, and not a stranger</b> – this that I want to tell you was said in the name of Rav.",
+   "h": "681fab66"
+  },
+  "145a:11:1": {
+   "he": "סוחטין כבשין - ולא מפליג בין לגופן בין למימיהן ושרי לכתחילה וקשיא לכולהו דליכא בהו דשרי כבשין למימיהן לכתחילה:",
+   "en": "<b>One may squeeze pickles</b> – and it does not distinguish between for themselves and for their water, and permits at the outset. And it is difficult for all of them, for there is none among them who permits pickles for their water at the outset.",
+   "h": "d59c22e3"
+  },
+  "145a:15:1": {
+   "he": "דבר תורה - כלומר אסרה תורה מלאכה ודריכת זיתים וענבים הוא דהויא מלאכה אבל שאר דריכות לאו אורחייהו בהכי ולאו מלאכה נינהו:",
+   "en": "<b>By Torah law</b> – that is to say, the Torah prohibited labor; and treading olives and grapes is what is a labor. But other treadings, their manner is not so, and they are not labor.",
+   "h": "186b247f"
+  },
+  "145b:1:1": {
+   "he": "לעדות אשה - לומר לאשה מת בעליך דאקילו בה רבנן משום עיגונא וכל דמקדש אדעתא דרבנן מקדש ואפקועי רבנן לקדושין מיניה:",
+   "en": "<b>For the testimony of a woman</b> – to say to a woman: your husband died; for the Rabbis were lenient regarding it on account of <i>aguna</i>. And everyone who betroths, betroths with the consent of the Rabbis, and the Rabbis annul the betrothal from him.",
+   "h": "21c67183"
+  },
+  "145b:2:1": {
+   "he": "לעדות בכור - בכור ביד כהן כשנתנו ישראל לו שלם ואירע לו בו מום קי\"ל בבכורות (דף לה.) נחשדו כהנים להטיל מום בבכור ואין נאמן לומר מום זה נפל בו מאיליו וצריך להביא עדים ואמרינן התם דאשה כשרה לעדות זו:",
+   "en": "<b>For the testimony of a firstborn</b> – a firstborn [animal] in the hand of a priest, when the Israelite gave it to him whole, and a blemish occurred in it: we hold in Bekhorot (35a) that priests were suspected of inflicting a blemish on a firstborn, and he is not believed to say “this blemish fell in it by itself,” and he needs to bring witnesses. And we say there that a woman is valid for this testimony.",
+   "h": "a796f934"
+  },
+  "145b:3:1": {
+   "he": "אימא לעדות שהאשה כשרה לה - והאי נמי כשרה לה:",
+   "en": "<b>Say: for testimony for which a woman is valid</b> – and this too she is valid for.",
+   "h": "71f13d9f"
+  },
+  "145b:5:1": {
+   "he": "גברא יתירא - ר\"ש דמתני' ר\"א תנן בה:",
+   "en": "<b>An extra man</b> – Rabbi Shimon of the mishna; we learned [it as] Rabbi Eliezer.",
+   "h": "b1752afe"
+  },
+  "145b:5:2": {
+   "he": "אתא לאשמעינן - בתמיה כלומר מה בא ללמדנו אם לא זאת:",
+   "en": "<b>He comes to teach us</b> – in astonishment; that is to say: what does he come to teach us, if not this?",
+   "h": "7b81ef3a"
+  },
+  "145b:6:1": {
+   "he": "מתני' כל שבא בחמין - כלומר שנתבשל:",
+   "en": "<b>Mishna: Anything that came into hot water</b> – that is to say, that was cooked,",
+   "h": "29ef0fd4"
+  },
+  "145b:6:2": {
+   "he": "שורין אותו בחמין - כדי שיהא נמוח:",
+   "en": "<b>One may soak it in hot water</b> – so that it will be dissolved.",
+   "h": "323e3e8f"
+  },
+  "145b:6:3": {
+   "he": "וכל שלא בא בחמין - כגון בשר יבש שאוכלין אותו חי ע\"י הדחק:",
+   "en": "<b>And anything that did not come into hot water</b> – for example dry meat, which they eat raw with difficulty,",
+   "h": "6c958c54"
+  },
+  "145b:6:4": {
+   "he": "מדיחין אותו - ולא אמרי' זהו בישוליה אבל לא שורין:",
+   "en": "<b>One may rinse it</b> – and we do not say this is its cooking; but one may not soak.",
+   "h": "1ee64308"
+  },
+  "145b:6:5": {
+   "he": "חוץ מן המליח ישן - דג מליח של שנה שעברה:",
+   "en": "<b>Except for old salted [fish]</b> – salted fish of last year,",
+   "h": "6b81e99b"
+  },
+  "145b:6:6": {
+   "he": "וקולייס האיספנין - שם דג שאוכלין אותו מחמת מלחו ע\"י הדחה בחמין והנך אפילו הדחה נמי לא שזהו גמר מלאכתן והוי בשול:",
+   "en": "<b>And the Spanish <i>kolyas</i></b> – the name of a fish that they eat, on account of its salt, by means of rinsing in hot water. And these, even rinsing, no; for this is the completion of their preparation, and it is cooking.",
+   "h": "73225caf"
+  },
+  "145b:7:1": {
+   "he": "גמ' כגון מאי - הוי בא בחמין שחוזרין ושורין אותו בחמין:",
+   "en": "<b>Gemara: For example what?</b> – is [something that] came into hot water, that they soak it again in hot water?",
+   "h": "37d1cb58"
+  },
+  "145b:7:2": {
+   "he": "תרנגולתיה דר' אבא - מבשלה ושורה אותה ימים רבים בחמין למחות מאליה ואוכלה לרפואה:",
+   "en": "<b>The chicken of Rabbi Abba</b> – he cooks it and soaks it many days in hot water, to dissolve by itself, and eats it for healing.",
+   "h": "847adab2"
+  },
+  "145b:7:3": {
+   "he": "בר תלתא טרפי - בן ג' שנים:",
+   "en": "<b>Of three leaves</b> – three years old.",
+   "h": "deb41cce"
+  },
+  "145b:7:4": {
+   "he": "אתנוסי - הייתי נאנס להקיא מחמת מיאוס:",
+   "en": "<b>I would have been compelled</b> – I would have been compelled to vomit on account of repulsiveness.",
+   "h": "dbf06b1d"
+  },
+  "145b:8:1": {
+   "he": "רייק - רוקק מכותחא דבבלאי כשזוכרו שהיה מאוס בעיניו:",
+   "en": "<b>He spits</b> – he spits from the <i>kutaḥ</i> of the Babylonians when he remembers it, for it was repulsive in his eyes.",
+   "h": "c8735ebb"
+  },
+  "145b:8:2": {
+   "he": "אמר רב יוסף כו' - קשה היה בעיניו שנמאסין בני בבל על בני ארץ ישראל אמר אנו נמי יש לנו לרוק מתרנגולתיה דר' אבא שהם אוכלים:",
+   "en": "<b>Rav Yosef said, etc.</b> – it was hard in his eyes that the people of Babylonia are made repulsive to the people of the Land of Israel. He said: we too have [reason] to spit from the chicken of Rabbi Abba, which they eat.",
+   "h": "634dbb8b"
+  },
+  "145b:8:3": {
+   "he": "ועוד כותח - אינו מאוס כל כך בעיני שאר בני מערבא:",
+   "en": "<b>And further, <i>kutaḥ</i></b> – it is not so repulsive in the eyes of the other people of the West.",
+   "h": "5e9b6dcc"
+  },
+  "145b:8:4": {
+   "he": "דהא אמר רב גזא כו' - ושאילו מיניה אותו כותח:",
+   "en": "<b>For Rav Gaza said, etc.</b> – and they asked him [for] that <i>kutaḥ</i>.",
+   "h": "9857b8da"
+  },
+  "145b:8:5": {
+   "he": "בריחי - חולים:",
+   "en": "<b>Sick people</b> – sick people.",
+   "h": "ef36cfa4"
+  },
+  "145b:9:1": {
+   "he": "הדיח - קולייס מאי:",
+   "en": "<b>He rinsed</b> – <i>kolyas</i>: what is [the law]?",
+   "h": "9d0c8068"
+  },
+  "145b:9:2": {
+   "he": "חייב חטאת - דהוי בישול:",
+   "en": "<b>He is liable to a sin-offering</b> – for it is cooking.",
+   "h": "d431c583"
+  },
+  "145b:10:1": {
+   "he": "מפני מה עופות שבבבל שמנים - משל א\"י:",
+   "en": "<b>Why are the birds in Babylonia fat?</b> – [more] than those of the Land of Israel.",
+   "h": "9b664d2c"
+  },
+  "145b:10:2": {
+   "he": "כלך - לכה לך אלא שקיצר הלשון:",
+   "en": "<b><i>Kelakh</i></b> – go yourself; but he shortened the expression.",
+   "h": "08939247"
+  },
+  "145b:10:3": {
+   "he": "למדבר עזה - והיא מא\"י:",
+   "en": "<b>To the desert of Gaza</b> – and it is of the Land of Israel.",
+   "h": "91045e54"
+  },
+  "145b:10:4": {
+   "he": "מועדים שבבבל שמחים - רגילים לשמוח במועדים יותר מא\"י:",
+   "en": "<b>The Festivals in Babylonia are joyous</b> – they are accustomed to rejoice on Festivals more than the Land of Israel.",
+   "h": "6fb6239e"
+  },
+  "145b:10:5": {
+   "he": "מפני שהם עניים - וכל השנה אין להם שמחה במאכל ומשתה ואין להם מרגוע ממלאכה לפיכך במועדים כל שמחתם:",
+   "en": "<b>Because they are poor</b> – and all year they have no joy in food and drink, and they have no rest from work. Therefore on Festivals is all their joy.",
+   "h": "e57f484c"
+  },
+  "145b:10:6": {
+   "he": "מצויינין - מציינין עצמן בלבושים נאים:",
+   "en": "<b>Distinguished</b> – they distinguish themselves with fine garments.",
+   "h": "4f83cde2"
+  },
+  "145b:10:7": {
+   "he": "מצויינין - מקושטין:",
+   "en": "<b>Distinguished</b> – adorned.",
+   "h": "521171c1"
+  },
+  "145b:10:8": {
+   "he": "שאינן בני תורה - כל כך לכבדם כבני ארץ ישראל מחמת תורתם מכבדים אותם מחמת לבושיהן שנראין חשובים:",
+   "en": "<b>For they are not people of Torah</b> – so much, to honor them like the people of the Land of Israel on account of their Torah; they honor them on account of their garments, for they appear important.",
+   "h": "829bd3e6"
+  },
+  "145b:11:1": {
+   "he": "דרדקי - בחורים שלא הגיעו לסברא:",
+   "en": "<b>Youngsters</b> – young men who have not reached [mature] reasoning.",
+   "h": "13936c64"
+  },
+  "145b:11:2": {
+   "he": "מפני שלא גלו - העופות כמו אותן של א\"י כדאמרינן לקמן:",
+   "en": "<b>Because they were not exiled</b> – the birds, like those of the Land of Israel, as we say further on.",
+   "h": "f65e9d85"
+  },
+  "145b:11:3": {
+   "he": "שאנן מואב מנעוריו וגו' - סיפיה דקרא על כן עמד טעמו בו אלמא הגולין מפיגין טעמן ושמנן:",
+   "en": "<b>“Moab has been at ease from his youth,” etc.</b> – the end of the verse: “therefore his taste remained in him.” Evidently those who are exiled lose their taste and their fat.",
+   "h": "339757a9"
+  },
+  "145b:12:1": {
+   "he": "נ\"ב שנה - משגלו בימי צדקיה בחרבות ירושלים עד שנפקדו בימי כורש ואז עלו מהם לייסד את הבית י\"ח שנים קודם גמר הבנין שהיא לסוף ע' שנה בשנת שתים לדריוש כדאמרי' במגילה (דף יא:):",
+   "en": "<b>Fifty-two years</b> – from when they were exiled in the days of Zedekiah, at the destruction of Jerusalem, until they were remembered in the days of Cyrus; and then some of them went up to found the House, eighteen years before the completion of the building, which is at the end of seventy years, in the second year of Darius, as we say in Megilla (11b).",
+   "h": "e3617a93"
+  },
+  "145b:13:1": {
+   "he": "וכולן חזרו - הבהמות ועופות ואף הדגים חוץ מן קולייס האספנין וכולן חזרו דהא עד בהמה כתיב ומכלל דמכאן ואילך הדור חוץ מקולייס כדמפרש:",
+   "en": "<b>And all of them returned</b> – the animals and birds, and even the fish, except the Spanish <i>kolyas</i>. And all of them returned, for “until animal” is written, and by inference from here on they returned, except the <i>kolyas</i>, as it explains.",
+   "h": "2e773c92"
+  },
+  "145b:13:2": {
+   "he": "הני מדרי דבבל מהדרי מיא לעין עיטם - מדרונות שבבבל מחזירין מים הנשפכים בהן לעין עיטם שהוא מקום גבוה שבא\"י שאותו מעיין מביא מים לבית טבילת כה\"ג ביה\"כ דמתוקן בחומת עזרה על גבי שער המים כדאמרינן בסדר יומא (דף לא.) עין עיטם גבוה מקרקע העזרה כ\"ג אמות והיאך מחזירין שיש בפרת סילונות וסולמות למטה מן הקרקע (הים) ודרך אותן סולמות חוזרין המים לא\"י וחוזרין ונובעין במעיינות והדגים חזרו דרך אותן סולמות שנוחים להעלותן יותר מדרך פרת עצמו:",
+   "en": "<b>These slopes of Babylonia return water to Ein Eitam</b> – the slopes that are in Babylonia return the water poured into them to Ein Eitam, which is a high place in the Land of Israel; that spring brings water to the immersion house of the High Priest on Yom Kippur, which is arranged in the wall of the Temple courtyard over the Water Gate, as we say in the order of Yoma (31a): Ein Eitam is higher than the ground of the Temple courtyard by twenty-three cubits. And how do they return? For there are in the Euphrates channels and ladders below the ground (the sea), and by way of those ladders the water returns to the Land of Israel and returns and springs up in the springs. And the fish returned by way of those ladders, which are easier to ascend than by way of the Euphrates itself.",
+   "h": "01d44df7"
+  },
+  "145b:13:3": {
+   "he": "והאי - קולייס האספנין:",
+   "en": "<b>And this</b> – the Spanish <i>kolyas</i>,",
+   "h": "8876d993"
+  },
+  "145b:13:4": {
+   "he": "כיון דלא שריר שדריה - אין קשה שדרה שלו:",
+   "en": "<b>Since its spine is not firm</b> – its spine is not hard.",
+   "h": "651c0843"
+  },
+  "145b:14:1": {
+   "he": "בולשת - חיל המלך:",
+   "en": "<b>A troop</b> – the king’s army.",
+   "h": "602bae87"
+  },
+  "145b:14:2": {
+   "he": "ציפורי וטבריא מא\"י:",
+   "en": "<b>Tzippori and Tiberias are of the Land of Israel.</b>",
+   "h": "08c8e6d3"
+  },
+  "145b:14:3": {
+   "he": "לטבריה - לבוז ולהטיל עליהם עול ולא שמתכוונין לבטלן משמחת הרגל אבל הקללה גרמה לכך:",
+   "en": "<b>To Tiberias</b> – to plunder and to impose a yoke on them; and not that they intend to nullify them from the joy of the Festival, but the curse caused it.",
+   "h": "cc492fdc"
+  },
+  "145b:14:4": {
+   "he": "קומטין - לעז היא שלטון:",
+   "en": "<b><i>Komtin</i></b> – it is a foreign term: an official.",
+   "h": "bc766433"
+  },
+  "145b:15:1": {
+   "he": "שאינן במקומם - שמא\"י גלו לשם והגולה למקום נכרי מציין עצמו במלבושים שיהא חשוב:",
+   "en": "<b>For they are not in their place</b> – for they were exiled there from the Land of Israel; and one who is exiled to a foreign place distinguishes himself with garments so that he will be important.",
+   "h": "4fb79d2a"
+  },
+  "145b:15:2": {
+   "he": "במתא שמאי - בעירי איני צריך להתכבד אלא בשמי שאני ניכר בו:",
+   "en": "<b>In my town, my name</b> – in my town I do not need to be honored except by my name, by which I am known.",
+   "h": "20f9b854"
+  },
+  "145b:15:3": {
+   "he": "בלא מתא - במקום שאינה עירי:",
+   "en": "<b>Not in [my] town</b> – in a place that is not my town,",
+   "h": "e60cc54f"
+  },
+  "145b:15:4": {
+   "he": "תותבאי - כבודי תלוי בשמלתי שמלתו מתרגמינן תותביה (שמות כב, כה):",
+   "en": "<b>My garment</b> – my honor depends on my garment; “his garment” we translate <i>totavei</i> (Exodus 22:25).",
+   "h": "04c801c7"
+  },
+  "145b:15:5": {
+   "he": "הבאים - אותן של יעקב שיבאו לבבל ישרשו ויעשו ציצין ופרחים לתורה וסייעתא אתיא לר' יוחנן דטעמא דמצויינין לאו לפי שאינן בני תורה כדרבי אסי אלא לפי שאינן במקומן:",
+   "en": "<b>“Those who come”</b> – those of Jacob, who will come to Babylonia, will take root and make blossoms and flowers for Torah. And it comes as support for Rabbi Yoḥanan, that the reason they are distinguished is not because they are not people of Torah, like Rabbi Asi, but because they are not in their place.",
+   "h": "12dbcfc0"
+  },
+  "145b:15:6": {
+   "he": "ציצין - צמחין:",
+   "en": "<b>Blossoms</b> – sprouts.",
+   "h": "6d856624"
+  }
+ },
+ "review": {
+  "144b:1:1": "Old French gloss פרונ״ש rendered as prunes – check",
+  "144b:1:2": "Old French gloss קויידונ״ץ rendered as coidonz – check",
+  "144b:1:3": "Old French gloss קורמ״ש rendered as cormes – check",
+  "144b:5:1": "Old French gloss קרדונ״ש rendered as chardons – check",
+  "145a:3:2": "Old French gloss בלציי״ר left in Hebrew – check",
+  "144a:2:1": "long explanation – check",
+  "144b:7:2": "long explanation – check",
+  "144b:9:1": "three kinds of moḥal – check",
+  "145a:1:1": "very long note (Teharot mishna) – check",
+  "145b:13:2": "long description (Ein Eitam, underground channels); parenthetical (הים) in Hebrew – check",
+  "145b:12:1": "chronology (52 years) – check",
+  "145b:14:2": "line without dash, rendered as bold lemma – check"
+ }
+}

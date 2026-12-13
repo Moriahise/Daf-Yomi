@@ -1,0 +1,757 @@
+{
+ "work": "rashi",
+ "masechet": "shabbat",
+ "teil": 62,
+ "range": "124-125",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-13",
+ "source": {
+  "title": "Rashi on Shabbat",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "124a:1:1": {
+   "he": "ידו על כתף חברו - דלא מטלטלי מקלות:",
+   "en": "<b>His hand on his fellow’s shoulder</b> – for they do not move rods.",
+   "h": "ed1d162a"
+  },
+  "124a:2:1": {
+   "he": "גלוסטרא - דתנן רבי יהושע אמר נגר שיש בראשו גלוסטרא שראשה עב וראוי לדוך בו שום ונועלין בו דלת:",
+   "en": "<b>A knob</b> – for we learned: Rabbi Yehoshua said: a bolt that has a knob at its end, whose head is thick and fit to crush garlic with it, and they lock the door with it.",
+   "h": "c3384e97"
+  },
+  "124a:2:2": {
+   "he": "שומטה מפתח זה ותולה בחברו - ואע\"ג דצריך לגופו לתלותו בחברו ולנועלה בו שומטו ע\"י גרירה אבל טלטול גמור לא ואע\"פ שמלאכתו להיתר לא שרי ליה לצורך גופו:",
+   "en": "<b>He slides it from this entrance and hangs it on its fellow</b> – and even though he needs it itself, to hang it on its fellow and to lock with it, he slides it by dragging, but complete moving, no. And even though its function is for a permitted [use], it is not permitted for him for the need of itself.",
+   "h": "60af3d50"
+  },
+  "124a:3:1": {
+   "he": "מדוכה הא דאמרן - לעיל אע\"ג דשנייה רבא לעיל מחמה לצל ואביי שנייה לצורך מקומו שינויי דחיקי נינהו אלא קודם התרת כלים נשנו:",
+   "en": "<b>A mortar – that which we said</b> – above. Even though Rava answered above “from sun to shade,” and Abaye answered “for the need of its place,” they are forced answers; rather, they were taught before the permission of vessels.",
+   "h": "ad5e179c"
+  },
+  "124a:3:2": {
+   "he": "קנים טעמא מאי - מסדרין אותם במערכה:",
+   "en": "<b>Reeds – what is the reason?</b> – that they arrange them in the arrangement?",
+   "h": "8037507b"
+  },
+  "124a:3:3": {
+   "he": "משום איעפושי - דלא סמכינן אניסא ומשום ההוא פורתא שהישנה מתעכבת בלא קנים מלילי שבת לשבת והחדשה משבת למוצ\"ש לא מיעפשי:",
+   "en": "<b>On account of becoming moldy</b> – for we do not rely on a miracle. And on account of that little [time] that the old one waits without reeds from Friday night to Shabbat, and the new one from Shabbat to the conclusion of Shabbat, they do not become moldy.",
+   "h": "7973a00e"
+  },
+  "124a:3:4": {
+   "he": "כדר\"א - מניח ידו על כתף חבירו:",
+   "en": "<b>Like Rabbi Elazar</b> – he places his hand on his fellow’s shoulder.",
+   "h": "9c43b281"
+  },
+  "124a:4:1": {
+   "he": "שאינה מעורבת - שהרבה בתים פתוחים לה ולא עירבו דכלים ששבתו בבתים אסור להוציאן לחצר וששבתו בחצר מותר לטלטלן בחצר שהחצר כולו רשות לעצמו הוא והבתים מיוחדים לכל איש ביתו:",
+   "en": "<b>That is not merged</b> – that many houses open onto it, and they did not make an <i>eruv</i>. For vessels that rested in the houses may not be taken out to the courtyard; and those that rested in the courtyard may be moved in the courtyard; for the courtyard as a whole is a domain by itself, and the houses are designated for each man his house.",
+   "h": "3107a6c2"
+  },
+  "124a:4:2": {
+   "he": "תוך הפתח - שנטל הנגר משם:",
+   "en": "<b>Within the entrance</b> – from where he took the bolt.",
+   "h": "6658a510"
+  },
+  "124a:4:3": {
+   "he": "וקא מטלטל מנא דבית בחצר - הלכך שומטה אין דטלטול מן הצד היא אבל טלטול גמור לא:",
+   "en": "<b>And he moves a vessel of the house in the courtyard</b> – therefore sliding it, yes, for it is moving from the side; but complete moving, no.",
+   "h": "fc9eca5f"
+  },
+  "124a:5:1": {
+   "he": "מדוכה רבי נחמיה היא - דאמר ובעירובין (דף לה.) אפילו טלית ואפי' תרווד אין ניטלין אלא לצורך תשמיש המיוחד:",
+   "en": "<b>The mortar is Rabbi Neḥemya</b> – who said, and in Eruvin (35a): even a cloak and even a ladle may be moved only for the need of [their] designated use.",
+   "h": "b88f223e"
+  },
+  "124a:6:1": {
+   "he": "מתני' ה\"ג במתניתין כל הכלים ניטלין לצורך כו':",
+   "en": "<b>Mishna: This is the reading in the mishna: “All vessels may be moved for a need,” etc.</b>",
+   "h": "9e844eda"
+  },
+  "124a:7:1": {
+   "he": "גמ' מאי לצורך ומאי שלא לצורך אמר רבה כו' - לצורך דשרי תנא קמא היינו דבר שמלאכתו להיתר ומטלטלו לצורך גופו:",
+   "en": "<b>Gemara: What is “for a need” and what is “not for a need”? Rabba said, etc.</b> – “for a need,” which the first <i>tanna</i> permits, is something whose function is for a permitted [use] and he moves it for the need of itself.",
+   "h": "d0ef730e"
+  },
+  "124a:8:1": {
+   "he": "שלא לצורך דבר שמלאכתו להיתר - ומטלטלו שלא לצורך גופו אבל צריך למקומו:",
+   "en": "<b>Not for a need – something whose function is for a permitted [use]</b> – and he moves it not for the need of itself, but he needs its place.",
+   "h": "585fcbf2"
+  },
+  "124a:8:2": {
+   "he": "ודבר שמלאכתו לאיסור לצורך גופו - הוא דאישתראי אם צריך לו למלאכת היתר אבל שלא לצורך גופו ואע\"ג דצריך למקומו לא ורבה לטעמיה דאמר לעיל (שבת דף קכב:) גבי קורנס של נפחים נמי מותר לצורך גופו:",
+   "en": "<b>And something whose function is for a prohibited [use], for the need of itself</b> – that is what was permitted, if he needs it for a permitted function; but not for the need of itself, even though he needs its place, no. And Rabba follows his reasoning, for he said above (Shabbat 122b) regarding a smiths’ hammer that it too is permitted for the need of itself.",
+   "h": "0584f9ef"
+  },
+  "124a:9:1": {
+   "he": "א\"ל רבא כו' אלא אמר כו' - ולרבא דמוקי אליבא דרבי נחמיה דלצורך גופו ולצורך מקומו מותר ע\"כ האי לצורך גופו כגון שזה התשמיש מיוחד לו דתניא לקמן בפרק חבית (שבת שבת דף קמו.) רבי נחמיה אומר אפילו תרווד ואפילו טלית אין ניטלין אלא לצורך תשמישן וצורך מקומו נמי לרבא כצורך גופו ותשמישו דמי ולרבה צורך גופו הוא דשרי רבי נחמיה ודוקא לתשמיש המיוחד לו ובין לרבה ובין לרבא דוקא דבר שמלאכתו להיתר אבל דבר שמלאכתו לאיסור אפילו לצורך גופו לא שרי רבי נחמיה דהאי צורך גופו לאו תשמיש המיוחד לו הוא דהא מיוחד למלאכת איסור:",
+   "en": "<b>Rava said to him, etc. Rather, he said, etc.</b> – and according to Rava, who establishes [it] according to Rabbi Neḥemya, that for the need of itself and for the need of its place it is permitted: perforce this “for the need of itself” is where this use is designated for it. For it is taught further on in the chapter <i>Ḥavit</i> (Shabbat 146a): Rabbi Neḥemya says: even a ladle and even a cloak may be moved only for the need of their use. And the need of its place too, according to Rava, is like the need of itself and its use. And according to Rabba, the need of itself is what Rabbi Neḥemya permits, and specifically for the use designated for it. And both according to Rabba and according to Rava, specifically something whose function is for a permitted [use]; but something whose function is for a prohibited [use], even for the need of itself Rabbi Neḥemya does not permit; for this need of itself is not the use designated for it, for it is designated for a prohibited function.",
+   "h": "6483f82b"
+  },
+  "124a:10:1": {
+   "he": "לרבה אליבא דרבי נחמיה - דאמר דבר שמלאכתו להיתר לצורך מקומו לא:",
+   "en": "<b>According to Rabba, according to Rabbi Neḥemya</b> – who said something whose function is for a permitted [use], for the need of its place, no:",
+   "h": "469fb555"
+  },
+  "124a:10:2": {
+   "he": "הני קערות - לאחר אכילה היכי מטלטל להו לסלקן מלפנינו:",
+   "en": "<b>These bowls</b> – after eating, how does one move them, to remove them from before us?",
+   "h": "03460f8a"
+  },
+  "124a:12:1": {
+   "he": "ואם לאו אין מטלטלין אותה - בשלמא לרבה כגון דאין צריך לגופה [אלא למקומה] אלא לדידך אמאי:",
+   "en": "<b>And if not, one may not move it</b> – granted according to Rabba, for example where he does not need it itself [but its place]; but according to you, why?",
+   "h": "a04bdd81"
+  },
+  "124a:13:1": {
+   "he": "וכן בדלת - אוקימנא במסכת ביצה וכן הדלת אין סומכין בבקעת וביו\"ט קיימי:",
+   "en": "<b>And likewise with a door</b> – we established [it] in tractate Beitza: “and likewise the door, one may not prop [it] with a log”; and they stand [in the context of] a Festival.",
+   "h": "74fa7128"
+  },
+  "124a:13:2": {
+   "he": "והא בקעת ביו\"ט מלאכתה להיתר היא - דלהסקה חזי וקיימא וקאסר לטלטלה לצורך גופו למלאכה אחרת וכל שכן לצורך מקומה: ומשני התם טעמא כיון דבשבת אסור דהא בקעת בשבת מלאכתה לאיסור היא ביום טוב נמי אסור גזירה יו\"ט אטו שבת:",
+   "en": "<b>But a log on a Festival – its function is for a permitted [use]</b> – for it is fit and stands for burning; and it prohibits moving it for the need of itself, for another function; and all the more so for the need of its place. And it answers: there the reason is, since on Shabbat it is forbidden – for a log on Shabbat its function is for a prohibited [use] – on a Festival too it is forbidden: a decree [regarding] a Festival on account of Shabbat.",
+   "h": "bc890ffa"
+  },
+  "124a:15:1": {
+   "he": "משילין פירות דרך ארובה ביום טוב - בהדיא תנן אבל לא בשבת פירות השטוחים על הגג לייבשן וראה גשמים ממשמשים ובאין משילן לארץ דרך ארובת הגג דלא טריחא מילתא דנופלין מאליהן אלמא דלא גזרינן ופרכינן ומי לא גזרינן והתנן אין בין כו':",
+   "en": "<b>One may drop produce through a skylight on a Festival</b> – we learned explicitly: but not on Shabbat. Produce spread on the roof to dry it, and he saw rain approaching: he drops it to the ground through the skylight of the roof; for the matter is not troublesome, for they fall by themselves. Evidently we do not decree. And we ask: and do we not decree? But we learned: “there is no [difference] between, etc.”",
+   "h": "2fb74520"
+  },
+  "124a:17:1": {
+   "he": "לא קשיא הא - דתנן משילין דשרי טירחא ביו\"ט משום איבוד ממון רבי יהושע היא שהתיר להעלות בהמה בהערמה מן הבור:",
+   "en": "<b>It is not difficult: this</b> – which we learned, “one may drop,” that exertion is permitted on a Festival on account of the loss of money, is Rabbi Yehoshua, who permitted to raise an animal from a pit with a stratagem.",
+   "h": "16a2bc16"
+  },
+  "124a:17:2": {
+   "he": "והא - דתנן אין בין כו' ר\"א היא:",
+   "en": "<b>And this</b> – which we learned, “there is no [difference] between, etc.,” is Rabbi Eliezer.",
+   "h": "5c8bd5c6"
+  },
+  "124a:19:1": {
+   "he": "דאפשר בהערמה - דמיחזי כמאן דעביד לצורך יו\"ט אבל גבי משילין דליכא הערמה לדמויי להתירא לא:",
+   "en": "<b>For it is possible with a stratagem</b> – for he appears like one who does [it] for the need of the Festival. But regarding “one may drop,” where there is no stratagem to make it resemble a permitted [act], no.",
+   "h": "cca1f8ae"
+  },
+  "124b:1:1": {
+   "he": "אין מוציאין - הוצאה שלא לצורך דלא אישתרי לכתחילה ביו\"ט טפי מבשבת אלא אוכל נפש והך דמשילין ב\"ה:",
+   "en": "<b>One may not carry out</b> – carrying out not for a need; for on a Festival it was not permitted at the outset more than on Shabbat except food preparation. And this of “one may drop” is Beit Hillel.",
+   "h": "caa34207"
+  },
+  "124b:2:1": {
+   "he": "טלטול מי שמעת להו - דמשוי יו\"ט לשבת:",
+   "en": "<b>Moving – did you hear them [say]</b> – that he makes a Festival like Shabbat?",
+   "h": "60fd6603"
+  },
+  "124b:2:2": {
+   "he": "טלטול לאו לצורך הוצאה - בתמיה הלכך אי מזלזלת בטלטול מזלזלת בהוצאה:",
+   "en": "<b>Is moving not for the need of carrying out?</b> – in astonishment. Therefore, if you are lenient in moving, you are lenient in carrying out.",
+   "h": "0dabc02e"
+  },
+  "124b:3:1": {
+   "he": "להא דרבא - דאמר צורך מקומו כצורך גופו:",
+   "en": "<b>To this [statement] of Rava</b> – who said the need of its place is like the need of itself.",
+   "h": "dd6472ff"
+  },
+  "124b:3:2": {
+   "he": "מר - פושי\"ר:",
+   "en": "<b>A hoe</b> – (Old French: <i>fossoir</i>).",
+   "h": "23c390ec"
+  },
+  "124b:3:3": {
+   "he": "שלא יגנב - דומיא דמחמה לצל ואסור בדבר שמלאכתו לאיסור:",
+   "en": "<b>So that it will not be stolen</b> – similar to “from sun to shade”; and it is forbidden with something whose function is for a prohibited [use].",
+   "h": "fa9cdade"
+  },
+  "124b:4:1": {
+   "he": "שותא - מצודה:",
+   "en": "<b>A net</b> – a trap.",
+   "h": "17dce16b"
+  },
+  "124b:4:2": {
+   "he": "לאו למימרא כו' - למה לי לפרושי בהדיא דליתיב עלה לאו משום למימרא דהאי דשרי לטלטולי משום דצורך גופו הוא:",
+   "en": "<b>Is it not to say, etc.</b> – why do I need to explain explicitly “so that he will sit on it”? Is it not to say that this, which permits moving it, is because it is for the need of itself?",
+   "h": "123b97cb"
+  },
+  "124b:5:1": {
+   "he": "שקילו שותא מקמיה כהנא - דניתוב על מקומה קאמר וצורך מקומה הוא דהוה:",
+   "en": "<b>Take the net from before Kahana</b> – it says [this] so that he will sit in its place; and it was for the need of its place.",
+   "h": "db10c693"
+  },
+  "124b:5:2": {
+   "he": "מחמה לצל הוה - במקום הרע לה היתה ואי לאו דפריש בהדיא ליתיב עלה מאן דחזי סבר דמחמה לצל שרי ולמקומה לא היה צריך דלימא שישב במקומה:",
+   "en": "<b>It was from sun to shade</b> – it was in a place bad for it. And were it not that he explained explicitly “so that he will sit on it,” one who saw [it] would think that from sun to shade is permitted; and he did not need its place, that he should say “that he will sit in its place.”",
+   "h": "d5088f54"
+  },
+  "124b:6:1": {
+   "he": "בי סדיותא - כרים של לבד שקורין פילטר\"א:",
+   "en": "<b>Mattresses</b> – pillows of felt, which they call (Old French: <i>feltre</i>).",
+   "h": "731bafec"
+  },
+  "124b:6:2": {
+   "he": "בי שמשי - בחמה:",
+   "en": "<b>In the sun</b> – in the sun.",
+   "h": "52720cdb"
+  },
+  "124b:6:3": {
+   "he": "אמר ליה שרי - רבא לטעמיה דאמר דבר שמלאכתו להיתר אף מחמה לצל מותר:",
+   "en": "<b>He said to him: It is permitted</b> – Rava follows his reasoning, for he said something whose function is for a permitted [use] is permitted even from sun to shade.",
+   "h": "b9720ec7"
+  },
+  "124b:6:4": {
+   "he": "אית לי אחריני - איני צריך לגופו:",
+   "en": "<b>I have others</b> – I do not need it itself.",
+   "h": "fc865326"
+  },
+  "124b:6:5": {
+   "he": "דכרבה סבירא לך - דאמר מחמה לצל אסור והלכה כרבא דאמר דבר שמלאכתו להיתר שרי לגמרי ודבר שמלאכתו לאיסור לצורך גופו ומקומו מותר מחמה לצל ושלא יגנב אסור:",
+   "en": "<b>For you hold like Rabba</b> – who said from sun to shade is forbidden. And the <i>halakha</i> is in accordance with Rava, who said something whose function is for a permitted [use] is permitted entirely; and something whose function is for a prohibited [use], for the need of itself and its place, is permitted; from sun to shade and so that it will not be stolen, is forbidden.",
+   "h": "3227e129"
+  },
+  "124b:7:1": {
+   "he": "מכבדות - אישקוב\"א שמכבדים בהן את השולחן:",
+   "en": "<b>Brooms</b> – (Old French: <i>escove</i>), with which they sweep the table.",
+   "h": "f51d16a2"
+  },
+  "124b:7:2": {
+   "he": "של מילתא - בגדים לכבד שולחן שמלאכתו להיתר:",
+   "en": "<b>Of cloth</b> – cloths to sweep the table, whose function is for a permitted [use].",
+   "h": "5652532e"
+  },
+  "124b:7:3": {
+   "he": "של תמרה - כעין שלנו לכבד את הבית דאסור משום אשווי גומות דמודה רבי שמעון בפסיק רישיה ולא ימות:",
+   "en": "<b>Of palm</b> – like ours, to sweep the house, which is forbidden on account of leveling holes; for Rabbi Shimon agrees regarding “cut off its head and will it not die.”",
+   "h": "ddbd7449"
+  },
+  "124b:8:1": {
+   "he": "לצורך גופו - למלאכת היתר:",
+   "en": "<b>For the need of itself</b> – for a permitted function.",
+   "h": "2280daa6"
+  },
+  "124b:8:2": {
+   "he": "אלא מחמה לצל בהא לימא רבי אלעזר אף של תמרה - דבר שמלאכתו לאיסור ליכא מאן דשרי מחמה לצל:",
+   "en": "<b>Rather, from sun to shade – regarding this, let Rabbi Elazar say even of palm</b> – something whose function is for a prohibited [use], there is no one who permits from sun to shade.",
+   "h": "dee4f388"
+  },
+  "124b:8:3": {
+   "he": "וכן אמר רבי אלעזר - של מילתא מותר של תמרה אסור מחמה לצל:",
+   "en": "<b>And likewise Rabbi Elazar said</b> – of cloth is permitted, of palm is forbidden, from sun to shade.",
+   "h": "8698c692"
+  },
+  "124b:9:1": {
+   "he": "מתני' מעין מלאכה - שום מלאכה ואפי' אינה מעין הראשונה:",
+   "en": "<b>Mishna: Something of the nature of a labor</b> – any labor, and even [if] it is not of the nature of the first.",
+   "h": "299487f0"
+  },
+  "124b:11:1": {
+   "he": "לצוק לתוכה מקפה - עבה דומיא דעיסה מעורבת במים:",
+   "en": "<b>To pour into it a porridge</b> – a thick one, similar to dough mixed with water.",
+   "h": "2a9caa2b"
+  },
+  "124b:13:1": {
+   "he": "גמ' הואיל ומוכנין על גבי אביהן - כשקדש היום:",
+   "en": "<b>Gemara: Since they are ready by virtue of their parent [object]</b> – when the day was sanctified.",
+   "h": "550a38d5"
+  },
+  "124b:14:1": {
+   "he": "מסיקין בכלים - ביו\"ט שהרי ראוין לטלטל ויטלטל ויתנם לתוך האור:",
+   "en": "<b>One may heat with vessels</b> – on a Festival, for they are fit to be moved; and let him move [them] and put them into the fire.",
+   "h": "626cd680"
+  },
+  "124b:14:2": {
+   "he": "ואין מסיקין בשברי כלים - דהוו להו מוקצין ולא חזו לטלטול:",
+   "en": "<b>And one may not heat with broken pieces of vessels</b> – for they are <i>muktze</i> and not fit for moving.",
+   "h": "b1c5cc7e"
+  },
+  "124b:15:1": {
+   "he": "עצים בעלמא נינהו - דהא מאתמול להסקה קיימי:",
+   "en": "<b>They are mere wood</b> – for since yesterday they stood for burning.",
+   "h": "45b543da"
+  },
+  "124b:15:2": {
+   "he": "וקתני אין מסיקין - ולא אמרינן מוכנין היו אגב אביהן אלא אמרינן נולד נינהו ואסירי:",
+   "en": "<b>And it teaches “one may not heat”</b> – and we do not say they were ready by virtue of their parent [object]; rather, we say they are newly-come-into-being, and forbidden.",
+   "h": "6fb6047b"
+  },
+  "124b:16:1": {
+   "he": "מר סבר מוכן הוא - כיון דראוי לשום מלאכה ומר סבר נולד הוה דמאתמול לאו להאי מלאכה הוה קאי הלכך: מעין מלאכתו בעינן:",
+   "en": "<b>One master holds it is ready</b> – since it is fit for some labor. And one master holds it is newly-come-into-being, for since yesterday it did not stand for this labor. Therefore we require something of the nature of its labor.",
+   "h": "470e1b4e"
+  },
+  "124b:18:1": {
+   "he": "הא רבי יהודה - מסיקין בכלים ואין מסיקין בשברי כלים דאית ליה מוקצה ונולד כלים לאו מוקצה נינהו שברים נולד נינהו:",
+   "en": "<b>This is Rabbi Yehuda</b> – “one may heat with vessels, and one may not heat with broken pieces of vessels”; for he holds of <i>muktze</i> and newly-come-into-being: vessels are not <i>muktze</i>; broken pieces are newly-come-into-being.",
+   "h": "a748df7b"
+  },
+  "124b:18:2": {
+   "he": "והא - דתני מסיקין בשניהם:",
+   "en": "<b>And this</b> – which teaches “one may heat with both of them,”",
+   "h": "299e7499"
+  },
+  "124b:18:3": {
+   "he": "רבי שמעון - דלית ליה מוקצה ולית ליה נולד:",
+   "en": "<b>Is Rabbi Shimon</b> – who does not hold of <i>muktze</i> and does not hold of newly-come-into-being.",
+   "h": "4c1a9d06"
+  },
+  "124b:18:4": {
+   "he": "והא - דתניא אף בכלים אין מסיקין:",
+   "en": "<b>And this</b> – which is taught, “even with vessels one may not heat,”",
+   "h": "21d702e5"
+  },
+  "124b:18:5": {
+   "he": "רבי נחמיה היא - דאמר אין כלי ניטל אלא לצורך תשמישו המיוחד לו והאי לאו מיוחד הוא לו דלאו להסקה קאי:",
+   "en": "<b>Is Rabbi Neḥemya</b> – who said a vessel may be moved only for the need of the use designated for it; and this is not designated for it, for it does not stand for burning.",
+   "h": "b8d28899"
+  },
+  "124b:19:1": {
+   "he": "דאייתור - שהשלים בניינו וניתותר ומהשתא לא קיימי לבנין אלא לישב עליהם ותורת כלי עליהם:",
+   "en": "<b>That were left over</b> – that he completed his building and they were left over; and from now on they do not stand for building but for sitting on them, and they have the status of a vessel.",
+   "h": "51f52222"
+  },
+  "124b:19:2": {
+   "he": "שרגינהו - אי סדרן זו על זו ודאי אקצינהו לצורך בנין אחר:",
+   "en": "<b>He arranged them</b> – if he arranged them one on the other, he certainly set them aside for the need of another building.",
+   "h": "618b4728"
+  },
+  "124b:20:1": {
+   "he": "בחצר - דשכיחי בה כלים שהחרס הזה ראוי להם לכיסוי ותורת כלי עליו:",
+   "en": "<b>In a courtyard</b> – where vessels are common, for which this potsherd is fit as a cover, and it has the status of a vessel.",
+   "h": "443d647d"
+  },
+  "124b:20:2": {
+   "he": "אבל לא בכרמלית - אפי' בתוך ד' אמות דלא שכיחי ביה מאני ולא חזי לכסויי:",
+   "en": "<b>But not in a <i>karmelit</i></b> – even within four cubits; for vessels are not common there, and it is not fit for covering.",
+   "h": "58db0cc8"
+  },
+  "124b:20:3": {
+   "he": "אפילו בכרמלית - הואיל ולאו רה\"ר הוא שכיחי דאזלי ויתבי התם וחזי לכסות בו רוק:",
+   "en": "<b>Even in a <i>karmelit</i></b> – since it is not the public domain, it is common that they go and sit there, and it is fit to cover saliva with it.",
+   "h": "9057a69f"
+  },
+  "124b:20:4": {
+   "he": "ורבא אמר אף ברה\"ר - כיון דבחצר כלי הוא בעלמא נמי לא פקע שם כלי מיניה:",
+   "en": "<b>And Rava said: Even in the public domain</b> – since in a courtyard it is a vessel, elsewhere too the name of a vessel does not lapse from it.",
+   "h": "400096a7"
+  },
+  "124b:21:1": {
+   "he": "בריתקא - שם רה\"ר:",
+   "en": "<b>Biritka</b> – the name of a public domain.",
+   "h": "460a205b"
+  },
+  "124b:21:2": {
+   "he": "איתווסאי מסאניה טינא - נתלכלך מנעלו בטיט:",
+   "en": "<b>His shoes got soiled with mud</b> – his shoe got dirty with mud.",
+   "h": "eaf29398"
+  },
+  "124b:21:3": {
+   "he": "כפר ליה - מקנחו:",
+   "en": "<b>He wiped it</b> – he wiped it.",
+   "h": "a9e5c9bb"
+  },
+  "124b:21:4": {
+   "he": "אמר רבא לא מסתייה דלא גמירי - מה אסור מה מותר:",
+   "en": "<b>Rava said: Is it not enough for them that they did not learn</b> – what is forbidden [and] what is permitted?",
+   "h": "3a491efb"
+  },
+  "124b:21:5": {
+   "he": "אלא מיגמר נמי מגמרי - מלמדין שיבוש שבידם לאחרים:",
+   "en": "<b>But they also teach</b> – they teach the error in their hands to others.",
+   "h": "35d8dd89"
+  },
+  "124b:21:6": {
+   "he": "לדידי - לקינוח ואע\"ג דלא שכיח הרי שם כלי עליו בחצר:",
+   "en": "<b>According to me</b> – for wiping; and even though it is not common, it has the name of a vessel in a courtyard.",
+   "h": "66a0ff21"
+  },
+  "124b:22:1": {
+   "he": "שנתכתתה - החבית:",
+   "en": "<b>That was crushed</b> – the barrel.",
+   "h": "4e6558a3"
+  },
+  "124b:22:2": {
+   "he": "מגופה - של חבית שנתכתתה החבית:",
+   "en": "<b>Its stopper</b> – of the barrel, [where] the barrel was crushed.",
+   "h": "eccafccb"
+  },
+  "124b:22:3": {
+   "he": "היא - המגופה:",
+   "en": "<b>It</b> – the stopper",
+   "h": "16197740"
+  },
+  "124b:22:4": {
+   "he": "ושבריה - של חבית ניטלין בשבת דחזו לכיסוי מנא:",
+   "en": "<b>And its fragments</b> – of the barrel, may be moved on Shabbat; for they are fit for covering a vessel.",
+   "h": "de4b6d12"
+  },
+  "124b:22:5": {
+   "he": "לא יספות - יתקן להתיר בליטותיו ועוקציו בשבת דעביד כלי והוי מכה בפטיש:",
+   "en": "<b>He may not trim</b> – he may not prepare [it], to remove its protrusions and its points on Shabbat; for he makes a vessel, and it is striking with a hammer.",
+   "h": "c30f3e72"
+  },
+  "124b:22:6": {
+   "he": "ואם זרק - מגופה זו לאשפה בטלה מתורת כלי:",
+   "en": "<b>And if he threw</b> – this stopper onto the garbage heap, it is nullified from the status of a vessel.",
+   "h": "cfcf084d"
+  },
+  "124b:23:1": {
+   "he": "זרקיה לגלימיה - בשבת לאשפה ה\"נ דאסור לטלטולי:",
+   "en": "<b>[If] he threw his cloak</b> – on Shabbat to the garbage heap, so too it is forbidden to move it?",
+   "h": "65eb5f58"
+  },
+  "125a:1:1": {
+   "he": "מבעוד יום - גלי דעתיה מאתמול דלאו מנא הוא:",
+   "en": "<b>While it was still day</b> – he revealed his mind since yesterday that it is not a vessel.",
+   "h": "2c88ebfd"
+  },
+  "125a:2:1": {
+   "he": "קרומיות של מחצלת - שנפרדו מן מחצלת ישנה:",
+   "en": "<b>Strips of a mat</b> – that separated from an old mat.",
+   "h": "14c04888"
+  },
+  "125a:2:2": {
+   "he": "בר המדורי אסברא לי - בר המדורי פירש לי טעמו של דבר:",
+   "en": "<b>Bar Hamduri explained it to me</b> – Bar Hamduri explained to me the reason of the matter.",
+   "h": "03ff7535"
+  },
+  "125a:2:3": {
+   "he": "לכסות בה עפרא - עומד לכסות בו צואה אי נמי שלא יעלה האבק:",
+   "en": "<b>To cover dirt with it</b> – it stands to cover excrement with it; or alternatively, so that the dust will not rise.",
+   "h": "914160ed"
+  },
+  "125a:3:1": {
+   "he": "שירי פרוזמיות - טליתות כדאמר בסוכה (דף יא.): רמא תכילתא בפירזמא דאינשי ביתיה:",
+   "en": "<b>Remnants of <i>peruzmiyot</i></b> – cloaks, as it says in Sukka (11a): “he put the blue thread in the cloak [<i>pirzema</i>] of the members of his household.”",
+   "h": "94d9e7e6"
+  },
+  "125a:4:1": {
+   "he": "תנור ישן - שכבר הוסק וחרסיו קשים וחזו למלאכה:",
+   "en": "<b>An old oven</b> – that was already heated, and its sherds are hard and fit for a function.",
+   "h": "698c6522"
+  },
+  "125a:4:2": {
+   "he": "הרי הן ככל הכלים - לקמיה מפרש פלוגתייהו וטעמייהו:",
+   "en": "<b>They are like all vessels</b> – further on it explains their dispute and their reasons.",
+   "h": "cd1e9ece"
+  },
+  "125a:4:3": {
+   "he": "ועל כיסויו - של תנור שאינו צריך בית יד דבלאו בית אחיזה מטלטלין ליה ופלוגתא היא במתניתין דאיכא למ\"ד בעינן בית אחיזה:",
+   "en": "<b>And regarding its cover</b> – of the oven, that it does not need a handle; for without a place to hold they move it. And it is a dispute in the mishna, for there is one who says we require a place to hold.",
+   "h": "3f398449"
+  },
+  "125a:5:1": {
+   "he": "מעין מלאכה - כגון לכסות בהן פי חבית:",
+   "en": "<b>Something of the nature of a labor</b> – for example to cover the mouth of a barrel with them.",
+   "h": "0eb968f8"
+  },
+  "125a:5:2": {
+   "he": "ואין עושין מעין מלאכתן - לאפות:",
+   "en": "<b>And they do not do something of the nature of their labor</b> – to bake.",
+   "h": "266f5e01"
+  },
+  "125a:5:3": {
+   "he": "ואזדא ר\"מ לטעמיה - דאמר במתניתין לא בעינן מעין מלאכתן:",
+   "en": "<b>And Rabbi Meir follows his reasoning</b> – who said in the mishna: we do not require something of the nature of their labor.",
+   "h": "2cde6e55"
+  },
+  "125a:7:1": {
+   "he": "דהאי תנור - העשוי כעין זה ששנוי במשנה זו שאני מביא לך שלא נתקן כל צרכו מתחילתו ונשבר קמיפלגי:",
+   "en": "<b>For this oven</b> – made like this one that is taught in this mishna that I bring you, which was not prepared fully from its beginning, and broke – they disagree about it.",
+   "h": "0431a6b9"
+  },
+  "125a:7:2": {
+   "he": "נתנו על פי הבור - תנורים שלהם עשוין כקדירות גדולות ואין להם שולים ומושיבו לארץ ומדביק טיט סביבותיו לעשותו עב שיחזיק חומו והיא קרויה טפילה והיא מגעת לארץ. ומתוך כך הבל שלו קיים ואם נתנו על פי הבור או על פי הדות שהיא כעין בור אלא שהבור בחפירה והדות בבנין ונתן שם אבן בינו לבין דופן הבור לדוחקו שלא יפול ויהא עומד באויר:",
+   "en": "<b>He put it on the mouth of the pit</b> – their ovens are made like large pots, and they have no bottoms; and he sets it on the ground and sticks mud around it, to make it thick so that it will hold its heat; and this is called plastering, and it reaches the ground. And through this its heat endures. And if he put it on the mouth of the pit or on the mouth of the cistern – which is like a pit, except that the pit is dug and the cistern is built – and put a stone there between it and the wall of the pit, to wedge it so that it will not fall, and it stands in the air:",
+   "h": "15b1922e"
+  },
+  "125a:7:3": {
+   "he": "ר' יהודה אומר - אם דופנותיו למעלה קרובים לדופני הבור שלא הוצרך לתת בינתים אלא אבן דקה ואין אויר ניכר בין דופני התנור לדופני הבור שיעכב את היסק התנור אלא יועילו לו דופני הבור להחזיק את חומו ושוליו קרובים לשולי הבור שאם מסיקין אותו מלמטה שעושין האור בבור והתנור ניסוק מלמעלה בתוכו מאור דרך שוליו או שהתנור בתוך חלל הבור באויר וההיסק עולה סביב דופנותיו וניסוק כגון שקצר מלמטה ורחב מלמעלה או הבור רחב מלמטה ופיו קצר טמא:",
+   "en": "<b>Rabbi Yehuda says</b> – if its walls above are close to the walls of the pit, that he did not need to put between them except a thin stone, and no air is noticeable between the walls of the oven and the walls of the pit that would hinder the heating of the oven, but the walls of the pit help it to hold its heat; and its bottom is close to the bottom of the pit, so that if they heat it from below – that they make the fire in the pit, and the oven is heated above, inside it, from the fire by way of its bottom; or that the oven is inside the hollow of the pit, in the air, and the heating rises around its walls and it is heated – for example where it is narrow below and wide above, or the pit is wide below and its mouth narrow: it is impure.",
+   "h": "dfcdd4a0"
+  },
+  "125a:7:4": {
+   "he": "ואם לאו - אלא נסוק כשאר תנורים מתוכן טהור כדמפרש טעמא דבעינן מחוסר נתיצה שיהא קרוב להיות מחובר וכי אינו קרוב לארץ אין לך תנור נתוץ מזה ואין לך לקיים בו תנור וכיריים יותץ דנתיצה לא שייכא אלא בבנין מחובר וכשאין מחובר שבירה שייכא ביה:",
+   "en": "<b>And if not</b> – but it is heated like other ovens, from inside them, it is pure; as it explains the reason: for we require [that it] lack demolition, that it should be close to being attached. And when it is not close to the ground, you have no oven more demolished than this, and you cannot fulfill in it “oven and stove shall be demolished”; for demolition applies only to an attached building, and when it is not attached, breaking applies to it.",
+   "h": "64b7fde0"
+  },
+  "125a:8:1": {
+   "he": "טמאים הם וטמאים יהיו לכם - דכפל ביה קרא רבויא הוא שאע\"פ שאינו מתוקן כל צרכו:",
+   "en": "<b>“They are impure, and they shall be impure to you”</b> – for the verse doubled it, it is an inclusion: that even though it is not prepared fully.",
+   "h": "6bccdb9c"
+  },
+  "125a:9:1": {
+   "he": "ההוא לאידך גיסא - האי יותץ לאו לאגמורי קולא אתא ולמימר דאי ליכא לקיומי ביה נתיצה כגון זה שאינו בנוי ומחובר וממילא הוא נתוץ דליהוי טהור דהדר תנא ביה קרא וטמאים יהיו לכם לרבויי אלא לאגמורי חומרא אתא דלא תימא כל התנורים העשויים כהלכתן ומחוברים לארץ הרי הן כשאר בתים וכקרקע דמי הואיל וחברן ולא לקבל טומאה קמ\"ל יותץ דאע\"ג דשייכא ביה לשון נתיצה כלומר דמחובר הוא טמא וכ\"ש דמחוסר נתיצה:",
+   "en": "<b>That is for the other side</b> – this “shall be demolished” does not come to teach a leniency and to say that if one cannot fulfill demolition in it – for example this one, which is not built and attached, and it is automatically demolished – that it should be pure; for the verse repeated about it “and they shall be impure to you,” to include. Rather, it comes to teach a stringency: that you should not say all ovens that are made according to their law and attached to the ground are like other houses and are like ground, since he attached them, and [are] not to receive impurity. It teaches us “shall be demolished”: that even though the term demolition applies to it, that is to say, that it is attached, it is impure; and all the more so [one that] lacks demolition.",
+   "h": "9964ab22"
+  },
+  "125a:10:1": {
+   "he": "בהיסק ראשון - שלא הוסק מעולם והיסק ראשון שנחלקו בו דההוא משוי ליה כלי כדתנן במסכת כלים (פ\"ה): איזהו גמר מלאכתו משיסיקנו לאפות בו סופגנין בההיא פליג ר' יהודה ואמר דאינו ראוי ליעשות כלי:",
+   "en": "<b>With the first heating</b> – that it was never heated, and the first heating, about which they disagreed, that it makes it a vessel; as we learned in tractate Kelim (5): what is the completion of its work? From when he heats it to bake sponge cakes in it. Regarding that, Rabbi Yehuda disagrees and says that it is not fit to become a vessel.",
+   "h": "77a723b1"
+  },
+  "125a:10:2": {
+   "he": "אבל בהיסק שני - שמתחלה נעשה כשאר תנורים מחובר לארץ או לאבן עב והוסק שם ונעשה כלי וסוף נטלו משם ונתנו על פי הבור וכאן נטמא מודה ר' יהודה דאיתרבאי מוטמאים יהיו לכם:",
+   "en": "<b>But with the second heating</b> – that at first it was made like other ovens, attached to the ground or to a thick stone, and was heated there and became a vessel; and in the end he took it from there and put it on the mouth of the pit, and here it became impure: Rabbi Yehuda agrees, for it is included from “and they shall be impure to you.”",
+   "h": "e4149265"
+  },
+  "125a:10:3": {
+   "he": "ואפילו תלוי בצואר גמל - אא\"כ חלקו כדין טהרת תנור שצריך לשבור אף את חרסו ואינו נטהר בנטילתו שלם ממקומו:",
+   "en": "<b>And even [if] it hangs on the neck of a camel</b> – unless he divided it, according to the law of the purification of an oven, which requires breaking even its sherd; and it is not purified by its being taken whole from its place.",
+   "h": "d7a3f940"
+  },
+  "125a:11:1": {
+   "he": "אמר עולא היסק ראשון לרבנן - דאמרי מריבוי דקרא ואע\"ג דאין הבל שלו מתקיים יפה מקבל טומאה לא תימא נתנו ע\"פ הבור דוקא אלא אפילו תלאו בצואר גמל והוסק שם היסק ראשון טמא:",
+   "en": "<b>Ulla said: The first heating according to the Rabbis</b> – who say [that] from the inclusion of the verse, even though its heat does not endure well, it receives impurity: do not say “he put it on the mouth of the pit” specifically; rather, even [if] he hung it on the neck of a camel and it was heated there with the first heating, it is impure.",
+   "h": "89f2c065"
+  },
+  "125a:12:1": {
+   "he": "מתקיף לה רב אשי - אדרבא דאוקי פלוגתא דטלטול שברי תנור ישן דלעיל בשברים דכי האי תנור דהוא גופיה לר' יהודה לאו מנא הוא:",
+   "en": "<b>Rav Ashi objects to it</b> – to Rabba, who established the dispute regarding moving broken pieces of an old oven above as [referring] to fragments of an oven like this one, which itself according to Rabbi Yehuda is not a vessel.",
+   "h": "c86228d1"
+  },
+  "125a:13:1": {
+   "he": "כדאמרן מעיקרא - בעושין מעין מלאכה ולא מעין מלאכתן ושברי תנור מעליא קאמר ודקשיא לך אמאי נקט תנור ליפלוג בשברי כלי בהאי איצטריכא ליה ובעושין קצת מעין מלאכת אפייה כגון מעשה טפקא רעפים שקורין טובל\"ש שמסיקין אותם ואופין בהן כך שברים אלו רחבים ומיהו אין להן תוך להסיקם מבפנים אלא מבחוץ כרעפים ולאו משום דבעי רבי מאיר מעין מלאכתן אלא משום דרבי יהודה נקט לה:",
+   "en": "<b>As we said at first</b> – regarding “they do something of the nature of a labor” and not of the nature of their labor; and it speaks of fragments of a proper oven. And as for what is difficult for you, why did it mention an oven – let them disagree regarding fragments of a vessel – for this it was necessary for him: regarding [where] they do somewhat of the nature of the labor of baking, for example the making of a <i>tafka</i>, tiles that they call (Old French: <i>tuiles</i>), which they heat and bake with; so are these fragments wide; and nevertheless they have no inside to heat them from within, but from outside, like tiles. And it is not because Rabbi Meir requires something of the nature of their labor, but because Rabbi Yehuda mentioned it.",
+   "h": "3c237c66"
+  },
+  "125a:13:2": {
+   "he": "ור\"מ לדבריו דר' יהודה - נקט תנור וקאמר לדידי אפילו עושין מעין מלאכה כדאמר במתניתין:",
+   "en": "<b>And Rabbi Meir, according to the words of Rabbi Yehuda</b> – mentioned an oven, and says: according to me, even [if] they do something of the nature of a labor, as it says in the mishna.",
+   "h": "8cd826af"
+  },
+  "125a:14:1": {
+   "he": "מעומד - בתנור אופין מעומד שהפת דבוקה בדופני התנור ועומדת ואינה מוטלת בשכיבה ע\"ג שוליו כרעפים שהן שוכבות על רחבן:",
+   "en": "<b>Standing</b> – in an oven they bake standing, for the bread sticks to the walls of the oven and stands, and does not lie lying on its bottom like tiles, which lie on their width.",
+   "h": "d5f50bbc"
+  },
+  "125a:15:1": {
+   "he": "כיסוי דתנורי דמתא מחסיא - כיסוי תנור של אותו מקום לא היה להן בית אחיזה תנור מפני שפיו למעלה יש לו כסוי שלא יצא הבל שלו לאחר שהדביק בו הפת מכסהו:",
+   "en": "<b>The cover of the ovens of Mata Meḥasya</b> – the cover of an oven of that place had no handle. An oven, because its mouth is above, has a cover, so that its heat will not escape; after he stuck the bread in it, he covers it.",
+   "h": "96389fe1"
+  },
+  "125a:16:1": {
+   "he": "מתני' האבן שבקירויה - דלעת יבישה חלולה וממלאין בה מים ומתוך שהיא קלה אינה שואבת אלא צפה ונותנין בה אבן להכבידה:",
+   "en": "<b>Mishna: The stone in a gourd</b> – a dry hollow gourd, and they fill water with it; and because it is light it does not draw [water], but floats; and they put a stone in it to make it heavy.",
+   "h": "e149713c"
+  },
+  "125a:16:2": {
+   "he": "אם ממלאין בה ואינה נופלת - שקשורה יפה לפי הקירויה שויא כלי:",
+   "en": "<b>If they fill with it and it does not fall</b> – for it is tied well to the gourd, it is made a vessel.",
+   "h": "66b7d37c"
+  },
+  "125a:16:3": {
+   "he": "ואם לאו - הרי היא כשאר אבנים ואין מטלטל את הקירויה דשויא בסיס לאבן שנושאתה:",
+   "en": "<b>And if not</b> – it is like other stones, and he may not move the gourd; for it is made a base for the stone that it carries.",
+   "h": "bb739605"
+  },
+  "125b:1:1": {
+   "he": "זמורה - של גפן:",
+   "en": "<b>A branch</b> – of a vine.",
+   "h": "017a7742"
+  },
+  "125b:1:2": {
+   "he": "שהיא קשורה בטפיח - פך ששואבין בו מן הבור או מן המעין:",
+   "en": "<b>That is tied to a pitcher</b> – a jug with which they draw from the pit or from the spring.",
+   "h": "864347c6"
+  },
+  "125b:1:3": {
+   "he": "ממלאין בה - דשויא כלי להך זמורה:",
+   "en": "<b>They fill with it</b> – for this branch is made a vessel.",
+   "h": "d8d3665d"
+  },
+  "125b:2:1": {
+   "he": "ותלוי - שאינו נגרר בארץ שהחבל שהוא קשור בו אינו מגיע לארץ:",
+   "en": "<b>And hanging</b> – that it is not dragged on the ground; for the rope with which it is tied does not reach the ground.",
+   "h": "e9f5f913"
+  },
+  "125b:2:2": {
+   "he": "אין פוקקין בו - דמיחזי כמוסיף על הבנין:",
+   "en": "<b>One may not plug with it</b> – for it appears like adding to the building.",
+   "h": "48527f7e"
+  },
+  "125b:2:3": {
+   "he": "בין כך ובין כך - בגמרא מפרש לה:",
+   "en": "<b>Either way</b> – it is explained in the Gemara.",
+   "h": "8d3e5dd0"
+  },
+  "125b:3:1": {
+   "he": "גמ' תנן התם - לקמן בהאי מסכתא:",
+   "en": "<b>Gemara: We learned there</b> – further on in this tractate:",
+   "h": "b63c6a9a"
+  },
+  "125b:3:2": {
+   "he": "האבן שעל פי החבית - והוצרך ליטול מן היין שבתוכה:",
+   "en": "<b>The stone that is on the mouth of the barrel</b> – and he needed to take from the wine that is inside it:",
+   "h": "49ef96e4"
+  },
+  "125b:3:3": {
+   "he": "מטה - החבית על צדה והיא נופלת:",
+   "en": "<b>He tilts</b> – the barrel on its side, and it falls.",
+   "h": "e7e26b0a"
+  },
+  "125b:3:4": {
+   "he": "לא שנו - דמותר לטלטל החבית והאבן עליה דקתני ואם היתה בין חביות שירא להטותה שם שלא תפול האבן על החבית שבצדה מגביה ומטה על צדה והיא נופלת:",
+   "en": "<b>They taught [this] only</b> – that it is permitted to move the barrel with the stone on it, which it teaches: “and if it was among barrels,” that he is afraid to tilt it there lest the stone fall on the barrel beside it, “he lifts and tilts it on its side, and it falls”:",
+   "h": "9dac6c0c"
+  },
+  "125b:3:5": {
+   "he": "בשוכח - האבן עליה שלא במתכוין:",
+   "en": "<b>Where he forgot</b> – the stone on it, unintentionally.",
+   "h": "aab98d3b"
+  },
+  "125b:3:6": {
+   "he": "אבל במניח נעשית - החבית בסיס לאבן שהיא דבר האיסור ואין מטלטל את החבית:",
+   "en": "<b>But where he placed [it], it becomes</b> – the barrel, a base for the stone, which is the forbidden thing, and he may not move the barrel.",
+   "h": "6cfd9276"
+  },
+  "125b:3:7": {
+   "he": "ורב יוסף א\"ר אסי - לקולא אמר ר' יוחנן לא שנו דהוצרך להטות את החבית ולא ניתן לטלטל האבן להדיא:",
+   "en": "<b>And Rav Yosef said [in the name of] Rabbi Asi</b> – for leniency: Rabbi Yoḥanan said: they taught that he needs to tilt the barrel, and it is not permitted to move the stone directly,",
+   "h": "df7bf422"
+  },
+  "125b:3:8": {
+   "he": "אלא בשוכח - דלא נתכוין לעשותה כלי:",
+   "en": "<b>Only where he forgot</b> – that he did not intend to make it a vessel.",
+   "h": "97c8c7e9"
+  },
+  "125b:3:9": {
+   "he": "אבל במניח נעשה - האבן כיסוי לחבית ומגלה אותה כדרכה:",
+   "en": "<b>But where he placed [it], it becomes</b> – the stone a cover for the barrel, and he uncovers it in its usual manner.",
+   "h": "3f1f1d01"
+  },
+  "125b:4:1": {
+   "he": "אשמעתין - על שמועה שלי שאמרתי במניח אין האבן נעשה כלי:",
+   "en": "<b>Regarding our teaching</b> – regarding my teaching, that I said: where he placed [it], the stone does not become a vessel.",
+   "h": "d1de948c"
+  },
+  "125b:4:2": {
+   "he": "ממלאין בה - אלמא אבן נעשה כלי:",
+   "en": "<b>They fill with it</b> – evidently a stone becomes a vessel.",
+   "h": "e117e03b"
+  },
+  "125b:4:3": {
+   "he": "דהדקה - שקשרה יפה:",
+   "en": "<b>Where he tightened it</b> – that he tied it well.",
+   "h": "6afc0fe1"
+  },
+  "125b:5:1": {
+   "he": "ואם לאו אין ממלאין - ולא אמרינן נעשה כלי בהנחה בעלמא וקשיא לדידי דאמרי לעיל במניח נעשה כיסוי לחבית:",
+   "en": "<b>And if not, they do not fill</b> – and we do not say it becomes a vessel by mere placing. And it is difficult for me, who said above: where he placed [it], it becomes a cover for the barrel.",
+   "h": "d1ba5572"
+  },
+  "125b:5:2": {
+   "he": "ולא היא - לא קשיא לי דהתם הואיל ובלא קשירה לא חזיא למלאות דהא נפלה והאי לאו הדקה בטולי בטלה מתורת כלי גלי דעתיה דלא חשיב ליה אבל כיסוי חבית הנחה משויא ליה כלי:",
+   "en": "<b>But it is not so</b> – it is not difficult for me; for there, since without tying it is not fit to fill, for it falls, and this one did not tighten it, it is nullified from the status of a vessel: he revealed his mind that he does not consider it significant. But a cover of a barrel, placing makes it a vessel.",
+   "h": "b1dbc33d"
+  },
+  "125b:7:1": {
+   "he": "ואזדו לטעמייהו - ר' אמי ור' אסי:",
+   "en": "<b>And they follow their reasoning</b> – Rabbi Ami and Rabbi Asi.",
+   "h": "ced3f950"
+  },
+  "125b:7:2": {
+   "he": "נדבך של אבנים - אבנים סדורות ומוקצות לבנין:",
+   "en": "<b>A row of stones</b> – stones arranged and set aside for building.",
+   "h": "8d206a7b"
+  },
+  "125b:8:1": {
+   "he": "מאי אמר להו - מאי מעשה הצריכן לרבי יוחנן:",
+   "en": "<b>What did he say to them?</b> – what action did Rabbi Yoḥanan require of them?",
+   "h": "9d6c85a1"
+  },
+  "125b:8:2": {
+   "he": "צאו ולמדום - סדרו אותם והשיבום כדי שלא נצטרך ליגע בהם למחר לפי שאין הזמנה במעשה [כל דהו] מועלת לאבן לעשותה כלי ור' אמי לטעמיה דאמר לעיל אין אבן נעשית כלי בהנחה:",
+   "en": "<b>Go out and arrange them</b> – arrange them and settle them, so that we will not need to touch them tomorrow; because designation by [any] action does not help a stone to make it a vessel. And Rabbi Ami follows his reasoning, for he said above: a stone does not become a vessel by placing.",
+   "h": "665e4e19"
+  },
+  "125b:8:3": {
+   "he": "למדום - כדאמרי' במו\"ק (דף יב.) עושה להם למודים לסדר נסרים על פי הבור:",
+   "en": "<b>Arrange them</b> – as we say in Mo’ed Katan (12a): he makes for them arrangements, to arrange boards over the mouth of the pit.",
+   "h": "8b6fba6e"
+  },
+  "125b:8:4": {
+   "he": "ושפשפום - מן הטיט שיהו נאות לישב ולמחר תלמדום דבמעשה כל דהו נעשה כלי:",
+   "en": "<b>And rub them</b> – of the mud, so that they will be fit to sit on; and tomorrow arrange them. For by any action it becomes a vessel.",
+   "h": "5b18de45"
+  },
+  "125b:9:1": {
+   "he": "סואר של קורות - הוה ולא אבנים:",
+   "en": "<b>It was a stack of beams</b> – and not stones.",
+   "h": "250b73be"
+  },
+  "125b:9:2": {
+   "he": "סואר - סדר של קורות חדשות שמסדרין אותן לבנין כדי שלא יתעקמו:",
+   "en": "<b>A stack</b> – an arrangement of new beams that they arrange for building, so that they will not become bent.",
+   "h": "92f8218e"
+  },
+  "125b:9:3": {
+   "he": "גשוש - עץ ארוך שמגששים בו המים לפני הספינה לידע שהוא בעומקו שתוכל ספינה להלך בהן:",
+   "en": "<b>A sounding pole</b> – a long pole with which they sound the water before the ship, to know that it is in its depth, that a ship can travel in it.",
+   "h": "60fc8d11"
+  },
+  "125b:9:4": {
+   "he": "קפיד עליה - שלא יתעקם ומייחד ליה מקום ומקצה ליה בידים ואפי' לר\"ש אסור לטלטלו דמוקצה מחמת חסרון כיס אפי' ר\"ש מודה:",
+   "en": "<b>He is particular about it</b> – that it should not become bent, and he designates a place for it and sets it aside with his hands. And even according to Rabbi Shimon it is forbidden to move it; for [regarding] <i>muktze</i> on account of monetary loss, even Rabbi Shimon agrees.",
+   "h": "561be36c"
+  },
+  "125b:10:1": {
+   "he": "שאינה קשורה לא - ואפי' יש עקמומית בראשה כעין מזלג שראוי לתלות בה טפיח ולמלאות וחישב עליה:",
+   "en": "<b>That is not tied, no</b> – and even [if] there is a crook at its end like a fork, which is fit to hang a pitcher on it and to fill, and he thought about it.",
+   "h": "f68b7d23"
+  },
+  "125b:11:1": {
+   "he": "שגדרן לעצים - שחתכן להיסק:",
+   "en": "<b>That he cut them for wood</b> – that he cut them for burning.",
+   "h": "9c983006"
+  },
+  "125b:11:2": {
+   "he": "צריך לקשור - מע\"ש:",
+   "en": "<b>He needs to tie</b> – from Friday.",
+   "h": "2958b843"
+  },
+  "125b:12:1": {
+   "he": "באביה - בגפן:",
+   "en": "<b>On its parent</b> – on the vine.",
+   "h": "cd52d5f8"
+  },
+  "125b:12:2": {
+   "he": "והא קא משתמש במחובר - ואפילו קשורה מבעוד יום ליתסר:",
+   "en": "<b>But he uses something attached</b> – and even [if] tied while it was still day, it should be forbidden!",
+   "h": "293d5ad8"
+  },
+  "125b:12:3": {
+   "he": "למטה מג' - סמוך לקרקע וכגון לשאוב מן המעין שאינו עמוק ומותר להשתמש באילן למטה מג' כדאמרי' בפרק בתרא דעירובין (דף צט:) היו שרשיו גבוהין מן הארץ ג' לא ישב עליהם:",
+   "en": "<b>Below three</b> – close to the ground; and for example, to draw from the spring that is not deep. And it is permitted to use a tree below three, as we say in the last chapter of Eruvin (99b): if its roots were three high from the ground, he may not sit on them.",
+   "h": "67183c0e"
+  },
+  "125b:12:4": {
+   "he": "גזירה שמא יקטום - שמא למחר תהיה לו ארוכה ויקטמנה מתוך שהיא רכה ונוחה לקטום ונמצא עושה כלי וחייב משום מכה בפטיש אבל בחריות לישיבה ליכא למיגזר הכי הלכך במחשבה סגי:",
+   "en": "<b>A decree lest he cut [it] off</b> – lest tomorrow it be long for him and he cut it off, since it is soft and easy to cut, and it turns out that he makes a vessel and is liable on account of striking with a hammer. But regarding palm branches for sitting, there is no [reason] to decree so; therefore thought suffices.",
+   "h": "7756a66b"
+  },
+  "125b:13:1": {
+   "he": "שאין עושין אהל עראי - לפרוס מחצלת על ד' מחיצות או על ד' קונדסים להיות צל לאהל מן החמה ודוקא גג אבל מחיצה לאו אהל הוא ושרי לפורסה לצניעות כדאמרי' עירובין (ד' צד.) בעובדא דשמואל ופקק החלון דמתני' משום דבנין קבוע הוא ומיחזי כמוסיף על הבנין:",
+   "en": "<b>That one may not make a temporary tent</b> – to spread a mat over four partitions or over four posts, to be shade for a tent from the sun. And specifically a roof; but a partition is not a tent, and it is permitted to spread it for privacy, as we say in Eruvin (94a) in the incident of Shmuel. And the plug of the window of the mishna, because it is a fixed building and it appears like adding to the building.",
+   "h": "eaab27a0"
+  },
+  "125b:13:2": {
+   "he": "להוסיף - כגון שהיה מחצלת פרוסה עליהן וכרוכה ונשאר בה אויר ולמחר פושטה דומיא דפקק דמוסיף בעלמא הוא:",
+   "en": "<b>To add</b> – for example where a mat was spread over them and rolled up, and some air remained in it, and the next day he spreads it out; similar to a plug, for it is mere adding.",
+   "h": "fbf91cc8"
+  }
+ },
+ "review": {
+  "124b:3:2": "Old French gloss פושי״ר rendered as fossoir – check",
+  "124b:6:1": "Old French gloss פילטר״א rendered as feltre – check",
+  "124b:7:1": "Old French gloss אישקוב״א rendered as escove – check",
+  "125a:13:1": "long explanation – check",
+  "124a:9:1": "long explanation (Rabba/Rava, R. Neḥemya) – check",
+  "124a:3:1": "forced answers; taught before permission of vessels – check",
+  "125a:7:3": "very long description of oven over pit – check",
+  "125a:9:1": "long explanation – check",
+  "124a:6:1": "reading note only – check",
+  "125b:3:7": "\"Rav Yosef [in the name of] Rabbi Asi\" – check"
+ }
+}

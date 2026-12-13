@@ -1,0 +1,722 @@
+{
+ "work": "rashi",
+ "masechet": "shabbat",
+ "teil": 64,
+ "range": "128-129",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-13",
+ "source": {
+  "title": "Rashi on Shabbat",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "128a:1:1": {
+   "he": "שלא ניטלה תרומתו - קא סלקא דעתך שלא ניטלה תרומת מעשר שלו:",
+   "en": "<b>Whose <i>teruma</i> was not taken</b> – it enters [our] mind: that its <i>teruma</i> of the tithe was not taken.",
+   "h": "4dc3cc60"
+  },
+  "128a:3:1": {
+   "he": "אסימון - שאין עליו צורה:",
+   "en": "<b>A blank coin</b> – that has no image on it.",
+   "h": "93bbf5b2"
+  },
+  "128a:4:1": {
+   "he": "חצב - עשב שמשתרש בעומק כנגדו ואין שרשיו מתפשטין ובו תיחם יהושע את הארץ לישראל:",
+   "en": "<b>Squill</b> – a plant that takes root in depth straight down, and its roots do not spread; and with it Joshua marked the boundaries of the land for Israel.",
+   "h": "bf60b732"
+  },
+  "128a:4:2": {
+   "he": "נעמיות - בנות היענה:",
+   "en": "<b>Ostriches</b> – ostriches.",
+   "h": "93203cd9"
+  },
+  "128a:5:1": {
+   "he": "יטלטלו - ראוי הוא להיות לו פילין ולהאכילן:",
+   "en": "<b>Let them be moved</b> – it is fitting that he should have elephants and feed them.",
+   "h": "e4d5f917"
+  },
+  "128a:9:1": {
+   "he": "על מכותיהן - בשבת ולא גזר משום שחיקת סממנין:",
+   "en": "<b>On their wounds</b> – on Shabbat; and they did not decree on account of the grinding of herbs.",
+   "h": "986c10b8"
+  },
+  "128a:9:2": {
+   "he": "שכן דרכן לסוך - בלא מכה הלכך. לאו מוכחא מילתא דלרפואה:",
+   "en": "<b>For it is their way to anoint</b> – without a wound. Therefore it is not evident that it is for healing.",
+   "h": "766c274a"
+  },
+  "128a:11:1": {
+   "he": "התקינן - הזמינן:",
+   "en": "<b>He prepared them</b> – he designated them.",
+   "h": "76fabc08"
+  },
+  "128a:11:2": {
+   "he": "אסור לטלטלן - ואפילו הזמינם למאכל בהמה דטירחא היא:",
+   "en": "<b>It is forbidden to move them</b> – and even [if] he designated them for animal food; for it is exertion.",
+   "h": "539b0969"
+  },
+  "128a:12:1": {
+   "he": "סיאה אזוב וקורנית - לקמיה מפרש לה:",
+   "en": "<b>Savory, hyssop, and thyme</b> – further on it explains it.",
+   "h": "846eb8dc"
+  },
+  "128a:12:2": {
+   "he": "הכניסן לעצים - לייבשן:",
+   "en": "<b>He brought them in for wood</b> – to dry them.",
+   "h": "c1f332be"
+  },
+  "128a:14:1": {
+   "he": "וכן באמיתא - לקמיה מפרש מאי אמיתא:",
+   "en": "<b>And likewise with <i>amita</i></b> – further on it explains what <i>amita</i> is.",
+   "h": "f10e0461"
+  },
+  "128a:14:2": {
+   "he": "פיגם - רוד\"א:",
+   "en": "<b>Rue</b> – (Old French: <i>rude</i>).",
+   "h": "c1e2123c"
+  },
+  "128a:14:3": {
+   "he": "ניניא - מינטא\"י:",
+   "en": "<b>Mint</b> – (Old French: <i>mente</i>).",
+   "h": "fb82e4f4"
+  },
+  "128a:14:4": {
+   "he": "צתרי - שדריא\"ה לוי\"ה ל\"א פוליאול:",
+   "en": "<b>Savory</b> – (Old French: <span lang=\"he\" dir=\"rtl\">שדריא״ה לוי״ה</span>). Another version: (Old French: <i>pouliol</i>).",
+   "h": "2d710524"
+  },
+  "128a:14:5": {
+   "he": "אברתא - אישני\"א:",
+   "en": "<b><i>Averta</i></b> – (Old French: <span lang=\"he\" dir=\"rtl\">אישני״א</span>).",
+   "h": "77b99eb4"
+  },
+  "128a:15:1": {
+   "he": "חשי - שדריא\"ה וללשון הראשון לא פורש:",
+   "en": "<b><i>Ḥashei</i></b> – (Old French: <span lang=\"he\" dir=\"rtl\">שדריא״ה</span>); and according to the first version it was not explained.",
+   "h": "9f01a373"
+  },
+  "128a:16:1": {
+   "he": "בשר תפל - שאינו מלוח ומאן דגריס תפוח היא היא:",
+   "en": "<b>Bland meat</b> – that is not salted; and the one who reads <i>tafu’aḥ</i>, it is the same.",
+   "h": "ce8a53dc"
+  },
+  "128a:16:2": {
+   "he": "מותר לטלטלו - דלית ליה מוקצה בטלטול:",
+   "en": "<b>It is permitted to move it</b> – for he does not hold of <i>muktze</i> regarding moving.",
+   "h": "b1bdc29e"
+  },
+  "128a:18:1": {
+   "he": "במוקצה לאכילה סבר לה כר' יהודה - כלומר באיסור מוקצה לענין אכילה סבר לה כרבי יהודה דאסר לאוכלו ובאיסור מוקצה לטלטול סבר לה כרבי שמעון:",
+   "en": "<b>Regarding <i>muktze</i> for eating he holds like Rabbi Yehuda</b> – that is to say, regarding the prohibition of <i>muktze</i> with regard to eating, he holds like Rabbi Yehuda, who prohibits eating it; and regarding the prohibition of <i>muktze</i> for moving, he holds like Rabbi Shimon.",
+   "h": "ed08e47d"
+  },
+  "128a:19:1": {
+   "he": "בר אווזא - שחוט:",
+   "en": "<b>A gosling</b> – slaughtered.",
+   "h": "e5a3bb21"
+  },
+  "128a:19:2": {
+   "he": "משמשא לטולא - שלא יסריח:",
+   "en": "<b>From sun to shade</b> – so that it will not putrefy.",
+   "h": "29a52565"
+  },
+  "128a:19:3": {
+   "he": "ואמר להו רב חסדא חסרון כיס חזינא הכא - שאתם מניחים אותה בשמש ומתחמם וסלקוהו על פיו מחמה לצל:",
+   "en": "<b>And Rav Ḥisda said to them: I see monetary loss here</b> – that you leave it in the sun and it heats up; and remove it, on his word, from sun to shade.",
+   "h": "eab004a5"
+  },
+  "128a:19:4": {
+   "he": "באומצא - כשהוא חי אוכלין אותו. בלא מלח:",
+   "en": "<b>Raw</b> – when it is raw they eat it, without salt.",
+   "h": "c567d5d7"
+  },
+  "128a:20:1": {
+   "he": "דג תפל אסור לטלטלו - דאינו ראוי לכלום ולכלבים לאו דעתיה למישדייה אבל מליח נאכל חי על ידי מלחו:",
+   "en": "<b>Bland fish is forbidden to move</b> – for it is not fit for anything; and for dogs, his mind is not to throw it [to them]. But salted [fish] is eaten raw by means of its salt.",
+   "h": "13fe9cf6"
+  },
+  "128b:1:1": {
+   "he": "בשר תפוח - מסריח:",
+   "en": "<b>Putrid meat</b> – smelly.",
+   "h": "6e59969f"
+  },
+  "128b:1:2": {
+   "he": "לחתול - לא מזיק ליה ארס דנחש שאף הנחשים היא אוכלת:",
+   "en": "<b>For a cat</b> – the venom of a snake does not harm it, for it eats even snakes.",
+   "h": "0eec759b"
+  },
+  "128b:1:3": {
+   "he": "מפני הסכנה - שמא ישתה אדם מהם:",
+   "en": "<b>Because of the danger</b> – lest a person drink from them.",
+   "h": "e72a52b0"
+  },
+  "128b:2:1": {
+   "he": "מתני' כופין סל בפני האפרוחים - אשמעינן דכלי ניטל לדבר שאינו ניטל בשבת ורבי יצחק משני לה בפ\"ג בצריך למקומו:",
+   "en": "<b>Mishna: One may overturn a basket before chicks</b> – it teaches us that a vessel may be moved for something that may not be moved on Shabbat. And Rabbi Yitzḥak answers it in the third chapter: where he needs its place.",
+   "h": "7479ac42"
+  },
+  "128b:2:2": {
+   "he": "שברחה - מן הבית:",
+   "en": "<b>That fled</b> – from the house.",
+   "h": "f85224a3"
+  },
+  "128b:2:3": {
+   "he": "דוחין - בידים:",
+   "en": "<b>One may push</b> – with hands.",
+   "h": "778ba329"
+  },
+  "128b:3:1": {
+   "he": "מדדין עגלים - אוחז בצוארו ובצדדין וגוררו ומסייעו ומנענע לו ברגליו:",
+   "en": "<b>One may walk calves</b> – he holds it by its neck and by its sides and pulls it and helps it, and it moves its legs.",
+   "h": "66550cf7"
+  },
+  "128b:3:2": {
+   "he": "אשה מדדה את בנה - אוחזתו בזרועותיו מאחוריו ומסייעתו והוא מניע רגליו והולך:",
+   "en": "<b>A woman may walk her son</b> – she holds him by his arms from behind and helps him, and he moves his legs and walks.",
+   "h": "b516b29c"
+  },
+  "128b:3:3": {
+   "he": "שנוטל אחת ומניח אחת - שהתינוק מניע את רגליו כשמניח אחת מגביה אחת:",
+   "en": "<b>That he lifts one and places one</b> – that the child moves his legs: when he places one he lifts one.",
+   "h": "8ec2fe82"
+  },
+  "128b:3:4": {
+   "he": "אבל גורר אסור - מפני שנושאתו:",
+   "en": "<b>But dragging is forbidden</b> – because she carries him.",
+   "h": "1fa987b7"
+  },
+  "128b:6:1": {
+   "he": "גמ' ואי לא כגון שהמים עמוקין:",
+   "en": "<b>Gemara: And if not, for example where the water is deep.</b>",
+   "h": "215d0eee"
+  },
+  "128b:7:1": {
+   "he": "והא קמבטל כלי מהיכנו - דמשהניחם תחתיה אין יכול לטלטלן דדומה לסותר בנין מדרבנן:",
+   "en": "<b>But he nullifies a vessel from its readiness</b> – for once he placed them under it, he cannot move them; for it is similar to demolishing a building, by rabbinic law.",
+   "h": "57a65afe"
+  },
+  "128b:7:2": {
+   "he": "צער בעלי חיים דאורייתא - שנאמר עזוב תעזוב עמו ואיכא מאן דדריש טעמא דקרא משום צער בעלי חיים באלו מציאות (ב\"מ דף לב:):",
+   "en": "<b>[Preventing] suffering of animals is by Torah law</b> – as it is stated: “you shall surely help with him”; and there is one who expounds the reason of the verse as on account of the suffering of animals, in <i>Elu Metziot</i> (Bava Metzia 32b).",
+   "h": "e6861e0c"
+  },
+  "128b:8:1": {
+   "he": "מדדין לא - שלא יהא אוחזה בגפיה ורגליה נוגעין לארץ ומוליכה:",
+   "en": "<b>One may walk [them], no</b> – that he should not hold it by its wings with its legs touching the ground and lead it.",
+   "h": "355fed5b"
+  },
+  "128b:9:1": {
+   "he": "דמקפיא נפשה - מגבהת עצמה מן הארץ ונמצא זה מטלטל אבל אווזים כשאוחזין בגפיהן הן מהלכין ברגליהן ומיהו ברה\"ר לא משום שמא יגביה מן הארץ ונמצא נושאן דסתמא כרבנן דפליגי עליה דרבי נתן בהמצניע (לעיל שבת דף צד.) גבי המוציא חיה ועוף בין חיין בין שחוטין חייב והאשה מדדה את בנה אפילו ברה\"ר דאי נמי מגביה ליה חי נושא את עצמו דהכי מוקמינן התם דבאדם מודו רבנן לרבי נתן:",
+   "en": "<b>For it lifts itself</b> – it raises itself from the ground, and it turns out that this one is moving [it]. But geese, when they hold [them] by their wings, walk on their legs. But in the public domain, no, lest he lift [it] from the ground and it turns out that he carries them; for the unattributed [ruling] is like the Rabbis, who disagree with Rabbi Natan in <i>HaMatznia</i> (above, Shabbat 94a), regarding one who carries out a wild animal or a bird, whether alive or slaughtered, he is liable. And a woman may walk her son even in the public domain; for even if she lifts him, a living [person] carries himself; for so we establish there, that regarding a person the Rabbis agree with Rabbi Natan.",
+   "h": "89b9ee47"
+  },
+  "128b:9:2": {
+   "he": "מקפיא - כגון אקפו ידיכו דחגיגה (דף טז:):",
+   "en": "<b>Lifts itself</b> – like “raise [<i>akfu</i>] your hands” of Ḥagiga (16b).",
+   "h": "e4538c76"
+  },
+  "128b:11:1": {
+   "he": "אין עוקרין - רגליה לגמרי מן הארץ דמוקצה. היא לטלטלה:",
+   "en": "<b>One may not lift</b> – its legs entirely from the ground; for it is <i>muktze</i> to move it.",
+   "h": "29d3bc98"
+  },
+  "128b:11:2": {
+   "he": "דדויי מדדינן - אוחזה בשני צדדיה בידו ומדדה והוה טלטול טפי מדחייה שדחפה מאחריה:",
+   "en": "<b>We may walk [it]</b> – he holds it by its two sides with his hand and walks it; and it is more moving than pushing, that he pushes it from behind.",
+   "h": "775f76e2"
+  },
+  "128b:11:3": {
+   "he": "סיפא - דקתני דוחין אבל לא מדדין:",
+   "en": "<b>The latter clause</b> – which teaches “one may push but one may not walk,”",
+   "h": "78cacad2"
+  },
+  "128b:11:4": {
+   "he": "אתאן לתרנגולת - ורישא בשאר עופות:",
+   "en": "<b>We have come to a chicken</b> – and the first clause [refers] to other birds.",
+   "h": "15cc0321"
+  },
+  "128b:12:1": {
+   "he": "לכבשינהו לכרעיה בארעא - כדי שיתכפלו ולא יוכל להתחזק עליהן:",
+   "en": "<b>To press its legs to the ground</b> – so that they will fold and it will not be able to support itself on them.",
+   "h": "751782dc"
+  },
+  "128b:12:2": {
+   "he": "אי נמי לידלינהו - יגביהנו שלא. יהו רגליו נוגעות לארץ:",
+   "en": "<b>Or alternatively, to lift them</b> – let him lift it so that its legs will not touch the ground.",
+   "h": "17cd6420"
+  },
+  "128b:13:1": {
+   "he": "מתני' מסעדין - מפרש בגמרא:",
+   "en": "<b>Mishna: One may assist</b> – it is explained in the Gemara.",
+   "h": "e350c8e6"
+  },
+  "128b:13:2": {
+   "he": "חכמה - מילדת:",
+   "en": "<b>A midwife</b> – a midwife.",
+   "h": "23293579"
+  },
+  "128b:13:3": {
+   "he": "אין מילדין את הבהמה ביום טוב - דאיכא טרחא יתירה:",
+   "en": "<b>One may not deliver an animal on a Festival</b> – for there is excessive exertion.",
+   "h": "99046e39"
+  },
+  "128b:13:4": {
+   "he": "אבל מסעדין - אותה בי\"ט:",
+   "en": "<b>But one may assist</b> – it on a Festival.",
+   "h": "33bbedbc"
+  },
+  "128b:13:5": {
+   "he": "ומיילדין אשה בשבת - ואין צריך לומר שמסעדין וכל שכן ביום טוב:",
+   "en": "<b>And one may deliver a woman on Shabbat</b> – and it is not necessary to say that one may assist, and all the more so on a Festival.",
+   "h": "258e164d"
+  },
+  "128b:13:6": {
+   "he": "וקושרין הטיבור - של ולד שהוא ארוך שאם לא יתקשר ויכרך בשום דבר יצאו מעיו אם יגביהו התינוק:",
+   "en": "<b>And one may tie the umbilical cord</b> – of the newborn, which is long; for if it is not tied and wrapped with something, his intestines will come out if they lift the infant.",
+   "h": "5fb420fa"
+  },
+  "128b:14:1": {
+   "he": "גמ' דוחק - בבשר של בהמה לפנים שיהא הולד בולט לחוץ:",
+   "en": "<b>Gemara: He presses</b> – on the flesh of the animal inward, so that the newborn will protrude outward.",
+   "h": "0d0d5afd"
+  },
+  "128b:15:1": {
+   "he": "ונופח לו בחוטמו - שנחיריו סתומין לו ברירין:",
+   "en": "<b>And blows into its nose</b> – for its nostrils are blocked with mucus.",
+   "h": "31d8460d"
+  },
+  "128b:15:2": {
+   "he": "ונותן דד - של אמו בתוך פיו:",
+   "en": "<b>And puts a teat</b> – of its mother into its mouth.",
+   "h": "593a7caf"
+  },
+  "128b:16:1": {
+   "he": "מרחמין - מאהבין את ולדה עליה:",
+   "en": "<b>One may induce compassion</b> – make its newborn beloved to it.",
+   "h": "607b5f22"
+  },
+  "128b:16:2": {
+   "he": "בול של מלח - מלא אגרוף דכייב לה וזוכרת צער לידה ומרחמה את הולד אם רחקתו:",
+   "en": "<b>A lump of salt</b> – a fistful, for it pains it, and it remembers the pain of birth and has compassion on the newborn, if it pushed it away.",
+   "h": "63f60ca5"
+  },
+  "128b:16:3": {
+   "he": "מי שליא - שורין את השליא במים:",
+   "en": "<b>Water of the afterbirth</b> – they soak the afterbirth in water.",
+   "h": "59e81c5f"
+  },
+  "128b:17:1": {
+   "he": "לא מרחקה - אין דרכה לרחק:",
+   "en": "<b>It does not push away</b> – its way is not to push away.",
+   "h": "50b465f3"
+  },
+  "128b:19:1": {
+   "he": "מביאה לה שמן - דרך רה\"ר:",
+   "en": "<b>She brings her oil</b> – by way of the public domain.",
+   "h": "a14ee6d4"
+  },
+  "128b:19:2": {
+   "he": "ביד - בכפה ולא בכלי דכמה דאפשר משנינן:",
+   "en": "<b>In the hand</b> – in her palm, and not in a vessel; for as much as possible we change.",
+   "h": "01f5d3ce"
+  },
+  "128b:19:3": {
+   "he": "בשערה - סכה שערה שמן וכשבאה אצלה מקנחתו ואין כאן חילול שבת כיון שאין דרך הוצאה בכך:",
+   "en": "<b>In her hair</b> – she anoints her hair with oil, and when she comes to her, she wipes it off; and there is no desecration of Shabbat here, since this is not the manner of carrying out.",
+   "h": "41fbf7a7"
+  },
+  "128b:20:1": {
+   "he": "פשיטא - דהא פקוח נפש דוחה שבת:",
+   "en": "<b>It is obvious</b> – for saving a life overrides Shabbat.",
+   "h": "7931976a"
+  },
+  "128b:21:1": {
+   "he": "תיפוק ליה משום סחיטה - למה לא הביאה לה בכלי שלא תחלל שבת בהוצאה הכא נמי הא קמחללה בסחיטה:",
+   "en": "<b>Let him derive it on account of squeezing</b> – why did she not bring it to her in a vessel, so that she would not desecrate Shabbat by carrying out? Here too she desecrates [it] by squeezing!",
+   "h": "58cf7fbd"
+  },
+  "128b:22:1": {
+   "he": "אין סחיטה בשיער - שהוא קשה ואין בולע:",
+   "en": "<b>There is no squeezing with hair</b> – for it is hard and does not absorb.",
+   "h": "1639f30e"
+  },
+  "128b:22:2": {
+   "he": "דרך שערה - כורכת הכלי בראשה בשערה:",
+   "en": "<b>By way of her hair</b> – she wraps the vessel on her head with her hair.",
+   "h": "92ae3896"
+  },
+  "128b:23:1": {
+   "he": "חיה - יולדת:",
+   "en": "<b>A woman in childbirth</b> – one giving birth.",
+   "h": "bfc092f8"
+  },
+  "128b:23:2": {
+   "he": "קבר - בית הרחם:",
+   "en": "<b>The grave</b> – the womb.",
+   "h": "03b0c5d0"
+  },
+  "129a:1:1": {
+   "he": "צריכה אני - לחילול:",
+   "en": "<b>I need</b> – desecration.",
+   "h": "cf8e4401"
+  },
+  "129a:2:1": {
+   "he": "בין שאמרה אין צריכה אני - וחברותיה אומרות שהיא צריכה מחללין:",
+   "en": "<b>Whether she said: I do not need</b> – and her friends say that she needs [it], one desecrates [Shabbat].",
+   "h": "39097259"
+  },
+  "129a:4:1": {
+   "he": "באגפיה - בזרועותיה שאינה יכולה להלך:",
+   "en": "<b>By her arms</b> – by her arms, for she cannot walk.",
+   "h": "2cfbc56f"
+  },
+  "129a:6:1": {
+   "he": "חיה ג' ימים וז' ימים ול' יום - הוזכרו בה לחילוק הלכות חילול שבת ל' מז' עד השלמת ל' וכן ז' מג' עד השלמת ז':",
+   "en": "<b>A woman after childbirth – three days, and seven days, and thirty days</b> – they were mentioned regarding her for the division of the laws of desecrating Shabbat: thirty, from seven until the completion of thirty; and likewise seven, from three until the completion of seven.",
+   "h": "3110cb77"
+  },
+  "129a:7:1": {
+   "he": "כל צרכי חולה - והא חיה עד ל' יום סתמא חולה היא:",
+   "en": "<b>All the needs of a sick person</b> – and a woman after childbirth, until thirty days, is ordinarily sick.",
+   "h": "9fd25340"
+  },
+  "129a:7:2": {
+   "he": "דבר שאין בו סכנה - חולה שאם לא יעשו לו רפואה זו אין מסוכן למות ומ\"מ צריך הוא לה:",
+   "en": "<b>Something that has no danger</b> – a sick person who, if they do not do this remedy for him, is not in danger of dying; nevertheless he needs it.",
+   "h": "0d98a27c"
+  },
+  "129a:7:3": {
+   "he": "אומר לארמאי ועושה - אבל דבר שיש בו סכנה ישראל עצמו עושה לו:",
+   "en": "<b>He says to an Aramean and he does [it]</b> – but something that has danger, the Jew himself does it for him.",
+   "h": "8025f4ec"
+  },
+  "129a:8:1": {
+   "he": "לטבילה - עד ל' יום לא תטבול מפני הצינה:",
+   "en": "<b>For immersion</b> – until thirty days she should not immerse, because of the cold.",
+   "h": "a0f9e4f7"
+  },
+  "129a:9:1": {
+   "he": "שאין בעלה עמה - והיא טובלת לטהרות:",
+   "en": "<b>Whose husband is not with her</b> – and she immerses for purity.",
+   "h": "a2de1db9"
+  },
+  "129a:9:2": {
+   "he": "בעלה מחממה - לאחר טבילה בתשמיש והגוף מתחמם מן הגוף:",
+   "en": "<b>Her husband warms her</b> – after immersion, through intercourse; and a body is warmed from a body.",
+   "h": "ca976848"
+  },
+  "129a:10:1": {
+   "he": "מדורה - היסק גדול:",
+   "en": "<b>A bonfire</b> – a large fire.",
+   "h": "f26f2ef1"
+  },
+  "129a:10:2": {
+   "he": "הקיז דם - וכ\"ש חולה:",
+   "en": "<b>He let blood</b> – and all the more so a sick person.",
+   "h": "d673a315"
+  },
+  "129a:11:1": {
+   "he": "צלחו ליה תכתקא דשאגא - לא מצאו עצים מוכנים להיסק ביום הקזה וצוה ובקעו כסא של תדהר שהוא מעולה בדמים:",
+   "en": "<b>They split for him a chair of <i>shaga</i></b> – they did not find wood prepared for burning on the day of bloodletting; and he commanded, and they split a chair of box tree, which is very expensive.",
+   "h": "c3c358f6"
+  },
+  "129a:11:2": {
+   "he": "פתורא דיונה - מין ארז הוא ורבינו הלוי אמר בוי\"ש:",
+   "en": "<b>A table of <i>yona</i></b> – it is a kind of cedar. And Rabbeinu HaLevi said: (Old French: <i>bois</i>).",
+   "h": "153446ad"
+  },
+  "129a:11:3": {
+   "he": "רבא צלחו ליה שרשיפא - ספסל:",
+   "en": "<b>Rava – they split for him a bench</b> – a bench.",
+   "h": "fea03d6b"
+  },
+  "129a:13:1": {
+   "he": "ויקח מנעלים - שאין לך ביזוי מן המהלך יחף בשוק:",
+   "en": "<b>“And let him take shoes”</b> – for there is no disgrace like one who walks barefoot in the market.",
+   "h": "7bee5425"
+  },
+  "129a:14:1": {
+   "he": "(מאי) צרכי סעודה - (צרכי) סעודת הקזה:",
+   "en": "<b>(What are) the needs of a meal</b> – (the needs of) the meal of bloodletting.",
+   "h": "900adff9"
+  },
+  "129a:16:1": {
+   "he": "ביומא דמלתא - דהקזה:",
+   "en": "<b>On the day of the matter</b> – of bloodletting.",
+   "h": "21fc233b"
+  },
+  "129a:16:2": {
+   "he": "דטחלי - טחול סומקא חלף סומקא:",
+   "en": "<b>Spleen</b> – spleen, red in place of red.",
+   "h": "4aa39db7"
+  },
+  "129a:16:3": {
+   "he": "עד דנפיק תיהי - הריח:",
+   "en": "<b>Until the smell comes out</b> – the smell,",
+   "h": "a592e275"
+  },
+  "129a:16:4": {
+   "he": "מאוניה - מאזניו מריחין היין:",
+   "en": "<b>From his ears</b> – from his ears the wine is smelled.",
+   "h": "404d3728"
+  },
+  "129a:16:5": {
+   "he": "עד דקפי טחליה - טחול שלו צף ביין:",
+   "en": "<b>Until his spleen floats</b> – his spleen floats in wine.",
+   "h": "2fd4456b"
+  },
+  "129a:16:6": {
+   "he": "מריבדא דכוסילתא - נקבי כלי האומן שבבשרו פלימ\"א:",
+   "en": "<b>From the incision of the bloodletting</b> – the holes of the craftsman’s instrument in his flesh, (Old French: <i>flieme</i>).",
+   "h": "207bc4fa"
+  },
+  "129a:16:7": {
+   "he": "בר תלתא טרפי - בן ג' שנים שטענה אמו משנקלט ג' עלין חדשין:",
+   "en": "<b>Of three leaves</b> – three years old, that its mother bore after three new leaves sprouted.",
+   "h": "7bd64fef"
+  },
+  "129a:17:1": {
+   "he": "לרבנן - לתלמידיו:",
+   "en": "<b>To the Rabbis</b> – to his students.",
+   "h": "e2e7361c"
+  },
+  "129a:17:2": {
+   "he": "אמרו נחמן איקלע לגבן - הרבו בסעודה כאילו אני סועד אצלכם:",
+   "en": "<b>Say: Naḥman came to us</b> – increase the meal as though I were dining with you.",
+   "h": "7de3dd50"
+  },
+  "129a:18:1": {
+   "he": "בר מההיא ערמה: דמפרש ואזיל:",
+   "en": "<b>Except for that stratagem</b> – which it goes on to explain.",
+   "h": "faff4086"
+  },
+  "129a:18:2": {
+   "he": "ולא אפשר ליה - לקנות יין:",
+   "en": "<b>And he cannot</b> – buy wine:",
+   "h": "0bc19edd"
+  },
+  "129a:18:3": {
+   "he": "לשקול זוזא מכא - זוז רע ופחות שאינו יוצא בהוצאה:",
+   "en": "<b>Let him take a bad <i>zuz</i></b> – a bad and inferior <i>zuz</i> that is not accepted in spending.",
+   "h": "20f1ed23"
+  },
+  "129a:18:4": {
+   "he": "וליזיל לשב חנותא - ודרך הלוקחים לטועמו תחלה שיהא טוב ויטעום וכשיתן לו הזוז והחנווני ימצאנו רע ולא יקבלנו והוא ילך לחנות אחרת ויעשה כן:",
+   "en": "<b>And let him go to seven shops</b> – and the way of buyers is to taste it first, that it is good; and he will taste. And when he gives him the <i>zuz</i>, the shopkeeper will find it bad and will not accept it; and he will go to another shop and do so.",
+   "h": "bdf7faaf"
+  },
+  "129a:18:5": {
+   "he": "ואי לא - דאין לו זוז רע:",
+   "en": "<b>And if not</b> – that he has no bad <i>zuz</i>,",
+   "h": "dcd98d27"
+  },
+  "129a:18:6": {
+   "he": "ולישוף משחא בצידעיה - ברקתו והתמרים והשומן מחממין אותו:",
+   "en": "<b>Let him smear oil on his temple</b> – his temple; and the dates and the fat warm him.",
+   "h": "0a8d2dce"
+  },
+  "129a:19:1": {
+   "he": "בישא מי הוה טבא - חום השמש שהוא קשה לאדם כלום מטיב לו:",
+   "en": "<b>The bad one – was it good?</b> – the heat of the sun, which is harmful to a person – does it do him any good?",
+   "h": "18986a35"
+  },
+  "129a:22:1": {
+   "he": "היכא דכריך זיקא - אינדרו\"ן שיש בו חלונות והרוח נכנסת בהם נכרכת ומתגלגלת באינדרו\"ן:",
+   "en": "<b>Where the wind swirls</b> – a room (Old French: <span lang=\"he\" dir=\"rtl\">אינדרו״ן</span>) that has windows, and the wind enters through them, swirls, and rolls in the room.",
+   "h": "230f3622"
+  },
+  "129a:22:2": {
+   "he": "דילמא שפי ליה אומנא - מריקו מדמו כמו השופה יין לחבירו (ב\"מ דף ס.):",
+   "en": "<b>Perhaps the bloodletter drained him</b> – he emptied him of his blood, like “one who pours [<i>hashofe</i>] wine for his fellow” (Bava Metzia 60a).",
+   "h": "1a7a2c2b"
+  },
+  "129a:22:3": {
+   "he": "ומוקי ליה ארביעתא - לא הניח בו דם אלא כדי חייו דהיינו רביעית והדר אתי ליה זיקא ושייף ליה מדם הנותר בגופו ומחסרו משיעורו ומסתכן:",
+   "en": "<b>And left him with a quarter</b> – he left in him only blood enough for his life, which is a quarter [<i>log</i>]; and then the wind comes and drains him of the blood remaining in his body, and reduces him from his measure, and he is endangered.",
+   "h": "3f2773ce"
+  },
+  "129a:23:1": {
+   "he": "שב לביני ואריחא - עובי החומה ז' לבינים מוטלין לרחבן זה אצל זה דכל לבינה ג\"ט ואריחא אריח חצי לבינה טפח ומחצה:",
+   "en": "<b>Seven bricks and a half-brick</b> – the thickness of the wall: seven bricks laid on their width next to each other, for each brick is three handbreadths; and a half-brick is half a brick, a handbreadth and a half.",
+   "h": "30d6ac75"
+  },
+  "129a:23:2": {
+   "he": "ארגיש בנפשיה - הרגיש בעצמו שהוא נחלש:",
+   "en": "<b>He felt in himself</b> – he felt in himself that he was weakened.",
+   "h": "d69ff782"
+  },
+  "129a:23:3": {
+   "he": "חסר חד אריחא - החומה היתה חסירה מעוביה אריח:",
+   "en": "<b>One half-brick was missing</b> – the wall was lacking a half-brick of its thickness.",
+   "h": "92351d5a"
+  },
+  "129b:1:1": {
+   "he": "בדבר אחר - חזיר:",
+   "en": "<b>With “another thing”</b> – a pig.",
+   "h": "0f00d8be"
+  },
+  "129b:1:2": {
+   "he": "קשה לדבר אחר - צרעת שהחזירים מנוגעים הם כדאמרינן בקדושין (ד' מט:) י' קבים נגעים ירדו לעולם תשעה נטלו חזירים:",
+   "en": "<b>It is harmful for “another thing”</b> – leprosy; for pigs are afflicted, as we say in Kiddushin (49b): ten <i>kav</i> of afflictions descended to the world; nine pigs took.",
+   "h": "642f5d25"
+  },
+  "129b:2:1": {
+   "he": "אכל ועמד - מהר לעמוד פתאום אחר שאכל שובעו:",
+   "en": "<b>He ate and stood up</b> – he hurried to stand up suddenly after he ate his fill.",
+   "h": "eea913ad"
+  },
+  "129b:3:1": {
+   "he": "פורסא דדמא - זמן הקזה כמו בפרוס הפסח:",
+   "en": "<b>The time of blood</b> – the time of bloodletting, like “close to [<i>bifros</i>] Passover.”",
+   "h": "ba34d8fa"
+  },
+  "129b:3:2": {
+   "he": "בין הפרקים - פירקי שנותיו כגון לאחר מ' שנה:",
+   "en": "<b>Between the periods</b> – the periods of his years, for example after forty years,",
+   "h": "1d6f9e08"
+  },
+  "129b:3:3": {
+   "he": "ימעט - בהקזה לא יקיז בכל חדש אלא לב' חדשים:",
+   "en": "<b>Let him reduce</b> – in bloodletting: he should not let blood every month, but every two months.",
+   "h": "5fd6c20f"
+  },
+  "129b:3:4": {
+   "he": "ובין הפרקים יחזור וימעט - לאחר ששים יקיז לג' חדשים לפי שאין כחו עליו ואין דמו חם וגופו מצטנן כשמחסר דמו:",
+   "en": "<b>And between the periods let him again reduce</b> – after sixty, let him let blood every three months; because his strength is not with him, and his blood is not warm, and his body cools when his blood is diminished.",
+   "h": "f43e3e6d"
+  },
+  "129b:4:1": {
+   "he": "שב\"ד של מעלה ושל מטה שוין - אדם נדון בכל יום וב\"ד יושבין בעיירות בב' ובה' מתקנת עזרא ואילך (ב\"ק ד' פב.) וכיון דיום הדין ופקידה היא עונותיו נזכרים:",
+   "en": "<b>That the courts above and below are equal</b> – a person is judged every day; and the courts sit in the towns on Monday and Thursday, from the enactment of Ezra onward (Bava Kamma 82a); and since it is a day of judgment and reckoning, his sins are remembered.",
+   "h": "06bf3fff"
+  },
+  "129b:5:1": {
+   "he": "דקיימא ליה מאדים בזווי - שמזל מאדים משמש בו בשעות זוגות ומזל מאדים ממונה על החרב ועל הדבר ועל הפורעניות והזוגות קשין שהן רשות לשדים כדאמר בפסחים (ד' קי:) והפורעניות מוכנין שצ\"מ חנכ\"ל סדר השעות כשנתלו המאורות והמזלות שעה ראשונה של ד' בשבת שימש שבתאי ובשניה צדק ואחריו מאדים ואחריו חמה ואחריו נוגה ואחריו כוכב ואחריו לבנה נמצאו ז' המזלות לז' השעות וחוזרים חלילה לעולם נמצא בסדר זה לעולם סימני מזלות המשמשין בתחלת לילי השבוע כצנ\"ש חל\"ם מוצאי שבת שעה ראשונה שלו כוכב תחלת ליל שני צדק וכן בסדר הזה וסדר תחלת סימני הימים חל\"ם כצנ\"ש שעה ראשונה של אחד בשבת חמה ושל שני בשבת לבנה ושל שלישי בשבת מאדים נמצא מאדים חוזר בו חלילה בשעה שמינית ביום והיא זוגות אבל שאר ימים אין מאדים בזוגות שלהם אם לא בלילה ובלילה אין דרך להקיז:",
+   "en": "<b>For Mars stands in even [hours]</b> – for the planet Mars serves in it in even hours; and the planet Mars is appointed over the sword and over pestilence and over punishments; and the pairs are harmful, for they are the domain of demons, as it says in Pesaḥim (110b); and the punishments are ready. <i>Shatzmaḥnakhal</i> is the order of the hours when the luminaries and planets were hung: the first hour of Wednesday, Saturn served; and in the second, Jupiter; and after it Mars; and after it the Sun; and after it Venus; and after it Mercury; and after it the Moon. It turns out that the seven planets [serve] for the seven hours, and they return in rotation forever. It turns out in this order that the signs of the planets that serve at the beginning of the nights of the week are always <i>katznash ḥalam</i>: the conclusion of Shabbat, its first hour is Mercury; the beginning of the night of Monday, Jupiter; and likewise in this order. And the order of the beginning of the signs of the days is <i>ḥalam katznash</i>: the first hour of Sunday is the Sun, and of Monday the Moon, and of Tuesday Mars. It turns out that Mars returns in rotation on it in the eighth hour of the day, and that is even. But on the other days Mars is not in their even [hours] except at night, and at night it is not usual to let blood.",
+   "h": "a0fe6a67"
+  },
+  "129b:5:2": {
+   "he": "מעלי שבתא נמי קיימא מאדים בזווי - שהרי שעה ראשונה של יום נוגה לפי הסדר של חל\"ם כצנ\"ש תחלת הימים וכיון שתחלתו נוגה וסדר הליכתן שצ\"ם חנכ\"ל נמצאו מתחילין לחזור חלילה בשעה רביעית נמצא מאדים בשעה ששית:",
+   "en": "<b>On Friday too Mars stands in even [hours]</b> – for the first hour of the day is Venus, according to the order of <i>ḥalam katznash</i>, the beginning of the days. And since its beginning is Venus, and the order of their progression is <i>shatzmaḥnakhal</i>, it turns out that they begin to return in rotation in the fourth hour; it turns out [that] Mars is in the sixth hour.",
+   "h": "9da2c03a"
+  },
+  "129b:5:3": {
+   "he": "כיון דדשו ביה רבים - הורגלו בו מפני דוחקן שיהיו קרובים לסעודת שבת ואמרינן בפירקין דלעיל (ד' קיד:) כבוד שבת בדגים גדולים ובמסכת ע\"ז (ד' כט.) אמרינן שני לדם דג:",
+   "en": "<b>Since the multitudes have trodden on it</b> – they have become accustomed to it because of their pressure, that they should be close to the Shabbat meal. And we say in the chapter above (114b): honor of Shabbat with large fish; and in tractate Avoda Zara (29a) we say: fish is good for blood.",
+   "h": "fec897e0"
+  },
+  "129b:6:1": {
+   "he": "ארבע דהוא ד' - ד' בשבת שהוא ד' לחדש או ארביסר לחדש או כ\"ד לחדש כולהון קשה להקזה:",
+   "en": "<b>A fourth that is the fourth</b> – Wednesday that is the fourth of the month, or the fourteenth of the month, or the twenty-fourth of the month: all of them are harmful for bloodletting.",
+   "h": "453cdbef"
+  },
+  "129b:6:2": {
+   "he": "ד' דליכא ד' בתריה - שאין ד' ימים עד סוף החדש ואיכא דאמרי דליכא ד' בשבת בתריה באותו חדש ואינו כן:",
+   "en": "<b>A fourth after which there are not four</b> – that there are not four days until the end of the month. And there are those who say: after which there is no Wednesday in that month; and it is not so.",
+   "h": "7cb62be0"
+  },
+  "129b:7:1": {
+   "he": "ה\"ג ר\"ח ושני לו חולשא שלישי לו סכנתא:",
+   "en": "<b>This is the reading: “The first of the month and the second – weakness; the third – danger.”</b>",
+   "h": "8b6e7387"
+  },
+  "129b:8:1": {
+   "he": "אכל חטה והקיז דם לא הקיז אלא לחטה - שהאוכל מכביד את האדם והקזה שאחר אכילה אינו מועיל אלא לאותו כובד:",
+   "en": "<b>[If] he ate wheat and let blood, he let blood only for the wheat</b> – for food makes a person heavy, and bloodletting after eating helps only for that heaviness.",
+   "h": "08d4f929"
+  },
+  "129b:8:2": {
+   "he": "וה\"מ - במקיז לרפואה:",
+   "en": "<b>And these words</b> – [refer] to one who lets blood for healing.",
+   "h": "ea4958c8"
+  },
+  "129b:8:3": {
+   "he": "אבל אקולי - מי שיש לו דם המכביד עליו אפי' לאחר אכילה מקיז ומיקל:",
+   "en": "<b>But for lightening</b> – one who has blood that weighs on him, even after eating he lets blood and is relieved.",
+   "h": "aa605717"
+  },
+  "129b:12:1": {
+   "he": "מאה רישי בזוזא - כלומר אם יהיו בזול מאד קנה ראשי בהמה ואם לאו אל תקח שאינן בריאין לאכול:",
+   "en": "<b>A hundred heads for a <i>zuz</i></b> – that is to say, if they are very cheap, buy heads of animals; and if not, do not take [them], for they are not healthy to eat.",
+   "h": "9cb260ed"
+  },
+  "129b:12:2": {
+   "he": "מאה קרי - דלועין:",
+   "en": "<b>A hundred gourds</b> – gourds.",
+   "h": "b2ea0a03"
+  },
+  "129b:12:3": {
+   "he": "מאה שפמי - כמו על שפם (ויקרא ינ) גרויינו\"ן בלעז שפתים של בהמה:",
+   "en": "<b>A hundred lips</b> – like “on the upper lip” (Leviticus 13), (Old French: <i>grenons</i>) in the vernacular: the lips of an animal.",
+   "h": "2eb355f5"
+  },
+  "129b:12:4": {
+   "he": "יומא דמפגרי ביה רבנן - שהיו התלמידים מתעצלין מלבא בבית המדרש קרי ליה יומא דשפמי כלומר היום הזה אבד לו ואין בו תועלת:",
+   "en": "<b>A day on which the Rabbis are idle</b> – for the students would be lazy about coming to the study hall, he called it “the day of lips”; that is to say, this day is lost to him and there is no benefit in it.",
+   "h": "bd3a9a89"
+  },
+  "129b:13:1": {
+   "he": "וטומנין את השליא - כדמפרש רשב\"ג שהיא רפואה להתחמם הולד:",
+   "en": "<b>And one may store away the afterbirth</b> – as Rabban Shimon ben Gamliel explains, for it is a remedy to warm the infant.",
+   "h": "f04b87f4"
+  },
+  "129b:13:2": {
+   "he": "ספוגין של צמר - צמר מנופץ:",
+   "en": "<b>Sponges of wool</b> – combed wool.",
+   "h": "41797fc2"
+  },
+  "129b:15:1": {
+   "he": "של שני תינוקות - תאומים וקשורין טבורן זה בזה:",
+   "en": "<b>Of two infants</b> – twins, and their umbilical cords are tied to each other.",
+   "h": "dc6c5e4d"
+  },
+  "129b:15:2": {
+   "he": "משום דמנתחי מהדדי - זה אילך וזה אילך ונמצאו מסוכנין:",
+   "en": "<b>Because they pull away from each other</b> – this one this way and that one that way, and it turns out that they are endangered.",
+   "h": "1d9c8a06"
+  },
+  "129b:16:1": {
+   "he": "בפרשת תוכחה - שהוכיח יחזקאל לישראל את חסדי הקב\"ה שעמהן:",
+   "en": "<b>In the passage of reproof</b> – in which Ezekiel reproved Israel [concerning] the kindnesses of the Holy One, Blessed be He, with them.",
+   "h": "d86877e2"
+  },
+  "129b:16:2": {
+   "he": "תוכחה - לשון לכו ונוכחה (ישעיהו א׳:י״ח) להתווכח ולהודיע מי הוא שסרח על שכנגדו:",
+   "en": "<b>Reproof</b> – a term of “come and let us reason together” (Isaiah 1:18): to debate and to make known who it is that sinned against the other.",
+   "h": "c76ac7d8"
+  },
+  "129b:16:3": {
+   "he": "למשעי - לטוח ולהחליק בשרו:",
+   "en": "<b>To be smooth</b> – to plaster and smooth his flesh.",
+   "h": "e36aca51"
+  },
+  "129b:17:1": {
+   "he": "שמולחין - ובשרו מתקשה:",
+   "en": "<b>That one may salt</b> – and his flesh hardens.",
+   "h": "61818700"
+  },
+  "129b:17:2": {
+   "he": "מלפפין - אנמליו\"ן בלע\"ז ולאו היינו אסובי ינוקא דאמרן לעיל בפרק כל הכלים (שבת דף קכג.) דהא שמעינן ליה לרב נחמן דאסר אלא לפופי בעלמא כמו שעושין בחגורות ופסיקיאות:",
+   "en": "<b>One may swaddle</b> – (Old French: <span lang=\"he\" dir=\"rtl\">אנמליו״ן</span>) in the vernacular. And this is not the straightening of a baby that we said above in the chapter <i>Kol HaKelim</i> (Shabbat 123a), for we heard that Rav Naḥman prohibited it; rather, mere swaddling, as they do with belts and sashes.",
+   "h": "1d0c6725"
+  }
+ },
+ "review": {
+  "128a:14:2": "Old French gloss רוד״א rendered as rude – check",
+  "128a:14:3": "Old French gloss מינטא״י rendered as mente – check",
+  "128a:14:4": "Old French glosses שדריא״ה לוי״ה (left in Hebrew) and פוליאול (pouliol) – check",
+  "128a:14:5": "Old French gloss אישני״א left in Hebrew – check",
+  "128a:15:1": "Old French gloss שדריא״ה left in Hebrew – check",
+  "129a:11:2": "Old French gloss בוי״ש rendered as bois (uncertain) – check",
+  "129a:16:6": "Old French gloss פלימ״א rendered as flieme – check",
+  "129a:22:1": "Old French gloss אינדרו״ן left in Hebrew – check",
+  "129b:12:3": "Old French gloss גרויינו״ן rendered as grenons – check",
+  "129b:17:2": "Old French gloss אנמליו״ן left in Hebrew – check",
+  "129b:5:1": "very long astrological calculation (Shatzmaḥnakhal) – check",
+  "129b:5:2": "astrological calculation – check",
+  "129b:6:2": "Rashi rejects another explanation – check",
+  "128b:6:1": "line without dash, rendered as bold lemma – check",
+  "129b:7:1": "reading note only – check"
+ }
+}

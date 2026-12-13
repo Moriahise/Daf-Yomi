@@ -1,0 +1,614 @@
+{
+ "work": "rashi",
+ "masechet": "shabbat",
+ "teil": 67,
+ "range": "134-135",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-13",
+ "source": {
+  "title": "Rashi on Shabbat",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "134a:1:1": {
+   "he": "חספניתא - פניו מתבקעות ואני אומר שהוא מין שחין שקורין אינייר\"א והוא (בגרב) ובחרס שכתוב בתורה (דברים כח) וחספניתא תרגום של חרס:",
+   "en": "<b><i>Ḥaspanita</i></b> – his face cracks. And I say that it is a kind of boil that they call (Old French: <span lang=\"he\" dir=\"rtl\">אינייר״א</span>); and it is (“with the scab”) “and with the itch” that is written in the Torah (Deuteronomy 28); and <i>ḥaspanita</i> is the Aramaic translation of <i>ḥeres</i>.",
+   "h": "10eb9df4"
+  },
+  "134a:1:2": {
+   "he": "במיא דסילקא - מרק תרדין:",
+   "en": "<b>With beet water</b> – beet broth.",
+   "h": "a079dc4d"
+  },
+  "134a:3:1": {
+   "he": "חזי לחולה - שאין בו סכנה:",
+   "en": "<b>Fit for a sick person</b> – who is not in danger.",
+   "h": "40b8849e"
+  },
+  "134a:4:1": {
+   "he": "יבטלו - דהאי נמי חולה הוא:",
+   "en": "<b>Let them be nullified</b> – for this one too is a sick person.",
+   "h": "80f66b77"
+  },
+  "134a:4:2": {
+   "he": "אבל לכולי עלמא שרי - ר\"מ וסתם מתני' ר\"מ ואמאי תנן נותן זה בעצמו וזה בעצמו:",
+   "en": "<b>But for everyone it is permitted</b> – Rabbi Meir; and the unattributed mishna is Rabbi Meir. And why did we learn: “he puts this by itself and that by itself”?",
+   "h": "535ad46a"
+  },
+  "134a:5:1": {
+   "he": "התם - גבי שאר חולים:",
+   "en": "<b>There</b> – regarding other sick people,",
+   "h": "19a23e4a"
+  },
+  "134a:5:2": {
+   "he": "לא בעו ליכא - לטרפו ולערבו יפה יפה:",
+   "en": "<b>They do not need to mix</b> – to beat it and to mix it very well.",
+   "h": "f44be8e7"
+  },
+  "134a:5:3": {
+   "he": "ולא לילך - לא יערבנו כל כך:",
+   "en": "<b>And not to mix</b> – he should not mix it so much.",
+   "h": "e4b9470a"
+  },
+  "134a:5:4": {
+   "he": "ומתרץ היינו דקתני נותן זה בעצמו וזה בעצמו - שמערב ואינו לוכך:",
+   "en": "<b>And it answers: That is what it teaches: “he puts this by itself and that by itself”</b> – that he mixes but does not beat.",
+   "h": "763d2c43"
+  },
+  "134a:6:1": {
+   "he": "אין מסננין את החרדל - בי\"ט:",
+   "en": "<b>One may not strain mustard</b> – on a Festival",
+   "h": "b8691b24"
+  },
+  "134a:6:2": {
+   "he": "במסננת שלו - טעמא מפרש לקמיה דמיחזי כבורר שמשליך הסובין שלו:",
+   "en": "<b>With its strainer</b> – it explains the reason further on: for he appears like one who selects, that he throws away its bran.",
+   "h": "5b605603"
+  },
+  "134a:6:3": {
+   "he": "ואין ממתקין אותו בגחלת - כדרך שרגילין לכבות לתוכו את הגחלת או אבן ניסוקת:",
+   "en": "<b>And one may not sweeten it with a coal</b> – in the manner that they are accustomed to extinguish a coal or a heated stone into it.",
+   "h": "63e07a70"
+  },
+  "134a:6:4": {
+   "he": "נותנין ביצה במסננת של חרדל - ומסננה בתוכו לייפות מראיתו:",
+   "en": "<b>One may put an egg into a mustard strainer</b> – and strain it into it, to improve its appearance.",
+   "h": "6be7b049"
+  },
+  "134a:7:1": {
+   "he": "לא מיחזי כבורר - שכולה יוצאה דרך המסננת ואין משתייר שם פסולת:",
+   "en": "<b>It does not appear like selecting</b> – for all of it goes out through the strainer and no waste remains there.",
+   "h": "5ed33362"
+  },
+  "134a:8:1": {
+   "he": "בגחלת של עץ - אסור דשייך בה כיבוי לפי שעושה פחם גחלת של מתכת לא שייך בה כיבוי דאינו נעשה פחם:",
+   "en": "<b>With a coal of wood</b> – it is forbidden, for extinguishing applies to it, because it makes charcoal. A coal of metal, extinguishing does not apply to it, for it does not become charcoal.",
+   "h": "aa890f37"
+  },
+  "134a:9:1": {
+   "he": "ומ\"ש מבישרא אגומרי - שצולין בי\"ט ואע\"ג דמכבה:",
+   "en": "<b>And what is different from meat on coals?</b> – that they roast on a Festival, even though he extinguishes.",
+   "h": "363c518e"
+  },
+  "134a:9:2": {
+   "he": "לא אפשר - לצלות מאתמול דביומא שביחא טפי אבל חרדל אפשר מאתמול:",
+   "en": "<b>It is not possible</b> – to roast from yesterday, for on the day [itself] it is tastier. But mustard is possible from yesterday.",
+   "h": "f9eb093d"
+  },
+  "134a:10:1": {
+   "he": "לגבן - גבינה:",
+   "en": "<b>To curdle</b> – cheese.",
+   "h": "d6d15832"
+  },
+  "134a:10:2": {
+   "he": "מאי שנא מלישה - שלשין פת ביום טוב והאי נמי ללישה דמיא:",
+   "en": "<b>What is different from kneading?</b> – that they knead bread on a Festival; and this too is similar to kneading.",
+   "h": "af8d6a89"
+  },
+  "134a:10:3": {
+   "he": "לא אפשר - דפת חמה מעליא טפי הכא אפשר מאתמול:",
+   "en": "<b>It is not possible</b> – for hot bread is better. Here it is possible from yesterday.",
+   "h": "2d4891eb"
+  },
+  "134a:11:1": {
+   "he": "אימא אף גבינתא בת יומא מעליא - וכ\"ש דאתמול:",
+   "en": "<b>Say: Cheese of the same day is also good</b> – and all the more so of yesterday.",
+   "h": "9ac8eae8"
+  },
+  "134a:12:1": {
+   "he": "לפניה לסטריה לעילאי - לאימרא שבשפת פיה יהפוך ויקפל למעלה שלא תהא סמוכה לבשרו מפני שראש מקום חתך הבגד שם הוא ויוצאין ממנו גרדין שקורין פיינד\"ץ (ציציות) ודלמא מדביקא גרדתא מיניה במכה וכשבא להפשיט החלוק מעל המילה ישמוט ויקרע את ראש הגיד ומשוי ליה כרות שפכה:",
+   "en": "<b>Its front, toward its side upward</b> – the hem that is at the edge of its opening he should turn and fold upward, so that it will not be adjacent to his flesh; because the end of the place where the garment was cut is there, and threads come out of it which they call (Old French: <span lang=\"he\" dir=\"rtl\">פיינד״ץ</span>) (fringes). And perhaps a thread from it will stick in the wound, and when he comes to take off the sheath from the circumcision, he will pull and tear the head of the organ and make him one with a severed duct.",
+   "h": "53e8dfd8"
+  },
+  "134a:12:2": {
+   "he": "אימיה דאביי - אומנתו:",
+   "en": "<b>Abaye’s mother</b> – his nurse.",
+   "h": "02c9b992"
+  },
+  "134a:12:3": {
+   "he": "עבדא - לתינוקות הבאים לידה לתקן מילתן:",
+   "en": "<b>Made</b> – for infants who came into her hand, to dress their circumcision.",
+   "h": "a48f5c8a"
+  },
+  "134a:12:4": {
+   "he": "כיסתתא לפלגא - דמילה כיס היתה עושה של בגד לפנים בתוך החלוק ותופרתו מתוכו בתוך החלוק ומגיע למטה עד חצי החלוק כדי לחוץ בין האימרא ובין המילה:",
+   "en": "<b>A pouch for half</b> – of the circumcision. She would make a pouch of cloth inside, within the sheath, and sew it from within, inside the sheath; and it reaches down to half of the sheath, in order to separate between the hem and the circumcision.",
+   "h": "b58f15c1"
+  },
+  "134a:12:5": {
+   "he": "לייתי בליתא - מעט שחק של בגד שיהא בו אימרא לפי שהאימרא מהדקה יפה בבשר שלא ישמט החלוק מן הגיד:",
+   "en": "<b>Let him bring a rag</b> – a little worn cloth that has a hem in it; because the hem presses well on the flesh, so that the sheath will not slip off the organ.",
+   "h": "6f3ee4c1"
+  },
+  "134a:12:6": {
+   "he": "וליפכיה לשפתיה לתתאי - לתחתית ראש הגיד יתן השפה וראש השני החלק יהא למעלה:",
+   "en": "<b>And let him turn its edge downward</b> – he should put the edge at the bottom of the head of the organ, and the other, smooth end should be above.",
+   "h": "7a07a0d6"
+  },
+  "134a:12:7": {
+   "he": "ולעפיה לעילאי - אותו ראש העליון החלוק יקפל ויקפול כלפי חוץ מפני הגרדין שלא ידבקו במכה:",
+   "en": "<b>And fold it upward</b> – that upper end of the sheath he should fold and fold outward, because of the threads, so that they will not stick in the wound.",
+   "h": "d11bb333"
+  },
+  "134a:13:1": {
+   "he": "דלא ידיע ביה מפקתיה - שאין ניכר בו נקב בית הרעי ששם הוצאת זבלו:",
+   "en": "<b>Whose outlet is not recognizable in him</b> – that the hole of the anus, which is where his waste goes out, is not recognizable in him.",
+   "h": "73893179"
+  },
+  "134a:13:2": {
+   "he": "לישייפיה מישחא - שהשמן מצהיל הבשר:",
+   "en": "<b>Let them smear him with oil</b> – for oil makes the flesh translucent.",
+   "h": "5e430f22"
+  },
+  "134a:13:3": {
+   "he": "ולוקמיה להדי יומא - נגד השמש:",
+   "en": "<b>And stand him opposite the day</b> – opposite the sun.",
+   "h": "4754f4c5"
+  },
+  "134a:13:4": {
+   "he": "והיכא דזיג - שצלול כזכוכית בידוע שהחלל כנגדו:",
+   "en": "<b>And where it is clear</b> – that it is clear like glass, it is known that the hollow is opposite it.",
+   "h": "66515661"
+  },
+  "134a:13:5": {
+   "he": "בשערתא - בראש השעורה שהוא חדוד:",
+   "en": "<b>With a barley grain</b> – with the end of the barley grain, which is sharp.",
+   "h": "9622a6c8"
+  },
+  "134a:13:6": {
+   "he": "דזריף - מנפחו אינפליי\"ר בלע\"ז:",
+   "en": "<b>That is swollen</b> – blown up, (Old French: <i>enfler</i>) in the vernacular.",
+   "h": "72ff3ccc"
+  },
+  "134a:13:7": {
+   "he": "דלא מייץ - שלא יכול לינק:",
+   "en": "<b>That does not suck</b> – that he cannot nurse.",
+   "h": "a50c6eac"
+  },
+  "134a:13:8": {
+   "he": "מיקר הוא דקר פומיה - נצטננו שפתיו ואין בו כח למוץ בהן:",
+   "en": "<b>His mouth is cold</b> – his lips have become cold, and he has no strength to suck with them.",
+   "h": "08ec3743"
+  },
+  "134a:13:9": {
+   "he": "לייתו כסא דגומרי - תשטח גחלים על דף או על כלי:",
+   "en": "<b>Let them bring a vessel of coals</b> – let her spread coals on a board or on a vessel,",
+   "h": "45f25bc5"
+  },
+  "134a:13:10": {
+   "he": "ולוקמה להדי פומיה - ויעמיד אצל פיו:",
+   "en": "<b>And stand it opposite his mouth</b> – and let him place [it] next to his mouth,",
+   "h": "8e9296cb"
+  },
+  "134a:13:11": {
+   "he": "דחיים פומיה - שיתחמם פיו:",
+   "en": "<b>So that his mouth warms</b> – so that his mouth will become warm,",
+   "h": "c9e47e94"
+  },
+  "134a:13:12": {
+   "he": "ומייץ - וינק:",
+   "en": "<b>And he sucks</b> – and he will nurse.",
+   "h": "ad7ea090"
+  },
+  "134a:13:13": {
+   "he": "דלא מינשתא - שאין נשימה ניכרת בו שאין דופק כנגד לבו כדרך כל אדם:",
+   "en": "<b>That does not breathe</b> – that breathing is not recognizable in him, that there is no beating opposite his heart as with every person.",
+   "h": "697e30a7"
+  },
+  "134a:13:14": {
+   "he": "לינפפיה בניפוותא - יניפו עליו בנפה שקורין וא\"ן:",
+   "en": "<b>Let them fan him with a sieve</b> – let them fan him with a sieve, which they call (Old French: <i>van</i>).",
+   "h": "1164638d"
+  },
+  "134a:14:1": {
+   "he": "דלא מעוי - אין רוחו נכנס ויוצא יפה אליינ\"א בלע\"ז:",
+   "en": "<b>That does not breathe [properly]</b> – his breath does not enter and go out well, (Old French: <i>aleine</i>) in the vernacular.",
+   "h": "72373a5e"
+  },
+  "134a:14:2": {
+   "he": "סילתא דאימיה - שיליא שנולדה עמו:",
+   "en": "<b>His mother’s afterbirth</b> – the afterbirth that was born with him.",
+   "h": "337ed80d"
+  },
+  "134a:14:3": {
+   "he": "ולישרקיה עליה - יחליקנה על בשרו כמו אישתרוקי אישתריקו (ע\"ג ד' מ:) אשאולדי\"ר:",
+   "en": "<b>And let them rub it on him</b> – let him slide it over his flesh, like “they slipped [<i>ishtaruke ishtariku</i>]” (Avoda Zara 40b), (Old French: <span lang=\"he\" dir=\"rtl\">אשאולדי״ר</span>).",
+   "h": "85c4dbe5"
+  },
+  "134a:14:4": {
+   "he": "דקטין - שהוא דק:",
+   "en": "<b>That is thin</b> – that he is thin.",
+   "h": "eebab795"
+  },
+  "134a:14:5": {
+   "he": "מקוטנא לאולמא - השליא ראשה א' קצר וראשה אחד רחב יחליקוה עליו מראש הקצר יתחילו וימשוכו לצד הרחב כלומר כן ירחיב זה ויתעבה:",
+   "en": "<b>From the narrow to the wide</b> – the afterbirth: one end of it is narrow and one end of it is wide. Let them slide it over him: let them begin from the narrow end and draw toward the wide [end]; that is to say, so may this one widen and thicken.",
+   "h": "e187251c"
+  },
+  "134a:14:6": {
+   "he": "ואי אלים - ולא מחמת בריאות אלא נפוח לישרקיה עליה מאולמא לקוטנא:",
+   "en": "<b>And if he is fat</b> – and not because of health, but swollen: let them rub it on him from the wide to the narrow.",
+   "h": "b82669ba"
+  },
+  "134a:14:7": {
+   "he": "דסומק - כל בשרו אדום:",
+   "en": "<b>That is red</b> – all his flesh is red.",
+   "h": "843fa492"
+  },
+  "134a:14:8": {
+   "he": "לא איבלע ביה דמיה - בבשרו דעכשיו כל דמו מצוי בין עור לבשר וכשמוהלין אותו יוצא כל דמו:",
+   "en": "<b>His blood has not been absorbed in him</b> – in his flesh; for now all his blood is found between skin and flesh, and when they circumcise him, all his blood comes out.",
+   "h": "c96969a0"
+  },
+  "134a:14:9": {
+   "he": "ליתרחו ליה - ימתינו מלמולו:",
+   "en": "<b>Let them wait for him</b> – let them wait with circumcising him.",
+   "h": "773623f3"
+  },
+  "134a:14:10": {
+   "he": "לא נפל ביה דמא - לא בא בו דם ומתוך כך חלש הוא ואין בו כח וממהר לחלוש ולמות:",
+   "en": "<b>Blood has not fallen into him</b> – blood has not come into him; and because of this he is weak and has no strength, and he quickly becomes weak and dies.",
+   "h": "f35fb0d1"
+  },
+  "134a:16:1": {
+   "he": "לכרכי הים - ה\"ג ראיתיו שהיה ירוק הצצתי בו ולא היה בו דם ברית תרתי לגריעותא חדא דאי מהיל ליה לא נפק מיניה דמא והטפת דם ברית מצוה כדכתיב (זכריה ט׳:י״א) גם את בדם בריתך ועוד דמסוכן הוא ומשום חולשא שלא נוצר בו עדיין דם:",
+   "en": "<b>To the coastal cities</b> – this is the reading: “I saw him, that he was green; I looked at him, and he had no blood of the covenant.” Two [reasons] for worse: one, that if one circumcises him no blood comes out of him, and the drawing of blood of the covenant is a mitzva, as it is written (Zechariah 9:11): “you too, by the blood of your covenant”; and further, that he is in danger, on account of weakness, for blood has not yet been formed in him.",
+   "h": "07eb32da"
+  },
+  "134b:1:1": {
+   "he": "מתני' ומזלפין עליו - את החמין:",
+   "en": "<b>Mishna: And one may sprinkle on him</b> – the hot water,",
+   "h": "eadc7712"
+  },
+  "134b:1:2": {
+   "he": "ביד - אבל לא בכלי ובגמ' פריך הא אמרת רישא מרחיצין דמשמע כדרכו והדר תני אפילו לזלף עליו בכלי אסור:",
+   "en": "<b>By hand</b> – but not with a vessel. And in the Gemara it asks: but you said in the first clause “one may bathe,” which implies in its usual manner; and then it teaches that even to sprinkle on him with a vessel is forbidden!",
+   "h": "21e36048"
+  },
+  "134b:2:1": {
+   "he": "ספק - כגון ספק בן ח' חדשים [וספק בן ט'] דהוא כאבן בעלמא ואין מילתו דוחה שבת (וספק בן ט'):",
+   "en": "<b>A doubt</b> – for example a doubt whether he was born in the eighth month [or a doubt whether in the ninth]; for he is like a mere stone, and his circumcision does not override Shabbat.",
+   "h": "da4241c5"
+  },
+  "134b:2:2": {
+   "he": "ר' יהודה מתיר באנדרוגינוס - דאיתרבי מקראי כדמפרש בגמ' לקמן:",
+   "en": "<b>Rabbi Yehuda permits with a hermaphrodite</b> – for he was included from verses, as it explains in the Gemara further on.",
+   "h": "4b38868b"
+  },
+  "134b:3:1": {
+   "he": "גמ' והא אמרת רישא מרחיצין - ואפילו כדרכו:",
+   "en": "<b>Gemara: But you said in the first clause “one may bathe”</b> – and even in its usual manner.",
+   "h": "cd06f93d"
+  },
+  "134b:4:1": {
+   "he": "כיצד קתני - מרחיצין דרישא לאו כדרכו הוא דתנא סיפא לפרושי כיצד מרחיצין כגון לזלף ביד ואפילו ביום ראשון:",
+   "en": "<b>It teaches “how”</b> – “one may bathe” of the first clause is not in its usual manner; for the latter clause teaches to explain how one bathes: for example, to sprinkle by hand, and even on the first day.",
+   "h": "8f7faac4"
+  },
+  "134b:6:1": {
+   "he": "תניא כוותיה דרבא כו' ה\"ג ביום השלישי מזלפין עליו ביד ולא גרסינן אבל לא בכלי:",
+   "en": "<b>It is taught in accordance with Rava, etc. This is the reading: “On the third day one may sprinkle on him by hand”; and we do not read “but not with a vessel.”</b>",
+   "h": "1bef888a"
+  },
+  "134b:7:1": {
+   "he": "אתאן לת\"ק - הך סיפא תנא קמא אמרה דאילו ר\"א אפילו הרחצה כדרכו שרי:",
+   "en": "<b>We have come to the first <i>tanna</i></b> – this latter clause the first <i>tanna</i> said; for according to Rabbi Elazar even bathing in its usual manner is permitted.",
+   "h": "ec7dbdf3"
+  },
+  "134b:8:1": {
+   "he": "משום דגדול לא סליק בישרא הייא - היינו טעמא דמעשה שכם לאו ראיה גמורה היא משום דגדול אין מכה שבבשרו מעלה ארוכה מהר אבל קטן נתרפא מידי סכנתו מהר:",
+   "en": "<b>Because an adult – the flesh does not heal quickly</b> – this is the reason that the incident of Shechem is not a complete proof: because for an adult, a wound in his flesh does not heal quickly; but a minor is healed from his danger quickly.",
+   "h": "3c70b6e0"
+  },
+  "134b:9:1": {
+   "he": "אורי ליה כשמעתיה - התיר לו הרחיצה כדרכו ביום ראשון שחל להיות בשבת:",
+   "en": "<b>He ruled for him according to his teaching</b> – he permitted him bathing in its usual manner on the first day, which fell on Shabbat.",
+   "h": "d01ae337"
+  },
+  "134b:9:2": {
+   "he": "איחלש - נעשה חולה והיה דואג שמא על כך נענש:",
+   "en": "<b>He became weak</b> – he became sick, and he was worried lest he was punished for this.",
+   "h": "c7a25d49"
+  },
+  "134b:9:3": {
+   "he": "אמר בהדי תרגימנא דסבי למה לי - מה היה לי לחלוק כנגד זקנים הללו רב יהודה ורבה בר אבוה שפירשו שאסור להרחיץ:",
+   "en": "<b>He said: Why did I need [to argue] with the interpreter of the elders?</b> – why did I need to disagree with these elders, Rav Yehuda and Rabba bar Avuh, who explained that it is forbidden to bathe?",
+   "h": "b63bc439"
+  },
+  "134b:11:1": {
+   "he": "אי אמרת בשלמא ת\"ק מזלפין - ביום ראשון קאמר ולא איירי בהרחצה כלל אלא בזילוף היינו דאתא ר\"א בן עזריה ופליג ואמר מרחיצין:",
+   "en": "<b>Granted if you say the first <i>tanna</i> [said] “one may sprinkle”</b> – on the first day he says [it], and he does not deal with bathing at all but with sprinkling: that is why Rabbi Elazar ben Azarya comes and disagrees and says “one may bathe.”",
+   "h": "c24a8a54"
+  },
+  "134b:11:2": {
+   "he": "אלא אי אמרת - תנא קמא נמי מרחיצין אמר בשני הימים ולא פליג ר\"א אלא איום שלישי דקאמר ת\"ק מזלפין אף מרחיצין ביום השלישי מיבעי ליה:",
+   "en": "<b>But if you say</b> – the first <i>tanna</i> too said “one may bathe” on the two days, and Rabbi Elazar disagrees only regarding the third day, where the first <i>tanna</i> says “one may sprinkle” – “one may also bathe on the third day” he should have said!",
+   "h": "6fb6ea97"
+  },
+  "134b:13:1": {
+   "he": "הוו בה - דייקי בה:",
+   "en": "<b>They were [puzzled] by it</b> – they examined it.",
+   "h": "25f95b13"
+  },
+  "134b:14:1": {
+   "he": "דאי ס\"ד הרחצת מילה מי גרע מחמין על גבי מכה - דשרי והכא אסרי רבנן בשלישי (לגמרי):",
+   "en": "<b>For if it enters your mind, is the bathing of circumcision less than hot water on a wound?</b> – which is permitted; and here the Rabbis prohibit on the third day (entirely).",
+   "h": "015fa9bc"
+  },
+  "134b:15:1": {
+   "he": "ולא שני כו' - והכא גבי מילה בהוחמו בשבת עסקינן הלכך בשלישי דליכא סכנתא לא:",
+   "en": "<b>And it does not distinguish, etc.</b> – and here, regarding circumcision, we are dealing with [water] that was heated on Shabbat. Therefore on the third day, when there is no danger, no.",
+   "h": "4fc0f366"
+  },
+  "134b:16:1": {
+   "he": "אמר אביי אנא בעאי דאישני ליה - אני הייתי רוצה לתרץ אתקפתא זו כדשני ליה רב יוסף מפני שסכנה היא לו:",
+   "en": "<b>Abaye said: I wanted to answer it</b> – I wanted to answer this objection as Rav Yosef answered it: because it is a danger for him.",
+   "h": "be003cbc"
+  },
+  "134b:16:2": {
+   "he": "וקדם רב יוסף ושנייא ליה - דודאי מתניתין חמין שהוחמו בשבת נמי שרי בימים הראשונים ולר\"א אף בשלישי מפני שמניעת חמין סכנה היא לו:",
+   "en": "<b>And Rav Yosef preceded [me] and answered it</b> – that certainly the mishna [speaks of] hot water that was heated on Shabbat, and it is also permitted on the first days; and according to Rabbi Elazar, even on the third, because withholding hot water is a danger for him.",
+   "h": "36bda0e4"
+  },
+  "134b:19:1": {
+   "he": "אין נותנין כו' - קס\"ד גזרה משום שחיקת סמנין כשמואל דטעמיה משום הכי הוא והיינו דקאמר אבל נותן חוץ למכה דלא מוכחא מילתא דלרפואה:",
+   "en": "<b>One may not put, etc.</b> – it enters his mind: a decree on account of the grinding of herbs, like Shmuel, whose reason is because of this. And this is what it says: but he may put [it] outside the wound, for it is not evident that it is for healing.",
+   "h": "24cc3341"
+  },
+  "134b:22:1": {
+   "he": "מוך יבש וספוג יבש - דלאו לרפואה היא אלא שלא ישרטו בגדיו הקשים מכתו:",
+   "en": "<b>Dry lint and a dry sponge</b> – for it is not for healing, but so that his hard garments will not scratch his wound.",
+   "h": "01eb0b66"
+  },
+  "134b:22:2": {
+   "he": "אבל לא כתיתין יבישים וגמי יבש - חתיכות בגדים דקות משום דמסו וגזרו משום שחיקת סמנין:",
+   "en": "<b>But not dry shreds and a dry reed</b> – fine pieces of garments; because they heal, and they decreed on account of the grinding of herbs.",
+   "h": "36563766"
+  },
+  "134b:22:3": {
+   "he": "קשיא כתיתין אכתיתין - רישא שרי מוך יבש דהיינו כתיתין וסיפא אסר כתיתין:",
+   "en": "<b>Shreds against shreds is difficult</b> – the first clause permits dry lint, which is shreds; and the latter clause prohibits shreds.",
+   "h": "94e34f68"
+  },
+  "134b:22:4": {
+   "he": "חדתי - חדשים שלא היו על גבי מכה מעולם מסו עתיקי לא מסו:",
+   "en": "<b>New</b> – new ones that were never on a wound heal; old ones do not heal.",
+   "h": "447a6aec"
+  },
+  "134b:22:5": {
+   "he": "ה\"ג שמע מינה הני כתיתין מסו:",
+   "en": "<b>This is the reading: “Learn from it: these shreds heal.”</b>",
+   "h": "727fe496"
+  },
+  "134b:23:1": {
+   "he": "ערלתו ודאי דוחה השבת - דבהאי קרא וביום השמיני דילפינן מיניה אפילו בשבת כתיב בסיפיה ערלתו דמשמע מיעוטא ערלתו של זה ולא אחר ולמעוטי ספק אתא:",
+   "en": "<b>“His foreskin” – a certain one overrides Shabbat</b> – for in this verse, “and on the eighth day,” from which we derive “even on Shabbat,” at its end is written “his foreskin,” which implies an exclusion: the foreskin of this one and not another; and it comes to exclude a doubt.",
+   "h": "bd4a00a4"
+  },
+  "135a:1:1": {
+   "he": "אנדרוגינוס - ספק הוא ונולד בין השמשות נמי ספק זמנו הוא ספק אינו זמנו וכן נולד מהול ספק שמא ערלה כבושה היא העור דבוק בבשר ולקמיה פריך ספק קמא לאתויי מאי הואיל ותני כל הני ספיקי:",
+   "en": "<b>A hermaphrodite</b> – is a doubt. And one born at twilight is also a doubt: perhaps it is his time, perhaps it is not his time. And likewise one born circumcised: a doubt, perhaps it is a suppressed foreskin, the skin stuck to the flesh. And further on it asks: the first doubt, what does it come to include, since it teaches all these doubts?",
+   "h": "072326fb"
+  },
+  "135a:2:1": {
+   "he": "רבי יהודה אומר כו' - לקמיה יליף מילתיה:",
+   "en": "<b>Rabbi Yehuda says, etc.</b> – further on it derives his statement.",
+   "h": "671c6323"
+  },
+  "135a:2:2": {
+   "he": "שב\"ש אומרים צריך להטיף כו' - ואפילו הכי מודו דשבת לא דחי:",
+   "en": "<b>For Beit Shammai say: One needs to draw, etc.</b> – and even so they agree that it does not override Shabbat.",
+   "h": "de21e9a0"
+  },
+  "135a:3:1": {
+   "he": "שצריך להטיף - חיישינן שמא ערלה כבושה היא:",
+   "en": "<b>That one needs to draw</b> – we are concerned lest it is a suppressed foreskin.",
+   "h": "391950d1"
+  },
+  "135a:3:2": {
+   "he": "על גר - דליכא שום ספק ערלה כגון ערבי מהול:",
+   "en": "<b>Regarding a convert</b> – where there is no doubt of a foreskin, for example a circumcised Arab.",
+   "h": "58f1724c"
+  },
+  "135a:4:1": {
+   "he": "בן ח' אין מחללין עליו - שהרי כמת הוא ואין מילתו מצוה ואי קשיא א\"כ לאו חילול הוא שהרי הוא כמחתך בבשר מת לקמן נמי מוקי האי חילול במכשירי מילה ואליבא דר' אליעזר:",
+   "en": "<b>[For] one born in the eighth [month] one does not desecrate</b> – for he is like a corpse, and his circumcision is not a mitzva. And if it is difficult: if so, it is not desecration, for he is like one who cuts the flesh of a corpse – further on too it establishes this desecration as [regarding] the facilitators of circumcision, and according to Rabbi Eliezer.",
+   "h": "77b1a5d5"
+  },
+  "135a:5:1": {
+   "he": "מפני הסכנה - מפני שחלב הרבה בדדיה ומביאה לידי חולי:",
+   "en": "<b>Because of the danger</b> – because there is much milk in her breasts and it brings her to illness.",
+   "h": "554a567f"
+  },
+  "135a:6:1": {
+   "he": "כת\"ק - אליבא דב\"ה דאמר א\"צ להטיף ממנו דם ברית:",
+   "en": "<b>Like the first <i>tanna</i></b> – according to Beit Hillel, who said one does not need to draw blood of the covenant from him.",
+   "h": "ba1723eb"
+  },
+  "135a:7:1": {
+   "he": "אהדריה אתליסר מהולאי - שיטיפו ממנו דם ברית ולא רצו משום דשבת הואי ואפילו לב\"ש ספק הוא ואין מחללין:",
+   "en": "<b>He took him around to thirteen circumcisers</b> – that they should draw blood of the covenant from him; and they did not want, because it was Shabbat, and even according to Beit Shammai it is a doubt, and one does not desecrate.",
+   "h": "5d9f5180"
+  },
+  "135a:7:2": {
+   "he": "עד דשוויה כרות שפכה - והוא עצמו מלו ועשאו כרות שפכה שחתך מן הגיד:",
+   "en": "<b>Until he made him one with a severed duct</b> – and he himself circumcised him and made him one with a severed duct, for he cut from the organ.",
+   "h": "c6f0066d"
+  },
+  "135a:7:3": {
+   "he": "אדרב - דאמר א\"צ להטיף:",
+   "en": "<b>[Against] Rav</b> – who said one does not need to draw.",
+   "h": "89637eac"
+  },
+  "135a:8:1": {
+   "he": "בשבת מי אמר - הא ספיקא הוא:",
+   "en": "<b>On Shabbat, who said?</b> – but it is a doubt!",
+   "h": "789d1f1c"
+  },
+  "135a:8:2": {
+   "he": "והוא סבר - רב אדא סבר דודאי ערלה כבושה היא ומחללינן:",
+   "en": "<b>And he holds</b> – Rav Adda holds that it is certainly a suppressed foreskin, and we desecrate.",
+   "h": "cf120844"
+  },
+  "135a:8:3": {
+   "he": "חיישינן - הא דאמר ר\"ש בן אלעזר לדברי הכל צריך להטיף אספיקא קאמר ובחול שמא ערלה כבושה היא ולענין שבת נמי ודאי לא מחללינן:",
+   "en": "<b>We are concerned</b> – this that Rabbi Shimon ben Elazar said, “according to all one needs to draw,” he says regarding a doubt, and on a weekday: perhaps it is a suppressed foreskin. And with regard to Shabbat too, certainly we do not desecrate.",
+   "h": "7ed42a32"
+  },
+  "135a:8:4": {
+   "he": "ודאי ערלה כבושה היא - ומחללינן:",
+   "en": "<b>It is certainly a suppressed foreskin</b> – and we desecrate.",
+   "h": "be318829"
+  },
+  "135a:9:1": {
+   "he": "לאו מכלל דת\"ק - דר' אליעזר הקפר סבר דברי הכל מחללין ואנא דאמרי כוותיה:",
+   "en": "<b>Is it not by inference that the first <i>tanna</i></b> – of Rabbi Eliezer HaKappar held [that] according to all one desecrates? And I say like him.",
+   "h": "6f881d81"
+  },
+  "135a:10:1": {
+   "he": "ה\"ג וממאי דילמא מכלל דת\"ק סבר דברי הכל אין מחללין א\"כ רבי אליעזר טעמא דב\"ש אתא לאשמעינן כו' - א\"כ דתנא לעיל מיניה אמר דברי הכל אין מחללין ר' אליעזר הקפר דאתא לאיפלוגי ולמימר דלאו דברי הכל הוא דהא לב\"ש מחללין מאי רבותא אשמעינן דב\"ש פליגי בה הא ב\"ש במקום ב\"ה אינה משנה ומשנינן דילמא הכי קאמר ר' אליעזר לת\"ק דאמר בשבת לדברי הכל אין מחללין ופלוגתייהו בחול דלב\"ה א\"צ להטיף ממנו דם ברית הא ליתא דלא נחלקו בדבר זה אלא ודאי צריך ובשבת הוא דפליגי וטעמא דב\"ה אתא לאשמעינן דבחול צריך ולאפוקי מת\"ק דאמר לב\"ה לא צריך:",
+   "en": "<b>This is the reading: “And from where? Perhaps by inference that the first <i>tanna</i> holds [that] according to all one does not desecrate. If so, Rabbi Eliezer comes to teach us the reason of Beit Shammai, etc.”</b> – if so, that the <i>tanna</i> before him said “according to all one does not desecrate,” [and] Rabbi Eliezer HaKappar comes to disagree and to say that it is not according to all, for according to Beit Shammai one desecrates – what novelty does he teach us, that Beit Shammai disagree about it? But Beit Shammai in the place of Beit Hillel is not a mishna! And we answer: perhaps this is what Rabbi Eliezer says to the first <i>tanna</i>, who said that on Shabbat according to all one does not desecrate, and their dispute is on a weekday, that according to Beit Hillel one does not need to draw blood of the covenant from him: this is not so; for they did not disagree about this matter, but certainly one needs [to]; and on Shabbat they disagree. And he comes to teach us the reason of Beit Hillel, that on a weekday one needs [to], and to exclude the first <i>tanna</i>, who said that according to Beit Hillel one does not need [to].",
+   "h": "fb7f3b4c"
+  },
+  "135a:11:1": {
+   "he": "כל שאין אמו טמאה לידה - כגון יוצא דופן ונכרית שילדה ולמחר נתגיירה אין בנה ממתין עד שמנה אלא נימול מיד:",
+   "en": "<b>Any whose mother is not impure with the impurity of childbirth</b> – for example one born by caesarean section, and a gentile woman who gave birth and the next day converted: her son does not wait until eight, but is circumcised immediately.",
+   "h": "087ad921"
+  },
+  "135a:12:1": {
+   "he": "דורות הראשונים - מאברהם עד מתן תורה שנתנה מילה ולא נהגו טומאה:",
+   "en": "<b>The early generations</b> – from Abraham until the giving of the Torah, when circumcision was given and they did not observe impurity.",
+   "h": "31286abe"
+  },
+  "135b:1:1": {
+   "he": "ונתחדשה הלכה - דמי שאמו טמאה לידה נימול בח' ולא אחר:",
+   "en": "<b>And a <i>halakha</i> was renewed</b> – that one whose mother is impure with the impurity of childbirth is circumcised on the eighth and not another.",
+   "h": "223c3ae0"
+  },
+  "135b:2:1": {
+   "he": "יוצא דופן - שנקרעת אמו:",
+   "en": "<b>One born by caesarean section</b> – that his mother was torn open.",
+   "h": "8c577ea9"
+  },
+  "135b:2:2": {
+   "he": "שתי ערלות - שני עורות זה על זה ואמרי לה שני גידין:",
+   "en": "<b>Two foreskins</b> – two skins one on the other; and some say two organs.",
+   "h": "6945e2d2"
+  },
+  "135b:2:3": {
+   "he": "אבל לשמנה ודאי מהלינן - ואע\"ג דיוצא דופן אין אמו טמאה לידה:",
+   "en": "<b>But on the eighth we certainly circumcise</b> – even though for one born by caesarean section his mother is not impure with the impurity of childbirth.",
+   "h": "596f0142"
+  },
+  "135b:2:4": {
+   "he": "הא בהא תליא - וחילול שבת תלי במילה לח' דמי שנימול לח' דוחה שבת ומי שאינו נימול לח' אינו דוחה השבת דכי כתיב וביום השמיני דילפינן מיניה ואפילו בשבת בנימול לח' כתיב:",
+   "en": "<b>This depends on this</b> – and the desecration of Shabbat depends on circumcision on the eighth: for one who is circumcised on the eighth overrides Shabbat, and one who is not circumcised on the eighth does not override Shabbat. For when “and on the eighth day” is written, from which we derive “and even on Shabbat,” it is written regarding one who is circumcised on the eighth.",
+   "h": "756c5528"
+  },
+  "135b:3:1": {
+   "he": "כתנאי - הא דרב אסי:",
+   "en": "<b>Like <i>tanna’im</i></b> – this of Rav Asi.",
+   "h": "538eb2e9"
+  },
+  "135b:3:2": {
+   "he": "ה\"ג הא מילתא בשאלתות דרב אחאי כיצד לקח שפחה ואחר כך ילדה זהו מקנת כסף שנימול לשמונה לקח שפחה וולדה עמה זהו מקנת כסף שנימול לאחד לקח שפחה ונתעברה אצלו וילדה זהו יליד בית שנימול לח' רבי חמא אומר הטבילה ואחר כך ילדה זהו יליד בית שנימול לח' ילדה ואח\"כ הטבילה זהו יליד בית שנימול לא' בשלמא לר' חמא משכחת לה יליד בית כדקתני מקנת כסף שנימול לשמנה כגון שלקח שפחה ואחר כך ילדה נימול לא' נמי כגון שלקח שפחה וולדה עמה אלא לת\"ק כו' ובספרים שלנו כתיב נימול לאחד נמי כגון שלקח זה שפחה וזה עוברה ונראה בעיני דהא דלא גריס בשאלתות כגון שלקח זה שפחה וזה עוברה משום דקשיא ליה מאי דוחקיה לאוקמיה בשני לקוחות ולשנויי גירסא דסיפא מרישא דקתני לקח שפחה וולדה זהו מקנת כסף שנימול לא':",
+   "en": "<b>This is the reading of this matter in the <i>She’iltot</i> of Rav Aḥai: “How so? He bought a maidservant and afterward she gave birth: this is one bought with money who is circumcised on the eighth. He bought a maidservant and her child with her: this is one bought with money who is circumcised on the first. He bought a maidservant and she conceived with him and gave birth: this is one born in the house who is circumcised on the eighth. Rabbi Ḥama says: He immersed her and afterward she gave birth: this is one born in the house who is circumcised on the eighth. She gave birth and afterward he immersed her: this is one born in the house who is circumcised on the first. Granted according to Rabbi Ḥama, you find one born in the house as it teaches. One bought with money who is circumcised on the eighth – for example where he bought a maidservant and afterward she gave birth. Circumcised on the first too – for example where he bought a maidservant and her child with her. But according to the first <i>tanna</i>, etc.”</b> And in our books it is written: “circumcised on the first too – for example where this one bought a maidservant and that one her fetus.” And it seems in my eyes that the reason [the <i>She’iltot</i>] does not read “for example where this one bought a maidservant and that one her fetus” is because it was difficult for him: what forced him to establish it with two buyers, and to change the reading of the latter clause from the first clause, which teaches “he bought a maidservant and her child: this is one bought with money who is circumcised on the first”?",
+   "h": "86f7867c"
+  },
+  "135b:3:3": {
+   "he": "יש יליד בית שנימול לא' - דתרי קראי כתיבי ביליד בית ומקנת כסף חד כתיב ביה ח' וחד לא כתיב ביה ח' (בראשית י״ז:י״ג) המול ימול יליד ביתך ומקנת כספך ולא מפרש ביה לח' ימים וכתיב (שם) ובן שמונת ימים ימול לכם כל זכר לדורותיכם יליד בית ומקנת כסף ומסתברא דהאי דמפרש ביה לשמנה היינו היכא דדמי לישראל מעליא שנולד בביתו של ישראל משקנאו דדומיא דלכם בעינן דכתיב בההוא קרא ימול לכם כל זכר והדר יליד בית ומקנת כסף הלכך לקח שפחה מעוברת וילדה הרי זה מקנת כסף דגוף שלם הוא במעי אמו וקנאו שנימול לח' דדומיא דלכם הוא שנולד ברשותו של ישראל לקח שפחה וולדה עמה שכבר ילדתו ואע\"פ שלא עברו עליו ח' ללידתו מלו מיד כדכתיב המול ימול וגו' דלאו דומיא דלכם הוא לקח שפחה ונתעברה אצלו לא הוי עובר מקנת כסף אלא יליד בית שנימול לח' דדומיא דלכם הוא ולקמיה מפרש יליד בית שנימול לאחד אליבא דת\"ק:",
+   "en": "<b>There is one born in the house who is circumcised on the first</b> – for two verses are written regarding one born in the house and one bought with money: in one “eight” is written, and in one “eight” is not written. “He that is born in your house and he that is bought with your money shall surely be circumcised” (Genesis 17:13), and it does not explain “on the eighth day” regarding it. And it is written (ibid.): “and at eight days old every male shall be circumcised among you, for your generations: one born in the house and one bought with money.” And it is reasonable that the one regarding which “on the eighth” is explained is where he is similar to a proper Jew, who was born in the house of a Jew after he bought him; for we require [something] similar to “among you,” as it is written in that verse: “every male shall be circumcised among you,” and then “one born in the house and one bought with money.” Therefore, [if] he bought a pregnant maidservant and she gave birth, this is one bought with money, for it is a complete body in its mother’s womb and he bought it, that is circumcised on the eighth; for it is similar to “among you,” that he was born in the domain of a Jew. [If] he bought a maidservant and her child with her, that she already gave birth to him, even though eight [days] have not passed since his birth, he circumcises him immediately, as it is written “shall surely be circumcised,” etc.; for he is not similar to “among you.” [If] he bought a maidservant and she conceived with him, the fetus is not one bought with money but one born in the house, who is circumcised on the eighth, for it is similar to “among you.” And further on it explains one born in the house who is circumcised on the first according to the first <i>tanna</i>.",
+   "h": "e2785c9b"
+  },
+  "135b:5:1": {
+   "he": "רבי חמא אומר - הטבילה לשם עבדות וחלה עליה שם תורת שפחת ישראל דנתחייבה בכל מצות שהאשה חייבת בהן והויא טמאה לידה זהו יליד בית שנימול לח':",
+   "en": "<b>Rabbi Ḥama says</b> – he immersed her for the sake of slavery, and the name of the status of a Jewish maidservant fell upon her, for she became obligated in all the mitzvot in which a woman is obligated, and she is impure with the impurity of childbirth: this is one born in the house who is circumcised on the eighth.",
+   "h": "7503311e"
+  },
+  "135b:5:2": {
+   "he": "ילדה והטבילה זהו יליד בית שנימול לאחד - דכל שאין אמו טמאה לידה אין ממתינין לו לח' כרב אסי:",
+   "en": "<b>She gave birth and he immersed her: this is one born in the house who is circumcised on the first</b> – for anyone whose mother is not impure with the impurity of childbirth, one does not wait for him until the eighth, like Rav Asi.",
+   "h": "c309b7cd"
+  },
+  "135b:7:1": {
+   "he": "בשלמא לרבי חמא - דשני בין הטבילה ואחר כך ילדה לילדה ואח\"כ הטבילה:",
+   "en": "<b>Granted according to Rabbi Ḥama</b> – who distinguishes between [where] he immersed her and afterward she gave birth, [and where] she gave birth and afterward he immersed her:",
+   "h": "ecc73076"
+  },
+  "135b:7:2": {
+   "he": "משכחת לה - כולהו יליד בית נימול לאחד ילדה ואח\"כ הטבילה יליד בית נימול לח' הטבילה ואח\"כ ילדה ושניהם בשנתעברה אצלו דלא הוי מקנת כסף. מקנת כסף נימול לח' כגון שלקח שפחה מעוברת וילדה לאחר שהטבילה. מקנת כסף הנימול לא' כגון שלקח זה שפחה וזה עוברה דכיון דאין לבעל העובר חלק באמו לאו דומיא דלכם הוא ה\"ה נמי דמצי לפלוגי במקנת כסף בין ילדה ואחר כך הטבילה בין הטבילה ואחר כך ילדה ולמימר מקנת כסף נימול לא' כגון שלקח שפחה מעוברת ועוברה וילדה ואחר כך הטבילה אלא רבותא אשמעינן דאפילו בהטבילה ואח\"כ ילדה משכחת לה והא דשני מקנת כסף נימול לא' לרבי חמא מלת\"ק ולא אמר כגון שלקח שפחה וולדה עמה משום דאם כן ילדה קודם טבילה היא ומאי איריא נולד קודם שלקחה אפילו נולד משלקחה נמי לרבי חמא נימול לא':",
+   "en": "<b>You find it</b> – all of them. One born in the house circumcised on the first: she gave birth and afterward he immersed her. One born in the house circumcised on the eighth: he immersed her and afterward she gave birth; and both of them where she conceived with him, so that it is not one bought with money. One bought with money circumcised on the eighth: for example where he bought a pregnant maidservant and she gave birth after he immersed her. One bought with money who is circumcised on the first: for example where this one bought a maidservant and that one her fetus; for since the owner of the fetus has no share in its mother, it is not similar to “among you.” The same is true that he could distinguish regarding one bought with money between she gave birth and afterward he immersed her, and he immersed her and afterward she gave birth, and say: one bought with money circumcised on the first, for example where he bought a pregnant maidservant and her fetus, and she gave birth and afterward he immersed her. But it teaches us a novelty: that even where he immersed her and afterward she gave birth, you find it. And the reason it changed [the case of] one bought with money circumcised on the first according to Rabbi Ḥama from the first <i>tanna</i>, and did not say “for example where he bought a maidservant and her child with her,” is because if so, she gave birth before immersion; and why specifically [where] he was born before he bought her? Even [if] he was born after he bought her, according to Rabbi Ḥama he is circumcised on the first.",
+   "h": "c79288c9"
+  },
+  "135b:9:1": {
+   "he": "אלא יליד בית נימול לא' היכי משכחת לה - הא ודאי דומיא דלכם הוא הואיל ולאו בטומאת לידה תליא לדידיה:",
+   "en": "<b>But one born in the house circumcised on the first, how do you find it?</b> – this is certainly similar to “among you,” since according to him it does not depend on the impurity of childbirth.",
+   "h": "622bc3f8"
+  },
+  "135b:10:1": {
+   "he": "בלוקח שפחה לעוברה - ואפילו מישראל דהוי' טמאה לידה שכבר טבלה לאו דומיא דלכם הוא הואיל ואין לו חלק באמו:",
+   "en": "<b>Regarding one who buys a maidservant for her fetus</b> – and even from a Jew, so that she is impure with the impurity of childbirth, for she already immersed – it is not similar to “among you,” since he has no share in its mother.",
+   "h": "3d2872c1"
+  },
+  "135b:11:1": {
+   "he": "הניחא כו' - פלוגתא דר\"ל ורבי יוחנן בבבא בתרא (דף קלו.):",
+   "en": "<b>This works out well, etc.</b> – the dispute of Reish Lakish and Rabbi Yoḥanan in Bava Batra (136a).",
+   "h": "455b6402"
+  },
+  "135b:12:1": {
+   "he": "שלקחה על מנת שלא להטבילה - דלא שייכא בה תורת חיובא דמצות כלל דלאו דומיא דלכם הוא אבל לטומאת לידה לא חיישינן בילדה ואח\"כ הטבילה:",
+   "en": "<b>That he bought her on condition not to immerse her</b> – that the status of obligation of mitzvot does not apply to her at all, so that it is not similar to “among you.” But regarding the impurity of childbirth we are not concerned, regarding [where] she gave birth and afterward he immersed her.",
+   "h": "5ed370e8"
+  },
+  "135b:13:1": {
+   "he": "ופדויו - בבכור אדם כתיב:",
+   "en": "<b>“And its redemption”</b> – it is written regarding a human firstborn.",
+   "h": "fefefdcd"
+  },
+  "135b:13:2": {
+   "he": "מבן חדש - מדתלי בהכי שמע מינה עכשיו נתברר שהוא בן קיימא ולא קודם לכן:",
+   "en": "<b>“From a month old”</b> – since it depends on this, learn from it: now it has become clear that he is viable, and not before that.",
+   "h": "3a85b10a"
+  },
+  "135b:14:1": {
+   "he": "הא לא שהה - שלשים יום באדם ובבהמה ח' ימים ספיקא הוי הש\"ס פריך עלה:",
+   "en": "<b>But [if] he did not wait</b> – thirty days for a human, and for an animal eight days, it is a doubt. The Talmud asks about it.",
+   "h": "f65774c2"
+  }
+ },
+ "review": {
+  "134a:1:1": "Old French gloss אינייר״א left in Hebrew; parenthetical (בגרב) in Hebrew – check",
+  "134a:12:1": "Old French gloss פיינד״ץ left in Hebrew – check",
+  "134a:13:6": "Old French gloss אינפליי״ר rendered as enfler – check",
+  "134a:13:14": "Old French gloss וא״ן rendered as van – check",
+  "134a:14:1": "Old French gloss אליינ״א rendered as aleine – check",
+  "134a:14:3": "Old French gloss אשאולדי״ר left in Hebrew – check",
+  "135b:3:2": "very long reading from She'iltot; Rashi on our texts – check",
+  "135b:3:3": "very long explanation – check",
+  "135b:7:2": "very long explanation – check",
+  "135a:10:1": "long reading note as lemma – check",
+  "134a:16:1": "reading note inside comment – check",
+  "134b:6:1": "reading note only – check"
+ }
+}
