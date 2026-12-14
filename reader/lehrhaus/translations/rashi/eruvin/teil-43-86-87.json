@@ -1,0 +1,572 @@
+{
+ "work": "rashi",
+ "masechet": "eruvin",
+ "teil": 43,
+ "range": "86-87",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-14",
+ "source": {
+  "title": "Rashi on Eruvin",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "86a:1:1": {
+   "he": "פנו מקום לבן מאתים מנה - כלומר מקום חשוב יותר בין גדולים לפי כבוד עשרו:",
+   "en": "<b>Make room for one worth two hundred <i>maneh</i></b> – that is to say, a more distinguished place among the great, according to the honor of his wealth.",
+   "h": "ddaae25b"
+  },
+  "86a:1:2": {
+   "he": "אביו של זה - בונייס:",
+   "en": "<b>The father of this one</b> – Bonyos.",
+   "h": "7aac2972"
+  },
+  "86a:1:3": {
+   "he": "בכלים הללו - בבגדים הללו שאין נראה עשיר כל כך:",
+   "en": "<b>In these vessels</b> – in these garments, in which he does not appear so wealthy.",
+   "h": "c05417d7"
+  },
+  "86a:2:1": {
+   "he": "אימתי ישב עולם - בזמן שיש בו עשירים שגומלין ומזמנין מזונות לעניים והם ינצרוהו:",
+   "en": "<b>When will the world endure?</b> – when there are in it wealthy people who do kindness and provide food for the poor; and they protect it.",
+   "h": "9d6df4ca"
+  },
+  "86a:2:2": {
+   "he": "מן - לשון מזונות:",
+   "en": "<b><i>Man</i></b> – a term for food.",
+   "h": "5aeff4e8"
+  },
+  "86a:3:1": {
+   "he": "כגון יתד של מחרישה - קביליי\"א הויא תפיסת יד:",
+   "en": "<b>For example, the peg of a plow</b> – (Old French: <i>cheville</i>); it is a handhold.",
+   "h": "d8bc58ca"
+  },
+  "86a:4:1": {
+   "he": "דבר הניטל בשבת - אינו תפיסת יד ואוסר דאי בעי שקיל ושדי ליה לבראי:",
+   "en": "<b>Something that may be taken on Shabbat</b> – is not a handhold, and he forbids; for if he wished, he could take it and throw it outside.",
+   "h": "9ad9b67b"
+  },
+  "86a:5:1": {
+   "he": "עששיות - של ברזל חתיכות גדולות:",
+   "en": "<b>Bars</b> – large pieces of iron.",
+   "h": "09e2456b"
+  },
+  "86a:6:1": {
+   "he": "מתני' הרי זה אוסר - דדירה בלא בעלים שמה דירה:",
+   "en": "<b>Mishna: This one forbids</b> – for a dwelling without its owners is called a dwelling.",
+   "h": "a26b3e7c"
+  },
+  "86a:6:2": {
+   "he": "אינו אוסר - דלאו שמה דירה:",
+   "en": "<b>He does not forbid</b> – for it is not called a dwelling.",
+   "h": "a25f58c8"
+  },
+  "86a:7:1": {
+   "he": "רבי יוסי - נמי סבירא ליה לאו שמה דירה מיהו נכרי אוסר שמא יבא היום:",
+   "en": "<b>Rabbi Yosei</b> – also holds that it is not called a dwelling; but a gentile forbids, lest he come today.",
+   "h": "868f17c1"
+  },
+  "86a:8:1": {
+   "he": "הסיע - הסיח דירת ביתו מלבו:",
+   "en": "<b>He removed</b> – he put the dwelling of his house out of his mind.",
+   "h": "1401badd"
+  },
+  "86a:9:1": {
+   "he": "גמ' ודוקא בתו - דעביד איניש דדייר אצל חתנו אבל בנו אין אדם מסיח דעתו מביתו לדור אצל כלתו שמא תתקוטט ויצא:",
+   "en": "<b>Gemara: And specifically his daughter</b> – for a person does dwell with his son-in-law; but [with] his son, a person does not put his house out of his mind to dwell with his daughter-in-law, lest she quarrel [with him] and he leave.",
+   "h": "02ea2534"
+  },
+  "86a:9:2": {
+   "he": "כלבא - זכר כגון חתנו:",
+   "en": "<b>A dog</b> – a male, for example his son-in-law.",
+   "h": "b84f6f61"
+  },
+  "86a:9:3": {
+   "he": "גורייתא - נקבה כגון כלתו:",
+   "en": "<b>A puppy</b> – a female, for example his daughter-in-law.",
+   "h": "7ded495f"
+  },
+  "86a:10:1": {
+   "he": "מתני' בור שבין שתי חצירות - חציו בזו וחציו בזו:",
+   "en": "<b>Mishna: A pit between two courtyards</b> – half of it in this one and half of it in that one.",
+   "h": "2aee87d5"
+  },
+  "86a:10:2": {
+   "he": "אין ממלאין הימנו - שזה ממלא מרשות חבירו אא\"כ כו':",
+   "en": "<b>One may not draw from it</b> – for this one draws from his fellow's domain, unless, etc.",
+   "h": "85990c35"
+  },
+  "86a:10:3": {
+   "he": "בין מלמטה - בגמ' מפרש:",
+   "en": "<b>Whether below</b> – it is explained in the Gemara.",
+   "h": "86a4ec69"
+  },
+  "86a:10:4": {
+   "he": "בין מתוך אוגנו - אע\"פ שאינה נוגעת במים קל הוא שהקילו חכמים במים דאמר ביה גוד אחית למחיצה ובלבד שתהא בתוך אוגן הבור שתראה כהפסקה:",
+   "en": "<b>Or within its rim</b> – even though it does not touch the water. It is a leniency that the Sages were lenient regarding water, for they said regarding it: \"extend and lower\" the partition; provided that it is within the rim of the pit, so that it appears as a separation.",
+   "h": "7309db65"
+  },
+  "86a:11:1": {
+   "he": "מן הכותל שביניהם - שמפסקת בין החצירות ומפסקת על פני הבור ואע\"פ שאינה נכנסת לתוך אוגנו:",
+   "en": "<b>From the wall that is between them</b> – which separates between the courtyards and separates across the pit, even though it does not enter within its rim.",
+   "h": "3493a780"
+  },
+  "86a:12:1": {
+   "he": "גמ' למטה - דקאמרי ב\"ש:",
+   "en": "<b>Gemara: Below</b> – which Beit Shammai say.",
+   "h": "4bb7adc8"
+  },
+  "86a:12:2": {
+   "he": "למטה ממש - סמוך למים ואין צריכין ראשי קנים ליגע במים:",
+   "en": "<b>Actually below</b> – close to the water, and the tips of the reeds need not touch the water.",
+   "h": "4698a9ac"
+  },
+  "86a:12:3": {
+   "he": "למעלה - דקאמרי בית הלל:",
+   "en": "<b>Above</b> – which Beit Hillel say.",
+   "h": "05c9d4a6"
+  },
+  "86a:12:4": {
+   "he": "למעלה ממש - סמוך משפתו מלמעלה אם ירצה דיו בכך:",
+   "en": "<b>Actually above</b> – close to its edge from above; if he wishes, that is enough for him.",
+   "h": "b2599fcb"
+  },
+  "86a:12:5": {
+   "he": "וזה וזה בבור - אפילו לב\"ה צריך שתהא כל מחיצת עשרה מאוגן הבור ולפנים:",
+   "en": "<b>And both are in the pit</b> – even according to Beit Hillel, the entire partition of ten must be from the rim of the pit inward.",
+   "h": "50d7dc4f"
+  },
+  "86a:12:6": {
+   "he": "ורב יהודה אמר למטה - דב\"ש:",
+   "en": "<b>And Rav Yehuda said: Below</b> – of Beit Shammai –",
+   "h": "8a76345c"
+  },
+  "86a:12:7": {
+   "he": "למטה מן המים - שתהא המחיצה תחובה בקרקעית הבור:",
+   "en": "<b>[Means] below the water</b> – that the partition be stuck into the bottom of the pit.",
+   "h": "8ec9c166"
+  },
+  "86a:12:8": {
+   "he": "למעלה - דב\"ה:",
+   "en": "<b>Above</b> – of Beit Hillel –",
+   "h": "a9f6da32"
+  },
+  "86a:12:9": {
+   "he": "למעלה מן המים - ובהא מקילי שאין קנים צריכין ליגע במים אבל למעלה ממש לא מעלה דרב יהודה הוא מטה דרב הונא:",
+   "en": "<b>[Means] above the water</b> – and in this they are lenient, that the reeds need not touch the water; but not actually above. [Thus] the \"above\" of Rav Yehuda is the \"below\" of Rav Huna.",
+   "h": "d0d0f9ca"
+  },
+  "86a:13:1": {
+   "he": "דעריבי מיא - תחת המחיצה:",
+   "en": "<b>For the water mixes</b> – under the partition.",
+   "h": "d4b0ad7f"
+  },
+  "86a:13:2": {
+   "he": "הא עריבי מיא - על המחיצה פעמים שהמים עמוקים מעשרה:",
+   "en": "<b>But the water mixes</b> – over the partition; sometimes the water is deeper than ten.",
+   "h": "788f9453"
+  },
+  "86a:14:1": {
+   "he": "שיראו ראשי קנים - העליונים:",
+   "en": "<b>That the tips of the reeds be seen</b> – the upper ones.",
+   "h": "e7070344"
+  },
+  "86a:15:1": {
+   "he": "ותו - לרב יהודה נמי אליבא דבית הלל דאמרי למעלה מן המים סמוך למים אבל רחוק מן המים לא:",
+   "en": "<b>And further</b> – according to Rav Yehuda too, following Beit Hillel, who say \"above the water\" – close to the water, but not far from the water.",
+   "h": "2b1b93b8"
+  },
+  "86a:15:2": {
+   "he": "מ\"ש למעלה ממש - דהוא רחוק מן המים דלא שאין מחיצת הפסק ניכרת במים ועריבי מיא להדיא למטה נמי מאי הפסק איכא הרי אין נוגעין במים:",
+   "en": "<b>What is different about actually above?</b> – which is far from the water, that [it is] not [valid], because the separating partition is not noticeable in the water, and the water clearly mixes. Below too, what separation is there? They do not touch the water.",
+   "h": "d6fdba16"
+  },
+  "86a:15:3": {
+   "he": "שישקע ראשי הקנים - התחתונים ובהא פליגי דבית שמאי בעו מחיצה המפסקת עד התהום וב\"ה בעו היכר מחיצה:",
+   "en": "<b>That the tips of the reeds be sunk</b> – the lower ones. And in this they disagree: Beit Shammai require a partition that separates down to the depths, and Beit Hillel require a sign of a partition.",
+   "h": "0e407d8d"
+  },
+  "86a:16:1": {
+   "he": "קורה ד' מתרת בחורבה - קורה התחובה מחומה לחומה בחורבה כדרך חורבות הנופלות ונשארים בהן קורות ויש ברחבה ארבעה והיא מוטלת על רחבה מותר לטלטל תחתיה דאמר שני חודיה יורדין וסותמין דסבר לה כרבי ישמעאל בר\"י דאמר [לקמן ע\"ב] מחיצה תלויה מתרת ולית הלכתא כוותיה ולהכי נקט ד' דכי אמרת חודין יורדין וסותמין יהא בין חלל המחיצות ארבעה דמחיצה העשויה לפחות מחלל ארבעה אינה מחיצה:",
+   "en": "<b>A crossbeam of four permits in a ruin</b> – a crossbeam that is stuck from wall to wall in a ruin, as is the way of ruins that collapse and beams remain in them; and it is four wide and lies on its width – it is permitted to carry beneath it, for he says its two edges descend and close off. For he holds like Rabbi Yishmael son of Rabbi Yosei, who said (below, 86b): \"A hanging partition permits\"; and the <i>halakha</i> does not follow him. And therefore he mentioned four, for when you say the edges descend and close off, there will be four between the space of the partitions, for a partition made for a space of less than four is not a partition.",
+   "h": "935e4703"
+  },
+  "86b:1:1": {
+   "he": "מתרת במים - בבור שבין ב' חצירות ונתונה על רחבה באמצע הבור למעלה:",
+   "en": "<b>It permits in water</b> – in a pit between two courtyards, and it is placed on its width in the middle of the pit, above.",
+   "h": "96c99fc9"
+  },
+  "86b:2:1": {
+   "he": "לאידך גיסא - תחת כל רוחב הקורה חוץ לקורה בחלק חבירו:",
+   "en": "<b>To the other side</b> – beneath the entire width of the crossbeam, outside the crossbeam, in his fellow's portion.",
+   "h": "827ee7da"
+  },
+  "86b:3:1": {
+   "he": "עריבי מיא - ורב יהודה הפסק מחיצה בעי:",
+   "en": "<b>The water mixes</b> – and Rav Yehuda requires a separation by a partition.",
+   "h": "d76b551a"
+  },
+  "86b:3:2": {
+   "he": "אלא קל הוא שהקילו חכמים במים - וליתא לדרב יהודה אלא כדרב הונא דב\"ה למעלה ממש קאמרי ה\"ג אלא קל הוא כו':",
+   "en": "<b>Rather, it is a leniency that the Sages were lenient regarding water</b> – and [the opinion] of Rav Yehuda is not accepted, but rather like Rav Huna, that Beit Hillel say \"actually above.\" This is the reading: \"Rather, it is a leniency, etc.\"",
+   "h": "59a6a550"
+  },
+  "86b:3:3": {
+   "he": "מחצה תלויה מתרת אף ביבשה - הלכך במים נמי אין צריך שתראה המחיצה עשויה בשביל המים ובתוך אוגני הבור:",
+   "en": "<b>A hanging partition permits even on dry land</b> – therefore in water too it is not necessary that the partition appear to have been made for the sake of the water and within the rims of the pit.",
+   "h": "81513010"
+  },
+  "86b:5:1": {
+   "he": "המשלשל - טריציי\"ר בלע\"ז:",
+   "en": "<b>One who lets down</b> – (Old French: <i>trecier</i>).",
+   "h": "dcff3df1"
+  },
+  "86b:5:2": {
+   "he": "מלמעלה למטה - שהתחיל לארוג מחיצות הסוכה למעלה ואורג ובא למטה:",
+   "en": "<b>From above to below</b> – that he began to weave the walls of the sukka from above, and weaves and proceeds downward.",
+   "h": "384d9065"
+  },
+  "86b:5:3": {
+   "he": "גבוהות מן הארץ שלשה - דגדיים בוקעים בה הויא לה תלויה ופסולה:",
+   "en": "<b>Three high above the ground</b> – for goats break through it, it is a hanging [partition] and is invalid.",
+   "h": "36fb1a94"
+  },
+  "86b:5:4": {
+   "he": "מלמטה למעלה - שנוגעות בקרקע:",
+   "en": "<b>From below to above</b> – that they touch the ground.",
+   "h": "d849a72e"
+  },
+  "86b:5:5": {
+   "he": "אם גבוהות עשרה טפחים כשירה - ואע\"פ שאינן מגיעות לסכך והכא לא גרס גבוהות מן הארץ אלא אם גבוהות עשרה טפחים:",
+   "en": "<b>If they are ten handbreadths high, it is valid</b> – even though they do not reach the roofing. And here he does not read \"high above the ground,\" but only \"if they are ten handbreadths high.\"",
+   "h": "66438394"
+  },
+  "86b:6:1": {
+   "he": "כשם שמלמטה למעלה - מכשרת ליה ואף על גב דלא מטיא לסכך:",
+   "en": "<b>Just as from below to above</b> – he deems it valid, even though it does not reach the roofing.",
+   "h": "a7fde11d"
+  },
+  "86b:6:2": {
+   "he": "כך מלמעלה למטה - די לה באריג עשרה ואע\"פ שאינה מגעת לארץ:",
+   "en": "<b>So from above to below</b> – weaving of ten is enough for it, even though it does not reach the ground.",
+   "h": "ceaeb866"
+  },
+  "86b:9:1": {
+   "he": "אבל שבת דאיסור סקילה - אע\"ג דברשויות דרבנן ליכא סקילה כל דתקון רבנן כעין דאורייתא תקון:",
+   "en": "<b>But Shabbat, which is a prohibition [punishable by] stoning</b> – even though for rabbinic domains there is no stoning, whatever the Rabbis instituted, they instituted similar to Torah law.",
+   "h": "721b009e"
+  },
+  "86b:10:1": {
+   "he": "ואם תאמר - הואיל ור' יוסי לגבי שבת לית ליה מחיצה תלויה:",
+   "en": "<b>And if you say</b> – since Rabbi Yosei does not hold of a hanging partition with regard to Shabbat –",
+   "h": "66d24ea1"
+  },
+  "86b:10:2": {
+   "he": "מעשה שנעשה בציפורי - על ידי מחיצה תלויה כדאמר לקמן:",
+   "en": "<b>The incident that took place in Tzippori</b> – by means of a hanging partition, as he says below –",
+   "h": "5712694e"
+  },
+  "86b:10:3": {
+   "he": "ע\"פ מי נעשה - והלא ר' יוסי ראש של ציפורי הוה ועל פיו היו עושין כולן כדאמר בסנהדרין (דף לב:) אחר ר' יוסי לציפורי:",
+   "en": "<b>By whose authority was it done?</b> – but Rabbi Yosei was the head of Tzippori, and by his word they all acted, as it says in Sanhedrin (32b): \"Follow Rabbi Yosei to Tzippori.\"",
+   "h": "7fa26b39"
+  },
+  "86b:10:4": {
+   "he": "ה\"ג לא ע\"פ ר' יוסי נעשה אלא על פי רבי ישמעאל בר ר' יוסי נעשה - שכבר נפטר ר' יוסי ול\"ג לא ע\"פ רבי יהודה דרבי יהודה לאו בציפורי הוה ועוד דלר' יהודה שרי דהא רשויות דרבנן הוו כדלקמן:",
+   "en": "<b>This is the reading: \"It was not done by the authority of Rabbi Yosei, but it was done by the authority of Rabbi Yishmael son of Rabbi Yosei\"</b> – for Rabbi Yosei had already passed away. And we do not read \"not by the authority of Rabbi Yehuda,\" for Rabbi Yehuda was not in Tzippori; and moreover, according to Rabbi Yehuda it is permitted, since they were rabbinic domains, as below.",
+   "h": "41c0761c"
+  },
+  "86b:11:1": {
+   "he": "ולא הביאו ספר תורה - לבית הכנסת ובחצר אחרת הוה והיו מביאין אותו דרך חצר שאינה מעורבת ופרסו סדינין על גבי עמודין להיות מחיצה מפסקת אצל מחיצות החצר מבית שהיה ספר תורה מונח בו ועד בית הכנסת וכעין מבוי קטן כדי הילוך בין סדינים למחיצות החצר ולא היו בני החצר אוסרים שם שלא היה פתח פתוח לו אלא אותו פתח לבדו והנך סדינים מחיצה תלויה הואי:",
+   "en": "<b>And they did not bring a Torah scroll</b> – to the synagogue. It was in another courtyard, and they would bring it by way of a courtyard in which no <i>eruv</i> had been made; and they spread sheets over posts to be a separating partition alongside the walls of the courtyard, from the house in which the Torah scroll was lying until the synagogue, like a small alley, wide enough to walk between the sheets and the walls of the courtyard. And the residents of the courtyard did not forbid there, for there was no doorway open to it except that one doorway alone. And these sheets were a hanging partition.",
+   "h": "6bd4a471"
+  },
+  "86b:12:1": {
+   "he": "הכל מודים - ר\"א ומחלוקתו שנחלקו בתוספת אהל עראי גבי פקק חלון דאיכא למ\"ד פוקקין בו ואע\"ג דמוסיף על אהל עראי הוא מודים שאין עושין את כל האהל לכתחלה בשבת בפ' כל הכלים (שבת דף קכה:):",
+   "en": "<b>All agree</b> – Rabbi Eliezer and his disputant, who disagreed about adding to a temporary tent regarding the stopper of a window, where there is one who says one may stop [a window] with it even though he adds to a temporary tent – they agree that one may not make an entire tent initially on Shabbat, in the chapter \"All the vessels\" (Shabbat 125b).",
+   "h": "5199f17f"
+  },
+  "86b:14:1": {
+   "he": "אמרו דבר אחד - הקילו הרבה במים:",
+   "en": "<b>They said one thing</b> – they were very lenient regarding water.",
+   "h": "6a433830"
+  },
+  "86b:14:2": {
+   "he": "גזוזטרא - שהיא למעלה מן הים:",
+   "en": "<b>A balcony</b> – that is above the sea.",
+   "h": "f6802108"
+  },
+  "86b:14:3": {
+   "he": "שיש בה ארבעה - מרובעות שהן כ\"ד טפחים על כ\"ד טפחים:",
+   "en": "<b>That has four</b> – squared, which are twenty-four handbreadths by twenty-four handbreadths.",
+   "h": "f3c75654"
+  },
+  "87a:1:1": {
+   "he": "חוקק בה - נקב באמצעיתה ואפילו אין לה מחיצות סביב הויין לה י' טפחים הנשארים סביב הנקב לכל צד ורואין אותן כאילו היו כפופין למטה כעין מחיצה תלויה על המים ואמר נמי גוד אחית כאילו יורדות וסותמות עד המים והויין מים שכנגד הנקב רשות היחיד ובציר מהכי לא סגי דאין מחיצה פחות מי' גובה ואין מחיצה פחות מד' טפחים חלל שביניהם:",
+   "en": "<b>He cuts into it</b> – a hole in its middle. Even though it has no partitions around it, the ten handbreadths remaining around the hole on each side serve it, and we view them as if they were bent downward like a partition hanging over the water. And he also says \"extend and lower,\" as if they descend and close off down to the water; and the water opposite the hole becomes a private domain. Less than this does not suffice, for there is no partition less than ten high, and there is no partition [where] the space between them is less than four handbreadths.",
+   "h": "81aa17f9"
+  },
+  "87a:2:1": {
+   "he": "כוף - רוחב הנסר שיהא כפוף למטה כמחיצה ואכתי הויא מחיצה תלויה ומבעי לן למימר תו גוד אחית:",
+   "en": "<b>Bend</b> – the width of the plank, so that it is bent downward like a partition. And it is still a hanging partition, and we need to say further: \"extend and lower.\"",
+   "h": "e061d2bf"
+  },
+  "87a:3:1": {
+   "he": "אלא בימה של טבריא - דהכי אמר לקמן דלאנשי טבריא התיר:",
+   "en": "<b>Except in the sea of Tiberias</b> – for so he says below, that for the people of Tiberias he permitted [it].",
+   "h": "55b6a4a8"
+  },
+  "87a:3:2": {
+   "he": "אוגנים - שפה גבוה דהויא כמחיצות סביב לה דאיכא קצת הכירא דהיתר דהא כרמלית מדרבנן היא גזרה משום הוצאה מרה\"י לרה\"ר הואיל ויש לה קצת היתר ואע\"ג דאכתי כרמלית היא דהא קרפף יותר מבית סאתים שלא הוקף לדירה הוא מיהו בתקנתא פורתא כי הא סגי:",
+   "en": "<b>Rims</b> – a high edge, which is like partitions around it, so that there is some sign of permission. For a <i>karmelit</i> is rabbinic, a decree on account of carrying out from a private domain to a public domain; since it has some permission – and even though it is still a <i>karmelit</i>, for it is an enclosure larger than two <i>beit se'a</i> that was not enclosed for dwelling – nevertheless, a small rectification like this suffices.",
+   "h": "a78efb15"
+  },
+  "87a:4:1": {
+   "he": "היתה סמוכה - שהיתה כותל העליה על שפת המים ואותו הנסר נתון על שני זיזין היוצאים מן הכותל ושפת הנסר פחות מג' סמוך לכותל הויא לה האי כותל חדא מן המחיצות והאויר פחות משלשה שבינה ולכותל מהני לנקב ומוסיף עליו טפח ומשהו פגם ברוחב הנסר על פני ד' לארכה להשלים הנקב לד' על ד' וצריך להיות בה רוחב עוד י' טפחים למימר בהו כוף למחיצה שנייה כנגד הכותל הרי י\"א רוחב ומשהו וארכה ד' אמות להיות י' טפחים לב' ראשיה עד הנקב דנימא כוף וכשאתה כופף את ב' הראשים אע\"פ שהנסר רחב י\"א ומשהו אין מועיל למחיצות חלל הנקב אלא טפח ומשהו מזה וטפח ומשהו מזה שהרי י' טפחים בולטין מן המחיצה האמצעית ולחוץ לצד המים שהרי המחיצה האמצעית כשכפפנו אותה נמצאת עומדת בשפת הפגם ואין מחיצות הראשין נמשכין ממנה לצד הכותל אלא טפח ומשהו והוא מצטרף עם פחות משלשה לבוד והויא מחיצה ד':",
+   "en": "<b>It was adjacent</b> – that the wall of the upper story was at the edge of the water, and that plank is placed on two projections jutting out from the wall, and the edge of the plank is less than three from the wall. That wall becomes one of the partitions, and the air of less than three between it and the wall serves the hole, and he adds to it a notch of a handbreadth and a bit in the width of the plank, across four of its length, to complete the hole to four by four. And it must have a further width of ten handbreadths, so as to say \"bend\" regarding them, for a second partition opposite the wall. Thus eleven and a bit in width, and its length four cubits, so that there are ten handbreadths on its two ends up to the hole, so that we may say \"bend.\" And when you bend the two ends, even though the plank is eleven and a bit wide, only a handbreadth and a bit on this side and a handbreadth and a bit on that side serve as partitions for the space of the hole; for ten handbreadths project from the middle partition outward toward the water, since the middle partition, when we bent it, is found standing at the edge of the notch, and the partitions of the ends extend from it toward the wall only a handbreadth and a bit; and that combines with the less than three [handbreadths] of <i>lavud</i>, and it is a partition of four.",
+   "h": "e714c4f1"
+  },
+  "87a:5:1": {
+   "he": "היתה זקופה - לארכה צריך שיהא ארכה י' ורחבה ו' ושני משהויין וזקופה רחבה כנגד הכותל מופלג ד' מן הכותל וכוף שפת רחב טפח ומשהו לכאן לצד הכותל והרי שפתה עכשיו בפחות מג' סמוך לכותל והוא לבוד הרי מחיצת ד' לכאן ועוד כוף טפח ומשהו בשפת רחבה השני לצד הכותל הרי טפח ומשהו מחיצה ופחות מג' לבוד הרי מחיצת ד' מכאן ומחיצה הג' שכנגד הכותל רחבה ד' שלימין הרי חלל ד' במחיצותיו וגובהן י' ופותח חלון בכותלו וממלא:",
+   "en": "<b>It was upright</b> – along its length. Its length must be ten and its width six and two bits, and [it is set] upright with its width opposite the wall, four distant from the wall. Bend the edge of the width a handbreadth and a bit here, toward the wall, and now its edge is less than three from the wall, and that is <i>lavud</i>: thus a partition of four here. And further bend a handbreadth and a bit at the edge of its second width toward the wall: thus a handbreadth and a bit of partition and less than three of <i>lavud</i> – a partition of four on that side. And the third partition, opposite the wall, is four full [handbreadths] wide. Thus a space of four within its partitions, and their height is ten; and he opens a window in his wall and draws.",
+   "h": "ef1e3426"
+  },
+  "87a:6:1": {
+   "he": "היתה עומדת בקרן זוית - ששני כתלים מחיצות למים ואינה צריכה אלא שתי מחיצות צריך שיהא גובה ארכה כשהיא זקופה י' טפחים ורחבה ב' טפחים ושני משהויין ומעמידה זקופה שפת עוביה כנגד כותל האחד מופלג ממנו פחות מג' והוא לבוד נמצאת כאן מחיצה רחבה ה' ומשהו וכותל השני מכוון כנגד רחבה מופלג ממנו ד' כוף טפח ומשהו היתירין על מדת רחבה והטה אותם לצד כותל המופלג ד' נמצאת שפת הנסר עומדת בפחות מג' והוא לבוד הרי ב' מחיצות של ד':",
+   "en": "<b>It was standing in a corner</b> – where two walls are partitions for the water, and it needs only two partitions. The height of its length when it is upright must be ten handbreadths, and its width two handbreadths and two bits. He stands it upright with the edge of its thickness opposite one wall, less than three distant from it, and that is <i>lavud</i>; thus there is here a partition five and a bit wide. And the second wall is aligned opposite its width, four distant from it. Bend the handbreadth and a bit that exceed the measure of its width, and tilt them toward the wall that is four distant; the edge of the plank is found standing at less than three, and that is <i>lavud</i>. Thus two partitions of four.",
+   "h": "5556cbcf"
+  },
+  "87a:7:1": {
+   "he": "ואלא הא דבעי ר' חנניא - כ\"ד על כ\"ד היכי משכחת לה:",
+   "en": "<b>But rather, that which Rabbi Ḥananya required</b> – twenty-four by twenty-four, how can it be found?",
+   "h": "716966c6"
+  },
+  "87a:8:1": {
+   "he": "דעבידא כאסיתא - שאין כותל סמוך לה וקבועה על יתידות וצריך להיות כל חללה וכל מחיצותיה ממנה ונעשה כעין מדוכה. אסיתא מורטי\"ר:",
+   "en": "<b>That is made like a mortar</b> – that no wall is adjacent to it, and it is fixed on pegs, and its entire space and all its partitions must come from it, and it is made like a mortar. A mortar – (Old French: <i>mortier</i>).",
+   "h": "b43a38a7"
+  },
+  "87a:9:1": {
+   "he": "מתני' אמת המים - אפילו ברה\"י כרמלית היא:",
+   "en": "<b>Mishna: A water channel</b> – even in a private domain, it is a <i>karmelit</i>.",
+   "h": "0062ee6f"
+  },
+  "87a:9:2": {
+   "he": "עשו לה מחיצה - בתוך אוגניה על פני רוחבה שיהא ניכר שבשביל המים נעשית ומחיצת החצר התלויה ועוברת על גבה אינה מועלת לה ואע\"ג דמחיצה תלויה מתרת במים ה\"מ היכא דנראית מחיצה שנעשית בשביל המים כגון גזוזטרא דמתני' וכגון מחיצה שבתוך הבור:",
+   "en": "<b>They made a partition for it</b> – within its rims, across its width, so that it be noticeable that it was made for the sake of the water. And the partition of the courtyard that hangs and passes over it does not help it; and even though a hanging partition permits in water, these words apply where the partition is seen to have been made for the sake of the water, such as the balcony of the Mishna, and such as a partition within a pit.",
+   "h": "6d5c9006"
+  },
+  "87a:10:1": {
+   "he": "של אבל - שם העיר והיתה עוברת בתוך החצירות וממלאין הימנה בחצירות דמהניא לה מחיצת כותל בחצר תלויה עליה ורבי יהודה לטעמיה דפליג נמי במתני' אבור:",
+   "en": "<b>Of Avel</b> – the name of the town; and it passed through the courtyards, and they drew from it in the courtyards, for the partition of the courtyard wall hanging over it helped it. And Rabbi Yehuda follows his own reasoning, for he also disagrees in the Mishna regarding the pit.",
+   "h": "19a5907f"
+  },
+  "87a:10:2": {
+   "he": "שלא היתה כשיעור - כרמלית או בעומק י' או ברוחב ד' שאין מים נעשין רשות לעצמן בפחות מעומק י' ברוחב ד' ואם עוברת ברה\"ר הויין רה\"ר כדתנן בהזורק (שבת דף ק:) הזורק ד' אמות בים פטור דכרמלית היא ואם היה רקק מים ורה\"ר מהלכת בו חייב דרה\"ר הוא וכמה הוא רקק מים פחות מי' טפחים אלמא מים שאינן עמוקין י' אינם רשות לעצמן וכי הוו נמי בחצר הוו להו רה\"י:",
+   "en": "<b>That it was not of the measure</b> – of a <i>karmelit</i>, either in a depth of ten or in a width of four. For water does not become a domain unto itself with less than a depth of ten [and] a width of four; and if it passes through the public domain, it is a public domain, as we learned in [the chapter] \"One who throws\" (Shabbat 100b): \"One who throws four cubits in the sea is exempt,\" for it is a <i>karmelit</i>; \"and if it was a puddle of water and the public walks through it, he is liable,\" for it is a public domain. \"And how much is a puddle of water? Less than ten handbreadths.\" Evidently water that is not ten deep is not a domain unto itself; and when it is in a courtyard too, it is a private domain.",
+   "h": "64293fce"
+  },
+  "87a:11:1": {
+   "he": "גמ' עשו לה בכניסה ולא עשו לה ביציאה - לא מהני מידי דהא מחוברת למים שחוץ לחצר ביציאתה ונעשית הכל כרמלית אבל כי עשו בכניסה וביציאה אינה כרמלית דומה כמי שמתחלת בחצר זו:",
+   "en": "<b>Gemara: They made it at the entrance and did not make it at the exit</b> – it does not help at all, for it is joined to the water outside the courtyard at its exit, and it all becomes a <i>karmelit</i>. But when they made it at the entrance and at the exit, it is not a <i>karmelit</i>; it is as if it began in this courtyard.",
+   "h": "c39912c2"
+  },
+  "87a:13:1": {
+   "he": "שלא היתה עמוקה י' - או לא היתה רחבה ד' דלא חשיב פחות מד' למיהוי רשותא לנפשיה:",
+   "en": "<b>That it was not ten deep</b> – or it was not four wide; for less than four is not significant enough to be a domain unto itself.",
+   "h": "b390b7b7"
+  },
+  "87a:14:1": {
+   "he": "בין החלונות - למבוי או לחצר ובתים מכאן ומכאן על שפתו וחלונות פתוחין להן למלאות:",
+   "en": "<b>Between the windows</b> – to the alley or to the courtyard, with houses on this side and that side on its bank, and windows opening to them for drawing.",
+   "h": "4d0f22a8"
+  },
+  "87a:14:2": {
+   "he": "פחות מג' - מפרש ואזיל במאי קאמר:",
+   "en": "<b>Less than three</b> – he goes on to explain with what he is dealing.",
+   "h": "c5b9e3ca"
+  },
+  "87a:15:1": {
+   "he": "במאי עסקינן - האי שיעורא דג' וד':",
+   "en": "<b>With what are we dealing</b> – [regarding] this measure of three and four?",
+   "h": "995810da"
+  },
+  "87a:15:2": {
+   "he": "אי נימא ברוחב אמת המים - דקאמר ת\"ק ג' רוחב הויא כרמלית ואין ממלאין ממנה לרה\"י:",
+   "en": "<b>If we say in the width of the water channel</b> – that the first <i>tanna</i> says three wide is a <i>karmelit</i>, and one may not draw from it into a private domain –",
+   "h": "599ef8e6"
+  },
+  "87a:16:1": {
+   "he": "לימא כתנאי אמרה - דהא רבנן בג' רוחב קרו לה כרמלית (ואין ממלאין ממנה ברה\"י):",
+   "en": "<b>Shall we say he said it according to a dispute of <i>tanna'im</i></b> – for the Rabbis call [a channel] three wide a <i>karmelit</i> (and one may not draw from it into a private domain).",
+   "h": "78f4aacd"
+  },
+  "87a:17:1": {
+   "he": "אלא באגפיה ולהחליף - דיש באמה שיעור כרמלית והכא בשיש לה אגפים גבוהים ומהני למיהוי הנך אגפים מקום פטור כי לית להו רוחב ג' ומשלשלין את הדלי ומניחו על אגפים ומשם מחליפו לאמה וממלאהו וחוזר ומניחו על אגפים ומשמחליפו לרה\"י דהשתא מהני אגפים להחליף המשאוי מכרמלית לרה\"י ומרשות היחיד לכרמלית וקאמרי רבנן דאי אית בהו רוחב ג' תו לא הוי מקום פטור אלא רשותא באנפי נפשיה ולא בטיל להכא ולהכא:",
+   "en": "<b>Rather, regarding its banks, and to exchange</b> – that the channel has the measure of a <i>karmelit</i>, and here it has high banks, and it helps that these banks be an exempt place when they are not three wide. And he lowers the bucket and places it on the banks, and from there transfers it to the channel and fills it, and again places it on the banks, and from there transfers it to the private domain. For now the banks help to transfer the burden from a <i>karmelit</i> to a private domain and from a private domain to a <i>karmelit</i>. And the Rabbis say that if they are three wide, it is no longer an exempt place but a domain unto itself, and it is not annulled to this side and that side.",
+   "h": "d65181de"
+  },
+  "87a:18:1": {
+   "he": "והא כי אתא רב דימי גופיה אמר ובלבד שלא יחליפו - דרך מקום פטור דהא כיון דאמרינן מותר לאלו ולאלו לכתף עליו מקום פטור חשיב ליה וקאמר לא יחליפו:",
+   "en": "<b>But when Rav Dimi came, he himself said: \"provided they do not exchange\"</b> – by way of an exempt place; for since we say \"it is permitted to these and those to shoulder on it,\" he regards it as an exempt place, and he says they may not exchange.",
+   "h": "f6260521"
+  },
+  "87a:19:1": {
+   "he": "התם רשויות דאורייתא - רשות היחיד ורבים איסורא דאורייתא להוציא מזה לזה אשתכח דמתעבדא איסורא דאורייתא דרך מקום פטור אבל מכרמלית לרה\"י רשויות דרבנן ומחליפין דרך מקום פטור ואע\"ג דחשיב רב דימי מקום פטור בפחות מארבעה והכא קאמרי רבנן דשלשה לא הוי מקום פטור ליכא למימר דהא שמעתא בתרייתא דרב דימי כתנאי אמרה דאיכא למימר דגבי רשויות דאורייתא דחשיבי הוי פחות מד' הסמוך להו בטל אצלן אבל לגבי כרמלית לא בטיל מכי הוי רוחב שלשה:",
+   "en": "<b>There, domains of Torah law</b> – a private domain and a public domain, where carrying from one to the other is a Torah prohibition; it would turn out that a Torah prohibition is done by way of an exempt place. But from a <i>karmelit</i> to a private domain are rabbinic domains, and one may exchange by way of an exempt place. And even though Rav Dimi regards less than four as an exempt place, and here the Rabbis say that three is not an exempt place – one cannot say that this latter teaching of Rav Dimi he said according to a dispute of <i>tanna'im</i>; for one can say that regarding Torah domains, which are significant, less than four adjacent to them is annulled in their favor; but relative to a <i>karmelit</i> it is not annulled once it is three wide.",
+   "h": "c56cf2a8"
+  },
+  "87b:2:1": {
+   "he": "והא ר' יוחנן ברשויות דרבנן - כגון ב' חצירות:",
+   "en": "<b>But Rabbi Yoḥanan, regarding rabbinic domains</b> – such as two courtyards –",
+   "h": "7bde489b"
+  },
+  "87b:2:2": {
+   "he": "נמי אמר - דלא יחליפו דרך מקום פטור דקאמר אלו מעלין מכאן לכותל ואלו מעלין מכאן והוא הדין דמורידין אבל לאחלופי לא דאמר התם ואזדא ר' יוחנן לטעמיה ומייתי עלה להא דרב דימי מקום שאין בו ד' על ד' בטל לאלו ולאלו ובלבד שלא יחליפו:",
+   "en": "<b>Also said</b> – that they may not exchange by way of an exempt place. For he said: \"These may bring up from here to the wall and those may bring up from there,\" and the same applies that they may bring down, but not exchange. For it says there: \"And Rabbi Yoḥanan follows his own reasoning,\" and he cites in connection with it this [statement] of Rav Dimi: \"A place that does not have four by four is annulled for these and for those, provided they do not exchange.\"",
+   "h": "c02bfe4f"
+  },
+  "87b:5:1": {
+   "he": "אויר ב' רשויות שולטת בו - דכיון דלא הוי ד' על ד' לא הוי רשותא לנפשיה ושולטין שניהם ברוחבו:",
+   "en": "<b>Airspace over which two domains have control</b> – for since it is not four by four, it is not a domain unto itself, and both have control over its width.",
+   "h": "532bfc52"
+  },
+  "87b:5:2": {
+   "he": "ולא יזיז - בראשו אפילו כמלא נימא וכ\"ש שלא יוריד הימנה כלום ולא יעלה מן החצירות עליו כלום:",
+   "en": "<b>And he may not move</b> – on top of it even a hair's breadth; and all the more so he may not bring down anything from it, nor bring up anything from the courtyards onto it.",
+   "h": "5a560b07"
+  },
+  "87b:6:1": {
+   "he": "אלו מעלין כו' - דבטיל לגבייהו לקולא:",
+   "en": "<b>These may bring up, etc.</b> – for it is annulled in their favor, for leniency.",
+   "h": "b57d5e29"
+  },
+  "87b:7:1": {
+   "he": "ואזדא ר' יוחנן לטעמיה - מסקנא דאתקפתא היא:",
+   "en": "<b>And Rabbi Yoḥanan follows his own reasoning</b> – this is the conclusion of the challenge.",
+   "h": "0b296aaa"
+  },
+  "87b:8:1": {
+   "he": "ההוא - דאלו מעלין מכאן ואלו מעלין מכאן דמשמע אבל לאחלופי לא:",
+   "en": "<b>That</b> – [statement] \"these may bring up from here and those may bring up from there,\" which implies: but not exchange –",
+   "h": "9121abc1"
+  },
+  "87b:8:2": {
+   "he": "זעירי אמרה - משמיה דר' יוחנן אבל לרב דימי אליבא דר' יוחנן מותר להחליף:",
+   "en": "<b>Ze'eiri said it</b> – in the name of Rabbi Yoḥanan; but according to Rav Dimi, following Rabbi Yoḥanan, it is permitted to exchange.",
+   "h": "cf6514a2"
+  },
+  "87b:8:3": {
+   "he": "ולזעירי קשיא הא - דקתני לעיל פחות מג' משלשל דלי וממלא וליכא לאוקמא אלא באגפיה ולהחליף אלמא ברשויות דרבנן מחליפין דרך מקום פטור:",
+   "en": "<b>And for Ze'eiri this is difficult</b> – that which was taught above: \"Less than three, he lowers a bucket and draws,\" which can only be established as regarding its banks, and to exchange. Evidently in rabbinic domains one may exchange by way of an exempt place.",
+   "h": "66a5bbb1"
+  },
+  "87b:9:1": {
+   "he": "זעירי מוקי - פלוגתייהו דרשב\"ג ורבנן ברוחב אמת המים גופה ואמרי רבנן דבשלשה מקריא כרמלית:",
+   "en": "<b>Ze'eiri establishes</b> – the dispute of Rabban Shimon ben Gamliel and the Rabbis as concerning the width of the water channel itself, and the Rabbis say that with three it is called a <i>karmelit</i>.",
+   "h": "9aa2202c"
+  },
+  "87b:9:2": {
+   "he": "ודרב דימי - דאמר אין כרמלית פחותה מד' תנאי היא:",
+   "en": "<b>And [the statement] of Rav Dimi</b> – who said there is no <i>karmelit</i> less than four, is a dispute of <i>tanna'im</i>.",
+   "h": "491d2e6c"
+  },
+  "87b:10:1": {
+   "he": "ותיהוי כי חורי כרמלית - האי אמה אפילו לית בה שיעור כרמלית ליתסר משום חורי כרמלית כי היכי דאמרינן במס' שבת (דף ז:) חורי רשות הרבים כרשות הרבים דמי כגון כותל הסמוך לרשות הרבים ויש בו חור וזרק ארבע אמות ונח שם חייב דחשיבי ליה הנחה ברה\"ר ה\"נ הואיל ויש בה שיעור כרמלית קודם שתכנס לעיר השתא נמי תיתסר דמכרמלית אתיא:",
+   "en": "<b>And let it be like the holes of a <i>karmelit</i></b> – this channel, even if it does not have the measure of a <i>karmelit</i>, let it be forbidden on account of the holes of a <i>karmelit</i>, just as we say in Tractate Shabbat (7b): \"The holes of the public domain are like the public domain\" – for example, a wall adjacent to the public domain that has a hole in it, and he threw four cubits and it came to rest there, he is liable, for they regard it as placing in the public domain. Here too, since it has the measure of a <i>karmelit</i> before it enters the town, now too let it be forbidden, since it comes from a <i>karmelit</i>.",
+   "h": "93c2ab32"
+  },
+  "87b:11:1": {
+   "he": "אין תורת חורין לכרמלית - דלא אחמירו ביה רבנן כולי האי:",
+   "en": "<b>There is no status of holes for a <i>karmelit</i></b> – for the Rabbis were not so stringent regarding it.",
+   "h": "beb761a6"
+  },
+  "87b:12:1": {
+   "he": "בסמוכה - כגון חור שבכותל הסמוך לקרפף יותר מבית סאתים:",
+   "en": "<b>Where it is adjacent</b> – for example, a hole in a wall adjacent to an enclosure larger than two <i>beit se'a</i>.",
+   "h": "f5ebf392"
+  },
+  "87b:12:2": {
+   "he": "במופלגת - שאין בה כשיעור אלא למרחק:",
+   "en": "<b>Where it is distant</b> – that it does not have the measure except at a distance.",
+   "h": "44e17918"
+  },
+  "87b:13:1": {
+   "he": "רבינא אמר - האי שיעורא דג' וד' דרבנן ורשב\"ג לא בשיעורא דאמה גופה ולא באגפיה ולהחליף:",
+   "en": "<b>Ravina said</b> – this measure of three and four of the Rabbis and Rabban Shimon ben Gamliel is not regarding the measure of the channel itself, nor regarding its banks and to exchange –",
+   "h": "e67085d4"
+  },
+  "87b:13:2": {
+   "he": "אלא דעבד לה ניפקי - מוצאות:",
+   "en": "<b>Rather, where he made openings for it</b> – outlets –",
+   "h": "18626ad5"
+  },
+  "87b:13:3": {
+   "he": "אפומה - בכניסה וביציאה והתחיל המחיצה סמוך לאגפיה בתוך אוגניה מכאן ומכאן ולא חיברה באמצע שיהו המים נכנסין ויוצאין דרך שם ואמרי רבנן דפחות מג' אמרינן לבוד אבל ג' לא אמרינן לבוד ואסור דפירצה היא:",
+   "en": "<b>At its mouth</b> – at the entrance and at the exit; and he began the partition next to its banks within its rims, from this side and that side, and did not join it in the middle, so that the water enters and exits that way. And the Rabbis say that with less than three we say <i>lavud</i>, but with three we do not say <i>lavud</i>, and it is forbidden, for it is a breach.",
+   "h": "456c8cc3"
+  },
+  "87b:14:1": {
+   "he": "ורבן שמעון לטעמיה - דאמר בפרק קמא פחות מד' לבוד:",
+   "en": "<b>And Rabban Shimon follows his own reasoning</b> – for he says in the first chapter: less than four is <i>lavud</i>.",
+   "h": "33e6b457"
+  },
+  "87b:15:1": {
+   "he": "מתני' אא\"כ עשו לה - כל סביבותיו או סביב הנקב ד' על ד' החקוק באמצעיתה דגוד אחית אמר להכשיר אע\"פ שהיא תלויה אבל כוף וגוד כחנניא בן עקביא לא אמר:",
+   "en": "<b>Mishna: Unless they made for it</b> – [a partition] all around it, or around the hole of four by four cut in its middle; for he says \"extend and lower\" to validate, even though it is hanging. But \"bend and extend,\" like Ḥananya ben Akavya, he does not say.",
+   "h": "a840ab08"
+  },
+  "87b:15:2": {
+   "he": "בין מלמטה - מחוברת לגזוזטרא מתחתיה:",
+   "en": "<b>Whether below</b> – joined to the balcony from beneath it.",
+   "h": "8760c4e5"
+  },
+  "87b:16:1": {
+   "he": "זו למעלה מזו - אפילו זו שלא כנגד זו ובלבד שלא תהא מופלגת מכנגדה במשך הכותל ארבעה כדאמר בגמרא:",
+   "en": "<b>One above the other</b> – even one not opposite the other, provided that it is not four distant from opposite it along the length of the wall, as it says in the Gemara.",
+   "h": "40717516"
+  },
+  "87b:16:2": {
+   "he": "שתיהן אסורות - למלאות בנקב העליונה עד שיערבו והתחתונה בנקב שלה אין צ\"ל שהיא אסורה דהא מכרמלית לרה\"י קא ממלא:",
+   "en": "<b>Both are forbidden</b> – to draw through the hole of the upper one, until they make an <i>eruv</i>. And the lower one, through its own hole – needless to say that it is forbidden, for he draws from a <i>karmelit</i> to a private domain.",
+   "h": "2e7bae94"
+  },
+  "87b:17:1": {
+   "he": "גמ' חוקק בה כו' - ואין צריך בה מחיצה אחרת דאמרינן כוף וגוד הואיל ויש עשרה לכל רוח לנקב:",
+   "en": "<b>Gemara: He cuts into it, etc.</b> – and it needs no other partition, for we say \"bend and extend,\" since there are ten on each side of the hole.",
+   "h": "8b918a7e"
+  },
+  "87b:19:1": {
+   "he": "ממלאין מים מגזוזטרא - שיש בה ד' אמות על ד' אמות:",
+   "en": "<b>They draw water from a balcony</b> – that is four cubits by four cubits.",
+   "h": "6bd00812"
+  },
+  "87b:19:2": {
+   "he": "וטומנין - פירותיהן בעצה פסולת קטנית ואף על פי שלקטו מן השדה בהשכמה והטל עליו אין מכשירין את הפירות כדמפרש לקמיה:",
+   "en": "<b>And they bury</b> – their produce in chaff – legume refuse. And even though they gathered it from the field early in the morning with the dew on it, it does not render the produce susceptible [to impurity], as he explains below.",
+   "h": "0e008e6c"
+  },
+  "87b:19:3": {
+   "he": "אלונטית - בגד שמסתפגין בו כשיוצאין מבית המרחץ:",
+   "en": "<b>A towel</b> – a cloth with which one dries oneself on leaving the bathhouse.",
+   "h": "fa5ad2a3"
+  },
+  "87b:20:1": {
+   "he": "השכים - קודם היום להביא פסולת תבואה מן השדה להטמין בו פירות אם לכך נתכוון להשכים שרוצה ונוח לו בטל שעליו והשכים עד שלא ייבש הרי הוא בכי יותן:",
+   "en": "<b>He rose early</b> – before daylight, to bring grain refuse from the field in which to bury produce: if he intended to rise early for this, that he wants and is pleased with the dew on it, and rose early before it dried, it is [in the category of] \"if it be put\" (Leviticus 11:38).",
+   "h": "945a331a"
+  }
+ },
+ "review": {
+  "86a:3:1": "Altfranzösisch קביליי״א als cheville gesetzt",
+  "86b:5:1": "Altfranzösisch טריציי״ר als trecier gesetzt – prüfen",
+  "86b:3:2": "Lesart („ה״ג“) am Ende",
+  "86b:10:4": "Lesart, Raschi verwirft andere Fassung",
+  "87a:4:1": "Geometrie (Brett am Balkon, Kerbe, Lavud) – Wiedergabe prüfen",
+  "87a:5:1": "Geometrie (aufrechtes Brett) – Wiedergabe prüfen",
+  "87a:6:1": "Geometrie (Brett in der Ecke) – Wiedergabe prüfen",
+  "87a:19:1": "lange Erklärung",
+  "87b:10:1": "lange Erklärung",
+  "87b:20:1": "Versverweis „כי יותן“ (Lev 11:38) ergänzt"
+ }
+}

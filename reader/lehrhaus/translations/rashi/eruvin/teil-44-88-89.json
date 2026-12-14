@@ -1,0 +1,553 @@
+{
+ "work": "rashi",
+ "masechet": "eruvin",
+ "teil": 44,
+ "range": "88-89",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-14",
+ "source": {
+  "title": "Rashi on Eruvin",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "88a:1:1": {
+   "he": "אנשי טבריא - בעלי מלאכה היו:",
+   "en": "<b>The people of Tiberias</b> – they were craftsmen.",
+   "h": "9d5aa1d1"
+  },
+  "88a:2:1": {
+   "he": "מסתפג אדם - ביום טוב ובשבת אם רחץ בצונן מסתפג באלונטית ואין חוששין שמא יסחוט:",
+   "en": "<b>A person may dry himself</b> – on a festival and on Shabbat, if he bathed in cold water, he may dry himself with a towel, and we are not concerned lest he wring it out.",
+   "h": "d0cd07ec"
+  },
+  "88a:2:2": {
+   "he": "לאוליירין - בלנין:",
+   "en": "<b>To the attendants</b> – bathhouse attendants.",
+   "h": "f3be4e6b"
+  },
+  "88a:2:3": {
+   "he": "על אותו דבר - סחיטה:",
+   "en": "<b>On account of that matter</b> – wringing.",
+   "h": "620e2809"
+  },
+  "88a:2:4": {
+   "he": "אף מביאה בידו - ואין חוששין שמא ישכח ויסחוט:",
+   "en": "<b>He may even bring it in his hand</b> – and we are not concerned lest he forget and wring it out.",
+   "h": "d7fb789c"
+  },
+  "88a:3:1": {
+   "he": "לא שנו - שמחיצה תלויה מתרת בגזוזטרא לרבנן אלא למלאות:",
+   "en": "<b>They taught [this] only</b> – that a hanging partition permits in a balcony according to the Rabbis – only for drawing.",
+   "h": "80e8d82c"
+  },
+  "88a:3:2": {
+   "he": "אבל לשפוך - שופכין בנקב למים. אסור מפני שהנהר מוליך השופכין חוץ למחיצת הגזוזטרא:",
+   "en": "<b>But to pour</b> – waste water through the hole into the water – it is forbidden, because the river carries the waste water outside the partition of the balcony.",
+   "h": "f07b01b1"
+  },
+  "88a:4:1": {
+   "he": "מה בין זה לעוקה - דתנן במתני' חצר שפחותה מארבע אמות אין שופכין לתוכה מים בשבת אא\"כ עשו לה עוקה גומא מחזקת סאתים ותני עלה אע\"פ שנתמלאה העוקה מבעוד יום שופכין לה מים בשבת ואף על פי שהמים יוצאין הימנה לרה\"ר:",
+   "en": "<b>What is the difference between this and a cavity?</b> – for we learned in the Mishna: \"A courtyard that is less than four cubits – one may not pour water into it on Shabbat unless they made a cavity for it,\" a pit holding two <i>se'a</i>; and it was taught concerning it: \"Even if the cavity was filled while it was still day, one may pour water into it on Shabbat,\" and even though the water goes out from it into the public domain.",
+   "h": "1dd0b304"
+  },
+  "88a:5:1": {
+   "he": "התם תיימי מיא - המים עשויין לכלות ולהבלע בקרקע הלכך כי שפיך אדעתא דליבלעו בדוכתייהו קא שפיך ואי נפקי לבר לאו מחשבתו להכי הוא ולא נתקיימה מחשבתו ושרי דאפילו איכוון איסור ממש ליכא דהא ברשות היחיד שפיך אבל הכא מידע ידיע דודאי נפקי ולא תיימי:",
+   "en": "<b>There, the water is absorbed</b> – the water is apt to be used up and absorbed into the ground. Therefore, when he pours, he pours with the intention that it be absorbed in its place; and if it goes outside, that is not his intention, and his intention was not fulfilled, and it is permitted. For even if he intended [it], there is no actual prohibition, since he pours in a private domain. But here it is known that it will certainly go out and not be absorbed.",
+   "h": "da027c32"
+  },
+  "88a:6:1": {
+   "he": "אפילו לשפוך נמי שרי - דאיהו לא איכפת ליה דליפקו לבראי אבל חצר הפחותה מארבע אמות ניחא ליה דליפוק לבר שלא ילכלך את חצרו הלכך בעי עוקה דבעוקה ניחא ליה דליבלעו:",
+   "en": "<b>Even to pour is also permitted</b> – for he does not care that it go outside. But [in] a courtyard less than four cubits, he wants it to go outside, so that he not dirty his courtyard; therefore a cavity is required, for with a cavity he wants it to be absorbed.",
+   "h": "8d3de9ad"
+  },
+  "88a:7:1": {
+   "he": "בסמוכה - שאינה רחוקה מתחתונה במשך הכותל ארבעה טפחים ואני שמעתי שאינה גבוהה ממנה עשרה ולא מצינו לשון הפלגה בתלמוד בגובה אלא במשך כדתנן במתניתין באנשי חצר ומרפסת ועוד לרב מה לי גבוהה או נמוכה הא איהו דאמר (לעיל עירובין ד' פג:) לזה בשלשול ולזה בזריקה שניהם אסורין ועוד מהא מתניתא מותבינן תיובתא לשמואל בפירקין לעיל [עירובין פד:] ואי רב גופיה כדקיימן בגו עשרה דהדדי אוקמה היכי מותיב לה ואביי דתרצה כגון דקיימן בגו עשרה דהדדי מאי חדושיה:",
+   "en": "<b>Where it is adjacent</b> – that it is not four handbreadths distant from the lower one along the length of the wall. And I heard [it explained] that it is not ten higher than it; but we have not found the expression \"distance\" in the Talmud regarding height, but only regarding length, as we learned in the Mishna concerning the residents of a courtyard and a balcony. Moreover, according to Rav, what difference does it make to me whether it is high or low? He is the one who said (above, Eruvin 83b): \"For this one by lowering and for that one by throwing – both are forbidden.\" And moreover, from this <i>baraita</i> we raise an objection to Shmuel above in our chapter (84b); and if Rav himself had established it as where they stand within ten of one another, how could he raise an objection from it? And Abaye, who answered \"for example, where they stand within ten of one another\" – what would be his novelty?",
+   "h": "a93f738a"
+  },
+  "88a:7:2": {
+   "he": "עליונה מותרת - כדאמרינן דאין תשמיש לתחתונה בעליונה אלא דרך אויר זריקת משך ארבעה טפחים ורב לטעמיה דאמר אין אדם אוסר על חבירו דרך אויר:",
+   "en": "<b>The upper one is permitted</b> – as we said, that the lower one has no use of the upper one except by way of the air, throwing across a length of four handbreadths; and Rav follows his own reasoning, for he said a person does not forbid his fellow by way of the air.",
+   "h": "1dcd273a"
+  },
+  "88a:9:1": {
+   "he": "יש גזל בשבת וחורבה מחזיר לבעלים - השתא ס\"ד דהכי קאמר מותר לגזול בשבת רשויות ולהשתמש בה בחורבתו של חבירו הסמוכה לו כי היכי דרגיל בה בחול הואיל וסתם חורבה אין הבעלים משתמשין בה כל כך קני לה האי בגזלתו כשאר גזלנים ונעשית רשותו וחורבה מחזיר לבעלים משמע על כרחו איסור שבת מחזירה לבעלים וצריך להחזירה ואין קנויה לו אלמא אסור להשתמש בה:",
+   "en": "<b>There is robbery on Shabbat, and the ruin he returns to the owners</b> – it now enters your mind that he means this: it is permitted to rob domains on Shabbat and to use the ruin of his fellow adjacent to him, as he is accustomed to on a weekday; since ordinarily the owners do not use a ruin so much, this one acquired it through his robbery like other robbers, and it became his domain. \"And the ruin he returns to the owners\" implies: against his will, the prohibition of Shabbat returns it to the owners, and he must return it, and it is not acquired by him. Evidently it is forbidden to use it.",
+   "h": "07ab1ece"
+  },
+  "88a:11:1": {
+   "he": "יש דין גזל - דין השבת גזלה נוהג ברשות של שבת דחורבה מחזיר הגזילה לבעלים ואסור להשתמש בה:",
+   "en": "<b>There is a law of robbery</b> – the law of returning a stolen object applies to a Shabbat domain, for the ruin returns the stolen object to the owners, and it is forbidden to use it.",
+   "h": "cea00f49"
+  },
+  "88a:12:1": {
+   "he": "אמאי אוסרת - הא רשותא דעליונה היא ותחתונה זו שלא כדין משתמשת בה בחול ואפ\"ה כיון דרגילה בה אסרה עלה:",
+   "en": "<b>Why does it forbid?</b> – it is the domain of the upper one, and this lower one uses it improperly on a weekday; and even so, since it is accustomed to it, it forbids it.",
+   "h": "9981806a"
+  },
+  "88a:13:1": {
+   "he": "שעשו - אותה מחיצה של עליונה בשותפות:",
+   "en": "<b>That they made</b> – that partition of the upper one in partnership.",
+   "h": "33eaba08"
+  },
+  "88a:14:1": {
+   "he": "א\"ה כי עשו - בני תחתונה לתחתונה אם יש להם שותפות בעליונה נמי אסרי עלה:",
+   "en": "<b>If so, when they made</b> – the residents of the lower one, for the lower one – if they have a partnership in the upper one, let them forbid it too.",
+   "h": "7e03ff32"
+  },
+  "88a:15:1": {
+   "he": "גלויי גליא דעתה - תחתונה לעליונה דסלקה נפשה בשבת מינה דהא מחיצה זו אינה נעשית אלא להיתר שבת:",
+   "en": "<b>It revealed its intention</b> – the lower one [revealed] to the upper one that it withdrew itself from it on Shabbat, for this partition is made only for the sake of permission on Shabbat.",
+   "h": "5bb6c8f5"
+  },
+  "88a:16:1": {
+   "he": "מתני' אין שופכין לתוכה מים כו' - מפרש לה בגמרא:",
+   "en": "<b>Mishna: One may not pour water into it, etc.</b> – it is explained in the Gemara.",
+   "h": "05fe19a4"
+  },
+  "88a:16:2": {
+   "he": "עוקא - גומא:",
+   "en": "<b>A cavity</b> – a pit.",
+   "h": "f18d6e9c"
+  },
+  "88a:16:3": {
+   "he": "סאתים - בגמ' מפרש טעמא דשעורא:",
+   "en": "<b>Two <i>se'a</i></b> – in the Gemara the reason for the measure is explained.",
+   "h": "77d78274"
+  },
+  "88a:16:4": {
+   "he": "מן הנקב ולמטה - שמחזיק סאתים החלל שלה:",
+   "en": "<b>From the hole downward</b> – that its space holds two <i>se'a</i>.",
+   "h": "d04197c9"
+  },
+  "88a:17:1": {
+   "he": "בין מבפנים - בין שעשה לעוקה בתוך החצר בין שעשאה ברה\"ר סמוך לחצר:",
+   "en": "<b>Whether inside</b> – whether he made the cavity inside the courtyard or made it in the public domain next to the courtyard.",
+   "h": "55014808"
+  },
+  "88a:17:2": {
+   "he": "אלא שמבחוץ צריך לקמור - לכסות פיה בנסרים שיפלו המים מידיו לתוך מקום פטור:",
+   "en": "<b>But outside he must vault it over</b> – to cover its opening with boards, so that the water falls from his hands into an exempt place.",
+   "h": "bd81bb99"
+  },
+  "88a:18:1": {
+   "he": "ביב - חריץ העשוי לקלח שופכין שבחצר לרה\"ר:",
+   "en": "<b>A drain</b> – a channel made to carry off the waste water of the courtyard to the public domain.",
+   "h": "f89306c0"
+  },
+  "88a:18:2": {
+   "he": "שהוא קמור במשך ארבע אמות ברה\"ר - קים לן בארבע אמות יש שיעור ליבלע בהם סאתים מים שאדם עשוי להסתפק בכל יום:",
+   "en": "<b>That is vaulted over for a length of four cubits in the public domain</b> – we know that in four cubits there is the measure for two <i>se'a</i> of water to be absorbed, which a person usually uses each day.",
+   "h": "e4737163"
+  },
+  "88a:18:3": {
+   "he": "שופכין לתוכו - דתיימי מיא ואי נמי לא תיימי דיש בו מים מבע\"י כיון דרוב ימות השנה עשוין ליבלע הכי נמי כי נפקי לבראי לאו להכי איכוון וכיון דלא נתקיימה מחשבתו שרי דאפילו מתכוין לאו איסורא דאורייתא איכא הכא דהא לאו ברה\"ר זריק להו איהו גופיה אלא מאיליהן יוצאין הלכך כי לא מיכוין שרי לכתחלה:",
+   "en": "<b>One may pour into it</b> – for the water is absorbed. And even if it is not absorbed, because there is water in it from while it was still day, since most days of the year it is apt to be absorbed, so too when it goes outside he did not intend it; and since his intention was not fulfilled, it is permitted. For even if he intends, there is no Torah prohibition here, since he himself does not throw it into the public domain; rather, it goes out by itself. Therefore, when he does not intend, it is permitted initially.",
+   "h": "74ad8385"
+  },
+  "88a:18:4": {
+   "he": "לא ישפוך על פי הביב - כלומר בתוך החריץ ואע\"פ שיש אורך מכאן עד יציאתו מאה אמה ויכולין ליבלע כיון דבגופיה קא שפיך מקלחי להדיא ובכח לרשות הרבים והרואה אומר ששופכן סמוך ליציאתו ובעי דליפקו כדאמר בגמ' גזרה שמא יאמרו צנורו של פלוני מקלח מים בשבת:",
+   "en": "<b>He may not pour at the mouth of the drain</b> – that is to say, into the channel; and even though there is a length of a hundred cubits from here to its exit, and it could be absorbed, since he pours into it itself, it flows directly and forcefully into the public domain, and an observer says that he pours it near its exit and wants it to go out. As it says in the Gemara: a decree lest they say, \"So-and-so's gutter is flowing with water on Shabbat.\"",
+   "h": "e80bdeb7"
+  },
+  "88a:19:1": {
+   "he": "דיוטאות - עליות וחצר פחותה מארבע אמות לפניהם ששופכין בה מימיהם:",
+   "en": "<b>Upper rooms</b> – upper stories with a courtyard less than four cubits in front of them, into which they pour their water.",
+   "h": "04f36054"
+  },
+  "88a:19:2": {
+   "he": "מקצתם - בני האחת עשו עוקה בחצר ובני האחת לא עשו:",
+   "en": "<b>Some of them</b> – the residents of one made a cavity in the courtyard and the residents of the other did not.",
+   "h": "865b426b"
+  },
+  "88a:20:1": {
+   "he": "גמ' מ\"ט - אחצר פחותה מארבע אמות קאי דמשמע הא ארבע אמות שרי:",
+   "en": "<b>Gemara: What is the reason?</b> – it refers to a courtyard less than four cubits, which implies that four cubits is permitted.",
+   "h": "07561f66"
+  },
+  "88a:20:2": {
+   "he": "אדם רוצה לזלפן - שראויה היא לזלף להרביץ עפרה שלא יעלה אבקה דבימות החמה מוקמינן לה למתני' לקמן בברייתא וכיון דרוצה לזלפן אי נמי שפיך להו ונפקי לא מתקיימא מחשבתו:",
+   "en": "<b>A person wants to sprinkle it</b> – for it is fit for sprinkling, to settle its dust so that it does not raise dust; for we establish the Mishna below, in a <i>baraita</i>, as [speaking of] the summer days. And since he wants to sprinkle it, even if he pours it and it goes out, his intention is not fulfilled.",
+   "h": "9d06dfb9"
+  },
+  "88b:1:1": {
+   "he": "פחות מד' - אינו ראוי לזלף ושופכן וכי נפקי מקיימא מחשבתו וגזור רבנן עליה דילמא אתי למישרי זריקה בהדיא לרה\"ר:",
+   "en": "<b>Less than four</b> – it is not fit for sprinkling, and he pours it [out], and when it goes out his intention is fulfilled; and the Rabbis decreed against it, lest he come to permit throwing directly into the public domain.",
+   "h": "c9eeefc8"
+  },
+  "88b:2:1": {
+   "he": "תיימי - מיא בד' אמות ראוין ליבלע סאתים הלכך אי נמי נפקי לבר לא מקיימא מחשבתו:",
+   "en": "<b>It is absorbed</b> – the water; in four cubits two <i>se'a</i> are fit to be absorbed. Therefore, even if it goes outside, his intention is not fulfilled.",
+   "h": "c51b18e6"
+  },
+  "88b:3:1": {
+   "he": "דאריך וקטין - כגון שישנה ח' אמות על שתים דאיכא קרקע כשיעור ד' מרובעות ויש מקום להבלע סאתים אבל לזלף אינה ראויה (לרב) אסור לשפוך בלא עוקה לר' זירא לא בעי עוקה ובין למר ובין למר ד' אמות דמתני' באורך וברוחב משמע דאי לא יהיב שיעורא נמי לפותיא אין כאן שיעור מפורש כלום ומשמע אפילו רחבה משהו וליכא לאוקומי בה טעמא:",
+   "en": "<b>Where it is long and narrow</b> – for example, where it is eight cubits by two, so that there is ground of the measure of four square [cubits], and there is room for two <i>se'a</i> to be absorbed, but it is not fit for sprinkling. According to Rav, it is forbidden to pour without a cavity; according to Rabbi Zeira, a cavity is not required. And according to both one master and the other, the four cubits of the Mishna imply in length and in width; for if he did not give a measure for the width too, there is no explicit measure here at all, and it would imply even if it is a minimal width, and one could not establish any reason for it.",
+   "h": "eb0c9f40"
+  },
+  "88b:4:1": {
+   "he": "תנן החצר ואכסדרה מצטרפין לד' אמות - לפוטרה מן העוקה קס\"ד באכסדרה העומדת חוץ לחצר כנגד אחד מן המקצועות ומצטרפת להשלים השיעור אלמא טעמא כדי שיהא שם שיעור לבליעת המים הוא דהא הכא לאו ד' מרובעות נינהו דליתחזו לזלף:",
+   "en": "<b>We learned: The courtyard and the portico combine for four cubits</b> – to exempt it from a cavity. It was presently assumed [that it speaks] of a portico standing outside the courtyard opposite one of its corners, and it combines to complete the measure. Evidently the reason is so that there be there a measure for the absorption of the water, for here they are not four square, that it should be fit for sprinkling.",
+   "h": "a22ec117"
+  },
+  "88b:5:1": {
+   "he": "באכסדרה מהלכת על פני כל החצר - כגון חצר ארבע על שתים ואכסדרה מהלכת על פני כולה להשלים ד' על ד':",
+   "en": "<b>Of a portico running along the entire courtyard</b> – for example, a courtyard four by two, and the portico runs along all of it, to complete four by four.",
+   "h": "a65f1d17"
+  },
+  "88b:6:1": {
+   "he": "ד' אמות על ד' אמות - גרס בברייתא אלמא מרובעות בעינן:",
+   "en": "<b>Four cubits by four cubits</b> – he reads in the <i>baraita</i>. Evidently we require square ones.",
+   "h": "a661a80f"
+  },
+  "88b:7:1": {
+   "he": "הא מני רבנן היא - דלא שרו ליה משום שיעור מקום בליעת המים כדתנן במתני' אפילו ביב מאה אמה לא ישפוך לתוכו אלא על הגג או על החצר אלמא טעמא דידהו משום זילוף הוא וגבי ביב מגלי דעתיה דקא שפיך דלאו בר זילוף הוא ורישא דמתניתין ר\"א בן יעקב היא דאמר טעמא משום שיעור מקום לבליעה כדתנן ביב שהוא קמור ד' אמות:",
+   "en": "<b>Whose is this? It is the Rabbis'</b> – who do not permit it on account of the measure of a place for the absorption of the water, as we learned in the Mishna: \"Even a drain of a hundred cubits, he may not pour into it, but [only] on the roof or on the courtyard.\" Evidently their reason is on account of sprinkling; and regarding a drain he reveals his intention that he pours, for it is not fit for sprinkling. And the first clause of the Mishna is Rabbi Eliezer ben Yaakov, who says the reason is on account of the measure of a place for absorption, as we learned: \"A drain that is vaulted over for four cubits.\"",
+   "h": "6e7763b2"
+  },
+  "88b:8:1": {
+   "he": "ומאי דוחקיה דרבי זירא - לפרושי מתני' משום דתיימי מיא ושרי ליה באריך וקטין ומיבעי ליה לאוקומי כר\"א לוקמה דבעיא ד' אמות מרובעות ומשום זילוף וכרבנן:",
+   "en": "<b>And what forced Rabbi Zeira</b> – to explain the Mishna as [being] because the water is absorbed, and to permit it [where it is] long and narrow, so that he needs to establish it according to Rabbi Eliezer? Let him establish it as requiring four square cubits, on account of sprinkling, and according to the Rabbis.",
+   "h": "376a35b9"
+  },
+  "88b:8:2": {
+   "he": "שהיא פחותה - משמע שחסר שיעורה הא יש בה שיעור ד' אמות על ד' אמות לא שנא בריבוע ולא שנא באריך וקטין שרי:",
+   "en": "<b>That is less</b> – implies that its measure is lacking; but if it has the measure of four cubits by four cubits, whether square or long and narrow, it is permitted.",
+   "h": "c1fa5138"
+  },
+  "88b:8:3": {
+   "he": "ליתני חצר שאינה ד' על ד' אמות - דמשמע שאינה עשויה בריבוע זה ואפילו יש בה כשיעור:",
+   "en": "<b>Let it teach: \"a courtyard that is not four by four cubits\"</b> – which implies that it is not made in this square [shape], even if it has the measure.",
+   "h": "c39777be"
+  },
+  "88b:13:1": {
+   "he": "מתני' - דקתני לרבנן אבל שופך הוא על הגג והן יורדין לביב כלומר לצנור החקוק בו:",
+   "en": "<b>The Mishna</b> – which teaches according to the Rabbis: \"But he may pour on the roof, and it goes down to the drain,\" that is to say, to the gutter carved in it.",
+   "h": "5181e3b4"
+  },
+  "88b:13:2": {
+   "he": "דלא כחנניא - דלדידיה בחצר שרי בגג אסור גגין שלהן לא היו משופעין אלא חלקין כעין עליות שלנו וטחין אותו בטיח מעזיבה וחוקקין צנורות לקלח גשמים ושופכין השופכין שם:",
+   "en": "<b>Is not like Ḥananya</b> – for according to him, in a courtyard it is permitted, on a roof it is forbidden. Their roofs were not sloped but flat, like our upper stories, and they plastered it with a plaster of mortar, and carved gutters to carry off rainwater, and they would pour the waste water there.",
+   "h": "f44394bc"
+  },
+  "88b:14:1": {
+   "he": "במה דברים אמורים - דצריך עוקה:",
+   "en": "<b>In what case are these words said</b> – that a cavity is required?",
+   "h": "6a04e788"
+  },
+  "88b:14:2": {
+   "he": "שיבלעו במקומן - ולא איכפת ליה דליפקו דבלאו הכי חצרו מטונפת ועומדת מפני הגשמים:",
+   "en": "<b>That they be absorbed in their place</b> – and he does not care that they go out, for even without this his courtyard is in any case dirtied because of the rain.",
+   "h": "210ad6a3"
+  },
+  "88b:16:1": {
+   "he": "א\"ל אביי והרי שופכין - הנשפכין לו לביב ארוך מאה אמה שיש בו שיעור להיבלע בו וקא אמרו רבנן במתניתין לא ישפוך להנך דביב קרי שופכין סתמא ולהנך דחצר קרי מים לפי שפעמים הוא מזלפן:",
+   "en": "<b>Abaye said to him: But there is waste water</b> – which is poured into a drain a hundred cubits long, which has the measure for it to be absorbed, and yet the Rabbis said in the Mishna that he may not pour. For regarding those of the drain it says \"waste water\" without qualification, and regarding those of the courtyard it says \"water,\" because sometimes he sprinkles them.",
+   "h": "b9e56b0c"
+  },
+  "88b:16:2": {
+   "he": "התם - בימות הגשמים למאי ניחוש אי משום דניחא ליה דניפקו משום קלקול חצרו:",
+   "en": "<b>There</b> – in the rainy season, of what should we be concerned? If because he wants them to go out on account of the damage to his courtyard –",
+   "h": "77c811e0"
+  },
+  "88b:16:3": {
+   "he": "הא מקלקלא וקיימא - בגשמים:",
+   "en": "<b>It is already damaged</b> – by the rain.",
+   "h": "c9f8051e"
+  },
+  "88b:16:4": {
+   "he": "אי משום שלא יאמרו - ואתי למעבד בימות החמה אי נמי אתי למימר שרי לזרוק בהדיא לרה\"ר דמה לי בצנור ומה לי ברה\"ר ממש האי נמי להכי מתכוון להא ליכא למיחש דסתם צנורות בימות הגשמים מקלחין הן ואמרו מי גשמים נינהו אבל גבי ביב בימות החמה אע\"ג דיש בו שיעור ואדם רוצה שיבלעו במקומן איכא למיחש שמא יאמרו:",
+   "en": "<b>If because lest they say</b> – and he will come to do so in the summer days, or else he will come to say it is permitted to throw directly into the public domain, for what difference does it make to me whether through a gutter or actually into the public domain, since this too he intends for this – there is no concern about this. For ordinary gutters in the rainy season flow, and they will say it is rainwater. But regarding a drain in the summer days, even though it has the measure and a person wants them to be absorbed in their place, there is concern lest they say.",
+   "h": "e9affe60"
+  },
+  "88b:17:1": {
+   "he": "מחזיק סאה - עוקה נותנין לו רשות להסתפק ולשפוך סאה והאי דקאמרי לעיל שופך ושונה ואינו נמנע ס\"ל לר\"נ בעוקה קטנה ושיעור מדתה קאמר תנא דברייתא דשרי:",
+   "en": "<b>It holds a <i>se'a</i></b> – [for] a cavity, we give him permission to use and pour a <i>se'a</i>. And as for what they said above, \"he pours and pours again and does not refrain,\" Rav Naḥman holds that [it speaks of] a small cavity, and the <i>tanna</i> of the <i>baraita</i> states the measure of its size that he permits.",
+   "h": "aeda21a7"
+  },
+  "88b:19:1": {
+   "he": "התם למאי ניחוש לה - אי נמי אתי למיתב סאתים לא איכפת לן דהא הוא גופיה לא יליף מינה חורבה למימר כי היכי דשרי ליה לשפוך בעוקה זו כדי לצאת לחוץ ה\"נ שרי למשדינהו לבראי דהא לא מקיימא מחשבתו ולא ניחא ליה דליפקו מיא דהא חצרו מקלקלא וקיימא:",
+   "en": "<b>There, of what should we be concerned?</b> – even if he comes to put two <i>se'a</i>, we do not care, for he himself will not learn from it a corruption, to say: just as it is permitted to him to pour into this cavity so that it goes outside, so too it is permitted to throw it outside. For his intention is not fulfilled, and he does not want the water to go out, since his courtyard is in any case damaged.",
+   "h": "9cc84ac7"
+  },
+  "88b:19:2": {
+   "he": "ואי משום שמא יאמרו - הרואים הרי צנורו של פלוני כו' וסבורין שהוא מתכוון לכך:",
+   "en": "<b>And if because lest they say</b> – those who see: \"Behold, So-and-so's gutter, etc.,\" and think that he intends this.",
+   "h": "79dbc773"
+  },
+  "88b:19:3": {
+   "he": "סתם צנורות כו' - ומיהו לכתחלה לא שרינן ליה טפי משיעורא:",
+   "en": "<b>Ordinary gutters, etc.</b> – but nevertheless, initially we do not permit him more than the measure.",
+   "h": "3d7b11dd"
+  },
+  "88b:20:1": {
+   "he": "אמר אביי הלכך - כיון דליכא למיחש למידי:",
+   "en": "<b>Abaye said: Therefore</b> – since there is nothing to be concerned about –",
+   "h": "1d815bd9"
+  },
+  "88b:20:2": {
+   "he": "אפילו כור וכוריים - קא שרי תנא דברייתא:",
+   "en": "<b>Even a <i>kor</i> or two <i>kor</i></b> – the <i>tanna</i> of the <i>baraita</i> permits.",
+   "h": "9b21e84f"
+  },
+  "88b:21:1": {
+   "he": "ואפילו עירבו - שתי העליות דליכא למיחש אי שרי להו להני ע\"י עוקא דהנך אתי לאפוקי מאני מן הבתים ולהורידן לחצר בהדיא עד שפת העוקה ברגליהם וקא מטלטל בחצר דלא מיערב אפילו הכי אסור:",
+   "en": "<b>And even if they made an <i>eruv</i></b> – the two upper stories, so that there is [no] concern if we permit those by means of the cavity of these, lest they come to take vessels out of the houses and bring them down directly into the courtyard up to the edge of the cavity on their feet, and he would be carrying in a courtyard in which no <i>eruv</i> was made – even so, it is forbidden.",
+   "h": "afbe3c18"
+  },
+  "88b:22:1": {
+   "he": "משום נפישא דמיא - דיש כאן ארבע סאים לשני בתים:",
+   "en": "<b>Because of the abundance of water</b> – for there are here four <i>se'a</i> for two houses.",
+   "h": "e95b25a0"
+  },
+  "88b:22:2": {
+   "he": "גיסטרא - כלי חרס שנסדק ונתנו שם חציו לקבל המים להכי נקט גיסטרא דלא חזיא לתשמישא אחרינא:",
+   "en": "<b>A shard</b> – an earthenware vessel that cracked, and they placed half of it there to receive the water. Therefore he mentioned a shard, which is not fit for any other use.",
+   "h": "13658112"
+  },
+  "88b:22:3": {
+   "he": "בריכה - חריץ רחב כעין ביבר שעושין לדגים:",
+   "en": "<b>A pool</b> – a wide trench, like a pond that one makes for fish.",
+   "h": "60810b9b"
+  },
+  "88b:22:4": {
+   "he": "עריבה - ספינה קטנה:",
+   "en": "<b>A trough</b> – a small boat.",
+   "h": "e79d6dca"
+  },
+  "89a:2:1": {
+   "he": "הכי גרסינן דלמא אתי לאפוקי מיא במאני דבתים להכא - לשפת העוקה לשפוך לתוכה:",
+   "en": "<b>This is the reading: \"Perhaps he will come to take water out in the vessels of the houses to here\"</b> – to the edge of the cavity, to pour into it.",
+   "h": "498c0ce5"
+  },
+  "89a:4:1": {
+   "he": "מתני' כל גגות העיר רשות אחת - ואף על פי שדיורין חלוקין למטה לשני בני אדם הגגות שאין תשמישן תדיר אין בהם חילוק רשות וכלים ששבתו בגג זה מותרין להוציאם לזה:",
+   "en": "<b>Mishna: All the roofs of the town are one domain</b> – and even though the residents are divided below between two people, the roofs, whose use is not constant, have no division of domain; and vessels that rested on this roof may be taken out to that one.",
+   "h": "6fe9d326"
+  },
+  "89a:4:2": {
+   "he": "ובלבד שלא יהא גג גבוה - מחבירו עשרה דאם חלוק מהן בגובה י' אסור לטלטל ממנו לגגין וטעמא מפרש בגמ':",
+   "en": "<b>Provided that no roof is higher</b> – than its fellow by ten. For if it is separated from them by a height of ten, it is forbidden to carry from it to the roofs; and the reason is explained in the Gemara.",
+   "h": "72b6279e"
+  },
+  "89a:4:3": {
+   "he": "וחכ\"א כל אחד ואחד רשות לעצמו - ואם לא עירבו דיורין של מטה אסור לטלטל מזה לזה:",
+   "en": "<b>And the Sages say: Each and every one is a domain unto itself</b> – and if the residents below did not make an <i>eruv</i>, it is forbidden to carry from one to another.",
+   "h": "61ab2452"
+  },
+  "89a:5:1": {
+   "he": "ר' שמעון - מיקל מכולם ואמר חצירות וגגות וקרפיפות שאינן יותר מבית סאתים הואיל וכולם אין תשמישן מיוחד ותדיר רשות אחת הן ומטלטלין מזה לזה אפילו מחצר של רבים לחצר רבים בלא עירוב ולית ליה לר\"ש עירובי חצירות אלא משום היתר כלי הבית:",
+   "en": "<b>Rabbi Shimon</b> – is the most lenient of all, and says: courtyards, roofs, and enclosures that are not larger than two <i>beit se'a</i>, since none of them has a designated and constant use, are one domain, and one may carry from one to another, even from a courtyard belonging to many to a courtyard belonging to many, without an <i>eruv</i>. And Rabbi Shimon holds of the <i>eruv</i> of courtyards only for permitting the vessels of the house.",
+   "h": "6b3f1e8e"
+  },
+  "89a:5:2": {
+   "he": "לכלים ששבתו בתוכן - כלים ששבתו באחד מהן מוציאין אותן מזה לזה:",
+   "en": "<b>For vessels that rested within them</b> – vessels that rested in one of them, one may take them out from one to another.",
+   "h": "b5f6c31f"
+  },
+  "89a:5:3": {
+   "he": "אבל לא לכלים ששבתו בתוך הבית - והביאום לחצירן ע\"י שעירבו בני החצר אסור להוציאן מחצירו לחצר אחרת אם לא עירבו ב' החצירות יחד:",
+   "en": "<b>But not for vessels that rested within the house</b> – and they brought them into their courtyard by virtue of the residents of the courtyard having made an <i>eruv</i>: it is forbidden to take them out from his courtyard to another courtyard, if the two courtyards did not make an <i>eruv</i> together.",
+   "h": "cecede70"
+  },
+  "89a:8:1": {
+   "he": "גמ' כל מקום שאתה מוצא שתי רשויות - שעומדת כל אחת לבדה:",
+   "en": "<b>Gemara: Wherever you find two domains</b> – each of which stands by itself –",
+   "h": "21b90b16"
+  },
+  "89a:8:2": {
+   "he": "והן רשות אחת - שם אחת להן ששתיהן רשות היחיד:",
+   "en": "<b>And they are one domain</b> – they have one name, for both are a private domain –",
+   "h": "6cc06985"
+  },
+  "89a:8:3": {
+   "he": "כגון עמוד - גבוה עשרה בחצר:",
+   "en": "<b>For example, a pillar</b> – ten high, in a courtyard.",
+   "h": "04cf9edf"
+  },
+  "89a:8:4": {
+   "he": "אסור לכתף עליו - מן החצר ואע\"פ שרשות חצר עולה עד לרקיע:",
+   "en": "<b>It is forbidden to shoulder on it</b> – from the courtyard, even though the domain of the courtyard rises up to the sky.",
+   "h": "ed2f07d0"
+  },
+  "89a:8:5": {
+   "he": "גזירה משום תל גבוה י' - ברה\"ר דהוה רה\"י דלא ליתי לכתופי עליה:",
+   "en": "<b>A decree on account of a mound ten high</b> – in the public domain, which is a private domain, lest he come to shoulder on it.",
+   "h": "2bcf969d"
+  },
+  "89a:10:1": {
+   "he": "אמת הריחים - כל בנין העמדת הריחים מקום מושבן קרי ליה אמת הריחים:",
+   "en": "<b>The mill base</b> – the entire structure on which the millstones stand, the place where they sit, is called the mill base.",
+   "h": "5600ddb7"
+  },
+  "89a:10:2": {
+   "he": "הואיל ואדם קובע להן מקום - דדמו לתל:",
+   "en": "<b>Since a person fixes a place for them</b> – so that they resemble a mound.",
+   "h": "bf13f4c1"
+  },
+  "89a:11:1": {
+   "he": "ואמר רב יהודה - לקמן בפירקין:",
+   "en": "<b>And Rav Yehuda said</b> – below in our chapter.",
+   "h": "6e860211"
+  },
+  "89a:11:2": {
+   "he": "כשתימצי לומר - כשתדקדק בדבריהם תמצא כן:",
+   "en": "<b>When you get to the bottom of it</b> – when you examine their words closely you will find so.",
+   "h": "7aa2ca13"
+  },
+  "89a:11:3": {
+   "he": "חצירות רשות לעצמן - ומטלטלין מחצר של רבים לחצר של רבים בלא עירוב וכן של יחיד דכי היכי דאמר ר' מאיר גגות רשות אחת הן שמעינן מינה דחצירות נמי רשות אחת שהרי אין תשמישן מיוחד כבתים ודמו לגגין אבל מגג לחצר לא כדקתני ובלבד שלא יהא גג גבוה מחבירו י' וכל שכן מגג לחצר:",
+   "en": "<b>Courtyards are a domain unto themselves</b> – and one may carry from a courtyard belonging to many to a courtyard belonging to many without an <i>eruv</i>, and likewise those of an individual. For just as Rabbi Meir said the roofs are one domain, we learn from it that courtyards too are one domain, since their use is not designated like houses, and they resemble roofs. But from a roof to a courtyard, no, as it teaches: \"Provided that no roof is higher than its fellow by ten,\" and all the more so from a roof to a courtyard.",
+   "h": "1e79d704"
+  },
+  "89a:12:1": {
+   "he": "מאי לאו - הא דקאמרינן חצירות רשות לעצמן דשרי לטלטולי דרך כותל ולא גזר משום תל אלמא גג גבוה ונמוך טעמא אחרינא הוא וקרפף אם יש יותר מבית סאתים (הן) מטלטלין מזה לזה תוך ד' ואי של בית סאתים מטלטלין טלטול גמור אבל מהן לחצירות לא דלא דמו לחצירות דחצירות רשות שותפות וקרפף רה\"י:",
+   "en": "<b>Is it not</b> – this that we said, \"courtyards are a domain unto themselves,\" that it is permitted to carry by way of the wall, and he did not decree on account of a mound? Evidently [the case of] a high and a low roof has another reason. And an enclosure – if it is larger than two <i>beit se'a</i>, one may carry from one to another within four [cubits]; and if it is of two <i>beit se'a</i>, one may carry fully. But from them to the courtyards, no, for they do not resemble courtyards: courtyards are a domain of partnership, and an enclosure is a private domain.",
+   "h": "dd93ce72"
+  },
+  "89a:14:1": {
+   "he": "רב אמר אין מטלטלין - לרבנן בגג הסמוך לחבירו:",
+   "en": "<b>Rav said: One may not carry</b> – according to the Rabbis, on a roof adjacent to its fellow –",
+   "h": "3f0d2ce5"
+  },
+  "89a:14:2": {
+   "he": "אלא בד' אמות - דכיון דלרבנן כל אחד רשות לעצמו והן פרוצין זה לזה אוסרין זה על זה דה\"ל רשות פרוצה במלואה למקום האסור לה:",
+   "en": "<b>Except within four cubits</b> – for since according to the Rabbis each one is a domain unto itself, and they are breached into one another, they forbid one another, for it is a domain breached along its entire width into a place forbidden to it.",
+   "h": "16df5532"
+  },
+  "89a:14:3": {
+   "he": "מותר לטלטל בכולו - שמחיצות המבדילות למטה מן הדיורין אמרינן גוד אסקינהו למעלה ויפרידו ביניהן:",
+   "en": "<b>It is permitted to carry in all of it</b> – for regarding the partitions that separate below between the residents, we say \"extend [them] and raise them up,\" and they separate between them.",
+   "h": "17a0dc44"
+  },
+  "89a:15:1": {
+   "he": "במחיצות הניכרות - שאין הבתים מחוברין ויש אויר ביניהם ומחיצות הבתים נראין לעומדין על הגג כשמסתכלין תחת רגליהם:",
+   "en": "<b>With noticeable partitions</b> – that the houses are not joined, and there is air between them, and the partitions of the houses are visible to those standing on the roof when they look beneath their feet.",
+   "h": "fbb024fd"
+  },
+  "89a:15:2": {
+   "he": "כולי עלמא לא פליגי - דאמרינן בהו גוד אסיק דדמו לעמוד ברשות הרבים דהוי רשות היחיד משום גוד אסיק משוך והעלה:",
+   "en": "<b>Everyone agrees</b> – that we say regarding them \"extend and raise up,\" for they resemble a pillar in the public domain, which is a private domain on account of \"extend and raise up\" – draw out and raise up.",
+   "h": "557996e8"
+  },
+  "89a:15:3": {
+   "he": "כי פליגי בשאין המחיצות ניכרות - שהגגין מחוברין יחד ומכסין המחיצות שבין הדיורין:",
+   "en": "<b>When they disagree is where the partitions are not noticeable</b> – that the roofs are joined together and cover the partitions between the residents.",
+   "h": "eef806e1"
+  },
+  "89a:16:1": {
+   "he": "לא אמרינן גוד אסיק - בכי האי גוונא:",
+   "en": "<b>We do not say \"extend and raise up\"</b> – in such a case.",
+   "h": "0f1e2c17"
+  },
+  "89b:1:1": {
+   "he": "רשות לעצמו - קא סלקא דעתך כל אחד יטלטל בגגו משמע:",
+   "en": "<b>A domain unto itself</b> – it was presently assumed [that this] implies each one may carry on his own roof.",
+   "h": "ce11b104"
+  },
+  "89b:3:1": {
+   "he": "והני דבי שמואל תנו - אית מתניתא בידייהו דמותבי מינה תיובתא לדבי רב דקתני אין להן לכל אחד אלא גגו דמשמע דלא יטלטלו אלא בגגו הא בגגו יטלטלו:",
+   "en": "<b>And these of the school of Shmuel taught</b> – they have a <i>baraita</i> in their hands from which they raise an objection to the school of Rav, which teaches: \"Each one has only his own roof,\" which implies that they may carry only on his own roof – but on his own roof they may carry.",
+   "h": "d31d0de5"
+  },
+  "89b:5:1": {
+   "he": "לא שמיע לי הא שמעתא - דשמואל דנימא גוד אסיק במחיצות כי הני שאין ניכרות:",
+   "en": "<b>I have not heard this teaching</b> – of Shmuel, that we should say \"extend and raise up\" regarding partitions such as these, which are not noticeable.",
+   "h": "ba62307c"
+  },
+  "89b:5:2": {
+   "he": "גג גדול סמוך לקטן - גדול עודף עליו לכאן ולכאן:",
+   "en": "<b>A large roof adjacent to a small one</b> – the large one extends beyond it on this side and on that side.",
+   "h": "b397cb76"
+  },
+  "89b:5:3": {
+   "he": "הגדול מותר - לטלטל בו דיורין שבו ואפילו לרב דהא מחיצות של מטה שישנן בעודפו לכאן ולכאן מחיצות הניכרות הן וגוד אסקינהו ואית להו גיפופי והך פירצה שכנגד הקטן פתחא הוי לגדול ואין קטן אוסר עליו דהוי כשתי חצירות ופתח ביניהם:",
+   "en": "<b>The large one is permitted</b> – for its residents to carry on it, even according to Rav. For the partitions below that are in its excess on this side and on that side are noticeable partitions, and [we say] \"extend and raise them up,\" and they have side-pieces; and this breach opposite the small one is a doorway for the large one, and the small one does not forbid it, for it is like two courtyards with a doorway between them.",
+   "h": "4911fdbb"
+  },
+  "89b:5:4": {
+   "he": "אבל קטן אסור - דלדידיה הוי מלואו ולאו פתחא הוא ואסרי עליה בני גדול:",
+   "en": "<b>But the small one is forbidden</b> – for to it it is its entire width, and not a doorway, and the residents of the large one forbid it.",
+   "h": "6c3ca39a"
+  },
+  "89b:6:1": {
+   "he": "שיש דיורין על זה ועל זה - שעוברין כל שעה מזה לזה הלכך ליכא למימר גוד אסיק במחיצה התחתונה שביניהם מפני שנדסרת היא:",
+   "en": "<b>Where there are residents on this one and on that one</b> – who pass at all times from one to the other. Therefore one cannot say \"extend and raise up\" regarding the lower partition between them, because it is trampled.",
+   "h": "510ed167"
+  },
+  "89b:7:1": {
+   "he": "אבל אין בהן דיורים - אמרינן בה גוד אסיק ומותר אף הקטן אלמא אף במחיצה שאינה ניכרת אית ליה לשמואל גוד אסיק דאי לאו דמחוברין הן אין דריסה מזה לזה:",
+   "en": "<b>But if there are no residents on them</b> – we say regarding it \"extend and raise up,\" and even the small one is permitted. Evidently, even regarding a partition that is not noticeable, Shmuel holds \"extend and raise up\"; for if they were not joined, there would be no passage from one to the other.",
+   "h": "f2ab3830"
+  },
+  "89b:8:1": {
+   "he": "שיש מחיצה על זה ועל זה - כל סביבותיהן חוץ מכנגד חבורן דהשתא מישתרי גדול בגיפופי:",
+   "en": "<b>Where there is a partition on this one and on that one</b> – all around them, except opposite their junction; for now the large one becomes permitted by the side-pieces.",
+   "h": "39e813a4"
+  },
+  "89b:8:2": {
+   "he": "אבל אין מחיצה לא לכאן ולא לכאן שניהן אסורין - דקטן נמי אסר אגדול דהואיל ולא הוו גיפופי ממש אלא על ידי גוד אסיק לא הוו גיפופי לשוויה פתחא לגביה דפתחא דמינכר בעינן וכה\"ג לא עבדי אינשי:",
+   "en": "<b>But if there is no partition, neither here nor there, both are forbidden</b> – for the small one too forbids the large one. Since there are no real side-pieces, but only by means of \"extend and raise up,\" they are not side-pieces to make it a doorway relative to it; for we require a noticeable doorway, and people do not make it in such a manner.",
+   "h": "2917facf"
+  },
+  "89b:9:1": {
+   "he": "אי אמרי לכו דיורין - אם הזכרתי לכם שום דירה בדבר כך אמרתי לכם רב יוסף חלה ושכח תלמודו:",
+   "en": "<b>If I told you \"residents\"</b> – if I mentioned to you any dwelling in the matter, this is what I told you. Rav Yosef fell ill and forgot his learning.",
+   "h": "c5a3bae3"
+  },
+  "89b:9:2": {
+   "he": "לא שנו - דקטן אסור בין לדיורי קטן בין לדיורי גדול אלא שיש מחיצה ראויה לדירה כלומר מחיצה קבוע וקיימא דתרוייהו גלו דעתייהו דבעו אשתמושי כל חד בדידיה הלכך גדול מותר בשלו דפתחא הוא ולא אסר קטן עלייהו וקטן אסור לשניהם משום דנפרץ במלואו לגדול ואסרי עליה בני גדול ולדידהו נמי לא מישתרי דכיון דעבד ליה מריה מחיצה קבועה לא סליק נפשיה מיניה ולא אחלי לגבייהו:",
+   "en": "<b>They taught [this] only</b> – that the small one is forbidden, both to the residents of the small one and to the residents of the large one, only where there is a partition fit for dwelling, that is to say, a partition fixed and permanent, so that both revealed their intention that each one wants to use his own. Therefore the large one is permitted in its own, for it is a doorway, and the small one does not forbid them; and the small one is forbidden to both, because it is breached along its entire width into the large one, and the residents of the large one forbid it. And for them too it does not become permitted, for since its owner made a fixed partition for it, he did not withdraw himself from it and did not cede it to them.",
+   "h": "31af9220"
+  },
+  "89b:10:1": {
+   "he": "סלוקי סליקו נפשייהו - בני קטן מגגו ואחליה לבני גדול:",
+   "en": "<b>They withdrew themselves</b> – the residents of the small one, from their roof, and ceded it to the residents of the large one.",
+   "h": "71beb288"
+  },
+  "89b:11:1": {
+   "he": "הותר בכל הגגין - ואפילו לרבנן דכיון דאינהו לא עביד סולם סליקו נפשייהו ואחלינהו לגביה:",
+   "en": "<b>It became permitted in all the roofs</b> – even according to the Rabbis. For since they did not make a ladder, they withdrew themselves and ceded them to him.",
+   "h": "e2f6f3e7"
+  },
+  "89b:12:1": {
+   "he": "בנה עלייה - והקיף כל גגו מחיצות לעלייה:",
+   "en": "<b>He built an upper story</b> – and surrounded his entire roof with partitions for the upper story.",
+   "h": "34dd50b4"
+  },
+  "89b:12:2": {
+   "he": "דקה - פתח קטן פתוח לצד הגגין:",
+   "en": "<b>A small door</b> – a small doorway open toward the roofs.",
+   "h": "27d3b54c"
+  },
+  "89b:12:3": {
+   "he": "הותר בכולן - דגלי דעתיה דקא מחזיק בהו והם לא הקפידו לעשות כן אחלינהו לגביה:",
+   "en": "<b>It became permitted in all of them</b> – for he revealed his intention that he is taking possession of them, and they did not object to do likewise; they ceded them to him.",
+   "h": "8b23be23"
+  },
+  "89b:13:1": {
+   "he": "פעמים שהדקה לאיסור - ואפילו לרבי מאיר דמשוי כל הגגות רשות אחת אסור בהן:",
+   "en": "<b>Sometimes the small door is for prohibition</b> – and even according to Rabbi Meir, who makes all the roofs one domain, it is forbidden in them.",
+   "h": "3b8a0e60"
+  },
+  "89b:13:2": {
+   "he": "דעבדה להדי תרביציה - שפתח לצד גינתו ומחיצה של צד הגגין הניח סתומה:",
+   "en": "<b>Where he made it toward his garden</b> – that he opened toward his garden, and the partition on the side of the roofs he left closed.",
+   "h": "e35b20c8"
+  }
+ },
+ "review": {
+  "88a:7:1": "Raschi verwirft eine gehörte Erklärung mit drei Einwänden",
+  "88a:5:1": "lange Erklärung",
+  "88a:18:3": "lange Erklärung",
+  "88a:18:4": "lange Erklärung",
+  "88b:3:1": "lange Erklärung",
+  "88b:16:4": "lange Erklärung",
+  "88b:21:1": "Satzbau im Hebräischen schwierig, [no] ergänzt",
+  "89a:12:1": "lange Erklärung",
+  "89b:9:1": "Rav Josef vergaß sein Lernen",
+  "89b:9:2": "lange Erklärung",
+  "89a:2:1": "Lesart („הכי גרסינן“) als Stichwort"
+ }
+}

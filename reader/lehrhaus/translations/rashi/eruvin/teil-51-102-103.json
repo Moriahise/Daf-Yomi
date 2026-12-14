@@ -1,0 +1,671 @@
+{
+ "work": "rashi",
+ "masechet": "eruvin",
+ "teil": 51,
+ "range": "102-103",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-14",
+ "source": {
+  "title": "Rashi on Eruvin",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "102a:1:1": {
+   "he": "כשאין ניטל באיגדו - שהחבל דק ואם היה רוצה ליטלו משם לטלטלו ע\"י אותו חבל מיד נפסק ר\"א סבר כיון דאינו ניטל באיגדו דהוה כמי שאינו קשור ותנן לקמן נגר המונח שאינו קשור בדלת אין נועלין בו והאי נמי מונח הוא משום גלוסטרא לא שרי ליה ורבי יוסי סבר גלוסטרא מהניא ליה דכיון דכלי הוא לא הוי כבנין:",
+   "en": "<b>Where it cannot be lifted by its binding</b> – that the rope is thin, and if he wanted to take it from there and carry it by that rope, it would immediately break. Rabbi Eliezer holds that since it cannot be lifted by its binding, it is as if it were not tied; and we learn below: \"A bolt lying [loose], that is not tied to the door – one may not lock with it.\" And this one too is lying [loose]; on account of the knob he does not permit it. And Rabbi Yosei holds the knob helps it, for since it is a vessel, it is not like building.",
+   "h": "0b5f8f34"
+  },
+  "102a:2:1": {
+   "he": "מתני' נגר הנגרר - שקשור בדלת אבל אינו תלוי שהחבל ארוך ומתוך שנגרר אינו נראה כקשור וכשאין בראשו גלוסטרא קאמר:",
+   "en": "<b>Mishna: A bolt that drags</b> – that is tied to the door but not hung, for the rope is long, and because it drags it does not appear as tied; and he speaks of where there is no knob at its end.",
+   "h": "a9b0f7ea"
+  },
+  "102a:2:2": {
+   "he": "נועלין בו במקדש - דשבות בעלמא הוא דאינו בונה ממש הואיל וקשור לכך אלא הואיל ונגרר מיחזי כבונה ואין שבות דרבנן במקדש דלא גזרו שם:",
+   "en": "<b>One may lock with it in the Temple</b> – for it is merely a rabbinic restriction, since he is not actually building, as it is tied for this purpose; but since it drags, it appears like building. And there is no rabbinic restriction in the Temple, for they did not decree there.",
+   "h": "5ca93d23"
+  },
+  "102a:3:1": {
+   "he": "והמונח - שאינו קשור כלל הוי בנין ממש ור' יהודה סבר לאו בנין ממש הוא אלא דומה לבנין ובמקדש לא גזרו שבות:",
+   "en": "<b>And [one] lying [loose]</b> – that is not tied at all: it is actual building. And Rabbi Yehuda holds it is not actual building but resembles building, and in the Temple they did not decree a rabbinic restriction.",
+   "h": "420e3957"
+  },
+  "102a:4:1": {
+   "he": "גמ' זה אפי' במדינה מותר - הואיל וקשור אף על פי שאינו תלוי:",
+   "en": "<b>Gemara: This one is permitted even in the country</b> – since it is tied, even though it is not hung.",
+   "h": "f1906c66"
+  },
+  "102a:5:1": {
+   "he": "הלכה כר' יהודה בנגרר - דמותר אפילו במדינה אבל לא במונח דשרי ליה רבי יהודה במקדש לית הלכתא כוותיה דכיון שאינו קשור שם בנין גמור הוא כשאר נגרים שנועצים בכותלים והבונה כל שהוא חייב ומלאכה דאורייתא לא הותרה במקדש חוץ מהקרבת תמידין ומוספין וקרבנות צבור שדוחין את השבת מגזירת הכתוב:",
+   "en": "<b>The <i>halakha</i> follows Rabbi Yehuda regarding one that drags</b> – that it is permitted even in the country. But not regarding one lying [loose], which Rabbi Yehuda permits in the Temple – the <i>halakha</i> does not follow him; for since it is not tied there, it is full building, like other bolts that are fixed in walls, and one who builds even a minimal amount is liable. And a Torah labor was not permitted in the Temple, except the offering of the daily offerings, the additional offerings, and the communal offerings, which override Shabbat by decree of Scripture.",
+   "h": "7a391429"
+  },
+  "102a:6:1": {
+   "he": "והוא שקשור בדלת - עצמה דמוכח שפיר ולא שקשור במזוזה:",
+   "en": "<b>And that is where it is tied to the door</b> – itself, so that it is clearly evident; and not where it is tied to the doorpost.",
+   "h": "9ae5dac1"
+  },
+  "102a:6:2": {
+   "he": "ניטל באיגדו - כלומר קשור היה בחבל חזק:",
+   "en": "<b>It is lifted by its binding</b> – that is to say, it was tied with a strong rope.",
+   "h": "a52329d3"
+  },
+  "102a:7:1": {
+   "he": "דין לא נטרוק - זה לא ינעול שאינו קשור דכמאן דליתיה לגמי דמי:",
+   "en": "<b>This one, one may not bolt with</b> – this one may not lock, for it is not tied, since it is as if it is nothing but a reed.",
+   "h": "2377f903"
+  },
+  "102a:8:1": {
+   "he": "נקמז מהו - שנכנס הנגר בחור האסקופה ונפחת אותו החור ויוצא הנגר לצד הקרקע ונועץ בקרקע ועד השתא איירי כשהאסקופה גבוהה ואין החור ניקב עד לארץ:",
+   "en": "<b>[If] it was jammed, what is [the law]?</b> – that the bolt entered the hole in the threshold, and that hole broke through, and the bolt goes out toward the ground and is stuck in the ground. Until now we spoke of where the threshold is high and the hole is not pierced down to the ground.",
+   "h": "cf4a9105"
+  },
+  "102a:8:2": {
+   "he": "נשמט - שנפסק החבל שהוא קשור בו והרי הוא מונח בקרן זוית כשפותח אותו:",
+   "en": "<b>It slipped off</b> – that the rope by which it is tied broke, and it lies in a corner when he opens it.",
+   "h": "c5cabebe"
+  },
+  "102a:10:1": {
+   "he": "עשה לו בית יד - לנגר שאינו קשור כלל ותחב בית יד באמצעיתו ודומה למקבת דהשתא ודאי מוכח מילתא הוא דכלי הוא מהו לנעול בו:",
+   "en": "<b>He made a handle for it</b> – for a bolt that is not tied at all, and inserted a handle in its middle, and it resembles a hammer, so that now it is certainly evident that it is a vessel: what is [the law about] locking with it?",
+   "h": "fe682606"
+  },
+  "102a:10:2": {
+   "he": "בוכנא קאמרת - הא ודאי שרי בוכנא מקבת וכותשין בו חטין ותבלין:",
+   "en": "<b>You speak of a pestle</b> – this is certainly permitted; a pestle is a hammer, and one pounds wheat and spices with it.",
+   "h": "9af1e47e"
+  },
+  "102a:11:1": {
+   "he": "שריתא - קורה כמו בצל קורתי (בראשית י״ט:ח׳) בטלל שרותי:",
+   "en": "<b>A beam</b> – a beam, as in \"under the shadow of my roof\" (Genesis 19:8), [translated] \"under the shade of my beams.\"",
+   "h": "c803bb21"
+  },
+  "102a:11:2": {
+   "he": "בי עשרה - כלומר משאוי עשרה בני אדם היה בה ואפילו הכי לא אסר עלייהו:",
+   "en": "<b>[That took] ten</b> – that is to say, it was a load for ten people; and even so he did not forbid it to them.",
+   "h": "68e045c0"
+  },
+  "102a:11:3": {
+   "he": "ושדו ליה אדשא - לסומכה בלילה:",
+   "en": "<b>And they threw it against the door</b> – to prop it at night.",
+   "h": "5518a195"
+  },
+  "102a:11:4": {
+   "he": "תורת כלי - שראויה לישב עליה:",
+   "en": "<b>The status of a vessel</b> – for it is fit to sit on.",
+   "h": "1e0dc5ea"
+  },
+  "102a:12:1": {
+   "he": "אסיתא - מורטיי\"ר:",
+   "en": "<b>A mortar</b> – (Old French: <i>mortier</i>).",
+   "h": "b442165a"
+  },
+  "102a:12:2": {
+   "he": "אדריבא - לתך חטין ט\"ו סאין חצי כור:",
+   "en": "<b>A <i>letekh</i></b> – a <i>letekh</i> of wheat, fifteen <i>se'a</i>, half a <i>kor</i>.",
+   "h": "51221d27"
+  },
+  "102a:13:1": {
+   "he": "כיפי דארבא - אולמות שעושין בספינה שנועצין כעין מעגלין שקורין צרק\"ל ראשו אחד בדופן זה של ספינה וראשו שני בדופן זה והוא כפוף כמו אולם ועומד כמו כיפה ומרחיק כחצי אמה ונועץ אחר וכן על פני כולה ופורסין בגדים ומחצלות של גמי להגין מפני הצנה והגשמים:",
+   "en": "<b>The arches of a boat</b> – arches that they make in a boat: they fix [something] like hoops, which are called (Old French: <i>cercle</i>), one end in this side of the boat and the other end in that side, and it is bent like a hall and stands like a dome; and he distances about half a cubit and fixes another, and so along all of it; and they spread garments and mats of reed to protect against the cold and the rain.",
+   "h": "d916c211"
+  },
+  "102a:13:2": {
+   "he": "שיש בהם טפח - שרוחב של מעגל טפח דבציר מטפח לא הוי אהל אבל כשרוחב טפח מקרי אהל נמצא שם אהל עליו מבעוד יום וכשהוא פורס עליו הבגד למחר אינו אלא מוסיף:",
+   "en": "<b>That have a handbreadth</b> – that the width of the hoop is a handbreadth; for with less than a handbreadth it is not a tent, but when the width is a handbreadth it is called a tent. Thus the name \"tent\" is upon it from while it was still day, and when he spreads the garment over it the next day, he is only adding.",
+   "h": "49a6e7d2"
+  },
+  "102a:13:3": {
+   "he": "אי נמי אין ברחבו טפח ואין בין זה לזה שלשה - דאיכא למימר לבוד:",
+   "en": "<b>Or else, its width is not a handbreadth, but there are not three between one and the other</b> – for one can say <i>lavud</i>.",
+   "h": "4fa03c6a"
+  },
+  "102a:15:1": {
+   "he": "דכרי - אילים:",
+   "en": "<b>Rams</b> – rams.",
+   "h": "7133cb1e"
+  },
+  "102a:15:2": {
+   "he": "דביממא בעו טולא - מפני השרב:",
+   "en": "<b>That in the day need shade</b> – because of the heat.",
+   "h": "bf3bdf27"
+  },
+  "102a:15:3": {
+   "he": "ובליליא בעו אוירא - הנאת הקור מפני הבל הקיץ ובימות החול היו פורסין עליהן מחצלות ביום ונוטלין בלילה:",
+   "en": "<b>And at night need air</b> – the benefit of coolness, on account of the summer heat. And on weekdays they would spread mats over them by day and remove them at night.",
+   "h": "d46ea1cc"
+  },
+  "102a:15:4": {
+   "he": "אתא לקמיה דרב - מה נעביד להו בשבתא:",
+   "en": "<b>He came before Rav</b> – what shall we do for them on Shabbat?",
+   "h": "2f3055b3"
+  },
+  "102a:16:1": {
+   "he": "כרוך בודיא - כשתסתלק המחצלת מעליהן לפנות ערב שבת אל תסלקנה כולה משם אלא הוי גולל אותה וכורך מעל הגג ושייר בה טפח פרוסה דלהוי עליה שם אהל:",
+   "en": "<b>Roll up the mat</b> – when you remove the mat from over them toward evening on the eve of Shabbat, do not remove all of it from there; rather, roll it up and wrap it on the roof, and leave a handbreadth of it spread, so that the name \"tent\" be upon it.",
+   "h": "1a64c19f"
+  },
+  "102a:16:2": {
+   "he": "ולמחר פשטיה - דהוי תוספת ושרי:",
+   "en": "<b>And the next day spread it out</b> – for it is an addition, and it is permitted.",
+   "h": "a4b6ae08"
+  },
+  "102a:17:1": {
+   "he": "וילון - כנגד הפתח לצניעות:",
+   "en": "<b>A curtain</b> – opposite the doorway, for modesty.",
+   "h": "f013d11e"
+  },
+  "102a:17:2": {
+   "he": "מותר לנטותו - דלאו אהל הוא דלא קביעא התם אלא כן דרכו לינתן ולהסתלק כדלת בעלמא:",
+   "en": "<b>It is permitted to spread it</b> – for it is not a tent, since it is not fixed there; rather, this is its way, to be put up and removed, like an ordinary door.",
+   "h": "a1dbee3b"
+  },
+  "102a:18:1": {
+   "he": "כילת חתנים - לאו אהל הוא מפני שאין לה גג למעלה רוחב טפח מפני שהיא נתונה בשיפוע והיא יריעה שפורסין סביב למטה לישן:",
+   "en": "<b>A bridal canopy</b> – it is not a tent, because it has no roof on top a handbreadth wide, since it is placed sloping. And it is a sheet that they spread around the bed for sleeping.",
+   "h": "0a9cd8da"
+  },
+  "102a:19:1": {
+   "he": "שאין בפחות משלשה סמוך לגג טפח - שנתונה באלכסון קצר שכשאתה מודד רחבה למטה משלשה לגגה אין בו רוחב טפח דהוי כוליה דופן ואין כאן אהל כלל אבל הרחיבה עד טפח בתוך שלשה לגגה כאילו גגה טפח דמי ואסור לנטותה:",
+   "en": "<b>That has no handbreadth within three of the roof</b> – that it is placed on a short diagonal, so that when you measure its width below three from its roof, it has no width of a handbreadth; so that all of it is a wall, and there is no tent here at all. But if he widened it to a handbreadth within three of its roof, it is as if its roof were a handbreadth, and it is forbidden to spread it.",
+   "h": "9de72df9"
+  },
+  "102b:1:1": {
+   "he": "בשיפועה - מכנגד אמצעית גגה עד מקום ששפת יריעה כלה שם לא הרחיב טפח דהוי כולה כדופן ואין כאן אהל כלל אבל הרחיבה כל דופן ודופן באלכסונה טפח הוי ההוא אלכסון אע\"פ שהוא משופע קרוי אהל כרבנן דפליגי אדרבי אליעזר במסכת סוכה (דף יט:) כך שמעתי וקשיא לי איזו מטה שאין ברחבה שני טפחים או ג' חסר משהו שיהיה בגגה פחות מטפח ושני שיפועיה כל אחד פחות מטפח וי\"ל שהמטה רחבה כמשפטה ונקליטין הרבה יוצאין הימנה לשני ראשיה ועולין למעלה סדורין אחד נמוך ואחד גבוה וקנים נתונים עליהם מנקליטין שבראשה לנקליטין שברגליה ופורס על המטה שתים ושלש כילות קטנות בגגה ויריעה גדולה פרוסה סביב המטה לדפנות:",
+   "en": "<b>In its slope</b> – from opposite the middle of its roof to the place where the edge of the sheet ends, it did not widen a handbreadth, so that all of it is like a wall and there is no tent here at all. But if each and every side widened a handbreadth on its diagonal, that diagonal, even though it slopes, is called a tent – like the Rabbis, who disagree with Rabbi Eliezer in Tractate Sukka (19b). So I heard. And it is difficult for me: what bed is there whose width is not two handbreadths, or three less a bit, that there should be in its roof less than a handbreadth and each of its two slopes less than a handbreadth? And one may say that the bed is of normal width, and many posts come out from it at its two ends and rise up, arranged one low and one high, and reeds are placed on them from the posts at its head to the posts at its foot; and he spreads over the bed two or three small canopies at its top, and a large sheet spread around the bed for the walls.",
+   "h": "2656df23"
+  },
+  "102b:2:1": {
+   "he": "סיינא שרי - כובע של לבד שקורין פלטרי מותר לצאת בו בשבת:",
+   "en": "<b>A felt hat is permitted</b> – a hat of felt, which they call (Old French: <i>feltre</i>): it is permitted to go out with it on Shabbat.",
+   "h": "20f1437d"
+  },
+  "102b:2:2": {
+   "he": "הא דאית ביה טפח - שיוצא טפח רוחב שפתו להלן מראשו אסיר דהוי אהל:",
+   "en": "<b>Where it has a handbreadth</b> – that its brim projects a handbreadth in width beyond his head: it is forbidden, for it is a tent.",
+   "h": "ab50d56d"
+  },
+  "102b:3:1": {
+   "he": "שרביב בגלימיה - האריך בטליתו להלן מראשו והוציאה טפח הכי נמי דאסור:",
+   "en": "<b>He extended [it] with his cloak</b> – he extended his cloak beyond his head and made it project a handbreadth: so too it is forbidden.",
+   "h": "f1c97808"
+  },
+  "102b:4:1": {
+   "he": "אלא הא דמיהדק הא דלא מיהדק - וטעמא לא משום אהל הוא אלא דילמא נפיל מרישיה ואתי לאתויי הלכך כי מיהדק וקשור ברצועה תחת צוארו שרי ואי לא אסור:",
+   "en": "<b>Rather, this is where it is tight, and that is where it is not tight</b> – and the reason is not on account of a tent, but lest it fall from his head and he come to bring it. Therefore, when it is tight and tied with a strap under his neck, it is permitted; and if not, it is forbidden.",
+   "h": "ebcbb322"
+  },
+  "102b:5:1": {
+   "he": "מתני' מחזירין ציר התחתון - של דלת חלון שידה תיבה ומגדל שפתחיהם מצדיהן דציר התחתון כל זמן שלא יצא העליון נוח להחזירו ואין כאן בנין:",
+   "en": "<b>Mishna: One may return the lower hinge</b> – of the door of a window, a chest, a box, or a cabinet whose openings are at their sides; for the lower hinge, as long as the upper one has not come out, is easy to return, and there is no building here.",
+   "h": "15a6d630"
+  },
+  "102b:5:2": {
+   "he": "אבל לא במדינה - גזירה שמא יתקע בגרזן או במקבות דהויא מלאכה:",
+   "en": "<b>But not in the country</b> – a decree lest he drive it in with an axe or with hammers, which would be a labor.",
+   "h": "18f3fa25"
+  },
+  "102b:5:3": {
+   "he": "והעליון כאן וכאן אסור - דכיון שיצא העליון כולו נופל והוי כבונה וקא סבר יש בנין בכלי ומלאכה לא הותרה אפילו במקדש:",
+   "en": "<b>And the upper one – here and there it is forbidden</b> – for since the upper one came out, all of it falls, and it is like building; and he holds there is building with regard to vessels, and a labor was not permitted even in the Temple.",
+   "h": "7b02dc42"
+  },
+  "102b:6:1": {
+   "he": "גמ' במקדש מחזירין - כגון שצריכין לו לדבר קרבן כגון שהיה שם מלח או לבונה או קטורת ואין שבות במקדש:",
+   "en": "<b>Gemara: In the Temple one may return</b> – for example, where they need it for the sake of an offering, such as where there was salt or frankincense or incense there; and there is no rabbinic restriction in the Temple.",
+   "h": "67237875"
+  },
+  "102b:6:2": {
+   "he": "ובמדינה דוחקין - אם לא יצא כולו מחור האסקופה אלא התחיל לשמט דוחקין לחור בלע\"ז אנפיינדר\"א:",
+   "en": "<b>And in the country one may push</b> – if it did not come out entirely from the hole in the threshold but began to slip out, one may push it into the hole; (Old French: <i>enpeindre</i>).",
+   "h": "c4d107fa"
+  },
+  "102b:6:3": {
+   "he": "והעליון כאן וכאן אסור להחזיר - דהוי כבונה ממש:",
+   "en": "<b>And the upper one – here and there it is forbidden to return</b> – for it is like actual building.",
+   "h": "fb229367"
+  },
+  "102b:6:4": {
+   "he": "שמא יתקע - שמא יחזיקנו במקבות ובגרזן והויא מלאכה ואתחתונה במדינה קאי דאי אעליון קאי ובמקדש הוה ליה שבות דהך חזרה גזירה משום שמא יתקע ואמאי מיתסר במקדש דאמר והעליון כאן וכאן אסור והא שבות במקדש לא גזרו:",
+   "en": "<b>Lest he drive it in</b> – lest he fasten it with hammers or with an axe, which would be a labor. And it refers to the lower one in the country; for if it referred to the upper one in the Temple, this returning would be a rabbinic restriction, a decree on account of \"lest he drive it in.\" Then why is it forbidden in the Temple, as he says: \"And the upper one – here and there it is forbidden\"? But they did not decree a rabbinic restriction in the Temple!",
+   "h": "a9632db2"
+  },
+  "102b:7:1": {
+   "he": "של בור ושל דות - דהוי בנין המחובר לקרקע חשיב בנין בכל דהו:",
+   "en": "<b>Of a pit and of a cistern</b> – for it is building attached to the ground; it is considered building with any amount.",
+   "h": "0c14ec92"
+  },
+  "102b:7:2": {
+   "he": "בור בחפירה דות בבנין בתוך הקרקע אישקדיינ\"א:",
+   "en": "A pit is by digging; a cistern is by building within the ground; (Old French: <span lang=\"he\" dir=\"rtl\">אישקדיינ\"א</span>).",
+   "h": "cf36cea4"
+  },
+  "102b:8:1": {
+   "he": "מתני' מחזירין רטיה - כהן שלקה בידו ונתן עליה רטיה מבעוד יום והוצרך לעבוד עבודה בשבת או ביו\"ט ונטל רטיה מעל ידו שלא תהא חוצצת בינו ובין ידו לעבודה דחציצה פוסלת בה דבעינן ולקח הכהן וכיון דחייץ לא הוי לקיחה בכהן מחזירה במקדש דאי לא שרית ליה להחזירה לא שקיל ליה מידיה וממנע ולא עביד עבודה וזה אחד משלשה דברים האמורים במסכת ביצה שהותרו סופן משום תחילתן:",
+   "en": "<b>Mishna: One may return a bandage</b> – a <i>kohen</i> who was injured in his hand and placed a bandage on it while it was still day, and needed to perform the service on Shabbat or on a festival, and he removed the bandage from his hand so that it not interpose between him and his hand for the service – for interposition disqualifies it, since we require \"And the <i>kohen</i> shall take,\" and since it interposes, it is not taking by the <i>kohen</i> – he may return it in the Temple. For if you did not permit him to return it, he would not take it off his hand, and would refrain and not perform the service. And this is one of the three things mentioned in Tractate Beitza that were permitted at their end on account of their beginning.",
+   "h": "e101379e"
+  },
+  "102b:8:2": {
+   "he": "אבל לא במדינה - גזירה שמא ימרח הרטיה ומירוח היינו מוחק האמור באבות מלאכות של שבת:",
+   "en": "<b>But not in the country</b> – a decree lest he smooth the bandage; and smoothing is the [labor of] scraping mentioned among the primary labors of Shabbat.",
+   "h": "1cbd10fa"
+  },
+  "102b:8:3": {
+   "he": "אם בתחלה - שלא היתה קשורה מבעוד יום וכהן זה לא סלק' לצורך עבודה:",
+   "en": "<b>If initially</b> – that it was not tied while it was still day, and this <i>kohen</i> did not remove it for the needs of the service.",
+   "h": "3a472fa0"
+  },
+  "102b:8:4": {
+   "he": "כאן וכאן אסור - והכא ליכא למימר אין שבות במקדש דהא ודאי האי שבות לאו צורך גבוה הוא אלא לצורך עצמו:",
+   "en": "<b>Here and there it is forbidden</b> – and here one cannot say there is no rabbinic restriction in the Temple, for this restriction is certainly not for the needs of the Most High, but for his own needs.",
+   "h": "ffec066e"
+  },
+  "102b:9:1": {
+   "he": "גמ' רטיה שפרשה - שנפלה ובמדינה קא מיירי ולהכי נקט פרשה שהרי לא נטלה מדעת:",
+   "en": "<b>Gemara: A bandage that came off</b> – that fell; and he speaks of the country. And therefore he mentioned \"came off,\" for he did not remove it intentionally.",
+   "h": "c426febf"
+  },
+  "102b:9:2": {
+   "he": "מחזירין - דמילתא דלא שכיחא הוא ולא גזור בה רבנן:",
+   "en": "<b>One may return it</b> – for it is an uncommon matter, and the Rabbis did not decree regarding it.",
+   "h": "61ecfeb2"
+  },
+  "102b:9:3": {
+   "he": "רבי יהודה אומר - אם נפלה אין מחזירין אבל אם הוחלקה דוחקה [ומחליקה למכה]:",
+   "en": "<b>Rabbi Yehuda says</b> – if it fell, one may not return it; but if it slid, he presses it [and slides it onto the wound].",
+   "h": "55231be8"
+  },
+  "102b:10:1": {
+   "he": "שהוא ממרח - מחליק גומות שברטיה מירוח חייב משום ממחק:",
+   "en": "<b>For he smooths</b> – he smooths the holes in the bandage; smoothing is liable on account of scraping.",
+   "h": "9f0bae75"
+  },
+  "102b:11:1": {
+   "he": "לא שנו - דתנא קמא שרי להחזירה:",
+   "en": "<b>They taught [this] only</b> – that the first <i>tanna</i> permits returning it –",
+   "h": "063c6966"
+  },
+  "102b:11:2": {
+   "he": "אלא שפרשה ע\"ג כלי - על הכר או על הכסת:",
+   "en": "<b>Only where it came off onto a vessel</b> – onto a pillow or a cushion.",
+   "h": "713514f8"
+  },
+  "102b:11:3": {
+   "he": "ע\"ג קרקע - כלכתחלה דמי:",
+   "en": "<b>Onto the ground</b> – it is like initially.",
+   "h": "688651b5"
+  },
+  "102b:12:1": {
+   "he": "אבי סדיא - נפלה לו על הכר שבמראשותיו כמו שמתרגם מראשותיו איסדוהי:",
+   "en": "<b>Onto the pillow</b> – it fell on the pillow at his head, as [the Targum] translates \"his head-place\" as \"his pillows.\"",
+   "h": "86abf9d1"
+  },
+  "102b:12:2": {
+   "he": "לא סבר לה מר להא דרב חסדא - דמוקי לפלוגתייהו בשנפלה על הכלי ואפילו הכי אסר רבי יהודה ואמר שמואל הלכה כרבי יהודה:",
+   "en": "<b>Does the master not hold of this [statement] of Rav Ḥisda?</b> – who establishes their dispute as where it fell onto a vessel; and even so Rabbi Yehuda forbids, and Shmuel said the <i>halakha</i> follows Rabbi Yehuda.",
+   "h": "1d3ff388"
+  },
+  "102b:13:1": {
+   "he": "לא שמיע לי - הא דרב חסדא דאנא סבירא לי דכי פליג ר' יהודה בנפילה על גבי קרקע אבל בנפילה על גבי כלי מודה דהוה כהוחלקה בעלמא:",
+   "en": "<b>I have not heard</b> – this [statement] of Rav Ḥisda; for I hold that when Rabbi Yehuda disagrees, it is regarding falling onto the ground; but regarding falling onto a vessel he agrees, for it is like merely sliding.",
+   "h": "78d6d4cc"
+  },
+  "102b:14:1": {
+   "he": "מתני' קושרין נימא - נימת כנור של שיר הלוים לקרבן אם נפסקה בשבת ובגמרא מפרש טעמא דקסבר מכשירי מצוה שלא היה יכול לעשותן מאתמול דהא היום נפסקה דוחה את השבת ואף על גב דקשר אב מלאכה הוא במסכת שבת (דף עג.):",
+   "en": "<b>Mishna: One may tie a string</b> – the string of a harp of the Levites' song for the offering, if it broke on Shabbat. And in the Gemara the reason is explained: for he holds that preparations for a <i>mitzva</i> that could not be done the day before – since it broke today – override Shabbat, even though tying is a primary category of labor, in Tractate Shabbat (73a).",
+   "h": "c5d7d4c9"
+  },
+  "102b:14:2": {
+   "he": "ואם בתחילה - שלא היתה שם מעולם דיכול לעשות מאתמול אסור:",
+   "en": "<b>And if initially</b> – that it was never there, so that he could have done it the day before: it is forbidden.",
+   "h": "2a78872b"
+  },
+  "102b:15:1": {
+   "he": "גמ' פלוגתא דר\"א ורבנן גבי מילה (שבת דף קל.) שר\"א מתיר לחטוב עצים ולעשות פחמין בשבת לעשות איזמל למול בו:",
+   "en": "Gemara: [This is] the dispute of Rabbi Eliezer and the Rabbis regarding circumcision (Shabbat 130a), where Rabbi Eliezer permits chopping wood and making charcoal on Shabbat to make a knife to circumcise with.",
+   "h": "5b1e7e78"
+  },
+  "102b:15:2": {
+   "he": "קרבן צבור הוה מצוה הדוחה את השבת ושיר הוי מכשירין דידה:",
+   "en": "The communal offering is a <i>mitzva</i> that overrides Shabbat, and the song is among its preparations.",
+   "h": "af17a2f7"
+  },
+  "102b:16:1": {
+   "he": "לר' יהודה - דאמר עניבה אב מלאכה במסכת שבת (דף קיג.) אין חילוק בין עניבה לקשירה וקושר דקסבר מכשירי מצוה דוחין והא דתניא עונבה רבנן דאמרי לאו מלאכה היא וכיון דאפשר בעניבה לא מחללינן שבת:",
+   "en": "<b>According to Rabbi Yehuda</b> – who said that making a loop is a primary category of labor, in Tractate Shabbat (113a), there is no difference between looping and tying; and he ties, for he holds that preparations for a <i>mitzva</i> override. And that which was taught, \"he loops it,\" is the Rabbis, who say [looping] is not a labor; and since it is possible with looping, we do not desecrate Shabbat.",
+   "h": "6c881248"
+  },
+  "102b:17:1": {
+   "he": "אפי' לכתחלה נמי - דאפי' לעשות פחמין שהוא מכשיר שרי:",
+   "en": "<b>Even initially too</b> – for even making charcoal, which is a preparation, is permitted.",
+   "h": "4e06e46b"
+  },
+  "102b:19:1": {
+   "he": "ורבי יהודה - דמוקמינן מתני' אליביה וקושר אב מלאכה היא אליבא דמאן:",
+   "en": "<b>And Rabbi Yehuda</b> – according to whom we establish our Mishna, and [according to whom] tying is a primary category of labor – according to whom [does he hold]?",
+   "h": "1f6f9bfc"
+  },
+  "103a:1:1": {
+   "he": "אי אליבא דר\"א קאמר - כלומר כמאן ס\"ל במכשירין על כרחך כר\"א ס\"ל וכיון דכר\"א ס\"ל אמאי הוי לכתחילה אסור:",
+   "en": "<b>If he says it according to Rabbi Eliezer</b> – that is to say, like whom does he hold regarding preparations? Necessarily he holds like Rabbi Eliezer; and since he holds like Rabbi Eliezer, why is [tying] initially forbidden?",
+   "h": "d359586f"
+  },
+  "103a:2:1": {
+   "he": "אלא הא ר' שמעון והא רבנן - מתני' רבנן דפליגי עליה דר\"ש ואמרי קושרה. דסבירא להו כר\"א בחדא דמכשירי מצוה דוחין וכו' וכגון בשאי אפשר לעשות מאתמול כדקתני שנפסקה לו נימא בכנורו ופליגי עליה בשאפשר לעשות מבעוד יום הלכך בתחילה אסור ומעיקרא כי הוה מוקמינן לה כר' יהודה מ\"ט לא שנינן הכי משום דלא שמעינן בהדיא דאית ליה האי סברא למפלג בין אפשר לאי אפשר וכל כמה דלא אשכח תנא דאמר הכי בהדיא מיבעיא לן סתמא דמתניתין מני:",
+   "en": "<b>Rather, this is Rabbi Shimon and that is the Rabbis</b> – our Mishna is the Rabbis who disagree with Rabbi Shimon and say \"he ties it,\" for they hold like Rabbi Eliezer in one [respect]: that preparations for a <i>mitzva</i> override, etc., for example where it is impossible to do it the day before, as it teaches: \"that a string of his harp broke.\" And they disagree with him where it is possible to do it while it is still day; therefore initially it is forbidden. And originally, when we were establishing it according to Rabbi Yehuda, why did we not answer thus? Because we have not heard explicitly that he holds this view, to distinguish between possible and impossible; and as long as we had not found a <i>tanna</i> who says so explicitly, we asked: whose is the anonymous Mishna?",
+   "h": "c95f8ca7"
+  },
+  "103a:3:1": {
+   "he": "אף היא - אם היה עונבה או קושרה אינה משמעת את הקול והואיל וקשירה נמי אב מלאכה היא הא עדיפא שתשמיע את הקול וטוב לנו לחלל את השבת בשלשולו לקיים השמעת קול שיר של לוים מלחלל שבת בקשירה שהיא אב מלאכה ולא נקיים בה שום מצוה דלא מצי השמע קול:",
+   "en": "<b>It too</b> – if he loops it or ties it, it does not produce the sound. And since tying too is a primary category of labor, this is preferable, that it produce the sound; and it is better for us to desecrate Shabbat by lowering [the string], to fulfill the producing of the sound of the Levites' song, than to desecrate Shabbat by tying, which is a primary category of labor, and not fulfill through it any <i>mitzva</i>, since it cannot produce the sound.",
+   "h": "524b2ff9"
+  },
+  "103a:3:2": {
+   "he": "משלשל מלמטה וכורך מלמעלה - שהרי יש יתדות מלמעלה ולמטה שראשי הנימין כרוכין בהן וכשהוא רוצה מגלגל היתד והנימא נארכת כעין שעושין למיני כלי זמר ארפ\"א דמאריך עד שיגיע ליתד שלמעלה וכורכה בו והרי היא כבתחלה ומגלגלין היתד עד שמתפשטת כהלכתה ומשמעת קולה ולרבנן עדיפא למשרי קשירה דהא משלשל נמי אב מלאכה הוא דמתקן כלי כהלכתו וכיון (דדמי) [דשרי] לכתחלה מחליף ואתי נמי להתיר נימין בכנור חדש לכתחלה הלכך קשירה עדיפא:",
+   "en": "<b>He lowers from below and wraps from above</b> – for there are pegs above and below on which the ends of the strings are wrapped, and when he wishes he turns the peg and the string becomes longer, as is done with musical instruments [like the] (Old French: <i>harpe</i>). He lengthens it until it reaches the upper peg and wraps it on it, and it is as at first; and they turn the peg until it is stretched properly and produces its sound. And according to the Rabbis it is preferable to permit tying, for lowering too is a primary category of labor, since he repairs a vessel properly; and since it is permitted initially, he will confuse [them] and also come to permit [stretching] strings on a new harp initially. Therefore tying is preferable.",
+   "h": "9884c734"
+  },
+  "103a:4:1": {
+   "he": "הא והא רבנן - דמכשירין שא\"א מבעוד יום דוחין והא דקתני מתניתין קושרה כשנפסקה באמצעית שאילמלי עונבה לא תשמע קולה והא דקתני עונבה כשנפסקה בראשיה שאין צריכה שם חיזוק כל כך וסגי ליה בעניבה:",
+   "en": "<b>This and that are the Rabbis</b> – who [hold that] preparations that are impossible while it is still day override. And what our Mishna teaches, \"he ties it,\" is where it broke in the middle, for if he looped it, it would not produce its sound. And what is taught, \"he loops it,\" is where it broke at its ends, where it does not need so much strengthening, and looping suffices for it.",
+   "h": "aa033935"
+  },
+  "103a:5:1": {
+   "he": "ואי בעית אימא הא והא באמצע - הא ר\"ש והא רבנן וברייתא דקתני לא היה קושרה מדאורייתא שרי דס\"ל לר\"ש מכשירין דמצוה דוחין היכא דלא אפשר להו מאתמול ומשום גזירה הוא דגזר אמצע אטו מן הצד אבל בעלמא דליכא למיגזר מידי דחי:",
+   "en": "<b>And if you wish, say: this and that are in the middle</b> – this is Rabbi Shimon and that is the Rabbis. And the <i>baraita</i> that teaches \"he would not tie it\" – by Torah law it is permitted, for Rabbi Shimon holds that preparations for a <i>mitzva</i> override where they are impossible the day before; and it is on account of a decree that he decreed [against tying] in the middle on account of at the side. But generally, where there is nothing to decree, it overrides.",
+   "h": "4f3c5e5b"
+  },
+  "103a:6:1": {
+   "he": "מתני' יבלת - ורוא\"ה והוא מום לתמיד שדוחה את השבת כדכתיב (ויקרא כ״ב:כ״ב) או חרוץ או יבלת יבלת דקרא קרינן יבלת שאין שם דבר אלא כמו חיגרת דומיא דשבור ולא כתיב שבר ועורת נמי לא כתיב עיורון אבל יבלת דמתני' הוא שם דבר של המום:",
+   "en": "<b>Mishna: A wart</b> – (Old French: <i>verrue</i>); and it is a blemish for a daily offering, which overrides Shabbat, as it is written: \"or maimed, or having a wart\" (Leviticus 22:22). The <i>yabelet</i> of the verse we read [as an adjective], \"having a wart,\" which is not a noun, like \"lame,\" similar to \"broken\"; and it is not written \"a break,\" and \"blind\" too is not written \"blindness.\" But the <i>yabelet</i> of the Mishna is the noun of the blemish.",
+   "h": "96d3509b"
+  },
+  "103a:6:2": {
+   "he": "חותכין יבלת - ביד קאמר:",
+   "en": "<b>One may cut a wart</b> – he speaks of by hand.",
+   "h": "c648f33f"
+  },
+  "103a:6:3": {
+   "he": "אם בכלי כאן וכאן אסור - ואע\"ג דכי עביד נמי ביד מתקן הוא והוה ליה חותך מבעלי חיים. והוי תולדה דגוזז את הצמר אפ\"ה כיון דכלאחר יד קא עביד שאין כן דרך לחותכה אלא בסכין אין כאן אלא שבות:",
+   "en": "<b>If with a vessel, here and there it is forbidden</b> – and even though when he does it by hand too he improves [the animal], and it is cutting from a living creature, and it is a subcategory of shearing wool – even so, since he does it in an unusual manner, for it is not the way to cut it except with a knife, there is only a rabbinic restriction here.",
+   "h": "a331e183"
+  },
+  "103a:6:4": {
+   "he": "ואם בכלי כאן וכאן אסור - דאב מלאכה הוי הואיל ואינו משנה מכמות שעושין בחול:",
+   "en": "<b>And if with a vessel, here and there it is forbidden</b> – for it is a primary category of labor, since he does not deviate from how it is done on a weekday.",
+   "h": "f9a1c454"
+  },
+  "103a:7:1": {
+   "he": "גמ' הרכיבו - בפסח הבא בשבת קאמר הרכיבו על כתיפו ברה\"ר או להביאו מחוץ לתחום:",
+   "en": "<b>Gemara: Carrying it</b> – he speaks of the Pesaḥ offering that falls on Shabbat: carrying it on his shoulder in the public domain, or bringing it from outside the boundary.",
+   "h": "8a82e3f1"
+  },
+  "103a:7:2": {
+   "he": "וחתיכת יבלתו אין דוחין - קשיא סתמא אסתמא:",
+   "en": "<b>And cutting its wart does not override</b> – an anonymous [Mishna] contradicts an anonymous [Mishna].",
+   "h": "5e891f0d"
+  },
+  "103a:8:1": {
+   "he": "הא - דפסחים בכלי וה\"נ קאמר תנא דמתניתין ור\"א אפילו בכלי שרי דס\"ל מכשירי מצוה דוחין שבת כגון מלאכה שאפשר לעשותה מבעוד יום כגון בקור המום מכשירי קרבן הוא והקרבן דוחה השבת ובמכשירין פליגי:",
+   "en": "<b>This</b> – of Pesaḥim is with a vessel; and so too says the <i>tanna</i> of our Mishna. And Rabbi Eliezer permits even with a vessel, for he holds that preparations for a <i>mitzva</i> override Shabbat, for example a labor that it is possible to do while it is still day – for example, examining for blemishes is a preparation of the offering, and the offering overrides Shabbat; and regarding preparations they disagree.",
+   "h": "03a1b57d"
+  },
+  "103a:9:1": {
+   "he": "מתני' ביבישה - ואפ\"ה בכלי אסור משום דמתקן לה וענין מלאכה קא עביד ודפסחים בלחה ותרוייהו ביד:",
+   "en": "<b>The Mishna is with a dry one</b> – and even so, with a vessel it is forbidden, because he improves it and performs a kind of labor. And that of Pesaḥim is with a moist one; and both are by hand.",
+   "h": "fc0c0c91"
+  },
+  "103a:11:1": {
+   "he": "אמר לך בכלי - למה לי לאשמועינן בפסחים דאסור הא כבר שמעינן לה הכא ולמה ליה לתנא לסתמיה בתרי דוכתי:",
+   "en": "<b>He would tell you: with a vessel</b> – why do I need to be taught in Pesaḥim that it is forbidden? We already learned it here. And why would the <i>tanna</i> state it anonymously in two places?",
+   "h": "cd2adb89"
+  },
+  "103a:12:1": {
+   "he": "ואידך - להכי הדר תניא התם משום פלוגתא דרבי אליעזר דאשמועינן דאפילו בכלי שרי:",
+   "en": "<b>And the other</b> – for this reason it was taught again there, on account of the dispute of Rabbi Eliezer, to teach us that even with a vessel it is permitted.",
+   "h": "25fad2f5"
+  },
+  "103a:13:1": {
+   "he": "ואידך - להכי לא מוקמינן לההיא דפסחים בלחה ובכלי דאם כן הוה ליה אב מלאכה והתם הא דשבות הוא דאיירי:",
+   "en": "<b>And the other</b> – for this reason we do not establish that of Pesaḥim as with a moist one and with a vessel, for if so it would be a primary category of labor; and there it speaks of a rabbinic restriction.",
+   "h": "ca3adaf4"
+  },
+  "103a:13:2": {
+   "he": "דומיא דהרכיבו - דלא מיתסר אלא מדרבנן דחי נושא עצמו ותחומין נמי דרבנן ואפ\"ה הואיל ואפשר מאתמול לא דחי:",
+   "en": "<b>Similar to carrying it</b> – which is forbidden only by rabbinic law, for a living being carries itself; and boundaries too are rabbinic. And even so, since it is possible the day before, it does not override.",
+   "h": "0e8fe8a9"
+  },
+  "103a:14:1": {
+   "he": "ואידך - הרכיבו והבאתו גופה מלאכה גמורה היא דלא ס\"ל להאי תנא בפסחים כר' נתן דאמר במס' שבת בפ' המצניע (שבת דף צד.) חי נושא את עצמו ובתחומין סבר לה כרבי עקיבא דאמר במס' סוטה בפרק כשם שהמים בודקין (דף כז:) תחומין דאורייתא:",
+   "en": "<b>And the other</b> – carrying it and bringing it are themselves full labors; for this <i>tanna</i> in Pesaḥim does not hold like Rabbi Natan, who said in Tractate Shabbat in the chapter \"One who stores away\" (Shabbat 94a) that a living being carries itself; and regarding boundaries he holds like Rabbi Akiva, who said in Tractate Sota in the chapter \"Just as the water examines\" (27b) that boundaries are by Torah law.",
+   "h": "aec82cbc"
+  },
+  "103a:15:1": {
+   "he": "א\"ר אליעזר ק\"ו - התם גבי פלוגתייהו תנינן לה בפ' אלו דברים (פסחים סה:):",
+   "en": "<b>Rabbi Eliezer said: An <i>a fortiori</i></b> – there, regarding their dispute, we learned it in the chapter \"These things\" (Pesaḥim 65b):",
+   "h": "f1cb4e60"
+  },
+  "103a:15:2": {
+   "he": "אלו שמשום שבות - אלמא ת\"ק משום שבות קא אסר להו וש\"מ דלאו בכלי מתוקמא:",
+   "en": "<b>These, which are on account of a rabbinic restriction</b> – evidently the first <i>tanna</i> forbids them on account of a rabbinic restriction; and learn from it that it cannot be established as with a vessel.",
+   "h": "c8b66fe0"
+  },
+  "103a:16:1": {
+   "he": "אלא אמר רב יוסף הא והא ביד - ומיהו מתני' ביבישה לא מוקמינן לה דאם כן אפילו בכלי שרי אלא בלחה וביד היינו טעמא דשרי דשבות הוא ובמקדש שתמידין וקרבנות צבור במקדש הם מבקרין אותן ובפסחים היינו טעמא דאסור דאע\"ג דשבות הוא וצורך מקדש הוא אפ\"ה כיון דכל אחד ואחד מבקר פסחו ומתקנו בביתו ואח\"כ מביאו למקדש לא התירו לעבור על השבות במדינה:",
+   "en": "<b>Rather, Rav Yosef said: This and that are by hand</b> – but we do not establish our Mishna as with a dry one, for if so, even with a vessel it would be permitted; rather, with a moist one and by hand. This is the reason it is permitted: for it is a rabbinic restriction, and [it is] in the Temple, for the daily offerings and the communal offerings are examined in the Temple. And in Pesaḥim, this is the reason it is forbidden: even though it is a rabbinic restriction and for the needs of the Temple, nevertheless, since each and every one examines his Pesaḥ offering and prepares it in his house, and afterward brings it to the Temple, they did not permit transgressing the rabbinic restriction in the country.",
+   "h": "2455898e"
+  },
+  "103a:17:1": {
+   "he": "להא שמעתא - דרב יוסף:",
+   "en": "<b>To this teaching</b> – of Rav Yosef.",
+   "h": "2aa18995"
+  },
+  "103a:17:2": {
+   "he": "גוללו אצלו - דכיון דאיגדו בידו אע\"ג דאיכא שבות דילמא נפיל כוליה לרה\"ר ואתי לאיתויי ספר נמי שבות דמקדש קרי ליה שהרי קדש הוא אלמא שבות דצורך מקדש הותר אף במדינה:",
+   "en": "<b>He rolls it to himself</b> – for since its binding is in his hand, even though there is a rabbinic restriction, lest all of it fall into the public domain and he come to bring it – a scroll too he calls a Temple restriction, for it is sacred. Evidently a rabbinic restriction for the needs of the Temple was permitted even in the country.",
+   "h": "4133642d"
+  },
+  "103a:18:1": {
+   "he": "הא אוקימנא - בריש פירקין באסקופה כרמלית וכו' דאפילו שבות ליכא למגזר דא\"נ נפיל כוליה כי ממטי ליה לתוך הבית דרך האסקופה אין כאן חיוב חטאת:",
+   "en": "<b>But we established it</b> – at the beginning of our chapter, as [speaking of] a threshold that is a <i>karmelit</i>, etc., where there is not even a rabbinic restriction to decree; for even if all of it falls, when he carries it into the house by way of the threshold, there is no liability for a sin-offering here.",
+   "h": "ef72f70f"
+  },
+  "103a:19:1": {
+   "he": "משלשלין וכו' - לצלותו והוא יצלה מעצמו ובבשר דעלמא אמרינן אין צולין בשר בצל וביצה אלא כדי שיצולו מבעוד יום גזירה שמא יחתה בגחלים בפ\"ק דשבת (יט:):",
+   "en": "<b>One may lower, etc.</b> – to roast it, and it roasts by itself. And regarding ordinary meat we say: \"One may not roast meat, onion, or egg unless there is time for them to roast while it is still day\" – a decree lest he stir the coals – in the first chapter of Shabbat (19b).",
+   "h": "bcb8aa05"
+  },
+  "103a:19:2": {
+   "he": "והא הכא - דכל אחד צולה פסחו בביתו וקשרי ליה נמי במדינה:",
+   "en": "<b>But here</b> – each one roasts his Pesaḥ offering in his house; and they permitted it even in the country.",
+   "h": "5a01bf15"
+  },
+  "103a:21:1": {
+   "he": "בני חבורה - הנמנין על הפסח זריזין הן דכל העוסקין בקדשים זריזין וחכמים הלכך לא מחתי:",
+   "en": "<b>Members of the group</b> – those registered for the Pesaḥ offering are careful, for all who deal with sacred things are careful and wise; therefore they will not stir.",
+   "h": "c10b4862"
+  },
+  "103a:21:2": {
+   "he": "ואביי - דאישתיק סבר כהנים זריזין הן אמרינן בכמה דוכתי דכיון שנכנס לעבודה בידוע שלמדוהו הלכות קדש אבל בני חבורה זריזין הן לא אמרינן שאין לך אדם שאינו עושה פסח:",
+   "en": "<b>And Abaye</b> – who was silent, holds [that] \"<i>kohanim</i> are careful\" we say in several places, for once one enters the service, it is known that they taught him the laws of sacred things. But \"members of the group are careful\" we do not say, for there is no person who does not perform the Pesaḥ offering.",
+   "h": "d66c9515"
+  },
+  "103a:22:1": {
+   "he": "רבא אמר - הא והא ביד כדאמר דבכלי ליכא לאוקמי לפסחים משום מלאכה והא והא בלחה דאי ביבישה לא מיתסר בכלי אלא מתני' דקתני שבות דאפשר לה מאתמול מידחי מקמי מכשירי מצוה ר\"א היא דפליג נמי עלה דההוא דפסחים ואמר דוחין דאפילו אב מלאכה מידחי מקמייהו וכ\"ש שבות והא דקתני במתני' דבכלי אסור מודה ר\"א דכמה דאפשר לשנויי משנינן ליה ולא מחללינן שבתא והיכא דלא אפשר כגון גבי איזמל דחינן אפילו אב מלאכה:",
+   "en": "<b>Rava said</b> – this and that are by hand, as he said; for with a vessel one cannot establish [the case of] Pesaḥim, on account of labor. And this and that are with a moist one; for if with a dry one, it would not be forbidden even with a vessel. Rather, our Mishna, which teaches that a rabbinic restriction that was possible the day before is overridden before preparations for a <i>mitzva</i>, is Rabbi Eliezer, who also disagrees with that of Pesaḥim and says they override; for even a primary category of labor is overridden before them, and all the more so a rabbinic restriction. And what it teaches in our Mishna, that with a vessel it is forbidden – Rabbi Eliezer agrees that as far as it is possible to deviate, we deviate and do not desecrate Shabbat; and where it is not possible, as with the knife, we override even a primary category of labor.",
+   "h": "86e4a1eb"
+  },
+  "103b:1:1": {
+   "he": "מאי היא - מנא תימרא דמודי ר' אליעזר דכמה דאפשר לשנויי משנינן דתניא כהן שעלתה בו יבלת וכו':",
+   "en": "<b>What is it?</b> – from where do you say that Rabbi Eliezer agrees that as far as it is possible to deviate, we deviate? For it was taught: \"A <i>kohen</i> on whom a wart came up, etc.\"",
+   "h": "493e3f57"
+  },
+  "103b:1:2": {
+   "he": "בשיניו אין - דשבות הוא בכלי לא ואפי' בשיניו חבירו אין ואיהו לא דחבירו לא מתקן ליה שפיר והכי אמר במסכת שבת בפרק המצניע דפליגי רבי אליעזר ורבנן בנוטל צפורניו זו בזו או בשיניו שר\"א מחייב חטאת וחכמים אוסרין משום שבות ואוקימנא התם דכי מחייב ר\"א בנוטל לעצמו אבל לחבירו דברי הכל פטור:",
+   "en": "<b>With his teeth, yes</b> – for it is a rabbinic restriction; with a vessel, no. And even with his teeth – his fellow, yes, and he himself, no; for his fellow does not improve it properly. And so it says in Tractate Shabbat, in the chapter \"One who stores away,\" that Rabbi Eliezer and the Rabbis disagree regarding one who removes his nails one with another or with his teeth: that Rabbi Eliezer makes him liable to a sin-offering, and the Sages forbid on account of a rabbinic restriction. And we established it there that when Rabbi Eliezer makes him liable, it is for one who removes for himself; but for his fellow, all agree he is exempt.",
+   "h": "02b8d471"
+  },
+  "103b:2:1": {
+   "he": "מני - הא דקאמר בכלי לא ובעצמו לא:",
+   "en": "<b>Whose is it?</b> – this that it says: with a vessel, no, and by himself, no.",
+   "h": "6a1bd84c"
+  },
+  "103b:2:2": {
+   "he": "אילימא רבנן - דאמרי מכשירי מצוה לא דחו אב מלאכה ואשמעינן דשבות דחו כגון בשיניו בחבירו וכגון שעלתה לו בשבת דלא אפשר ליה למשקליה מאתמול:",
+   "en": "<b>If we say the Rabbis</b> – who say that preparations for a <i>mitzva</i> do not override a primary category of labor, and it teaches us that they override a rabbinic restriction – for example, with the teeth of his fellow, and for example where it came up on Shabbat, so that he could not have removed it the day before –",
+   "h": "83300ec4"
+  },
+  "103b:2:3": {
+   "he": "כיון דאמרי רבנן - לגבי דבר הרשות דנוטל לעצמו זו בזו או בשיניו אין כאן אלא משום שבות:",
+   "en": "<b>Since the Rabbis say</b> – regarding an optional matter, that one who removes for himself one with another or with his teeth, there is here only [a prohibition] on account of a rabbinic restriction –",
+   "h": "51bcb686"
+  },
+  "103b:2:4": {
+   "he": "הכא - דקשרו בחבירו משום שבות דמקדש לישתרי נמי לעצמו דהא איהו גופיה נמי שבות הוא:",
+   "en": "<b>Here</b> – where they permitted [it] with his fellow on account of a Temple rabbinic restriction, let it be permitted also for himself, for that too is a rabbinic restriction.",
+   "h": "e3a0149e"
+  },
+  "103b:3:1": {
+   "he": "אלא לאו ר' אליעזר היא - דאמר בנוטל בשיניו לעצמו דעלמא שלא למצוה דחייב חטאת ומש\"ה ה\"נ כיון דאפשר בחבירו דהוי שבות לא שרינן ליה למידחי אב מלאכה ולמשקליה לנפשיה ואע\"ג דאמר ר\"א מכשירי מצוה דוחין אב מלאכה כמה דאפשר לשנויי משנינן:",
+   "en": "<b>Rather, is it not Rabbi Eliezer</b> – who said that one who removes with his teeth for himself, in an ordinary [case] not for a <i>mitzva</i>, is liable to a sin-offering. And for that reason, here too, since it is possible with his fellow, which is a rabbinic restriction, we do not permit him to override a primary category of labor and remove it for himself. And even though Rabbi Eliezer said that preparations for a <i>mitzva</i> override a primary category of labor, as far as it is possible to deviate, we deviate.",
+   "h": "836e77f9"
+  },
+  "103b:4:1": {
+   "he": "לעולם רבנן - דאי לר' אליעזר לא בעי שינוי ואפילו לעצמו ואפילו בכלי שרי ודקשיא לרבנן כיון דנוטל לעצמו נמי שבות הוא נישקליה איהו לנפשיה:",
+   "en": "<b>Actually the Rabbis</b> – for according to Rabbi Eliezer he would not require a deviation, and even for himself and even with a vessel it would be permitted. And as for what is difficult according to the Rabbis – since removing for himself too is a rabbinic restriction, let him remove it himself –",
+   "h": "d74dd872"
+  },
+  "103b:4:2": {
+   "he": "אי דעלתה לו בכריסו - מקום שאפשר לו ליטלה בידו או בשיניו הכי נמי:",
+   "en": "<b>If it came up on his belly</b> – a place where it is possible for him to remove it with his hand or with his teeth, so it is indeed.",
+   "h": "c18eba17"
+  },
+  "103b:6:1": {
+   "he": "הכי גרסינן ואי רבנן לישקליה ניהליה ביד ותפשוט דר\"א וכו' - כלומר אי אמרת בשלמא ר\"א היא ומשום שינוי מתוקמא שפיר כמו שמתרץ לקמיה אלא אי אמרת רבנן וטעמא דבכלי לא משום דמכשירין לא דחו אב מלאכה ורבנן אשבות הוא דמהדרי נהי דאיהו גופיה משניה ליה דלא אפשר למשקליה דבגבו הוא חבירו מיהא לאשמעינן דנוטלה ביד דהא ידו נמי שבות היא והכי שפיר למתני דשמעינן מיניה תרתי חדא דמכשירין שבות דחו ולא אב מלאכה כדמשמע לן השתא ועוד שמעינן מינה מדשרי ליה ביד ולא בכלי דהכא הוא כדר\"א דאמר התם בפרק המצניע (שבת דף צד:) מחלוקת ביד אבל בכלי מודו רבנן דחייב חטאת דחשבינן ליה תולדה דגוזז את הצמר שהוא חותך מן המחובר לבעלי חיים אבל השתא לא מצינו למיפשטיה מינה ולמידק דהא בכלי לא משום דאב מלאכה הוא דהא ביד נמי שבות הוא ולא קשרי ליה:",
+   "en": "<b>This is the reading: \"And if the Rabbis, let him remove it for him by hand, and you could resolve [the question] of Rabbi Eliezer, etc.\"</b> – that is to say: granted, if you say it is Rabbi Eliezer, it is well established on account of deviation, as he answers below. But if you say it is the Rabbis, and the reason \"with a vessel, no\" is because preparations do not override a primary category of labor, and the Rabbis seek [only] a rabbinic restriction – granted that he himself must deviate, since it is impossible for him to remove it, for it is on his back; his fellow at least – let it teach us that he removes it by hand, for the hand too is a rabbinic restriction. And so it would be well to teach, for we would learn from it two [things]: one, that preparations override a rabbinic restriction and not a primary category of labor, as is implied to us now; and further we would learn from it – since it permits by hand and not with a vessel – that here it is like Rabbi Eliezer, who said there, in the chapter \"One who stores away\" (Shabbat 94b): the dispute is by hand, but with a vessel the Rabbis agree that he is liable to a sin-offering, for we consider it a subcategory of shearing wool, since he cuts from what is attached to a living creature. But now we cannot resolve it from here and infer that \"with a vessel, no\" is because it is a primary category of labor, for by hand too it is a rabbinic restriction, and they did not permit him.",
+   "h": "fd1ec6f9"
+  },
+  "103b:7:1": {
+   "he": "ולטעמיך לר\"א נמי - נהי דטעמא משום שנוי הוה נשקליה ניהליה ביד דהא איכא שנוי דמודה ר\"א בנוטל לחבירו שאינו אלא שבות:",
+   "en": "<b>And according to your reasoning, according to Rabbi Eliezer too</b> – granted that the reason is on account of deviation, let him remove it for him by hand, for there is a deviation; for Rabbi Eliezer agrees regarding one who removes for his fellow that it is only a rabbinic restriction.",
+   "h": "b5b9e63c"
+  },
+  "103b:7:2": {
+   "he": "אי אמרת בשלמא ר\"א - לגבי מכשירי מצוה שבות ואיסור דאורייתא היתר משוי להו וטעמא משום דאפשר לשנויי משנינן כי היכי דמשנינן מאב מלאכה לשבות משנינן נמי משבות החמורה לשבות הקלה הלכך יד חמורה משינים דאורחיה בהכי ודומה לכלי ואיכא למגזר בה טפי יד אטו כלי:",
+   "en": "<b>Granted, if you say Rabbi Eliezer</b> – regarding preparations for a <i>mitzva</i>, he makes a rabbinic restriction and a Torah prohibition permitted, and the reason [for deviation] is because where it is possible to deviate, we deviate. Just as we deviate from a primary category of labor to a rabbinic restriction, we also deviate from a severe rabbinic restriction to a light rabbinic restriction. Therefore the hand is more severe than the teeth, for that is the usual way, and it resembles a vessel, and there is more reason to decree regarding it – the hand on account of a vessel.",
+   "h": "afc349bb"
+  },
+  "103b:7:3": {
+   "he": "אלא אי רבנן - וטעמייהו משום דאב מלאכה לא מידחי למה להו לאהדורי (אלא) אשבות כל דהו:",
+   "en": "<b>But if the Rabbis</b> – and their reason is because a primary category of labor is not overridden – why do they need to seek out any rabbinic restriction at all?",
+   "h": "f50ae10e"
+  },
+  "103b:7:4": {
+   "he": "ותו ליכא - לאקשויי מידי:",
+   "en": "<b>And there is nothing more</b> – to raise as a difficulty.",
+   "h": "4ffb758a"
+  },
+  "103b:8:1": {
+   "he": "מתני' כורך עליה גמי - ואע\"פ שהגמי מרפא את המכה הואיל והשתא מיהא צורך עבודה היא דלאו אורח ארעא שתראה מכתו עם העבודה מכסה אותה בגמי:",
+   "en": "<b>Mishna: He wraps a reed around it</b> – and even though the reed heals the wound, since now at least it is for the needs of the service – for it is not proper that his wound be seen during the service – he covers it with a reed.",
+   "h": "8b4f33e0"
+  },
+  "103b:8:2": {
+   "he": "אבל לא במדינה - שמרפא בשבת ורפואה בשבת שבות היא ואסור:",
+   "en": "<b>But not in the country</b> – for he heals on Shabbat, and healing on Shabbat is a rabbinic restriction and forbidden.",
+   "h": "2cfcb391"
+  },
+  "103b:8:3": {
+   "he": "ואם להוציא דם - שמהדקה בגמי כדי להוציא דמה:",
+   "en": "<b>And if to draw out blood</b> – that he tightens it with a reed in order to draw out its blood –",
+   "h": "9d624a12"
+  },
+  "103b:8:4": {
+   "he": "כאן וכאן אסור - שאין זה צורך עבודה ועוד דהוה ליה חובל ואב מלאכה לא משתרי לגבייהו:",
+   "en": "<b>Here and there it is forbidden</b> – for this is not for the needs of the service; and moreover it is wounding, and a primary category of labor is not permitted for them.",
+   "h": "16430feb"
+  },
+  "103b:9:1": {
+   "he": "גמ' צלצול קטן - אזור קטן נאה כמו היא חגרה בצלצול (קטן) דסוטה (דף ט:) ובלע\"ז בנדי\"ל:",
+   "en": "<b>Gemara: A small belt</b> – a small, attractive girdle, as in \"She girded herself with a (small) belt\" in Sota (9b); (Old French: <i>bendel</i>).",
+   "h": "534a9c00"
+  },
+  "103b:9:2": {
+   "he": "הוי יתור בגדים - ותניא בשחיטת קדשים בפרק שני (זבחים דף יח.) לבש שני מכנסים שני אבנטים חסר אחת או יותר אחת או שהיתה לו רטיה על בשרו תחת בגדו ועבד עבודה עבודתו פסולה ויליף לה התם מקראי בני אהרן הכהנים בכהונם כלומר בבגדי הדיוט הזקוקין להם כהן הדיוט שלבש בגדי כהן גדול ועבד עבודתו פסולה דהיינו יתור בגדים:",
+   "en": "<b>It is an excess of garments</b> – and it was taught in [Tractate] Slaughtering of Sacrificial Animals, in the second chapter (Zevaḥim 18a): \"If he wore two pairs of trousers, two belts, [was] lacking one or had one extra, or had a bandage on his flesh under his garment, and performed the service, his service is invalid.\" And it is derived there from verses: \"the sons of Aaron, the priests, in their priesthood,\" that is to say, in the common [priest's] garments that are required for them; an ordinary <i>kohen</i> who wore the garments of the High Priest and performed his service – it is invalid; and that is an excess of garments.",
+   "h": "720ff804"
+  },
+  "103b:10:1": {
+   "he": "לא אמרו - באותה משנה יתור בגדים אלא במקום בגדים אבל שלא במקום בגדים כגון באצבע לא הוי יתור בגדים:",
+   "en": "<b>They said [this] only</b> – in that Mishna, [regarding] an excess of garments, in the place of the garments; but not in the place of the garments, for example on the finger, it is not an excess of garments.",
+   "h": "e1c2387b"
+  },
+  "103b:11:1": {
+   "he": "ותיפוק ליה - בין גמי בין צלצול משום דחייץ בין ידיו לעבודה ואנן (ולקח בעינן) ולקח הכהן וזרק הכהן בעינן דמשמע בעצמו על ידו ולא ע\"י אחרים:",
+   "en": "<b>But let him derive it</b> – whether a reed or a belt – because it interposes between his hands and the service; and we require (\"and he shall take\") \"and the <i>kohen</i> shall take\" and \"the <i>kohen</i> shall sprinkle,\" which implies by himself, with his own hand, and not through others.",
+   "h": "aa24fc37"
+  },
+  "103b:11:2": {
+   "he": "בשמאל - שאין עבודה כשרה בה כדאמר בשחיטת חולין כל מקום שנאמר אצבע או (בהן) [כהן] אינו אלא ימין:",
+   "en": "<b>On the left</b> – with which the service is not valid, as it says in [Tractate] Slaughter of Non-Sacred Animals: \"Wherever 'finger' or '<i>kohen</i>' is stated, it means only the right.\"",
+   "h": "2e00bc87"
+  },
+  "103b:11:3": {
+   "he": "אי נמי בימין שלא במקום עבודה - כגון על גב האצבע:",
+   "en": "<b>Or else on the right, not in the place of the service</b> – for example, on the back of the finger.",
+   "h": "fc386005"
+  },
+  "103b:13:1": {
+   "he": "ופליגא - הא דר' יוחנן דאמר שלא במקום בגדים לא הוי יתור בגדים ואפי' בגד ג' על שלשה משמע דלא פסיל:",
+   "en": "<b>And it disagrees</b> – this [statement] of Rabbi Yoḥanan, who said that not in the place of the garments it is not an excess of garments, and it implies that even a garment three by three does not disqualify –",
+   "h": "e1a74028"
+  },
+  "103b:13:2": {
+   "he": "אדרבא - דאמר במקום בגדים אפי' נימא אחת חוצצת ואע\"ג דמשום יתור בגדים ליכא למימר דהא לאו בגד הוא חציצה מיהא הויא דכתיב (ויקרא ו) ומכנסי בד ילבש על בשרו שלא יהא דבר חוצץ:",
+   "en": "<b>With Rava</b> – who said that in the place of the garments even one thread interposes. And even though one cannot say [it is] on account of an excess of garments, for it is not a garment, it is at least an interposition, as it is written: \"And linen trousers he shall put on his flesh\" (Leviticus 6:3), that there be nothing interposing.",
+   "h": "21b03e4c"
+  },
+  "103b:13:3": {
+   "he": "ג' על ג' חוצצות - דכיון דבגד מקרי הוי יתור בגדים והאי דנקט בלשון חציצה משום דרישא איירי בנימא אחת במקום בגדים דלא מצי למתנייה יתור בגדים דלאו בגד הוא:",
+   "en": "<b>Three by three interposes</b> – for since it is called a garment, it is an excess of garments. And the reason he used the expression of interposition is that the first clause speaks of one thread in the place of the garments, which he could not teach as an excess of garments, since it is not a garment.",
+   "h": "6c867c1d"
+  },
+  "103b:13:4": {
+   "he": "פחות מג' אין חוצצות - דאיידי דלא חשיב בגד יתור בגדים אין כאן דלאו בגד הוא וחציצה נמי אין כאן דשלא במקום בגדים הוא ושלא במקום עבודה:",
+   "en": "<b>Less than three does not interpose</b> – for since it is not considered a garment, there is no excess of garments here, as it is not a garment; and there is also no interposition here, for it is not in the place of the garments and not in the place of the service.",
+   "h": "33f8cdf0"
+  },
+  "103b:14:1": {
+   "he": "אדר' יוחנן ודאי פליגא - הא דרבא כדאמרן שלא במקום בגדים ר' יוחנן לא חשיב יתור כלל אפי' בבגד גדול:",
+   "en": "<b>With Rabbi Yoḥanan it certainly disagrees</b> – this [statement] of Rava, as we said; for not in the place of the garments Rabbi Yoḥanan does not consider it an excess at all, even with a large garment.",
+   "h": "72855500"
+  },
+  "103b:14:2": {
+   "he": "אדרב יהודה בריה דר' חייא מי נימא פליגא - הא דרבא דאמר שלא במקום בגדים פחות מג' אין חוצצות ואיהו אמר דצלצול קטן חייץ ואף על גב דלא הוי שלש על שלש:",
+   "en": "<b>With Rav Yehuda son of Rabbi Ḥiyya – shall we say it disagrees?</b> – this [statement] of Rava, who said that not in the place of the garments less than three does not interpose; whereas he said that a small belt interposes, even though it is not three by three.",
+   "h": "32a81f8f"
+  },
+  "103b:16:1": {
+   "he": "צלצול קטן חוצץ - משום יתור בגדים והיינו נמי כלישנא קמא ואין בה חילוק אלא במילתיה דר\"י והאי דנקטי לה במילתיה דרב יהודה בלשון חציצה משום הך פלוגתא דר' יוחנן דלא מצי למתנייה משום יתור בגדים דקאמר פחות משלש על שלש חוצץ במקום בגדים ופחות מג' לא מצי למימר יתור בגדים אלא משום חציצה להכי נקט לה לכולה בלשון חציצה:",
+   "en": "<b>A small belt interposes</b> – on account of an excess of garments; and this is also like the first version, and there is no difference in it except in the statement of Rabbi Yoḥanan. And the reason they used the expression of interposition in the statement of Rav Yehuda is on account of this dispute of Rabbi Yoḥanan, who could not teach it on account of an excess of garments, for he says that less than three by three interposes in the place of the garments; and [for] less than three one cannot say an excess of garments, but only on account of interposition. Therefore he used the expression of interposition for all of it.",
+   "h": "68994843"
+  }
+ },
+ "review": {
+  "102b:1:1": "Raschi: „so habe ich gehört, und es ist mir schwierig“ – eigene Lösung",
+  "102b:7:2": "ohne Strich, als Fließtext; Altfranzösisch unsicher, hebräisch belassen",
+  "102b:15:1": "ohne Strich, als Fließtext",
+  "102b:15:2": "ohne Strich, als Fließtext",
+  "102b:6:2": "Altfranzösisch אנפיינדר\"א als enpeindre gesetzt – prüfen",
+  "103a:6:1": "Altfranzösisch ורוא\"ה als verrue gesetzt; Erklärung zu יבלת/יַבֶּלֶת",
+  "102a:13:1": "Altfranzösisch צרק\"ל als cercle gesetzt",
+  "103b:6:1": "Lesart („הכי גרסינן“), sehr lange Erklärung",
+  "103a:2:1": "lange Erklärung",
+  "103a:3:2": "lange Erklärung",
+  "103a:22:1": "lange Erklärung",
+  "103b:9:2": "lange Erklärung",
+  "103b:16:1": "lange Erklärung",
+  "102b:8:1": "lange Erklärung"
+ }
+}

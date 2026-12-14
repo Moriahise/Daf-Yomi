@@ -1,0 +1,481 @@
+{
+ "work": "rashi",
+ "masechet": "eruvin",
+ "teil": 46,
+ "range": "92-93",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-14",
+ "source": {
+  "title": "Rashi on Eruvin",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "92a:1:1": {
+   "he": "ומי אמר ר' יוחנן הכי - הלכה כר' שמעון ואפילו עירבו דחצירות רשות אחת:",
+   "en": "<b>And did Rabbi Yoḥanan say this?</b> – \"The <i>halakha</i> follows Rabbi Shimon,\" even if they made an <i>eruv</i>, for courtyards are one domain.",
+   "h": "fcf3adf8"
+  },
+  "92a:1:2": {
+   "he": "ובלבד שלא יורידו למטה - אלמא אסור להוציא מחצר לחבירתה אי אמרת בשלמא בעירבו אסור אוקימנא להא בעירבו אבל השתא במאי תוקמא:",
+   "en": "<b>Provided they do not bring it down</b> – evidently it is forbidden to take out from a courtyard to its fellow. Granted, if you say that where they made an <i>eruv</i> it is forbidden, we establish this as where they made an <i>eruv</i>; but now, how will you establish it?",
+   "h": "0db2e39f"
+  },
+  "92a:2:1": {
+   "he": "שלא יהא זה עומד במקומו - בקרקעית החצר ל\"א שיהא זה עומד במקומו גרסינן ועל ראש הכותל קאמר:",
+   "en": "<b>That this one should not stand in his place</b> – on the ground of the courtyard. Another version: we read \"that this one should stand in his place,\" and he speaks of the top of the wall.",
+   "h": "5de4bc46"
+  },
+  "92a:3:1": {
+   "he": "וכי רבי לא שנאה - למשנה זו במשנתו:",
+   "en": "<b>But did Rabbi not teach it?</b> – this Mishna, in his Mishna.",
+   "h": "e432cb28"
+  },
+  "92a:3:2": {
+   "he": "רבי חייא - שסידר וסתם את הברייתא ותלמידו היה:",
+   "en": "<b>Rabbi Ḥiyya</b> – who arranged and stated the <i>baraita</i> anonymously, and he was his student.",
+   "h": "8ccf9d37"
+  },
+  "92a:3:3": {
+   "he": "מניין לו - זה הפירוש ולעולם למטה דסתם רבי מתני' בבתים קאמר שלא יוריד מראש הכותל ויוליך לביתו:",
+   "en": "<b>From where does he have</b> – this explanation? Actually [it means] below; for Rabbi stated the Mishna anonymously referring to houses: that he may not bring down from the top of the wall and carry it to his house.",
+   "h": "239ea91b"
+  },
+  "92a:4:1": {
+   "he": "וחורבה אחת ביניהם - לא שנא שלהם ולא שנא של אחרים דהא אוקמא כר\"ש שאין חילוק רשות אלא בבתים וכגון שאינה פרוצה לרשות הרבים:",
+   "en": "<b>And one ruin between them</b> – whether it is theirs or whether it is others', for he established it according to Rabbi Shimon, that there is a division of domain only in houses; and [this is] for example where it is not breached to the public domain.",
+   "h": "e8e5ff40"
+  },
+  "92a:4:2": {
+   "he": "אחת עירבה - לעצמה ושכיחי מאני דבתים בגווה:",
+   "en": "<b>One made an <i>eruv</i></b> – for itself, and the vessels of the houses are commonly in it.",
+   "h": "531d2963"
+  },
+  "92a:5:1": {
+   "he": "אמר רב הונא נותנין החורבה לזו שלא עירבה - להוציא לה כלים ששבתו בחצר דהא לא שכיחי בה מאני דבתים הואיל ולא עירבה אבל לשעירבה לא דרב הונא תלמידו דרב הוה דאמר הלכה כר\"ש בשלא עירבו אבל עירבו לא:",
+   "en": "<b>Rav Huna said: We give the ruin to the one that did not make an <i>eruv</i></b> – to take out to it vessels that rested in the courtyard, for the vessels of the houses are not commonly in it, since it did not make an <i>eruv</i>; but to the one that made an <i>eruv</i>, no. For Rav Huna was a student of Rav, who said: The <i>halakha</i> follows Rabbi Shimon, and that is where they did not make an <i>eruv</i>; but [where] they made an <i>eruv</i>, no.",
+   "h": "273ce17b"
+  },
+  "92a:5:2": {
+   "he": "וחייא בר רב אמר אף לשעירבה - אני שמעתי מאבא אף לשעירבה נותנין אותה ומדעתי אני מפרש דהאי דאמר אבא אף לשעירבה לאסור את שתיהן קאמר דגזר לא עירבה אטו עירבה דאי מפקי הני לגווה הני נמי אתו ומפקי:",
+   "en": "<b>And Ḥiyya bar Rav said: Even to the one that made an <i>eruv</i></b> – \"I heard from Father: even to the one that made an <i>eruv</i> we give it; and on my own I explain that what Father said, 'even to the one that made an <i>eruv</i>,' he said in order to forbid both of them, for he decreed regarding the one that did not make an <i>eruv</i> on account of the one that made an <i>eruv</i>; for if these take out into it, those too will come and take out.\"",
+   "h": "566e9ec4"
+  },
+  "92a:5:3": {
+   "he": "וא\"ת - במה ששמעתי אף לשעירבה להתיר קאמר אבא דשתיהן מותרות ולא גזר אבא בעירבה משום מאני דבתים קשיא לי במילתא דאבא דאמר לעיל הלכה כר\"ש והוא שלא עירבו אבל עירבו לא מפני מה אין נותנים חצר שלא עירבה לחצר שעירבה תכניס כליה לתוך חבירתה ותוציאם הא לא גזר רב בחורבה כלומר נהי נמי דתשני לי דהא דאמר רב לעיל אבל עירבה לא מודה הוא דאותה שלא עירבה מכנסת ומוציאה כליה לתוך שעירבה דהא לא שכיחי בה בשלא עירבה מאני דבתים ואע\"ג דבהא שכיחי לא חיישינן דסתמא כי משתמש איניש במאני דידיה משתמש ולא בחבריה מיהו קשיא לי אמאי אסר אבא כשעירבה להכניס לשלא עירבה הא לא גזר לגבי חורבה:",
+   "en": "<b>And if you say</b> – regarding what I heard, \"even to the one that made an <i>eruv</i>,\" that Father said it in order to permit, that both are permitted, and Father did not decree regarding the one that made an <i>eruv</i> on account of the vessels of the houses – Father's statement is difficult for me, for he said above: \"The <i>halakha</i> follows Rabbi Shimon, and that is where they did not make an <i>eruv</i>; but [where] they made an <i>eruv</i>, no.\" Why do we not give the courtyard that did not make an <i>eruv</i> to the courtyard that made an <i>eruv</i>, [so that] it may bring its vessels into its fellow and take them out? But Rav did not decree regarding a ruin! That is to say: granted that you answer me that regarding what Rav said above, \"but [where] they made an <i>eruv</i>, no,\" he agrees that the one that did not make an <i>eruv</i> may bring in and take out its vessels into the one that made an <i>eruv</i> – for the vessels of the houses are not commonly in the one that did not make an <i>eruv</i>; and even though in this one they are common, we are not concerned, for ordinarily, when a person uses [something], he uses his own vessels and not his fellow's – nevertheless it is difficult for me: why did Father forbid the one that made an <i>eruv</i> to bring into the one that did not make an <i>eruv</i>? He did not decree regarding a ruin.",
+   "h": "26a9f279"
+  },
+  "92a:6:1": {
+   "he": "התם כיון דמינטר - כלומר אף לשעירבה דקאמר רב להיתר קאמר וגבי חצירות אמאי גזר משום דכיון דמינטרי כלים בחצר שכיחי לאפוקי מאני טובא וחיישינן דלמא מחלפי מאני דבתים במאני דחצר ומפקי לחבירתה שהרי נשמרים גם בתוכה אבל חורבה לא עבידי בה אינשי לאפוקי מאני טובא:",
+   "en": "<b>There, since it is guarded</b> – that is to say: \"even to the one that made an <i>eruv</i>\" that Rav said, he said in order to permit. And regarding courtyards, why did he decree? Because, since vessels are guarded in a courtyard, it is common to take out many vessels, and we are concerned lest they mix up the vessels of the houses with the vessels of the courtyard and take them out to its fellow, for they are guarded within it too. But [regarding] a ruin, people are not accustomed to take out many vessels into it.",
+   "h": "d23ae747"
+  },
+  "92a:7:1": {
+   "he": "איכא דאמרי חייא בר רב אמר אף לשעירבה ושתיהן מותרות ואם תאמר שתיהן אסורות - וטעמא משום דשמעינן ליה לאבא דקאמר אבל עירבו לא אלמא על כרחך אפילו דחקת למילתיה דאבא לאוקומא להאי דאסר בשעירבה הוא דאסר לטלטל כליה לשלא עירבה אבל שלא עירבה מותרת לתוך שעירבה שמעינן מיהא דאין נותנין שלא עירבה לשעירבה אלמא גזר בעירבה משום מאני דבתים ובחורבה נמי על כרחך שעירבה אסורה בה וכי אמר אבא דיהבי לה לתרוייהו לאיסורא קאמר לא דמי:",
+   "en": "<b>Some say: Ḥiyya bar Rav said: Even to the one that made an <i>eruv</i>, and both are permitted; and if you say both are forbidden</b> – and the reason [would be] because we heard Father say, \"But [where] they made an <i>eruv</i>, no.\" Evidently, necessarily, even if you force Father's statement to establish it that where it made an <i>eruv</i> he forbids carrying its vessels to the one that did not make an <i>eruv</i>, but the one that did not make an <i>eruv</i> is permitted into the one that made an <i>eruv</i> – we learn at least that we do not give the one that did not make an <i>eruv</i> to the one that made an <i>eruv</i>. Evidently he decreed regarding the one that made an <i>eruv</i> on account of the vessels of the houses; and regarding a ruin too, necessarily the one that made an <i>eruv</i> is forbidden in it; and when Father said that they give it to both, he said it for prohibition. [The answer is:] It is not similar.",
+   "h": "d490455c"
+  },
+  "92a:7:2": {
+   "he": "התם - גבי חצירות כיון דמינטרי מאני בחצר חבירו כבחצירו עבידי לאפוקי לה מאני טובא וחיישינן דלא ליפוק לה מאני דבתים אבל חורבה לא:",
+   "en": "<b>There</b> – regarding courtyards, since vessels are guarded in his fellow's courtyard as in his own courtyard, it is common to take out many vessels to it, and we are concerned lest he take out to it the vessels of the houses. But a ruin, no.",
+   "h": "9a473624"
+  },
+  "92a:8:1": {
+   "he": "מתני' הגדול מותר - להכניס לו כלי הבית שלמטה ואין בני הקטן אוסרין עליו דלגבי גדול הך פרצה פתח הוא דשרי בגיפופי וכגון דאין הפרצה יותר מעשר אבל קטן אסור לו להוציא כלי הבית דבני גדול אסרי עליה דנפרץ לו במלואו ודברי הכל היא דאפילו ר' מאיר לא אמר גגין רשות אחת אלא לכלים ששבתו בתוכן אבל לכלים ששבתו בבתים לא דומיא דחצר קטנה שנפרצה לגדולה דלכולי עלמא חצירות רשות אחת הן ולענין כלי הבתים אסרה גדולה אקטנה:",
+   "en": "<b>Mishna: The large one is permitted</b> – to bring into it the vessels of the house below, and the residents of the small one do not forbid it; for relative to the large one, this breach is a doorway, which is permitted by the side-pieces – and [this is] for example where the breach is not more than ten. But the small one is forbidden to take out the vessels of the house, for the residents of the large one forbid it, since it is breached to it along its entire width. And this is the opinion of all, for even Rabbi Meir said that roofs are one domain only for vessels that rested within them, but not for vessels that rested in the houses; similar to a small courtyard that was breached into a large one, for according to everyone courtyards are one domain, and regarding the vessels of the houses the large one forbids the small one.",
+   "h": "31784c23"
+  },
+  "92a:8:2": {
+   "he": "גדולה מותרת - להוציא כלי הבתים שבה אם עירבה לעצמה ולא אסרי עלה בני קטנה:",
+   "en": "<b>The large one is permitted</b> – to take out the vessels of the houses in it, if it made an <i>eruv</i> for itself, and the residents of the small one do not forbid it.",
+   "h": "d8e068ba"
+  },
+  "92a:9:1": {
+   "he": "גמ' תרתי - חצר וגג:",
+   "en": "<b>Gemara: Two</b> – a courtyard and a roof.",
+   "h": "81c18d2f"
+  },
+  "92a:10:1": {
+   "he": "מה חצר דמינכרא מחיצתא - שהרי יש לה מחיצות:",
+   "en": "<b>Just as a courtyard, whose partition is noticeable</b> – for it has partitions.",
+   "h": "38fa7290"
+  },
+  "92a:10:2": {
+   "he": "אף גג - נהי נמי דשרינן ליה במחיצות תחתונות משום גוד אסיק מיהו מחיצות ניכרות בעינן שלא יהא גג בולט חוצה להם דאי לא מינכרא לא אמרינן גוד אסיק וגדול נמי אסור דאין לו שום מחיצה וכל שאין לו מחיצות אינו רשות היחיד. כל גגין שלהן חלקין היו ולא משופעין:",
+   "en": "<b>So too a roof</b> – granted that we permit it by the lower partitions, on account of \"extend and raise up,\" nevertheless we require noticeable partitions, that the roof not project beyond them; for if it is not noticeable, we do not say \"extend and raise up,\" and the large one too is forbidden, for it has no partition at all, and anything that has no partitions is not a private domain. All their roofs were flat and not sloped.",
+   "h": "7aae7ba9"
+  },
+  "92a:11:1": {
+   "he": "ולשמואל - דאמר אפילו לא מינכרא אמרינן גוד אסיק להכי תננהי גבי הדדי דמה חצר דדרסי לה רבים אף גג האי דקתני קטן אסור משום דדרסי רבים מזה לזה דהוי לה מחיצה תחתונה שביניהם מחיצה נדרסת ולא מצית למיגד ואסוקה אבל אי לא דרסי בהן אף קטן שרי דאמרינן גוד אסיק ותפסיק המחיצה ביניהם ואע\"ג דמכסיא ולא מינכרא:",
+   "en": "<b>And according to Shmuel</b> – who said that even [if the partition] is not noticeable we say \"extend and raise up,\" for this reason they taught them together: just as a courtyard, through which many pass, so too a roof. This that it teaches \"the small one is forbidden\" is because many pass from one to the other, so that the lower partition between them is a trampled partition, and you cannot extend it and raise it up. But if they do not pass through them, even the small one is permitted, for we say \"extend and raise up,\" and the partition separates between them, even though it is covered and not noticeable.",
+   "h": "8ac0397b"
+  },
+  "92a:12:1": {
+   "he": "דיורי גדולה מושלין בקטנה - ומושכין אותה אצלן:",
+   "en": "<b>The residents of the large one have control over the small one</b> – and draw it to themselves.",
+   "h": "ab5af35d"
+  },
+  "92a:12:2": {
+   "he": "ואין דיורי קטנה - מושלין בגדולה למושכן אצלן:",
+   "en": "<b>But the residents of the small one do not</b> – have control over the large one to draw them to themselves.",
+   "h": "4637fa5d"
+  },
+  "92a:13:1": {
+   "he": "אסור לזרוע את הקטנה - דכמאן דהויא קטנה כולה בתוך גדולה דמי ואפילו מרחיק ארבע אמות מן הגפנים שאפילו בתוך הגדולה מותר להרחיק ולזרוע הכא אסור דקתני מתני' מפני שהיא כפתחה של גדולה אלמא כולה כחד פתח משוה לה:",
+   "en": "<b>It is forbidden to sow the small one</b> – for it is as if the entire small one were within the large one. And even if he distances four cubits from the vines – for even within the large one it is permitted to distance and sow – here it is forbidden, as the Mishna teaches, \"because it is like the doorway of the large one.\" Evidently he makes all of it like one doorway.",
+   "h": "75a35e60"
+  },
+  "92b:1:1": {
+   "he": "גפנים מותרין - דהא אין דיורי קטנה מושלין בגדולה:",
+   "en": "<b>The vines are permitted</b> – for the residents of the small one do not have control over the large one.",
+   "h": "0999aede"
+  },
+  "92b:1:2": {
+   "he": "גפנים בקטנה מותר לזרוע את הגדולה - לכתחלה דלגבי גדולה פיתחא וכל פתח כמחיצה הוא ואפילו סמוך לגפנים מותר לזרוע את הגדולה לכתחלה כדתנן (ב\"ב דף כו.) היה גדר בנתיים זה סומך לגדר מכאן וזה סומך לגדר מכאן וכשיגדלו הזרעים אע\"ג דדיורי גדולה בקטנה אין אוסרים את הגפנים דאמר במנחות פ\"ב (דף טו.) מעשה באחד שזרע את כרם של חבירו ובא מעשה לפני חכמים ואסרו את הזרעים והתירו את הגפנים ואמר מאי טעמא קנבוס ולוף אסרה תורה שאר זרעים מדרבנן אסירי הך דלא עבד איסורא לא קנסו רבנן הכי נמי הואיל וכשזרע את הגדולה בהיתר זרעה אפילו שתיהם שלו ליכא למקנסיה וכ\"ש אם קטנה של אחרים וגפנים שלה קדמו:",
+   "en": "<b>[If the] vines are in the small one, it is permitted to sow the large one</b> – initially; for relative to the large one it is a doorway, and every doorway is like a partition. And even next to the vines it is permitted to sow the large one initially, as we learned (Bava Batra 26a): \"If there was a fence between them, this one may [plant] adjacent to the fence on this side, and that one adjacent to the fence on that side.\" And when the seeds grow, even though the residents of the large one [have control] over the small one, they do not render the vines forbidden; for it says in Menaḥot, chapter 2 (15a): \"There was an incident with one who sowed his fellow's vineyard, and the incident came before the Sages, and they forbade the seeds and permitted the vines.\" And it says: What is the reason? Hemp and arum the Torah forbade; other seeds are forbidden by rabbinic law; one who did not commit a prohibition, the Rabbis did not penalize. So too here, since when he sowed the large one he sowed it permissibly, even if both are his, there is no reason to penalize him; and all the more so if the small one belongs to others and its vines preceded.",
+   "h": "43e3e5f7"
+  },
+  "92b:2:1": {
+   "he": "אשה - עומדת בגדולה וזרק לה בעלה גט לתוך קטנה ושתיהן שלה ואיכא למאן דאמר במסכת גיטין (דף עז:) דהא דתנן הזורק גט לאשתו והיא בתוך ביתה או בתוך חצירה הרי זו מגורשת דוקא עומדת לתוכה באותה שעה אבל אם אינה עומדת לתוכה באותה שעה לא ואע\"ג דשלה היא:",
+   "en": "<b>A woman</b> – standing in the large one, and her husband threw her a bill of divorce into the small one, and both are hers. And there is one who says in Tractate Gittin (77b) that what we learned, \"One who throws a bill of divorce to his wife while she is inside her house or inside her courtyard – she is divorced,\" [applies] specifically [where] she is standing within it at that time; but if she is not standing within it at that time, no, even though it is hers.",
+   "h": "7b6549b6"
+  },
+  "92b:2:2": {
+   "he": "מתגרשת היא - שהרי היא כעומדת בקטנה דכולה קטנה בתר גדולה שייכא:",
+   "en": "<b>She is divorced</b> – for she is as if standing in the small one, since the entire small one belongs with the large one.",
+   "h": "a68598a5"
+  },
+  "92b:2:3": {
+   "he": "אינה מתגרשת - דגדולה לאו בתר קטנה אזלא וגט לא קני לאשה דנימא נשדי אשה בתר גט דאשה לא בעיא למקני גיטא:",
+   "en": "<b>She is not divorced</b> – for the large one does not go after the small one; and the bill of divorce does not acquire the woman, that we should say we cast the woman after the bill of divorce, for the woman need not acquire the bill of divorce.",
+   "h": "aaf18386"
+  },
+  "92b:3:1": {
+   "he": "יוצאין - דשליח ציבור דקאי בקטנה הכא שייך:",
+   "en": "<b>They fulfill [their obligation]</b> – for the prayer leader who stands in the small one belongs here.",
+   "h": "91387f01"
+  },
+  "92b:3:2": {
+   "he": "אין יוצאין - דהשתא לא שייך בתרייהו וצבור דקיימי בקטנה לא מצינן למימר דשייכי בתריה דרובה בתר חד לא משתדו:",
+   "en": "<b>They do not fulfill [their obligation]</b> – for now he does not belong with them; and [regarding] the congregation standing in the small one, we cannot say that they belong with him, for the many are not cast after the one.",
+   "h": "2f14ef41"
+  },
+  "92b:5:1": {
+   "he": "מותר לקרות קריאת שמע בגדולה - דגבי גדולה כמחיצה היא ולא מצי קטנה מקלקלא בשום מידי:",
+   "en": "<b>It is permitted to recite the <i>Shema</i> in the large one</b> – for relative to the large one it is like a partition, and the small one cannot spoil it in any way.",
+   "h": "33105047"
+  },
+  "92b:6:1": {
+   "he": "שאילמלי אין מחיצה - אי לאו הנך גיפופי שעודפין בגדולה היו הגדולה והקטנה שוות הוו להו כחצר אחת ומותר לזרוע שם עם הגפנים ומרחיק ד' אמות השתא משום הנך גיפופי שדינן לכולה קטנה בתר גדולה ומיתסרא כולה מצינו מחיצה שאוסרת:",
+   "en": "<b>For were there no partition</b> – if not for these side-pieces that extend in the large one, the large and the small would be equal, and they would be like one courtyard, and it would be permitted to sow there with the vines, distancing four cubits. Now, on account of these side-pieces, we cast the entire small one after the large one, and all of it becomes forbidden. [Thus] we have found a partition that forbids.",
+   "h": "110d5bd3"
+  },
+  "92b:8:1": {
+   "he": "ואילו השוה את גיפופיה - שבנה מחיצות בתוך הגדולה מכאן ומכאן עד שיקצרנה כמדת הקטנה וסילק את הגיפופין על ידי מחיצות הללו אף גדולה אסורה ועכשיו שתיהן שוות נמצאו מחיצות הללו באות לאיסור:",
+   "en": "<b>And if he leveled its side-pieces</b> – that he built partitions within the large one on this side and on that side, until he shortened it to the measure of the small one, and removed the side-pieces by means of these partitions – even the large one is forbidden; and now both are equal. Thus these partitions come for prohibition.",
+   "h": "a96b068e"
+  },
+  "92b:9:1": {
+   "he": "סילוק מחיצות - האחרונות סילקו את הראשונות אבל גבי זריעה אסר עודף הגיפופין על הקטנה משום יתור מחיצה:",
+   "en": "<b>Removal of partitions</b> – the latter ones removed the former ones. But regarding sowing, the excess of the side-pieces over the small one forbade on account of an additional partition.",
+   "h": "5e0e4835"
+  },
+  "93a:1:1": {
+   "he": "סיכך על גבי אכסדרה שיש לה פצימין - שתי דפנות שיש לה כהלכתה לאורכה ועשויה כמבוי ובדופן שלישית ורביעית קבועין עמודים לקרני הזויות ויש להם טפח:",
+   "en": "<b>He placed roofing over a portico that has posts</b> – it has two walls according to their law along its length, and it is made like an alley; and in the third and fourth wall posts are fixed at the corners, and they are a handbreadth [wide].",
+   "h": "17891d42"
+  },
+  "93a:1:2": {
+   "he": "כשירה - דתנן (סוכה ו.) שתים כהלכתן ושלישית אפילו טפח:",
+   "en": "<b>It is valid</b> – for we learned (Sukka 6a): \"Two according to their law, and the third even a handbreadth.\"",
+   "h": "f441636d"
+  },
+  "93a:1:3": {
+   "he": "ואילו השוה את פצימיה - שבנה ב' מחיצות בתוכה אצל מחיצות הראשונות ונמצאו פצימיה עומדין בין שתי' המחיצות מכאן ובין שתי מחיצות מכאן ובתוך האכסדרה אינן נראין:",
+   "en": "<b>And if he leveled its posts</b> – that he built two partitions within it, next to the first partitions, so that its posts are found standing between the two partitions on this side and between the two partitions on that side, and within the portico they are not visible.",
+   "h": "32090c9a"
+  },
+  "93a:1:4": {
+   "he": "פסולה - דאין לה אלא ב' מחיצות:",
+   "en": "<b>It is invalid</b> – for it has only two partitions.",
+   "h": "2b71b8c7"
+  },
+  "93a:2:1": {
+   "he": "לדידי כשירה - דפליגי עלך בהא מילתא לקמן בפירקין דאפילו אין לה שום מחיצה אמרינן פי תקרה יורד וסותם דסתם אכסדרה תחובין קורות למעלה מעמוד לעמוד שעליהן נותנים את התקרה והנך קורות יש להם פה דהיינו חודה שאינה עגולה אלא מרובעת:",
+   "en": "<b>According to me, it is valid</b> – for they disagree with you on this matter below in our chapter, [holding] that even if it has no partition at all, we say the edge of the ceiling descends and closes off. For ordinarily in a portico beams are inserted above from pillar to pillar, on which they place the ceiling, and these beams have an \"edge,\" that is, a sharp edge that is not round but square.",
+   "h": "94fbedf5"
+  },
+  "93a:2:2": {
+   "he": "לדידך - נמי דאמרת פסולה אין כאן מחיצה לאיסור דהכא היינו טעמא שסילק מכאן את הפצימין ואת מחיצות הראשונות ע\"י מחיצות הללו והעמידה על אלו לבדן:",
+   "en": "<b>According to you</b> – too, who said it is invalid, there is here no partition [that comes] for prohibition; for here this is the reason: that he removed from here the posts and the first partitions by means of these partitions, and set it on these alone.",
+   "h": "9c6c33d3"
+  },
+  "93a:3:1": {
+   "he": "חציו מקורה - מכוסה בגג חלק כעין תקרת עלייה:",
+   "en": "<b>Half of it roofed</b> – covered with a flat roof, like the ceiling of an upper story.",
+   "h": "acd90916"
+  },
+  "93a:3:2": {
+   "he": "גפנים כאן - תחת הקירוי:",
+   "en": "<b>Vines here</b> – beneath the roofing.",
+   "h": "7b24c003"
+  },
+  "93a:3:3": {
+   "he": "מותר לזרוע כאן - חוץ לקירוי מיד ואין צריך להרחיק דפי תקרה יורד וסותם והוי מחיצה מבדלת ביניהם:",
+   "en": "<b>It is permitted to sow here</b> – immediately outside the roofing, and he need not distance; for the edge of the ceiling descends and closes off, and it is a partition separating between them.",
+   "h": "1fde7561"
+  },
+  "93a:4:1": {
+   "he": "השוה את קרויו - שקירה כל הבית אסור אא\"כ הרחיק:",
+   "en": "<b>He leveled its roofing</b> – that he roofed the entire house: it is forbidden unless he distanced.",
+   "h": "4324e9c0"
+  },
+  "93a:4:2": {
+   "he": "סילוק מחיצות - שהשלמה זו סילק פי תקרה ואין כאן מבדיל:",
+   "en": "<b>Removal of partitions</b> – for this completion removed the edge of the ceiling, and there is nothing here that separates.",
+   "h": "2ee4c206"
+  },
+  "93a:5:1": {
+   "he": "ביד רב שמעיה - ציוהו להשיב לאביי תשובה זו:",
+   "en": "<b>By way of Rav Shemaya</b> – he instructed him to give Abaye this answer.",
+   "h": "5ade23df"
+  },
+  "93a:5:2": {
+   "he": "להקל ולהחמיר - פעמים שהמחיצה מתרת לענין כלאים ופעמים שהיא אוסרת:",
+   "en": "<b>To be lenient and to be stringent</b> – sometimes the partition permits with regard to mixed species, and sometimes it forbids.",
+   "h": "80dd8b8c"
+  },
+  "93a:5:3": {
+   "he": "עד עיקר המחיצה - כלומר עד יסוד מחיצה סמוך ודבוק למחיצה:",
+   "en": "<b>Up to the base of the partition</b> – that is to say, up to the foundation of the partition, adjacent to and touching the partition.",
+   "h": "b9e96bd0"
+  },
+  "93a:6:1": {
+   "he": "היה משוך - כרם רחוק מן הגדר אחת עשרה אמה וכ\"ש פחות:",
+   "en": "<b>It was drawn back</b> – a vineyard [that is] eleven cubits distant from the fence, and all the more so less.",
+   "h": "5ec87891"
+  },
+  "93a:6:2": {
+   "he": "לא יביא זרע - בין כרם לגדר וטעמא מפרש לקמן:",
+   "en": "<b>He may not bring seed</b> – between the vineyard and the fence; and the reason is explained below.",
+   "h": "7c0caabc"
+  },
+  "93a:7:1": {
+   "he": "אותבן ממתני' - דאלימא לאקשויי טפי מברייתא:",
+   "en": "<b>He raised an objection to us from the Mishna</b> – for it is stronger to raise a difficulty from it than from a <i>baraita</i>.",
+   "h": "842c3258"
+  },
+  "93a:7:2": {
+   "he": "קרחת הכרם - לקמן מפרשא:",
+   "en": "<b>A bald patch of the vineyard</b> – it is explained below.",
+   "h": "fc623afd"
+  },
+  "93a:9:1": {
+   "he": "מחול - סביב כעין מחולות:",
+   "en": "<b>A perimeter</b> – around, like circles.",
+   "h": "7307f995"
+  },
+  "93a:9:2": {
+   "he": "אין שם שש עשרה אמה כו' - לפי שיש כרם מכאן ומכאן וצריך להרחיק וליתן ארבע אמות לכרם לכל צד לעבודתו כמלא בקר וכליו שהיו חורשין בשוורין ואם נשארו ח' אמות באמצע שאם באת לחלקו לכאן ולכאן יש ד' אמות לכל חלק חשיבי ולא בטילי ולא אתי כרם דהאי גיסא ומבטל פלגא וכרם מהאי גיסא ומבטל פלגא:",
+   "en": "<b>If there are not sixteen cubits there, etc.</b> – because there is vineyard on this side and on that side, and he must distance and allow four cubits to the vineyard on each side for its cultivation, the full extent of an ox and its equipment, for they would plow with oxen. And if eight cubits remain in the middle, so that if you come to divide it to this side and that side there are four cubits for each part, they are significant and are not annulled; and the vineyard on this side does not come and annul half, nor the vineyard on that side annul half.",
+   "h": "ccb8e339"
+  },
+  "93a:9:3": {
+   "he": "כדי עבודתו - ארבע אמות לכל צד:",
+   "en": "<b>Enough for its cultivation</b> – four cubits on each side.",
+   "h": "2595b680"
+  },
+  "93a:9:4": {
+   "he": "י\"ב אמות - לקמן מפרש טעמא:",
+   "en": "<b>Twelve cubits</b> – the reason is explained below.",
+   "h": "589a8627"
+  },
+  "93a:10:1": {
+   "he": "לאו היינו טעמא - דתיהוי מחיצה משויא ליה להאי מחול כי כרם:",
+   "en": "<b>Is this not the reason</b> – that the partition makes this perimeter like a vineyard?",
+   "h": "805a6618"
+  },
+  "93a:10:2": {
+   "he": "הכי גרסינן ארבע אמות דלהדי כרם עבודת הכרם - וכיון דצריך לו הוי כרם עצמו:",
+   "en": "<b>This is the reading: \"The four cubits next to the vineyard are the cultivation of the vineyard\"</b> – and since it needs them, they are the vineyard itself.",
+   "h": "eacdd3dd"
+  },
+  "93a:10:3": {
+   "he": "כיון דלא מזדרען - משום דמקלקל ליה לכותל אבנים שהמחרישה מעלה עפר תיחוח והכותל נופל כשאין תחתיו קרקע חזקה והכי תנן בבבא בתרא (דף יט.) מרחיקין את הזרע כו':",
+   "en": "<b>Since they are not sown</b> – because it damages the stone wall; for the plow raises loose earth, and the wall falls when there is no firm ground beneath it. And so we learned in Bava Batra (19a): \"One distances seed, etc.\"",
+   "h": "863f5a03"
+  },
+  "93a:10:4": {
+   "he": "אפקורי מפקר להו - לגבי גדר ולא מצטרפי להדי האי דפייש לאחשובי דלא ליבטיל לגבי כרם:",
+   "en": "<b>He renounces them</b> – in favor of the fence, and they do not combine with what remains so as to make it significant, so that it not be annulled relative to the vineyard.",
+   "h": "73334632"
+  },
+  "93a:11:1": {
+   "he": "ג' קרפיפות זה בצד זה - כגון שהיו מהלכין בדרך והקיפו ג' קרפיפות לדירה במחיצה של שתי כגון של קנים או של ערב כגון חבלים שלא התירו בו ליחיד אלא בית סאתים כדמפרש בפ\"ק (דף טז:) דשיירא מותרת להקיף כל צרכן בקנים ובחבלים לדירה אבל יחיד יותר מבית סאתים לא אא\"כ עשה שתי וערב מחיצה קיימת:",
+   "en": "<b>Three enclosures next to one another</b> – for example, where they were traveling on the road and enclosed three enclosures for dwelling with a partition of warp, such as of reeds, or of woof, such as ropes, with which they permitted an individual only two <i>beit se'a</i>; as is explained in the first chapter (16b), that a caravan is permitted to enclose all it needs with reeds and ropes for dwelling, but an individual, more than two <i>beit se'a</i>, no, unless he made warp and woof, a permanent partition.",
+   "h": "40dc7982"
+  },
+  "93a:11:2": {
+   "he": "ושנים החיצונים מגופפין וכו' - שהחיצונים רחבים מן האמצעי והוא פרוץ לשניהם במלואו וגיפופיהן עודפין עליו:",
+   "en": "<b>And the two outer ones have side-pieces, etc.</b> – that the outer ones are wider than the middle one, and it is breached into both of them along its entire width, and their side-pieces extend beyond it.",
+   "h": "59f9b168"
+  },
+  "93a:11:3": {
+   "he": "ויחיד בזה ויחיד בזה [ויחידי בזה] נעשו שיירא ונותנין להן כל צרכן - דאמרינן דיורי גדולים בקטן ונמצאו שלשתן באמצעי האמצעי מצרפן ומותר אמצעי זה כל שהוא גדול היקף במחיצה של שתי או של ערב וכגון שעירבו:",
+   "en": "<b>And an individual in this one and an individual in that one [and an individual in this one] – they become a caravan, and we give them all they need</b> – for we say the residents of the large ones are in the small one, and so all three are found in the middle one. The middle one joins them, and this middle one is permitted, however large, enclosed with a partition of warp or of woof; and [this is] for example where they made an <i>eruv</i>.",
+   "h": "64225142"
+  },
+  "93a:12:1": {
+   "he": "אמצעי מגופף וחיצונים אין מגופפין - שהוא רחב מהן והן פתוחין לו במלואו ולדידיה לא הוי מילואו:",
+   "en": "<b>The middle one has side-pieces and the outer ones do not have side-pieces</b> – for it is wider than them, and they are open to it along their entire width, but for it, it is not its entire width.",
+   "h": "f3011892"
+  },
+  "93a:12:2": {
+   "he": "אין נותנין להם - אלא בית סאתים לכל קרפף שהרי אין שלשה דיורין באחד דדיורי אמצעי בחיצונים וזיל להכי תרי הוא דאיכא ובאמצעי ליכא אלא חד ואם אחד מהן יותר מבית סאתים הוא אסור ואם אמצעי יותר מבית סאתים כולן אסורין שהרי הן פרוצין לרשות האסורה:",
+   "en": "<b>We do not give them</b> – except two <i>beit se'a</i> for each enclosure. For there are not three residents in one, since the residents of the middle one are in the outer ones; and so here there are two, and in the middle one there is only one. And if one of them is larger than two <i>beit se'a</i>, it is forbidden; and if the middle one is larger than two <i>beit se'a</i>, all of them are forbidden, for they are breached into a forbidden domain.",
+   "h": "5fcd717a"
+  },
+  "93a:12:3": {
+   "he": "שנים הוו כיחיד - עד דהוי שיירא דהיינו שלשה:",
+   "en": "<b>Two are like an individual</b> – until it is a caravan, that is, three.",
+   "h": "f5ad3e4f"
+  },
+  "93a:13:1": {
+   "he": "איבעיא להו - אמצעי מגופף ולא חיצונים ושני אנשים באמצעי ויחיד בזה ויחיד בזה מאי:",
+   "en": "<b>It was asked of them</b> – [where] the middle one has side-pieces and not the outer ones, and two people are in the middle one, and an individual in this one and an individual in that one: what is [the law]?",
+   "h": "b66b4366"
+  },
+  "93a:13:2": {
+   "he": "אי להכא נפקי כו' - והנך דאמצעי הואיל ושניהם שולטין לכאן ולכאן שדי תרוייהו להכא ותרוייהו להכא ולישתרו שני קרפיפות החיצונים היקף בכל צרכן:",
+   "en": "<b>If they go out here, etc.</b> – and those in the middle one, since both have control here and there, let us cast both here and both there, and let the two outer enclosures be permitted to enclose all they need.",
+   "h": "04108a36"
+  },
+  "93a:14:1": {
+   "he": "או דילמא - כולי האי לא מקילינן דנישדינהו להכא ולהכא וה\"נ לא אמרינן דנירמינהו תרוייהו לחד ולמישרי מיהא חד מן החיצונים בכל צורכו דמסתמא הכי ניחא ליה טפי דליהוי חד להכא וחד להכא דלא ניהוי אלא תרי בכל חד דרווח להו לתשמישתייהו מלמהוי תלתא בחד ובאינך לא ניהוי אלא חד:",
+   "en": "<b>Or perhaps</b> – we are not so lenient as to cast them here and there. And so too we do not say that we place both of them in one, and permit at least one of the outer ones for all its needs; for presumably he prefers that one be here and one be there, so that there be only two in each one, which gives them more room for their use, rather than that there be three in one and in the other only one.",
+   "h": "f750a342"
+  },
+  "93a:15:1": {
+   "he": "וא' באמצעי - והוא שליט על החיצונים:",
+   "en": "<b>And one in the middle one</b> – and he has control over the outer ones.",
+   "h": "aed22fee"
+  },
+  "93a:15:2": {
+   "he": "וכל היכא דנפיק תלתא הוו - ושדיא להכא ולהכא או שדיא מיהא לחד מינייהו ונישתרי חד מן החיצונים בכל צרכי היקף:",
+   "en": "<b>And wherever he goes out, they are three</b> – and we cast him here and there, or at least cast him into one of them, and let one of the outer ones be permitted for all the needs of enclosure.",
+   "h": "455b6912"
+  },
+  "93a:15:3": {
+   "he": "או דילמא אימר להכא או להכא - ולא ידעינן להי מנייהו הלכך אפילו חד נמי לא יהבינן ליה כל צרכו:",
+   "en": "<b>Or perhaps, say here or say there</b> – and we do not know into which of them; therefore we do not give even one all its needs.",
+   "h": "e472c38b"
+  },
+  "93a:17:1": {
+   "he": "והלכתא בעיין לקולא - שאלותינו אלו להקל:",
+   "en": "<b>And the <i>halakha</i>: our questions are for leniency</b> – these questions of ours are [resolved] leniently.",
+   "h": "6b1236cb"
+  },
+  "93b:2:1": {
+   "he": "גידוד חמשה - חצר שקרקעיתה גבוה חמשה טפחים והוסיפו על אותו גובה מחיצה ה':",
+   "en": "<b>An embankment of five</b> – a courtyard whose ground is five handbreadths higher, and they added onto that height a partition of five.",
+   "h": "cc3bf641"
+  },
+  "93b:3:1": {
+   "he": "מודה רב חסדא בתחתונה - דלגבה הויא מחיצה אבל לגבי עליונה לאו מחיצה היא שאינה רואה את פני עשרה למחיצתה ואי הויא כוליה בגידוד שפיר טפי משום דמשתמשא להדיא עד סוף הגידוד ורואה גובהה יותר על חברתה עשרה ומינכרא מחיצתה:",
+   "en": "<b>Rav Ḥisda agrees regarding the lower one</b> – that relative to it, it is a partition. But relative to the upper one it is not a partition, for it does not present the face of ten [handbreadths] as its partition. And if all of it were an embankment, it would be better, because it uses it directly up to the end of the embankment, and it sees its height exceeding its fellow by ten, and its partition is noticeable.",
+   "h": "9be512b8"
+  },
+  "93b:3:2": {
+   "he": "תחתונה תרי תערב - כלומר לעצמה תיערב דיוריה ולא עם עליונה שהרי מחיצה ביניהם אבל עליונה אפילו לעצמה אסורה שהתחתונה אוסרתה שאין כאן מחיצה ולא חד נמי תערב עם תחתונה שהרי אין כאן פתח דלגבי תחתונה הכל סתום:",
+   "en": "<b>The lower one may make two <i>eruvin</i></b> – that is to say, its residents may make an <i>eruv</i> for itself, and not with the upper one, for there is a partition between them. But the upper one is forbidden even by itself, for the lower one forbids it, since there is no partition here; nor may it make one [<i>eruv</i>] with the lower one, for there is no doorway here, since relative to the lower one all is closed.",
+   "h": "a2eacc9b"
+  },
+  "93b:4:1": {
+   "he": "במגופפת - מחיצה עשרה על הגידוד עד עשר אמות אמצעיות שהניחוה כעין פתח ולא הניחו שם המחיצה עשרה אלא מחיצה חמשה והגידוד חמשה הלכך שתיהן מערבות לעצמן ואין זו אוסרת על זו דלגבי תחתונה כולה סתומה היא ולגבי עליונה [מחיצה] ופתחא היא ומיהו כי הדדי לא מצו מערבי משום דלגבי תחתונה הכל סתום:",
+   "en": "<b>Where it has side-pieces</b> – a partition of ten on the embankment up to the middle ten cubits, which they left like a doorway, and did not leave there a partition of ten, but a partition of five and an embankment of five. Therefore both make an <i>eruv</i> for themselves, and this one does not forbid that one; for relative to the lower one all of it is closed, and relative to the upper one it is a [partition] and a doorway. But they cannot make an <i>eruv</i> together, because relative to the lower one all is closed.",
+   "h": "9f2e4313"
+  },
+  "93b:5:1": {
+   "he": "אימא סיפא כו' - ועל כרחך האי פחות מכאן אמחיצת חמשה שבעשר האמות קאי דהא בכל ההיקף מחיצה עשרה איכא:",
+   "en": "<b>Say the latter clause, etc.</b> – and necessarily this \"less than this\" refers to the partition of five that is in the ten cubits, for along the entire perimeter there is a partition of ten.",
+   "h": "3dc22802"
+  },
+  "93b:5:2": {
+   "he": "אי בעי חד תערב - דה\"א פתח גמור הוא אצל שתיהן:",
+   "en": "<b>If they wish, they may make one <i>eruv</i></b> – for I would have said it is a full doorway for both of them.",
+   "h": "f55edeaa"
+  },
+  "93b:6:1": {
+   "he": "במלואה - שאין ברחבה אלא עשר אמות הלכך אסרה עליונה עליה ולא מערבה בהדה כדתנן גדולה מותרת וקטנה אסורה:",
+   "en": "<b>Along its entire width</b> – that its width is only ten cubits. Therefore the upper one forbids it, and it may not make an <i>eruv</i> with it, as we learned: \"The large one is permitted and the small one is forbidden.\"",
+   "h": "d87a7900"
+  },
+  "93b:7:1": {
+   "he": "אי הכי תחתונה חד תיערב - עם העליונה:",
+   "en": "<b>If so, the lower one may make one <i>eruv</i></b> – with the upper one.",
+   "h": "d15d047d"
+  },
+  "93b:7:2": {
+   "he": "תרי לא תערב - בפני עצמה דעליונה אוסרת אא\"כ עירבה עמה:",
+   "en": "<b>It may not make two <i>eruvin</i></b> – by itself, for the upper one forbids it unless it made an <i>eruv</i> with it.",
+   "h": "7cc2bc33"
+  },
+  "93b:10:1": {
+   "he": "דיורין הבאין בשבת - כגון כותל שבין שתי חצירות שנפל בשבת דהיינו דיורייהו השתא כי הדדי:",
+   "en": "<b>Residents who come on Shabbat</b> – for example, the wall between two courtyards that fell on Shabbat, so that now their residents are together.",
+   "h": "0b4693b2"
+  },
+  "93b:10:2": {
+   "he": "מהו שיאסרו - זה על זה:",
+   "en": "<b>Do they forbid</b> – one another?",
+   "h": "4c31fdeb"
+  },
+  "93b:11:1": {
+   "he": "וקטנה אסורה - [וס\"ד] שנפרצה בשבת:",
+   "en": "<b>And the small one is forbidden</b> – [and it enters your mind] that it was breached on Shabbat.",
+   "h": "3bd855cf"
+  },
+  "93b:12:1": {
+   "he": "אלא ודאי - על כורחיך הכי תוקמא דהא את אמרת דיורין הבאין בשבת אין אוסרין:",
+   "en": "<b>Rather, certainly</b> – necessarily you must establish it thus, for you said that residents who come on Shabbat do not forbid.",
+   "h": "cee358a6"
+  },
+  "93b:12:2": {
+   "he": "דאמרת בעאי מיניה מרב הונא עירב דרך הפתח - שתי חצירות שעירבו יחד על ידי פתח שביניהם:",
+   "en": "<b>For you said: I asked Rav Huna: [If] he made an <i>eruv</i> by way of the doorway</b> – two courtyards that made an <i>eruv</i> together by means of the doorway between them –",
+   "h": "c49588c8"
+  },
+  "93b:12:3": {
+   "he": "ונסתם - בשבת שנפלה מפולת כנגדו:",
+   "en": "<b>And it was closed</b> – on Shabbat, for rubble fell in front of it –",
+   "h": "ec69f5e9"
+  },
+  "93b:12:4": {
+   "he": "מהו - לטלטל מזו לזו דרך גובה הכותל וחורין וסדקין מי אמרינן הואיל והותר למקצת שבת הותר לכולה או לא:",
+   "en": "<b>What is [the law]?</b> – to carry from one to the other by way of the height of the wall, and holes and cracks. Do we say: since it was permitted for part of Shabbat, it is permitted for all of it, or not?",
+   "h": "7a1b0ac3"
+  },
+  "93b:13:1": {
+   "he": "כותל שבין שתי חצירות - שלא היה פתח ביניהם ולא עירבו בו יחד ונפל:",
+   "en": "<b>A wall between two courtyards</b> – where there was no doorway between them, and they did not make an <i>eruv</i> through it together, and it fell.",
+   "h": "5e7bfb5e"
+  },
+  "93b:13:2": {
+   "he": "רב אמר אין מטלטלין בו אלא בארבע - רב לית ליה הואיל והותרה הותרה וכחד חצר לא משוינן ליה דקי\"ל חצר שלא עירבה דברי הכל מטלטלין כלים ששבתו באוירא דההיא כולה חדא רשותא היא אבל הכא ב' רשויות האסורות זו עם זו היו ונמצאת כל אחת פרוצה במלואה למקום האסור לה אע\"ג דקי\"ל דחצירות רשות אחת הן הכא בשעירבה כל אחת לעצמה עסקינן ורב לטעמיה דאמר הלכה כר\"ש והוא שלא עירבו אבל עירבו שתי רשויות הן:",
+   "en": "<b>Rav said: One may carry in it only within four</b> – Rav does not hold \"since it was permitted, it remains permitted,\" and we do not treat it like one courtyard. For we hold [regarding] a courtyard that did not make an <i>eruv</i>, all agree that one may carry vessels that rested in its airspace, since all of it is one domain. But here they were two domains forbidden with one another, and each one is found to be breached along its entire width into a place forbidden to it. And even though we hold that courtyards are one domain, here we are dealing with where each one made an <i>eruv</i> for itself; and Rav follows his own reasoning, for he said: The <i>halakha</i> follows Rabbi Shimon, and that is where they did not make an <i>eruv</i>; but [where] they made an <i>eruv</i>, they are two domains.",
+   "h": "4a712e3e"
+  }
+ },
+ "review": {
+  "92a:2:1": "zwei Fassungen („שלא יהא“ / „שיהא“)",
+  "92a:5:2": "Chijja bar Rav: „von Vater gehört … aus eigenem Verständnis erkläre ich“ – Sprecherwechsel prüfen",
+  "92a:5:3": "sehr lange, verwickelte Erklärung",
+  "92a:7:1": "lange Erklärung, Satzende „es ist nicht vergleichbar“ ergänzt",
+  "92b:1:2": "lange Erklärung (Kilajim, Menachot 15a)",
+  "93a:11:1": "lange Erklärung",
+  "93a:14:1": "lange Erklärung",
+  "93b:13:2": "lange Erklärung",
+  "93a:10:2": "Lesart („הכי גרסינן“) als Stichwort"
+ }
+}
