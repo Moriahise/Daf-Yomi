@@ -1,0 +1,427 @@
+{
+ "work": "rashi",
+ "masechet": "eruvin",
+ "teil": 36,
+ "range": "72-73",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-14",
+ "source": {
+  "title": "Rashi on Eruvin",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "72a:1:1": {
+   "he": "וחד אמר ביין - אפי' רבנן מודו דלא סמכינן עליה בחצר דלא אמרי' מגו:",
+   "en": "<b>And one said: With wine</b> – even the Rabbis agree that we do not rely on it in the courtyard; for we do not say “since.”",
+   "h": "6f4ef527"
+  },
+  "72a:1:2": {
+   "he": "כי פליגי בפת - ופליגי בין בשיתוף בין בעירוב דלר' מאיר אין סומכין על זה במקום זה:",
+   "en": "<b>When they disagree, it is regarding bread</b> – and they disagree both regarding merging and regarding <i>eruv</i>; for according to Rabbi Meir one does not rely on this in place of that.",
+   "h": "e875883f"
+  },
+  "72a:2:1": {
+   "he": "מאי לאו כו' - וקשיא למאן דאמר ביין לא פליגי:",
+   "en": "<b>Is it not, etc.</b> – and it is difficult for the one who says that regarding wine they do not disagree.",
+   "h": "0fc74a96"
+  },
+  "72a:3:1": {
+   "he": "או משתתפין במבוי בפת - דמשתתפין דומיא דמערבין קתני:",
+   "en": "<b>Or they merge in the alleyway with bread</b> – for it teaches “they merge” similar to “they make an <i>eruv</i>.”",
+   "h": "78bcd745"
+  },
+  "72a:4:1": {
+   "he": "הלכתא ומנהג ונהגו בפרק בתרא דתענית (דף כו:) מפורש הלכה דרשינן בפירקא הלכה כרבי מאיר מנהג מדרש לא דרשינן אורויי מורינן ליחיד הבא לימלך נהגו אורויי נמי לא מורינן ואי עבוד לא מחינן בהו:",
+   "en": "<i>Halakha</i>, custom and “they were accustomed” are explained in the last chapter of Ta’anit (26b): <i>halakha</i> – we expound in the lecture “the <i>halakha</i> is like Rabbi Meir”; custom – we do not expound in a lecture, [but] we instruct an individual who comes to consult; “they were accustomed” – we do not even instruct, and if they did [it], we do not protest against them.",
+   "h": "98661028"
+  },
+  "72a:5:1": {
+   "he": "מתני' בטרקלין אחד - וחלקוהו לחמשה וכולן יש להן פתח מן הטרקלין לחצר וצריך לערב עם שאר בני חצר:",
+   "en": "<b>Mishna: In one hall</b> – and they divided it into five, and all of them have an entrance from the hall to the courtyard, and they need to make an <i>eruv</i> with the other people of the courtyard.",
+   "h": "08796a55"
+  },
+  "72a:5:2": {
+   "he": "ב\"ש אומרים - רשויותיהן חלוקין וצריך לכל חבורה ליתן פת בעירוב החצר דהוו להו כה' בתים וה\"ה דאם באו להוציא מרשות זו לזו צריכין עירוב ביניהן:",
+   "en": "<b>Beit Shammai say</b> – their domains are divided, and each group needs to give bread to the <i>eruv</i> of the courtyard, for they are like five houses. And the same is true that if they come to carry out from this domain to that one, they need an <i>eruv</i> between them.",
+   "h": "64ca8b38"
+  },
+  "72a:5:3": {
+   "he": "וב\"ה אומרים - אין מחיצה זו חילוק רשות דמחיצה שפלה היא כדמפרש בגמ' הלכך עירוב אחד לכולן ובתוך הטרקלין נמי מוציאין מזו לזו בלא עירוב שהטרקלין מחברן וכיון דביניהן א\"צ עירוב נעשה אחד מהן שליח לכולן דאמרי' לקמן חמשה שגבו את עירובן כלומר ששרויין בחמשה בתים בחצר ועירבו ביניהן והוו להו חדא ואם באין לערב עם אחרים עירוב אחד לכולן:",
+   "en": "<b>And Beit Hillel say</b> – this partition is not a division of domain, for it is a low partition, as it explains in the Gemara. Therefore one <i>eruv</i> for all of them; and within the hall too they carry out from one to the other without an <i>eruv</i>, for the hall joins them. And since they need no <i>eruv</i> between them, one of them becomes an agent for all of them, as we say further on: five who collected their <i>eruv</i> – that is to say, who reside in five houses in a courtyard and made an <i>eruv</i> among themselves, and they are one; and if they come to make an <i>eruv</i> with others, one <i>eruv</i> for all of them.",
+   "h": "cb6a7ab1"
+  },
+  "72a:6:1": {
+   "he": "ומודין כשמקצתן שרויין כו' - דהוו להו כה' בתים ולא דמו לה' שגבו את עירובן שהרי לא עירבו ביניהן:",
+   "en": "<b>And they agree when some of them reside, etc.</b> – for they are like five houses; and they are not similar to five who collected their <i>eruv</i>, for they did not make an <i>eruv</i> among themselves.",
+   "h": "f3cb2dad"
+  },
+  "72a:7:1": {
+   "he": "גמ' מחלוקת - בשרשויותיהן חלוקות במסיפס מחיצה נמוכה של חתיכות עצים דהתם לבית הלל בית אחד הוא ודמו לה' שגבו את עירובן דהני נמי כמי שעירבו דמי:",
+   "en": "<b>Gemara: The dispute</b> – where their domains are divided by a <i>mesifas</i>, a low partition of pieces of wood; for there, according to Beit Hillel, it is one house, and they are similar to five who collected their <i>eruv</i>; for these too are like [ones] who made an <i>eruv</i>.",
+   "h": "745893b2"
+  },
+  "72a:7:2": {
+   "he": "אף במסיפס מחלוקת - דלא תימא בית שמאי במחיצה עשרה הוא דאסרי ובמסיפס מודו אלא אפילו במסיפס נמי אסרי:",
+   "en": "<b>Even regarding a <i>mesifas</i> there is a dispute</b> – that you should not say Beit Shammai prohibit with a partition of ten, and regarding a <i>mesifas</i> they agree; but even regarding a <i>mesifas</i> they also prohibit.",
+   "h": "1ae36230"
+  },
+  "72a:8:1": {
+   "he": "פליגי בה - אמתניתין קאי:",
+   "en": "<b>They disagree about it</b> – it refers to the mishna.",
+   "h": "b02060c2"
+  },
+  "72a:8:2": {
+   "he": "מחלוקת - בית שמאי ובית הלל כו':",
+   "en": "<b>The dispute</b> – of Beit Shammai and Beit Hillel, etc.",
+   "h": "4e58806e"
+  },
+  "72a:8:3": {
+   "he": "אבל מחיצות שאין מגיעות לתקרה - אפילו הן עשרה דברי הכל עירוב אחד לכולן ופליגי אתרוייהו לישני דרב נחמן דהא לישנא קמא קאמר דבמחיצה עשרה מודו דחלוק הוי והכא אמרינן אפילו במגיעות לתקרה פליגי וללישנא בתרא קאמר דבמסיפס נמי פליגי ואסרי בית שמאי והכא אמרי דאפילו במחיצות עשרה לא אסרו אלא במחיצות המגיעות לתקרה:",
+   "en": "<b>But partitions that do not reach the ceiling</b> – even [if] they are ten, according to all one <i>eruv</i> for all of them. And they disagree with both versions of Rav Naḥman: for the first version says that with a partition of ten they agree that it is divided, and here we say that even regarding [partitions] that reach the ceiling they disagree; and the latter version says that regarding a <i>mesifas</i> too they disagree and Beit Shammai prohibit, and here they say that even with partitions of ten they prohibited only with partitions that reach the ceiling.",
+   "h": "30ee8907"
+  },
+  "72b:1:1": {
+   "he": "הסבר - על שם חורפיה קרי ליה הכי:",
+   "en": "<b>The reasoner</b> – on account of his sharpness they call him so.",
+   "h": "4f369e67"
+  },
+  "72b:2:1": {
+   "he": "להך לישנא דאמר רב נחמן מחלוקת במסיפס - אבל במחיצות מודו ב\"ה תיובתא דהא בהדיא קתני דבמחיצות שרו:",
+   "en": "<b>According to this version, in which Rav Naḥman said the dispute is regarding a <i>mesifas</i></b> – but with partitions Beit Hillel agree, it is a refutation; for it teaches explicitly that with partitions they permit.",
+   "h": "7ddd167f"
+  },
+  "72b:2:2": {
+   "he": "אלא ללישנא בתרא דקאמר דבמסיפס נמי אסרי ב\"ש מי לימא דתהוי הא תיובתיה דקתני במחיצות הוא דפליגי הא במסיפס מודו:",
+   "en": "<b>But according to the latter version</b> – which says that regarding a <i>mesifas</i> too Beit Shammai prohibit – shall we say this is a refutation of it, for it teaches that they disagree regarding partitions, thus regarding a <i>mesifas</i> they agree?",
+   "h": "f6197426"
+  },
+  "72b:6:1": {
+   "he": "הלכה כרבי יהודה - דבמחיצות המגיעות לתקרה מודו:",
+   "en": "<b>The <i>halakha</i> is like Rabbi Yehuda</b> – that with partitions that reach the ceiling they agree.",
+   "h": "77b332a0"
+  },
+  "72b:7:1": {
+   "he": "חדרים ממש - שלא היו מחוברין מעולם:",
+   "en": "<b>Actual rooms</b> – that were never joined.",
+   "h": "729470c6"
+  },
+  "72b:8:1": {
+   "he": "במה דברים אמורים - דאסרי ב\"ש כשהם מוליכין העירוב באחד משאר בתי החצר:",
+   "en": "<b>In what [case] are these words said?</b> – that Beit Shammai prohibit, when they bring the <i>eruv</i> to one of the other houses of the courtyard.",
+   "h": "cc941e36"
+  },
+  "72b:8:2": {
+   "he": "אבל אם היו - שאר בני החצר מביאין פיתן לטרקלין דברי הכל כו' והאי תנא מדקא מפליג בין מקום אחר לבא אצלן סבירא ליה טעמייהו דב\"ש ובית הלל לאו במחיצות פליגי אלא אפי' לבית שמאי נמי טרקלין מחברן ואין צריך עירוב בינייהו והוו להו כחמשה שגבו את עירובן וסבירא להו דחמשה שעירבו את חצירן ובאין לערב עם חצר אחרת אם מוליכין שם את עירובן אין א' מהן שליח לכולן אלא כולן צריכין ליתן פת ואם עירוב בא בבית א' מהן כולן שוין שם והנך דטרקלין נמי כיון דרשות אחת היא להני דמו דאי לבית שמאי רשויות חלוקות הן והן לא עירבו כי עירוב בא אצלן מאי הוי:",
+   "en": "<b>But if</b> – the other people of the courtyard were bringing their bread to the hall, according to all, etc. And this <i>tanna</i>, since he distinguishes between another place and coming to them, holds [that] the reason of Beit Shammai and Beit Hillel – they do not disagree regarding partitions; but even according to Beit Shammai the hall joins them, and they do not need an <i>eruv</i> between them, and they are like five who collected their <i>eruv</i>. And they hold that five who made an <i>eruv</i> for their courtyard and come to make an <i>eruv</i> with another courtyard – if they bring their <i>eruv</i> there, one of them is not an agent for all of them, but all of them need to give bread; and if the <i>eruv</i> comes into the house of one of them, all of them are equal there. And those of the hall too, since it is one domain, are like these. For if according to Beit Shammai they are divided domains and they did not make an <i>eruv</i>, when the <i>eruv</i> comes to them, what of it?",
+   "h": "f7b94d56"
+  },
+  "72b:9:1": {
+   "he": "שגבו את עירובן - שדרין בחצר ועירבו את חצירן:",
+   "en": "<b>Who collected their <i>eruv</i></b> – who dwell in a courtyard and made an <i>eruv</i> for their courtyard.",
+   "h": "95fc5b33"
+  },
+  "72b:10:1": {
+   "he": "ואיכא דאמרי כו' - ובהא פליגי דב\"ש סברי אע\"פ שרשות אחת היא ודמי לחמשה שעירבו ועירוב בא אצלן אפילו הכי כולהו בעי לערובי וב\"ה סברי כיון דעירוב בא אצלן לא:",
+   "en": "<b>And there are those who say, etc.</b> – and in this they disagree: for Beit Shammai hold that even though it is one domain and similar to five who made an <i>eruv</i>, and the <i>eruv</i> comes to them, even so all of them need to make an <i>eruv</i>; and Beit Hillel hold that since the <i>eruv</i> comes to them, no.",
+   "h": "75dd1218"
+  },
+  "72b:12:1": {
+   "he": "מתני' השותפין לא גרסינן:",
+   "en": "Mishna: We do not read “the partners.”",
+   "h": "6cfd6f9e"
+  },
+  "72b:12:2": {
+   "he": "וישנים בבתיהם - והם ואביהם ואחרים דרין בחצר אחת:",
+   "en": "<b>And they sleep in their houses</b> – and they and their father and others dwell in one courtyard.",
+   "h": "67ecf5b1"
+  },
+  "72b:12:3": {
+   "he": "שצריכין עירוב לכל אחד ואחד - אם רוצין לערב עם שאר בני החצר וטעמא מפרש בגמרא:",
+   "en": "<b>That they need an <i>eruv</i> for each and every one</b> – if they want to make an <i>eruv</i> with the other people of the courtyard; and the reason it explains in the Gemara.",
+   "h": "8aa1eea9"
+  },
+  "72b:12:4": {
+   "he": "מבטל את רשותו - צריך לבטל את רשותו:",
+   "en": "<b>He renounces his domain</b> – he needs to renounce his domain.",
+   "h": "3b7ad271"
+  },
+  "72b:13:1": {
+   "he": "אימתי בזמן שמוליכין את עירובן - לתתו באחד מבתי שאר בני החצר דהואיל והוזקקו לעירוב אמרינן בגמרא מגו דשאר דיורין אסרי אינהו נמי אסרי וצריכין כולן ליתן פת הואיל וחלוקין דיוריהן בלינה ומקבלי פרס הן כדמוקי בגמ' שאין אוכלין בבית אביהן ממש:",
+   "en": "<b>When? At the time that they bring their <i>eruv</i></b> – to place it in one of the houses of the other people of the courtyard. For since they became obligated in an <i>eruv</i>, we say in the Gemara: since the other residents prohibit, they too prohibit; and all of them need to give bread, since their dwellings are divided in lodging, and they receive portions, as it establishes in the Gemara, that they do not actually eat in their father’s house.",
+   "h": "9061dd9c"
+  },
+  "72b:13:2": {
+   "he": "אבל אם היה - עירוב כל החצר בא לבית אביהן שלא הוזקקו לעירוב דאמרינן במי שהוציאוהו (לעיל עירובין דף מט.) בית שמניחין בו עירוב אין צריך ליתן את הפת והם כולם נמשכין בו:",
+   "en": "<b>But if</b> – the <i>eruv</i> of the whole courtyard came to the house of their father, so that they were not obligated in an <i>eruv</i>; for we say in [the chapter] <i>Mi SheHotziuhu</i> (above, Eruvin 49a): the house in which they place the <i>eruv</i> does not need to give bread, and all of them are drawn to it.",
+   "h": "448e5b56"
+  },
+  "72b:13:3": {
+   "he": "או שאין עמהן דיורין אחרים - שאין דיורין מזקיקין אותו לעירוב:",
+   "en": "<b>Or there are no other residents with them</b> – for there are no residents who obligate him in an <i>eruv</i>.",
+   "h": "a7a44f07"
+  },
+  "72b:13:4": {
+   "he": "אין צריכין לערב - דכיחידים הן:",
+   "en": "<b>They do not need to make an <i>eruv</i></b> – for they are like individuals.",
+   "h": "fd261d0c"
+  },
+  "72b:14:1": {
+   "he": "גמ' שמעת מינה מקום לינה גורם - דאי הוו ישנים בבית אביהן אפילו מוליכין עירובן למקום אחר לא הוו צריכין לערובי אלא אביהם ונימא תיהוי תיובתיה דרב דאמר לקמן בשמעתין מקום פיתא גורם והרי אלו אוכלין בבית אביהם וחשבינן להו חלוקין:",
+   "en": "<b>Gemara: Learn from it: the place of lodging determines</b> – for if they slept in their father’s house, even [if] they bring their <i>eruv</i> to another place, they would not need to make an <i>eruv</i>, but [only] their father. And let us say it is a refutation of Rav, who said further on in our discussion: the place of bread determines; and these eat in their father’s house, and we consider them divided.",
+   "h": "af3b3334"
+  },
+  "72b:14:2": {
+   "he": "במקבלי פרס - הוצאה מבית אביהם ואין אוכלין על שולחנו ממש:",
+   "en": "<b>Regarding those who receive portions</b> – expenses from their father’s house, and they do not actually eat at his table.",
+   "h": "0d0ebb82"
+  },
+  "73a:1:1": {
+   "he": "מקום פיתא - שהוא אוכל שם:",
+   "en": "<b>The place of bread</b> – where he eats.",
+   "h": "7f18b215"
+  },
+  "73a:2:1": {
+   "he": "קייצין - שומרי תאנים השטוחים בשדה ליבשן לקציעות:",
+   "en": "<b>Fig-guards</b> – guards of figs spread in the field to dry them into dried figs.",
+   "h": "0962eaaa"
+  },
+  "73a:2:2": {
+   "he": "בזמן שדרכן ללין בעיר - במקום שאוכלין אע\"פ שקדש עליהן היום בשדה יש להן מן העיר אלפים לכל רוח וכל העיר להן כד' אמות:",
+   "en": "<b>At a time that their way is to lodge in the city</b> – in the place where they eat: even though the day became sanctified upon them in the field, they have from the city two thousand in every direction, and the whole city is for them like four cubits.",
+   "h": "8dd3b12e"
+  },
+  "73a:2:3": {
+   "he": "בזמן שדרכן ללין בשדה - אע\"פ שאוכלין בעיר אין מודדין להן אלא מן השדה:",
+   "en": "<b>At a time that their way is to lodge in the field</b> – even though they eat in the city, one measures for them only from the field.",
+   "h": "1e219084"
+  },
+  "73a:3:1": {
+   "he": "ה\"ג דאי ממטו להו ריפתא להתם טפי ניחא להו - הואיל וצריכין לשמור שהרי ישנים שם כל הלילה:",
+   "en": "<b>This is the reading: For if they brought bread to them there, it would be more pleasing to them</b> – since they need to guard, for they sleep there all night.",
+   "h": "3038d88f"
+  },
+  "73a:4:1": {
+   "he": "לא שמיע לי הא שמעתא - דאמר רב מקום פיתא גורם רב יוסף חלה ושכח תלמודו והיה אביי תלמידו מזכירו:",
+   "en": "<b>I did not hear this teaching</b> – that Rav said “the place of bread determines.” Rav Yosef fell ill and forgot his learning, and Abaye his student was reminding him.",
+   "h": "51aeb0b4"
+  },
+  "73a:5:1": {
+   "he": "מקבלות פרס - וכל אחת יש לה דירה לבדה עמו בחצר:",
+   "en": "<b>Who receive portions</b> – and each one has a dwelling by herself with him in the courtyard.",
+   "h": "d02bc5b5"
+  },
+  "73a:5:2": {
+   "he": "אוסר בעבדים - שאינן נמשכין אחריו:",
+   "en": "<b>He prohibits with slaves</b> – for they are not drawn after him.",
+   "h": "995af881"
+  },
+  "73a:7:1": {
+   "he": "בתרע מלכא - בכ\"מ שהוא חשיב ליה בתרע מלכא:",
+   "en": "<b>At the king’s gate</b> – wherever he is, it is considered for him at the king’s gate.",
+   "h": "7f09306c"
+  },
+  "73a:8:1": {
+   "he": "תלמיד אצל רבו - דר עמו בחצר ומקבל פרס הימנו מאי:",
+   "en": "<b>A student with his teacher</b> – who dwells with him in the courtyard and receives a portion from him: what [is the law]?",
+   "h": "ff1f94e4"
+  },
+  "73a:9:1": {
+   "he": "דרב בי ר' חייא - כשהיה מקבל פרס מבי ר' חייא:",
+   "en": "<b>Of Rav at the house of Rabbi Ḥiyya</b> – when he was receiving a portion from the house of Rabbi Ḥiyya.",
+   "h": "0021ca85"
+  },
+  "73a:10:1": {
+   "he": "למקום אחר - לחצר אחרת אביי לא שמיע ליה ההיא מתניתא דתניא לעיל [עירובין דף עב:] חמשה שגבו את עירובן אי נמי שמיע ליה ומיבעיא ליה הלכתא מאי משום דאוקימנא לה בפלוגתא:",
+   "en": "<b>To another place</b> – to another courtyard. Abaye did not hear that <i>baraita</i> that was taught above [Eruvin 72b]: “five who collected their <i>eruv</i>.” Alternatively, he heard it and was asking what the <i>halakha</i> is, because we established it in a dispute.",
+   "h": "ee7a2652"
+  },
+  "73a:11:1": {
+   "he": "והא אחין - דמתניתין כגבו את עירובן דמי דהא קתני אם אין עמהן דיורין אין צריכין לערב:",
+   "en": "<b>But brothers</b> – of the mishna are like [ones who] collected their <i>eruv</i>; for it teaches “if there are no residents with them, they do not need to make an <i>eruv</i>.”",
+   "h": "3fbb4a9f"
+  },
+  "73a:11:2": {
+   "he": "הכא במאי עסקינן דאיכא דיורין בהדייהו - ומוליכין דמתניתין אפי' בחצר שלהן קאמר שמערבין עם דיורין שעמהן:",
+   "en": "<b>With what are we dealing here? Where there are residents with them</b> – and “they bring” of the mishna speaks even of their own courtyard, that they make an <i>eruv</i> with the residents who are with them.",
+   "h": "52cca539"
+  },
+  "73a:11:3": {
+   "he": "דמגו דהני אסרי - והזקיקוהו לעירוב הני נמי אסרי איש על אחיו אבל שתי חצירות ופתח ביניהם וגבו אלו עירובן לעצמן והותרה חצירן ואלו לעצמן והותרה חצירן או שדרין באחת מהן אב ובניו בלא דיורין אחרים ובאו לערב זו עם זו הואיל ואין אוסר עליהן וליכא מגו אחד נעשה שליח לכולן דיקא נמי דטעמא משום מגו דקתני או שאין עמהן כו' הא יש עמהן דאיכא מגו צריכין וטעמא דרישא משום דיורין הוא:",
+   "en": "<b>For since these prohibit</b> – and obligated him in an <i>eruv</i>, these too prohibit, each man his brother. But two courtyards with an entrance between them, and these collected their <i>eruv</i> for themselves and their courtyard was permitted, and those for themselves and their courtyard was permitted; or [where] a father and his sons dwell in one of them without other residents, and they came to make an <i>eruv</i> with each other – since there is no one who prohibits them, and there is no “since,” one becomes an agent for all of them. It is also precise that the reason is because of “since”; for it teaches “or there are no [residents] with them,” etc.; thus [if] there are with them, where there is “since,” they need [to]; and the reason of the first clause is because of the residents.",
+   "h": "f9b61bc3"
+  },
+  "73a:13:1": {
+   "he": "בבאגא - בית אושפיזא בבקעה:",
+   "en": "<b>In Baga</b> – a lodging house in the valley.",
+   "h": "484f65fd"
+  },
+  "73a:13:2": {
+   "he": "בייתי - לנים:",
+   "en": "<b>They lodge</b> – they sleep.",
+   "h": "fcbd8aab"
+  },
+  "73a:13:3": {
+   "he": "בבי רב - בית המדרש ובתוך אלפים אמה הוא:",
+   "en": "<b>In the house of the master</b> – the study hall; and it is within two thousand cubits.",
+   "h": "5a90b386"
+  },
+  "73a:13:4": {
+   "he": "מבאגא משחינן להו - אלפים לכל רוח ולא מבי רב דבתר פיתא אזלינן או דילמא מקום לינה גורם:",
+   "en": "<b>Do we measure for them from Baga</b> – two thousand in every direction, and not from the house of the master? For we follow the bread; or perhaps the place of lodging determines?",
+   "h": "bcf1a160"
+  },
+  "73a:15:1": {
+   "he": "בההיא אנן סהדי - הואיל והוא צריך ללכת מחר לאותה הרוח אי הוה ליה הלילה הזה בית דירה ללון במקום עירוב טפי הוה ניחא ליה:",
+   "en": "<b>Regarding that one we are witnesses</b> – since he needs to go tomorrow to that direction, if he had tonight a dwelling house to lodge in at the place of the <i>eruv</i>, it would be more pleasing to him.",
+   "h": "b60815b6"
+  },
+  "73a:15:2": {
+   "he": "ה\"ג דאי מייתי ליה ריפתא לבי רב טפי ניחא ליה:",
+   "en": "This is the reading: “For if they brought him bread to the house of the master, it would be more pleasing to him.”",
+   "h": "732ee95d"
+  },
+  "73a:16:1": {
+   "he": "האב ובנו הרב ותלמידו כרבים דמו - לענין שתי חצירות זו לפנים מזו ודריסת רגל הפנימית על החיצונה ותנן במתניתין [לקמן (עירובין עה.)] אם היו של יחידים שיחיד דר בפנימית דהויא רגל המותרת במקומה אינה אוסרת שלא במקומה ואם של רבים ולא עירבה פנימית לעצמה דהויא רגל האסורה במקומה אוסרת על החיצונה אפי' עירבה חיצונה לעצמה:",
+   "en": "<b>A father and his son, a teacher and his student, are like many</b> – with regard to two courtyards, one inside the other, and the right of way of the inner one over the outer one. And we learned in the mishna [below (Eruvin 75a)]: if they belonged to individuals – that an individual dwells in the inner one, for it is a foot permitted in its place – it does not prohibit not in its place. And if of many, and the inner one did not make an <i>eruv</i> for itself, for it is a foot forbidden in its place, it prohibits the outer one, even [if] the outer one made an <i>eruv</i> for itself.",
+   "h": "6e625e55"
+  },
+  "73a:16:2": {
+   "he": "צריכין עירוב - בשאין דיורין אחרים עמהן:",
+   "en": "<b>They need an <i>eruv</i></b> – where there are no other residents with them.",
+   "h": "b9898f46"
+  },
+  "73a:16:3": {
+   "he": "ניתר בלחי וקורה - דקי\"ל אין מבוי ניתר בלחי וקורה עד שיהו בתים וחצירות פתוחים לתוכו ואת\"ל הני כיחידים דמו הכא מי חשבינן שתי חצירות אחת של אב ואחת של בן כחדא חצר ולא מישתרי מבוי דידהו:",
+   "en": "<b>[Is it] permitted with a side post and a cross beam?</b> – for we hold an alleyway is not permitted with a side post and a cross beam unless there are houses and courtyards opening into it. And if you say these are like individuals, here do we consider two courtyards – one of the father and one of the son – as one courtyard, so that their alleyway is not permitted?",
+   "h": "efd76fa4"
+  },
+  "73a:17:1": {
+   "he": "ומבוי שלהן ניתר בלחי וקורה - לערב חצירות ואע\"ג דאין צריכין מ\"מ פתוחות לו:",
+   "en": "<b>And their alleyway is permitted with a side post and a cross beam</b> – [to be considered as] merging courtyards; and even though they do not need [an <i>eruv</i>], in any case they open into it.",
+   "h": "90d670dd"
+  },
+  "73a:18:1": {
+   "he": "מתני' (חמש חצירות פתוחות זו לזו) עירבו בחצירות - אף מזו לזו:",
+   "en": "<b>Mishna: (Five courtyards that open into each other) [If] they made an <i>eruv</i> in the courtyards</b> – even from one to another:",
+   "h": "c7a632fd"
+  },
+  "73a:18:2": {
+   "he": "ואסורין במבוי - דאין סומכין על עירוב במקום שיתוף:",
+   "en": "<b>And they are forbidden in the alleyway</b> – for one does not rely on <i>eruv</i> in place of merging.",
+   "h": "e035259e"
+  },
+  "73b:1:1": {
+   "he": "ואם נשתתפו כו' - בגמרא מתרץ לה:",
+   "en": "<b>And if they merged, etc.</b> – in the Gemara it answers it.",
+   "h": "21372feb"
+  },
+  "73b:2:1": {
+   "he": "דשכח אחד מבני חצר ולא עירב - בחצירו להתיר חצירו אבל בשיתוף היה לו חלק:",
+   "en": "<b>That one of the people of a courtyard forgot and did not make an <i>eruv</i></b> – in his courtyard to permit his courtyard; but in the merging he had a share.",
+   "h": "6e2426b5"
+  },
+  "73b:2:2": {
+   "he": "מותרין כאן וכאן - השתא משמע דסומכין ובגמרא מתרץ לה:",
+   "en": "<b>They are permitted here and here</b> – now it implies that one relies; and in the Gemara it answers it.",
+   "h": "7115bde0"
+  },
+  "73b:3:1": {
+   "he": "שהמבוי לחצירות כחצר לבתים - כשם שאסור להוציא מן הבתים לחצר בלא עירוב כך אסור להוציא מן החצר למבוי בלא שיתוף ולא תימא דלא דמו דבית וחצר זו רשות היחיד וזו רשות הרבים אבל חצר ומבוי שניהן רשויות של רבים הן:",
+   "en": "<b>For the alleyway [is] to the courtyards like the courtyard to the houses</b> – just as it is forbidden to carry out from the houses to the courtyard without an <i>eruv</i>, so it is forbidden to carry out from the courtyard to the alleyway without merging. And do not say that they are not similar, for a house and a courtyard – this is a private domain [of one] and this [a domain] of many; but a courtyard and an alleyway are both domains of many.",
+   "h": "e74bac6a"
+  },
+  "73b:5:1": {
+   "he": "גמ' ואם נשתתפו נמי - ואקמייתא קאי ואם נשתתפו אף במבוי קאמר:",
+   "en": "<b>Gemara: And if they merged too</b> – and it refers to the first [clause]: and if they merged also in the alleyway, it says.",
+   "h": "1176cdc0"
+  },
+  "73b:7:1": {
+   "he": "אמאי מותרין - באותה חצר הא רבי מאיר לית ליה סומכין על שיתוף:",
+   "en": "<b>Why are they permitted?</b> – in that courtyard; but Rabbi Meir does not hold that one relies on merging.",
+   "h": "0e42275c"
+  },
+  "73b:7:2": {
+   "he": "מבני מבוי ולא נשתתף - אחת מן החצירות לא נשתתפה עם חברתה במבוי:",
+   "en": "<b>Of the people of the alleyway, and did not merge</b> – one of the courtyards did not merge with its fellow in the alleyway.",
+   "h": "3f1066c0"
+  },
+  "73b:8:1": {
+   "he": "והא תניא - לעיל בפירקין גבי צדוקי:",
+   "en": "<b>But it is taught</b> – above in our chapter, regarding the Sadducee.",
+   "h": "e12eaab1"
+  },
+  "73b:9:1": {
+   "he": "רישא נמי דלא בטיל - הא דקתני שכח אחד מבני חצר בדלא בטיל וקתני מותרים אלמא סומכין על השיתוף:",
+   "en": "<b>The first clause too, where he did not renounce</b> – this that it teaches “one of the people of a courtyard forgot” is where he did not renounce, and it teaches “they are permitted”; evidently one relies on the merging.",
+   "h": "f2f0b6ab"
+  },
+  "73b:9:2": {
+   "he": "רישא וסיפא רבי מאיר - רישא קתני עירבו בחצירות ולא נשתתפו במבוי אסורין במבוי אלא אם כן נשתתפו נמי במבוי כרבי מאיר וסיפא קתני מבני מבוי ולא נשתתף אסורין במבוי כרבי מאיר:",
+   "en": "<b>The first clause and the last clause are Rabbi Meir</b> – the first clause teaches: [if] they made an <i>eruv</i> in the courtyards and did not merge in the alleyway, they are forbidden in the alleyway, unless they also merged in the alleyway – like Rabbi Meir. And the last clause teaches: [if one] of the people of the alleyway did not merge, they are forbidden in the alleyway – like Rabbi Meir.",
+   "h": "b07f25cc"
+  },
+  "73b:9:3": {
+   "he": "ומציעתא - דקתני מבני חצר ולא עירב כו' כרבנן:",
+   "en": "<b>And the middle [clause]</b> – which teaches “one of the people of a courtyard did not make an <i>eruv</i>,” etc., is like the Rabbis.",
+   "h": "9c868784"
+  },
+  "73b:10:1": {
+   "he": "כולה רבי מאיר היא - ומציעתא אמאי סומכין בני אותה חצר על השיתוף משום דרובן עירבו דטעמא מאי כו':",
+   "en": "<b>All of it is Rabbi Meir</b> – and in the middle [clause], why do the people of that courtyard rely on the merging? Because most of them made an <i>eruv</i>; for what is the reason, etc.",
+   "h": "a1d87d5b"
+  },
+  "73b:11:1": {
+   "he": "רב לא תני פתוחות זו לזו - וכל עירבו בחצירות דמתניתין עירבו כל חצר לעצמה קאמר ומותרין בחצירות דקתני מותרין בני חצר לעצמן קאמר:",
+   "en": "<b>Rav does not teach “open into each other”</b> – and every “they made an <i>eruv</i> in the courtyards” of the mishna says: each courtyard made an <i>eruv</i> for itself; and “they are permitted in the courtyards,” which it teaches, says: the people of the courtyard are permitted for themselves.",
+   "h": "aa80f596"
+  },
+  "73b:12:1": {
+   "he": "כל שיתוף שאין - כל אחד ואחד מכניס חלקו דרך פתח חצירו למבוי ודרך מבוי יוליכוהו לחצר שיהא מונח בו:",
+   "en": "<b>Any merging that is not</b> – each and every one brings in his share by way of the entrance of his courtyard to the alleyway, and by way of the alleyway they bring it to the courtyard where it will be placed.",
+   "h": "18f4fc5f"
+  },
+  "73b:12:2": {
+   "he": "לאו שמיה שיתוף - שאם יכניסוהו דרך פתחים שמחצר לחצר אין נראה כשיתוף מבוי והכא נמי חייש רב דילמא מעיילי ליה דרך פתחים שביניהן:",
+   "en": "<b>Is not called merging</b> – for if they bring it in by way of the entrances from courtyard to courtyard, it does not appear like the merging of an alleyway. And here too Rav is concerned lest they bring it in by way of the entrances between them.",
+   "h": "46d2d3c7"
+  },
+  "73b:13:1": {
+   "he": "אין צריך לערב - והא הכא דלקחו חבית בשותפות ולא נכנסה אלא לאותה חצר לבדה:",
+   "en": "<b>He does not need to make an <i>eruv</i></b> – but here, where they bought a barrel in partnership, and it entered only that courtyard alone.",
+   "h": "686b3445"
+  },
+  "73b:13:2": {
+   "he": "דאפקיה ועייליה - לחבית בכל החצירות ומהן למבוי ומשם לחצר שהונח שם ולא לשם שיתוף ושינויא דחיקא הוא ולא הוי מסקנא הכי:",
+   "en": "<b>Where he took it out and brought it in</b> – the barrel, into all the courtyards and from them to the alleyway, and from there to the courtyard where it was placed, and not for the sake of merging. And it is a forced answer, and the conclusion is not so.",
+   "h": "bfb6a05f"
+  },
+  "73b:14:1": {
+   "he": "כיצד משתתפין כו' - תיובתא קא מותיב ממתניתין דפרק חלון דלקמן [עירובין דף עט:] דקתני התם כיצד משתתפין במבוי מניח את החבית ואומר הרי זה לכל בני מבוי ומזכה להן כו' והא הכא דחד מזכה מדידיה לכולהו ולא נכנסה לחצרותיהן:",
+   "en": "<b>How does one merge, etc.</b> – he raises a refutation from the mishna of the chapter <i>Ḥalon</i> further on [Eruvin 79b], which teaches there: “how does one merge in the alleyway? He places the barrel and says: this is for all the people of the alleyway, and he grants them possession,” etc. But here one grants possession of his own to all of them, and it did not enter their courtyards.",
+   "h": "b179dacc"
+  },
+  "73b:16:1": {
+   "he": "מסובין בבית - סומכין משום עירוב החצר כדאמר לקמן [עירובין פה:] עירובי חצירות בבית שבחצר:",
+   "en": "<b>Reclining in the house</b> – one relies on it on account of the <i>eruv</i> of the courtyard, as it says further on [Eruvin 85b]: the merging of courtyards [is] in a house that is in the courtyard.",
+   "h": "60abe376"
+  },
+  "73b:16:2": {
+   "he": "מסובין בחצר - סומכין משום שיתוף דשיתופי מבואות מותר להניחן בחצר שבמבוי אבל משום עירוב לא דבית בעינן דעירוב משום דירה וחצר לאו בר דירה הוא:",
+   "en": "<b>Reclining in the courtyard</b> – one relies on it on account of merging; for the merging of alleyways is permitted to be placed in a courtyard that is in the alleyway. But on account of <i>eruv</i>, no; for we require a house, for an <i>eruv</i> is on account of dwelling, and a courtyard is not fit for dwelling.",
+   "h": "7c4cc479"
+  }
+ },
+ "review": {
+  "72a:4:1": "comment without lemma – check",
+  "72a:5:3": "long explanation – check",
+  "72a:8:3": "long explanation – check",
+  "72b:8:2": "long explanation – check",
+  "72b:12:1": "reading note only – check",
+  "73a:3:1": "reading note (ה\"ג) – check",
+  "73a:11:3": "long explanation – check",
+  "73a:15:2": "reading note only – check",
+  "73a:18:1": "parentheses in Hebrew – check",
+  "73b:13:2": "Rashi: forced answer – check"
+ }
+}
