@@ -1,46 +1,8 @@
 {
   "schema": 1,
-  "calculated_at": "2026-12-13T10:37:51.208141+02:00",
+  "calculated_at": "2026-12-14T02:59:31.366223+02:00",
   "timezone": "Asia/Jerusalem",
   "days": [
-    {
-      "date": "2026-12-13",
-      "cycle": 14,
-      "day_in_cycle": 2535,
-      "tractate_id": "arakhin",
-      "tractate": {
-        "en": "Arakhin",
-        "he": "ערכין"
-      },
-      "daf": 26,
-      "label": {
-        "en": "Arakhin 26",
-        "he": "ערכין דף 26"
-      },
-      "references": [
-        "Arakhin 26a",
-        "Arakhin 26b"
-      ],
-      "source_links": [
-        "https://www.sefaria.org/Arakhin_26a",
-        "https://www.sefaria.org/Arakhin_26b"
-      ],
-      "id": "cycle-14-arakhin-26",
-      "target_shabbat": "2026-12-13",
-      "hebrew_date": "ג׳ טבת תשפ״ז",
-      "israel": {
-        "en": "Arakhin 26",
-        "he": "ערכין דף 26"
-      },
-      "diaspora": {
-        "en": "Arakhin 26",
-        "he": "ערכין דף 26"
-      },
-      "different_readings": false,
-      "festival": null,
-      "festival_he": null,
-      "has_weekly_parashah": false
-    },
     {
       "date": "2026-12-14",
       "cycle": 14,
@@ -3417,6 +3379,41 @@
       "diaspora": {
         "en": "Meilah 22",
         "he": "מעילה דף 22"
+      },
+      "different_readings": false,
+      "festival": null,
+      "festival_he": null,
+      "has_weekly_parashah": false
+    },
+    {
+      "date": "2027-03-13",
+      "cycle": 14,
+      "day_in_cycle": 2625,
+      "tractate_id": "kinnim",
+      "tractate": {
+        "en": "Kinnim",
+        "he": "קינים"
+      },
+      "daf": 23,
+      "label": {
+        "en": "Kinnim 23",
+        "he": "קינים דף 23"
+      },
+      "references": [],
+      "source_links": [
+        "https://www.dafyomi.org/index.php?masechta=meilah&daf=23a",
+        "https://www.dafyomi.org/index.php?masechta=meilah&daf=23b"
+      ],
+      "id": "cycle-14-kinnim-23",
+      "target_shabbat": "2027-03-13",
+      "hebrew_date": "ד׳ אדר ב׳ תשפ״ז",
+      "israel": {
+        "en": "Kinnim 23",
+        "he": "קינים דף 23"
+      },
+      "diaspora": {
+        "en": "Kinnim 23",
+        "he": "קינים דף 23"
       },
       "different_readings": false,
       "festival": null,
