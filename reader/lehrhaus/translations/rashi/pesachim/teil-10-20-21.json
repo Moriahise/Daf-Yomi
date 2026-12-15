@@ -1,0 +1,422 @@
+{
+ "work": "rashi",
+ "masechet": "pesachim",
+ "teil": 10,
+ "range": "20-21",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-15",
+ "source": {
+  "title": "Rashi on Pesachim",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "20a:1:1": {
+   "he": "נשאלין עליה - כלומר חשבינן לה לטמא אותה כאילו יש בה דעת לישאל לשון אחר נשאלין לב\"ד מה תהא עליו וזו עיקר נשאלין עליה בעלים יהו נשאלין בעל כרחן בשבילה לב\"ד מה תהא עלה:",
+   "en": "<b>One inquires about it</b> – that is to say, we consider it with regard to rendering it impure as if it had the understanding to be asked. Another version: one inquires of the court what will be with it; and this is primary: \"one inquires about it\" – the owners must inquire, against their will, of the court on its account, what will be with it.",
+   "h": "ea7c49b0"
+  },
+  "20a:1:2": {
+   "he": "ואפילו הוא כלי מונח על גבי קרקע - כלומר אע\"ג דכלי טהור זה שנולד בו הספק אין בו דעת לישאל ובו לא היה אדם עוסק שיהא מוליכו ומביאו בידו אבל אדם עסוק בטומאה שהיה נושא שרץ בידו ספק נגע בכלי ספק לא נגע אם רה\"י הוא ספיקו טמא:",
+   "en": "<b>And even if it is a vessel lying on the ground</b> – that is to say: even though this pure vessel regarding which the doubt arose lacks the understanding to be asked, and no person was engaged with it carrying it back and forth in his hand – but a person was engaged with the impurity, carrying a creeping thing in his hand, doubtful whether it touched the vessel, doubtful whether it did not touch – if it is a private domain, its doubt is impure.",
+   "h": "067f0adc"
+  },
+  "20a:2:1": {
+   "he": "האי בשר דאיתכשר במאי - ה\"נ מצי בעי אקרא והבשר אשר יגע בכל טמא במאי איתכשר ואיכא למימר בשר דקרא פשיטא דאיכא הכשר טובא דבשר של שלמים נאכל בכל העיר ולכל אדם ושם מדיחין אותו ומבשלין אותו ואיכא הכשר טובא אבל בהמה זו שנמצאת בבשרה מחט בעזרה במקום שחיטה ומהיכן קבל הבשר הכשר דמה אינו מכשיר מדר' חייא בר אבא א\"ר יוחנן כו':",
+   "en": "<b>This meat – by what was it rendered susceptible?</b> – he could also have asked regarding the verse \"And the meat that touches anything impure\" – by what was it rendered susceptible? And one can say: [regarding] the meat of the verse, it is obvious that there is much [opportunity for] rendering susceptible; for the meat of peace-offerings is eaten throughout the city and by anyone, and there they rinse it and cook it, and there is much rendering susceptible. But this animal in whose meat a needle was found in the courtyard, at the place of slaughter – from where did the meat receive susceptibility? For blood does not render susceptible, from [the statement] of Rabbi Ḥiyya bar Abba [in the name of] Rabbi Yoḥanan, etc.",
+   "h": "0b94e505"
+  },
+  "20a:4:1": {
+   "he": "משקה בית מטבחיא - שהודחה בהן אינו מכשיר:",
+   "en": "<b>The liquid of the slaughterhouse</b> – with which it was rinsed does not render susceptible.",
+   "h": "f1536654"
+  },
+  "20a:5:1": {
+   "he": "אלא דאיתכשר בחיבת הקודש - חיבת הקודש מכשרתה לבוא לידי טומאה דקיימא לן בפרק שני דשחיטת חולין חיבת הקודש משווה לה אוכל לקבולי טומאה:",
+   "en": "<b>Rather, it was rendered susceptible by the endearment of sacred things</b> – the endearment of sacred things renders it susceptible to come to impurity; for we hold in the second chapter of Ḥullin that the endearment of sacred things makes it food with regard to receiving impurity.",
+   "h": "09dbced1"
+  },
+  "20a:5:2": {
+   "he": "למימני ביה ראשון ושני - שיהא הוא מטמא אחרים דקתני הבשר טמא ולא קתני הבשר פסול:",
+   "en": "<b>To count in it a first and a second</b> – that it should render others impure, since it teaches \"the meat is impure\" and does not teach \"the meat is disqualified.\"",
+   "h": "df913d5a"
+  },
+  "20a:5:3": {
+   "he": "נמי - בתמיה א\"כ תיפשוט מדקתני טמא משמע מטמא אחרים משום הכשר חיבת הקודש תיפשוט דבעי ריש לקיש בשחיטת חולין:",
+   "en": "<b>Also</b> – in astonishment: if so, resolve [it]! Since it teaches \"impure,\" which implies rendering others impure on account of the susceptibility of the endearment of sacred things – resolve what Reish Lakish asked in Ḥullin.",
+   "h": "802c3d66"
+  },
+  "20a:6:1": {
+   "he": "צריד של מנחות - יבש של מנחות מקום שלא נגע לשם שמן:",
+   "en": "<b>A dry part of meal-offerings</b> – the dry part of meal-offerings, a place where the oil did not reach.",
+   "h": "ed714350"
+  },
+  "20a:6:2": {
+   "he": "צריד - לשון יבש ודומה לו גבי שופר (ר\"ה ד' כז:) היה קולו דק או עבה או צריד להכי נקט פרה של זבחי שלמים לפי שהעור והבשר לבעלים ומתעסק ליפות העור והבשר ומעבירה בנהר סמוך לשחיטה ומשקין אותה כדי שתהא נוחה להפשיט כדאמרינן בסיומא דביצה:",
+   "en": "<b><i>Tzarid</i></b> – an expression of dryness. And similar to it regarding the <i>shofar</i> (Rosh HaShana 27b): \"If its sound was thin, or thick, or dry (<i>tzarid</i>).\" For this reason he mentioned a cow of peace-offerings: because the hide and the meat belong to the owners, and he takes pains to improve the hide and the meat, and he takes it through a river near the slaughter and gives it to drink, so that it be easy to flay, as we say at the end of Beitza.",
+   "h": "97d3f537"
+  },
+  "20a:7:1": {
+   "he": "ועדיין משקה טופח עליה - ואי אפשר שלא יפול מן המשקה על הבשר כל שהוא בשעת הפשט:",
+   "en": "<b>And liquid is still moistening it</b> – and it is impossible that some liquid not fall on the meat at the time of flaying.",
+   "h": "9dadd34c"
+  },
+  "20a:8:1": {
+   "he": "ונהדר פרש - דקא סלקא דעתך תורת משקה עליו שהרי בשעה זו השקה אותה:",
+   "en": "<b>And let us turn to the excrement</b> – for it enters his mind that the law of liquid is upon it, for at this time he gave it to drink.",
+   "h": "ec3bc658"
+  },
+  "20a:8:2": {
+   "he": "בפרש עבה - דלאו משקה הוא:",
+   "en": "<b>With thick excrement</b> – which is not a liquid.",
+   "h": "9fccf6b4"
+  },
+  "20a:9:1": {
+   "he": "שרץ מטמא את המשקין - מקל וחומר מכלי כדלעיל ומשקין שבאו מחמת שרץ מטמאין כלי כדיליף מבכל כלי יטמא וקא סבר יטמא הכלי מן המשקה כדהוה דריש לה ר' יהודה מיקמי דהדר ביה ודריש ביה נמי להאי יטמא יטמא ויליף מיניה דחוזר כלי זה ומטמא את האוכלין כדאשכחן בהו דכלים מטמאין מכל אשר בתוכו יטמא מכל האוכל משמע שנטמא האוכל מאויר כלי חרס ואוכלין את המשקין כו' ומיהו לא מיתרצא היא דהאי אוכל הבא מחמת כלי דקאמר קרא דמטמא משקה לאו מכלי הבא מחמת משקה קאי אלא בבא מחמת שרץ ותנא תני למדנו שלש טומאות בשרץ דמשמע דטומאה הולכת מזה לזה ומזה לזה ומהכא הוה מצינו למיפרכיה למילתיה אלא דאקשי ליה קושיא אחריתי מפורשת טפי דקתני שלש וקא חשיב ארבע והיא היא:",
+   "en": "<b>A creeping thing renders liquids impure</b> – by an <i>a fortiori</i> from a vessel, as above; and liquids that come on account of a creeping thing render a vessel impure, as he derives from \"in any vessel shall be impure.\" And he holds \"the vessel shall become impure from the liquid,\" as Rabbi Yehuda used to expound it before he retracted. And he also expounds this <i>yitma</i> as <i>yetamme</i>, and derives from it that this vessel in turn renders food impure, as we find regarding them that vessels render impure, from \"whatever is in it shall be impure, of any food,\" which implies that the food became impure from the airspace of an earthenware vessel; \"and food [renders] liquids, etc.\" But it is not answered, for this food that comes on account of a vessel, which the verse says renders liquid impure, does not refer to a vessel that comes on account of liquid, but [one that] comes on account of a creeping thing. And the <i>tanna</i> teaches \"we learned three impurities regarding a creeping thing,\" which implies that the impurity goes from this to that and from that to this. And from here we could have refuted his statement; but he raised against him another difficulty, more explicit: that it teaches \"three\" and counts four – and it is the same.",
+   "h": "e588d990"
+  },
+  "20a:9:2": {
+   "he": "ואוכלין מטמאין את המשקין - דדריש יטמא דגבי אוכלין יטמא לטמא אוכלין המשקין כדדריש ליה ר\"ע והוא הדין דמצי למיתני וכלי מטמא את המשקין ומשקין מטמאין אוכלין כיון דאית ליה יטמא יטמא אלא חדא מינייהו נקט ותרווייהו לא מצי למיתני דנימא כלי מטמא את האוכלין ואוכלין את המשקין ומשקין שבאו מן האוכלין מטמאין את האוכלין דהא ליתא בקרא אפי' לר' עקיבא דהוה ליה שלישי עושה רביעי דוכל משקה אשר ישתה אתוכו דכלי חרס קאי שקיבל המשקה הזה טומאה מן הכלי וכי דרשת יטמא יטמא אכתי שני עושה שלישי משכחת מיניה אבל שלישי עושה רביעי לא ילפת מיניה:",
+   "en": "<b>And food renders liquids impure</b> – for he expounds the <i>yitma</i> regarding food as <i>yetamme</i>, that food renders liquids impure, as Rabbi Akiva expounds it. And the same applies: he could have taught \"and a vessel renders liquids impure, and liquids render food impure,\" since he holds <i>yitma</i> as <i>yetamme</i>; but he took one of them. And he cannot teach both, to say \"a vessel renders food impure, and food liquids, and liquids that came from food render food impure,\" for that is not in the verse even according to Rabbi Akiva, for it would be a third making a fourth. For \"and any liquid that may be drunk\" refers to the inside of the earthenware vessel, where this liquid received impurity from the vessel; and when you expound <i>yitma</i> as <i>yetamme</i>, you still find from it a second making a third, but a third making a fourth you do not learn from it.",
+   "h": "b80bcfcb"
+  },
+  "20a:9:3": {
+   "he": "הני ארבעה הויין - שלישי עושה רביעי לא משכחת ליה בקרא דכי כתיב אוכל הבא מחמת כלי מטמא משקה לאו בכלי הבא מחמת משקה כתיב אלא בכלי הבא מחמת שרץ ותנא גופיה חשיב ארבע ותני שלש:",
+   "en": "<b>These are four</b> – a third making a fourth you do not find in the verse; for when it writes that food coming on account of a vessel renders liquid impure, it is not written regarding a vessel coming on account of liquid, but regarding a vessel coming on account of a creeping thing. And the <i>tanna</i> himself counts four and teaches \"three.\"",
+   "h": "03ebabe1"
+  },
+  "20a:9:4": {
+   "he": "גוז משקין דרישא - חתוך משקין הראשונים ואימא שרץ מטמא את הכלי והכלי את האוכל ואוכל את המשקה וכן הן סדורין במקרא ור' עקיבא הוא דדריש יטמא יטמא ושני עושה שלישי והוא הדין דמצי למיתני נמי שרץ כלי וכלי משקה ומשקה אוכל וחדא מינייהו נקט כדפרשינן דתרווייהו לא מצי למתני והא אתא לאשמעינן דשני עושה שלישי בחולין:",
+   "en": "<b>Cut out the liquids of the first clause</b> – cut the first liquids, and say: \"A creeping thing renders the vessel impure, and the vessel the food, and the food the liquid.\" And so they are arranged in the verse; and it is Rabbi Akiva who expounds <i>yitma</i> as <i>yetamme</i>, and a second makes a third. And the same applies: he could also have taught \"a creeping thing a vessel, and the vessel liquid, and liquid food\"; and he took one of them, as we explained, for he cannot teach both. And this comes to teach us that a second makes a third with non-sacred food.",
+   "h": "8b98b4aa"
+  },
+  "20a:10:1": {
+   "he": "אדרבה גוז משקין דסיפא - ואימא שרץ משקה ומשקה כלי מבכל כלי יטמא כדהוה דריש ליה ר' יהודה וכלי אוכל דרוש ביה להאי יטמא דכלי יטמא ומשקין דסיפא לא תיתני משום דרביעי לא כתיב ואע\"ג דאוכל ודאי מטמא משקה הכא לא תתנייה דהאי אוכל דהכא שלישי הואי:",
+   "en": "<b>On the contrary, cut out the liquids of the latter clause</b> – and say: \"a creeping thing liquid, and liquid a vessel,\" from \"in any vessel shall be impure,\" as Rabbi Yehuda used to expound it; \"and a vessel food\" – expound this <i>yitma</i> of the vessel as <i>yetamme</i>. And the liquids of the latter clause should not be taught, because a fourth is not written; and even though food certainly renders liquid impure, here do not teach it, for this food here is third.",
+   "h": "f14479a6"
+  },
+  "20a:10:2": {
+   "he": "אמר ליה לא אשכחן תנא כו' - ואי הכי תדרוש כמאן תוקמיה:",
+   "en": "<b>He said to him: We have not found a <i>tanna</i>, etc.</b> – and if so, as whom will you establish it?",
+   "h": "9b9cc9b5"
+  },
+  "20a:10:3": {
+   "he": "וסימניך - שלא תטעה בסדרן:",
+   "en": "<b>And your sign</b> – so that you not err in their order:",
+   "h": "994f9dfb"
+  },
+  "20a:10:4": {
+   "he": "נזייתא - סדר מטילי שכר שעורין תחלה נותנין כלי ואח\"כ אוכל ואח\"כ משקה:",
+   "en": "<b>A brewing vat</b> – the order of those who make barley beer: first they place a vessel, and afterward food, and afterward liquid.",
+   "h": "85a7d135"
+  },
+  "20a:11:1": {
+   "he": "שרץ שנמצא בתנור - ולא נגע בפת הפת שבתוכו שני לטומאה ואינם מטמאים חולין לרבנן מפני שהתנור תחלה התנור קיבל טומאה מן השרץ והפת מן התנור:",
+   "en": "<b>A creeping thing that was found in an oven</b> – and did not touch the bread: the bread in it is second[-degree] impurity, and they do not render non-sacred food impure according to the Rabbis, because the oven is first. The oven received impurity from the creeping thing, and the bread from the oven.",
+   "h": "03a16824"
+  },
+  "20a:12:1": {
+   "he": "וליחזייה להאי תנור כמאן דמלי טומאה - כיון דקיימא לן אויר כלי חרס מטמא מן השרץ אף על פי שלא נגע אלמא כמאן דמלי טומאה הוא דהא לא נגע בו ומטמאו ותיהוי נמי פת כאלו נוגעת בשרץ:",
+   "en": "<b>But let us view this oven as if filled with impurity</b> – since we hold that the airspace of an earthenware vessel becomes impure from a creeping thing even though it did not touch, evidently it is as if filled with impurity; for it did not touch it and [yet] renders it impure. And let the bread too be as if touching the creeping thing.",
+   "h": "a3aed23d"
+  },
+  "20a:13:1": {
+   "he": "יכול יהו כל הכלים - אם כלי שטף נתון בתוך כלי חרס ושרץ באויר החיצון יכול יהא כלי עץ או כלי מתכת שבתוכו טמא משום דכתיב כל אשר בתוכו יטמא:",
+   "en": "<b>One might think all vessels</b> – if a rinsable vessel was placed inside an earthenware vessel, and a creeping thing in the outer airspace, one might think that the wooden vessel or metal vessel inside it would be impure, because it is written \"whatever is in it shall be impure.\"",
+   "h": "6afa0cf3"
+  },
+  "20b:1:1": {
+   "he": "ת\"ל וכו' וסמיך ליה מכל האוכל - כלומר האי כל אשר בתוכו שאמרתי לך באוכל אמרתי לך ואי כמאן דמלי טומאה חשיב ליה לחיצון נמצאת טומאה נוגעת בגבו של כלי שטף וכלי שטף מטמא מגבו אלא שמע מינה כל אשר בתוכו יטמא מחמת כלי הוא דמטמא ואשמעינן קרא דאוכלין ומשקין הוא דמקבלי טומאה מולד הטומאה אבל כלי לא ומהאי פירוקא נפקא לן בכל דוכתא הא דאשכחן דאין כלי ראשון מטמא כלי ואין אוכלין ומשקין מטמאין כלי כדיליף לעיל מק' (מ\"ק: פרג) 'ו ואדם נמי שאינו אב הטומאה כגון נוגע בטומאת נבלה ובשרץ לא מטמא כלי דכתיב והנוגע בנבלתם יטמא ולא כתיב כבוס בגדים אבל גבי נושא גזירת הכתוב היא בטומאת משא שמטמא אדם לטמא בגדים שעליו בשעת משא ולא בגדים הבאין לאחר מכאן אלמא ולד הטומאה לא מטמא כלי חוץ מטמא מת שהוא אב הטומאה וכן אדם לא מצינו לו טומאה בכל התורה אלא מאב הטומאה כגון ע\"י שרץ ונבלה ושכבת זרע ועל ידי זב ומעיינותיו ומדרסו ועל ידי נדה ומעיינותיה ומדרסה וע\"י טמא מת:",
+   "en": "<b>The verse says, etc., and adjacent to it \"of any food\"</b> – that is to say: this \"whatever is in it\" that I told you, I told you regarding food. And if you considered the outer one as if filled with impurity, the impurity would be found touching the back of the rinsable vessel, and a rinsable vessel becomes impure from its back. Rather, learn from it that \"whatever is in it shall be impure\" [means] it becomes impure on account of the vessel; and the verse teaches us that food and liquids receive impurity from a secondary source of impurity, but a vessel does not. And from this resolution we derive everywhere what we find, that a first[-degree] vessel does not render a vessel impure, and food and liquids do not render a vessel impure, as derived above. And a person too, who is not a primary source of impurity – for example, one who touched the impurity of a carcass or a creeping thing – does not render a vessel impure, as it is written: \"And one who touches their carcass shall be impure\" (Leviticus 11:24), and laundering of garments is not written. But regarding one who carries, it is a decree of Scripture regarding the impurity of carrying, that it renders a person impure to render impure the garments on him at the time of carrying, but not garments that come afterward. Evidently a secondary source of impurity does not render a vessel impure, except one impure from a corpse, who is a primary source of impurity. And likewise a person – we have not found impurity for him in the whole Torah except from a primary source of impurity: for example, through a creeping thing, a carcass, semen; through a <i>zav</i>, his discharges, and his treading; through a menstruating woman, her discharges, and her treading; and through one impure from a corpse.",
+   "h": "dfe2ad71"
+  },
+  "20b:2:1": {
+   "he": "שתיהן כאחת - בתלויה וטמאה בחמץ בפסח:",
+   "en": "<b>Both of them together</b> – the suspended and the impure, with <i>ḥametz</i> on Pesaḥ.",
+   "h": "560d138b"
+  },
+  "20b:3:1": {
+   "he": "ורמינהו כו' - וקתני היאך ישרף אפילו תלויה עם הטמאה:",
+   "en": "<b>And they raised a contradiction, etc.</b> – and it teaches \"how will it be burned,\" even the suspended with the impure.",
+   "h": "8e4b8aac"
+  },
+  "20b:5:1": {
+   "he": "מתני' ר' שמעון היא ואליבא דרבי יהושע - וברייתא רבי יוסי אמרה כדקתני אמר ר' יוסי אין הנדון כו' ולקמן פריך והא מתני' ר' יוסי נמי קאמר לה דתנן א\"ר יוסי אינה היא המדה:",
+   "en": "<b>The Mishna is Rabbi Shimon, and according to Rabbi Yehoshua</b> – and the <i>baraita</i> was said by Rabbi Yosei, as it teaches: \"Rabbi Yosei said: The case being judged is not, etc.\" And below it challenges: but in the Mishna too Rabbi Yosei says it, as we learned: \"Rabbi Yosei said: It is not the same measure.\"",
+   "h": "61e4568f"
+  },
+  "20b:6:1": {
+   "he": "ושורפין תרומה תלויה וטמאה וטהורה - הכל ביחד ר' מאיר לטעמיה דאמר מדבריהם למדנו ששורפין תרומה טהורה עם הטמאה בפסח:",
+   "en": "<b>And one burns <i>teruma</i>, suspended, impure, and pure</b> – all together. Rabbi Meir follows his own reasoning, for he said: \"From their words we learned that one burns pure <i>teruma</i> together with impure on Pesaḥ.\"",
+   "h": "c15f202c"
+  },
+  "20b:7:1": {
+   "he": "ה\"ג לא נחלקו ר' אליעזר ור' יהושע על טהורה ועל טמאה שאין שורפין על התלויה ועל הטהורה ששורפין - דהואיל ולא הוחזק טומאה אין נראה כמטמא בידים:",
+   "en": "<b>This is the reading: \"Rabbi Eliezer and Rabbi Yehoshua did not disagree regarding pure and impure, that one does not burn [them together]; [nor] regarding suspended and pure, that one burns\"</b> – for since impurity was not established, it does not appear as rendering impure by hand.",
+   "h": "e35e1a8a"
+  },
+  "20b:7:2": {
+   "he": "על מה נחלקו על התלויה ועל הטמאה - דהואיל ואין לה טומאה ודאית הרי היא מטמא בידים לר' אליעזר ור' יהושע סבר כיון דתלויה היא אי אתה מוזהר על שמירתה:",
+   "en": "<b>About what did they disagree? About the suspended and the impure</b> – for since it does not have certain impurity, it is rendering impure by hand according to Rabbi Eliezer. And Rabbi Yehoshua holds: since it is suspended, you are not commanded regarding its guarding.",
+   "h": "29389533"
+  },
+  "20b:9:1": {
+   "he": "רמי תרומה אפיסחא - תרומה דעלמא אתרומה דפיסחא:",
+   "en": "<b>He contrasted <i>teruma</i> with Pesaḥ</b> – ordinary <i>teruma</i> with the <i>teruma</i> of Pesaḥ.",
+   "h": "1a846e36"
+  },
+  "20b:9:2": {
+   "he": "ומי א\"ר יהושע שתיהן כאחת - דמותר לטמא תלויה בידים:",
+   "en": "<b>And did Rabbi Yehoshua say both of them together?</b> – that it is permitted to render suspended [<i>teruma</i>] impure by hand.",
+   "h": "859ec9db"
+  },
+  "20b:11:1": {
+   "he": "בידים לא - ואע\"ג דתלויה היא:",
+   "en": "<b>By hand, no</b> – even though it is suspended.",
+   "h": "98115944"
+  },
+  "20b:11:2": {
+   "he": "הא - דקתני בידים לא ר' יוסי היא ואליבא דר' יהושע דגבי תלויה דפיסחא נמי הכי אמר ואנן היאך נשרוף אפילו תלויה עם הטמאה:",
+   "en": "<b>This</b> – that teaches \"by hand, no,\" is Rabbi Yosei, according to Rabbi Yehoshua; for regarding the suspended of Pesaḥ he also said thus. And we [say]: how will it be burned, even the suspended with the impure?",
+   "h": "84dfdbc5"
+  },
+  "20b:17:1": {
+   "he": "מתני' נמי איכא הפסד עצים - ואמאי קאמר רבי יוסי אליבא דרבי יהושע דלא:",
+   "en": "<b>In the Mishna too there is a loss of wood</b> – and why does Rabbi Yosei say according to Rabbi Yehoshua that [one does] not?",
+   "h": "8e38ee46"
+  },
+  "20b:18:1": {
+   "he": "מודה רבי אליעזר כו' - אמסקנא קאי אאם לאו תרד ותטמא ולקמן פריך מודה רבי יהושע לרבי אליעזר מבעי ליה מכל מקום קתני גבי שמן דכולהו מודו שלא יטמאנה בידים משום הפסד חולין דשמן חולין שנתערב תרומה בהן יאסרו לכהן ולזר משום טומאה דתרומה משום דהפסד מועט הוא כדמפרש דראוי להדליק:",
+   "en": "<b>Rabbi Eliezer agrees, etc.</b> – it refers to the conclusion, to \"if not, let it go down and become impure.\" And below it challenges: it should have said \"Rabbi Yehoshua agrees with Rabbi Eliezer.\" In any case it teaches regarding oil that all agree that he should not render it impure by hand on account of the loss of non-sacred [oil] – for non-sacred oil with which <i>teruma</i> became mixed would be forbidden to a <i>kohen</i> and to a non-priest on account of the impurity of the <i>teruma</i> – because it is a small loss, as he explains, for it is fit for lighting.",
+   "h": "60085929"
+  },
+  "20b:20:1": {
+   "he": "לאו מילתא היא - לא חשיב והרי הפסידו:",
+   "en": "<b>It is not a matter</b> – it is not considered [a small loss]; but he has lost them.",
+   "h": "3c5865c5"
+  },
+  "20b:20:2": {
+   "he": "שותין מלוג - שנמכר בסלע ומזלפין מלוג הנמכר בשתים נוח לקנות לוג בשתי סלעים לזילוף מלקנותו לשתיה ומי שאינו עשיר יקח יין בזול לשתייתו לוג בסלע ויין ביוקר לזילוף:",
+   "en": "<b>They drink from a <i>log</i></b> – that is sold for a <i>sela</i>, and they sprinkle from a <i>log</i> sold for two. It is easier to buy a <i>log</i> for two <i>sela'im</i> for sprinkling than to buy it for drinking; and one who is not rich will buy cheap wine for his drinking, a <i>log</i> for a <i>sela</i>, and expensive wine for sprinkling.",
+   "h": "3e239b8d"
+  },
+  "20b:20:3": {
+   "he": "בחדש - דאין ריחו נודף ואין ראוי לזילוף:",
+   "en": "<b>With new [wine]</b> – whose fragrance does not waft, and it is not fit for sprinkling.",
+   "h": "236cf8a2"
+  },
+  "20b:21:1": {
+   "he": "אתי ביה ידי תקלה - אם ישהנו אצלו עד שיתיישן אתי למשתי מיניה:",
+   "en": "<b>He will come to a stumbling block through it</b> – if he keeps it with him until it ages, he will come to drink from it.",
+   "h": "c125b26c"
+  },
+  "20b:22:1": {
+   "he": "לזלוף קבעי ליה - וצריך שיהא לו ריחו טוב ובכלי מאוס רמי ליה בתמיה:",
+   "en": "<b>He wants it for sprinkling</b> – and it needs to have a good fragrance; and he puts it in a repulsive vessel? In astonishment.",
+   "h": "38aac002"
+  },
+  "20b:23:1": {
+   "he": "ותקלה עצמה - אי חיישינן לה ואסור לשהויי אי לא תנאי היא:",
+   "en": "<b>And the stumbling block itself</b> – whether we are concerned about it and it is forbidden to keep [it], or not – it is [a dispute of] <i>tanna'im</i>.",
+   "h": "593d7651"
+  },
+  "20b:23:2": {
+   "he": "תשפך חבל - לשון חבילה כלומר תשפך יחד ולא לזלף דילמא אדמזלף קלי קלי אפילו בו ביום אתי למשתיה:",
+   "en": "<b>It shall be poured out entirely</b> – an expression of \"bundle,\" that is to say, it shall be poured out together, and not sprinkled; lest, while sprinkling little by little, even on that day he come to drink it.",
+   "h": "9c896e9e"
+  },
+  "20b:24:1": {
+   "he": "אמר רבי ישמעאל ברבי יוסי - כמה שנים אחר בית הלל וב\"ש היה:",
+   "en": "<b>Rabbi Yishmael son of Rabbi Yosei said</b> – he lived many years after Beit Hillel and Beit Shammai.",
+   "h": "11ecf9dd"
+  },
+  "20b:24:2": {
+   "he": "בשדה תשפך חבל - שאין מזלפין בשדה והא לא אמרינן שיביאנה בבית לזלפו דאדהכי אתי ביה לידי תקלה:",
+   "en": "<b>In the field, it shall be poured out entirely</b> – for one does not sprinkle in the field. And we do not say that he should bring it into the house to sprinkle it, for in the meantime he will come to a stumbling block through it.",
+   "h": "9c815711"
+  },
+  "20b:24:3": {
+   "he": "ואיכא דאמרי - לשהייה מועטת (לא חיישינן) כי הא מן השדה לבית לא חיישינן אלא בחדש תשפך חבל כו':",
+   "en": "<b>And some say</b> – for a short delay (we are not concerned), such as this, from the field to the house we are not concerned; rather, with new [wine] it shall be poured out entirely, etc.",
+   "h": "6a712946"
+  },
+  "20b:24:4": {
+   "he": "אמרו לו - בני דורו:",
+   "en": "<b>They said to him</b> – the people of his generation.",
+   "h": "02f632ff"
+  },
+  "21a:1:1": {
+   "he": "אין הכרעת שלישית מכרעת - דעת שלישית היא זו שבית שמאי ובית הלל לא הזכירו לגלות דעתם דניהוי חיישינן לתקלה כלל דאי הוו אמרו הכי ב\"ש אומרים בין בבית בין בשדה חבל תשפך וב\"ה אומרים בין בבית בין בשדה תיעשה זילוף ואתה בא להכריע ולומר בבית כב\"ה בשדה כבית שמאי הויא הכרעה אבל השתא דלא הזכירו בית ושדה טעמא אחרינא הוא ולאו משום תקלה ור' ישמעאל חייש לתקלה והיינו תנאי:",
+   "en": "<b>The decision of a third [opinion] does not decide</b> – this is a third opinion, for Beit Shammai and Beit Hillel did not mention [anything] to reveal their opinion that we should be concerned about a stumbling block at all. For if they had said thus: \"Beit Shammai say: whether in the house or in the field, it shall be poured out entirely; and Beit Hillel say: whether in the house or in the field, it shall be made into sprinkling,\" and you came to decide and say \"in the house like Beit Hillel, in the field like Beit Shammai,\" it would be a decision. But now that they did not mention house and field, it is another reason, and not on account of a stumbling block; and Rabbi Yishmael is concerned about a stumbling block. And that is [the dispute of] <i>tanna'im</i>.",
+   "h": "3ec061f3"
+  },
+  "21a:2:1": {
+   "he": "מחלוקת - ר' אליעזר ור' יהושע שנפלה לפחות ממאה חולין טמאים שיש בגת התחתונה פחות ממאה חולין טמאים דאין תרומה בטילה בהן ופסדי לגמרי דתרומה צריך אחד ומאה לבטלה אבל היו בתחתונה מאה חולין מאה חביות כמו זו של תרומה דברי הכל לא יטמאה ביד הואיל ולא פסדי חולין דתרומה עולה בהן וחזו בימי טומאה כדמעיקרא לזר:",
+   "en": "<b>The dispute</b> – of Rabbi Eliezer and Rabbi Yehoshua – is where it fell into less than a hundred [parts] of impure non-sacred [wine], that there is in the lower winepress less than a hundred [parts] of impure non-sacred [wine], in which <i>teruma</i> is not nullified, and they are completely lost; for <i>teruma</i> requires one hundred and one to nullify it. But if there were in the lower one a hundred [parts] of non-sacred [wine], a hundred barrels like this one of <i>teruma</i>, all agree he should not render it impure by hand, since the non-sacred [wine] is not lost, for the <i>teruma</i> is neutralized in it, and it is fit during [his] days of impurity, as originally, for a non-priest.",
+   "h": "64936516"
+  },
+  "21a:4:1": {
+   "he": "מודה ר' אליעזר כו' - קס\"ד אמסקנא קאי אאם לאו דהא פלוגתייהו באם לאו הוא ולהכי פריך מודה ר' יהושע דאמר לעיל יטמאנה ביד לר' אליעזר דאמר לא יטמאנה ביד מיבעי ליה למיתני:",
+   "en": "<b>Rabbi Eliezer agrees, etc.</b> – it entered his mind [that it] refers to the conclusion, to \"if not\"; for their dispute is regarding \"if not.\" And for this reason he challenges: it should have taught \"Rabbi Yehoshua, who said above 'he should render it impure by hand,' agrees with Rabbi Eliezer, who said 'he should not render it impure by hand.'\"",
+   "h": "8ed1789f"
+  },
+  "21a:6:1": {
+   "he": "בכלי שתוכו טהור וגבו טמא - והאי מודה לאו אסיפא קאי אלא ארישא דקתני אם יכול להציל רביעית בטהרה יציל ואפי' כלי זה שהוא בא להציל רביעית זו בתוכו תוכו טהור וגבו טמא ואשמעינן ליה לר' אליעזר דאמר אל יטמאנה ביד מודה הוא דמותר להציל בזה ולא חיישינן דילמא נגע גבו בתרומה ומטמא לה בידים ובכלי שנטמא במשקין דטומאתן דרבנן היא דמשכחת לה כדתניא כלי שנטמאו אחוריו במשקין אחוריו טמאין תוכו או אוגנו או אזנו או ידיו טהורין:",
+   "en": "<b>With a vessel whose inside is pure and whose back is impure</b> – and this \"agrees\" does not refer to the latter clause but to the first clause, which teaches \"if he can save a quarter[-<i>log</i>] in purity, he should save [it]\" – even [with] this vessel with which he comes to save this quarter[-<i>log</i>], whose inside is pure and whose back is impure. And it teaches us that Rabbi Eliezer, who said \"he should not render it impure by hand,\" agrees that it is permitted to save with this one, and we are not concerned lest its back touch the <i>teruma</i> and render it impure by hand. And [it speaks] of a vessel that became impure through liquids, whose impurity is rabbinic, as one finds it, as it was taught: \"A vessel whose back became impure through liquids – its back is impure; its inside, its rim, its ear, or its handles are pure.\"",
+   "h": "0777e20c"
+  },
+  "21a:8:1": {
+   "he": "מתני' כל שעה שמותר לאכול מאכיל - לדוקייא איצטריך דתידוק הא משעה שאינו מותר לאכול אינו מותר להאכיל:",
+   "en": "<b>Mishna: Any time that it is permitted to eat, one feeds</b> – it was needed for inference, so that you infer: thus, from the time that it is not permitted to eat, it is not permitted to feed.",
+   "h": "f653f552"
+  },
+  "21a:8:2": {
+   "he": "ולא יסיק בו תנור וכירים - בגמרא פריך פשיטא הא נמי הנאה היא:",
+   "en": "<b>And he may not heat an oven and a stove with it</b> – in the Gemara it challenges: it is obvious, this too is benefit!",
+   "h": "3eefc6f2"
+  },
+  "21a:10:1": {
+   "he": "גמ' כל שעה שאוכל מאכיל מבעי ליה - אבל השתא דנקט לה בתרי לישני משמע דאתרי גברי קאי והא ליכא למימר דהכי קאמר כל שעה שמותר לאכול מן התורה מאכיל אפילו מדרבנן ותיתוקם אליבא דר' יהודה דהא איכא שש דמותר לאכול מן התורה ואסור להאכיל לדברי הכל:",
+   "en": "<b>It should have said \"any time that one eats, one feeds\"</b> – but now that it expressed it in two terms, it implies that it refers to two men. And one cannot say that this is what it means: \"any time that it is permitted to eat by Torah law, one feeds,\" even by rabbinic law, and it should be established according to Rabbi Yehuda – for there is the sixth, when it is permitted to eat by Torah law and forbidden to feed according to all.",
+   "h": "1976ba85"
+  },
+  "21a:11:1": {
+   "he": "אלא הכי קאמר כל שעה - שיש היתר לשום אדם לאכול מאכיל אף האסור לאכול לבהמתו כו':",
+   "en": "<b>Rather, this is what it means: any time</b> – that there is permission for any person to eat, even one forbidden to eat feeds his animal, etc.",
+   "h": "c5c435fc"
+  },
+  "21a:12:1": {
+   "he": "בהמה אי משיירא חזי ליה - שאין דרכה להצניע אבל חיה כגון חולדה ונמיה וחתול דרכן להצניע:",
+   "en": "<b>A domestic animal – if it leaves over, he sees it</b> – for it is not its way to hide [food]. But a wild animal, such as a weasel, a marten, and a cat – it is their way to hide.",
+   "h": "5fb65e8c"
+  },
+  "21a:13:1": {
+   "he": "ואי תנא חיה - הוה אמינא היא עדיפא משום דאי משיירא מצנעא לה ולא עבר עליה בבל יראה:",
+   "en": "<b>And if it taught a wild animal</b> – I would have said that it is preferable, because if it leaves over, it hides it, and he does not transgress regarding it \"it shall not be seen.\"",
+   "h": "732148fb"
+  },
+  "21a:13:2": {
+   "he": "ולאו אדעתיה - לבטלו:",
+   "en": "<b>And it is not in his mind</b> – to nullify it.",
+   "h": "4b4774b1"
+  },
+  "21a:15:1": {
+   "he": "קודם - שיבוא הפסח דקסברי מצוה עליו לבערו מן העולם ולא שיהא קיים:",
+   "en": "<b>Before</b> – Pesaḥ comes; for they hold that it is a <i>mitzva</i> incumbent upon him to remove it from the world, and not that it should remain.",
+   "h": "f8aa6cfc"
+  },
+  "21b:1:1": {
+   "he": "ר' יהודה אומר כותח - נותנין בו פירורי לחם ואסור משום חמץ:",
+   "en": "<b>Rabbi Yehuda says: <i>Kutaḥ</i></b> – they put crumbs of bread into it, and it is forbidden on account of <i>ḥametz</i>.",
+   "h": "a814cd08"
+  },
+  "21b:1:2": {
+   "he": "שלשים יום - דס\"ל כב\"ש וזה אינו נאכל מהר שאין אוכלין אותו אלא מטבילין בו והני שלשים יום משעה שחל עליו חובת ביעור מששואלין בהלכות הפסח:",
+   "en": "<b>Thirty days</b> – for he holds like Beit Shammai; and this is not eaten quickly, for one does not eat it but dips into it. And these thirty days [are] from the time the obligation of removal falls upon him, from when one asks about the laws of Pesaḥ.",
+   "h": "b5e69a2f"
+  },
+  "21b:2:1": {
+   "he": "ומותר בהנאתו - קס\"ד אשעה שמותר לאכול קאי:",
+   "en": "<b>And it is permitted to benefit from it</b> – it entered his mind [that it] refers to \"the time that it is permitted to eat.\"",
+   "h": "0ff79466"
+  },
+  "21b:2:2": {
+   "he": "פשיטא - דהא אמרת מאכיל ומוכר היינו הנאה:",
+   "en": "<b>It is obvious</b> – for you said \"he feeds and sells\"; that is benefit.",
+   "h": "c7245e49"
+  },
+  "21b:3:1": {
+   "he": "עבר זמנו אסור בהנאה לשעות דרבנן - ה\"ג ולא גרסי' פשיטא דהא אפי' בפסח איצטריך לאשמעי' דהא איכא רבי יוסי הגלילי דשרי בהנאה כל שבעה לקמן:",
+   "en": "<b>Once its time has passed, it is forbidden for benefit for the rabbinic hours</b> – this is the reading; and we do not read \"it is obvious,\" for even regarding Pesaḥ it was necessary to teach us, for there is Rabbi Yosei the Galilean, who permits benefit all seven [days], below.",
+   "h": "699c6c04"
+  },
+  "21b:3:2": {
+   "he": "לשעות דרבנן - כלומר האי זמנו זמן אכילתו משמע ואפילו שעה ששית שאין איסורו אלא מדרבנן הוי אסור אף בהנאה:",
+   "en": "<b>For the rabbinic hours</b> – that is to say, this \"its time\" implies the time of its eating; and even the sixth hour, whose prohibition is only rabbinic, it is forbidden even for benefit.",
+   "h": "0bd6cd54"
+  },
+  "21b:3:3": {
+   "he": "משש שעות - על כרחך מתחלת שש משמע דאי לאחר שש דאסור מדאורייתא מאי אתא לאשמעינן פשיטא דאין מקדשין באיסורי הנאה:",
+   "en": "<b>From six hours</b> – necessarily it implies from the beginning of six; for if after six, when it is forbidden by Torah law, what does it come to teach us? It is obvious that one cannot betroth with items forbidden for benefit.",
+   "h": "24eeefb9"
+  },
+  "21b:3:4": {
+   "he": "חיטי קורדניתא - קשות הן ואפ\"ה אם באו לחשש חמץ כגון שנפלו עליהן מים אסור:",
+   "en": "<b>Kordyan wheat</b> – they are hard; and even so, if they came to the concern of <i>ḥametz</i>, for example, water fell on them, it is forbidden.",
+   "h": "5151d265"
+  },
+  "21b:4:1": {
+   "he": "פשיטא - דהא אמרת אסור בהנאתו:",
+   "en": "<b>It is obvious</b> – for you said \"it is forbidden to benefit from it.\"",
+   "h": "cb0dabf4"
+  },
+  "21b:5:1": {
+   "he": "לא יאכל - מדקרינא לא יאכל משמע לא יהא בו היתר המביא לידי שום אכילה וסתם הנאות לידי אכילה הם באות שלוקח בדמים דבר מאכל:",
+   "en": "<b>\"It shall not be eaten\"</b> (Exodus 13:3) – since we read \"it shall not be eaten,\" it implies that there shall not be in it any permission that leads to any eating; and ordinary benefits lead to eating, for one buys food with the money.",
+   "h": "574e3bd3"
+  },
+  "21b:6:1": {
+   "he": "עד שיפרוט לך הכתוב בו - היתר הנאה כדרך שפרט לך בנבלה שלא היה כתוב בה אלא לא תאכלו והוצרך להתירה בהנאה כדכתיב או מכור לנכרי לגר בנתינה לנכרי במכירה לא גרסינן אלא ה\"ג כדרך שפרט לך בנבלה דתניא וכו':",
+   "en": "<b>Until the verse specifies regarding it</b> – permission of benefit, in the manner that it specified for you regarding a carcass, regarding which only \"you shall not eat\" was written, and it needed to permit it for benefit, as it is written: \"or sell it to a gentile\" (Deuteronomy 14:21). \"To a stranger by giving, to a gentile by selling\" we do not read; rather, this is the reading: \"in the manner that it specified for you regarding a carcass, as it was taught, etc.\"",
+   "h": "927e64d5"
+  },
+  "21b:7:1": {
+   "he": "ת\"ל לגר תתננה ואכלה או מכור - דרוש ליה אגר וכן גבי לנכרי נמי דרוש תתננה ואכלה או מכור לנכרי:",
+   "en": "<b>The verse says: \"To the stranger you shall give it, that he may eat it, or sell it\"</b> – expound it regarding the stranger; and likewise regarding the gentile also expound \"you shall give it, that he may eat it, or sell it to a gentile.\"",
+   "h": "bf8a58e0"
+  },
+  "21b:8:1": {
+   "he": "דברים ככתבן - כך מצותה לא יתננה לנכרי ולא ימכרנה לגר:",
+   "en": "<b>The words are as written</b> – so is its <i>mitzva</i>: he should not give it to a gentile, and he should not sell it to a stranger.",
+   "h": "cbbd8c28"
+  },
+  "21b:8:2": {
+   "he": "או - לשון חילוק ואי כר' מאיר קאמר קרא דתרוייהו אגר ותרוייהו אנכרי לא נכתוב או:",
+   "en": "<b>\"Or\"</b> – an expression of division. And if the verse said as Rabbi Meir [holds], that both refer to the stranger and both refer to the gentile, let it not write \"or.\"",
+   "h": "3168c8be"
+  },
+  "21b:9:1": {
+   "he": "להקדים נתינה דגר למכירה דנכרי - אם יש גר ליתנה לו נתינתו קודמת למכירתה לנכרי והאי גר בגר תושב קאמר שקיבל עליו שלא לעבוד עכו\"ם ואוכל נבלות:",
+   "en": "<b>To give precedence to giving to a stranger over selling to a gentile</b> – if there is a stranger to give it to, giving it to him takes precedence over selling it to a gentile. And this \"stranger\" speaks of a resident stranger, who accepted upon himself not to worship idols, and eats carcasses.",
+   "h": "cc37e01f"
+  },
+  "21b:9:2": {
+   "he": "גר אתה מצווה להחיותו - דכתיב (ויקרא כ״ה:ל״ה) גר ותושב וחי עמך:",
+   "en": "<b>A stranger you are commanded to sustain</b> – as it is written: \"a stranger and a resident, that he may live with you\" (Leviticus 25:35).",
+   "h": "c41836bd"
+  },
+  "21b:9:3": {
+   "he": "סברא היא - מסברא אנו יודעין שנתינה לגר קודמת דחיות הגר מצוה אבל מכירה לנכרי מאי מצוה איכא ואיצטריך קרא לחלק ולאסור ליתן במתנה לנכרי ולמכור נבלה לגר:",
+   "en": "<b>It is logical</b> – from logic we know that giving to a stranger takes precedence, for sustaining the stranger is a <i>mitzva</i>; but selling to a gentile – what <i>mitzva</i> is there? And a verse was needed to divide, and to forbid giving as a gift to a gentile and selling a carcass to a stranger.",
+   "h": "25a77ea5"
+  },
+  "21b:10:1": {
+   "he": "בשלמא - לר' אבהו אליבא דר\"מ מצי למילף מדאיצטריך קרא למישרי נבלה הא כל איסורין שבתורה דכתיב בהו לא תאכל כי הכא אי לא הדר פריט בהו היתרא אסורין הן באכילה ובהנאה:",
+   "en": "<b>Granted</b> – according to Rabbi Abbahu, according to Rabbi Meir, he can derive [it]: since a verse was needed to permit a carcass, all the prohibitions in the Torah regarding which \"you shall not eat\" is written, as here – if it did not again specify permission regarding them, they are forbidden for eating and for benefit.",
+   "h": "2de06257"
+  },
+  "21b:11:1": {
+   "he": "אלא - לר' אבהו אליבא דרבי יהודה מנא ליה דילמא האי פרט דנבלה לאו למשרייה בהנאה אתא דלא איצטריך אלא להחמיר ולומר דלנכרי במכירה ולגר בנתינה דאי לא כתביה הוה אמינא כל הנאות מותרות בה:",
+   "en": "<b>But</b> – according to Rabbi Abbahu, according to Rabbi Yehuda, from where does he know? Perhaps this specification regarding a carcass does not come to permit it for benefit, for it was needed only to be stringent and to say \"to a gentile by selling and to a stranger by giving\"; for if it had not written it, I would have said all benefits are permitted with it.",
+   "h": "4fd5efce"
+  },
+  "21b:11:2": {
+   "he": "נפקא ליה - לר' אבהו ואליבא דר' יהודה מדכתב בטרפה לא תאכלו ומיעט בה לכלב תשליכון אותו:",
+   "en": "<b>He derives it</b> – Rabbi Abbahu, according to Rabbi Yehuda – from what is written regarding a <i>tereifa</i>: \"you shall not eat,\" and it limited [it] regarding it: \"you shall throw it to the dog\" (Exodus 22:30).",
+   "h": "aad32654"
+  }
+ },
+ "review": {
+  "20b:1:1": "Text im Hebräischen verderbt („כדיליף לעיל מק' (מ״ק: פרג) 'ו“) – als „as derived above“ wiedergegeben",
+  "20a:9:1": "lange Erklärung (Zählung der Unreinheiten)",
+  "20a:9:2": "lange Erklärung",
+  "21a:1:1": "lange Erklärung (Hachra'a einer dritten Meinung)",
+  "21a:6:1": "lange Erklärung",
+  "20b:7:1": "Lesart („ה״ג“) als Stichwort",
+  "21b:3:1": "Lesart („ה״ג ולא גרסי׳ פשיטא“)",
+  "21b:6:1": "Lesart („לא גרסינן … אלא ה״ג“)",
+  "20b:24:3": "Klammer im Hebräischen („לא חיישינן“)",
+  "20a:6:2": "Worterklärung צריד"
+ }
+}

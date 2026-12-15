@@ -1,0 +1,382 @@
+{
+ "work": "rashi",
+ "masechet": "pesachim",
+ "teil": 12,
+ "range": "24-25",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-15",
+ "source": {
+  "title": "Rashi on Pesachim",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "24a:1:1": {
+   "he": "ואם אינו ענין - לאוסרם באכילה דהא איסור אכילה בגופייהו כתיב זו מדה בתורה דבר שלא הוצרך לגופו תנהו ענין לענין אחר ותלמוד דבר לדבר אחר וכל המדות הלכה למשה מסיני:",
+   "en": "<b>And if it is not needed</b> – to forbid them in eating, for the prohibition of eating is written regarding them themselves. This is a rule in the Torah: something that was not needed for itself, apply it to another matter, and learn [from it] one thing for another. And all the rules are a <i>halakha</i> transmitted to Moses from Sinai.",
+   "h": "565a3017"
+  },
+  "24a:3:1": {
+   "he": "לימד על חטאת - פסולה ששריפתה בקדש בעזרה דמוהנה שורף לא הוה שמעינן מקום שריפתה היכן:",
+   "en": "<b>It taught regarding a sin-offering</b> – a disqualified one, that its burning is in the sacred [area], in the courtyard; for from \"and behold, it was burned\" we would not have learned where the place of its burning is.",
+   "h": "009ab79f"
+  },
+  "24a:3:2": {
+   "he": "פסולי - כל שאר קדשי קדשים כגון מנחה ועולה ואשם שנטמאו או שנשפך דמן ומנחה שלא נקטר קומצה ואימורי קדשים קלים שנטמאו ודוקא נקט הני שמחיצתן בתוך חומת העזרה אבל פסולי בשר קדשים קלים שאכילתן בכל העיר אף שריפתן אם נפסלו חוץ לעזרה הן והכי נמי תנן באלו עוברין (לקמן פסחים מט.) שורפין לפני הבירה והיינו חוץ לעזרה ושם היה בית הדשן לכך וכן מפורש בזבחים בפר' טבול יום (זבחים ד' קד:):",
+   "en": "<b>Disqualified</b> – all other most-holy sacrifices, such as a meal-offering, a burnt-offering, and a guilt-offering that became impure or whose blood was spilled, and a meal-offering whose handful was not burned, and the sacrificial portions of lesser sacrifices that became impure. And he specifically mentioned these, whose boundary is within the wall of the courtyard. But the disqualified meat of lesser sacrifices, whose eating is throughout the city – their burning too, if they were disqualified, is outside the courtyard. And so too we learned in [the chapter] \"These transgress\" (below, Pesaḥim 49a): \"They burn before the <i>bira</i>,\" that is, outside the courtyard, and there was the place of ashes for this. And so it is explained in Zevaḥim, in the chapter \"One who immersed that day\" (Zevaḥim 104b).",
+   "h": "7ef21391"
+  },
+  "24a:4:1": {
+   "he": "אמר ליה - ההוא מרבנן לר' שמואל בר נחמני דאקשי ליה האי קושיא ר' יונתן רבך נמי לא הוה מייתי איסור הנאה לכל איסורין מבקדש באש תשרף דמבעי ליה לכדאמרת שתשרף בעזרה אלא מהאי קרא אמר להו:",
+   "en": "<b>He said to him</b> – that one of the Rabbis to Rabbi Shmuel bar Naḥmani, who raised this difficulty against him: Rabbi Yonatan, your teacher, also did not bring the prohibition of benefit for all prohibitions from \"it shall be burned in fire in the sacred [place],\" which is needed for what you said, that it be burned in the courtyard; but from this verse he told them:",
+   "h": "ad4bab36"
+  },
+  "24a:5:1": {
+   "he": "דהא כתיב ושרפת - אלמא לאו בר אכילה הוא:",
+   "en": "<b>For it is written \"and you shall burn\"</b> – evidently it is not fit for eating.",
+   "h": "58e8dcf4"
+  },
+  "24a:6:1": {
+   "he": "מיבעי ליה לכדר' אלעזר - ליתן לא תעשה דאי מושרפת לא הוה ידעינן ביה איסור לאו למלקות:",
+   "en": "<b>It is needed for [the teaching] of Rabbi Elazar</b> – to give a prohibition; for from \"and you shall burn\" we would not know regarding it a prohibition [punishable by] lashes.",
+   "h": "c6f5faa5"
+  },
+  "24a:6:2": {
+   "he": "כל שבקודש פסול - מדכתיב כי קודש הוא יתירה לרבות על שאר פסולי קדשי קדשים בלאו כגון פיגול ויוצא ונשפך דמו:",
+   "en": "<b>Anything in the sacred [category] that is disqualified</b> – since \"for it is holy\" (Exodus 29:34) is written superfluously, to include other disqualified most-holy sacrifices in a prohibition, such as <i>piggul</i>, [meat that] went out, and [an offering] whose blood was spilled.",
+   "h": "c5a14332"
+  },
+  "24a:7:1": {
+   "he": "מקרא קמא - וכל חטאת ולאו מבאש תשרף דאיצטריך לומר שישרף בעזרה אלא מלא תאכל ליכתוב באש תשרף אלמא לאו בר אכילה הוא וממילא נפקא לן ביה נמי איסור לאו מהא דרבי אלעזר דמפיק מלא יאכל כי קודש הוא כל פסולי קדשים:",
+   "en": "<b>The first verse</b> – \"and any sin-offering,\" and not from \"it shall be burned in fire,\" which was needed to say that it be burned in the courtyard, but from \"it shall not be eaten\": let it write \"it shall be burned in fire\" – evidently it is not fit for eating; and automatically we also derive regarding it a prohibition from this [teaching] of Rabbi Elazar, who derives from \"it shall not be eaten, for it is holy\" all disqualified sacrifices.",
+   "h": "4c3ba4b7"
+  },
+  "24a:7:2": {
+   "he": "לכל איסורין - דוגמתן שנאמר בהן לאו באכילתן:",
+   "en": "<b>For all prohibitions</b> – like them, regarding which a prohibition of eating them is stated.",
+   "h": "db81a77d"
+  },
+  "24a:7:3": {
+   "he": "ואם אינו ענין לאכילה - דהא בגופייהו כתיב תנהו ענין להנאה:",
+   "en": "<b>And if it is not needed for eating</b> – for it is written regarding them themselves, apply it to benefit.",
+   "h": "0ca6eb23"
+  },
+  "24a:8:1": {
+   "he": "אמר קרא והנותר - דהוה ליה למכתב ושרפתו באש:",
+   "en": "<b>The verse says \"and what remains\"</b> – for it should have written \"and you shall burn it in fire.\"",
+   "h": "9b5530f9"
+  },
+  "24a:9:1": {
+   "he": "לאו שבכללות - כגון זה שנכלל כל הפסולין יחד:",
+   "en": "<b>A general prohibition</b> – such as this, in which all the disqualifications are included together.",
+   "h": "11521e3a"
+  },
+  "24a:11:1": {
+   "he": "לא בערתי - אזהרה נפקא לן ביה ביבמות בהערל (יבמות דף עג:):",
+   "en": "<b>\"I have not removed\"</b> (Deuteronomy 26:14) – we derive a warning regarding it in Yevamot in [the chapter] \"The uncircumcised\" (Yevamot 73b).",
+   "h": "7479040a"
+  },
+  "24a:12:1": {
+   "he": "אין מזהירין - מדין קל וחומר אף על פי שאדם דן קל וחומר מעצמו אינה אזהרה ללאו במסכת מכות (דף ה:) נפקא לן:",
+   "en": "<b>One does not warn</b> – by an <i>a fortiori</i> law. Even though a person may derive an <i>a fortiori</i> by himself, it is not a warning for a prohibition; we derive [this] in Tractate Makkot (5b).",
+   "h": "9565e020"
+  },
+  "24a:12:2": {
+   "he": "היקשא הוא - ולאו קל וחומר דאיתקש נדריך ונדבותיך דהיינו שלמים למעשר דגן דכתיב ביה לא בערתי ממנו בטמא ותייתי לן מינה דאף קדשים לא יאכלו בטומאה ולא בערתי ממנו בטמא אע\"ג דוידוי בעלמא הוא ואינו לאו הא נפקא לן ביה איסור לאו ביבמות בהערל מהאי קרא דלא תוכל לאכול בשעריך ולהלן הוא אומר בפסולי המוקדשים שנפדו (דברים ט״ו:כ״ב) בשעריך תאכלנו הטמא והטהור יחדיו טמא וטהור אוכלין בקערה אחת יש כאן טומאת בשר לטהור וטומאת הגוף לטמא וקא אמר רחמנא גבי מעשר וקדשים ההוא בשעריך דשראי לך ביה טומאה התם בפסולי המוקדשין הכא לא תאכל:",
+   "en": "<b>It is a juxtaposition</b> – and not an <i>a fortiori</i>. For \"your vows and your freewill-offerings,\" that is, peace-offerings, are juxtaposed to the tithe of grain, regarding which it is written: \"I have not removed any of it while impure\"; and we derive from it that sacrifices too may not be eaten in impurity. And \"I have not removed any of it while impure,\" even though it is merely a confession and not a prohibition – we derive a prohibition regarding it in Yevamot in [the chapter] \"The uncircumcised\" from this verse: \"You may not eat within your gates\" (Deuteronomy 12:17); and below it says regarding disqualified consecrated animals that were redeemed: \"Within your gates you shall eat it, the impure and the pure alike\" (Deuteronomy 15:22) – impure and pure eat from one bowl; there is here impurity of the meat for the pure person and impurity of the body for the impure person. And the Merciful One says regarding tithe and sacrifices: that \"within your gates\" in which I permitted impurity to you there, regarding disqualified consecrated animals – here \"you may not eat.\"",
+   "h": "b3ae7bda"
+  },
+  "24a:15:1": {
+   "he": "אכל פוטיתא - שרץ המים:",
+   "en": "<b>He ate a <i>putita</i></b> – a water creature.",
+   "h": "c9a1bb10"
+  },
+  "24a:15:2": {
+   "he": "לוקה ארבע - חד לאו בשרץ המים בתורת כהנים דהוא ספר ויקרא וחד במשנה תורה ושני לאוין כתובים בתורת כהנים בשקצים סתם לא תשקצו את נפשותיכם בכל השרץ השורץ ולא תטמאו בהן והכא לא כתיב על הארץ ומשמע בין שרץ המים ובין שרץ הארץ הרי ארבע:",
+   "en": "<b>He is flogged four [times]</b> – one prohibition regarding water creatures in <i>Torat Kohanim</i>, which is the book of Leviticus, and one in Deuteronomy; and two prohibitions are written in <i>Torat Kohanim</i> regarding abominations without qualification: \"You shall not make yourselves abominable with any creeping thing that creeps, and you shall not make yourselves impure with them\" (Leviticus 11:43). And here \"on the earth\" is not written, and it implies both water creatures and land creatures. Thus four.",
+   "h": "4b74ee67"
+  },
+  "24a:16:1": {
+   "he": "נמלה - שהוא שרץ הארץ:",
+   "en": "<b>An ant</b> – which is a land creature.",
+   "h": "5bb7e40b"
+  },
+  "24a:16:2": {
+   "he": "לוקה חמש - הני תרי דסתם שרצים וחד וכל השרץ השורץ על הארץ שקץ הוא לא יאכל וחד לכל השרץ השורץ על הארץ לא תאכלום כי שקץ הם וחד ולא תטמאו את נפשותיכם בכל השרץ הרומש על הארץ:",
+   "en": "<b>He is flogged five [times]</b> – these two of creeping things without qualification, and one: \"And every creeping thing that creeps on the earth is an abomination; it shall not be eaten\" (Leviticus 11:41); and one: \"Every creeping thing that creeps on the earth you shall not eat, for they are an abomination\" (Leviticus 11:42); and one: \"And you shall not make yourselves impure with any creeping thing that moves on the earth\" (Leviticus 11:44).",
+   "h": "fd784e2a"
+  },
+  "24b:1:1": {
+   "he": "צירעה - שרץ העוף היא וגם שורצת על הארץ ויש בה אלו חמש לאוין ומוסיף עליה לאו דשרץ העוף במשנה תורה (יד) וכל שרץ העוף טמא הוא לכם לא יאכלו שרץ לשון רחוש ונענוע ואינו נראה ואין בהמה וחיה הגבוהין מן הארץ בכלל שרץ הלכך לא תשקצו את נפשותיכם בבהמה ובעוף וגו' דכתיב בקדושים תהיו אינו מן המנין דלאו בשרצים כתיב:",
+   "en": "<b>A hornet</b> – it is a flying creature and also creeps on the earth, and it has these five prohibitions; and one adds to it the prohibition of flying creatures in Deuteronomy (14:19): \"And every flying creeping thing is impure to you; they shall not be eaten.\" <i>Sheretz</i> is an expression of crawling and moving and is barely seen; and a domestic animal and a wild animal, which are high off the ground, are not included in <i>sheretz</i>. Therefore \"you shall not make yourselves abominable with animal or bird, etc.\" (Leviticus 20:25), which is written in \"You shall be holy,\" is not of the count, for it is not written regarding creeping things.",
+   "h": "b135ba46"
+  },
+  "24b:2:1": {
+   "he": "והבשר למה לי - השתא דאמר' קרא לאו לגופיה אתא אלא לאם אינו ענין תינח ואשר יגע בכל טמא לא יאכל והבשר למה לי ומשני לרבות עצים ולבונה לקבל טומאה ואע\"ג דלאו אוכלא הוא:",
+   "en": "<b>And why do I need \"and the meat\"?</b> – now that we said the verse does not come for itself but for \"if it is not needed\" – it works out [for] \"and that which touches anything impure shall not be eaten\" (Leviticus 7:19); but why do I need \"and the meat\"? And it answers: to include wood and frankincense, to receive impurity, even though they are not food.",
+   "h": "d906dabc"
+  },
+  "24b:2:2": {
+   "he": "והבשר כל טהור יאכל למה לי - והבשר יתירה מבעיא ליה דאילו כל טהור יאכל בשר דריש ליה במנחות (ד' כה:) כל טהור יאכל בשר והנפש אשר תאכל בשר וגו' הניתר לטהורין חייבין עליו משום טומאה יצא בשר שנטמא לפני זריקת דם לשון אחר בין ברישא בין בסיפא ו' יתירא מיבעי' ליה:",
+   "en": "<b>Why do I need \"and the meat, every pure person may eat\"?</b> – the superfluous \"and the meat\" he needs. For \"every pure person may eat meat\" he expounds in Menaḥot (25b): \"'Every pure person may eat meat, and the person who eats meat, etc.' – [for] what is permitted to the pure, one is liable on account of impurity; excluded is meat that became impure before the sprinkling of the blood.\" Another version: both at the beginning and at the end, he needs the superfluous <i>vav</i>.",
+   "h": "68ae9d06"
+  },
+  "24b:3:1": {
+   "he": "לרבות את האימורין - שאם נטמאו ואכלן טהור שיעבור עליהן משום ב' לאוין לאו דזרות שאף הכהן זר אצלם ולאו דטומאת בשר ואדלעיל קאי והכי קאמר לא יאכל והבשר נמי שנטמא לא יאכל:",
+   "en": "<b>To include the sacrificial portions</b> – that if they became impure and a pure person ate them, he transgresses regarding them two prohibitions: the prohibition of a non-priest, for even a <i>kohen</i> is a non-priest regarding them, and the prohibition of impurity of the meat. And it refers to the above, and this is what it means: \"it shall not be eaten,\" and the meat too that became impure \"shall not be eaten.\"",
+   "h": "dda5ea46"
+  },
+  "24b:3:2": {
+   "he": "אשר לה' - קרא יתירה הוא דה\"ל למכתב מזבח השלמים וטומאתו עליו וכתיב אשר לה' לרבות אף בשר הקרב לה' שאם אכלו בטומאה ענוש כרת ומשני התם בטומאת הגוף איירי והאי וטומאתו עליו מוקמינן לה בזבחים בפרק ב\"ש (זבחים דף מג:) בטומאת הגוף הכתוב מדבר והכא רבינהו לאזהרת טומאת בשר כשנטמאו הם והוא טהור שיהא מוזהר עליהן והכא ליכא כרת אלא לאו דאימעט מכרת בזבחים בפרק ב\"ש:",
+   "en": "<b>\"That belongs to the Lord\"</b> (Leviticus 7:20) – it is a superfluous verse; for it should have written \"of the sacrifice of the peace-offerings, while his impurity is upon him,\" and it writes \"that belongs to the Lord,\" to include even meat offered to the Lord, that if he ate it in impurity he is punished with <i>karet</i>. And it answers: there it speaks of impurity of the body; and this \"while his impurity is upon him\" we establish in Zevaḥim, in the chapter \"Beit Shammai\" (Zevaḥim 43b): the verse speaks of impurity of the body. And here it included them for the warning of impurity of the meat, when they became impure and he is pure, that he be warned regarding them. And here there is no <i>karet</i>, but a prohibition, for it was excluded from <i>karet</i>, in Zevaḥim, in the chapter \"Beit Shammai.\"",
+   "h": "382f51b7"
+  },
+  "24b:5:1": {
+   "he": "אלא דרך אכילתן - אלא אם כן אכלן דרך אכילתן:",
+   "en": "<b>Except in the manner of their eating</b> – except if he ate them in the manner of their eating.",
+   "h": "be022f90"
+  },
+  "24b:6:1": {
+   "he": "איכא דאמרי - הא דרבי אבהו אהנאה איתמר ואהנך דאסירי בהנאה:",
+   "en": "<b>Some say</b> – this [statement] of Rabbi Abbahu was said regarding benefit, and regarding those that are forbidden for benefit.",
+   "h": "307238d8"
+  },
+  "24b:6:2": {
+   "he": "חלב - אין דרך הנאתו אלא בהבערה ולמשוח עורות ולא לרפואה וכ\"ש אוכל חלב חי:",
+   "en": "<b>Fat</b> – the manner of benefiting from it is only by burning and smearing hides, and not for healing; and all the more so one who eats raw fat.",
+   "h": "8175b49c"
+  },
+  "24b:8:1": {
+   "he": "אין סופגין את הארבעים כו' - גבי משקין קאי במסכת תרומות וקאמר דאין כל מי פירות קרויין משקין אלא אלו בלבד. אין סופגין את הארבעים על שום מי פירות של ערלה משום דבכולהו שלא כדרך הנאתן הוא אלא אלו:",
+   "en": "<b>One does not receive the forty [lashes], etc.</b> – it refers to liquids in Tractate Terumot, and says that not all fruit juices are called liquids, but these alone. One does not receive the forty [lashes] on account of the fruit juices of <i>orla</i>, because with all of them it is not in the manner of their benefit, except these.",
+   "h": "66445a48"
+  },
+  "24b:9:1": {
+   "he": "בשלמא אי אשמעינן בפרי גופא - דאי אכיל שלא כדרכו כגון שבישל אגוזים או אפרסקין ואכלן ואשמעינן דלא מחייב:",
+   "en": "<b>Granted, if it had taught us regarding the fruit itself</b> – that if he ate it not in its manner, for example, he cooked walnuts or peaches and ate them, and it taught us that he is not liable –",
+   "h": "f38a74c4"
+  },
+  "24b:9:2": {
+   "he": "שפיר - שמעינן מינה דאין לוקין אלא כדרך אכילתן אבל השתא טעמא דפטור משום דלאו פרי אכל:",
+   "en": "<b>Well</b> – we would learn from it that one is flogged only in the manner of their eating. But now, the reason he is exempt is because he did not eat fruit.",
+   "h": "aecdfd51"
+  },
+  "24b:10:1": {
+   "he": "כלאי הכרם - כתיב (דברים כ״ב:ט׳) פן תקדש המלאה דמשמע לא תהנה ממנו אלא תשרפנו ופן לאו הוא:",
+   "en": "<b>Mixed species of the vineyard</b> – it is written: \"lest the whole yield be forfeited\" (<i>tikdash</i>) (Deuteronomy 22:9), which implies: you shall not benefit from it, but you shall burn it; and \"lest\" is a prohibition.",
+   "h": "52a1b343"
+  },
+  "24b:11:1": {
+   "he": "שהוא אסור - באכילה:",
+   "en": "<b>That it is forbidden</b> – for eating.",
+   "h": "71d0e052"
+  },
+  "24b:12:1": {
+   "he": "ערלה שלא נעבדה בה עבירה - בנטיעותה:",
+   "en": "<b><i>Orla</i>, with which no transgression was committed</b> – in its planting.",
+   "h": "cf312c56"
+  },
+  "24b:12:2": {
+   "he": "בשר בחלב שנעבדה בו עבירה - כשבישלו ועבר עליו על לאו לא תבשל:",
+   "en": "<b>Meat in milk, with which a transgression was committed</b> – when he cooked it, and transgressed regarding it the prohibition \"you shall not cook.\"",
+   "h": "62b5170f"
+  },
+  "25a:1:1": {
+   "he": "ערלה לא היתה לה שעת הכושר - שהפרי הזה חנט באיסור ונגמר באיסור תאמר בבשר בחלב שיש לו שעת הכושר קודם שניתן בחלב:",
+   "en": "<b><i>Orla</i> did not have a time of fitness</b> – for this fruit budded in prohibition and was completed in prohibition. Will you say [the same] regarding meat in milk, which had a time of fitness before it was put in milk?",
+   "h": "f42bf479"
+  },
+  "25a:2:1": {
+   "he": "כלאי הכרם יוכיחו - ובשחיטת חולין פריך ונימא ערלה תוכיח וחזר הדין והתם מתרץ לה בכל הבשר ולקמן פריך ונימא מה לכלאי הכרם שכן לא היתה להם שעת הכושר:",
+   "en": "<b>Let mixed species of the vineyard prove [it]</b> – and in Ḥullin it challenges: but let us say \"let <i>orla</i> prove it,\" and the reasoning returns; and there it answers it from \"all the meat.\" And below it challenges: but let us say, what [is special] about mixed species of the vineyard? For they did not have a time of fitness.",
+   "h": "86d3fb24"
+  },
+  "25a:3:1": {
+   "he": "ואם איתא - דכלאי הכרם חלוקין להחמיר משאר איסורין ליפרוך האי:",
+   "en": "<b>And if it were so</b> – that mixed species of the vineyard are distinct for stringency from other prohibitions – let it refute [with] this.",
+   "h": "65c15d75"
+  },
+  "25a:4:1": {
+   "he": "ואביי - אמר לך היכי ניפרוך היכי נסיימה למילתיה דלא נילף בשר בחלב מיניה נימא תאמר בבשר בחלב כו' אטו בשר בחלב אכילה כתיבה ביה התם נמי לוקין עליו אפי' שלא כדרך הנאתה:",
+   "en": "<b>And Abaye</b> – would tell you: how would it refute? How would it complete its statement, that we not derive meat in milk from it? Should we say \"will you say regarding meat in milk, etc.\"? Is eating written regarding meat in milk? There too one is flogged for it even not in the manner of its benefit.",
+   "h": "1ff303ef"
+  },
+  "25a:5:1": {
+   "he": "ואידך - אביי אמר לך להכי לא כתיב אכילה בגופו ללמדך שלוקין כו' הלכך לא מצי פריך תאמר בבשר בחלב כו':",
+   "en": "<b>And the other</b> – Abaye would tell you: for this reason eating is not written regarding it itself, to teach you that one is flogged, etc. Therefore one cannot refute \"will you say regarding meat in milk, etc.\"",
+   "h": "835b0b18"
+  },
+  "25a:5:2": {
+   "he": "מנבילה - ונבילה אכילה כתיבא ביה נבילה לאו דוקא קאמר דהא מטריפה גמרינן לה ויש מפרשים דמשום דהאי טריפה דקרא איירי באבר ובבשר המדולדל בה ושחטה כדאמרינן בבהמה המקשה לילד (חולין עג:) קרי ליה נבילה דדמי לנבילה דלא מישתרו בשחיטה ואין נראה לי דטריפה נמי לא מישתריא בשחיטה ואי משום דלא מיטמיא הנך נמי לא מיטמאו:",
+   "en": "<b>From a carcass</b> – and regarding a carcass eating is written. \"Carcass\" is not precise, for we derive it from a <i>tereifa</i>. And some explain: because this <i>tereifa</i> of the verse speaks of a limb and of meat hanging from it, and he slaughtered it, as we say in [the chapter] \"An animal that has difficulty giving birth\" (Ḥullin 73b), it calls it a carcass, for it resembles a carcass, which is not permitted by slaughter. But it does not seem [right] to me, for a <i>tereifa</i> too is not permitted by slaughter; and if because it does not become impure – these too do not become impure.",
+   "h": "684c1edc"
+  },
+  "25a:7:1": {
+   "he": "וליפרוך מה לכלאי הכרם שכן לא היתה להם שעת הכושר - וקא סלקא דעתך שאין נאסרין אלא גידוליהן ולכן לא היתה להן שעת הכושר:",
+   "en": "<b>But let it refute: what [is special] about mixed species of the vineyard? For they did not have a time of fitness</b> – and it enters his mind that only their growths are forbidden, and therefore they did not have a time of fitness.",
+   "h": "84cb3e4e"
+  },
+  "25a:7:2": {
+   "he": "זאת אומרת - מדלא פריך הכי שמע מינה כלאי הכרם עיקרן נאסר אף עיקר הזריעה עצמה נאסרה וזריעה היתה לה שעת הכושר כל ימיה עד שנשרשה י\"מ דהאי מקשה נמי ידע שאף הזריעה נאסרת אלא סבור שמשעת זריעה נאסרת וכך שמעתי אבל א\"א להעמידה דמיבעי לן לפרושי הכי מה לכלאי הכרם שכן לא היתה להן שעת הכושר משעה שבאו לכלל כלאים תאמר בבשר בחלב שהיתה לו שעת הכושר משעה שבא לכלל זה דאם שורהו כל היום בחלב אינו נאסר בכך ומשני עיקרן נאסרו משנשרשו ולא משנזרעו וכמה גמגומים יש בה חדא דטעמא דלא מיתסר משום דאכתי לא בשר בחלב חשיב ליה והרי הוא כאילו זה לבד וזה לבד וכן כלאים כ\"ז שלא נשרשו הרי הן כמונחין בכדא ועוד כי אמר לעיל חמץ בפסח יוכיח מיבעי ליה למימר שהיתה לו שעת הכושר משנקרא חמץ בפסח והא ליתא ועוד מדמותיב רב שמעיה הוסיף אין לא הוסיף לא מכלל דליכא מאן דסליק אדעתיה משעת זריעה אלא הוה סלקא דעתיה תוספת אין עיקר לא ולשון עיקרן משמע כדפרישית דללישנא בתרא הכי הוה ליה למימר זאת אומרת כלאי הכרם בהשרשה נאסרו:",
+   "en": "<b>This says</b> – since it does not challenge thus, learn from it that mixed species of the vineyard – their root is forbidden; even the root of the sowing itself is forbidden, and the sowing had a time of fitness all its days until it took root. Some explain that this questioner too knew that even the sowing is forbidden, but thought that it is forbidden from the time of sowing; and so I heard. But it is impossible to sustain it; for we would need to explain thus: \"What [is special] about mixed species of the vineyard? For they did not have a time of fitness from when they came into the category of mixed species. Will you say regarding meat in milk, which had a time of fitness from when it came into this category? For if he soaks it all day in milk, it does not become forbidden thereby.\" And it answers: their root became forbidden from when they took root, and not from when they were sown. And there are several hesitations in it. First, for the reason it does not become forbidden is that it is not yet considered meat in milk, and it is as if this is by itself and that by itself; and likewise mixed species, as long as they have not taken root, are as if placed in a jug. And further, when it said above \"let <i>ḥametz</i> on Pesaḥ prove it,\" it should have said that it had a time of fitness from when it was called <i>ḥametz</i> on Pesaḥ – and that is not so. And further, since Rav Shemaya raised an objection, \"if it added, yes; if it did not add, no,\" by implication no one thought \"from the time of sowing,\" but he thought \"the addition, yes; the root, no.\" And the expression \"their root\" implies as I explained; for according to the latter version it should have said thus: \"This says that mixed species of the vineyard became forbidden by taking root.\"",
+   "h": "982b7619"
+  },
+  "25a:8:1": {
+   "he": "המעביר עציץ נקוב בכרם - וזרעים בתוכו שכבר צמחו הוסיף הצמח בכרם מאתים אחד מן המאתים שיש בו עכשיו שמתחלה היו בו קצ\"ט שיעורים כתוספת זו ועכשיו יש בו מאתים אסורין לפי שאין בהיתר הראשון כדי לבטל התוספת האסור שהערלה וכלאים אין בטלין אלא במאתים של היתר לבד האיסור לא הוסיף מאתים אלא פחות כל שהוא מותר דיש בו כדי להעלות באחד ומאתים ובספרי יליף ליה מתרומה שעולה באחד ומאה וכלאים שכפל את אסוריו שאסורין בהנאה כפל את עלייתן ודוקא נקט נקוב דיונק מקרקע דרך אויר:",
+   "en": "<b>One who carries a perforated pot through a vineyard</b> – with seeds in it that have already sprouted. If the growth increased in the vineyard by one two-hundredth, one of the two hundred that is in it now – for originally there were in it one hundred ninety-nine measures like this addition, and now there are in it two hundred – they are forbidden, because there is not in the original permitted [portion] enough to nullify the forbidden addition. For <i>orla</i> and mixed species are nullified only in two hundred of permitted, apart from the forbidden. If it did not add a two-hundredth but less by any amount, it is permitted, for there is in it enough to neutralize in two hundred and one. And in <i>Sifrei</i> he derives it from <i>teruma</i>, which is neutralized in one hundred and one: mixed species, which doubled their prohibitions, being forbidden for benefit, doubled their neutralization. And he specifically mentioned \"perforated,\" for it draws from the ground through the air.",
+   "h": "247c2cb5"
+  },
+  "25a:8:2": {
+   "he": "לא הוסיף לא - אלמא אין הזריעה נאסרת:",
+   "en": "<b>If it did not add, no</b> – evidently the sowing is not forbidden.",
+   "h": "d63b2da6"
+  },
+  "25a:9:1": {
+   "he": "מליאה - גידולין:",
+   "en": "<b>\"The fullness\"</b> (Deuteronomy 22:9) – growths.",
+   "h": "cebca030"
+  },
+  "25a:9:2": {
+   "he": "הזרע - הראשון:",
+   "en": "<b>\"The seed\"</b> – the first.",
+   "h": "c933a502"
+  },
+  "25a:9:3": {
+   "he": "זרוע מעיקרו - בכרם בהשרשה כדכתיב הזרע משמע שאף הזריעה נאסרת מיהו קודם השרשה כמאן דמנחא בכדא דמי:",
+   "en": "<b>Sown from its root</b> – in the vineyard, by taking root, as it is written \"the seed,\" which implies that even the sowing is forbidden. But before taking root, it is as if placed in a jug.",
+   "h": "0696a15b"
+  },
+  "25a:9:4": {
+   "he": "זרוע ובא - קודם לכן הוסיף אין לא הוסיף לא דכתיב מלאה:",
+   "en": "<b>Sown and brought</b> – earlier: if it added, yes; if it did not add, no; for it is written \"the fullness.\"",
+   "h": "ae19e362"
+  },
+  "25a:10:1": {
+   "he": "בכל מתרפאין - אפילו באיסורי הנאה:",
+   "en": "<b>One may heal oneself with anything</b> – even with items forbidden for benefit.",
+   "h": "fd2c88b6"
+  },
+  "25a:11:1": {
+   "he": "למה נאמר בכל מאודך - יאמר החביב משניהן ודיו ומפרש לפי שפעמים שזה חביב ופעמים שזה חביב לכך הוצרכו שניהן לומר אהוב את בוראך יותר מן החביב עליך והמתרפא בעצי אשירה נראה כמודה בה:",
+   "en": "<b>Why is \"with all your might\" stated?</b> – let it say the more beloved of the two, and that would suffice. And it explains: because sometimes this is more beloved and sometimes that is more beloved; therefore both needed to be said: love your Creator more than what is beloved to you. And one who heals himself with the wood of an <i>asheira</i> appears as acknowledging it.",
+   "h": "12cd5df3"
+  },
+  "25b:1:1": {
+   "he": "ושפיכות דמים - כגון אמרו לו הרוג ישראל חבירך ואם לאו תיהרג:",
+   "en": "<b>And bloodshed</b> – for example, they said to him: \"Kill your fellow Jew, and if not, you will be killed.\"",
+   "h": "285d3bb2"
+  },
+  "25b:3:1": {
+   "he": "מה למדנו מרוצח לנערה המאורסה - והלא פירש בה אונס פטור כדכתיב ולנערה לא תעשה דבר אלא נראה כמי שרוצח בא ללמד כאן ונמצא שהוקש כאן להיות למד מכאן והכי קאמר כרוצח כנערה שניהן שוין כמו והיה כעם ככהן (ישעיהו כד) ולא נאמר והיה העם ככהן:",
+   "en": "<b>What do we learn from a murderer for a betrothed maiden?</b> – but it explained regarding her that one under duress is exempt, as it is written: \"But to the maiden you shall do nothing\" (Deuteronomy 22:26). Rather, it appears as if the murderer comes to teach here, and it turns out that it is juxtaposed here to be taught from here. And this is what it means: \"like a murderer,\" \"like a maiden\" – both are equal; as in \"and it shall be, like people, like priest\" (Isaiah 24:2), and it does not say \"and the people shall be like the priest.\"",
+   "h": "eac4d049"
+  },
+  "25b:3:2": {
+   "he": "ניתן להצילה - ניתן רשות לרואה שהוא רודף אחריה שיצילנה ממנו בנפשו של רודף כדכתיב (דברים כב) ואין מושיע לה הא אם יש מושיע צריך להושיעה בכל אשר יכול אפילו בהריגתו אם אין יכול להציל באחד מאבריו יהרגנו:",
+   "en": "<b>It is permitted to save her</b> – permission is given to one who sees that he is pursuing her to save her from him at the cost of the pursuer's life, as it is written: \"and there was no one to save her\" (Deuteronomy 22:27) – thus, if there is a savior, he must save her by any means he can, even by killing him; if he cannot save [her] by [injuring] one of his limbs, he should kill him.",
+   "h": "bb6213d9"
+  },
+  "25b:3:3": {
+   "he": "יהרג - אם אמר לו עו\"ג הרוג או תיהרג יהרג ואל יעבור עבירה זו:",
+   "en": "<b>He shall be killed</b> – if a gentile said to him \"kill or be killed,\" let him be killed and not transgress this transgression.",
+   "h": "c62ee61f"
+  },
+  "25b:4:1": {
+   "he": "מרי דוראי - מושל עירי:",
+   "en": "<b>The master of my town</b> – the ruler of my city.",
+   "h": "dd55f101"
+  },
+  "25b:4:2": {
+   "he": "מאי חזית דדמא דידך סומק - כלומר כלום באתה לישאל על כך אלא מפני שאתה יודע שאין מצוה עומדת בפני פיקוח נפש וסבור אתה שאף זו תדחה מפני פיקוח נפשך אין זו דומה לשאר עבירות דמ\"מ יש כאן אבוד נפש והתורה לא התירה לדחות את המצוה אלא מפני חיבת נפשו של ישראל וכאן עבירה נעשית ונפש אבודה מי יאמר שנפשך חביבה לפני המקום יותר משל זה דילמא של זה חביבה טפי עליו ונמצא עבירה נעשית ונפש אבודה:",
+   "en": "<b>What makes you think your blood is redder?</b> – that is to say: you have come to ask about this only because you know that no <i>mitzva</i> stands before saving life, and you think that this too will be set aside before saving your life. This is not like other transgressions; for in any case there is here a loss of life. And the Torah permitted setting aside a <i>mitzva</i> only because of the preciousness of the life of a Jew; and here a transgression is committed and a life is lost. Who will say that your life is more precious before the Omnipresent than his? Perhaps his is more precious to Him, and it turns out that a transgression is committed and a life is lost.",
+   "h": "6ccfaf22"
+  },
+  "25b:5:1": {
+   "he": "שייף - מושח:",
+   "en": "<b>He anointed</b> – he smeared.",
+   "h": "bf04b205"
+  },
+  "25b:5:2": {
+   "he": "גוהרקי דערלה - בוסר זיתים קטנים משום רפואה דקסבר מותר להתרפאות באיסורי הנאה:",
+   "en": "<b><i>Gohrakei</i> of <i>orla</i></b> – unripe small olives, for healing; for he holds it is permitted to heal oneself with items forbidden for benefit.",
+   "h": "72d7a70e"
+  },
+  "25b:6:1": {
+   "he": "אישתא צמירתא - חולי שקורין מלוי\"י צמירתא חם כמו דצמרה צמורי בבבא קמא (דף ס.):",
+   "en": "<b>A burning fever</b> – an illness called (Old French: <span lang=\"he\" dir=\"rtl\">מלוי\"י</span>). <i>Tzemirta</i> [means] hot, as in \"that heated them through\" in Bava Kamma (60a).",
+   "h": "2cf25112"
+  },
+  "25b:6:2": {
+   "he": "דרך הנאתו - לאחר שיתבשלו ויוצא שמנן בבית הבד:",
+   "en": "<b>The manner of its benefit</b> – after they ripen and their oil comes out in the olive press.",
+   "h": "3627132f"
+  },
+  "25b:7:1": {
+   "he": "מותרת - אין צריך לפרוש הימנה כדמפרש:",
+   "en": "<b>It is permitted</b> – one need not withdraw from it, as he explains.",
+   "h": "78d4447c"
+  },
+  "25b:8:1": {
+   "he": "הכי גרסינן אפשר וקא מיכוין לא אפשר וקא מיכוין כולי עלמא לא פליגי דאסיר - אפשר לו ליבדל וקא מיכוין להתקרב כדי ליהנות כגון ריח של ע\"ז או אפילו אי אפשר לו ליבדל ומיהו מתכוין הוא וחביב הוא לו ליהנות:",
+   "en": "<b>This is the reading: \"Where it is possible and he intends, [or] it is not possible and he intends – all agree it is forbidden\"</b> – it is possible for him to keep away, and he intends to come close in order to benefit, for example, from the fragrance of idolatry; or even where it is not possible for him to keep away, but he intends, and it is pleasing to him to benefit.",
+   "h": "07f9ebba"
+  },
+  "25b:8:2": {
+   "he": "לא אפשר - לו ליבדל ולא קא מיכוין ליהנות דאיכא תרתי להיתר לכ\"ע שרי:",
+   "en": "<b>Not possible</b> – for him to keep away, and he does not intend to benefit: where there are two [grounds] for permission, all agree it is permitted.",
+   "h": "53d4820c"
+  },
+  "25b:8:3": {
+   "he": "כי פליגי דאפשר - לו ליבדל ולא נבדל ומיהו לא קא מיכוון:",
+   "en": "<b>When they disagree is where it is possible</b> – for him to keep away, and he did not keep away, but he does not intend.",
+   "h": "85a8ec26"
+  },
+  "25b:9:1": {
+   "he": "פלוגתא דרבי יהודה ורבי שמעון במסכת שבת (דף כב.) בגרירת מטה וכסא וספסל ובמסכת ביצה (דף כג:):",
+   "en": "The dispute of Rabbi Yehuda and Rabbi Shimon in Tractate Shabbat (22a) regarding dragging a bed, a chair, and a bench, and in Tractate Beitza (23b).",
+   "h": "9b229206"
+  },
+  "25b:9:2": {
+   "he": "דלא אפשר - כגון שצריך לאותן כלים ואין יכול להגביהן על כתיפו ואביי סבר בקטנים נמי שרי רבי שמעון אע\"פ שאפשר להגביהן על כתיפו והכי אמרינן במס' שבת ולרבא לא שרי ר' שמעון אלא בגדולים:",
+   "en": "<b>Where it is not possible</b> – for example, where he needs those vessels and cannot lift them on his shoulder. And Abaye holds that Rabbi Shimon permits even with small ones, even though it is possible to lift them on his shoulder; and so we say in Tractate Shabbat. And according to Rava, Rabbi Shimon permitted only with large ones.",
+   "h": "b8bfbe3b"
+  },
+  "25b:10:1": {
+   "he": "איכא דאמרי - מודה רבא היכא דלא קא מיכוין אע\"ג שאפשר שרי ר' שמעון דבהכי פלוגתייהו דר' יהודה ור' שמעון ובין לאביי ובין לרבא לר' יהודה אסור לרבי שמעון שרי:",
+   "en": "<b>Some say</b> – Rava agrees that where he does not intend, even though it is possible, Rabbi Shimon permits; for in this Rabbi Yehuda and Rabbi Shimon disagree, and both according to Abaye and according to Rava, according to Rabbi Yehuda it is forbidden [and] according to Rabbi Shimon it is permitted.",
+   "h": "5a6fbd67"
+  },
+  "25b:10:2": {
+   "he": "כולי עלמא - אביי ורבא לא פליגי דשרי ואפילו לרבי יהודה:",
+   "en": "<b>All agree</b> – Abaye and Rava do not disagree that it is permitted, and even according to Rabbi Yehuda.",
+   "h": "25b886f2"
+  },
+  "25b:10:3": {
+   "he": "כי פליגי דלא אפשר וקא מיכוין - ומיהו אליבא דר' שמעון דחשיבא ליה כוונה דמתיר אפי' בדאפשר הואיל ולא קא מיכוין אלמא אכוונה קפיד היכא דקא מכוין אע\"ג דלא אפשר אסור:",
+   "en": "<b>When they disagree is where it is not possible and he intends</b> – but according to Rabbi Shimon, who considers intention [decisive], who permits even where it is possible since he does not intend – evidently he is particular about intention; where he intends, even though it is not possible, it is forbidden.",
+   "h": "24dffd6d"
+  },
+  "25b:10:4": {
+   "he": "ה\"ג כי פליגי אליבא דר' יהודה דאמר לא שנא מתכוין ולא שנא אין מתכוין אפשר אסור - ולא גרסינן ולא אפשר שרי דהא לא שמעינן ליה דאמר הכי דאי שמעינן ליה הכי היכי פליג רבא למיסר:",
+   "en": "<b>This is the reading: \"When they disagree is according to Rabbi Yehuda, who said: whether he intends or does not intend, where it is possible, it is forbidden\"</b> – and we do not read \"and where it is not possible, it is permitted\"; for we have not heard him say so, for if we had heard him [say] so, how would Rava disagree to forbid?",
+   "h": "d446e8dd"
+  },
+  "25b:11:1": {
+   "he": "אביי כר' יהודה - דקסבר כיון דאסר רבי יהודה בדאפשר אע\"ג דלא קא מיכוין שמע מינה לא חשבינן ליה כוונה אלא בדאפשר ולא אפשר תליא טעמא הלכך היכא דלא אפשר אע\"ג דקא מיכוין לא איכפת ליה לרבי יהודה:",
+   "en": "<b>Abaye [holds] like Rabbi Yehuda</b> – for he holds: since Rabbi Yehuda forbade where it is possible, even though he does not intend, learn from it that we do not consider intention, but the reason depends on possible and not possible. Therefore, where it is not possible, even though he intends, Rabbi Yehuda does not care.",
+   "h": "4751f827"
+  }
+ },
+ "review": {
+  "25a:7:2": "sehr lange Erklärung; Raschi verwirft die gehörte Erklärung („וכך שמעתי אבל א״א להעמידה“) mit mehreren Einwänden",
+  "25a:5:2": "Raschi verwirft eine Erklärung („ואין נראה לי“)",
+  "25b:6:1": "Altfranzösisch unsicher, hebräisch belassen",
+  "25b:9:1": "ohne Strich, als Fließtext",
+  "25b:8:1": "Lesart („הכי גרסינן“) als Stichwort",
+  "25b:10:4": "Lesart („ה״ג … ולא גרסינן“) als Stichwort",
+  "25a:8:1": "lange Erklärung (Rechnung 1/200)",
+  "24a:12:2": "lange Erklärung",
+  "24b:3:2": "lange Erklärung",
+  "25b:4:2": "„Warum meinst du, dein Blut sei röter?“"
+ }
+}
