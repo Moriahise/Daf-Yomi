@@ -1,0 +1,524 @@
+{
+ "work": "rashi",
+ "masechet": "pesachim",
+ "teil": 18,
+ "range": "36-37",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-15",
+ "source": {
+  "title": "Rashi on Pesachim",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "36a:1:1": {
+   "he": "האוכל נבילה ביום הכפורים - שוגג:",
+   "en": "<b>One who eats a carcass on Yom Kippur</b> – unwittingly.",
+   "h": "e8081cc2"
+  },
+  "36a:1:2": {
+   "he": "פטור - מחטאת דאין איסור יום הכפורים חל על איסור נבילה ואם בו ביום נתנבלה אפילו הכי היתה אסורה קודם יום הכפורים משום אבר מן החי:",
+   "en": "<b>He is exempt</b> – from a sin-offering; for the prohibition of Yom Kippur does not take effect on the prohibition of a carcass. And if it became a carcass on that very day, even so it was forbidden before Yom Kippur because of a limb from a living animal.",
+   "h": "84fa928d"
+  },
+  "36a:3:1": {
+   "he": "מידי בלבד כתיב - קרא משמע דכל מי שאיסור חמץ נוהג בו אתה יוצא בו משום מצה:",
+   "en": "<b>Is \"only\" written?</b> – the verse implies that anything to which the prohibition of <i>ḥametz</i> applies, you fulfill [the obligation] with it on account of <i>matza</i>.",
+   "h": "7c297846"
+  },
+  "36a:4:1": {
+   "he": "מי שנאכל באנינות - שמותר לאוכלו כשהוא אונן דרוש ביה לחם אוני ומעשר שני אינו נאכל באנינות דכתיב (דברים כו) לא אכלתי באוני ממנו:",
+   "en": "<b>That which is eaten in acute mourning</b> – that it is permitted to eat it when he is an acute mourner; he expounds regarding it \"bread of mourning.\" And second tithe is not eaten in acute mourning, as it is written, \"I have not eaten of it in my mourning\" (Deuteronomy 26:14).",
+   "h": "684d0a20"
+  },
+  "36a:6:1": {
+   "he": "מי כתיב עוני - בוי\"ו דתשמע מיניה אוני:",
+   "en": "<b>Is \"<i>oni</i>\" written</b> – with a <i>vav</i>, that you should understand from it \"mourning\"?",
+   "h": "47ef25e1"
+  },
+  "36a:7:1": {
+   "he": "שעונין עליו דברים - שגומרים עליו את ההלל ואומרים עליו הגדה:",
+   "en": "<b>Over which one answers words</b> – over which one completes the <i>Hallel</i> and says the <i>Haggada</i>.",
+   "h": "e2bcd2ff"
+  },
+  "36a:8:1": {
+   "he": "אין לשין את העיסה - של מצות ביין ושמן ודבש מפני שקרובה וממהרת להחמיץ ואין אדם יכול לשומרה לפיכך אם לש תשרף מיד ובמועד קאמר ולא ביום טוב דהבערה שלא לצורך היא (ולר' יוחנן) דאמר לעיל מי פירות אין מחמיצין לא קשיא הך דאיהו אין חייבין על חימוצו כרת קאמר ולא הוי חמץ גמור אלא חמץ נוקשה הוי כלומר רע ואותו חימוץ הן ממהרין להחמיץ ואי אפשר לשומרן:",
+   "en": "<b>One may not knead the dough</b> – of <i>matzot</i> with wine, oil, and honey, because it is close [to leavening] and leavens quickly, and a person cannot guard it. Therefore, if he kneaded it, it shall be burned immediately. And it speaks of the intermediate days of the festival and not of the festival day [itself], for that is burning not for a need. And according to Rabbi Yoḥanan, who said above that fruit juice does not cause leavening, this is not difficult; for he says [only] that one is not liable to <i>karet</i> for its leavening, and it is not complete <i>ḥametz</i> but is hardened <i>ḥametz</i>, that is to say, bad; and that leavening they hasten to leaven, and it is impossible to guard them.",
+   "h": "fb6221a0"
+  },
+  "36a:8:2": {
+   "he": "וחכמים אומרים תאכל - דקסברי אפשר לשומרה והכא לא גרסינן מיד דמשנאפה לא תחמיץ:",
+   "en": "<b>And the Rabbis say: It may be eaten</b> – for they hold it is possible to guard it. And here we do not read \"immediately,\" for once it is baked it will not leaven.",
+   "h": "bf2b0d64"
+  },
+  "36a:8:3": {
+   "he": "שבתי היתה - שביתתי היתה רגל פסח אחד אצל ר' אליעזר ור' יהושע:",
+   "en": "<b>It was my Shabbat</b> – it was my stay, one Pesaḥ festival, with Rabbi Eliezer and Rabbi Yehoshua.",
+   "h": "61516b5f"
+  },
+  "36a:9:1": {
+   "he": "מקטפין - טחין פניה לאחר עריכתה:",
+   "en": "<b>One smooths</b> – one smears its surface after arranging it.",
+   "h": "df36a994"
+  },
+  "36a:9:2": {
+   "he": "פושרין - ממהרין להחמיץ:",
+   "en": "<b>Lukewarm water</b> – they hasten to leaven.",
+   "h": "d224c507"
+  },
+  "36a:10:1": {
+   "he": "יום ראשון - לילה הראשון שהמצה חובה בעינן לחם עוני:",
+   "en": "<b>The first day</b> – the first night, when <i>matza</i> is an obligation; we require \"bread of affliction.\"",
+   "h": "9d8c2381"
+  },
+  "36a:11:1": {
+   "he": "אין לשין עיסה בחלב - כל ימות השנה שלא יאכל בשר עמה:",
+   "en": "<b>One may not knead dough with milk</b> – all the days of the year, lest he eat meat with it.",
+   "h": "8b3ad5c2"
+  },
+  "36a:12:1": {
+   "he": "כעין תורא - מעט כעין של שור מותר ללוש בחלב דאכיל ליה מיד בבת אחת ולא משהי ליה דלינשי שנילוש בחלב:",
+   "en": "<b>Like the eye of an ox</b> – a little, like [the size of] an ox's eye, it is permitted to knead with milk; for he eats it immediately at once and does not leave it, so that he would forget that it was kneaded with milk.",
+   "h": "1fdf0497"
+  },
+  "36a:13:1": {
+   "he": "ומאי שנא ממנחות - דתנן בהו דבאות מצות ואפילו הכי נלושות בפושרין ומשמרן שלא יחמיצו:",
+   "en": "<b>And what is different from meal-offerings</b> – for we learned regarding them that they come as <i>matzot</i>, and even so they are kneaded with lukewarm water, and he guards them so that they not leaven.",
+   "h": "c17e1391"
+  },
+  "36a:13:2": {
+   "he": "הכי גרסינן כהנים זריזין הם:",
+   "en": "<b>This is the reading: \"The <i>kohanim</i> are vigilant.\"</b>",
+   "h": "1a576524"
+  },
+  "36a:14:1": {
+   "he": "לתיתה - לשורן במים מעט ולכותשן במכתשת להסיר מורסנן כדי שתהא סולתן נקיה:",
+   "en": "<b>Moistening</b> – soaking them a little in water and pounding them in a mortar to remove their bran, so that their fine flour be clean.",
+   "h": "7d71f626"
+  },
+  "36a:14:2": {
+   "he": "לתיתה ליתא בזריזין - כשמביאה הזר כבר היא סולת:",
+   "en": "<b>Moistening is not [done] by the vigilant</b> – when the non-<i>kohen</i> brings it, it is already fine flour.",
+   "h": "254f21ad"
+  },
+  "36a:14:3": {
+   "he": "לישה - כגון מנחת מחבת ומרחשת ומנחת מאפה תנור שאופין אותה תחילה עשר חלות ואחר כך פותתין אותן עד שמחזירן לסלתן כדכתיב (ויקרא ב׳:ו׳) פתות אותה פתים ואחר כך נותן שמן ובוללה ויוצק וקומץ וכשאפאה תחילה נילושה בפושרין:",
+   "en": "<b>Kneading</b> – such as the meal-offering of the pan, and of the deep pan, and the meal-offering baked in an oven, which they bake first as ten loaves and afterward break them until he returns them to their fine flour, as it is written, \"break it into pieces\" (Leviticus 2:6); and afterward he puts oil and mixes it, and pours, and takes a handful. And when he baked it first, it was kneaded with lukewarm water.",
+   "h": "7312c545"
+  },
+  "36a:15:1": {
+   "he": "לימד על יציקה ובלילה כו' - והני במנחת מאפה תנור לאחר לישה ואפייה ופתיתה נינהו:",
+   "en": "<b>It taught regarding pouring and mixing, etc.</b> – and these, with the meal-offering baked in an oven, are after kneading, baking, and breaking.",
+   "h": "9d1d2cfb"
+  },
+  "36a:16:1": {
+   "he": "במקום זריזים איתא - בעזרה שהמחבת והמרחשת כלי שרת הן וכן תנור של מקדש וכיון דבעזרה איתא חזו לה כהנים ומלמדין אותו להיזהר בה:",
+   "en": "<b>It is in a place of vigilant ones</b> – in the Temple courtyard; for the pan and the deep pan are service vessels, and so is the oven of the Temple. And since it is in the Temple courtyard, the <i>kohanim</i> see it and teach him to be careful with it.",
+   "h": "7ea71a02"
+  },
+  "36a:17:1": {
+   "he": "ומאי שנא - שאר מנחות דקאמר שמואל אין לותתין אותם ממנחת העומר דתנן בה לותתין אותה וצוברין אותה שיזובו מימיה:",
+   "en": "<b>And what is different</b> – the other meal-offerings, regarding which Shmuel said one does not moisten them, from the <i>omer</i> meal-offering, regarding which we learned: one moistens it and heaps it up, so that its water drains off?",
+   "h": "13c0c128"
+  },
+  "36a:17:2": {
+   "he": "ציבור שאני - מנחת העומר קרבן ציבור היא וכל עסקין שלה נעשין על פי בית דין קצירתה והיבהוב שלה ולתיתה הכל בבית דין ובזריזין הוא ואיכא דאמרי צבור שאני דהואיל וצוברין אותה מימיה זבין ואין מחמיצין ולאו מילתא היא חדא דבתוספתא קתני לה ולא קתני וצוברין אלא ובוררין ועוד אי איכא תקנתא בצבור (של) חיטים של מנחות נמי לילתתינהו וניצברינהו:",
+   "en": "<b>The community is different</b> – the <i>omer</i> meal-offering is a communal offering, and all its handling is done by the court: its reaping, its parching, and moistening – all is by the court and by the vigilant. And some say: \"a heap is different,\" for since they heap it up, its water drains and it does not leaven. But that is nothing; first, for in the <i>Tosefta</i> it is taught, and it does not teach \"and they heap it up\" but \"and they select it\"; and further, if there were a remedy in heaping, let them also moisten the wheat of the meal-offerings and heap it up.",
+   "h": "ee8f899f"
+  },
+  "36a:18:1": {
+   "he": "בבכורים - כגון כהן שהביאו לו חיטין בכורים בירושלים:",
+   "en": "<b>With first fruits</b> – such as a <i>kohen</i> to whom they brought wheat of first fruits in Jerusalem.",
+   "h": "718645bb"
+  },
+  "36a:18:2": {
+   "he": "בכורים אין נאכלין אלא בירושלים - שנאמר לא תוכל לאכול בשעריך וגו' ואמר מר (מכות דף יז.) ותרומת ידך אלו בכורים:",
+   "en": "<b>First fruits are eaten only in Jerusalem</b> – as it is said, \"You may not eat within your gates,\" etc. (Deuteronomy 12:17); and the master said (Makkot 17a): \"and the <i>teruma</i> of your hand\" – these are first fruits.",
+   "h": "ffe9551b"
+  },
+  "36a:19:1": {
+   "he": "מצה ומרור - הקישן הכתוב על מצות ומרורים:",
+   "en": "<b><i>Matza</i> and bitter herbs</b> – the verse juxtaposed them: \"with <i>matzot</i> and bitter herbs\" (Numbers 9:11).",
+   "h": "b41ac696"
+  },
+  "36a:19:2": {
+   "he": "מרור אינו בכורים - דתנן (בכורים פ\"א מ\"ג) אין מביאין בכורים אלא מז' מינין דכתיב מארצך משבח ארצך במנחות בפרק כל קרבנות (מנחות דף פד.) ולקמן במקום שנהגו (פסחים דף נג.):",
+   "en": "<b>Bitter herbs are not first fruits</b> – for we learned (Bikkurim 1:3): one brings first fruits only from the seven species, as it is written, \"from your land\" (Deuteronomy 26:2) – from the praise of your land; in Menaḥot, in the chapter \"All the offerings\" (Menaḥot 84a), and below in [the chapter] \"In a place where they were accustomed\" (Pesaḥim 53a).",
+   "h": "b474ef78"
+  },
+  "36b:1:1": {
+   "he": "הדר ביה ר' עקיבא - מהך הקישא דמצה ומרור ויליף ביכורים מבכל מושבותיכם:",
+   "en": "<b>Rabbi Akiva retracted</b> – from this juxtaposition of <i>matza</i> and bitter herbs, and he derives first fruits from \"in all your dwellings\" (Exodus 12:20).",
+   "h": "48e943ce"
+  },
+  "36b:2:1": {
+   "he": "אף מעשר שני - בירושלים הואיל ואינו נאכל בכל מושבות מעתה משהביאו לירושלים שוב אינו יכול לחלל לאכול בחוץ כדאמרינן במסכת מכות (דף כ.) מחיצה לקלוט מדרבנן דמשקלטוהו מחיצות שוב אינו נפדה:",
+   "en": "<b>Even second tithe</b> – in Jerusalem; since it is not eaten in all dwellings from now on, once he brought it to Jerusalem he can no longer redeem it to eat outside, as we say in tractate Makkot (20a): the walls [of Jerusalem] absorbing [it] is by rabbinic law, for once the walls have absorbed it, it can no longer be redeemed.",
+   "h": "5fc2ff4b"
+  },
+  "36b:3:1": {
+   "he": "כר' אליעזר - דאם נטמא פודין אותו ואוכלין אותו בכל מקום הלכך כי לא ניטמא נמי ולא נפדה נפיק ביה:",
+   "en": "<b>Like Rabbi Eliezer</b> – that if it became impure, they redeem it and eat it in any place; therefore, even when it did not become impure and was not redeemed, he fulfills [his obligation] with it.",
+   "h": "23bf449e"
+  },
+  "36b:4:1": {
+   "he": "שאתו - כשלא תוכל לאוכלו כגון זה שניטמא ונתת בכסף:",
+   "en": "<b>\"Its carrying\"</b> (Deuteronomy 14:24) – when you cannot eat it, such as this one that became impure, \"then you shall turn it into money.\"",
+   "h": "c0395b5f"
+  },
+  "36b:6:1": {
+   "he": "מאן שמעת ליה כו' ר' עקיבא - לעיל בברייתא קמייתא וקממעט להו לביכורים מבכל מושבותיכם ולא מהקיש מצה ומרור:",
+   "en": "<b>Whom did you hear say, etc.? Rabbi Akiva</b> – above in the first <i>baraita</i>; and he excludes first fruits from \"in all your dwellings,\" and not from the juxtaposition of <i>matza</i> and bitter herbs.",
+   "h": "2349b774"
+  },
+  "36b:7:1": {
+   "he": "ור' יוסי - למה ליה למילף ביכורים מבכל מושבותיכם תיפוק ליה מלחם עוני מהיכא דנפקא ליה מעשר שני בשלמא ר' עקיבא לא פירש אוני:",
+   "en": "<b>And Rabbi Yosei</b> – why does he need to derive first fruits from \"in all your dwellings\"? Let him derive it from \"bread of affliction,\" from where he derives second tithe. Granted Rabbi Akiva, he does not expound \"mourning.\"",
+   "h": "d4a5bd0c"
+  },
+  "36b:9:1": {
+   "he": "ואמר מר - במסכת מכות (דף יז.) אלו ביכורים. דכתיב בהו יד ולקח הכהן הטנא מידך (דברים כ״ו:ד׳):",
+   "en": "<b>And the master said</b> – in tractate Makkot (17a): these are first fruits; for \"hand\" is written regarding them: \"and the <i>kohen</i> shall take the basket from your hand\" (Deuteronomy 26:4).",
+   "h": "186900bd"
+  },
+  "36b:10:1": {
+   "he": "תרומה מותרת לאונן - ביבמות בהערל נפקא לן מוכל זר יתירתא זרות אמרתי לך ולא אנינות:",
+   "en": "<b><i>Teruma</i> is permitted to an acute mourner</b> – in Yevamot, in [the chapter] \"The uncircumcised,\" we derive it from the superfluous \"and no non-priest\" (Leviticus 22:10): I told you [the prohibition of] being a non-priest, and not [that of] acute mourning.",
+   "h": "3d19cd9b"
+  },
+  "36b:12:1": {
+   "he": "ה\"ג שמחה כתיב בהו ושמחת בכל הטוב:",
+   "en": "<b>This is the reading: \"Rejoicing is written regarding them: 'And you shall rejoice in all the good'\"</b> (Deuteronomy 26:11).",
+   "h": "29d3f6ad"
+  },
+  "36b:12:2": {
+   "he": "זמן שמחה - בזמן קצירה ולקיטה שאדם לוקט תבואתו ולבו שמח הצריכו הכתוב קרייה דארמי אובד אבי:",
+   "en": "<b>A time of rejoicing</b> – in the time of reaping and gathering, when a person gathers his produce and his heart rejoices, the verse required the recitation of \"An Aramean would have destroyed my father\" (Deuteronomy 26:5).",
+   "h": "f854bf7b"
+  },
+  "36b:12:3": {
+   "he": "מעצרת - דתנן במנחות (דף סח:) אין מביאין ביכורים קודם לעצרת ששתי הלחם של עצרת מתירין הבאת ביכורין דביכורים איקרו דכתיב וביום הביכורים בהקריבכם מנחה חדשה וגו':",
+   "en": "<b>From Atzeret</b> – for we learned in Menaḥot (68b): one does not bring first fruits before Atzeret, for the two loaves of Atzeret permit the bringing of first fruits; for they are called first fruits, as it is written, \"And on the day of the first fruits, when you bring a new meal-offering,\" etc. (Numbers 28:26).",
+   "h": "3799d936"
+  },
+  "36b:12:4": {
+   "he": "ועד החג - שבתוך הזמן הזה זמן לקיטה ושמח במעשיו:",
+   "en": "<b>Until the festival</b> – for within this period is the time of gathering, and he rejoices in his deeds.",
+   "h": "2bdd644d"
+  },
+  "36b:12:5": {
+   "he": "מהחג ועד חנוכה - אינו זמן שמחה ואינו קורא ומחנוכה ואילך אינו זמן הבאה דתניא בספרי אשר תביא מארצך כל זמן שמצויין על פני ארצך שלא כלו לחיה מן השדה:",
+   "en": "<b>From the festival until Ḥanukka</b> – it is not a time of rejoicing, and he does not recite. And from Ḥanukka onward it is not a time of bringing; for it is taught in the <i>Sifrei</i>: \"that you bring from your land\" (Deuteronomy 26:2) – as long as they are found on the face of your land, that they have not ceased for the beasts from the field.",
+   "h": "85a8a103"
+  },
+  "36b:13:1": {
+   "he": "חלוט - אישקלדי\"ר וחשיבות הוא:",
+   "en": "<b>Scalded dough</b> – (Old French: <span lang=\"he\" dir=\"rtl\">אישקלדי\"ר</span>); and it is a fine [food].",
+   "h": "d5f8607d"
+  },
+  "36b:13:2": {
+   "he": "אשישה - גלוסקה גדולה:",
+   "en": "<b><i>Ashisha</i></b> – a large loaf.",
+   "h": "bff0119e"
+  },
+  "36b:13:3": {
+   "he": "הדראה - שניטל כל הדרה דהיינו פת קיבר:",
+   "en": "<b><i>Hadra'a</i></b> – from which all its splendor was taken, that is, coarse bread.",
+   "h": "c9231ec3"
+  },
+  "36b:13:4": {
+   "he": "של שלמה - שהיה מעונג כלומר סלת נקייה:",
+   "en": "<b>Of Solomon</b> – who was delicate; that is to say, clean fine flour.",
+   "h": "1ce47e92"
+  },
+  "36b:15:1": {
+   "he": "גרבא דחמרא - איפה של יין:",
+   "en": "<b>A jug of wine</b> – an <i>eifa</i> of wine.",
+   "h": "ef13ad9d"
+  },
+  "37a:1:1": {
+   "he": "וכמה פת עבה טפח - ואפי' הכי שרו בית הלל אבל טפי מטפח לא:",
+   "en": "<b>And how much is thick bread? A handbreadth</b> – and even so Beit Hillel permit [it]; but more than a handbreadth, no.",
+   "h": "6b213516"
+  },
+  "37a:1:2": {
+   "he": "שכן מצינו בלחם הפנים - שהוא אסור לבא חמץ כדאמרינן במנחות (דף כז.) כל המנחה אשר תקריבו וגו' לרבות לחם הפנים לחימוץ לאזהרה שלא יחמיצו ואפילו הכי עובי דפנותיו טפח דהיינו לחם שהיו לו פנים ואין פנים פחותין מטפח:",
+   "en": "<b>For so we have found with the showbread</b> – which is forbidden to come as <i>ḥametz</i>, as we say in Menaḥot (27a): \"Every meal-offering that you bring,\" etc. (Leviticus 2:11) – to include the showbread regarding leavening, as a warning that they not leaven it. And even so the thickness of its walls was a handbreadth; that is, bread that had faces, and faces are not less than a handbreadth.",
+   "h": "023b3b4f"
+  },
+  "37a:2:1": {
+   "he": "אם אמרו - והתירו עובי טפח:",
+   "en": "<b>If they said</b> – and permitted a thickness of a handbreadth.",
+   "h": "ddb101b6"
+  },
+  "37a:2:2": {
+   "he": "לזריזין - כהנים שבקיאין בשימורו שלא יחמיץ יתירו לכל אדם שאינן זריזין:",
+   "en": "<b>For the vigilant</b> – <i>kohanim</i>, who are expert in guarding it so that it not leaven: will they permit it for every person, who are not vigilant?",
+   "h": "4791512d"
+  },
+  "37a:2:3": {
+   "he": "בפת עמילה - שאינה ממהרת להחמיץ שעמילתה מעכבתה עמילה ברייר\"א כדתנן (מנחות דף עו.) כל המנחות טעונין שלש מאות שיפה וחמש מאות בעיטה:",
+   "en": "<b>With kneaded bread</b> – which does not quickly leaven, for its kneading holds it back; kneading [means] (Old French: <span lang=\"he\" dir=\"rtl\">ברייר\"א</span>), as we learned (Menaḥot 76a): all meal-offerings require three hundred rubbings and five hundred kneadings.",
+   "h": "efc8117e"
+  },
+  "37a:3:1": {
+   "he": "בעצים יבשים - שהיו מביאים אותן מימות החמה כדאמרינן בתענית (דף לא.) מחמשה עשר באב ואילך תשש כחה של חמה ולא היו כורתין עצים למערכה:",
+   "en": "<b>With dry wood</b> – which they would bring from the days of summer, as we say in Ta'anit (31a): from the fifteenth of Av onward the strength of the sun weakens, and they would not cut wood for the arrangement [on the altar].",
+   "h": "254a9465"
+  },
+  "37a:3:2": {
+   "he": "בתנור חם - בכל יום תמיד היו מסיקין תנור של מקדש לאפיית מנחות ולחמי תודה ושל מתכת היה כדאמר בזבחים בפ' דם חטאת (זבחים דף צה:):",
+   "en": "<b>In a hot oven</b> – every day continually they would heat the oven of the Temple for baking meal-offerings and the loaves of the thanks-offering; and it was of metal, as it says in Zevaḥim, in the chapter \"The blood of a sin-offering\" (Zevaḥim 95b).",
+   "h": "ca5287f3"
+  },
+  "37a:4:1": {
+   "he": "ביחוד - בינו לביני רביה דר' ירמיה רב רביה דרב רבינו הקדוש לישנא אחרינא בייחוד בברור כמו וידעו ביחוד ששם ארון נגנז (יומא דף נד.):",
+   "en": "<b>In private</b> – between him and me. The teacher of Rabbi Yirmeya was Rav; the teacher of Rav was our holy Rabbi. Another version: \"<i>beyiḥud</i>\" [means] clearly, like \"and they knew clearly that the Ark was hidden there\" (Yoma 54a).",
+   "h": "3b769f3a"
+  },
+  "37a:4:2": {
+   "he": "פת מרובה - הרבה חררין ביחד ולאו משום חימוץ נקט לה ובחררין דקים קאמר ומשום דקא טרח טירחא דלא צריך הוא:",
+   "en": "<b>A large amount of bread</b> – many flat loaves together; and he did not state it because of leavening, and he speaks of thin flat loaves; but [it is forbidden] because he exerts unnecessary effort.",
+   "h": "4609bc90"
+  },
+  "37a:4:3": {
+   "he": "בלישה - כשלשין אותה עבה היא העיסה כשהיא כולה ביחד:",
+   "en": "<b>In kneading</b> – when they knead it, the dough is thick when it is all together.",
+   "h": "9bf04f96"
+  },
+  "37a:6:1": {
+   "he": "הכי גרסינן תניא נמי הכי ב\"ש אומרים אין אופין פת עבה בי\"ט ולא גרסינן בפסח:",
+   "en": "<b>This is the reading: \"It is also taught so: Beit Shammai say: One may not bake thick bread on a festival day\"</b> – and we do not read \"on Pesaḥ.\"",
+   "h": "5954c0ee"
+  },
+  "37a:6:2": {
+   "he": "תניא נמי הכי - דלאו משום חמץ נקט אלא משום טירחא דהא הכא לא תנא פסח:",
+   "en": "<b>It is also taught so</b> – that he did not state it because of <i>ḥametz</i>, but because of effort; for here it does not teach Pesaḥ.",
+   "h": "4be946c3"
+  },
+  "37a:7:1": {
+   "he": "ובסריקין המצויירים - מצות המצויירות ואע\"פ שאמרו לכתחלה אסור דיעבד שפיר דמי:",
+   "en": "<b>And with decorated wafers</b> – decorated <i>matzot</i>; and even though they said that <i>ab initio</i> it is forbidden, after the fact it is fine.",
+   "h": "3b5e296d"
+  },
+  "37a:7:2": {
+   "he": "שוהה עליהן - לציירן ואין נותנין מהר לתנור ומחמיצין:",
+   "en": "<b>He lingers over them</b> – to decorate them, and they do not put them quickly into the oven, and they leaven.",
+   "h": "00fae3cb"
+  },
+  "37a:8:1": {
+   "he": "אפשר יעשה - הצורה בדפוס ויקבענה בסריק:",
+   "en": "<b>It is possible that he make</b> – the form in a mold and fix it on the wafer.",
+   "h": "36642c74"
+  },
+  "37a:8:2": {
+   "he": "כיון - כלומר מהר בדחיפה אחת:",
+   "en": "<b>Aim</b> – that is to say, quickly, with one push.",
+   "h": "e18ef5c7"
+  },
+  "37a:8:3": {
+   "he": "יאמרו כל הסריקין אסורין ושל בייתוס מותרין - שהרי רוב נחתומין אין להם אותו דפוס:",
+   "en": "<b>They will say: All wafers are forbidden, and those of Beitos are permitted</b> – for most bakers do not have that mold.",
+   "h": "864f0fb2"
+  },
+  "37a:9:1": {
+   "he": "לא של כל אדם אמרו - לאסור דבעל הבית העושה אותן לעצמו אינו חושש לייפותן כל כך ואינו שוהה עליהן:",
+   "en": "<b>They did not say [it] of every person</b> – to forbid; for a householder who makes them for himself is not concerned to beautify them so much, and does not linger over them.",
+   "h": "aabf95ff"
+  },
+  "37a:9:2": {
+   "he": "אלא של נחתומין - העושין למכור ומקפידין על נויין ושוהין על ציורן:",
+   "en": "<b>But of bakers</b> – who make [them] to sell, and are particular about their beauty and linger over their decoration.",
+   "h": "cc7a2615"
+  },
+  "37a:10:1": {
+   "he": "איכא דאמרי לא נחתומין אמרו - לאסור שרגילין ובקיאין בדבר ויש להן דפוסין:",
+   "en": "<b>Some say: They did not say [it] of bakers</b> – to forbid; for they are accustomed and expert in the matter, and they have molds.",
+   "h": "d89b1c1d"
+  },
+  "37a:10:2": {
+   "he": "עושין סריקין - מצויירין כמין רקיקין ובלבד שיהו דקין וקלושין דאין ממהרין להחמיץ אבל לא מציירין את העבים כגלוסקאות דמתוך עוביין מחמיצין בשהייה מועטת:",
+   "en": "<b>One makes wafers</b> – decorated, like thin cakes, provided that they are thin and sparse, for they do not quickly leaven; but one does not decorate the thick ones, like loaves, for on account of their thickness they leaven with a short delay.",
+   "h": "32db51c9"
+  },
+  "37a:11:1": {
+   "he": "הסופגנין - עשויין כספוג:",
+   "en": "<b>Sponge cakes</b> – made like a sponge.",
+   "h": "ee7ac808"
+  },
+  "37a:11:2": {
+   "he": "והדובשנין - מטוגנין בדבש וכולן מין לחם:המסרת - תרגום של מחבת:",
+   "en": "<b>And honey cakes</b> – fried in honey; and all of them are a species of bread. <i>Hamasret</i> – the Aramaic translation of \"pan.\"",
+   "h": "ba8e69d7"
+  },
+  "37a:11:3": {
+   "he": "והאיסקריטין - עשויין כצפיחית דמתרגמינן איסקריטון (שמות טז) שלשין עיסתן רכה מאד:",
+   "en": "<b>And <i>iskeritin</i></b> – made like a wafer, which we translate in Aramaic as <i>iskeriton</i> (Exodus 16:31); for they knead their dough very soft.",
+   "h": "6ff1e89c"
+  },
+  "37a:11:4": {
+   "he": "המסרת - תרגום של מחבת:",
+   "en": "<b><i>Hamasret</i></b> – the Aramaic translation of \"pan.\"",
+   "h": "b8cdfb18"
+  },
+  "37a:11:5": {
+   "he": "והמדומע - חולין שנפלה תרומה לתוכן פטור דתרימו תרומה כתיב ולא שכבר היה תרומה:",
+   "en": "<b>And the mixed [produce]</b> – ordinary produce into which <i>teruma</i> fell is exempt; for \"you shall separate a <i>teruma</i>\" is written, and not that which was already <i>teruma</i>.",
+   "h": "2000e7d3"
+  },
+  "37a:11:6": {
+   "he": "ופטורין מן החלה - דכתיב (במדבר ט״ו:י״ט) באכלכם מלחם הארץ והני לאו לחם נינהו ולקמיה מפרש טעמא:",
+   "en": "<b>And they are exempt from <i>ḥalla</i></b> – for it is written, \"when you eat of the bread of the land\" (Numbers 15:19), and these are not bread; and below it explains the reason.",
+   "h": "3b794dba"
+  },
+  "37a:11:7": {
+   "he": "חלוט של בעלי בתים - אינו נעשה כתקון לחם:",
+   "en": "<b>Scalded dough of householders</b> – it is not made in the manner of preparing bread.",
+   "h": "8008146b"
+  },
+  "37a:12:1": {
+   "he": "ריש לקיש אכולהו קאי ולא לאפלוגי אדר' יהושע בן לוי אתא:",
+   "en": "<b>Reish Lakish</b> – refers to all of them, and did not come to disagree with Rabbi Yehoshua ben Levi.",
+   "h": "d3dbe4a7"
+  },
+  "37a:12:2": {
+   "he": "מעשה אילפס הן - לפיכך לאו לחם הוא דקא סבר אין לחם אלא האפוי בתנור כדכתיב לחמכם בתנור אחד (ויקרא כ״ו:כ״ו):",
+   "en": "<b>They are the product of a pot</b> – therefore it is not bread; for he holds there is no bread except that which is baked in an oven, as it is written, \"your bread in one oven\" (Leviticus 26:26).",
+   "h": "2642fe33"
+  },
+  "37a:12:3": {
+   "he": "והללו - להכי פטורין לפי שעשאן בחמה ולא באור:",
+   "en": "<b>And these</b> – they are exempt for this reason: because he made them in the sun and not in fire.",
+   "h": "5e53b911"
+  },
+  "37a:13:1": {
+   "he": "שהרתיח - האילפס ואחר כך הדביק בה הלחם דהוה ליה כעין מעשה תנור הלכך חייבין:",
+   "en": "<b>That he heated</b> – the pot, and afterward stuck the bread in it, so that it is like the product of an oven; therefore they are obligated.",
+   "h": "a02631f7"
+  },
+  "37a:16:1": {
+   "he": "הינא - אינה אפויה כל צורכה לשון אל תאכלו ממנו נא (שמות י״ב:ט׳):",
+   "en": "<b>Underbaked</b> – it is not baked as much as it needs; an expression of \"do not eat of it underdone\" (Exodus 12:9).",
+   "h": "0903f407"
+  },
+  "37a:16:2": {
+   "he": "העשויה באילפס - ואע\"ג דלחם בעינן כדכתיב לחם עוני (דברים טז):",
+   "en": "<b>That made in a pot</b> – even though we require bread, as it is written, \"bread of affliction\" (Deuteronomy 16:3).",
+   "h": "5f5ce3a2"
+  },
+  "37a:17:1": {
+   "he": "מאי מצה הינא - כלומר כמה תאפה ויהא יוצא בה:",
+   "en": "<b>What is underbaked <i>matza</i>?</b> – that is to say, how much must it be baked, and he will fulfill [his obligation] with it?",
+   "h": "e6c594ca"
+  },
+  "37a:17:2": {
+   "he": "שפורסה - שמשברה לשון פרוסה:",
+   "en": "<b>That he breaks it</b> – that he breaks it; an expression of a broken piece.",
+   "h": "9ceea46c"
+  },
+  "37a:17:3": {
+   "he": "וכן לענין לחמי תודה - אם שחט הזבח עליהן מאחר שנאפת כענין הזה קידש הלחם והתודה כשירה דהואיל וקרמו פניה דתנן במנחות כי האי גוונא בעינן:",
+   "en": "<b>And likewise with regard to the loaves of a thanks-offering</b> – if he slaughtered the offering over them after it was baked in this manner, he has sanctified the bread, and the thanks-offering is valid; since its surface formed a crust, for we learned in Menaḥot that we require [it to be] in such a way.",
+   "h": "1b16dc72"
+  },
+  "37b:1:1": {
+   "he": "אחד מכל קרבן - תרומה לה' לכהן הזורק וגו' ארבעת מינין היו בה של עשר עשר חלות ומכל מין ומין נותן אחד לכהן והשאר לבעלים וכתיב אחד שלא יתן לו פרוסה:",
+   "en": "<b>\"One out of each offering\"</b> (Leviticus 7:14) – \"a <i>teruma</i> to the Lord; to the <i>kohen</i> who sprinkles,\" etc. There were four kinds in it, of ten loaves each; and from each and every kind he gives one to the <i>kohen</i>, and the rest to the owners. And \"one\" is written, that he not give him a broken piece.",
+   "h": "600a7857"
+  },
+  "37b:2:1": {
+   "he": "המעיסה - החליטה:",
+   "en": "<b><i>Hame'isa</i></b> – the scalded dough.",
+   "h": "236abb3d"
+  },
+  "37b:2:2": {
+   "he": "פוטרין - מן החלה:",
+   "en": "<b>Exempt</b> – from <i>ḥalla</i>.",
+   "h": "3a9eabdd"
+  },
+  "37b:2:3": {
+   "he": "מוגלשין - רותחין:",
+   "en": "<b>Boiling</b> – boiling hot.",
+   "h": "21aab78b"
+  },
+  "37b:4:1": {
+   "he": "ותנא קמא כו' - ברישא מהדר גמרא לפירושא דברייתא דלא תהוי משבשתא והדר מסיים מילתיה ומותיב תיובתא מינה לרבי יוחנן:",
+   "en": "<b>And the first <i>tanna</i>, etc.</b> – first the Gemara turns back to the explanation of the <i>baraita</i>, so that it not be corrupted; and then it completes its matter and raises a refutation from it against Rabbi Yoḥanan.",
+   "h": "f360b410"
+  },
+  "37b:4:2": {
+   "he": "כמחלוקת בזו - כלומר המחייב בזו מחייב בזו והפוטר בזו פוטר בזו ורישא דמפיך פלוגתייהו לאו חדא תנא אמרינהו וקשיין אהדדי ומי ששנה זו לא שנה זו האי תנא אית לי' דמחומרי בית שמאי ומקולי בית הלל היא ותנא חליטה והוא הדין למעיסה והאי אית ליה דמקולי בית שמאי וחומרי בית הלל היא ותנא המעיסה והוא הדין לחליטה:",
+   "en": "<b>Like the dispute in this</b> – that is to say, the one who obligates in this obligates in this, and the one who exempts in this exempts in this. And the first clause, which reverses their dispute – a single <i>tanna</i> did not say them, and they contradict each other; and the one who taught this did not teach that. This <i>tanna</i> holds that it is among the stringencies of Beit Shammai and the leniencies of Beit Hillel, and taught scalded dough, and the same is true for <i>me'isa</i>; and that [<i>tanna</i>] holds that it is among the leniencies of Beit Shammai and the stringencies of Beit Hillel, and taught <i>me'isa</i>, and the same is true for scalded dough.",
+   "h": "b4d83c4b"
+  },
+  "37b:4:3": {
+   "he": "תברא - קשיין אהדדי:",
+   "en": "<b>Contradiction</b> – they contradict each other.",
+   "h": "dcde6b16"
+  },
+  "37b:6:1": {
+   "he": "תנא קמא סבר מעשה אילפס חייבין - והכי קאמר יכול תהא המעיסה והחליטה חייבין בחלה ת\"ל לחם והני לאו לחם נינהו דקודם לישתן מבושלין ברותחין הן אבל מעשה אילפס שלא נאפו אלא על האור קרובין הן למעשה תנור ולחם נינהו וחייב ואפי' הדביק ולבסוף הרתיח ואמר ליה ר' יהודה מעשה אילפס נמי פטורין דאין לחם אלא האפוי בתנור:",
+   "en": "<b>The first <i>tanna</i> holds: The product of a pot is obligated</b> – and this is what it says: One might think that <i>me'isa</i> and scalded dough are obligated in <i>ḥalla</i>; the verse states \"bread,\" and these are not bread, for before their kneading they are cooked in boiling water. But the product of a pot, which was baked only over the fire, is close to the product of an oven, and it is bread, and it is obligated, even if he stuck [the bread] and afterward heated [the pot]. And Rabbi Yehuda said to him: the product of a pot too is exempt, for there is no bread except that which is baked in an oven.",
+   "h": "a81ddc16"
+  },
+  "37b:7:1": {
+   "he": "שחזר ואפאן בתנור - למעשה אילפס והכי קאמר תנא קמא ת\"ל לחם והני לאו לחם נינהו דמבושלים במים הן והוא הדין למעשה אילפס נמי שהדביק ולבסוף הרתיח נמי לאו לחם נינהו אבל חזר ואפאו בתנור לחם קרינא ביה:",
+   "en": "<b>That he then baked them in an oven</b> – [it refers] to the product of a pot. And this is what the first <i>tanna</i> says: the verse states \"bread,\" and these are not bread, for they are cooked in water; and the same is true for the product of a pot too, where he stuck [it] and afterward heated – it is also not bread. But if he then baked it in an oven, we call it bread.",
+   "h": "7182edde"
+  },
+  "37b:7:2": {
+   "he": "ור' יהודה סבר - אפוי בתנור אחד בעינן ולא בשני תנורים כגון אילפס ותנור:",
+   "en": "<b>And Rabbi Yehuda holds</b> – we require [it to be] baked in one oven, and not in two ovens, such as a pot and an oven.",
+   "h": "22ba0ccb"
+  },
+  "37b:9:1": {
+   "he": "הדביק מבפנים - הלחם באילפס:",
+   "en": "<b>He stuck [it] on the inside</b> – the bread in the pot.",
+   "h": "f95062a0"
+  },
+  "37b:9:2": {
+   "he": "והרתיח מבחוץ - שנתנה על האור כמו שאנו עושים:",
+   "en": "<b>And heated [it] from the outside</b> – that he put it on the fire, as we do.",
+   "h": "5cf83656"
+  },
+  "37b:9:3": {
+   "he": "מהו - מי הוי לחם:",
+   "en": "<b>What is [the law]?</b> – is it bread?",
+   "h": "39295d71"
+  },
+  "37b:9:4": {
+   "he": "הי ניהו - אלו הן מעשה אילפס שנחלקו בו חכמים ר' יוחנן וריש לקיש:",
+   "en": "<b>Which one is it?</b> – these are the products of a pot about which the Sages disagreed, Rabbi Yoḥanan and Reish Lakish.",
+   "h": "9f969b09"
+  },
+  "37b:10:1": {
+   "he": "ואבוקה כנגדו - מלמעלה וחום האש לוהט באילפס וממהר אפייתו מהו מי הוי כעין תנור או לא:",
+   "en": "<b>And a torch opposite it</b> – from above, and the heat of the fire blazes into the pot and hastens its baking: what is [the law]? Is it like an oven or not?",
+   "h": "e04d4743"
+  },
+  "37b:10:2": {
+   "he": "רוב עניים עושין - כל מעשה אילפס כן שאין להם עצים ובכך הוא ממהר לאפות:",
+   "en": "<b>Most poor people do</b> – all products of a pot thus, for they have no wood, and in this way it bakes quickly.",
+   "h": "9b2d4f9d"
+  },
+  "37b:11:1": {
+   "he": "לדברי רבי מאיר - דאמר בפרק שני דקדושין (דף נד:) מעשר ממון גבוה הוא פטורה מן החלה כדמפרש דעריסותיכם כתיב ולא של גבוה:",
+   "en": "<b>According to the statement of Rabbi Meir</b> – who said in the second chapter of Kiddushin (54b): tithe is property of the Most High; it is exempt from <i>ḥalla</i>, as it explains: \"your dough\" (Numbers 15:20) is written, and not that of the Most High.",
+   "h": "b7c36331"
+  }
+ },
+ "review": {
+  "36b:13:1": "Altfranzösisch unsicher, hebräisch belassen",
+  "37a:2:3": "Altfranzösisch unsicher, hebräisch belassen",
+  "37a:11:2": "Hebräisch enthält angehängt den Folgekommentar „המסרת“ (Dublette zu 37a:11:4)",
+  "37a:4:1": "zwei Erklärungen; Lehrerkette (Rav, Rabbenu ha-Kadosch) knapp",
+  "36a:8:1": "lange Erklärung; Klammer (ולר' יוחנן) im Hebräischen",
+  "36a:17:2": "Raschi verwirft die Erklärung „צבור“ = Haufen; Klammer (של) im Hebräischen",
+  "37b:4:2": "lange Erklärung (zwei Tannaim, Erleichterungen/Erschwerungen)",
+  "37b:6:1": "lange Erklärung",
+  "36a:13:2": "Lesart („הכי גרסינן“) ohne Strich",
+  "36b:12:1": "Lesart („ה״ג“) ohne Strich",
+  "37a:6:1": "Lesart („הכי גרסינן“, „ולא גרסינן“) als Stichwort",
+  "36b:2:1": "Mechiza li-klot: Verweis Makkot 20a prüfen"
+ }
+}

@@ -1,0 +1,671 @@
+{
+ "work": "rashi",
+ "masechet": "pesachim",
+ "teil": 27,
+ "range": "54-55",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-16",
+ "source": {
+  "title": "Rashi on Pesachim",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "54a:1:1": {
+   "he": "ואיש תבונה ידלנה - הבין מה היה בלבו של עולא שהיה מסתכל בו:",
+   "en": "<b>\"But a man of understanding will draw it out\"</b> (Proverbs 20:5) – he understood what was in the heart of Ulla, who was looking at him.",
+   "h": "651464c6"
+  },
+  "54a:1:2": {
+   "he": "זה עולא - שהבין מדבריו של רבה בר בר חנה טעות וחזא ביה בישות וסתם דבריו שלא אמר לו כלום והיינו עצה בלב איש דנקיט ליה בלביה ולא אמר לו למה אמרת כך:",
+   "en": "<b>This is Ulla</b> – who understood an error from the words of Rabba bar bar Ḥana, and looked at him with displeasure, and kept his words closed, for he did not say anything to him. And this is \"counsel in the heart of a man\" (Proverbs 20:5), for he held it in his heart and did not say to him: why did you say so?",
+   "h": "50fc44d6"
+  },
+  "54a:1:3": {
+   "he": "ואינהו כמאן סברוה - עולא ורבה שלא רצו להודות לדברי רבי אבא:",
+   "en": "<b>And according to whom did they hold?</b> – Ulla and Rabba, who did not want to concede to the words of Rabbi Abba.",
+   "h": "94ed56e2"
+  },
+  "54a:1:4": {
+   "he": "עמא דבר - נוהג:",
+   "en": "<b>The people act</b> – the custom.",
+   "h": "14ac3d89"
+  },
+  "54a:3:1": {
+   "he": "באור ששבת - שהיה בשבת שדלק היום ומכל מקום ממלאכת עבירה שבת שדלק בהיתר כגון של חיה ושל חולה או נר הדולק מערב יום הכפורים מברכין אף במוצאי יום הכפורים דההיא ברכה משום דדבר חידוש הוא לו שלא נהנה מן האור היום:",
+   "en": "<b>With light that rested</b> – that rested on Shabbat, that it did not burn today; and in any case [that it rested] from a labor of transgression. [Light] that burned with permission – such as of a woman in childbirth or of a sick person, or a lamp that has been burning since Yom Kippur eve – one recites a blessing [over it] even at the conclusion of Yom Kippur; for that blessing is because it is a new thing for him, that he did not benefit from light today.",
+   "h": "46d94f4c"
+  },
+  "54a:3:2": {
+   "he": "באור היוצא מהעצים - דנברא עכשיו אין מברכין עליו במוצאי יוה\"כ אלא במוצאי שבת שאף הוא תחילת בריית אור:",
+   "en": "<b>With light that comes out of wood</b> – which was created now, one does not recite a blessing over it at the conclusion of Yom Kippur, but [only] at the conclusion of Shabbat, for that too is the beginning of the creation of light.",
+   "h": "f7c74dab"
+  },
+  "54a:5:1": {
+   "he": "רבי מפזרן - רבי כשראה אור מברך עליו מיד וכשמביאין לו בשמים לסוף שעה מברך עליהן:",
+   "en": "<b>Rabbi scatters them</b> – Rabbi, when he saw light, would recite a blessing over it immediately; and when they brought him spices at the end of the hour, he would recite a blessing over them.",
+   "h": "3a06a2f2"
+  },
+  "54a:5:2": {
+   "he": "מכנסן - על הכוס כמו שאנו עושין:",
+   "en": "<b>He gathers them</b> – over the cup, as we do.",
+   "h": "2a875576"
+  },
+  "54a:6:1": {
+   "he": "באר - בארה של מרים סלע שיצאו ממנו המים על ידי משה ועגול כמין כברה היה ומתגלגל עמהן כל מקום שהולכין:",
+   "en": "<b>The well</b> – Miriam's well: a rock from which water came out through Moses; and it was round like a sieve, and it would roll with them to every place they went.",
+   "h": "82702e51"
+  },
+  "54a:6:2": {
+   "he": "כתב - קריאת שם האותיות:",
+   "en": "<b>The writing</b> – the reading of the names of the letters.",
+   "h": "a6a39d8f"
+  },
+  "54a:6:3": {
+   "he": "המכתב - חקיקתן וצורתן כך שמעתי ולי נראה כתב זו היא חקיקת צורתן והמכתב הוא עט וחרט שנכתב בו חקיקת הלוחות כי ההיא דקדושין (דף כא:) מניין לרבות הסול והסירא והמכתב ונראין דברי דקרייה לא קרי ליה כתב:",
+   "en": "<b>The writing instrument</b> – their engraving and their form. So I heard; but it seems to me that \"writing\" is the engraving of their form, and \"the writing instrument\" is the pen and stylus with which the engraving of the Tablets was written, like that [passage] in Kiddushin (21b): \"from where [do we learn] to include the awl, the thorn, and the writing instrument?\" And my words appear [correct], for reading one does not call \"writing.\"",
+   "h": "c90b04a7"
+  },
+  "54a:6:4": {
+   "he": "ומערה שעמד בו משה - ושמתיך בנקרת הצור עד עברי (שמות ל״ג:כ״ב) וכן באליהו וילך עד הר האלהים חורב ויבא שם אל המערה וילן שם (מלכים א י״ט:ח׳-ט׳):",
+   "en": "<b>And the cave in which Moses stood</b> – \"and I will put you in a cleft of the rock… until I have passed\" (Exodus 33:22); and likewise regarding Elijah: \"and he went to Horeb, the mountain of God, and he came there to the cave and lodged there\" (I Kings 19:8–9).",
+   "h": "06185f9e"
+  },
+  "54a:6:5": {
+   "he": "לבלוע את הרשעים - עדת קרח:",
+   "en": "<b>To swallow the wicked</b> – the congregation of Koraḥ.",
+   "h": "ac42a5e0"
+  },
+  "54a:7:1": {
+   "he": "והפרד - אין כל חדש תחת השמש ופרד ראשון נברא מן הארץ ולא בא מן הכלאים:",
+   "en": "<b>And the mule</b> – \"there is nothing new under the sun\" (Ecclesiastes 1:9); and the first mule was created from the earth, and it did not come from mixed breeding.",
+   "h": "556ab984"
+  },
+  "54a:7:2": {
+   "he": "האיל - של אברהם:",
+   "en": "<b>The ram</b> – of Abraham.",
+   "h": "d49795f4"
+  },
+  "54a:7:3": {
+   "he": "השמיר - כמין תולעת היה ואין כל דבר קשה עומד בפניו שלא יתפרק ובו בנה שלמה את הבית במסכת גיטין (דף סח.):",
+   "en": "<b>The <i>shamir</i></b> – it was like a kind of worm, and nothing hard can stand before it without splitting apart; and with it Solomon built the House, in tractate Gittin (68a).",
+   "h": "053a5bfc"
+  },
+  "54a:7:4": {
+   "he": "הצבת - טנליי\"ש של ברזל:",
+   "en": "<b>The tongs</b> – (Old French: <i>tenailles</i>) of iron.",
+   "h": "508ddd7d"
+  },
+  "54a:7:5": {
+   "he": "צבתא - שעושין עכשיו הנפחים:",
+   "en": "<b>Tongs</b> – which the smiths make now.",
+   "h": "03ff7a42"
+  },
+  "54a:7:6": {
+   "he": "בצבתא מתעביד - על ידי צבת אחרת היא עשויה שאוחזה בצבת ומכה בקורנס עד שנעשית וצבתא קמייתא מאן עבדא:",
+   "en": "<b>Tongs are made with tongs</b> – it is made by means of other tongs, for he holds it with tongs and strikes with a hammer until it is made; and who made the first tongs?",
+   "h": "9598ca77"
+  },
+  "54a:7:7": {
+   "he": "הא לאי - באמת על כרחך בריה בידי שמים היא:",
+   "en": "<b>But that is not so</b> – truly, perforce, it is a creation at the hand of Heaven.",
+   "h": "c229dd74"
+  },
+  "54a:7:8": {
+   "he": "יעשנה בדפוס - על ידי יציקה כמו שיוצקין כלי כסף וכלי נחשת:",
+   "en": "<b>He could make it in a mold</b> – by casting, as they cast silver vessels and copper vessels.",
+   "h": "d3ca1721"
+  },
+  "54a:7:9": {
+   "he": "ויקבענה כיון - כולה כאחד מהר:",
+   "en": "<b>And fix it straight</b> – all of it at once, quickly.",
+   "h": "8fb1fafb"
+  },
+  "54a:9:1": {
+   "he": "ראשית דרכו - קודם לשאר דרכים והא דאמרן לעיל הכתב בערב שבת בכתבן של לוחות וזו היתה כתובה מתחילה באש שחורה על גבי לבנה:",
+   "en": "<b>\"The beginning of His way\"</b> (Proverbs 8:22) – before the other ways. And that which we said above, \"the writing [was created] on Shabbat eve,\" [refers] to the writing of the Tablets; and this [Torah] was written from the beginning in black fire on white [fire].",
+   "h": "752c4762"
+  },
+  "54a:9:2": {
+   "he": "בטרם הרים יולדו - בראת מדת תשובה:",
+   "en": "<b>\"Before the mountains were born\"</b> (Psalms 90:2) – You created the attribute of repentance.",
+   "h": "7517e4b2"
+  },
+  "54a:9:3": {
+   "he": "תשב אנוש עד דכא - עד ידכא לבבו לפניך:",
+   "en": "<b>\"You return man to contrition\"</b> (Psalms 90:3) – until his heart is crushed before You.",
+   "h": "31d8daaa"
+  },
+  "54a:10:1": {
+   "he": "מקדם - מוקדם לעולם:",
+   "en": "<b>\"From before\"</b> (Genesis 2:8) – prior to the world.",
+   "h": "acd35d45"
+  },
+  "54a:10:2": {
+   "he": "מאתמול - קודם לעולם:",
+   "en": "<b>\"From yesterday\"</b> (Isaiah 30:33) – before the world.",
+   "h": "8145da57"
+  },
+  "54a:10:3": {
+   "he": "תפתה - שכל המתפתה ביצרו נופל שם:",
+   "en": "<b>Tophet</b> – for everyone who is seduced by his inclination falls there.",
+   "h": "dc0c03fc"
+  },
+  "54a:11:1": {
+   "he": "מרום מראשון - מרום הוא בערבות מראשון מקודם העולם וכן מקום מקדשנו נברא מראשון:",
+   "en": "<b>\"Exalted from the beginning\"</b> (Jeremiah 17:12) – \"exalted\" is in the <i>Aravot</i> [heaven]; \"from the beginning,\" from before the world; and likewise the place of our Sanctuary was created from the beginning.",
+   "h": "b35cfbe6"
+  },
+  "54a:12:1": {
+   "he": "חללה - חלל של גיהנם קודם בריית העולם ותירוצא הוא:",
+   "en": "<b>Its hollow</b> – the hollow of Gehenna, before the creation of the world; and it is an answer.",
+   "h": "bf5a0a9d"
+  },
+  "54a:13:1": {
+   "he": "אין לו כבייה עולמית - שהוא אור של גיהנם:",
+   "en": "<b>It has no extinguishing forever</b> – for it is the fire of Gehenna.",
+   "h": "60c0ebf0"
+  },
+  "54a:13:2": {
+   "he": "חזר וכללו - לקרותו טוב לפי שהרשעים נידונין בו:",
+   "en": "<b>He went back and included it</b> – to call it good, because the wicked are judged in it.",
+   "h": "bc023005"
+  },
+  "54a:14:1": {
+   "he": "אלא - ודאי אור דגיהנם נברא בשני בשבת והא דתניא לעיל אור בערב שבת באור דידן ודתניא ברישא במו\"ש לא תיקשי כאן במחשבה כאן ביצירה בערב שבת עלה במחשבה ליבראות ולא נברא עד מוצאי שבת:",
+   "en": "<b>Rather</b> – certainly the fire of Gehenna was created on the second day of the week. And that which is taught above, \"fire on Shabbat eve,\" [refers] to our fire; and that which is taught at first, \"at the conclusion of Shabbat\" – it is not difficult: here in thought, there in formation. On Shabbat eve it arose in thought to be created, and it was not created until the conclusion of Shabbat.",
+   "h": "67068219"
+  },
+  "54a:14:2": {
+   "he": "וטחן - טח והכה ושפשף זו בזו:",
+   "en": "<b>And he ground</b> – he rubbed and struck and scraped them against each other.",
+   "h": "5d74372e"
+  },
+  "54a:15:1": {
+   "he": "דורשי חמורות - מקראות סתומים:",
+   "en": "<b>Those who expound difficult [verses]</b> – obscure verses.",
+   "h": "6715c0a0"
+  },
+  "54a:15:2": {
+   "he": "פסול היה - שאחיו מאמו היה אביו כדמפרש שבא צבעון על אמו והוליד:",
+   "en": "<b>He was unfit</b> – for his brother from his mother was his father, as it explains: that Tziv'on came upon his mother and begot [him].",
+   "h": "9399e58b"
+  },
+  "54a:15:3": {
+   "he": "אלה בני שעיר וגו' - וצבעון וענה אלמא אחי הוו וכתיב אלה בני צבעון ואיה וענה אלמא בנו היה:",
+   "en": "<b>\"These are the sons of Se'ir,\" etc.</b> (Genesis 36:20) – \"and Tziv'on and Ana\"; evidently they were brothers. And it is written, \"These are the sons of Tziv'on: and Aya and Ana\" (Genesis 36:24); evidently he was his son.",
+   "h": "e677b961"
+  },
+  "54a:16:1": {
+   "he": "שמואל קרי ליה רבא שבור מלכא משום דבקי היה בדינין והלכתא כוותיה בדיני כדין היוצא מפי המלך שמתקיים ושבור ממלך פרסיים היה בימי רבא:",
+   "en": "Rava called Shmuel \"King Shapur,\" because he was expert in civil law; and the <i>halakha</i> follows him in civil law, like a ruling that comes from the mouth of the king, which endures. And Shapur was king of Persia in the days of Rava.",
+   "h": "a994f14e"
+  },
+  "54b:1:1": {
+   "he": "בגדו של אדם הראשון - שהיו חקוקות בו כל מין חיה ובהמה והוא נמסר לנמרוד על כן יאמר כנמרוד גבור ציד (בראשית י׳:ט׳) ועשו הרגו ונטלו לפיכך היה איש ציד והן שכתוב בהן החמודות אשר אתה בבית (שם כז) ואני שמעתי בגדיו של אדם הראשון היינו כתנות עור שהיו לו:",
+   "en": "<b>The garment of Adam the first man</b> – on which were engraved every kind of beast and animal; and it was handed down to Nimrod. Therefore it is said, \"like Nimrod, a mighty hunter\" (Genesis 10:9). And Esau killed him and took it; therefore he was \"a man of the hunt.\" And these are [the garments] about which it is written, \"the precious ones that were with her in the house\" (Genesis 27:15). And I heard: the garments of Adam the first man are the garments of skin that he had.",
+   "h": "0c5efa2a"
+  },
+  "54b:2:1": {
+   "he": "ויום הנחמה - של כל אדם מתי יתנחם מדאגתו:",
+   "en": "<b>And the day of consolation</b> – of every person: when he will be consoled from his worry.",
+   "h": "1cb6ca8d"
+  },
+  "54b:2:2": {
+   "he": "ועומק הדין - הרוב טועים בו אי נמי עומק הדין העתיד:",
+   "en": "<b>And the depth of judgment</b> – most err in it. Alternatively, the depth of the future judgment.",
+   "h": "70ea7bde"
+  },
+  "54b:2:3": {
+   "he": "מלכות חייבת - רומי שכתוב בה גבול רשעה ורשעה היינו חייבת:",
+   "en": "<b>When the guilty kingdom</b> – Rome, about which is written \"the border of wickedness\" (Malachi 1:4); and \"wickedness\" is \"guilty.\"",
+   "h": "48532261"
+  },
+  "54b:3:1": {
+   "he": "עלו במחשבה - ונתקיימו:",
+   "en": "<b>They arose in thought</b> – and were fulfilled.",
+   "h": "65d2538d"
+  },
+  "54b:3:2": {
+   "he": "ואם לא עלו דין הוא שיעלו - דאל\"כ לא היה אדם מתקיים:",
+   "en": "<b>And if they had not arisen, it would be right that they arise</b> – for otherwise no person would endure.",
+   "h": "19ba3f98"
+  },
+  "54b:3:3": {
+   "he": "שיסריח - שאל\"כ הקרובים היו מצניעין אותו ורואין את צערן תמיד לפניהם:",
+   "en": "<b>That it should rot</b> – for otherwise the relatives would hide it away, and would see their pain before them continually.",
+   "h": "c1d940be"
+  },
+  "54b:3:4": {
+   "he": "ועל התבואה שתרקב - שאל\"כ היו בעלי בתים מאצרין אותה ומביאין רעבון לעולם:",
+   "en": "<b>And regarding produce, that it should rot</b> – for otherwise householders would store it up and bring famine to the world.",
+   "h": "4cf2e69f"
+  },
+  "54b:4:1": {
+   "he": "מתני' ובכל מקום - בין נהגו בין לא נהגו:",
+   "en": "<b>Mishna: And in every place</b> – whether they were accustomed or were not accustomed.",
+   "h": "8c594b31"
+  },
+  "54b:4:2": {
+   "he": "תלמידי חכמים בטלין - ממלאכה אותו היום:",
+   "en": "<b>Torah scholars are idle</b> – from labor that day.",
+   "h": "a638bb17"
+  },
+  "54b:4:3": {
+   "he": "רבן שמעון כו' - ולא אמרינן מיחזי כיוהרא ואם רצה ליבטל רשאי:",
+   "en": "<b>Rabban Shimon, etc.</b> – and we do not say it appears like arrogance; and if he wishes to be idle, he is permitted.",
+   "h": "94ea1af9"
+  },
+  "54b:5:1": {
+   "he": "גמ' אין תענית ציבור בבבל - הואיל ואין צריכין לגשמים אם גוזרין על דבר אחר אין חומר תענית ציבור נוהג בו לאכול מבעוד יום וליאסר במלאכה ושאר חומרי האמורים שם:",
+   "en": "<b>There is no communal fast in Babylonia</b> – since they do not need rain, if they decree [a fast] regarding something else, the stringency of a communal fast does not apply to it: to eat while it is still day, and to be forbidden in labor, and the other stringencies stated there.",
+   "h": "49a1fa61"
+  },
+  "54b:5:2": {
+   "he": "בין השמשות שלו אסור - באכילה ובמלאכה דמחמירין על ספיקו כדאמרינן בתענית ציבור ושמואל קא משוי ט' באב כתענית ציבור:",
+   "en": "<b>Its twilight is forbidden</b> – in eating and in labor; for we are stringent regarding its doubt, as we say regarding a communal fast. And Shmuel makes the Ninth of Av like a communal fast.",
+   "h": "d1ef4cd8"
+  },
+  "54b:5:3": {
+   "he": "מבעוד יום למעוטי מאי לאו למעוטי בין השמשות - ספק:",
+   "en": "<b>\"While it is still day\" – to exclude what? Is it not to exclude twilight?</b> – which is doubtful.",
+   "h": "ff1336c0"
+  },
+  "54b:5:4": {
+   "he": "לא למעוטי משחשכה - ודאי אבל על ספיקו לא מחמרינן:",
+   "en": "<b>No, to exclude after dark</b> – which is certain; but regarding its doubt we are not stringent.",
+   "h": "3c64311e"
+  },
+  "54b:6:1": {
+   "he": "אין בין ט' באב ליוה\"כ - לכתחילה קאמר אבל דאי עבד טובא איכא זה כרת וזה איסור בעלמא:",
+   "en": "<b>There is no [difference] between the Ninth of Av and Yom Kippur</b> – he speaks of <i>ab initio</i>; but if he did [it], there is much [difference]: this is <i>karet</i>, and this is merely a prohibition.",
+   "h": "2a31073a"
+  },
+  "54b:7:1": {
+   "he": "דרב שישא - לקמן:",
+   "en": "<b>Of Rav Shisha</b> – below.",
+   "h": "5c3480fc"
+  },
+  "54b:7:2": {
+   "he": "לקביעא דירחא - לעשות שני ימים כי מספקא לן אם עברו ב\"ד חדש שעבר אי לא:",
+   "en": "<b>For the fixing of the month</b> – to make two days, when we are in doubt whether the court made the past month full or not.",
+   "h": "b88579f3"
+  },
+  "54b:8:1": {
+   "he": "מאי לאו - לאכילת בין השמשות:",
+   "en": "<b>Is it not</b> – regarding eating at twilight?",
+   "h": "3aaae5aa"
+  },
+  "54b:8:2": {
+   "he": "לא למלאכה - של יום עצמו משתחשך ואשמעי' דבתענית ציבור אסור ובט' באב שרי:",
+   "en": "<b>No, regarding labor</b> – of the day itself, after dark; and it teaches us that on a communal fast it is forbidden and on the Ninth of Av it is permitted.",
+   "h": "7a8657e1"
+  },
+  "54b:9:1": {
+   "he": "ואפילו לר' שמעון - לאו למיסר אתא אלא אם ירצה מי שאינו תלמיד חכם לעשות עצמו כתלמיד חכם וליבטל במקום העושין רשאי ולא חיישינן דילמא מיחזי כיוהרא:",
+   "en": "<b>And even according to Rabbi Shimon</b> – it does not come to forbid; but if one who is not a Torah scholar wishes to make himself like a Torah scholar and be idle in a place where they work, he is permitted, and we are not concerned that perhaps it appears like arrogance.",
+   "h": "e63c81a7"
+  },
+  "54b:10:1": {
+   "he": "לתפלת נעילה - שבתענית ציבור היו מתפללין תפלת נעילה כדתנן בפ' בתרא דתענית (דף כו.) בג' פרקים בשנה כהנים נושאים כפיהן ד' פעמים ביום שחרית ומוסף ומנחה ונעילה ואלו הן ג' פרקים תענית ומעמדות ויוה\"כ:",
+   "en": "<b>For the closing prayer</b> – for on a communal fast they would pray the closing prayer, as we learned in the last chapter of Ta'anit (26a): on three occasions in the year the <i>kohanim</i> lift their hands four times in the day – <i>Shaḥarit</i>, <i>Musaf</i>, <i>Minḥa</i>, and <i>Ne'ila</i>; and these are the three occasions: fasts, <i>ma'amadot</i>, and Yom Kippur.",
+   "h": "57d1b1f9"
+  },
+  "54b:10:2": {
+   "he": "והאמר ר' יוחנן - במסכת ברכות דאין בתפלה יתירה משום ברכה לבטלה:",
+   "en": "<b>But did Rabbi Yoḥanan not say</b> – in tractate Berakhot, that with an additional prayer there is no [concern of] a blessing in vain?",
+   "h": "18c911d4"
+  },
+  "54b:11:1": {
+   "he": "התם דחובה - בתענית צבור חובה מדרבנן ובתשעה באב אשמועינן דלאו חובה הוא ומ\"מ אם בא להתפלל כל ימות השנה מותר ולואי:",
+   "en": "<b>There, where it is an obligation</b> – on a communal fast it is a rabbinic obligation; and regarding the Ninth of Av it teaches us that it is not an obligation. But in any case, if he comes to pray all the days of the year, it is permitted, and would that he did.",
+   "h": "634715ce"
+  },
+  "54b:11:2": {
+   "he": "לעשרים וארבעה - דתנן במסכת תענית (דף טו.) שמוסיפין בתענית ציבור שש ברכות על שמונה עשרה:",
+   "en": "<b>For twenty-four</b> – for we learned in tractate Ta'anit (15a) that on a communal fast they add six blessings to the eighteen.",
+   "h": "b6081a58"
+  },
+  "54b:12:1": {
+   "he": "רב פפא אמר - לעולם כדסלקא דעתין מעיקרא דאינו כתענית ציבור דאמר לבין השמשות קאמר ולא תקשי לרבי יוחנן קמייתא דהאי דקאמר אינו כתענית ציבור לחומרא קאמר והכי קאמר אינו כשלש ראשונות שמותר בין השמשות שלהן כדתנן בהו בתענית אוכלין ושותין משחשיכה אלא כאחרונות דתנן בהו אוכלין ושותין מבעוד יום:",
+   "en": "<b>Rav Pappa said</b> – actually, as it entered our minds at first, that \"it is not like a communal fast\" that he said refers to twilight. And the first [statement] of Rabbi Yoḥanan is not difficult, for this that he says, \"it is not like a communal fast,\" he says stringently; and this is what he says: it is not like the first three [fasts], whose twilight is permitted, as we learned regarding them in Ta'anit: they eat and drink after dark; but like the last ones, regarding which we learned: they eat and drink while it is still day.",
+   "h": "2462ea08"
+  },
+  "54b:13:1": {
+   "he": "לאו בין השמשות - וקשיא לרבא ולרבי יוחנן דאמרי בין השמשות שלו אסור:",
+   "en": "<b>Is it not twilight?</b> – and it is difficult for Rava and for Rabbi Yoḥanan, who said its twilight is forbidden.",
+   "h": "eba372cd"
+  },
+  "54b:15:1": {
+   "he": "הא לכל דבריהן זה וזה שוין - מילתא באנפי נפשה היא ודייק לה ממתניתין דלעיל דקתני אין בין תשעה באב ליום הכפורים שיהא מותר לכתחלה בזה מה שאסור בזה אלא שזה ספיקו אסור וזה ספיקו מותר:",
+   "en": "<b>But in all their matters, this and that are equal</b> – it is a matter in its own right, and he infers it from the mishna above, which teaches: there is no [difference] between the Ninth of Av and Yom Kippur, that in this it be permitted <i>ab initio</i> what is forbidden in that, except that this one's doubt is forbidden and that one's doubt is permitted.",
+   "h": "d36df268"
+  },
+  "54b:15:2": {
+   "he": "אין בין תענית ציבור לתשעה באב - קס\"ד בין להקל בין להחמיר אלמא לא חמיר תשעה באב מתענית ציבור ובתענית ציבור תניא דפניו ידיו ורגליו מותר:",
+   "en": "<b>There is no [difference] between a communal fast and the Ninth of Av</b> – it entered his mind [that it means] whether leniently or stringently. Evidently the Ninth of Av is not more stringent than a communal fast; and regarding a communal fast it is taught that his face, hands, and feet are permitted.",
+   "h": "2393a1cb"
+  },
+  "55a:1:1": {
+   "he": "תנא קולי קולי נקט - כל הני אין בין חד תנא אמרינהו וקולי קולי נקט ברישא תנא אין בין תשעה באב קל מיוה\"כ לכתחלה אלא שזה ספיקו כו' וסיפא תנא אין תשעה באב קל מתענית ציבור אלא לענין מלאכה ובחומרי דחמיר תשעה באב מתענית ציבור לא איירי הכא דתידוק מינה זה וזה שוין ולעולם לענין רחיצה ט\"ב חמיר:",
+   "en": "<b>The <i>tanna</i> stated leniencies [and] leniencies</b> – all these \"there is no [difference] between\" one <i>tanna</i> said, and he mentioned leniencies [and] leniencies. In the first clause the <i>tanna</i> [taught] that the Ninth of Av is not more lenient than Yom Kippur <i>ab initio</i>, except that this one's doubt, etc. And in the latter clause the <i>tanna</i> [taught] that the Ninth of Av is not more lenient than a communal fast except with regard to labor. And regarding the stringencies in which the Ninth of Av is more stringent than a communal fast he did not speak here, that you should infer from it \"this and that are equal\"; and actually with regard to bathing the Ninth of Av is more stringent.",
+   "h": "10a76e4a"
+  },
+  "55a:2:1": {
+   "he": "ליטול לו את השם - כתר פרישות ויראת חטא שאינו יכול לבטל הימנו מלכות שמים אפילו לילה אחת לא כל הרוצה ליטלו יטלנו דמיחזי כיוהרא ומחינן בידיה:",
+   "en": "<b>To take the name for himself</b> – the crown of abstinence and fear of sin, that he cannot cease from [accepting] the kingdom of Heaven even one night: not everyone who wishes to take it may take it, for it appears like arrogance, and we protest against him.",
+   "h": "444810e0"
+  },
+  "55a:3:1": {
+   "he": "מוחלפת השיטה - התנא שסידרן טעה באחת מהן והחליף שיטתו:",
+   "en": "<b>The approach is reversed</b> – the <i>tanna</i> who arranged them erred in one of them and reversed his approach.",
+   "h": "7c585d24"
+  },
+  "55a:4:1": {
+   "he": "אמרי מלאכה לית ליה - הרואה אותו בטל אומרים אין לו מה לעשות ולא מיחזי כנוהג בו איסור:",
+   "en": "<b>They say: he has no work</b> – one who sees him idle will say: he has nothing to do; and it does not appear as though he treats it as forbidden.",
+   "h": "600a2f0b"
+  },
+  "55a:5:1": {
+   "he": "מתני' הלילה - אור לארבעה עשר:",
+   "en": "<b>Mishna: The night</b> – the night of the fourteenth.",
+   "h": "1770a56c"
+  },
+  "55a:6:1": {
+   "he": "גמ' מעיקרא תנא מנהגא - תלה במנהג:",
+   "en": "<b>At first it teaches custom</b> – it made it depend on custom.",
+   "h": "c6b89eca"
+  },
+  "55a:6:2": {
+   "he": "ולבסוף תנא איסורא - דקתני בית שמאי אוסרין דמשמע בכל מקום:",
+   "en": "<b>And in the end it teaches prohibition</b> – for it teaches \"Beit Shammai forbid,\" which implies in every place.",
+   "h": "be9a48c1"
+  },
+  "55a:7:1": {
+   "he": "מה ראיה יהודה וגליל לכאן - אף כל מקום שנהגו היתר היתר נהגו איסור איסור:",
+   "en": "<b>What proof are Judea and the Galilee for here?</b> – so too every place: [where] they were accustomed to permission, permission; [where] they were accustomed to prohibition, prohibition.",
+   "h": "79bd42a1"
+  },
+  "55a:7:2": {
+   "he": "מכלל דר' יהודה איסורא קאמר - דבני יהודה מתירין ובני גליל אוסרין דאי מנהגא קאמר מאי פלוגתיה דר\"מ הא ר' יהודה נמי הכי הוה אמר בגליל היו נוהגין בו איסור שהחמירו על עצמן וביהודה נוהגין בו היתר:",
+   "en": "<b>By implication, Rabbi Yehuda speaks of prohibition</b> – that the people of Judea permit and the people of the Galilee forbid. For if he spoke of custom, what is the dispute of Rabbi Meir? Rabbi Yehuda too would say so: in the Galilee they were accustomed to treat it as forbidden, for they were stringent upon themselves; and in Judea they are accustomed to treat it as permitted.",
+   "h": "6eb00a21"
+  },
+  "55a:8:1": {
+   "he": "וסבר רבי יהודה מותר - דקאמר בני יהודה מתירין:",
+   "en": "<b>And does Rabbi Yehuda hold it is permitted?</b> – for he says the people of Judea permit.",
+   "h": "da00675a"
+  },
+  "55a:8:2": {
+   "he": "המנכש - מבין תבואת דגן:",
+   "en": "<b>One who weeds</b> – among the grain produce.",
+   "h": "cc20ec36"
+  },
+  "55a:8:3": {
+   "he": "בשלשה עשר בניסן - מפרש ואזיל שלשה עשר אמאי נקט:",
+   "en": "<b>On the thirteenth of Nisan</b> – it goes on to explain why he mentioned the thirteenth.",
+   "h": "cb6ac29f"
+  },
+  "55a:8:4": {
+   "he": "ונעקרה בידו - השיבולת עצמה נעקרה בידו שורשה מן הארץ ובא לחזור ולשותלה:",
+   "en": "<b>And it was uprooted in his hand</b> – the ear itself was uprooted in his hand, its root from the ground, and he comes to plant it again.",
+   "h": "06805ecf"
+  },
+  "55a:8:5": {
+   "he": "שותלה במקום הטיט - שתמהר ליקלט קודם העומר שהעומר מתיר את הנשרשין אבל הנשרשין אחר העומר אסורין משום חדש עד שיבא עומר הבא:",
+   "en": "<b>He plants it in a muddy place</b> – so that it will quickly take root before the <i>omer</i>; for the <i>omer</i> permits what has taken root, but what takes root after the <i>omer</i> is forbidden because of new produce until the next <i>omer</i> comes.",
+   "h": "a996e777"
+  },
+  "55a:8:6": {
+   "he": "הגריד - יבש שאינו ממהר לקלוט:",
+   "en": "<b>Dry</b> – dry, which does not quickly take root.",
+   "h": "66ddea31"
+  },
+  "55a:8:7": {
+   "he": "מנכש בשלשה עשר - קתני מנכש בארבעה עשר לא קתני ומ\"ט נקט שלשה עשר ולא קתני ארבעה עשר אי משום דלא מיקלטה לפני העומר הקרב בששה עשר מכדי שמעינן לרבי יהודה כו' בפ\"ק דראש השנה (דף י:) ואי ארבעה עשר מותר במלאכה נינקוט ארביסר נמי דהא איכא מקצת ארביסר וחמיסר כוליה ומקצת שיתסר עד שעת הקרבתו:",
+   "en": "<b>One who weeds on the thirteenth</b> – it teaches; \"one who weeds on the fourteenth\" it does not teach. And why did it mention the thirteenth and not teach the fourteenth? If because it would not take root before the <i>omer</i>, which is offered on the sixteenth – now, we have heard [regarding] Rabbi Yehuda, etc., in the first chapter of Rosh HaShana (10b). And if the fourteenth is permitted for labor, let it also mention the fourteenth; for there is part of the fourteenth, and all of the fifteenth, and part of the sixteenth until the time of its offering.",
+   "h": "2bcdc0a6"
+  },
+  "55a:9:1": {
+   "he": "בגליל שנו - שלא היו עושין מלאכה כל עיקר בארבעה עשר ובהן נשנית משנה זו:",
+   "en": "<b>They taught [this] in the Galilee</b> – for they would not do labor at all on the fourteenth, and among them this mishna was taught.",
+   "h": "9119a54d"
+  },
+  "55a:10:1": {
+   "he": "והא איכא לילה - ומצי למיתני המנכש לילי ארבעה עשר:",
+   "en": "<b>But there is the night</b> – and it could teach: \"one who weeds on the night of the fourteenth.\"",
+   "h": "6cdd1341"
+  },
+  "55a:10:2": {
+   "he": "כב\"ש - דמתניתין דתנן הלילה ב\"ש אוסרין:",
+   "en": "<b>Like Beit Shammai</b> – of our mishna, for we learned: the night – Beit Shammai forbid.",
+   "h": "c02651c2"
+  },
+  "55a:11:1": {
+   "he": "ה\"ג רבינא אמר לעולם ביהודה - ודקשיא לך ליתני בארבעה עשר ובהשרשה חד מקצת אמרינן תרי מקצת לא אמרינן לענין השרשה חד מקצת היום ככולו אמרינן אם היה מנכש בין השמשות של כניסת ארבעה עשר הוה אמרינן דקלטה בי\"ד שלם ובחמשה עשר שלם ומקצת ששה עשר אבל תרי מקצת כגון מנכש בי\"ד דמיבעי לן למימר תרי מקצת לא אמרינן:",
+   "en": "<b>This is the reading: \"Ravina said: Actually, in Judea\"</b> – and that which is difficult for you, let it teach \"on the fourteenth\": regarding taking root, one \"part\" we say; two \"parts\" we do not say. With regard to taking root, we say one part of the day is like all of it: if he was weeding at twilight of the beginning of the fourteenth, we would say that it took root on the whole fourteenth and the whole fifteenth and part of the sixteenth. But two parts – such as one who weeds on the fourteenth, where we would need to say two parts – we do not say.",
+   "h": "d040c54c"
+  },
+  "55a:12:1": {
+   "he": "מתני' שלש אומניות עושין מלאכה - בכל מקום וטעמא מפרש בגמרא:",
+   "en": "<b>Mishna: Three craftsmen do labor</b> – in every place; and the Gemara explains the reason.",
+   "h": "790aa839"
+  },
+  "55a:12:2": {
+   "he": "רצענין - אושכפין:",
+   "en": "<b>Leatherworkers</b> – shoemakers.",
+   "h": "dc297aa7"
+  },
+  "55a:13:1": {
+   "he": "גמ' לצורך המועד תנן - הא דר\"מ:",
+   "en": "<b>We learned [it] regarding the needs of the festival</b> – this [statement] of Rabbi Meir.",
+   "h": "639b8312"
+  },
+  "55a:13:2": {
+   "he": "או דילמא שלא לצורך המועד תנן - ומשום הכי אין מתחילין אבל לצורך המועד אפילו אתחולי נמי שרי כו':",
+   "en": "<b>Or perhaps we learned [it] regarding what is not for the needs of the festival</b> – and for this reason one may not begin; but for the needs of the festival, even beginning is permitted, etc.",
+   "h": "968b9f2f"
+  },
+  "55a:14:1": {
+   "he": "צילצול - בנדי\"ל לחגור:",
+   "en": "<b>A belt</b> – (Old French: <span lang=\"he\" dir=\"rtl\">בנדי\"ל</span>), to gird.",
+   "h": "10090ea3"
+  },
+  "55a:14:2": {
+   "he": "שבכה - על הראש:",
+   "en": "<b>A hairnet</b> – on the head.",
+   "h": "1296bc18"
+  },
+  "55b:1:1": {
+   "he": "גומרה בארבעה עשר - אפילו במקום שלא נהגו לעשות מלאכה:",
+   "en": "<b>He finishes it on the fourteenth</b> – even in a place where they were not accustomed to do labor.",
+   "h": "f726bf07"
+  },
+  "55b:2:1": {
+   "he": "לא נהגו לא - אפילו גמר דהא בגמר קיימי':",
+   "en": "<b>They were not accustomed – no</b> – even finishing; for we are dealing with finishing.",
+   "h": "95627fdf"
+  },
+  "55b:3:1": {
+   "he": "החייטין - משום הכי שרו בארבעה עשר בכל מקום שכן מצינו בהן קולא משאר אומניות גבי חולו של מועד:",
+   "en": "<b>The tailors</b> – for this reason they are permitted on the fourteenth in every place, for we have found a leniency regarding them, more than other craftsmen, with regard to the intermediate days of the festival.",
+   "h": "f14ab558"
+  },
+  "55b:3:2": {
+   "he": "שכן ההדיוט תופר כדרכו - משנה היא במועד קטן הדיוט שאינו אומן בכך הלכך בארבעה עשר דקיל מחולו של מועד אפילו אומן נמי שרי:",
+   "en": "<b>For a layman sews in his usual way</b> – it is a mishna in Mo'ed Katan: a layman, who is not a craftsman in this. Therefore on the fourteenth, which is more lenient than the intermediate days of the festival, even a craftsman is permitted.",
+   "h": "21c0868b"
+  },
+  "55b:3:3": {
+   "he": "שכן הבא ממדינת הים וכו' - וכיון דאשכחן בהן היתר קצת בחולו של מועד הלכך בארבעה עשר דקיל שרי לכולי עלמא:",
+   "en": "<b>For one who comes from overseas, etc.</b> – and since we find some permission regarding them on the intermediate days of the festival, therefore on the fourteenth, which is more lenient, it is permitted for everyone.",
+   "h": "02e0c6c4"
+  },
+  "55b:4:1": {
+   "he": "תחילת מלאכה - רצענין שעושין מנעלים חדשי':",
+   "en": "<b>The beginning of labor</b> – leatherworkers who make new shoes.",
+   "h": "99693c8d"
+  },
+  "55b:4:2": {
+   "he": "מסוף מלאכ' - תיקון מנעלים:",
+   "en": "<b>From the end of labor</b> – repairing shoes.",
+   "h": "0f974cac"
+  },
+  "55b:5:1": {
+   "he": "מתני' מושיבין שובכין - כשנותנין ביצים תחת תרנגולת להתחמם לגדל אפרוחים קרי מושיבין שובכין:",
+   "en": "<b>Mishna: One may set up dovecotes</b> – when they put eggs under a hen to warm them to raise chicks, he calls it \"setting up dovecotes.\"",
+   "h": "eb8a94f2"
+  },
+  "55b:5:2": {
+   "he": "ותרנגולת - המחממת ביצים:",
+   "en": "<b>And a hen</b> – that warms eggs.",
+   "h": "76cedeb8"
+  },
+  "55b:5:3": {
+   "he": "שברחה - מעליהם מחזירין אותה ובגמ' פריך השתא אותובי מותבינן אהדורי מבעיא ל\"א הכי כתיב בסדר המשנה מושיבים שובכין ותרנגולת כלומר שובכין ליונים ותרנגולת היו מושיבין להתחמם לגדל אפרוח' והכי מסתבר' דשובך לא שייך אלא ביונים:",
+   "en": "<b>That fled</b> – from them, one returns her. And in the Gemara it asks: now, setting [her] we may set; is returning necessary? Another version: so it is written in the order of the mishna: \"one may set up dovecotes and a hen\"; that is to say, dovecotes for doves, and they would set a hen to warm [eggs] to raise chicks. And this is reasonable, for \"dovecote\" applies only to doves.",
+   "h": "19e799c2"
+  },
+  "55b:5:4": {
+   "he": "גורפין - ומשליכין לחוץ ובמועד שחמור יותר אין משליכין לחוץ אלא מסלקין לצדדים:",
+   "en": "<b>One may sweep</b> – and throw outside. And on the festival, which is more stringent, one does not throw outside, but removes to the sides.",
+   "h": "11b784b2"
+  },
+  "55b:6:1": {
+   "he": "גמ' סיפא - דקתני מחזירין בחולו של מועד קאמר והכי קאמר מושיבין שובכין בי\"ד ותרנגול' שברח' בחולו של מועד מחזירין אותה משום הפסד ביצים דדבר האבד מותר:",
+   "en": "<b>Gemara: The latter clause</b> – which teaches \"one returns,\" speaks of the intermediate days of the festival. And this is what it says: one may set up dovecotes on the fourteenth; and a hen that fled on the intermediate days of the festival, one returns her, because of the loss of the eggs; for something that would be lost is permitted.",
+   "h": "70687e0f"
+  },
+  "55b:7:1": {
+   "he": "לא שנו - דאף במועד מחזירין אלא תוך שלשה למורדה שעדיין לא עברו שלשה ימים שברחה מעליהן:",
+   "en": "<b>They taught [this] only</b> – that even on the festival one returns her, within three [days] of her rebelling, that three days have not yet passed since she fled from them.",
+   "h": "939f54cc"
+  },
+  "55b:7:2": {
+   "he": "דאכתי לא פרח צימרא - לא עבר חמימותה ממנה והיא נוחה להחזיר:",
+   "en": "<b>For her heat has not yet departed</b> – her warmth has not passed from her, and she is easy to return.",
+   "h": "795a0b86"
+  },
+  "55b:7:3": {
+   "he": "צימרא - כמו אשתא צמירתא (ע\"ז דף כח.):",
+   "en": "<b>Heat</b> – like \"a fever of heat\" (Avoda Zara 28a).",
+   "h": "5e5c076b"
+  },
+  "55b:7:4": {
+   "he": "ולאחר שלשה לישיבתה - שכבר ישבה עליהן שלשה ימים קודם שעמדה מעליהן וכבר נשתנו הביצים ואם לא תחזור הרי הן אובדין דאין ראויין לאכילה:",
+   "en": "<b>And after three [days] of her sitting</b> – that she already sat on them three days before she got up from them, and the eggs have already changed; and if she does not return, they are lost, for they are not fit for eating.",
+   "h": "6769895a"
+  },
+  "55b:7:5": {
+   "he": "אבל לאחר שלשה למרדה - שהיא קשה וטורח גדול להחזיר או אפילו תוך שלשה למרדה אם תוך שלשה עמדה מעליהן דאכתי לא פסדי ביעי שהרי ראויין לאכילה לא מהדרינן:",
+   "en": "<b>But after three [days] of her rebelling</b> – for it is hard and a great trouble to return [her]; or even within three [days] of her rebelling, if she got up from them within three [days of sitting], for the eggs are not yet spoiled, for they are fit for eating – we do not return [her].",
+   "h": "91735c0f"
+  },
+  "55b:7:6": {
+   "he": "אפילו תוך שלשה לישיבתה - הואיל ונשתנו קצת ואין ראויין לכל אדם אלא למי שדעתו יפה ואינו איסטניס מהדרינן:",
+   "en": "<b>Even within three [days] of her sitting</b> – since they have changed a little and are not fit for every person, but [only] for one whose mind is easygoing and is not fastidious – we return [her].",
+   "h": "067c1f19"
+  },
+  "55b:8:1": {
+   "he": "להפסד מועט - שמוכרים בזול למי שדעתו יפה:",
+   "en": "<b>For a small loss</b> – that they sell [them] cheaply to one whose mind is easygoing.",
+   "h": "8ab54f39"
+  },
+  "55b:9:1": {
+   "he": "לצדדין - ולא לאשפה חוץ לחצר:",
+   "en": "<b>To the sides</b> – and not to the refuse heap outside the courtyard.",
+   "h": "42cf3766"
+  },
+  "55b:10:1": {
+   "he": "אם נעשית חצר כרפת - שנתקלקלה כולה ואין מקום לסלק לצדדין מוציאין אותן לאשפה:",
+   "en": "<b>If the courtyard has become like a cattle stall</b> – that it was entirely spoiled, and there is no place to remove [it] to the sides, one takes them out to the refuse heap.",
+   "h": "47832d87"
+  },
+  "55b:11:1": {
+   "he": "בדיק לן - מנסה אותנו:",
+   "en": "<b>He is testing us</b> – he is testing us.",
+   "h": "20c760b1"
+  },
+  "55b:11:2": {
+   "he": "לחצר אחרת - אצל האומן אבל לא יביאם לביתו שרחוק מבית האומן מפני הטורח:",
+   "en": "<b>To another courtyard</b> – near the craftsman; but he should not bring them to his house, which is far from the craftsman's house, because of the trouble.",
+   "h": "4473247f"
+  },
+  "55b:12:1": {
+   "he": "במאמינו - לאומן שלא ימכרם אין מביאין ל\"א מאמינו שלא יתבע שכרו פעם אחרת והוא צריך לשכרו עכשיו:",
+   "en": "<b>Where he trusts him</b> – the craftsman, that he will not sell them, one does not bring [them]. Another version: [where] he trusts him that he will not demand his wage another time, and he needs his wage now.",
+   "h": "d685caec"
+  },
+  "55b:13:1": {
+   "he": "והתניא - בניחותא:",
+   "en": "<b>But it is taught</b> – in a supportive manner.",
+   "h": "cb6ce82b"
+  },
+  "55b:13:2": {
+   "he": "כגון כד מבית הכדר וכוס מבית הזגג - שצריכין למועד:",
+   "en": "<b>Such as a jug from the potter's house and a cup from the glassmaker's house</b> – which are needed for the festival.",
+   "h": "6134a2ce"
+  },
+  "55b:13:3": {
+   "he": "זגג - עושה כלי זכוכית:",
+   "en": "<b>A glassmaker</b> – one who makes glass vessels.",
+   "h": "7a619671"
+  },
+  "55b:13:4": {
+   "he": "אבל לא צמר - שאין צורך המועד:",
+   "en": "<b>But not wool</b> – which is not a need of the festival.",
+   "h": "0fd5dd3a"
+  },
+  "55b:13:5": {
+   "he": "ואם אינו מאמינו וכו' - אלמא שאני לן בין מאמינו לשאין מאמינו:",
+   "en": "<b>And if he does not trust him, etc.</b> – evidently we distinguish between where he trusts him and where he does not trust him.",
+   "h": "226e8718"
+  },
+  "55b:14:1": {
+   "he": "תרצת מביאין - דמתני' ואין מביאין דמועד קטן תרוייהו בחולו של מועד ומתניתין דהכא בשלא מאמינו אבל מוליכין קשיא דקתני מתניתין מוליכין והתם מאי אין מאמינו איכא ובההיא קתני אין מביאין וכ\"ש דאין מוליכין:",
+   "en": "<b>You resolved \"one brings\"</b> – of our mishna and \"one does not bring\" of Mo'ed Katan: both are on the intermediate days of the festival, and our mishna here is where he does not trust him. But \"one takes [to]\" is difficult, for our mishna teaches \"one takes [to]\"; and there, what \"he does not trust him\" is there? And in that it teaches \"one does not bring,\" and all the more so one does not take [to].",
+   "h": "bff312eb"
+  },
+  "55b:14:2": {
+   "he": "מעיקרא - מתניתין בי\"ד וההיא בחולו של מועד:",
+   "en": "<b>At first</b> – our mishna is on the fourteenth, and that one is on the intermediate days of the festival.",
+   "h": "6692aac6"
+  },
+  "55b:15:1": {
+   "he": "מתני' ששה דברים עשו אנשי יריחו - היו נוהגין ישראל הדרים ביריחו:",
+   "en": "<b>Mishna: The people of Jericho did six things</b> – the Jews who lived in Jericho were accustomed [to do them].",
+   "h": "76cdb5ad"
+  },
+  "55b:15:2": {
+   "he": "מרכיבין דקלים כל היום - של י\"ד בלעז אינטי\"ר:",
+   "en": "<b>They grafted palm trees all day</b> – of the fourteenth; (Old French: <i>enter</i>).",
+   "h": "ff19760f"
+  },
+  "55b:15:3": {
+   "he": "וכורכין את שמע - מפרש בגמרא: וקוצרין לא גרסינן דהא היתר גמור הוא דקיימא לן במנחות בפרק רבי ישמעאל (מנחות דף עא.) ממקום שאי אתה מביא אתה קוצר ותבואת יריחו של עמקים היא ואינה כשירה למנחות דתנן (שם פה.) אין מביאין סולת למנחה לא מבית השלחין ולא מבית העמק וכו' ולהכי אינה כשירה לעומר דאין מנחות באה ממנו דבעינן משבח ארץ ישראל דילפינן התם ג\"ש ארץ ארץ:",
+   "en": "<b>And they wrapped the <i>Shema</i></b> – it explains in the Gemara. And \"and they reaped\" we do not read; for it is completely permitted, for we hold in Menaḥot, in the chapter \"Rabbi Yishmael\" (Menaḥot 71a): from a place from which you do not bring, you may reap. And the produce of Jericho is of the valleys, and it is not valid for meal-offerings, for we learned (ibid. 85a): one does not bring fine flour for a meal-offering, neither from an irrigated field nor from a valley field, etc. And for this reason it is not valid for the <i>omer</i>, for meal-offerings do not come from it; for we require the praise of the Land of Israel, as we derive there by verbal analogy, \"land,\" \"land.\"",
+   "h": "e99fa2cb"
+  },
+  "55b:15:4": {
+   "he": "מתירין גמזיות - גידולין ענפים שגדלו בחרובין ושיקמין שהקדישו אבותיהן הן היו מתירין ליהנות מן הגידולים דרך חרוב ושקמה לקוצצו לשבע שנים והן חוזרין וגדילין ומיתוספין וקודם קציצתן קרי ליה בתולת שיקמה ומשנקצץ קרי ליה סדן שיקמה והקדישו מתחילה כשהן מקוצצין וניתוסף לאחר מיכן גמזיות:",
+   "en": "<b>They permitted the branches</b> – growths of branches that grew on carob trees and sycamores that their fathers had consecrated: they would permit benefiting from the growths. The way of the carob and sycamore is to cut it [every] seven years, and they grow again and increase. Before their cutting it is called a virgin sycamore, and once it is cut it is called a sycamore stump. And they consecrated [them] at first when they were cut, and the branches were added after that.",
+   "h": "d15cffe9"
+  }
+ },
+ "review": {
+  "54a:6:3": "Raschi: „so habe ich gehört, aber mir scheint …“ – eigene Erklärung",
+  "54b:1:1": "Raschi: „und ich habe gehört“ – zweite Erklärung",
+  "54a:7:4": "Altfranzösisch טנליי״ש als tenailles gesetzt",
+  "55b:15:2": "Altfranzösisch אינטי״ר als enter gesetzt",
+  "55a:14:1": "Altfranzösisch unsicher, hebräisch belassen",
+  "55b:15:3": "Lesart („וקוצרין לא גרסינן“) mit langer Begründung, an „מפרש בגמרא“ angehängt",
+  "55a:11:1": "Lesart („ה״ג“) als Stichwort, lange Erklärung",
+  "55a:8:7": "verwickelter Satzbau (Querverweis Rosch HaSchana 10b)",
+  "54b:12:1": "lange Erklärung",
+  "55b:7:5": "lange Erklärung (Fristen der Henne)",
+  "55b:15:4": "lange Erklärung (Gamzijot)",
+  "54a:16:1": "ohne Strich, als Fließtext",
+  "55b:5:3": "zwei Fassungen der Mischna-Ordnung",
+  "54a:14:1": "Gedanke / Erschaffung (Machschava / Jezira)"
+ }
+}
