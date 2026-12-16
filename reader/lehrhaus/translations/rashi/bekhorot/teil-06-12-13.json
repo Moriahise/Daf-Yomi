@@ -1,0 +1,616 @@
+{
+ "work": "rashi",
+ "masechet": "bekhorot",
+ "teil": 6,
+ "range": "12-13",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-16",
+ "source": {
+  "title": "Rashi on Bekhorot",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "12a:1:1": {
+   "he": "מתני' לא בחיה - צבי ואיל:",
+   "en": "<b>Mishna: Not with a beast</b> – a deer or a hart.",
+   "h": "729ffbca"
+  },
+  "12a:1:2": {
+   "he": "ולא בשחוטה - ואפי' שה שחוט:",
+   "en": "<b>And not with a slaughtered [animal]</b> – even a slaughtered lamb.",
+   "h": "1cb1bc9b"
+  },
+  "12a:1:3": {
+   "he": "טריפה - שנחתכו רגליה מן הארכובה ולמעלה:",
+   "en": "<b>A <i>tereifa</i></b> – whose legs were cut off from the knee joint upward.",
+   "h": "38856bf7"
+  },
+  "12a:1:4": {
+   "he": "כלאים - תייש הבא על הרחל:",
+   "en": "<b>Mixed species</b> – a male goat that mated with a ewe.",
+   "h": "665f8483"
+  },
+  "12a:1:5": {
+   "he": "כוי - ספק חיה ספק בהמה:",
+   "en": "<b>A <i>koy</i></b> – doubtfully a beast, doubtfully an animal.",
+   "h": "de7be79c"
+  },
+  "12a:1:6": {
+   "he": "מפני שהוא שה - דבין רחל ובין עז קרויין שה:",
+   "en": "<b>Because it is a lamb</b> – for both a ewe and a goat are called <i>seh</i>.",
+   "h": "3d9f7b90"
+  },
+  "12a:1:7": {
+   "he": "נתנו לכהן - הפטר חמור:",
+   "en": "<b>He gave it to the <i>kohen</i></b> – the firstborn of a donkey.",
+   "h": "d5a36049"
+  },
+  "12a:2:1": {
+   "he": "גמ' להלן - בפסח:",
+   "en": "<b>Gemara: Below</b> – regarding the Paschal offering.",
+   "h": "f1d0bbdd"
+  },
+  "12a:2:2": {
+   "he": "לכל השמות - שבמשנתנו. הפסח אינו בא עגל וחיה דכתיב (שמות יב) שה מן הכבשים ומן העזים ולא שחוט דבעינן שחיטה לשם פסח וכלאים נמי לא דכלאים אין קריבין לגבי מזבח כדקתני לקמן שור וכשב פרט לכלאים:",
+   "en": "<b>For all the terms</b> – that are in our mishna. The Paschal offering does not come as a calf or a beast, as it is written, \"a lamb… from the sheep and from the goats\" (Exodus 12:5); and not slaughtered, for we require slaughter for the sake of the Paschal offering; and mixed species too, no, for mixed species are not offered on the altar, as is taught below: \"ox and sheep\" – to exclude mixed species.",
+   "h": "aeaa23b6"
+  },
+  "12a:5:1": {
+   "he": "בן פקועה - שנמצא חי בבהמה שחוטה: פלוגתא דר\"מ ורבנן בפ' בהמה המקשה (חולין דף עד.):",
+   "en": "<b>A <i>ben pekua</i></b> – that was found alive in a slaughtered animal; the dispute of Rabbi Meir and the Rabbis in the chapter \"An animal that is having difficulty giving birth\" (Ḥullin 74a).",
+   "h": "e3585e8d"
+  },
+  "12a:6:1": {
+   "he": "בדיקולא - קלחת. כלומר כשחוטה דמי ואין פודין בשחוטה:",
+   "en": "<b>In a basket</b> – a pot. That is to say, it is like a slaughtered one, and one does not redeem with a slaughtered one.",
+   "h": "be33f5e4"
+  },
+  "12a:6:2": {
+   "he": "או דלמא כו' - וכל הנך אין פודין דאמר במתניתין שלא בשויין קאמרינן דאי בשויין אפי' בשלקי שרי:",
+   "en": "<b>Or perhaps, etc.</b> – and all these one does not redeem with, for it says in the mishna: we speak of [them] not at their value; for if at their value, even with boiled [vegetables] it is permitted.",
+   "h": "a70ec951"
+  },
+  "12a:8:1": {
+   "he": "בן פקועה פסול לפסח דאינו קרב למזבח דתניא בפ' שני דשחיטת חולין (דף לח:) כי יולד פרט ליוצא דופן:",
+   "en": "A <i>ben pekua</i> is disqualified for the Paschal offering, for it is not offered on the altar; as is taught in the second chapter of the slaughter of non-sacred animals (Ḥullin 38b): \"when [it] is born\" (Leviticus 22:27) – to exclude one born by caesarean section.",
+   "h": "4ddc09c9"
+  },
+  "12a:9:1": {
+   "he": "שה מאי אהני ליה - ומסתברא למעוטי בן פקועה דכשחוט דמי ולא שה הוא ותפדה מרבי' בעל מום ונקבה ובן שתי שנים דשה נינהו:",
+   "en": "<b>\"Lamb\" – what does it accomplish for him?</b> – and it is reasonable [that it is] to exclude a <i>ben pekua</i>, which is like a slaughtered one and is not a lamb. And \"you shall redeem\" includes a blemished one, a female, and a two-year-old, for they are lambs.",
+   "h": "75553968"
+  },
+  "12a:10:1": {
+   "he": "בכלאים - דתרי מיני הוא פרקינן דקתני במתניתין ר\"א מתיר בכלאים:",
+   "en": "<b>With mixed species</b> – which are two species, we redeem, as our mishna teaches: \"Rabbi Eliezer permits with mixed species.\"",
+   "h": "6fb945b5"
+  },
+  "12a:12:1": {
+   "he": "פרה שילדה מין עז אין פודין - דעגל הוא:",
+   "en": "<b>A cow that gave birth to a species of goat – one does not redeem</b> – for it is a calf.",
+   "h": "6bfa90a4"
+  },
+  "12a:12:2": {
+   "he": "בכלאים פרקינן - וכ\"ש בנדמה ול\"ל למיתנייה:",
+   "en": "<b>With mixed species we redeem</b> – and all the more so with one that resembles [another species]; and it need not teach it.",
+   "h": "08f58655"
+  },
+  "12a:13:1": {
+   "he": "היא גופה איצטריכא ליה - ולא משום דוקיא אתא:",
+   "en": "<b>It itself was necessary for him</b> – and it does not come because of an inference.",
+   "h": "99a2fc37"
+  },
+  "12a:14:1": {
+   "he": "כלאים הוא - בתמיה. הא נדמה הוא:",
+   "en": "<b>Is it mixed species?</b> – as a question. But it is one that resembles [another species]!",
+   "h": "e393cf7e"
+  },
+  "12a:15:1": {
+   "he": "למאי - קאמר דשוייה רבנן לנדמה כי כלאים:",
+   "en": "<b>For what</b> – does he say that the Rabbis made one that resembles [another species] like mixed species?",
+   "h": "012bd82a"
+  },
+  "12a:15:2": {
+   "he": "אי לקדשים - שלא יקרב לגבי מזבח ל\"ל למתלייה לנדמה בכלאים כי היכי דפשיטא לן בכלאים פשיטא לן בנדמה:",
+   "en": "<b>If for sacred things</b> – that it not be offered on the altar, why does he need to make one that resembles [another species] depend on mixed species? Just as it is obvious to us regarding mixed species, it is obvious to us regarding one that resembles.",
+   "h": "f1a6cf01"
+  },
+  "12a:16:1": {
+   "he": "אי לבכורה - לאשמועי' דלא קדוש בבכורה ככלאים פשיטא דאך בכור שור כתיב ובהדיא אימעוט:",
+   "en": "<b>If for the firstborn</b> – to teach us that it is not sanctified with firstborn [sanctity], like mixed species: it is obvious, for \"but the firstborn of an ox\" is written, and it was explicitly excluded.",
+   "h": "3077dec9"
+  },
+  "12a:17:1": {
+   "he": "אי למעט ממעשר - דכי היכי דכלאים לא מעשרין אף נדמה לא:",
+   "en": "<b>If to exclude [it] from tithe</b> – that just as mixed species are not tithed, so too one that resembles, no.",
+   "h": "0d9ac5b4"
+  },
+  "12a:17:2": {
+   "he": "פשיטא תרווייהו מחד קרא נפקי תחת תחת כתיב הכא תחת השבט וכתיב בקדשים תחת אמו מה התם נדמה וכלאים לא כדממעטינן לעיל אף מעשר כלאים ונדמה לא:",
+   "en": "It is obvious; both of them derive from one verse: \"under,\" \"under.\" It is written here, \"under the rod\" (Leviticus 27:32), and it is written regarding sacred things, \"under its mother\" (Leviticus 22:27): just as there, one that resembles and mixed species, no – as we excluded above – so too tithe, mixed species and one that resembles, no.",
+   "h": "9b51b6b3"
+  },
+  "12a:17:3": {
+   "he": "לפטר חמור - דלא פרקינן ביה פטר חמור כי כלאים:",
+   "en": "<b>For the firstborn of a donkey</b> – that we do not redeem a firstborn donkey with it, like mixed species.",
+   "h": "6face3fe"
+  },
+  "12a:18:1": {
+   "he": "מקצת סימנים - דאמו:",
+   "en": "<b>Some of the signs</b> – of its mother.",
+   "h": "6587e859"
+  },
+  "12a:18:2": {
+   "he": "העברה העברה - כתיב הכא יעבור תחת השבט וכתיב בבכור והעברת פטר רחם מה בבכורה חייב כדאמרן ואם יש בו מקצת סימנין חייב אף מעשר נמי ליהוי חייב:",
+   "en": "<b>\"Passing,\" \"passing\"</b> – it is written here, \"it shall pass under the rod,\" and it is written regarding the firstborn, \"and you shall set apart [lit. pass] every opener of the womb\" (Exodus 13:12): just as regarding the firstborn it is obligated, as we said, and if it has some of the signs it is obligated, so too tithe should be obligated.",
+   "h": "38a5cd8b"
+  },
+  "12a:19:1": {
+   "he": "קמ״ל - דדין כלאים אית ליה דתחת תחת גמר מקדשים כי היכי דלמזבח לא קרב כדאמר בריש פירקין (בכורות דף ג:) מום קבוע הוא לישחט עליו במעשר נמי לא קדוש:",
+   "en": "<b>It teaches us</b> – that it has the law of mixed species, for \"under,\" \"under\" is derived from sacred things. Just as it is not offered on the altar – as it says at the beginning of our chapter (Bekhorot 3b), it is a permanent blemish to slaughter it for it – so too regarding tithe it is not sanctified.",
+   "h": "689eab38"
+  },
+  "12a:20:1": {
+   "he": "פסולי המוקדשין - שנפדו ויוצאין לחולין:",
+   "en": "<b>Disqualified consecrated animals</b> – that were redeemed and go out to non-sacred status.",
+   "h": "27b1a1ff"
+  },
+  "12a:21:1": {
+   "he": "כיון דאמר - פטר חמור מותר בהנאה קודם פדיון חולין הוא הפטר חמור ויכול לפדותו בה דליכא למימר איסור חל על איסור:",
+   "en": "<b>Since he said</b> – the firstborn of a donkey is permitted for benefit before redemption, the firstborn of a donkey is non-sacred, and he can redeem it with it; for one cannot say [that] a prohibition takes effect on a prohibition.",
+   "h": "b0b4b819"
+  },
+  "12a:22:1": {
+   "he": "אין איסור - פטר חמור חל על איסור דבהמת פסולי המוקדשין אית בה קדושה אפי' לאחר פדיון דאסירי בגיזה ועבודה:",
+   "en": "<b>A prohibition does not</b> – the firstborn of a donkey does not take effect on a prohibition; for the animal of disqualified consecrated animals has sanctity in it even after redemption, for they are forbidden in shearing and labor.",
+   "h": "a73d0b3b"
+  },
+  "12a:23:1": {
+   "he": "דלא תפיס פדיונו - שהשה הניתן תחתיו אין בו משום קדושה:",
+   "en": "<b>That its redemption does not seize</b> – that the lamb given in its place has nothing of sanctity in it.",
+   "h": "857455fd"
+  },
+  "12a:24:1": {
+   "he": "צבי ואיל - כתיב בפסולי המוקדשין דכתיב (דברים י״ב:ט״ו) רק בכל אות נפשך וגו' ובפסולי המוקדשין מדבר:",
+   "en": "<b>A deer and a hart</b> – it is written regarding disqualified consecrated animals, as it is written, \"only with all the desire of your soul,\" etc. (Deuteronomy 12:15); and it speaks of disqualified consecrated animals.",
+   "h": "11ed2d3d"
+  },
+  "12b:1:1": {
+   "he": "לר' שמעון נמי - אע\"ג דשרי פטר חמור בהנאה אין פודין אותו בפסולי המוקדשין דצבי ואיל כתיב בהו:",
+   "en": "<b>According to Rabbi Shimon too</b> – even though he permits the firstborn of a donkey for benefit, one does not redeem it with disqualified consecrated animals, for \"a deer and a hart\" is written regarding them.",
+   "h": "e5809944"
+  },
+  "12b:2:1": {
+   "he": "בבהמת שביעית - בהמה שניקחה בפירות שביעית:",
+   "en": "<b>With an animal of the Sabbatical Year</b> – an animal that was bought with produce of the Sabbatical Year.",
+   "h": "f68c0938"
+  },
+  "12b:3:1": {
+   "he": "ודאי לא תיבעי לך - פטר חמור ודאי לא תיבעי לך דכיון דבעי למיתב פדיונו לכהן לא פריק ליה דלאכלה אמר רחמנא ולא לסחורה ונמצא זה קונה חמור בפירות שביעית שאינו ראוי לאכילה:",
+   "en": "<b>Certainly, you need not ask</b> – a certain firstborn donkey you need not ask about; for since he must give its redemption to the <i>kohen</i>, he does not redeem it [with this]; for \"for food\" (Leviticus 25:6) said the Merciful One, and not for commerce; and it turns out that this one buys a donkey with produce of the Sabbatical Year, which is not fit for eating.",
+   "h": "faf86989"
+  },
+  "12b:3:2": {
+   "he": "ספק - כגון שילדה אמו זכר ונקבה דאמר במתני' מפריש טלה והוא לעצמו:",
+   "en": "<b>A doubt</b> – for example, where its mother gave birth to a male and a female, regarding which it says in the mishna: he separates a lamb, and it is his own.",
+   "h": "fac04eca"
+  },
+  "12b:4:1": {
+   "he": "ואליבא דרבי שמעון לא תיבעי לך - דלדידיה לא מיתבעי לאפרושי טלה לאפקועי איסוריה אי לא יהיב ליה לכהן דהא ר\"ש מתיר פטר חמור בהנאה:",
+   "en": "<b>And according to Rabbi Shimon you need not ask</b> – for according to him there is no need to separate a lamb to remove its prohibition if he does not give it to the <i>kohen</i>, for Rabbi Shimon permits the firstborn of a donkey for benefit.",
+   "h": "77ed4a27"
+  },
+  "12b:6:1": {
+   "he": "את הודאי - פטר חמור ודאי משום דבעי ליתנו לכהן והויא סחורה:",
+   "en": "<b>The certain one</b> – a certain firstborn donkey, because he must give it to the <i>kohen</i>, and it is commerce.",
+   "h": "593fe3a1"
+  },
+  "12b:7:1": {
+   "he": "במתנות - זרוע ולחיים והקיבה:",
+   "en": "<b>With the gifts</b> – the foreleg, the jaw, and the maw.",
+   "h": "8ae8d9d9"
+  },
+  "12b:8:1": {
+   "he": "לשריפה - ואי מיחייב בבכור סלקי אימורים לגבוה:",
+   "en": "<b>For burning</b> – and if it were obligated in the firstborn [obligation], the sacrificial portions would go up to the Most High.",
+   "h": "c00b8b99"
+  },
+  "12b:9:1": {
+   "he": "חלה טמאה אין לה תקנה אלא שריפה דהאוכל תרומה טמאה חייב מיתה:",
+   "en": "Impure <i>ḥalla</i> has no remedy but burning; for one who eats impure <i>teruma</i> is liable to death.",
+   "h": "401a720c"
+  },
+  "12b:10:1": {
+   "he": "ואמאי - מיחייב עיסת שביעית בשביעית בחלה:",
+   "en": "<b>And why</b> – is dough of the Sabbatical Year obligated in <i>ḥalla</i> in the Sabbatical Year?",
+   "h": "6077ecd8"
+  },
+  "12b:11:1": {
+   "he": "לדורותיכם - כתיב בחלה משמע אפי' בשביעית וכתיב (במדבר טו) מראשית עריסותיכם וגו':",
+   "en": "<b>\"Throughout your generations\"</b> – it is written regarding <i>ḥalla</i>, which implies even in the Sabbatical Year; and it is written, \"of the first of your dough,\" etc. (Numbers 15:21).",
+   "h": "c665fb1c"
+  },
+  "12b:12:1": {
+   "he": "תניא נמי הכי - דטעמא משום דלדורותיכם כתיב בהו:",
+   "en": "<b>It is also taught so</b> – that the reason is because \"throughout your generations\" is written regarding them.",
+   "h": "0dfe18b9"
+  },
+  "12b:13:1": {
+   "he": "וליגמר מינה - דלא אמר לאכלה ולא לשריפה ותתחייב בהמת שביעית בבכורה:",
+   "en": "<b>And let us derive from it</b> – that He did not say \"for eating and not for burning,\" and an animal of the Sabbatical Year should be obligated in the firstborn [obligation].",
+   "h": "e53c7302"
+  },
+  "12b:13:2": {
+   "he": "התם - גבי חלה עיקר הפרשתה לאכילה דאינה בשריפה אא\"כ נטמאת:",
+   "en": "<b>There</b> – regarding <i>ḥalla</i>, the main [purpose] of its separation is for eating, for it is not for burning unless it became impure.",
+   "h": "4176f500"
+  },
+  "12b:14:1": {
+   "he": "לקיימו - אפי' שעה אחת:",
+   "en": "<b>To keep it</b> – even one hour.",
+   "h": "b49bf946"
+  },
+  "12b:15:1": {
+   "he": "נחשדו - שעובדין בהן בלא פדיון:",
+   "en": "<b>They were suspected</b> – that they work with them without redemption.",
+   "h": "092babe1"
+  },
+  "12b:15:2": {
+   "he": "פשיטא - דודאי מהכא שמעינן לה:",
+   "en": "<b>It is obvious</b> – that certainly we learn it from here.",
+   "h": "c442106a"
+  },
+  "12b:15:3": {
+   "he": "מהו דתימא הני מילי - דלא יתננו היכא דמוחזק לן ביה דמיקרי חשוד שראינוהו שנחשד בדבר. ל\"א דמיקרי דחזינן ליה דאיתרמי ועבד עבודה בפטר חמור קודם פדיון:",
+   "en": "<b>Lest you say this applies</b> – that he should not give it, where it is established for us that he is called suspect, for we saw that he was suspected regarding the matter. Another version: that it happened that we saw him, that it occurred, and he did labor with a firstborn donkey before redemption.",
+   "h": "576e2774"
+  },
+  "12b:15:4": {
+   "he": "דמורה בה היתירא - דקסבר כיון דשה שיפריש תחתיו יהא שלי למה לי לפדותו:",
+   "en": "<b>That he rules permissively regarding it</b> – for he holds: since the lamb that I will separate in its place will be mine, why do I need to redeem it?",
+   "h": "bba1f2c2"
+  },
+  "12b:16:1": {
+   "he": "מתני' כחמש סלעים של פדיון הבן - דאמר בפ' יש בכור לנחלה (לקמן בכורות דף נא.) דחייב באחריותו:",
+   "en": "<b>Mishna: Like the five <i>sela'im</i> of the redemption of the son</b> – for it says in the chapter \"There is a firstborn regarding inheritance\" (below, Bekhorot 51a) that he is responsible for it.",
+   "h": "329c6835"
+  },
+  "12b:16:2": {
+   "he": "כפדיון מעשר שני - דאם אבדו אינו חייב באחריותו כרבנן:",
+   "en": "<b>Like the redemption of second tithe</b> – that if they were lost, he is not responsible for it, according to the Rabbis.",
+   "h": "a2731e53"
+  },
+  "12b:17:1": {
+   "he": "מת פטר חמור - לאחר שהפריש הפדיון ועדיין לא נתנו לכהן:",
+   "en": "<b>[If] the firstborn of a donkey died</b> – after he separated the redemption, and he had not yet given it to the <i>kohen</i>.",
+   "h": "88828a03"
+  },
+  "12b:17:2": {
+   "he": "רבי אליעזר אומר יקבר - הואיל והוא חייב באחריו' הטלה כמאן דלא אפרשיה דמי ומותר לישראל בהנאתו של טלה כמי שלא הפרישו:",
+   "en": "<b>Rabbi Eliezer says: It shall be buried</b> – since he is responsible for the lamb, it is as though he had not separated it; and it is permitted for the Jew to benefit from the lamb, as though he had not separated it.",
+   "h": "0c0e8b36"
+  },
+  "12b:17:3": {
+   "he": "א\"צ להקבר - דמעידנא דאפרשיה לטלה קם ליה ברשות כהן ופטר חמור פדוי:",
+   "en": "<b>It need not be buried</b> – for from the time that he separated the lamb, it stands in the domain of the <i>kohen</i>, and the firstborn of the donkey is redeemed.",
+   "h": "c59ebf60"
+  },
+  "12b:18:1": {
+   "he": "גמ' חייב באחריותו - אם הפריש פדיונו ואבד:",
+   "en": "<b>Gemara: He is responsible for it</b> – if he separated its redemption and it was lost.",
+   "h": "ca080f56"
+  },
+  "12b:19:1": {
+   "he": "מותר בהנאה - קודם פדיונו:",
+   "en": "<b>Permitted for benefit</b> – before its redemption.",
+   "h": "47031ef9"
+  },
+  "12b:20:1": {
+   "he": "יקבר כבכור אדם - לא משום דאסור בהנאה אלא משום דאיתקש לבכור אדם וסתם בכור אדם ניתן לקבורה:",
+   "en": "<b>It shall be buried like the firstborn of a person</b> – not because it is forbidden for benefit, but because it was juxtaposed to the firstborn of a person; and an ordinary firstborn person is given to burial.",
+   "h": "eaf1bf6b"
+  },
+  "12b:21:1": {
+   "he": "מודה ר\"א - אע\"ג דבודאי פטר חמור ס\"ל דכל כמה דלא מטי פטר חמור ליד כהן לא מיפריק מודה הוא בספק שא\"צ לתת פדיון לכהן אלא מפריש כו'. ומדמצריך לאפרושי טלה לאפקועי איסוריה מכלל דס\"ל פטר חמור אסור בהנאה:",
+   "en": "<b>Rabbi Eliezer agrees</b> – even though regarding a certain firstborn donkey he holds that as long as the firstborn donkey has not reached the hand of the <i>kohen</i> it is not redeemed, he agrees regarding a doubtful one that he need not give the redemption to the <i>kohen</i>, but separates, etc. And since he requires separating a lamb to remove its prohibition, by implication he holds that the firstborn of a donkey is forbidden for benefit.",
+   "h": "671f32e6"
+  },
+  "12b:22:1": {
+   "he": "לפדייה הקשתיו - בכור בהמה טמאה לבכור אדם שיתחייב באחריות פדיונו ולא לדבר אחר להנאה:",
+   "en": "<b>For redemption I juxtaposed it</b> – the firstborn of a non-kosher animal to the firstborn of a person, that he be responsible for its redemption; and not for another matter, for benefit.",
+   "h": "595faf95"
+  },
+  "12b:23:1": {
+   "he": "הערכין בשעתן - שאם היה מבן חדש עד חמש שנים בשעת שאמר ערכי עלי והמתין שלא נתנו עד שיהא בן שש שיש לו ערך אחר כדכתיב בפרשת ערכין (ויקרא כז) אפי' הכי לא יהיב אלא כשעה שהעריך:",
+   "en": "<b>Valuations [are fixed] at their time</b> – that if he was from one month to five years at the time that he said \"my valuation is upon me,\" and he waited and did not give it until he was six, when he has another valuation, as it is written in the passage of valuations (Leviticus 27): even so he gives only according to the time when he made the valuation.",
+   "h": "1fdc4424"
+  },
+  "12b:23:2": {
+   "he": "אחר שלשים - כדכתיב (במדבר י״ח:ט״ו-ט״ז) ופדויו מבן חדש וגו':",
+   "en": "<b>After thirty</b> – as it is written, \"and their redemption, from a month old,\" etc. (Numbers 18:15–16).",
+   "h": "cad306d7"
+  },
+  "12b:24:1": {
+   "he": "ופדיון פטר חמור לאלתר - בתמיה:",
+   "en": "<b>And the redemption of the firstborn of a donkey immediately?</b> – as a question.",
+   "h": "5549a7de"
+  },
+  "12b:24:2": {
+   "he": "אין בערכין פחות מבן שלשים - אינו נערך כדכתיב בפרשה:",
+   "en": "<b>There is no valuation for less than thirty days old</b> – he is not valued, as it is written in the passage.",
+   "h": "97b7be97"
+  },
+  "12b:24:3": {
+   "he": "ובנזירות - סתם נזירות שלשים יום כדכתיב (במדבר ו׳:ה׳) קודש יהיה יהיה בגימטריא שלשים הוו:",
+   "en": "<b>And regarding naziriteship</b> – an unspecified naziriteship is thirty days, as it is written, \"he shall be holy\" (Numbers 6:5): <i>yihyeh</i> in <i>gematria</i> is thirty.",
+   "h": "7b8638fa"
+  },
+  "12b:25:1": {
+   "he": "ומוסיפין - שיש ערך לכל זמן שהוא עומד בו כדכתיב בפרשה וכן נזיר נודר בנזיר ארבעה וחמשה שנים ואם המתין מפדיון בנו ומפדיון פטר חמורו כמה שנים עדיין יכול לפדותו ואינו נותן יותר:",
+   "en": "<b>And they add</b> – for there is a valuation for every period in which he stands, as it is written in the passage; and likewise a nazirite vows naziriteship for four and five years. And if he delayed the redemption of his son and the redemption of his firstborn donkey several years, he can still redeem it and does not give more.",
+   "h": "783097d6"
+  },
+  "12b:26:1": {
+   "he": "לומר שאם פדאו פדוי - הא דקתני לעיל פדיון פטר חמור לאלתר שאם פדאו לאלתר [פדוי] אבל עיקר מצות פדייה לא מקיים:",
+   "en": "<b>To say that if he redeemed it, it is redeemed</b> – that which is taught above, \"the redemption of the firstborn of a donkey is immediately,\" [means] that if he redeemed it immediately it is [redeemed]; but he does not fulfill the main commandment of redemption.",
+   "h": "4329a171"
+  },
+  "12b:26:2": {
+   "he": "מכלל דבנו - מדאוקמת ליה בדיעבד וקתני הבן אחר שלשים מכלל דאם פדאו בתוך שלשים אינו פדוי:",
+   "en": "<b>By implication, his son</b> – since you established it as after the fact, and it teaches \"the son after thirty,\" by implication if he redeemed him within thirty he is not redeemed.",
+   "h": "ae82ba36"
+  },
+  "12b:26:3": {
+   "he": "והאיתמר - בפ' יש בכור לנחלה (לקמן בכורות דף מט.):",
+   "en": "<b>But it was stated</b> – in the chapter \"There is a firstborn regarding inheritance\" (below, Bekhorot 49a).",
+   "h": "d271af31"
+  },
+  "12b:27:1": {
+   "he": "דכ\"ע מעכשיו - היכא דאמר ליה מעכשיו יחול פדיון זה אינו פדוי כי פליגי היכא דאמר עכשיו אני נותן מעות והפדיון לא יחול עד לאחר שלשים יום:",
+   "en": "<b>All agree [regarding] \"from now\"</b> – where he said to him \"this redemption shall take effect from now,\" he is not redeemed. When they disagree is where he said \"now I am giving money, and the redemption shall not take effect until after thirty days.\"",
+   "h": "eb182476"
+  },
+  "13a:1:1": {
+   "he": "רב ששת אמר - לעולם מצות פדיון לאלתר והאי דקתני אין בערכין ופטר חמור פחות משלשים שאינו עובר עליו עד שלשים יום מכאן ואילך עובר:",
+   "en": "<b>Rav Sheshet said</b> – actually, the commandment of redemption is immediately; and that which it teaches, \"there is no [time] for valuations and the firstborn of a donkey less than thirty,\" [means] that he does not transgress regarding it until thirty days; from then on he transgresses.",
+   "h": "c9f20500"
+  },
+  "13a:2:1": {
+   "he": "מאי לאו מצוה להשהותו - כרב נחמן וקשיא לרב ששת:",
+   "en": "<b>Is it not a commandment to delay it?</b> – like Rav Naḥman; and it is difficult for Rav Sheshet.",
+   "h": "58212fa0"
+  },
+  "13a:2:2": {
+   "he": "מצוה לפדותו - דמלאלתר עד שלשים הוי זמן פדייה ומכאן ואילך עובר:",
+   "en": "<b>It is a commandment to redeem it</b> – for from immediately until thirty is the time of redemption, and from then on he transgresses.",
+   "h": "f46057d4"
+  },
+  "13a:3:1": {
+   "he": "אלא אמר רבא - לעולם מצוה לשהותו ואפי' הכי כרב נחמן לא מתריצנא ולא קשיא הא דקתני שלשים יום מצוה לשהותו:",
+   "en": "<b>Rather, Rava said</b> – actually, it is a commandment to delay it; and even so I do not answer like Rav Naḥman; and it is not difficult, that which it teaches \"thirty days, it is a commandment to delay it.\"",
+   "h": "114c3ed9"
+  },
+  "13a:3:2": {
+   "he": "רבי אליעזר הוא דמקיש - בכור בהמה טמאה לבכור אדם:",
+   "en": "<b>It is Rabbi Eliezer who juxtaposes</b> – the firstborn of a non-kosher animal to the firstborn of a person.",
+   "h": "b33c0e3e"
+  },
+  "13a:3:3": {
+   "he": "והא - דקתני לאלתר רבנן היא דמתניתין דלא מקשו:",
+   "en": "<b>And that</b> – which teaches \"immediately\" is the Rabbis of the mishna, who do not juxtapose.",
+   "h": "825d214e"
+  },
+  "13a:5:1": {
+   "he": "מתני' מצות יעידה - באמה העבריה שייעדנה אדון לאשה:",
+   "en": "<b>Mishna: The commandment of designation</b> – regarding a Hebrew maidservant whom the master designates as a wife.",
+   "h": "f9499300"
+  },
+  "13a:5:2": {
+   "he": "קודמת למצות פדייה - שהיא פודה עצמה:",
+   "en": "<b>Precedes the commandment of redemption</b> – that she redeems herself.",
+   "h": "0baa31aa"
+  },
+  "13a:5:3": {
+   "he": "אשר לא יעדה והפדה - אם יעדה זה מוטב:",
+   "en": "<b>\"Who has not designated her, then he shall let her be redeemed\"</b> (Exodus 21:8) – if he designated her, this is preferable.",
+   "h": "57c2cd60"
+  },
+  "13a:6:1": {
+   "he": "עכשיו מצות חליצה קודמת - שהמייבם את יבמתו שלא לשם מצוה פוגע באיסור אשת אח:",
+   "en": "<b>Now the commandment of <i>ḥalitza</i> takes precedence</b> – for one who performs levirate marriage with his yevama not for the sake of the commandment encounters the prohibition of a brother's wife.",
+   "h": "70ed2c85"
+  },
+  "13a:7:1": {
+   "he": "באדון - במתפיס בהמה טמאה לבדק הבית מצות פדייתה באדון קודם לכל אדם:",
+   "en": "<b>With the master</b> – one who dedicates a non-kosher animal to Temple maintenance: the commandment of redeeming it with the master takes precedence over every person.",
+   "h": "e37c329d"
+  },
+  "13a:8:1": {
+   "he": "הדרן עלך הלוקח עובר חמורו",
+   "en": "We will return to you, \"One who buys the fetus of his donkey.\"",
+   "h": "0474a8bc"
+  },
+  "13a:9:1": {
+   "he": "מתני' הלוקח עובר פרתו:",
+   "en": "Mishna: One who buys the fetus of his cow.",
+   "h": "448a08c0"
+  },
+  "13a:9:2": {
+   "he": "שאינו רשאי - למכור לעובד כוכבים בהמה:",
+   "en": "<b>That he is not permitted</b> – to sell an animal to a gentile.",
+   "h": "d6af42b7"
+  },
+  "13a:12:1": {
+   "he": "גמ' כדרבי חנינא - בפ' קמא (לעיל בכורות ה:) מה נשתנו פטרי חמורים מפטרי סוסים וגמלים כו':",
+   "en": "<b>Like Rabbi Ḥanina</b> – in the first chapter (above, Bekhorot 5b): \"How are firstborn donkeys different from firstborn horses and camels, etc.?\"",
+   "h": "3cea8184"
+  },
+  "13a:12:2": {
+   "he": "דזוטרן מיליה - דלא מיירי בפטר חמור אלא פרקא קמא וכולה מסכתא איירי בבכור בהמה טהורה:",
+   "en": "<b>For its matters are few</b> – for only the first chapter speaks of the firstborn of a donkey, and the entire tractate speaks of the firstborn of a kosher animal.",
+   "h": "287432b1"
+  },
+  "13a:13:1": {
+   "he": "בבהמתו - בעדרו:",
+   "en": "<b>In his livestock</b> – in his herd.",
+   "h": "4b8f2a52"
+  },
+  "13a:13:2": {
+   "he": "בדיניהן - דיינינן ליה בדיניהן ולקמן מפרש מאי היא:",
+   "en": "<b>By their laws</b> – we judge him by their laws; and below it explains what it is.",
+   "h": "9086bdde"
+  },
+  "13a:16:1": {
+   "he": "אחוזה נקנית בכסף ובשטר ובחזקה - מכי דייש אמיצרי כדאמרינן בפ\"ק דקדושין (דף כו.):",
+   "en": "<b>Land is acquired with money, with a document, and with possession</b> – once he treads on its boundaries, as we say in the first chapter of Kiddushin (26a).",
+   "h": "6b699638"
+  },
+  "13a:17:1": {
+   "he": "וממונו במשיכה - מטלטלין אין נקנין אלא במשיכה במסכת קדושין (דף כו.):",
+   "en": "<b>And his property by pulling</b> – movables are acquired only by pulling, in tractate Kiddushin (26a).",
+   "h": "a83b146d"
+  },
+  "13a:18:1": {
+   "he": "מיד עמיתך - משמע מיד ליד דהיינו משיכה:",
+   "en": "<b>\"From the hand of your fellow\"</b> (Leviticus 25:14) – it implies from hand to hand, that is, pulling.",
+   "h": "094dac34"
+  },
+  "13a:19:1": {
+   "he": "כלל כלל לא - עד שתבא לרשותו של ישראל לא קני:",
+   "en": "<b>Not at all</b> – until it comes into the domain of the Jew, he does not acquire.",
+   "h": "c3a906d0"
+  },
+  "13a:20:1": {
+   "he": "ואימא או בהא או בהא - והכי משמע קרא מיד עמיתך הוא דבמשיכה ולא בכסף הא מיד עובד כוכבים באיזה שתרצה ונשמע מיניה דהיכא דמשך ולא נתן מעו' נמי קני:",
+   "en": "<b>And say: either with this or with that</b> – and this is the implication of the verse: \"from the hand of your fellow\" is by pulling and not with money; but from the hand of a gentile, with whichever you wish; and we would learn from it that where he pulled and did not give money, he also acquires.",
+   "h": "ddd1a09c"
+  },
+  "13a:21:1": {
+   "he": "מה עמיתך בחדא - משיכה:",
+   "en": "<b>Just as your fellow, with one</b> – pulling.",
+   "h": "df006410"
+  },
+  "13a:21:2": {
+   "he": "אף עובד כוכבים בחדא - בכסף ולא במשיכה דהכי משמע עמיתך במשיכה ולא עובד כוכבים:",
+   "en": "<b>So too a gentile, with one</b> – with money and not with pulling; for this is the implication: your fellow by pulling, and not a gentile.",
+   "h": "48978a0d"
+  },
+  "13a:22:1": {
+   "he": "מכסף מקנתו - בעבד עברי הנמכר לעובד כוכבים הכתוב מדבר:",
+   "en": "<b>\"From the money of his purchase\"</b> (Leviticus 25:51) – the verse speaks of a Hebrew slave sold to a gentile.",
+   "h": "e752dee1"
+  },
+  "13b:2:1": {
+   "he": "לאמימר דאמר כו' - בפרק בתרא דע\"ז (דף עא:):",
+   "en": "<b>According to Ameimar, who said, etc.</b> – in the last chapter of Avoda Zara (71b).",
+   "h": "a733236a"
+  },
+  "13b:2:2": {
+   "he": "הניחא אי סבר לה כרבי יוחנן - דאמר בפרק הזהב (ב\"מ מו:) דבר תורה מעות קונות דכתיב ונתן הכסף וקם לו דגמר הדיוט מהקדש ומשיכה לא קניא איכא למימר דעמיתך אתי למימר מיד עמיתך בכסף ומיד עובד כוכבים במשיכה:",
+   "en": "<b>This works out well if he holds like Rabbi Yoḥanan</b> – who said in the chapter \"The gold\" (Bava Metzia 46b): by Torah law money acquires, as it is written, \"and he gives the money, and it shall be established to him\" (Leviticus 27:19), for a layperson is derived from consecrated property, and pulling does not acquire. One can say that \"your fellow\" comes to say: from the hand of your fellow with money, and from the hand of a gentile by pulling.",
+   "h": "75cfbd1a"
+  },
+  "13b:3:1": {
+   "he": "מפורשת מן התורה - מיד עמיתך משמע מיד ליד:",
+   "en": "<b>It is explicit from the Torah</b> – \"from the hand of your fellow\" implies from hand to hand.",
+   "h": "75e4c6f0"
+  },
+  "13b:4:1": {
+   "he": "אמרי לעמיתך - דממעט כנעני מדין אונאה דכתיב בסיפיה דקרא קממעטי ליה:",
+   "en": "<b>They say: \"Your fellow\"</b> – which excludes a Canaanite from the law of overreaching, as it is written at the end of the verse – it excludes him.",
+   "h": "e92daadd"
+  },
+  "13b:4:2": {
+   "he": "אונאה מאל תונו איש את אחיו נפקא - דמשמע אחיו ולא כנעני:",
+   "en": "<b>Overreaching is derived from \"you shall not wrong one another\"</b> (Leviticus 25:14) – which implies his brother, and not a Canaanite.",
+   "h": "37ea578d"
+  },
+  "13b:5:1": {
+   "he": "חד למעוטי כנעני וחד למעוטי הקדש - מאונאה:",
+   "en": "<b>One to exclude a Canaanite and one to exclude consecrated property</b> – from overreaching.",
+   "h": "f346945b"
+  },
+  "13b:6:1": {
+   "he": "כמ\"ד גזילו - של כנעני אסור בב\"ק בפ' הגוזל בתרא (בבא קמא דף קיג:):",
+   "en": "<b>According to the one who says robbing</b> – a Canaanite is forbidden, in Bava Kamma, in the last chapter \"One who robs\" (Bava Kamma 113b).",
+   "h": "0d75baf9"
+  },
+  "13b:6:2": {
+   "he": "אמרי - ודאי אי סבר גזילו של כנעני מותר תו לא אתא קרא למישרי אונאה אלא למעטיה מדין קנייה וכיון דאמר עובד כוכבים קנה במשיכה על כרחיך כר' יוחנן סבירא ליה דמכסף קא ממעיט ליה:",
+   "en": "<b>They say</b> – certainly, if he holds that robbing a Canaanite is permitted, the verse no longer comes to permit overreaching, but to exclude him from the law of acquisition. And since he says a gentile acquires by pulling, perforce he holds like Rabbi Yoḥanan, that it excludes him from money.",
+   "h": "fd509e21"
+  },
+  "13b:7:1": {
+   "he": "גרוטאות - חתיכות כסף:",
+   "en": "<b>Scraps</b> – pieces of silver.",
+   "h": "b64bf66f"
+  },
+  "13b:7:2": {
+   "he": "יחזיר - דמשיכה אינה קונה:",
+   "en": "<b>He shall return</b> – for pulling does not acquire.",
+   "h": "7e675b71"
+  },
+  "13b:7:3": {
+   "he": "לים המלח - דעבודת כוכבים ביד ישראל אינה בטילה עולמית:",
+   "en": "<b>To the Dead Sea</b> – for idolatry in the hand of a Jew is never nullified.",
+   "h": "27de47e1"
+  },
+  "13b:8:1": {
+   "he": "משיכה למה לי:",
+   "en": "Why do I need pulling?",
+   "h": "ea40fb97"
+  },
+  "13b:9:1": {
+   "he": "מקח טעות - דלא ידע דאית בה עבודת כוכבים הלכך מצי למיהדר ביה:",
+   "en": "<b>A mistaken transaction</b> – for he did not know that there was idolatry in it; therefore he can retract from it.",
+   "h": "54c3a532"
+  },
+  "13b:9:2": {
+   "he": "רישא איכא מקח טעות סיפא ליכא מקח טעות - בתמיה:",
+   "en": "<b>In the first clause there is a mistaken transaction; in the latter clause there is no mistaken transaction?</b> – as a question.",
+   "h": "0eb33df0"
+  },
+  "13b:10:1": {
+   "he": "רישא וסיפא מקח טעות - ומדינא מצי מהדר ביה נמי בסיפא ומיהו רבנן גזרו כיון דיהיב זוזי והדר שקיל להו מיחזי כמוכר עבודת כוכבים ורישא דלא יהיב זוזי וכי מהדר לה לא מידי שקיל לא מיחזי כעבודת כוכבים ביד ישראל ומשום הכי נקט מתן מעות אע\"ג דקיבל עליו לדון בדיני ישראל:",
+   "en": "<b>In both the first clause and the latter clause, a mistaken transaction</b> – and by law he can retract in the latter clause too. But the Rabbis decreed: since he gave money and takes it back, it appears like selling idolatry. And in the first clause, where he did not give money, when he returns it he takes nothing, [so] it does not appear like idolatry in the hand of a Jew. And for this reason he mentioned the giving of money, even though he accepted upon himself to be judged by the laws of Israel.",
+   "h": "a142d92b"
+  },
+  "13b:11:1": {
+   "he": "דלא הוה ידע - דאית בהו עבודת כוכבים דהא לא יהיב זוזי דלימא איבעי לעיוני דסתם תגר לא מעיין עד שעת מתן מעות:",
+   "en": "<b>That he did not know</b> – that there was idolatry in them; for he had not given money, that one should say he should have inspected; for an ordinary merchant does not inspect until the time of giving money.",
+   "h": "ad274c39"
+  },
+  "13b:11:2": {
+   "he": "איבעי לעיוני - ומדלא עיין אחולי אחיל והוי משיכתו משיכה גמורה:",
+   "en": "<b>He should have inspected</b> – and since he did not inspect, he waived [it], and his pulling is a complete pulling.",
+   "h": "669fae1d"
+  },
+  "13b:12:1": {
+   "he": "רב אשי אמר - לעולם בשלא קיבל עליו לדון בדיני ישראל ולא קשיא סיפא לר' אושעיא ודקאמרת אי מעות קונות משיכה ל\"ל משיכה לאו דוקא דמדרישא משיכה אינה קונה דקתני יחזיר סיפא נמי משיכה אינה קונה:",
+   "en": "<b>Rav Ashi said</b> – actually, where he did not accept upon himself to be judged by the laws of Israel; and the latter clause is not difficult for Rabbi Oshaya. And that which you said, \"if money acquires, why do I need pulling?\" – pulling is not precise; for since in the first clause pulling does not acquire, for it teaches \"he shall return,\" in the latter clause too pulling does not acquire.",
+   "h": "81779318"
+  },
+  "13b:13:1": {
+   "he": "רבינא אמר מדסיפא משיכה קונה כו' - וכגון שקיבל עליו לדון בדיני ישראל. וקסבר האי תנא דאיצטריך למימר דאין צריך לעמוד בדיבורו עם העובד כוכבים:",
+   "en": "<b>Ravina said: Since in the latter clause pulling acquires, etc.</b> – and for example where he accepted upon himself to be judged by the laws of Israel. And this <i>tanna</i> holds that it was necessary to say that he need not stand by his word with the gentile.",
+   "h": "885a3bfb"
+  },
+  "13b:14:1": {
+   "he": "דקסבר דברים יש בהן משום מחוסרי אמנה - אם חוזר בדיבורו:",
+   "en": "<b>For he holds that words are subject to [the censure of] lacking faithfulness</b> – if he retracts his word.",
+   "h": "37de3a1f"
+  }
+ },
+ "review": {
+  "12a:8:1": "ohne Strich, als Fließtext",
+  "12a:17:2": "ohne Strich, als Fließtext",
+  "12b:9:1": "ohne Strich, als Fließtext",
+  "13a:8:1": "Kapitelschluss („הדרן עלך“), ohne Strich",
+  "13a:9:1": "Mischna-Überschrift ohne Strich",
+  "13b:8:1": "ohne Strich, als Fließtext",
+  "12b:15:3": "zwei Fassungen",
+  "12b:26:1": "Klammer [פדוי] im Hebräischen",
+  "13b:10:1": "lange Erklärung"
+ }
+}

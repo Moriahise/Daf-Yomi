@@ -1,0 +1,694 @@
+{
+ "work": "rashi",
+ "masechet": "bekhorot",
+ "teil": 18,
+ "range": "36-37",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-16",
+ "source": {
+  "title": "Rashi on Bekhorot",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "36a:1:1": {
+   "he": "לאחזוקינהו - בחשודים מי אמר ר\"מ חשוד לדבר אחד חשוד לכל התורה כולה היכא דמוחזק לן דעובר על דבר א':",
+   "en": "<b>To establish them</b> – as suspects: did Rabbi Meir say \"one suspected regarding one matter is suspected regarding the whole Torah\" where it is established for us that he transgresses one matter?",
+   "h": "30dcf724"
+  },
+  "36a:2:1": {
+   "he": "לעדות בכור - להעיד שלא הטיל בו מום זה בכוונה:",
+   "en": "<b>For the testimony of a firstborn</b> – to testify that he did not place this blemish on it intentionally.",
+   "h": "efa086d9"
+  },
+  "36a:3:1": {
+   "he": "לעדות אשה - שמת בעלה במדינת הים:",
+   "en": "<b>For the testimony of a woman</b> – that her husband died overseas.",
+   "h": "e66f4753"
+  },
+  "36a:3:2": {
+   "he": "תני אלא לעדות שאשה כשרה - ובעדות בכור נמי אשה כשרה דאמרינן הלכתא כרבן שמעון ואפי' בתו:",
+   "en": "<b>Rather, teach: \"for testimony where a woman is valid\"</b> – and for the testimony of a firstborn too a woman is valid; for we say the <i>halakha</i> follows Rabban Shimon, and even his daughter.",
+   "h": "45f1fd34"
+  },
+  "36a:4:1": {
+   "he": "יימר שרי בוכרא - יימר המתיר בכורות לשון גנאי:",
+   "en": "<b>Let them say \"the permitter of firstborn [animals]\"</b> – let them say \"the one who permits firstborn [animals],\" an expression of disgrace.",
+   "h": "c1948653"
+  },
+  "36a:5:1": {
+   "he": "לא היו מוחזקין - בטלה שהוא בכור ובא כהן בעליו ואמר בכור הוא זה ומומו עמו שלא הוטל מום זה בכוונה ואתי לאחוויי לחכם אי קבוע הוא אי עובר הוא:",
+   "en": "<b>They were not presumed</b> – regarding a lamb that it is a firstborn; and the <i>kohen</i>, its owner, came and said: \"This is a firstborn, and its blemish [was born] with it,\" that this blemish was not placed intentionally; and he comes to show it to a Sage whether it is permanent or passing.",
+   "h": "1868e153"
+  },
+  "36a:5:2": {
+   "he": "נאמן - דהפה שאסר ואמר בכור הוא התיר ואמר מומו עמו:",
+   "en": "<b>He is trusted</b> – for the mouth that forbade, and said \"it is a firstborn,\" permitted, and said \"its blemish is with it.\"",
+   "h": "83636bbe"
+  },
+  "36a:6:1": {
+   "he": "אשת איש הייתי - ולא היינו מוחזקין בה שהיא אשת איש מעולם:",
+   "en": "<b>I was a married woman</b> – and we had never presumed her to be a married woman.",
+   "h": "fbe9b282"
+  },
+  "36a:6:2": {
+   "he": "נאמנת - ומותרת להנשא:",
+   "en": "<b>She is trusted</b> – and is permitted to marry.",
+   "h": "956ec73b"
+  },
+  "36a:7:1": {
+   "he": "דאי בעיא לא אמרה - כלומר אי הוה חשידא להינשא בחיי בעלה בלא גירושין הוה שתקה ולא אמרה אשת איש הייתי דהא בפנויה מחזקינן לה:",
+   "en": "<b>For if she wished, she would not have said [it]</b> – that is to say, if she were suspected of marrying during her husband's life without divorce, she would have kept silent and not said \"I was a married woman,\" for we presume her to be unmarried.",
+   "h": "7d03c806"
+  },
+  "36a:7:2": {
+   "he": "אבל הכא - בבכור דלא סגיא דלא אמר בכור הוא דלימא ליה חכם מום קבוע הוא או עובר דקדשים תמימים אין הכהן נחשד לאכול בחוץ דבר כרת הוא אבל נחשד להטיל בו מום דלאו בעלמא הוא ולא יהא נאמן קמ\"ל דנאמן:",
+   "en": "<b>But here</b> – regarding a firstborn, where it is impossible for him not to say \"it is a firstborn,\" so that the Sage tell him whether it is a permanent or passing blemish. For regarding unblemished sacred animals, the <i>kohen</i> is not suspected of eating [them] outside, for it is a matter of <i>karet</i>; but he is suspected of placing a blemish on it, for it is merely a prohibition; and [one might think] he should not be trusted. It teaches us that he is trusted.",
+   "h": "920088d8"
+  },
+  "36a:8:1": {
+   "he": "דאם כן - דהוא הטיל בו מום הוה שדי ביה מום הניכר אפי' לעם הארץ שהוא מום ותו לא הוה בעי למיתי קמן ולמימר בכור הוא דהא אין אדם אחר יודע שהוא בכור ובקדשים בחוץ נמי ליכא לספוקיה דהא מום ניכר שדא ביה והיכא דאנן יודעין שהוא בכור ליכא למימר הכי דבעל כרחך אתי לקמן דאי הוה שחיט ליה בלא מומחה כיון דכולי עלמא ידעי שהוא בכור הוו חשדי ליה:",
+   "en": "<b>For if so</b> – that he placed a blemish on it, he would have cast on it a blemish recognizable even to an <i>am ha'aretz</i> as a blemish, and he would not need to come before us and say \"it is a firstborn\"; for no other person knows that it is a firstborn. And [regarding] sacred things outside, too, there is no doubt about him, for he cast a recognizable blemish on it. And where we know that it is a firstborn, one cannot say so; for perforce he comes before us; for if he slaughtered it without an expert, since everyone knows it is a firstborn, they would suspect him.",
+   "h": "29398577"
+  },
+  "36a:10:1": {
+   "he": "במקום עדים - דאנן סהדי דכל שעתא איכא מיא וה\"נ כיון דאנן סהדי דכהנים חשודים על המומין לא נימא מה לי לשקר:",
+   "en": "<b>In a place of witnesses</b> – for we are witnesses that there is water all the time. And here too, since we are witnesses that the <i>kohanim</i> are suspected regarding blemishes, we do not say \"why would he lie?\"",
+   "h": "8e163470"
+  },
+  "36a:11:1": {
+   "he": "הכא ודאי שדא ביה מומא - בתמיה:",
+   "en": "<b>Here he certainly cast a blemish on it?</b> – as a question.",
+   "h": "1d6e36b3"
+  },
+  "36a:11:2": {
+   "he": "להא שמעתא - דר' אילעאי:",
+   "en": "<b>To this teaching</b> – of Rabbi Il'ai.",
+   "h": "5cc2620a"
+  },
+  "36a:11:3": {
+   "he": "בלא גברי - בסתמא אמר ליה לא היו מוחזקין בו שהוא בכור כו':",
+   "en": "<b>Without the men</b> – without qualification he said to him: \"They were not presumed regarding it that it is a firstborn, etc.\"",
+   "h": "3400e981"
+  },
+  "36a:12:1": {
+   "he": "כלום חילקנו בין כהן חבר לכהן עם הארץ - ומי חשדינן אנא למישדי ביה מומא בכוונה ככהן עם הארץ:",
+   "en": "<b>Did we distinguish between a <i>kohen</i> who is a <i>ḥaver</i> and a <i>kohen</i> who is an <i>am ha'aretz</i>?</b> – and do you suspect me of casting a blemish on it intentionally, like a <i>kohen</i> who is an <i>am ha'aretz</i>?",
+   "h": "eaa169ca"
+  },
+  "36a:12:2": {
+   "he": "הן - חלקנו ולא חשידת:",
+   "en": "<b>Yes</b> – we distinguished, and you are not suspected.",
+   "h": "ad546c1e"
+  },
+  "36a:13:1": {
+   "he": "בעלי תריסין - מגינים. תלמידי חכמים הנלחמים במלחמה של תורה:",
+   "en": "<b>Shield-bearers</b> – shields: Torah scholars who fight in the war of Torah.",
+   "h": "207762c4"
+  },
+  "36a:15:1": {
+   "he": "היאך אעשה - יכול להכחישו:",
+   "en": "<b>How shall I act?</b> – can he contradict him?",
+   "h": "f6cdd7ae"
+  },
+  "36a:15:2": {
+   "he": "אילמלי אני חי והוא מת - הייתי יכול להכחיש ולומר לא אמרתי:",
+   "en": "<b>Were I alive and he dead</b> – I could contradict [him] and say \"I did not say [it].\"",
+   "h": "9d31708f"
+  },
+  "36a:15:3": {
+   "he": "היאך יכול החי להכחיש את החי - ודאי כך אמרתי וחוזרני בי:",
+   "en": "<b>How can the living contradict the living?</b> – certainly I said so, and I retract.",
+   "h": "ea1d995c"
+  },
+  "36a:16:1": {
+   "he": "עמוד ועמד - שתוק ושתק:",
+   "en": "<b>He stood and stood</b> – he was silent and kept silent.",
+   "h": "7aa55afa"
+  },
+  "36a:17:1": {
+   "he": "מתני' הראיתי בכור זה - לחכם ואמר לי שמום קבוע הוא ושוחטו ובלבד שיהו לו עדים שלא הטילו בו:",
+   "en": "<b>Mishna: I showed this firstborn</b> – to a Sage, and he told me that it is a permanent blemish; and he slaughters it, provided that he has witnesses that they did not place it on it.",
+   "h": "d33b5ee5"
+  },
+  "36a:18:1": {
+   "he": "גמ' נאמן הכהן לומר - לחכם בכור זה נתן [לי] ישראל במום זה שבו:",
+   "en": "<b>Gemara: The <i>kohen</i> is trusted to say</b> – to a Sage: \"A Jew gave [me] this firstborn with this blemish that is on it.\"",
+   "h": "318f88f1"
+  },
+  "36a:18:2": {
+   "he": "דעבידא לאיגלויי - דאתי חכם ואמר לא התרתיו לך:",
+   "en": "<b>That is likely to be revealed</b> – that a Sage will come and say \"I did not permit it to you.\"",
+   "h": "116be5e8"
+  },
+  "36a:19:1": {
+   "he": "לא לעולם אימא לך מילתא דעבידא לאיגלויי משקרי אינשי והכא היינו טעמא דמהימן דלא חשידי כהני לאכול קדשים תמימים בחוץ הלכך אי לאו דשרי ליה חכם לא הוה אמר שרא ליה ושחיט ליה בלא התרת מומחה:",
+   "en": "No; actually I will say to you: [regarding] a matter that is likely to be revealed, people do lie. And here this is the reason that he is trusted: for the <i>kohanim</i> are not suspected of eating unblemished sacred animals outside; therefore, if a Sage had not permitted it to him, he would not say \"he permitted it to me\" and slaughter it without the permission of an expert.",
+   "h": "690a409b"
+  },
+  "36a:19:2": {
+   "he": "אבל הכא - דקא מחוי ליה לחכם ואמר במום [זה] נתן לי ישראל כדי שלא יצטרך להביא עדים שמאליו נפל בו כיון דחשידי כהני להטיל מום ולמימר נפל מאליו חשידי נמי להטיל מום ולמימר ישראל נתנו לי במומו:",
+   "en": "<b>But here</b> – where he shows it to a Sage and says \"a Jew gave it to me with [this] blemish,\" so that he will not need to bring witnesses that it fell on it by itself: since the <i>kohanim</i> are suspected of placing a blemish and saying \"it fell by itself,\" they are also suspected of placing a blemish and saying \"a Jew gave it to me with its blemish.\"",
+   "h": "91dcf3ad"
+  },
+  "36a:20:1": {
+   "he": "קח לי ממי שהוא נאמן - שאינו לוקח פירות מעם הארץ או ממי שלוקח מעם הארץ ומעשר דמאי קודם שימכרם:",
+   "en": "<b>Buy for me from one who is trustworthy</b> – who does not buy produce from an <i>am ha'aretz</i>, or from one who buys from an <i>am ha'aretz</i> and tithes [as] <i>demai</i> before he sells them.",
+   "h": "f8b59ac5"
+  },
+  "36a:20:2": {
+   "he": "אין - שליח זה נאמן לומר שמנאמן לקחתיו:",
+   "en": "<b>No</b> – this agent [is not] trusted to say \"I bought it from a trustworthy one.\"",
+   "h": "01f57eda"
+  },
+  "36b:1:1": {
+   "he": "דאית ליה לאישתמוטי - ולמימר אי לדידך לא מהימן אנא הוה חשיבנא ליה מהימן הלכך לא מירתת מעיקרא:",
+   "en": "<b>For he has [a way] to evade</b> – and to say: \"If according to you he is not trustworthy, I considered him trustworthy.\" Therefore he is not afraid from the outset.",
+   "h": "1f5050dc"
+  },
+  "36b:2:1": {
+   "he": "מאיש פלוני - דהזכיר לו משלח שם הנאמן הרי זה נאמן השליח דחייש שמא יתבעני ונמצאתי משקר. והך סיפא ודאי מסייעא ליה לרב יהודה דמילתא דעבידא לאיגלויי לא משקרי בה אינשי:",
+   "en": "<b>From So-and-so</b> – where the sender mentioned to him the name of the trustworthy one, this agent is trusted; for he is concerned: \"lest he ask him, and I am found lying.\" And this latter clause certainly supports Rav Yehuda: [regarding] a matter that is likely to be revealed, people do not lie.",
+   "h": "afedb33b"
+  },
+  "36b:3:1": {
+   "he": "התם כיון דאיכא תובע מירתת - כלומר מהא לא תסייעיה דהתם מירתת שליח כיון דחזי דקפיד משלח להזכיר שם האיש סבר ודאי יתבענו אבל גבי בכור לא מירתת האי כהן דסבר מי יטרח לחפש אחר דברי ולישאל לאותו ישראל אם נתנו לי במומו:",
+   "en": "<b>There, since there is a claimant, he is afraid</b> – that is to say, from this do not support him; for there the agent is afraid, since he sees that the sender was particular to mention the name of the man; he thinks he will certainly ask him. But regarding the firstborn, this <i>kohen</i> is not afraid; for he thinks: who will bother to investigate my words and ask that Jew whether he gave it to me with its blemish?",
+   "h": "c5faf409"
+  },
+  "36b:4:1": {
+   "he": "מנא ליה ליהודה הא - דאמרן לעיל נאמן כהן לומר בכור זה נתן לי ישראל במומו:",
+   "en": "<b>From where does Yehuda have this?</b> – that we said above: the <i>kohen</i> is trusted to say \"a Jew gave me this firstborn with its blemish.\"",
+   "h": "347435a7"
+  },
+  "36b:4:2": {
+   "he": "אנא בגידול קבעתה - אני שניתיה לגידול והוא שנאה לרב יהודה והכי אמרי לגידול נאמן ישראל לומר כו'. ל\"א בגידול קבעתה לחכם א' גדול שניתיה:",
+   "en": "<b>I fixed it with Giddul</b> – I taught it to Giddul, and he taught it to Rav Yehuda; and so I said to Giddul: \"A Jew is trusted to say, etc.\" Another version: \"I fixed it with Giddul\" – to one great Sage I taught it.",
+   "h": "9828e1d8"
+  },
+  "36b:5:1": {
+   "he": "בקטן - שהיה קטן הטלה כשנתנו לו:",
+   "en": "<b>With a small one</b> – that the lamb was small when he gave it to him.",
+   "h": "8a77d3b4"
+  },
+  "36b:5:2": {
+   "he": "מהו דתימא לא קים ליה בגויה - דמשום דהגדיל הטלה אינו מכירו ושמא אחר הוא והאי כהן הטיל בו מום:",
+   "en": "<b>Lest you say he is not certain about it</b> – for because the lamb grew, he does not recognize it, and perhaps it is another, and this <i>kohen</i> placed a blemish on it.",
+   "h": "25279216"
+  },
+  "36b:6:1": {
+   "he": "כלישנא בתרא - נאמן ישראל:",
+   "en": "<b>Like the latter version</b> – a Jew is trusted.",
+   "h": "30203f04"
+  },
+  "36b:6:2": {
+   "he": "כלישנא קמא - דאפי' הכהן נאמן. והלכתא אפי' כלישנא קמא:",
+   "en": "<b>Like the first version</b> – that even the <i>kohen</i> is trusted. And the <i>halakha</i> is even like the first version.",
+   "h": "45ed5ea7"
+  },
+  "36b:7:1": {
+   "he": "יומא חד חלש - רפרם בעיניה:",
+   "en": "<b>One day he was weak</b> – Rafram, in his eyes.",
+   "h": "6c3497fb"
+  },
+  "36b:7:2": {
+   "he": "אייתיה - האי כהן לבוכרא קמיה למיחזי אם מום קבוע הוא וסבר ההוא כהן השתא חייש בעיניה ולא יכיר שזה הוא שנתן לי בלא מום:",
+   "en": "<b>He brought it</b> – this <i>kohen</i>, the firstborn before him, to see whether it is a permanent blemish; and that <i>kohen</i> thought: now he is ailing in his eyes, and he will not recognize that this is the one he gave me without a blemish.",
+   "h": "0d9fdb53"
+  },
+  "36b:7:3": {
+   "he": "ארפסינהו לעיניה - פתח עינו בכח:",
+   "en": "<b>He forced open his eyes</b> – he opened his eye with force.",
+   "h": "146b6b33"
+  },
+  "36b:7:4": {
+   "he": "חזייה בשקריה - שהכיר שהוא נתנו לו בלא מום:",
+   "en": "<b>He saw him in his lie</b> – that he recognized that he had given it to him without a blemish.",
+   "h": "13624a5d"
+  },
+  "36b:8:1": {
+   "he": "לא חש - רפרם למילתא למימר דלא יהיה עוד כהן נאמן לומר בכור זה נתנו לי ישראל במומו:",
+   "en": "<b>He was not concerned</b> – Rafram, for the matter, to say that a <i>kohen</i> should no longer be trusted to say \"a Jew gave me this firstborn with its blemish.\"",
+   "h": "a842bc63"
+  },
+  "36b:8:2": {
+   "he": "האי הוא דחציף - שהרי הוא החזיק עצמו כחצוף לשני דברים אחד שהטיל בו מום ועוד דהיה לו להראותו לחכם אחר והראהו לזה עצמו שנתנו לו:",
+   "en": "<b>This one is brazen</b> – for he established himself as brazen in two matters: one, that he placed a blemish on it; and further, that he should have shown it to another Sage, and he showed it to this very one who gave it to him.",
+   "h": "0c950f8f"
+  },
+  "36b:9:1": {
+   "he": "שרוע - עינו אחת גדולה ואחת קטנה:",
+   "en": "<b>Asymmetrical</b> – one eye large and one small.",
+   "h": "4ad57d39"
+  },
+  "36b:9:2": {
+   "he": "אי כהן אי ישראל הוא - שלא היה מכיר בזה אם כהן אם ישראל ואמר ואפילו הוא כהן וחשוד על הבכור אין כאן חשדא שהרי כך נולד:",
+   "en": "<b>Whether a <i>kohen</i> or a Jew</b> – that he did not recognize regarding this one whether [the owner was] a <i>kohen</i> or a Jew; and he said: even if he is a <i>kohen</i> and suspected regarding the firstborn, there is no suspicion here, for so it was born.",
+   "h": "9b3f41ea"
+  },
+  "36b:10:1": {
+   "he": "אא\"כ כהן עמו - דשמא אם יאמר לו קבוע ישחטנו ויאכל הוא דכיון דקבוע הוא הרי הוא נאכל לכל אדם אלא שגזילת כהן הוא והאי לא חייש לגזילה ואכיל ליה:",
+   "en": "<b>Unless a <i>kohen</i> is with him</b> – for perhaps, if he tells him it is permanent, he will slaughter it and eat it himself; for since it is permanent, it is eaten by every person, except that it is robbery of the <i>kohen</i>; and this one is not concerned about robbery and eats it.",
+   "h": "d21dbac7"
+  },
+  "36b:11:1": {
+   "he": "הכי השתא התם - גבי שאר מומין שאין מובהקין איכא למיחשדיה לישראל שמא יגזול את הכהן ואע\"ג דאדם כשר הוא בהא מילתא דלא בעי לשוחטו אלא ע\"פ מומחה דנהי דקדשים בחוץ לא אכיל דבכרת הוא השוחט קדשים בחוץ מיהו אגזילה דכהן דלאו בעלמא חשיד:",
+   "en": "<b>How can you compare? There</b> – regarding other blemishes that are not distinct, there is room to suspect the Jew lest he rob the <i>kohen</i>; and even though he is a valid person in this matter, that he wants to slaughter it only by the authority of an expert – for granted that he does not eat sacred things outside, for one who slaughters sacred things outside is [liable to] <i>karet</i> – nevertheless, regarding robbery of a <i>kohen</i>, which is merely a prohibition, he is suspected.",
+   "h": "b5b62d47"
+  },
+  "36b:12:1": {
+   "he": "איסורא עבד - בתמיה. ודאי לא יגזול:",
+   "en": "<b>Did he do a prohibition?</b> – as a question. Certainly he will not rob.",
+   "h": "9056c16b"
+  },
+  "36b:13:1": {
+   "he": "מתני' הכל נאמנין על מומי מעשר - להעיד שמאליו נפל בו. ובספק מעשר קאמר כגון קרא לתשיעי עשירי דאמרי' בפ' אחרון (לקמן בכורות נט.) אינו נאכל ואין לו תקנה אלא במום:",
+   "en": "<b>Mishna: All are trusted regarding the blemishes of tithe</b> – to testify that it fell on it by itself. And he speaks of a doubtful tithe, such as where he called the ninth \"tenth,\" regarding which we say in the last chapter (below, Bekhorot 59a): it is not eaten, and it has no remedy except through a blemish.",
+   "h": "d55999b8"
+  },
+  "36b:14:1": {
+   "he": "גמ' מי ידע הי נפיק - בפתח עשירי שיטיל בו מום מעיקרא:",
+   "en": "<b>Who knows which one will come out</b> – at the opening tenth, that he should place a blemish on it from the outset?",
+   "h": "78f59b2c"
+  },
+  "36b:15:1": {
+   "he": "בריש עשרה - כלומר בעשירי:",
+   "en": "<b>At the head of ten</b> – that is to say, at the tenth.",
+   "h": "86b4bb0c"
+  },
+  "36b:16:1": {
+   "he": "מתני' שנסמית עינו - דהוי מום מובהק:",
+   "en": "<b>Mishna: Whose eye was blinded</b> – which is a distinct blemish.",
+   "h": "2edce03b"
+  },
+  "36b:16:2": {
+   "he": "בני הכנסת - שאינן חכמים:",
+   "en": "<b>Members of the synagogue</b> – who are not Sages.",
+   "h": "c050a47f"
+  },
+  "36b:17:1": {
+   "he": "גמ' בחוצה לארץ - שאינו ראוי להקריב ואפילו בזמן בית המקדש במס' תמורה (דף כא:):",
+   "en": "<b>Gemara: Outside the Land</b> – where it is not fit to be offered, even at the time of the Temple, in tractate Temura (21b).",
+   "h": "023bd9fd"
+  },
+  "36b:20:1": {
+   "he": "ספק - אמרה לי ר' ירמיה משמיה דרב ספק אמרה לי משמיה דשמואל:",
+   "en": "<b>A doubt</b> – Rabbi Yirmeya said it to me in the name of Rav, [or] perhaps he said it to me in the name of Shmuel.",
+   "h": "54e123fc"
+  },
+  "36b:20:2": {
+   "he": "שלשה מתירין את הבכור כו' - במומין מובהקין:",
+   "en": "<b>Three permit the firstborn, etc.</b> – with distinct blemishes.",
+   "h": "9c878f88"
+  },
+  "37a:1:1": {
+   "he": "לאפוקי מדרבי יוסי - דמתני':",
+   "en": "<b>To exclude [the opinion] of Rabbi Yosei</b> – of the mishna.",
+   "h": "a6cc6728"
+  },
+  "37a:1:2": {
+   "he": "במקום שאין חכם - הא יש חכם הוא לבדו מתירו:",
+   "en": "<b>In a place where there is no Sage</b> – but [where] there is a Sage, he alone permits it.",
+   "h": "6dbf6075"
+  },
+  "37a:2:1": {
+   "he": "כגון מאן - הוי אותו חכם:",
+   "en": "<b>Such as whom?</b> – is that Sage?",
+   "h": "8adfc900"
+  },
+  "37a:2:2": {
+   "he": "מכלל דהני תרי כל דהו - בתמיה. כלומר אפי' עמי הארץ השנים ועמי הארץ היאך ראויין להצטרף:",
+   "en": "<b>By implication these two are anyone?</b> – as a question. That is to say, even [if] the two are <i>amei ha'aretz</i>; and <i>amei ha'aretz</i>, how are they fit to be joined?",
+   "h": "89d5fb31"
+  },
+  "37a:2:3": {
+   "he": "דמסברי להו - טעמי הלכות נדרים וסברי ואותו חכם ילמד את השנים:",
+   "en": "<b>For they explain to them</b> – the reasons of the laws of vows, and they understand; and that Sage will teach the two.",
+   "h": "14155fa9"
+  },
+  "37a:3:1": {
+   "he": "מהו דתימא - הא קיימא לן במסכת גיטין (דף סז.) רבי יוסי נימוקו עמו ותיהוי הלכתא כוותיה:",
+   "en": "<b>Lest you say</b> – but we hold in tractate Gittin (67a): Rabbi Yosei – his reasoning is with him; and let the <i>halakha</i> follow him.",
+   "h": "52a623b2"
+  },
+  "37a:3:2": {
+   "he": "נימוקו - טעמו. שהיה מביא טעם לדבריו כל שעה:",
+   "en": "<b>His reasoning</b> – his reason; that he would bring a reason for his words at all times.",
+   "h": "ca2f9165"
+  },
+  "37a:4:1": {
+   "he": "תפשוט מהא - דאמר רב חננאל משמיה דרב אין הלכה כר' יוסי תפשוט דהך קמייתא דאמר רב יהודה לעיל ספק משמיה דרב ספק משמיה דשמואל ג' מתירין את הבכור תפשוט משמיה דשמואל איתמר דאי משמיה דרב תרתי למה ליה למימר לרב תרתי זימני דשלשה מתירין את הבכור ואין הלכה כר' יוסי:",
+   "en": "<b>Resolve from this</b> – that Rav Ḥananel said in the name of Rav: \"the <i>halakha</i> does not follow Rabbi Yosei\" – resolve that first [statement] that Rav Yehuda said above, \"perhaps in the name of Rav, perhaps in the name of Shmuel: three permit the firstborn\" – resolve [that] it was stated in the name of Shmuel. For if in the name of Rav, why would Rav need to say two [things], twice, \"three permit the firstborn\" and \"the <i>halakha</i> does not follow Rabbi Yosei\"?",
+   "h": "c8eee064"
+  },
+  "37a:6:1": {
+   "he": "מתני' השוחט את הבכור - ומכר מבשרו:",
+   "en": "<b>Mishna: One who slaughters the firstborn</b> – and sold some of its meat:",
+   "h": "487c470a"
+  },
+  "37a:6:2": {
+   "he": "ונודע שלא הראהו - לחכם:",
+   "en": "<b>And it became known that he did not show it</b> – to a Sage.",
+   "h": "460ecb4c"
+  },
+  "37a:6:3": {
+   "he": "מה שאכלו - הלוקחים אכלו:",
+   "en": "<b>What they ate</b> – the buyers ate.",
+   "h": "c1402adf"
+  },
+  "37a:6:4": {
+   "he": "ויחזיר להם הדמים - משום קנס דאיסור ספק הוי:",
+   "en": "<b>And he shall return the money to them</b> – because of a penalty, for it is a prohibition of doubt.",
+   "h": "acfd5b27"
+  },
+  "37a:6:5": {
+   "he": "הבשר יקבר - דבכור תם אסור בהנאה:",
+   "en": "<b>The meat shall be buried</b> – for an unblemished firstborn is forbidden for benefit.",
+   "h": "76403b2d"
+  },
+  "37a:7:1": {
+   "he": "מכרוהו - הלוקחים לעובדי כוכבים הואיל ולא גרם להו איסורא ישלמו לו דמי בשר טריפה בזול והוא יחזיר להם המותר:",
+   "en": "<b>They sold it</b> – the buyers, to gentiles: since he did not cause them a prohibition, they shall pay him the price of <i>tereifa</i> meat cheaply, and he shall return the remainder to them.",
+   "h": "7cec79a2"
+  },
+  "37a:9:1": {
+   "he": "גמ' קצה - מואסת כמו ואקוץ בם (ויקרא כ):",
+   "en": "<b>Loathes</b> – is disgusted, as in \"and I loathed them\" (Leviticus 20:23).",
+   "h": "37dbad37"
+  },
+  "37a:9:2": {
+   "he": "יחזיר להם כל הדמים - דכל מה שאכלו אינו נהנה להם משעה שנודע להם:",
+   "en": "<b>He shall return all the money to them</b> – for all that they ate did not benefit them, from the time that it became known to them.",
+   "h": "5e8cc2b7"
+  },
+  "37a:9:3": {
+   "he": "ינכה - והוא יטול קצת בתמיה:",
+   "en": "<b>He shall deduct</b> – and he shall take a little? As a question.",
+   "h": "a5e37622"
+  },
+  "37a:10:1": {
+   "he": "ולימא ליה - ישראל לכהן שמכר מה אפסדתך הלא אם היה הבשר בידך היה טעון קבורה שהרי תם שחטתו:",
+   "en": "<b>And let him say to him</b> – the Jew to the <i>kohen</i> who sold: \"What did I cause you to lose? If the meat were in your hand, it would require burial, for you slaughtered an unblemished one.\"",
+   "h": "fb344ef9"
+  },
+  "37a:11:1": {
+   "he": "כגון דזבין ליה - כהן השוחט מקום המום לישראל:",
+   "en": "<b>For example, where he sold him</b> – the slaughtering <i>kohen</i> [sold] the place of the blemish to the Jew.",
+   "h": "00d340ae"
+  },
+  "37a:11:2": {
+   "he": "דאמר ליה - כהן אם היה בידי הוה מחזינא ליה כמו שהוא שחוט:",
+   "en": "<b>For he says to him</b> – the <i>kohen</i>: \"If it were in my hand, I would show it as it is, slaughtered.\"",
+   "h": "27328d27"
+  },
+  "37a:11:3": {
+   "he": "כר' יהודה - דאמרינן בפרק עד כמה (לעיל בכורות כח.) השוחט את הבכור ואחר כך הראה את מומו רבי יהודה מתיר:",
+   "en": "<b>Like Rabbi Yehuda</b> – for we say in the chapter \"For how long\" (above, Bekhorot 28a): one who slaughters the firstborn and afterward showed its blemish – Rabbi Yehuda permits.",
+   "h": "f57f1114"
+  },
+  "37a:12:1": {
+   "he": "טבלים - אמאי יטול קצת לימא ליה מוכר ללוקח אי לאו דאכלתנהו הוה מתקננא להו:",
+   "en": "<b>Untithed produce</b> – why shall he take a little? Let the seller say to the buyer: \"Had you not eaten them, I would have rectified them.\"",
+   "h": "34c3d0d0"
+  },
+  "37a:12:2": {
+   "he": "יין נסך - אמאי יטול קצת. [ומשני] כגון דלא זבין ליה יין נסך גופיה אלא עירבו עם יין כשר ומכרן לימא ליה אי הדרתיה ניהלי הוה מזביננא ליה לעובדי כוכבים חוץ מדמי יין נסך שבו:",
+   "en": "<b>Libation wine</b> – why shall he take a little? [And he answers:] For example, where he did not sell him the libation wine itself, but mixed it with valid wine and sold them: let him say to him, \"If you had returned it to me, I would have sold it to gentiles, except the price of the libation wine in it.\"",
+   "h": "0f0d76a7"
+  },
+  "37a:15:1": {
+   "he": "מתני' על אלו מומין:",
+   "en": "Mishna: For these blemishes [one may slaughter the firstborn].",
+   "h": "3e0cf2f1"
+  },
+  "37a:15:2": {
+   "he": "החסחוס - תנוך האוזן שקורין טנדרי\"ן:",
+   "en": "<b>The cartilage</b> – the lobe of the ear, which they call (Old French: <i>tendron</i>).",
+   "h": "a32e9a5b"
+  },
+  "37a:15:3": {
+   "he": "אבל לא מן העור - דהדר בריא ולא הוי מומא. והאי עור היינו אליה רכה של אוזן:",
+   "en": "<b>But not from the skin</b> – for it becomes healthy again, and it is not a blemish. And this skin is the soft fatty part of the ear.",
+   "h": "58a7d573"
+  },
+  "37a:15:4": {
+   "he": "פגימה אינה בלא חסרון אבל סדק משמע נמי בלא חסרון:",
+   "en": "A notch is not without diminution; but a split implies even without diminution.",
+   "h": "af108c4f"
+  },
+  "37a:15:5": {
+   "he": "נפרכת - כשממשמשין בה:",
+   "en": "<b>Crumbles</b> – when they feel it.",
+   "h": "1f576e54"
+  },
+  "37a:16:1": {
+   "he": "גמ' ואמאי פסח ועור כתיב - שישחוט בכור עליהן ומידי אחרינא לא דכתיב וכי יהיה בו מום פסח ועור וסמיך ליה בשעריך תאכלנו דהיינו בלא הקרבה:",
+   "en": "<b>Gemara: And why? \"Lame or blind\" is written</b> – that he may slaughter a firstborn on account of them, and nothing else; as it is written, \"and if there be any blemish therein, lame or blind\" (Deuteronomy 15:21), and juxtaposed to it, \"you shall eat it within your gates,\" that is, without offering.",
+   "h": "e0ab6349"
+  },
+  "37a:17:1": {
+   "he": "ומשני כתיב נמי כי יהיה בו מום - דמשמע נמי מומין אחריני:",
+   "en": "<b>And he answers: It is also written \"if there be any blemish therein\"</b> – which also implies other blemishes.",
+   "h": "33fb12bc"
+  },
+  "37a:19:1": {
+   "he": "ובטל נמי ממלאכתו - כגון פסח בטל מהילוך ועור בטל מראייה:",
+   "en": "<b>And it is also idle from its function</b> – such as lame, idle from walking, and blind, idle from seeing.",
+   "h": "a1cc2b91"
+  },
+  "37a:19:2": {
+   "he": "אלמה תנן נפגמה אזנו - הוי מום הא אינה בטילה משמיעה:",
+   "en": "<b>Why did we learn \"its ear was notched\"?</b> – it is a blemish; but it is not idle from hearing.",
+   "h": "cd7e71d7"
+  },
+  "37a:20:1": {
+   "he": "ריבויא היא - דכתיב כל ולא דרשינן ליה בכלל ופרט:",
+   "en": "<b>It is an inclusion</b> – for \"any\" is written, and we do not expound it as a general category and detail.",
+   "h": "29fc7c5d"
+  },
+  "37a:20:2": {
+   "he": "אי הכי - דריבויא הוא מומין שבסתר נשחוט נמי עלייהו:",
+   "en": "<b>If so</b> – that it is an inclusion, let him also slaughter on account of hidden blemishes.",
+   "h": "908c8a31"
+  },
+  "37a:20:3": {
+   "he": "חוטין - יינצב\"ש:",
+   "en": "<b>Ridges</b> – (Old French: <i>gencives</i>).",
+   "h": "47d8ebd6"
+  },
+  "37a:20:4": {
+   "he": "חיצונות - שבאמצע הפה:",
+   "en": "<b>Outer ones</b> – that are in the middle of the mouth.",
+   "h": "4838f3ca"
+  },
+  "37a:20:5": {
+   "he": "שנפגמו - שחסרו מעט:",
+   "en": "<b>That were notched</b> – that were diminished a little.",
+   "h": "07cdf0e0"
+  },
+  "37a:20:6": {
+   "he": "שנגממו - שנחתכו בסכין ברוחבו ולא חיסרו אלא כעין סדק:",
+   "en": "<b>That were cut</b> – that were cut with a knife across their width, and nothing was diminished, but like a split.",
+   "h": "d951fdea"
+  },
+  "37a:20:7": {
+   "he": "הפנימיות - מונשליר\"ש:",
+   "en": "<b>The inner ones</b> – (Old French: <span lang=\"he\" dir=\"rtl\">מונשליר\"ש</span>).",
+   "h": "6282438b"
+  },
+  "37b:1:1": {
+   "he": "מום רע לא מיקרי - אלא בגלוי שמנוולו:",
+   "en": "<b>It is not called an evil blemish</b> – except [when it is] visible, so that it disfigures it.",
+   "h": "2de24a8e"
+  },
+  "37b:1:2": {
+   "he": "אי הכי - דכל מום ריבויא הוא:",
+   "en": "<b>If so</b> – that \"any blemish\" is an inclusion:",
+   "h": "e1f1d4c2"
+  },
+  "37b:2:1": {
+   "he": "השתא מיפרק לא פרקינן עלייהו - פסולי המוקדשין:",
+   "en": "<b>Now, we do not redeem on account of them</b> – disqualified consecrated animals;",
+   "h": "65c9e21b"
+  },
+  "37b:2:2": {
+   "he": "מישחט שחיטנה עלייהו - בכור בחוץ:",
+   "en": "<b>Shall we slaughter on account of them?</b> – a firstborn outside.",
+   "h": "db0a312a"
+  },
+  "37b:3:1": {
+   "he": "כשהוא אומר - פסוק אחר ואם בבהמה הטמאה ופדה בערכך:",
+   "en": "<b>When it says</b> – another verse: \"and if it be of a non-kosher animal… then he shall redeem it according to your valuation\" (Leviticus 27:27).",
+   "h": "ff977cde"
+  },
+  "37b:5:1": {
+   "he": "אם כן - דבעל מום עובר נמי נפדין פסח ועור מאי אהני ליה דמשמע מומין קבועין ולא עוברין:",
+   "en": "<b>If so</b> – that with a passing blemish too they are redeemed, what does \"lame or blind\" accomplish for him? For it implies permanent blemishes and not passing ones.",
+   "h": "0e71adef"
+  },
+  "37b:6:1": {
+   "he": "בידי שמים - שנולד עמו:",
+   "en": "<b>By the hands of Heaven</b> – that was born with it.",
+   "h": "d093667e"
+  },
+  "37b:7:1": {
+   "he": "שתחגור - שתעכב בה צפורן אם בודקין כבדיקת סכין:",
+   "en": "<b>That catches</b> – that a fingernail catches in it, if they check [it] as the checking of a knife.",
+   "h": "a109ffe8"
+  },
+  "37b:9:1": {
+   "he": "אלא דתנא קמא ור' יוסי - דכרשינה אינה גדולה מעדשה אלא מעט:",
+   "en": "<b>Rather, the first <i>tanna</i> and Rabbi Yosei</b> – for a vetch is larger than a lentil only a little.",
+   "h": "3cd888e1"
+  },
+  "37b:10:1": {
+   "he": "הסול - קיסם שראשו חד שקורין ברוק\"א:",
+   "en": "<b>The awl</b> – a sliver whose tip is sharp, which they call (Old French: <i>broche</i>).",
+   "h": "4f61b53d"
+  },
+  "37b:10:2": {
+   "he": "סירא - קוץ:",
+   "en": "<b>A thorn</b> – a thorn.",
+   "h": "ab31f1e6"
+  },
+  "37b:10:3": {
+   "he": "מקדח - טריבל\"א:",
+   "en": "<b>A drill</b> – (Old French: <span lang=\"he\" dir=\"rtl\">טריבל\"א</span>).",
+   "h": "81f605ac"
+  },
+  "37b:10:4": {
+   "he": "מכתב - עט ברזל:",
+   "en": "<b>A stylus</b> – an iron pen.",
+   "h": "b2a3ab43"
+  },
+  "37b:11:1": {
+   "he": "אף כל של מתכת - ובפ\"ק דקדושין מפרש פלוגתייהו דרבי דריש כללי ופרטי ור' יוסי דריש ריבויי ומיעוטי:",
+   "en": "<b>So too anything of metal</b> – and in the first chapter of Kiddushin it explains their dispute: that Rabbi expounds general categories and details, and Rabbi Yosei expounds inclusions and exclusions.",
+   "h": "cbbc73ee"
+  },
+  "37b:12:1": {
+   "he": "בריבי - אדם גדול:",
+   "en": "<b>Son of my master</b> – a great man.",
+   "h": "e4faf05e"
+  },
+  "37b:13:1": {
+   "he": "במילת - אליה:",
+   "en": "<b>In the soft part</b> – the fatty part.",
+   "h": "df1913e0"
+  },
+  "37b:13:2": {
+   "he": "היאך הוא עושה בעל מום - הא הדר בריא:",
+   "en": "<b>How does it make it blemished?</b> – but it becomes healthy again!",
+   "h": "6de66509"
+  },
+  "37b:13:3": {
+   "he": "הא אין רוצעין - בניחותא. הא ודאי אין רוצעין אלא בגובה של אוזן שהוא סחוס ומכל מקום קשיא דקתני הכא דמן הרציעה נעשה בעל מום וקאמר רבי יוסי ברבי יהודה דרציעה ישנה במחט דלא הוי כעדשה:",
+   "en": "<b>But one does not pierce</b> – in a supportive manner. Certainly one pierces only at the top of the ear, which is cartilage. And in any case it is difficult; for it teaches here that from piercing it becomes blemished, and Rabbi Yosei, son of Rabbi Yehuda, says that piercing is with a needle, which is not like a lentil.",
+   "h": "531f1d40"
+  },
+  "37b:14:1": {
+   "he": "כאן לשחוט כאן לפסול - יש מומין הרבה בבכור שפוסלים אותו ליקרב על גבי מזבח ואין מכשירין אותו לישחט כדתנן אלו שאין שוחטין עליהן לא במקדש ולא במדינה כו':",
+   "en": "<b>Here for slaughter, there for disqualification</b> – there are many blemishes in a firstborn that disqualify it from being offered on the altar and do not render it fit to be slaughtered, as we learned: \"these are the ones on account of which one may not slaughter, neither in the Temple nor in the country, etc.\"",
+   "h": "f8d239a4"
+  },
+  "37b:15:1": {
+   "he": "הינדא - בלשון זה היו מכירין ובלשון לע\"ז ויצ\"א:",
+   "en": "<b><i>Hinda</i></b> – in this language they knew it; and in Old French, (Old French: <span lang=\"he\" dir=\"rtl\">ויצ\"א</span>).",
+   "h": "61c04205"
+  },
+  "37b:16:1": {
+   "he": "כרשינה - העומד בנקב בדוחק ואע\"פ שאינה נכנסת (עמו) ויוצאת בו הוי מום או דלמא לא הוי מום עד שיהא הנקב רחב שכרשינה תהא נכנסת ויוצאת בו:",
+   "en": "<b>A vetch</b> – that stands in the hole tightly, even though it does not enter and exit (with it): is it a blemish? Or perhaps it is not a blemish until the hole is wide, so that a vetch enters and exits through it?",
+   "h": "fd019c7a"
+  },
+  "37b:16:2": {
+   "he": "כיוצא בה שמעתי - מסיפא נפקא לן דקאמר מקדח וחיסומו שנינו דהיינו נכנס ויוצא:",
+   "en": "<b>Something like it I heard</b> – from the latter clause we derive it, for he says: \"we learned a drill and its stopping,\" which is entering and exiting.",
+   "h": "2ac22c63"
+  },
+  "37b:17:1": {
+   "he": "השדרה והגולגולת - שלימין מטמאין באהל ושאר עצמות אין מטמאין באהל וכמה יחסרו ולא יטמאו:",
+   "en": "<b>The spine and the skull</b> – whole, render impure in a tent; and other bones do not render impure in a tent. And how much must they be diminished so that they not render impure?",
+   "h": "49c8b31c"
+  },
+  "37b:18:1": {
+   "he": "ה\"ג ויתיב רב חסדא וקמיבעיא ליה ואיתמר רב ספרא אמר שמעתא א\"ל רב תחליפא לרב חסדא דהכי אתנייה שמואל:",
+   "en": "This is the reading: \"And Rav Ḥisda sat and raised the dilemma; and it was stated: Rav Safra said [it as] a teaching. Rav Taḥalifa said to Rav Ḥisda: So Shmuel taught it.\"",
+   "h": "e737d006"
+  },
+  "37b:19:1": {
+   "he": "וסימניך - שלא תטעה מי אמר שמעתא ומי מתניתא תני רב יהודה בר שמואל דאשכחן מקומות הרבה בש\"ס דאיירי רב שמואל בר יהודה בל' מתניתא תני רב שמואל בר יהודה במסכת ע\"ז רפואות דאין מעמידין (דף כח:):",
+   "en": "<b>And your mnemonic</b> – so that you not err [regarding] who said a teaching and who [taught] a <i>baraita</i>: \"Rav Yehuda bar Shmuel taught.\" For we find many places in the Talmud where Rav Shmuel bar Yehuda speaks in the language of a <i>baraita</i>: \"Rav Shmuel bar Yehuda taught,\" in tractate Avoda Zara, [regarding] remedies, [in the chapter] \"One may not station\" (Avoda Zara 28b).",
+   "h": "37234cc9"
+  },
+  "37b:20:1": {
+   "he": "וא\"ל - רב חסדא לרב תחליפא:",
+   "en": "<b>And he said to him</b> – Rav Ḥisda to Rav Taḥalifa.",
+   "h": "702b3ee8"
+  },
+  "37b:20:2": {
+   "he": "אם כן - דבית הלל כסלע אמר עשית ב\"ש וב\"ה אחד:",
+   "en": "<b>If so</b> – that Beit Hillel said \"like a <i>sela</i>,\" you have made Beit Shammai and Beit Hillel one.",
+   "h": "0b9c048f"
+  },
+  "37b:20:3": {
+   "he": "מאור - חלון שלא נעשה בידי אדם שנפל הכותל מאליו מעט בין בית לבית:",
+   "en": "<b>A light-opening</b> – a window that was not made by human hands, where the wall fell by itself a little between house and house.",
+   "h": "934d61a5"
+  },
+  "37b:20:4": {
+   "he": "שיעורו - להביא טומאה מבית זה לבית זה:",
+   "en": "<b>Its measure</b> – to bring impurity from this house to that house.",
+   "h": "b92c3f72"
+  },
+  "37b:20:5": {
+   "he": "כמלא אגרוף גדול - דכיון דלא נעשה בידי אדם בציר מהכי לא חשיב:",
+   "en": "<b>Like the fullness of a large fist</b> – for since it was not made by human hands, less than this is not significant.",
+   "h": "942a5965"
+  },
+  "37b:20:6": {
+   "he": "בן אבטיח - שם האיש בעל בשר:",
+   "en": "<b>Ben Avatiaḥ</b> – the name of a fleshy man.",
+   "h": "20788954"
+  },
+  "37b:20:7": {
+   "he": "וישנו - לאותו אגרוף:",
+   "en": "<b>And it is</b> – that fist.",
+   "h": "146db087"
+  },
+  "37b:21:1": {
+   "he": "של לשכה - שמונח בלשכה לקדוח את הצריך לבדק הבית:",
+   "en": "<b>Of the Chamber</b> – that lies in the Chamber to drill what is needed for Temple maintenance.",
+   "h": "34f034c2"
+  },
+  "37b:21:2": {
+   "he": "כפונדיון האיטלקי וכסלע נירונית - כלומר לזה ולזה דומה:",
+   "en": "<b>Like an Italian <i>pundyon</i> and like a Neronian <i>sela</i></b> – that is to say, it is similar to this and to that.",
+   "h": "915f5e8d"
+  },
+  "37b:21:3": {
+   "he": "וישנו - לאותו סלע ולאותו פונדיון:",
+   "en": "<b>And it is</b> – that <i>sela</i> and that <i>pundyon</i>.",
+   "h": "ce53e957"
+  }
+ },
+ "review": {
+  "37a:15:2": "Altfranzösisch טנדרי״ן als tendron gesetzt",
+  "37a:20:3": "Altfranzösisch יינצב״ש als gencives gesetzt",
+  "37a:20:7": "Altfranzösisch unsicher, hebräisch belassen",
+  "37b:10:1": "Altfranzösisch ברוק״א als broche gesetzt",
+  "37b:10:3": "Altfranzösisch unsicher, hebräisch belassen",
+  "37b:15:1": "Altfranzösisch unsicher, hebräisch belassen",
+  "36a:7:2": "lange Erklärung",
+  "36a:8:1": "lange Erklärung",
+  "36b:4:2": "zwei Fassungen",
+  "36b:11:1": "lange Erklärung",
+  "36a:19:1": "ohne Strich, als Fließtext",
+  "37a:15:1": "Mischna-Überschrift ohne Strich, ergänzt",
+  "37a:15:4": "ohne Strich, als Fließtext",
+  "37b:18:1": "Lesart („ה״ג“) ohne Strich",
+  "37b:19:1": "Merkwort (Rav Jehuda bar Schmuel / Rav Schmuel bar Jehuda)",
+  "37a:12:2": "Klammer [ומשני] im Hebräischen",
+  "37b:16:1": "Klammer (עמו) im Hebräischen"
+ }
+}
