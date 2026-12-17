@@ -1,0 +1,595 @@
+{
+ "work": "rashi",
+ "masechet": "pesachim",
+ "teil": 32,
+ "range": "64-65",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-17",
+ "source": {
+  "title": "Rashi on Pesachim",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "64a:1:1": {
+   "he": "קשיא מליקה אמליקה - דס\"ד בארבעה עשר קאמר וקתני דעבר אמליקה דומיא דשאר קרבנות ועוד דקא חשיב ליה כשחיטה:",
+   "en": "<b>Pinching contradicts pinching</b> – for it enters [our] mind that it speaks of the fourteenth, and it teaches that he transgresses for pinching, similar to other offerings; and further, that it considers it like slaughter.",
+   "h": "b0e977da"
+  },
+  "64a:2:1": {
+   "he": "ה\"ג ולטעמיך תיקשי לך היא גופא דקתני רישא לא אמרו אלא פסח בלבד - אבל אשאר קרבנות לא מחייב והדר תני אחד המולק ואחד המזה:",
+   "en": "<b>This is the reading: And according to your reasoning, the [<i>baraita</i>] itself is difficult for you, for it teaches in the first clause, \"they said [it] only regarding the Paschal offering alone\"</b> – but regarding other offerings he is not liable; and then it teaches, \"both one who pinches and one who sprinkles.\"",
+   "h": "4581093f"
+  },
+  "64a:3:1": {
+   "he": "אלא הא והא - תרוייהו הנך מתניתא רבי שמעון דמתני' דפטר אשאר קרבנות בארבעה עשר ומחייב עלייהו במועד:",
+   "en": "<b>Rather, both this and that</b> – both of these <i>baraitot</i> are Rabbi Shimon of the mishna, who exempts regarding other offerings on the fourteenth and holds liable for them during the festival.",
+   "h": "ee4c8edd"
+  },
+  "64a:3:2": {
+   "he": "מליקה אמליקה לא קשיא - קמייתא דפטר בארבעה עשר קאי כדתני בה בהדיא ותנא עוף והוא הדין לשאר זבחים אלא משום דאורחיה לעכוביה בו ביום אחר התמיד נקט ליה ורישא דמתניתא בתרייתא דקתני נמי לא אמרו אלא פסח בלבד רבי שמעון אמרה ואארבעה עשר קאי ואחד השוחט כו' דסיפא בחולו של מועד קאמר ואשמעינן חיובא לזורק ולמולק כשוחט דלא תימא שחיטה דווקא:",
+   "en": "<b>Pinching does not contradict pinching</b> – the first one, which exempts, refers to the fourteenth, as it explicitly teaches in it; and it taught a bird, and the same is true for other offerings; but because it is customary to delay it on that day after the daily offering, he mentioned it. And the first clause of the latter <i>baraita</i>, which also teaches \"they said [it] only regarding the Paschal offering alone,\" Rabbi Shimon said, and it refers to the fourteenth; and \"both one who slaughters, etc.\" of the latter clause he says regarding the intermediate days of the festival, and it teaches us liability for the one who sprinkles and the one who pinches like the one who slaughters, so that you not say only slaughter.",
+   "h": "e245e3ce"
+  },
+  "64a:4:1": {
+   "he": "תנאי היא - הני תרתי סתמי תנאי היא ואליבא דרבי שמעון מר מקיש הקטרה לעבודת הדם הואיל וישנו בהלנת אימורין ומר לית ליה האי היקישא דשחיטה קאמר רחמנא וזריקה דמתרביא בהדיא מדם זבחי אבל הקטרה לא:",
+   "en": "<b>It is [a dispute of] <i>tanna'im</i></b> – these two unattributed [<i>baraitot</i>] are [a dispute of] <i>tanna'im</i>, according to Rabbi Shimon: one master compares burning to the service of the blood, since it is subject to leaving the sacrificial portions overnight; and the other master does not hold this comparison; for the Merciful One spoke of slaughter, and sprinkling is explicitly included from \"the blood of My sacrifice,\" but burning is not.",
+   "h": "d7e23f98"
+  },
+  "64a:6:1": {
+   "he": "זבחי זבחי תרי זימני - תרי קראי כתיבי שקיל י' דחד מינייהו ושדי אאידך וקרי ביה זבח דהיינו פסח וקרי ביה זבחיי לשאר זבחים:",
+   "en": "<b>\"My sacrifice,\" \"My sacrifice,\" twice</b> – two verses are written; take the <i>yod</i> of one of them and put it on the other, and read in it \"sacrifice,\" which is the Paschal offering, and read in it \"My sacrifices,\" for other offerings.",
+   "h": "56eaa0be"
+  },
+  "64a:7:1": {
+   "he": "ואמאי פלגינהו רחמנא - ולא כתב זבחיי בחד קרא והכל במשמע בין בפסח בין בשאר זבחים:",
+   "en": "<b>And why did the Merciful One divide them?</b> – and did not write \"My sacrifices\" in one verse, and everything would be implied, both the Paschal offering and other offerings.",
+   "h": "2c7935bd"
+  },
+  "64a:7:2": {
+   "he": "לומר לך בזמן דאיכא זבח - דהיינו פסח בארבעה עשר לא מחייב אשאר זבחים:",
+   "en": "<b>To tell you: at the time when there is a sacrifice</b> – that is, the Paschal offering on the fourteenth, he is not liable for other offerings.",
+   "h": "baad608e"
+  },
+  "64a:8:1": {
+   "he": "הא סתמא פטור - מלא תשחט דאמרינן כל כמה דלא עקר שם פסח מיניה הוא פסח ושחטו בשאר ימות השנה ופסול ושחיטה שאינה ראויה היא:",
+   "en": "<b>But unspecified, he is exempt</b> – from \"you shall not slaughter\"; for we say: as long as he did not uproot the name \"Paschal offering\" from it, it is a Paschal offering; and he slaughtered it on the other days of the year, and it is disqualified, and it is a slaughter that is not fit.",
+   "h": "10e4b693"
+  },
+  "64a:9:1": {
+   "he": "בעי עקירה - ולא אמרינן סתמיה שלמים הוא ולשון בעיא הוא כלומר פשטינן לה מהכא או לא:",
+   "en": "<b>It requires uprooting</b> – and we do not say its unspecified state is a peace-offering. And it is an expression of a dilemma, that is to say: do we resolve it from here or not?",
+   "h": "cc4e0dbb"
+  },
+  "64a:10:1": {
+   "he": "מפי חבורה - כולם הודו בדבר זה לאוקומי מתני' דמשמע דבעי למעקר שם פסח מיניה כגון שהיו בעליו טמאין בארבעה עשר דסתמיה לשם פסח שני קאי מש\"ה בעי עקירה:",
+   "en": "<b>From the mouth of the group</b> – all of them agreed in this matter, to establish the mishna, which implies that one must uproot the name \"Paschal offering\" from it, for example, where its owners were impure on the fourteenth, so that its unspecified state stands for the sake of the second Passover; for this reason it requires uprooting.",
+   "h": "f1866c1c"
+  },
+  "64a:11:1": {
+   "he": "מתני' הפסח נשחט בשלש כיתות - פסחי צבור בין שהצבור מועטין ויכולין לישחט כולן בבת אחת מצוה ליחלק לשלש כיתות זו אחר זו:",
+   "en": "<b>Mishna: The Paschal offering is slaughtered in three groups</b> – communal Paschal offerings; even if the community is small and all of them can be slaughtered at once, it is a commandment to divide into three groups, one after the other.",
+   "h": "ab545e8f"
+  },
+  "64a:12:1": {
+   "he": "בזיכי זהב ובזיכי כסף - כפות גדולות לקבל בהן הדם:",
+   "en": "<b>Bowls of gold and bowls of silver</b> – large basins in which to receive the blood.",
+   "h": "37420a76"
+  },
+  "64a:12:2": {
+   "he": "שכולה כסף כו' - בגמ' מפרש טעמא:",
+   "en": "<b>That was entirely silver, etc.</b> – in the Gemara it explains the reason.",
+   "h": "d69103cc"
+  },
+  "64a:12:3": {
+   "he": "ולא היו לבזיכין שוליים - רחבין מלמטה אלא חדין תחתיהם כדי שלא יוכלו לישב על הקרקע:",
+   "en": "<b>And the bowls had no bases</b> – wide at the bottom, but sharp beneath them, so that they could not stand on the ground.",
+   "h": "f2c23ac2"
+  },
+  "64a:12:4": {
+   "he": "שמא יניחום - כהנים על גבי קרקע עד שיקבלו דם אחר מחמת שהן מרובין וישכחום ויקרוש הדם ולא יהא ראוי לזרוק:",
+   "en": "<b>Lest they set them down</b> – the <i>kohanim</i>, on the ground, until they receive other blood, because they are many; and they would forget them, and the blood would congeal and not be fit to sprinkle.",
+   "h": "3acd84a1"
+  },
+  "64a:13:1": {
+   "he": "שחט ישראל - אם ירצה שהשחיטה כשירה בזרים בכל הקרבנות:",
+   "en": "<b>An Israelite slaughtered</b> – if he wishes; for slaughter by non-priests is fit for all offerings.",
+   "h": "ff90594a"
+  },
+  "64a:13:2": {
+   "he": "וקיבל כהן - הדם בבזך מצואר הטלה:",
+   "en": "<b>And a <i>kohen</i> received</b> – the blood in a bowl from the neck of the lamb.",
+   "h": "7f771bd9"
+  },
+  "64a:13:3": {
+   "he": "נותנו לחבירו - שהרי בשורה הן עומדים עד המזבח:",
+   "en": "<b>He gives it to his fellow</b> – for they stand in a row up to the altar.",
+   "h": "eafe0411"
+  },
+  "64a:13:4": {
+   "he": "מקבל את המלא - מיד הנותנו לו ומחזיר את הריקן שחזר אליו מיד כהן הזורק:",
+   "en": "<b>He receives the full one</b> – from the hand of the one who gives it to him, and returns the empty one that came back to him from the hand of the <i>kohen</i> who sprinkles.",
+   "h": "8cd2eada"
+  },
+  "64a:13:5": {
+   "he": "זריקה אחת - בבזך עצמו זורק ולא מתנה באצבע שאין לך קרבן טעון אצבע אלא חטאת לבדה כדכתיב באצבעו:",
+   "en": "<b>One sprinkling</b> – he sprinkles with the bowl itself, and not a placement with the finger; for no offering requires the finger except the sin-offering alone, as it is written, \"with his finger.\"",
+   "h": "f3c5c405"
+  },
+  "64a:13:6": {
+   "he": "כנגד היסוד - ברוחות שבמזבח שהיה יסוד תחתיהן וזורק לזקיפתו של מזבח והוא נופל ליסוד ולפי שאין היסוד מקיף את המזבח אלא את הצפון ואת המערב כדתנן במסכת מדות (פ\"ג משנה א) לכך הוצרך לומר כנגד היסוד:",
+   "en": "<b>Opposite the base</b> – on the sides of the altar beneath which there was a base; and he sprinkles on the upright wall of the altar, and it falls to the base. And because the base does not surround the altar, but only the north and the west, as we learned in tractate Middot (3:1), therefore it needed to say \"opposite the base.\"",
+   "h": "00e6dd9a"
+  },
+  "64a:14:1": {
+   "he": "כך מעשה השניה ושלישית - הכל כאשר אמרנו:",
+   "en": "<b>So was the procedure of the second and third</b> – everything as we said.",
+   "h": "7347489b"
+  },
+  "64a:14:2": {
+   "he": "קראו את ההלל - אכל כיתות קאי:",
+   "en": "<b>They recited <i>Hallel</i></b> – it refers to all the groups.",
+   "h": "81a85478"
+  },
+  "64a:14:3": {
+   "he": "אם גמרו שנו - כשהיו מתחילין לשחוט מתחילין לקרות ואם רבו הפסחים ומשך זמן שחיטתן עד שגמרו ועדיין רבים שוחטין חוזרין וקורין שניה:",
+   "en": "<b>If they finished, they repeated</b> – when they began to slaughter, they began to recite; and if the Paschal offerings were many, and the time of their slaughter extended until they finished, and many were still slaughtering, they again recited a second time.",
+   "h": "a127797d"
+  },
+  "64a:14:4": {
+   "he": "ואם שנו - ועדיין לא גמרה שחיטת פסחי אותה כת שילשו וכן השניה וכן השלישית ואע\"פ שלא אירע מעולם ששילשו לפי שהיו שם כהנים מרובין ומהירין במלאכתן:",
+   "en": "<b>And if they repeated</b> – and the slaughter of the Paschal offerings of that group was not yet finished, they recited it a third time; and likewise the second and likewise the third. And even though it never happened that they recited a third time, because there were many <i>kohanim</i> there, quick in their work.",
+   "h": "67616b5e"
+  },
+  "64a:14:5": {
+   "he": "לא הגיעו לאהבתי - אפילו פעם ראשון:",
+   "en": "<b>They did not reach \"I love\"</b> – even the first time.",
+   "h": "a7b96968"
+  },
+  "64a:15:1": {
+   "he": "אלא שהכהנים מדיחין העזרה - שאמת המים מהלכת בעזרה וכשהן רוצין להדיח העזרה פוקקין את נקב יציאתה והמים פושטין והולכין על גדותיה ומדיחין את כל העזרה שרצפה של שיש היתה כולה ואחר כך פותחין הנקב והמים יוצאים ובערב הפסח מתוך שהדמים מרובים היו מדיחין אותה והכהנים היו מדיחין אותה בשבת שלא ברצון חכמים:",
+   "en": "<b>Except that the <i>kohanim</i> rinse the courtyard</b> – for a channel of water ran through the courtyard; and when they wanted to rinse the courtyard, they stopped up its outlet, and the water spread out and went over its banks and rinsed the whole courtyard, for its floor was entirely marble; and afterward they opened the outlet and the water went out. And on the eve of Passover, since the blood was abundant, they would rinse it; and the <i>kohanim</i> would rinse it on Shabbat without the consent of the Sages.",
+   "h": "7e58ec2b"
+  },
+  "64a:15:2": {
+   "he": "מדם התערובות - המוטל על הרצפה וטעמא מפרש בגמרא:",
+   "en": "<b>From the blood of the mixtures</b> – which lies on the floor; and the reason it explains in the Gemara.",
+   "h": "d6196098"
+  },
+  "64a:16:1": {
+   "he": "אונקליות - מסמרים שראשיהן כפופין למעלה קרוק\"ש (ווים, אנקולים) בלע\"ז:",
+   "en": "<b>Hooks</b> – nails whose heads are bent upward, (Old French: <i>crocs</i>) (hooks).",
+   "h": "b2cd2930"
+  },
+  "64a:16:2": {
+   "he": "בעמודין - אלו עמודין קטנים הרבה וקרויין ננסין כדאמרינן במס' תמיד (פ\"ג משנה ה') דתנן בית המטבחיים היה לצפונו של מזבח ועליו שמונה עמודין וקרויין ננסין וקורות של ארז על גביהן ואונקליות של ברזל היו קבועין בהן ושלשה סדרים שבהן תולין ומפשיטין:",
+   "en": "<b>On the pillars</b> – these are many small pillars, and they are called dwarfs, as we say in tractate Tamid (3:5); for we learned: the slaughterhouse was to the north of the altar, and on it were eight pillars, and they are called dwarfs, and cedar beams on top of them, and iron hooks were fixed in them, and three rows on which they hang and flay.",
+   "h": "dbef9c7c"
+  },
+  "64a:16:3": {
+   "he": "קבועים - בעזרה במקום בית המטבחיים:",
+   "en": "<b>Fixed</b> – in the courtyard, in the place of the slaughterhouse.",
+   "h": "7bbe402d"
+  },
+  "64a:16:4": {
+   "he": "חלקין - מחולקין מפוצלות קליפתן:",
+   "en": "<b>Smooth</b> – stripped, their bark peeled off.",
+   "h": "9387011d"
+  },
+  "64b:1:1": {
+   "he": "שחל להיות בשבת - ואינו יכול לתקן המקלות:",
+   "en": "<b>That fell on Shabbat</b> – and he cannot prepare the staves.",
+   "h": "dfcd87ee"
+  },
+  "64b:1:2": {
+   "he": "ידו על כתף חבירו - ותולה אותו בגידי ארכובותיו בזרועו:",
+   "en": "<b>His hand on his fellow's shoulder</b> – and he hangs it by the tendons of its knees on his arm.",
+   "h": "b98df481"
+  },
+  "64b:1:3": {
+   "he": "במגיס - קערה:",
+   "en": "<b>In a tray</b> – a bowl.",
+   "h": "4f079908"
+  },
+  "64b:2:1": {
+   "he": "וישבה לה בהר הבית - בשבת קאמר שלא היו יכולין להוליך פסחיהן לבתיהן:",
+   "en": "<b>And it sat on the Temple Mount</b> – he speaks of Shabbat, when they could not take their Paschal offerings to their homes.",
+   "h": "7ae26d33"
+  },
+  "64b:2:2": {
+   "he": "בחיל - לפני הסורג הוא בין הסורג לחומת עזרת נשים בתחלת עליית ההר:",
+   "en": "<b>In the rampart</b> – it is before the lattice, between the lattice and the wall of the Women's Courtyard, at the beginning of the ascent of the mountain.",
+   "h": "aedbdfc1"
+  },
+  "64b:3:1": {
+   "he": "גמ' שלשים בכל כת וכת - קהל עשרה ועדה עשרה וישראל עשרה:",
+   "en": "<b>Gemara: Thirty in each group</b> – \"assembly,\" ten; \"congregation,\" ten; and \"Israel,\" ten.",
+   "h": "b197f2c8"
+  },
+  "64b:3:2": {
+   "he": "מספקא ליה - דילמא בבת אחת צוה לשוחטו ויהיו בה שלשים:",
+   "en": "<b>He is in doubt</b> – perhaps He commanded to slaughter it at once, and there should be thirty in it;",
+   "h": "83dda0b8"
+  },
+  "64b:4:1": {
+   "he": "או בזה אחר זה - שלש כתות של עשרה עשרה הלכך שלש כתות בעינן דילמא בזה אחר זה קאמר ושל שלשים בעינן דילמא בבת אחת קאמר ואינו יכול לשוחטו בפחות משלשים:",
+   "en": "<b>Or one after another</b> – three groups of ten each. Therefore we require three groups, perhaps it means one after another; and we require [a group] of thirty, perhaps it means at once; and he cannot slaughter it with fewer than thirty.",
+   "h": "30bcac76"
+  },
+  "64b:4:2": {
+   "he": "בנ' סגי עיילי שלשים - ברישא ושוחטים פסחיהן ונפקי עשרה מינייהו ועיילי י' חדשים דאי בהדדי קאמר הא איכא ואי שלש כתות קאמר הא איכא:",
+   "en": "<b>With fifty it suffices: thirty enter</b> – first, and slaughter their Paschal offerings; and ten of them go out, and ten new ones enter. For if it means together, there is [such]; and if it means three groups, there is [such].",
+   "h": "7da47906"
+  },
+  "64b:5:1": {
+   "he": "ננעלין תנן - מאליהן ומעשה נסים:",
+   "en": "<b>\"Are locked,\" we learned</b> – by themselves, and it is a miracle.",
+   "h": "935934f4"
+  },
+  "64b:6:1": {
+   "he": "סמכינן אניסא - וכל זמן שאין ננעלין מאליהן מניחין אותם ליכנס ולא חיישינן דלמא עיילי כולהו ואין כאן שלש כיתות:",
+   "en": "<b>We rely on the miracle</b> – and as long as they are not locked by themselves, they let them enter; and we are not concerned lest all of them enter and there are not three groups here.",
+   "h": "d664014d"
+  },
+  "64b:7:1": {
+   "he": "חס ושלום כו' - במסכת עדיות תנן ארבעה דברים העיד עקביא בן מהללאל כו' וקתני התם הוא היה אומר אין משקין לא את הגיורת ולא את המשוחררת אמרו לו מעשה בכרכמית שפחה שהיתה בירושלים והשקוה שמעיה ואבטליון אמר להם דוגמא השקוה דומין לה היו אותן שהשקוה ונידוהו אמר רבי יהודה חס ושלום שעקביא נתנדה שאין עזרה ננעלת כו' כשהיתה ננעלת על כל אדם בערבי פסחים שהקהל גדול ורב אין בהם אחד בחכמה וביראת חטא כעקביא:",
+   "en": "<b>Heaven forbid, etc.</b> – in tractate Eduyot we learned: Akavya ben Mahalalel testified about four matters, etc.; and it teaches there: he would say, one does not give [the bitter water] to drink either to a convert or to a freed maidservant. They said to him: there was an incident with Karkemit, a maidservant who was in Jerusalem, and Shemaya and Avtalyon gave her to drink. He said to them: they gave her to drink as a show; those who gave her to drink were like her. And they excommunicated him. Rabbi Yehuda said: Heaven forbid that Akavya was excommunicated; for the courtyard was not locked, etc. – when it was locked on every person on the eves of Passover, when the community was great and numerous, there was not one among them in wisdom and fear of sin like Akavya.",
+   "h": "00272143"
+  },
+  "64b:8:1": {
+   "he": "פסח מעוכין - על שם שנתמעך:",
+   "en": "<b>The Passover of the crushed</b> – because it was crushed.",
+   "h": "bb4e7188"
+  },
+  "64b:9:1": {
+   "he": "פסח מעובין - עב על שם שהעם רב:",
+   "en": "<b>The Passover of the dense</b> – thick, because the people were numerous.",
+   "h": "4a1451af"
+  },
+  "64b:10:1": {
+   "he": "והקטירו - משמע לבדן שלא יערב חלבים של קרבן זה בחלבים של קרבן אחר:",
+   "en": "<b>\"And he shall burn them\"</b> – implies by themselves, that he not mix the fats of this offering with the fats of another offering.",
+   "h": "bd9ec0a2"
+  },
+  "64b:11:1": {
+   "he": "שיהא כולו כאחד - כל האימורין של קרבן:",
+   "en": "<b>That it all be as one</b> – all the sacrificial portions of an offering.",
+   "h": "b68fa790"
+  },
+  "64b:11:2": {
+   "he": "תפיסה בעלמא - תופס כוליא ומראה לשליח והוא נותן פול או אבן כנגדה:",
+   "en": "<b>A mere taking</b> – he takes a kidney and shows it to the agent, and he gives a bean or a stone corresponding to it.",
+   "h": "e341f115"
+  },
+  "64b:12:1": {
+   "he": "מאי טעמא - שורה שכולה כסף כסף:",
+   "en": "<b>What is the reason?</b> – a row that is entirely silver, silver.",
+   "h": "1ad6b7fb"
+  },
+  "64b:12:2": {
+   "he": "אי נימא דילמא - כשהוא מחזיר הריקן ומקבל המלא זימנין דמחזיר ריקן של זהב ומקבל מלא של כסף והוה ליה מורידין בקודש:",
+   "en": "<b>If we say perhaps</b> – when he returns the empty one and receives the full one, sometimes he will return an empty gold one and receive a full silver one, and it is lowering [the level] in sanctity.",
+   "h": "a51ee6fb"
+  },
+  "64b:13:1": {
+   "he": "חוץ מבזיכי לבונה של לחם הפנים - שהיו מניחין אותן אצל הלחם על השולחן והתקינו להם מושב שוליים רחב כדי שלא יסמכו על הלחם שאצלם ויפרסו דופנותיו שהיה עשוי דפנות כמין תיבה פרוצה שני רוחותיה:",
+   "en": "<b>Except for the bowls of frankincense of the showbread</b> – which they would place next to the bread on the table; and they instituted for them a wide base to sit on, so that they not lean on the bread next to them and its walls break open; for it was made with walls like a box, open on two of its sides.",
+   "h": "598004f8"
+  },
+  "64b:14:1": {
+   "he": "מקבלה ואילך כו' - דכתיב ושחט את בן הבקר והקריבו בני אהרן וגו' ואמר מר במסכת חגיגה (דף יא.) והקריבו זו קבלת הדם לימד על הקבלה שטעונה כהונה:",
+   "en": "<b>From receiving onward, etc.</b> – as it is written, \"and he shall slaughter the young bull, and the sons of Aaron shall bring,\" etc.; and the master said in tractate Ḥagiga (11a): \"and they shall bring\" – this is the receiving of the blood; it taught regarding receiving that it requires priesthood.",
+   "h": "7a128510"
+  },
+  "64b:15:1": {
+   "he": "שמעת מינה הולכה שלא ברגל - כי הא הויא הולכה ופלוגתא היא בשילהי פרק קמא דזבחים (דף יד:) ארבע עבודות נאמרו בדם שחיטה וקבלה והולכה וזריקה קבלה והולכה מוהקריבו נפקי בשילהי פרק קמא דחגיגה ומאי אשמעינן מתניתין דאיכפל למיתני סדר הולכתן היאך אי לאו הא אתא לאשמעינן:",
+   "en": "<b>Learn from it: carrying without the foot</b> – such as this is carrying; and it is a dispute at the end of the first chapter of Zevaḥim (14b). Four services were stated regarding the blood: slaughter, receiving, carrying, and sprinkling. Receiving and carrying are derived from \"and they shall bring,\" at the end of the first chapter of Ḥagiga. And what does the mishna teach us, that it took the trouble to teach the order of their carrying, how? If not that it comes to teach us this.",
+   "h": "ebfd567c"
+  },
+  "64b:15:2": {
+   "he": "ברב עם הדרת מלך - שהיו כולן עסוקין בעבודה:",
+   "en": "<b>\"In the multitude of people is the king's glory\"</b> – for all of them were occupied in the service.",
+   "h": "9d68f6fd"
+  },
+  "64b:16:1": {
+   "he": "אבל איפכא - מחזיר את הריקן ברישא לא דמכי מושיט ליה האי מיד בעי לקבולי דאין מעבירין על המצוה מאחר שבאת לידו:",
+   "en": "<b>But the reverse</b> – he returns the empty one first – no; for when this one hands it to him, he must receive it immediately, for one does not pass over a commandment once it has come into his hand.",
+   "h": "af1f94f4"
+  },
+  "64b:17:1": {
+   "he": "מאן תנא פסח בזריקה - למרחוק ולא בשפיכה בנחת מקריב הכלי לכותל המזבח דאיכא למאן דאמר בפרק בתרא (דף קכא.) פסח בשפיכה ורבי ישמעאל היא דמפיק ליה מודם זבחיך ישפך במסכת זבחים בפרק בית שמאי אין לך קרבן שצריך מתנה באצבע אלא חטאת בלבד אבל כל שאר קרבנות מתן דם על ידי זריקת כל הכלי:",
+   "en": "<b>Who is the <i>tanna</i> [who holds] the Paschal offering by sprinkling?</b> – from a distance, and not by gentle pouring, where he brings the vessel close to the wall of the altar. For there is one who says in the last chapter (121a) the Paschal offering is by pouring, and it is Rabbi Yishmael, who derives it from \"and the blood of your sacrifices shall be poured out,\" in tractate Zevaḥim, in the chapter \"Beit Shammai.\" No offering requires a placement with the finger except the sin-offering alone; but [for] all other offerings, the placement of the blood is by sprinkling [from] the whole vessel.",
+   "h": "baa796b3"
+  },
+  "64b:18:1": {
+   "he": "דמו לא נאמר - בבכור כתיב אך בכור שור וגו':",
+   "en": "<b>\"Its blood\" is not stated</b> – regarding the firstborn it is written, \"but the firstling of an ox,\" etc.",
+   "h": "72f8499d"
+  },
+  "64b:18:2": {
+   "he": "אלא דמם - אלמא אחריני נמי מישתמעי לימד על הפסח ומעשר בהמה שלא מצינו להם מתן דמים בתורה אלא כאן וכתיב תזרק ולא כתיב תשפך:",
+   "en": "<b>But \"their blood\"</b> – evidently others too are implied. It taught regarding the Paschal offering and the animal tithe, for which we have not found a placement of blood in the Torah except here; and it is written \"you shall sprinkle,\" and it is not written \"you shall pour.\"",
+   "h": "514a4b63"
+  },
+  "65a:1:1": {
+   "he": "ועולה גופה מנלן - שמתן דמה במקום שיש תחתיו יסוד למעוטי מזרח ודרום חוץ מאמה למזרח אצל צפון ואמה לדרום אצל מערב דהכי תנן (מדות פ\"ג מ\"א) אוכל במזרח אמה אחת ובדרום אמה אחת:",
+   "en": "<b>And the burnt-offering itself, from where do we [derive it]?</b> – that the placement of its blood is in a place that has a base beneath it, to exclude the east and south, except for one cubit on the east next to the north and one cubit on the south next to the west; for so we learned (Middot 3:1): it consumed one cubit on the east and one cubit on the south.",
+   "h": "8f22bda0"
+  },
+  "65a:1:2": {
+   "he": "אל יסוד מזבח העולה - גבי חטאת [נשיא] כתיב ולקח הכהן מדם החטאת באצבעו ונתן על קרנות מזבח העולה ואת דמו ישפך אל יסוד מזבח העולה וה\"ל למיכתב אל יסוד המזבח למה לי דכתיב מזבח העולה אלא הכי קאמר אל יסוד מזבח תעשה העולה:",
+   "en": "<b>\"At the base of the altar of the burnt-offering\"</b> – it is written regarding the sin-offering [of a prince]: \"and the <i>kohen</i> shall take of the blood of the sin-offering with his finger and put it on the horns of the altar of the burnt-offering, and its blood he shall pour out at the base of the altar of the burnt-offering.\" And it should have written \"at the base of the altar\"; why do I need that it wrote \"the altar of the burnt-offering\"? Rather, this is what it says: at the base of the altar you shall perform the burnt-offering.",
+   "h": "54bf32c2"
+  },
+  "65a:2:1": {
+   "he": "עצלנית - מפני שנתעצלה להיות אחרונה:",
+   "en": "<b>Lazy</b> – because it was lazy and was last.",
+   "h": "f2d0c8e2"
+  },
+  "65a:2:2": {
+   "he": "והא לא סגי דלאו הכי - דמצוה לשלש כתות:",
+   "en": "<b>But it is impossible otherwise</b> – for it is a commandment [to have] three groups.",
+   "h": "fabfd361"
+  },
+  "65a:3:1": {
+   "he": "לזרוזי נפשייהו - להיות מן הראשונים:",
+   "en": "<b>To spur themselves on</b> – to be among the first.",
+   "h": "26653dee"
+  },
+  "65a:4:1": {
+   "he": "שלא ברצון רבי אליעזר - דאמר בעלמא גבי מכבד דהיינו דומיא דהדחה איכא חיוב חטאת הלכך במקדש כשכבר נעשה צורך גבוה אסור:",
+   "en": "<b>Without the consent of Rabbi Eliezer</b> – who says generally, regarding sweeping, which is similar to rinsing, that there is liability for a sin-offering. Therefore in the Temple, when the need of the Most High has already been done, it is forbidden.",
+   "h": "15b4eedd"
+  },
+  "65a:5:1": {
+   "he": "החולב - מושך החלב מן הבהמה:",
+   "en": "<b>One who milks</b> – draws the milk from the animal.",
+   "h": "04a5b60d"
+  },
+  "65a:5:2": {
+   "he": "מחבץ - מעמיד החלב ועושה ממנו חביצין שקורין מטונ\"ש (גושים (של חלב חמוץ)) :",
+   "en": "<b>Curdles</b> – sets the milk and makes curds from it, which they call (Old French: <i>matons</i>) (lumps of curdled milk).",
+   "h": "1b79c046"
+  },
+  "65a:5:3": {
+   "he": "ורודה - מדכתיב (שמואל א י״ד:כ״ז) ויטבול אותה ביערת הדבש:",
+   "en": "<b>And scrapes [honey]</b> – from \"and he dipped it in the honeycomb\" (I Samuel 14:27).",
+   "h": "42785c0e"
+  },
+  "65a:6:1": {
+   "he": "אחד זה ואחד זה - מכבד ומרבץ ורודה אבל מאידך לא קאמרי דתולדות אב מלאכה נינהו כדאמרינן בפרק המצניע רבי אליעזר משום הכי מחייב חולב משום מפרק מגבן משום בונה מחבץ משום בורר בהמצניע ומרבץ ומכבד מפרש התם משום אשוויי גומות:",
+   "en": "<b>Both this and that</b> – sweeping, sprinkling [the floor], and scraping [honey]; but regarding the others they did not say [so], for they are subcategories of a primary labor, as we say in the chapter \"One who stores\": Rabbi Eliezer – for this reason he holds liable one who milks, because of extracting; one who makes cheese, because of building; one who curdles, because of selecting – in \"One who stores.\" And sprinkling and sweeping it explains there: because of leveling holes.",
+   "h": "721fd8ea"
+  },
+  "65a:7:1": {
+   "he": "רב אשי אמר - לעולם רבנן דאמרי בעלמא נמי שבות הוא ומתני' כר' נתן דאמר שבות שאינה צריכה לא התירו במקדש:",
+   "en": "<b>Rav Ashi said</b> – actually, the Rabbis, who say generally too it is a rabbinic prohibition; and the mishna is according to Rabbi Natan, who said a rabbinic prohibition that is not needed was not permitted in the Temple.",
+   "h": "0d4ee612"
+  },
+  "65a:8:1": {
+   "he": "שאם נשפך דמו של אחד מהן - לארץ ולא נזרק ממנו למזבח:",
+   "en": "<b>For if the blood of one of them spilled</b> – on the ground, and none of it was sprinkled on the altar,",
+   "h": "c1e29b3b"
+  },
+  "65a:8:2": {
+   "he": "נמצא כוס זה מכשירו - שהרי מעורב בו מן הנשפך:",
+   "en": "<b>It turns out that this cup renders it fit</b> – for some of the spilled [blood] is mixed in it.",
+   "h": "16e8d04c"
+  },
+  "65a:9:1": {
+   "he": "שמא לא נתקבל בכלי - אותו שאתה רוצה להכשיר שמא לא נתקבל בכלי ותו לא מהניא ליה זריקה דתנן נשפך מצואר בהמה על הרצפה ואספו פסול בזבחים בפרק שני (דף טו.):",
+   "en": "<b>Perhaps it was not received in a vessel</b> – that which you want to render fit: perhaps it was not received in a vessel, and then sprinkling no longer helps it; for we learned: [if] it spilled from the neck of the animal onto the floor and he gathered it, it is disqualified – in Zevaḥim, in the second chapter (15a).",
+   "h": "d94ed52b"
+  },
+  "65a:9:2": {
+   "he": "אף אני לא אמרתי - שיועיל אלא כשנתקבל בכלי:",
+   "en": "<b>I too did not say</b> – that it helps, except where it was received in a vessel.",
+   "h": "58da5beb"
+  },
+  "65a:10:1": {
+   "he": "ומנא ידע - רבי יהודה אם נתקבל בכלי והא חששא בעלמא הוא דקאמר שאם ישפך דמו וכיון דלתקוני ספיקי אתא היכי מיתקני בהכי שמא לא נתקבל:",
+   "en": "<b>And how does he know?</b> – Rabbi Yehuda, whether it was received in a vessel? It is merely a concern that he states, \"lest its blood spill\"; and since he comes to remedy doubts, how is it remedied by this? Perhaps it was not received!",
+   "h": "bf492a60"
+  },
+  "65a:10:2": {
+   "he": "כהנים זריזין הן - וליכא למיחש לשמא לא קיבלוהו לישנא אחרינא שמא לא נתקבל בכלי כל זה שאתה שואב מארץ ונמצאת זורק דם פסול אף אני לא אמרתי למלאות אלא ממקום שיודעין שנשפכו שם דמים שנתקבלו בכלי ואי משום דמיערב בהו מהאי דלא נתקבל כגון דם התמצית הא קא פריך ליה בסיפא וראשון עיקר:",
+   "en": "<b>The <i>kohanim</i> are diligent</b> – and there is no concern lest they did not receive it. Another version: perhaps not all this that you draw from the ground was received in a vessel, and you would be sprinkling disqualified blood. [He answered:] I too said to fill only from a place where they know that blood that was received in a vessel spilled there. And if because some of that which was not received, such as the blood of exudation, is mixed with it – he raises that difficulty against him in the latter clause. And the first [version] is primary.",
+   "h": "f3802d6a"
+  },
+  "65a:10:3": {
+   "he": "אי זריזין הן - היכן נשפכין הא זריזין הן וידעי:",
+   "en": "<b>If they are diligent</b> – where is it spilled? But they are diligent and would know!",
+   "h": "0c5a52a8"
+  },
+  "65a:10:4": {
+   "he": "אגב זריזותייהו - שממהרים לרוץ ולקרב ולזרוק מיתשיד מידייהו:",
+   "en": "<b>Through their diligence</b> – that they hasten to run and bring near and sprinkle, it spills from their hands.",
+   "h": "fc5cafcd"
+  },
+  "65a:11:1": {
+   "he": "והלא דם התמצית - של פסחים הרבה מעורב בו ואי נשפך דם של אחד כולו בטל במיעוטו ומה תועיל זריקה שהרי בטל:",
+   "en": "<b>But is not the blood of exudation</b> – of many Paschal offerings mixed in it? And if the blood of one spilled, all of it is nullified by its small quantity; and what will the sprinkling help, since it is nullified?",
+   "h": "73fdad35"
+  },
+  "65a:11:2": {
+   "he": "דם התמצית - של חולין ושל קדשים:",
+   "en": "<b>The blood of exudation</b> – of non-sacred animals and of sacred offerings.",
+   "h": "2726508e"
+  },
+  "65a:11:3": {
+   "he": "באזהרה - בלאו ולא כרת דכתיב כי נפש כל בשר דמו בנפשו הוא וגו' עד כל אוכליו יכרת יצא דם התמצית שאינו דם הנפש ובמסכת כריתות מפרש טעמא חמשה לאוין כתיבי בדם ומייתיר חד לדם התמצית:",
+   "en": "<b>With a warning</b> – with a prohibition and not <i>karet</i>; as it is written, \"for the life of all flesh is its blood, it is its life,\" etc., until \"whoever eats it shall be cut off\": this excludes the blood of exudation, which is not the blood of the life. And in tractate Keritot it explains the reason: five prohibitions are written regarding blood, and one is superfluous for the blood of exudation.",
+   "h": "babc0700"
+  },
+  "65a:12:1": {
+   "he": "לענין כפרה - שאינו ראוי לזריקה:",
+   "en": "<b>Regarding atonement</b> – that it is not fit for sprinkling.",
+   "h": "4a9f4c0e"
+  },
+  "65b:1:1": {
+   "he": "דם שהנפש יוצאה בו - דם קילוח שה' דמים הם בפרק דם שחיטה:",
+   "en": "<b>Blood with which the life goes out</b> – the blood of the spurt; for there are five [kinds of] blood, in the chapter \"The blood of slaughter.\"",
+   "h": "ae0a30cb"
+  },
+  "65b:1:2": {
+   "he": "אלא ר' יהודה לטעמיה דאמר אין דם מבטל דם - הלכך לא בטיל ההוא דאישתפיך ובכל פורתא דמטי מיניה למזבח זריקה היא ומיתכשר ומילתיה דרבי יהודה בזבחים בפרק כל הזבחים שנתערבו דקתני גבי דם זבחים דם שנתערב במים אם יש בו מראית דם כשר נתערב בדם בהמת חולין או בדם חיה רואין את הפסול כאילו היה מים ואם יש בכשר כדי להיות בהן מראית דם כשר ואם לאו פסול ר' יהודה אומר אין דם מבטל דם:",
+   "en": "<b>Rather, Rabbi Yehuda follows his reasoning, for he said blood does not nullify blood</b> – therefore that which spilled is not nullified, and any little bit of it that reaches the altar is sprinkling, and it is rendered fit. And the statement of Rabbi Yehuda is in Zevaḥim, in the chapter \"All the offerings that were mixed,\" for it teaches regarding the blood of offerings: blood that was mixed with water, if it has the appearance of blood, it is fit; [if] it was mixed with the blood of a non-sacred animal or with the blood of a wild animal, we view the disqualified as if it were water; and if there is enough of the fit [blood] to have the appearance of blood, it is fit, and if not, it is disqualified. Rabbi Yehuda says: blood does not nullify blood.",
+   "h": "baf0b1a3"
+  },
+  "65b:2:1": {
+   "he": "תניא - גרסינן:",
+   "en": "<b>It was taught</b> – we read.",
+   "h": "8e4405bc"
+  },
+  "65b:2:2": {
+   "he": "לדבריכם למה פוקקין - את נקב חומת העזרה שהדמים המתערבין באמה יוצאים בו לחוץ והיו פוקקין אותו בכל ערבי פסחים בשלמא לדידי כדי שלא יצא כל דם הנשפך וכשמילא כוס התערובות נמצא מכולם בתוכו ואם נשפך אחד מהן בלא זריקה נמצא זורק ממנו:",
+   "en": "<b>According to your words, why do they stop up</b> – the outlet in the wall of the courtyard, through which the blood mixed in the channel goes out? And they would stop it up on all the eves of Passover. Granted, according to me: so that all the spilled blood not go out; and when he filled the cup of the mixture, some of all of them is found in it; and if one of them spilled without sprinkling, it turns out that he sprinkles of it.",
+   "h": "5e2fc854"
+  },
+  "65b:3:1": {
+   "he": "והא קא הוי חציצה - בין רגליהן לרצפה דתנן בזבחים (ד' טו:) עומד על הכלי או על גבי רגל חבירו פסול דבעינן לעמוד לשרת ואין זה עמידה:",
+   "en": "<b>But it is an interposition</b> – between their feet and the floor; for we learned in Zevaḥim (15b): [if] he stands on a vessel or on his fellow's foot, it is disqualified; for we require \"to stand to minister,\" and this is not standing.",
+   "h": "5f5360be"
+  },
+  "65b:3:2": {
+   "he": "חוצץ - לענין טבילה תנן:",
+   "en": "<b>Interposes</b> – we learned regarding immersion.",
+   "h": "a05a7997"
+  },
+  "65b:4:1": {
+   "he": "מיתווסי - מתלכלכין בדם:",
+   "en": "<b>They get soiled</b> – they become dirty with blood.",
+   "h": "14cce498"
+  },
+  "65b:4:2": {
+   "he": "מדו - ולבש הכהן מדו בד:",
+   "en": "<b>His garment</b> – \"and the <i>kohen</i> shall put on his linen garment.\"",
+   "h": "1313d6db"
+  },
+  "65b:4:3": {
+   "he": "כמדתו - שוה לארץ:",
+   "en": "<b>According to his measure</b> – level with the ground.",
+   "h": "0efeaa76"
+  },
+  "65b:4:4": {
+   "he": "בהולכת אברים דלאו עבודה - היו מצו מדלן להו ולקמיה פריך ושאר עבודות היכי עביד:",
+   "en": "<b>In carrying the limbs, which is not a service</b> – they could lift them. And shortly he asks: and the other services, how did they perform [them]?",
+   "h": "195b56c3"
+  },
+  "65b:5:1": {
+   "he": "זו הולכת אברים - דגבייהו כתיב האי קרא והקרב והכרעים וגו':",
+   "en": "<b>This is the carrying of the limbs</b> – for regarding them this verse is written: \"and the <i>kohen</i> shall offer... and the legs,\" etc.",
+   "h": "69dd0ea5"
+  },
+  "65b:6:1": {
+   "he": "דמסגו אאיצטבי - איצטבאות של בנין היו שם והרי הן כרצפה:",
+   "en": "<b>That they walk on the ledges</b> – there were ledges of construction there, and they are like the floor.",
+   "h": "88ea2cde"
+  },
+  "65b:7:1": {
+   "he": "והקטירן סלקא דעתך הוא גופיה מקטר להו - בתמיה והא זר הוא דבזר קיימינן כדתני נותן על כתיפו ועל כתף חבירו ותולה ומפשיט וכהנים לא היו מפשיטין קדשים קלים דמה לי ולהן ואפילו הפשט וניתוח של עולה שהוא מצוה כשר בזר כדאמרינן בשילהי פרק ב' דיומא (ד' כו:) ואית דמפרשי אטו במגס גופיה מקטר להו ולאו מילתא היא דודאי אורחיה למתני הקטרה בכלי שרת:",
+   "en": "<b>\"And he burns them\" – does it enter your mind that he himself burns them?</b> – as a question. But he is a non-priest, for we are dealing with a non-priest, as it teaches, \"he places it on his shoulder and on his fellow's shoulder, and hangs and flays\"; and the <i>kohanim</i> would not flay offerings of lesser sanctity, for what is it to them? And even the flaying and cutting of a burnt-offering, which is a commandment, is fit by a non-priest, as we say at the end of the second chapter of Yoma (26b). And some explain: \"is it in the tray itself that he burns them?\" But this is nothing; for certainly it is customary to teach burning in a service vessel.",
+   "h": "31437f0d"
+  },
+  "65b:7:2": {
+   "he": "להקטירן - נותנן במגס עד שיבוא הראוי להקטירן ויקטירם:",
+   "en": "<b>To burn them</b> – he places them in the tray until the one fit to burn them comes and burns them.",
+   "h": "71dc94cd"
+  },
+  "65b:8:1": {
+   "he": "כל אחד ואחד - כשהיו הולכין לבתיהם היה נותן פסחו בעורו ומפשילו לאחוריו:",
+   "en": "<b>Each one</b> – when they went to their homes, he would place his Paschal offering in its hide and sling it over his back.",
+   "h": "9192efbb"
+  },
+  "65b:8:2": {
+   "he": "אמר רב עיליש - שם חכם:",
+   "en": "<b>Rav Ilish said</b> – the name of a Sage.",
+   "h": "19d808f5"
+  },
+  "65b:8:3": {
+   "he": "טייעות - דרך סוחרים ישמעאלים הוא זה:",
+   "en": "<b>Arab traders</b> – this is the way of Ishmaelite merchants.",
+   "h": "07de0290"
+  },
+  "65b:10:1": {
+   "he": "מתני' אלו דברים דוחין את השבת - לקמיה בגמרא מפרש מנא לן:",
+   "en": "<b>Mishna: These things override Shabbat</b> – shortly in the Gemara he explains from where we [derive it].",
+   "h": "b205b29c"
+  },
+  "65b:10:2": {
+   "he": "שחיטתו וזריקת דמו - אי אפשר אלא ביום דכתיב (ויקרא ז׳:ל״ח) ביום צוותו להקריב את קרבניהם ביום ולא בלילה:",
+   "en": "<b>Its slaughter and the sprinkling of its blood</b> – are impossible except by day, as it is written, \"in the day that He commanded them to offer their offerings\" (Leviticus 7:38) – by day and not at night.",
+   "h": "8d096a01"
+  },
+  "65b:10:3": {
+   "he": "מיחוי קרביו - מפרש בגמ' וטעמא שלא יסריחו:",
+   "en": "<b>The scraping of its innards</b> – it explains in the Gemara; and the reason is so that they not spoil.",
+   "h": "b0b0afae"
+  },
+  "65b:10:4": {
+   "he": "צלייתו והדחת קרביו אין דוחין - דאפשר משתחשך:",
+   "en": "<b>Its roasting and the rinsing of its innards do not override</b> – for it is possible once it becomes dark.",
+   "h": "34e65679"
+  },
+  "65b:10:5": {
+   "he": "הרכבתו - על כתף האדם להביאו לעזרה דרך רשות הרבים אע\"פ שאינו אלא איסור שבות דרבנן דקי\"ל חי נושא את עצמו אין דוחה דה\"ל למיעבד מאתמול וכן הבאתו מחוץ לתחום:",
+   "en": "<b>Carrying it</b> – on a person's shoulder, to bring it to the courtyard by way of the public domain, even though it is only a rabbinic prohibition, for we hold a living being carries itself – does not override, for he should have done it the day before; and likewise bringing it from outside the Shabbat boundary.",
+   "h": "73fa8c43"
+  },
+  "65b:10:6": {
+   "he": "וחתיכת יבלתו - ורוא\"ה (וירוא\"ה: יבלת) בלע\"ז וחותכה בצפרניו או בשיניו אינה אלא שבות דמלאכה כלאחר יד היא:",
+   "en": "<b>And cutting off its wart</b> – (Old French: <i>verrue</i>) (a wart); and he cuts it with his fingernails or with his teeth: it is only a rabbinic prohibition, for it is a labor in an unusual manner.",
+   "h": "1e9b4459"
+  },
+  "65b:11:1": {
+   "he": "שחיטה שהיא - אסורה בחולין בשבת משום איסור מלאכה גמורה שהרי באבות מלאכות היא מנויה ואעפ\"כ דוחה את השבת בפסח:",
+   "en": "<b>Slaughter, which is</b> – forbidden for non-sacred animals on Shabbat because of the prohibition of a complete labor, for it is counted among the primary labors; and nevertheless it overrides Shabbat regarding the Paschal offering;",
+   "h": "5ade95fd"
+  },
+  "65b:11:2": {
+   "he": "לא ידחו - בתמיה:",
+   "en": "<b>Shall they not override?</b> – as a question.",
+   "h": "befed788"
+  },
+  "65b:11:3": {
+   "he": "י\"ט יוכיח שהתירו בו - שחיטה ובשול שהוא אב מלאכה ומותרין להדיוט ואסרו בו להביא דבר מחוץ לתחום ולאכלו הואיל והוה אפשר לן מאתמול ואע\"ג דתחומין דרבנן:",
+   "en": "<b>A festival will prove it, for they permitted on it</b> – slaughter and cooking, which are primary labors, and they are permitted for an ordinary person; and they forbade on it to bring something from outside the Shabbat boundary and eat it, since it was possible for us the day before; even though Shabbat boundaries are rabbinic.",
+   "h": "d03af6d0"
+  },
+  "65b:12:1": {
+   "he": "מה ראיה רשות למצוה - אכילת הדיוט רשות היא וצורך גבוה מצוה היא ואם העמידו חכמים איסור שבות שלהן במקום רשות יעמידוהו אף במקום מצוה בתמיה:",
+   "en": "<b>What proof [is there from] the optional to the commanded?</b> – the eating of an ordinary person is optional, and the need of the Most High is a commandment. And if the Sages maintained their rabbinic prohibition in a place of what is optional, will they maintain it also in a place of a commandment? – as a question.",
+   "h": "756ab9d1"
+  },
+  "65b:12:2": {
+   "he": "הזאה תוכיח שהיא מצוה - בטמא מת שחל שביעי שלו להיות בשבת ערב פסח שאם לא יזה לא יעשה פסחו ואפ\"ה אינו דוחה דהכי שמעינן ליה לרבי עקיבא דלא דחיא והזאה שבות הוא דמאי מלאכה היא אלא מתחזי כמתקן גברא:",
+   "en": "<b>Sprinkling will prove it, for it is a commandment</b> – regarding one impure from a corpse whose seventh day fell on Shabbat, the eve of Passover; for if he does not sprinkle, he will not perform his Paschal offering; and even so it does not override. For so we have heard of Rabbi Akiva, that it does not override. And sprinkling is a rabbinic prohibition, for what labor is it? But it appears like repairing a person.",
+   "h": "059ae6a1"
+  },
+  "65b:13:1": {
+   "he": "ועליה אני דן - וגם על ההזאה אני חולק ואומר שתדחה ולא תעכבהו מפסח ומקל וחומר זה עצמו:",
+   "en": "<b>And about it I reason</b> – and about sprinkling too I disagree and say that it should override and not prevent him from [performing] the Paschal offering, from this very <i>a fortiori</i> inference.",
+   "h": "e76ce9ae"
+  }
+ },
+ "review": {
+  "65b:7:1": "Raschi verwirft andere Erklärung („ולאו מילתא היא“)",
+  "65a:10:2": "zwei Fassungen („לישנא אחרינא … וראשון עיקר“)",
+  "64b:7:1": "lange Erklärung (Akavja ben Mahalalel, Edujot)",
+  "64b:15:1": "lange Erklärung",
+  "64b:17:1": "lange Erklärung",
+  "65b:1:2": "lange Erklärung",
+  "65a:6:1": "lange Erklärung",
+  "64a:3:2": "lange Erklärung",
+  "64a:15:1": "lange Erklärung",
+  "64a:2:1": "Lesart („ה\"ג“)",
+  "65b:2:1": "Lesart („גרסינן“)",
+  "64a:16:1": "Altfranzösisch קרוק״ש als crocs gesetzt; spätere Glosse in Klammern",
+  "65a:5:2": "Altfranzösisch מטונ״ש als matons gesetzt; spätere Glosse in Klammern",
+  "65b:10:6": "Altfranzösisch ורוא״ה als verrue gesetzt; spätere Glosse in Klammern",
+  "65a:1:2": "Klammer [נשיא] im Hebräischen",
+  "65a:10:1": "verwickelter Satz",
+  "64b:2:2": "Ortsangabe Chel/Sorag",
+  "64b:18:2": "Bezug „hier“ (Num 18,17)"
+ }
+}
