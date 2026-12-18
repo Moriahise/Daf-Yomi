@@ -1,0 +1,517 @@
+{
+ "work": "rashi",
+ "masechet": "yoma",
+ "teil": 12,
+ "range": "24-25",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-18",
+ "source": {
+  "title": "Rashi on Yoma",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "24a:1:1": {
+   "he": "לרבות שחקים - שכשירין לכל עבודה ובלבד שלא יהו מקורעין והכי קאמר בזבחים (דף יח.) ואזדא רבי דוסא לטעמיה לא שייך הכא למימר דהא כולה מלתא אגב גררא נסבה:",
+   "en": "<b>To include worn ones</b> – that they are fit for every service, provided that they are not torn; and so he says in Zevaḥim (18a). And \"Rabbi Dosa follows his reasoning\" is not relevant to say here, for the whole matter was taken incidentally.",
+   "h": "86387299"
+  },
+  "24a:3:1": {
+   "he": "מאי לאו - רבי יהודה ורבי דוסא בהא פליגי דר\"י דדריש ילבש להביא מצנפת ואבנט סבר עבודה היא ובעי מצנפת ואבנט ור' דוסא סבר לאו עבודה היא ולא בעי מצנפת ואבנט:",
+   "en": "<b>Is it not</b> – Rabbi Yehuda and Rabbi Dosa disagree in this: for Rabbi Yehuda, who expounds \"he shall put on\" to include the turban and the sash, holds that it is a service and requires the turban and the sash; and Rabbi Dosa holds it is not a service and does not require the turban and the sash.",
+   "h": "5bd2ad79"
+  },
+  "24a:4:1": {
+   "he": "צריכא קרא לרבויי - דלא תימא הני דווקא ולמימרא דלאו עבודה:",
+   "en": "<b>A verse is needed to include</b> – so that you should not say these specifically, and to say that it is not a service.",
+   "h": "43620dc5"
+  },
+  "24a:4:2": {
+   "he": "ומר סבר לא צריכא לרבויי לה מקראי - דכיון דגלי בה כתונת בד קדש ומכנסי קדש אשמעינן דעבודה היא ובעיא כולהו וכי אתא קרא לרבויי לבגדי יוה\"כ אתא:",
+   "en": "<b>And the master holds it is not necessary to include it from verses</b> – for since it revealed regarding it \"the holy linen tunic\" and \"holy trousers,\" it taught us that it is a service and requires all of them; and when the verse comes to include, it comes to include the garments of Yom Kippur.",
+   "h": "86b96896"
+  },
+  "24a:5:1": {
+   "he": "מתרומת מעשר ילפינן לה - דהא והרים כתיב לשון והרמותם ממנו (במדבר י״ח:כ״ו) והויא באומד אחד מעשרה בדשן המערכה:",
+   "en": "<b>Let us derive it from the <i>teruma</i> of the tithe</b> – for \"and he shall take up\" [<i>veherim</i>] is written, an expression of \"and you shall take up [<i>vaharemotem</i>] from it\" (Numbers 18:26); and it would be by estimate one in ten of the ashes of the arrangement.",
+   "h": "0e166a6d"
+  },
+  "24a:5:2": {
+   "he": "או מתרומת מדין - דכתיב (שם לא) והרמות מכס לה' וגו' אחד נפש מחמש המאות:",
+   "en": "<b>Or from the <i>teruma</i> of Midian</b> – as it is written (ibid. 31:28): \"and you shall take up a tribute to the Lord,\" etc., \"one soul of five hundred.\"",
+   "h": "247e51f1"
+  },
+  "24a:5:3": {
+   "he": "תא שמע - דמהרמת קומץ ילפינן לה לא יפחות מאומד מלא הקומץ ואם רצה להוסיף יוסיף דהא ליכא למימר דווקא קאמר דהא לא אפשר לפשוט ברמץ גחלים רותחות ידיו לקמוץ:",
+   "en": "<b>Come and hear</b> – that we derive it from the taking up of a handful: he shall not take less than an estimate of a full handful, and if he wishes to add, he may add. For one cannot say he says [it] precisely, for it is impossible to stretch out his hands in hot glowing coals to take a handful.",
+   "h": "454e5a8d"
+  },
+  "24a:6:1": {
+   "he": "ארבע עבודות כו' - אע\"פ שכולן מוזהר עליהן זר אין חיוב מיתה אלא בארבע האלו כדמפרש ואזיל:",
+   "en": "<b>Four services, etc.</b> – even though a non-<i>kohen</i> is warned regarding all of them, there is liability of death only in these four, as he goes on to explain.",
+   "h": "49d6eecc"
+  },
+  "24a:7:1": {
+   "he": "ואתה ובניך אתך וגו' - סיפיה דקרא והזר הקרב יומת:",
+   "en": "<b>\"And you and your sons with you,\" etc.</b> – the end of the verse: \"and the stranger who draws near shall be put to death.\"",
+   "h": "0b9fc8dd"
+  },
+  "24a:7:2": {
+   "he": "עבודת מתנה - שאתה נותן על המזבח ולא עבודת סילוק שאתה מסלק וסר מעל המזבח כגון תרומת הדשן:",
+   "en": "<b>A service of giving</b> – that you put on the altar; and not a service of removal, that you remove and take off the altar, such as the removal of the ashes.",
+   "h": "38576580"
+  },
+  "24a:7:3": {
+   "he": "עבודה תמה - עבודה שהיא גומרת ומתממת את הדבר ולא שיש אחריה עבודה כגון שחיטה וקבלה והולכה שיש אחריה זריקה אבל זריקה עבודה אחרונה שבדם וכן הקטרה בקומץ מנחה ובאברים ופדרים וכן ניסוך היין בכל השנה וכן המים בחג:",
+   "en": "<b>A complete service</b> – a service that concludes and completes the matter, and not one after which there is [another] service, such as slaughter and receiving and carrying, after which there is sprinkling. But sprinkling is the last service with the blood; and likewise burning, of the handful of a meal-offering and of limbs and fats; and likewise the libation of wine all the year, and likewise the water on the festival.",
+   "h": "d29d2e6a"
+  },
+  "24a:8:1": {
+   "he": "לכל דבר המזבח - לרבות עבודת סילוק אם עבודה תמה היא כגון תרומת הדשן:",
+   "en": "<b>\"For everything of the altar\"</b> – to include a service of removal, if it is a complete service, such as the removal of the ashes.",
+   "h": "1673c501"
+  },
+  "24a:8:2": {
+   "he": "שבע הזאות שבפנים - שמזה על הפרוכת מפר העלם דבר ופר משיח ושל יוה\"כ ושבמצורע שמזה מלוג שמן בהיכל כדכתיב (ויקרא י״ד:ט״ז) והזה מן השמן באצבעו וגו' דסלקא דעתך אמינא לאו דבר המזבח הוא להכי רבי לכל:",
+   "en": "<b>The seven sprinklings within</b> – that he sprinkles on the curtain from the bull for an unwitting communal sin, and the bull of the anointed [priest], and that of Yom Kippur; and of the leper, that he sprinkles from the <i>log</i> of oil in the Sanctuary, as it is written (Leviticus 14:16): \"and he shall sprinkle of the oil with his finger,\" etc. For it might enter your mind to say it is not a matter of the altar; therefore it included [with] \"for everything.\"",
+   "h": "455481e4"
+  },
+  "24a:9:1": {
+   "he": "ולוי נפקא להו - כולהו מיניה מדבר לכל דבר דהא דבר המזבח גופיה יתירה הוא ונגמר מיניה תרומת הדשן ומריבויא דלכל דריש ביה הזאה הפנימית:",
+   "en": "<b>And Levi derives them</b> – all of them from it, from \"matter\" [and] \"for every matter.\" For \"matter of the altar\" itself is superfluous, and he derives from it the removal of the ashes; and from the inclusion of \"for everything\" he expounds the inner sprinkling.",
+   "h": "40cd4507"
+  },
+  "24b:1:1": {
+   "he": "ולמבית לפרוכת - אפסיק בין כללא לפרטא מבית לפרוכת הוא דעבודת מתנה כגון הזאות שבין הבדים דיום הכפורים ונתינת קטורת על האש:",
+   "en": "<b>\"And within the curtain\"</b> – between the general rule and the specification, \"within the curtain\" interrupts, which is a service of giving, such as the sprinklings between the poles of Yom Kippur and the placing of the incense on the fire.",
+   "h": "9a801ccf"
+  },
+  "24b:1:2": {
+   "he": "ולא עבודת סילוק - כגון הוצאת כף ומחתה שהכהן גדול מכניס שם לקטורת יוה\"כ ומניח בין הבדים ואח\"כ חוזר ומוציאן:",
+   "en": "<b>And not a service of removal</b> – such as taking out the spoon and the pan that the High Priest brings in there for the incense of Yom Kippur, and places between the poles, and afterward goes back and takes them out.",
+   "h": "a897bd7c"
+  },
+  "24b:2:1": {
+   "he": "אי הכי ועבדתם נמי מבית לפרוכת דעבודה תמה - כגון נתינת קטורת על האש:",
+   "en": "<b>If so, \"and you shall serve\" also [refers to] \"within the curtain,\" that it is a complete service</b> – such as the placing of the incense on the fire,",
+   "h": "c995d0e0"
+  },
+  "24b:2:2": {
+   "he": "ולא שיש אחריה עבודה - הולכת כף ומחתה שיש אחריה חפינה והקטרה:",
+   "en": "<b>And not one after which there is a service</b> – the carrying of the spoon and the pan, after which there is scooping and burning.",
+   "h": "60206213"
+  },
+  "24b:3:1": {
+   "he": "ועבדתם הדר ערביה - לענין עבודה תמה שהוי\"ו מוסיף לענין ראשון אבל עבודת מתנה לא מיהדר אלא אמבית לפרוכת דלקמיה דלא כתיב ביה וי\"ו:",
+   "en": "<b>\"And you shall serve\" refers back to it</b> – with regard to a complete service, for the <i>vav</i> adds to the first matter. But \"a service of giving\" does not refer back, except to \"within the curtain,\" which is before it, for no <i>vav</i> is written in it.",
+   "h": "5d8f4b14"
+  },
+  "24b:4:1": {
+   "he": "עבודת סילוק בהיכל - והיא עבודה תמה כגון דישון מזבח הפנימי והמנורה ללוי מהו:",
+   "en": "<b>A service of removal in the Sanctuary</b> – and it is a complete service, such as the clearing of the inner altar and the menora: according to Levi, what is [the law]?",
+   "h": "c6013fe4"
+  },
+  "24b:5:1": {
+   "he": "מבית לפרוכת הוה ליה למיכתב - וכתיב ולמבית לפרוכת לעשות היכל כבית קדשי הקדשים ופטור על עבודת סילוק:",
+   "en": "<b>It should have written \"within the curtain\"</b> – and it wrote \"and within the curtain,\" to make the Sanctuary like the Holy of Holies, and he is exempt for a service of removal.",
+   "h": "f7988359"
+  },
+  "24b:6:1": {
+   "he": "אלא מעתה - דעבודת מתנה מיחייב בהיכל זר דמרביה ולמבית:",
+   "en": "<b>But from now</b> – that for a service of giving a non-<i>kohen</i> is liable in the Sanctuary, for \"and within\" includes it:",
+   "h": "3ef978a5"
+  },
+  "24b:6:2": {
+   "he": "זר שסידר - לחם ליחייב מיתה ואמאי אמרינן לעיל ד' עבודות ותו לא:",
+   "en": "<b>A non-<i>kohen</i> who arranged</b> – the bread, let him be liable to death. And why did we say above four services, and no more?",
+   "h": "9c63dfc0"
+  },
+  "24b:6:3": {
+   "he": "איכא סידור בזיכין - בתריה כדכתיב (ויקרא כ״ד:ז׳) ונתת על המערכת לבונה זכה ולאו עבודה תמה היא:",
+   "en": "<b>There is the arranging of the bowls</b> – after it, as it is written (Leviticus 24:7): \"and you shall put pure frankincense upon each row\"; and it is not a complete service.",
+   "h": "35828e68"
+  },
+  "24b:6:4": {
+   "he": "איכא סילוק והקטרה - עדיין לא נגמרה עבודתה עד שבת הבאה שיסלקנה ויקטיר הבזיכין:",
+   "en": "<b>There is removal and burning</b> – its service is not yet completed until the next Shabbat, when he will remove it and burn the bowls.",
+   "h": "79fcdf2f"
+  },
+  "24b:7:1": {
+   "he": "שסידר את המנורה - בבוקר היו מסלקין את הנרות של זהב מן המנורה לקנח אפרן יפה וחוזרין וקובעין אותם בה והרי עבודה תמה:",
+   "en": "<b>Who arranged the menora</b> – in the morning they would remove the golden lamps from the menora to wipe their ash well, and they would go back and fix them in it; and that is a complete service.",
+   "h": "6343d1c9"
+  },
+  "24b:9:1": {
+   "he": "הצתת אליתא - הצתת קיסמים דקים אם הוצרך להצית על המזבח באחת מן המערכות כגון שקרבה מערכה לכלות שנשרפה כל המדורה:",
+   "en": "<b>Igniting kindling</b> – igniting thin chips, if it was necessary to ignite on the altar on one of the arrangements, such as when an arrangement came close to ending, for the whole fire had burnt.",
+   "h": "4008ca39"
+  },
+  "24b:9:2": {
+   "he": "ובכלי שרת - שיהא לובש בגדי כהונה ארבעה אם כהן הדיוט הוא ואם כהן גדול הוא שמונה שהרי נאמר כאן הכהנים וכל מקום שנאמר בני אהרן הכהנים בכהונם משמע בבגדי כהונתם:",
+   "en": "<b>And with service vessels</b> – that he shall wear the priestly garments: four if he is an ordinary <i>kohen</i>, and if he is a High Priest, eight. For here it is stated \"the priests,\" and every place where it is stated \"the sons of Aaron the priests,\" \"in their priesthood\" is implied, in their priestly garments.",
+   "h": "043c005f"
+  },
+  "24b:10:1": {
+   "he": "שסידר המערכה - עצים:",
+   "en": "<b>Who arranged the arrangement</b> – of wood.",
+   "h": "8f052fde"
+  },
+  "24b:10:2": {
+   "he": "איכא בתרה סידור שני גזירין - דילפינן להו לקמן (יומא דף כו:) מקראי:",
+   "en": "<b>There is after it the arranging of two logs</b> – which we derive below (Yoma 26b) from verses.",
+   "h": "4366e9bb"
+  },
+  "24b:10:3": {
+   "he": "איכא סידור אברים - דתמיד בתריה וכל זה מעבודת הסידור הוא:",
+   "en": "<b>There is the arranging of limbs</b> – of the daily offering, after it; and all this is of the service of arranging.",
+   "h": "090a93e5"
+  },
+  "24b:11:1": {
+   "he": "בהא פליגי - רב ורבי יוחנן רבי יוחנן סבר סידור שני גזירין עבודה תמה היא שסידור מערכת עצים תמה וגומרת היא בה וסידור האברים תחילת סידור אחר הוא ורב סבר לאו עבודה תמה דשם סידור אחד הוא:",
+   "en": "<b>In this they disagree</b> – Rav and Rabbi Yoḥanan. Rabbi Yoḥanan holds the arranging of two logs is a complete service, for the arranging of the arrangement of wood is complete and concludes with it, and the arranging of the limbs is the beginning of another arranging. And Rav holds it is not a complete service, for it is the name of one arranging.",
+   "h": "f8e0c345"
+  },
+  "24b:12:1": {
+   "he": "זריקת דם - המזבח בחוץ:",
+   "en": "<b>The sprinkling of blood</b> – [on] the altar outside,",
+   "h": "99ff5aee"
+  },
+  "24b:12:2": {
+   "he": "בין לפנים - הזאה שעל הפרוכת:",
+   "en": "<b>Whether within</b> – the sprinkling that is on the curtain,",
+   "h": "3658c1a5"
+  },
+  "24b:12:3": {
+   "he": "בין לפני ולפנים - שעל בין הבדים דיום הכפורים:",
+   "en": "<b>Whether in the innermost [sanctum]</b> – that which is between the poles on Yom Kippur.",
+   "h": "c2e92b03"
+  },
+  "24b:12:4": {
+   "he": "בחטאת העוף - כתיב הזאה והזה מדם החטאת על קיר המזבח (ויקרא ה׳:ט׳):",
+   "en": "<b>With the bird sin-offering</b> – sprinkling is written: \"and he shall sprinkle of the blood of the sin-offering upon the wall of the altar\" (Leviticus 5:9).",
+   "h": "d3c4bee6"
+  },
+  "24b:12:5": {
+   "he": "בעולת העוף - כתיב מיצוי ומלק את ראשו והקטיר המזבחה ונמצה דמו על קיר המזבח (ויקרא א׳:ט״ו):",
+   "en": "<b>With the bird burnt-offering</b> – squeezing out is written: \"and he shall pinch off its head and burn it on the altar, and its blood shall be squeezed out on the wall of the altar\" (Leviticus 1:15).",
+   "h": "652fb8fa"
+  },
+  "24b:12:6": {
+   "he": "והמקטיר - שהעולה כליל היא:",
+   "en": "<b>And the one who burns</b> – for the burnt-offering is entirely burnt.",
+   "h": "f32f40fb"
+  },
+  "24b:12:7": {
+   "he": "והמנסך שלשת לוגין - שהיא פחות שבנסכים רביעית ההין לכבש ואילו תרומת הדשן לא קתני והיינו כרב:",
+   "en": "<b>And the one who pours a libation of three <i>log</i></b> – for it is the smallest of the libations, a quarter of a <i>hin</i> for a lamb. And the removal of the ashes it does not teach; and that is like Rav.",
+   "h": "53d6fef1"
+  },
+  "24b:13:1": {
+   "he": "בין דבר פסול - בהנך פסולין שפסולן בקודש דאם עלו לא ירדו משום הכי חשיבא הקטרה:",
+   "en": "<b>Whether a disqualified item</b> – among those disqualifications whose disqualification occurred in the sacred [area], for if they went up, they do not come down; for this reason it is considered burning.",
+   "h": "7ca8560b"
+  },
+  "24b:14:1": {
+   "he": "כדאמרן - שהיו באים לידי מחלוקת:",
+   "en": "<b>As we said</b> – that they came to dispute.",
+   "h": "a45ffc66"
+  },
+  "24b:14:2": {
+   "he": "למה מפיסין וחוזרין ומפיסין - למה נאספין לפייס ארבעה פעמים ביום כדתנן במתניתין יפיסו על כולן באסיפה ראשונה מי יזכה לזה ומי לזו:",
+   "en": "<b>Why do they cast lots and again cast lots?</b> – why do they gather for the lottery four times a day, as we learned in the mishna? Let them cast lots for all of them in the first gathering: who will merit this one and who that one.",
+   "h": "37d291d7"
+  },
+  "24b:15:1": {
+   "he": "להרגיש - להשמיע קול המון עם רב כמה פעמים שהוא כבוד למלך שנאמר בבית אלהים וגו':",
+   "en": "<b>To make a tumult</b> – to make heard the sound of the throng of a great people several times, for it is honor for the King, as it is stated: \"in the house of God,\" etc.",
+   "h": "1c757d0c"
+  },
+  "24b:16:1": {
+   "he": "במה מפיסין - מה היו לובשין אותם הנאספין לפייס בגדי חול או בגדי קדש:",
+   "en": "<b>In what do they cast lots?</b> – what would those who gathered for the lottery wear: non-sacred garments or sacred garments?",
+   "h": "6c47656b"
+  },
+  "24b:16:2": {
+   "he": "בבגדי חול - והזוכה לעבודה פושט ולובש בגדי קדש:",
+   "en": "<b>In non-sacred garments</b> – and the one who merits the service takes off and puts on sacred garments.",
+   "h": "2299653c"
+  },
+  "24b:17:1": {
+   "he": "דחמסי ועבדי - אף על פי שלא זכו בגורל:",
+   "en": "<b>That they grab and serve</b> – even though they did not merit by the lot.",
+   "h": "3b4be1d2"
+  },
+  "24b:17:2": {
+   "he": "מקרו ועבדי - עבודה בבגדי חול אותן שזכו לפייס:",
+   "en": "<b>They chance and serve</b> – a service in non-sacred garments, those who merited in the lottery.",
+   "h": "64d4b472"
+  },
+  "24b:18:1": {
+   "he": "לחזנים - שמשין:",
+   "en": "<b>To the attendants</b> – servants.",
+   "h": "5cfdba8f"
+  },
+  "25a:1:1": {
+   "he": "באותם שלא זכו לפייס - היו מפשיטין בגדי קדש שהפיסו בהן:",
+   "en": "<b>Those who did not merit in the lottery</b> – they would take off [from them] the sacred garments in which they cast lots.",
+   "h": "fef6a136"
+  },
+  "25a:2:1": {
+   "he": "דאי סלקא דעתך באותן שזכו - והפשטה זו בגדי חול ולהלבישן בגדי קדש וקתני לא היו מניחין עליהן אלא מכנסי חול אלמא מלבישין אותן בגדי קדש על מכנסי חול ואח\"כ פושטין מכנסי חול ולובשין למכנסי קדש והתניא כו':",
+   "en": "<b>For if it should enter your mind those who merited</b> – and this taking off is of non-sacred garments, to dress them in sacred garments; and it teaches \"they would leave on them only non-sacred trousers.\" Evidently they dress them in sacred garments over non-sacred trousers, and afterward take off the non-sacred trousers and put on the sacred trousers. But it was taught, etc.",
+   "h": "624b3092"
+  },
+  "25a:3:1": {
+   "he": "מלבישין אותן מכנסי קדש - כדי שלא יעמדו ערומים כשהפשיטום:",
+   "en": "<b>They dress them in sacred trousers</b> – so that they will not stand naked when they take off [the other garments from] them.",
+   "h": "de090546"
+  },
+  "25a:4:1": {
+   "he": "לשכת הגזית - ששם היו מפיסין:",
+   "en": "<b>The chamber of hewn stone</b> – where they would cast lots.",
+   "h": "835c9072"
+  },
+  "25a:4:2": {
+   "he": "בסילקי - בית גבוה שעל עלייה:",
+   "en": "<b>A basilica</b> – a high house that is over an upper story.",
+   "h": "32386505"
+  },
+  "25a:4:3": {
+   "he": "פייס במזרחה - קבוצת היקף המפייסין במזרחה היתה:",
+   "en": "<b>The lottery [was] in its east</b> – the gathering of the circle of those casting lots was in its east.",
+   "h": "5d2ead6c"
+  },
+  "25a:4:4": {
+   "he": "וזקן - של ב\"ד המורה להן סדר הפייסין יושב במערבה:",
+   "en": "<b>And an elder</b> – of the court, who instructs them in the order of the lotteries, sits in its west.",
+   "h": "acdee3b5"
+  },
+  "25a:4:5": {
+   "he": "בכוליאר - עגול שקורין נושק\"א:",
+   "en": "<b>Like a snail</b> – round, which is called [in Old French] <span lang=\"he\" dir=\"rtl\">נושק\"א</span>.",
+   "h": "06fc05c1"
+  },
+  "25a:4:6": {
+   "he": "שממנו מתחיל - מנין חשבון הפייס כמו שפירשתי בראש הפרק:",
+   "en": "<b>That from him he begins</b> – the count of the reckoning of the lottery, as I explained at the beginning of the chapter.",
+   "h": "5f79ac5d"
+  },
+  "25a:5:1": {
+   "he": "כדקתני רב שמואל בר יהודה - לקמן בפרק ג' (יומא דף לה:) שהיו אמותיהן של כהנים עושות לבניהם משלהם כמין בגדי כהונה להראות תפארת עושרן ונוי מלאכתן וכמה הן מהדרות מצות דקתני כהן שעשתה לו אמו כתונת לובשה ועובד בה עבודת יחיד:",
+   "en": "<b>As Rav Shmuel bar Yehuda taught</b> – below in the third chapter (Yoma 35b): that the mothers of the <i>kohanim</i> would make for their sons from their own [property] a kind of priestly garments, to show the splendor of their wealth and the beauty of their work, and how much they beautify commandments; for it teaches: a <i>kohen</i> whose mother made him a tunic wears it and performs in it an individual service.",
+   "h": "6f851e7d"
+  },
+  "25a:6:1": {
+   "he": "אין ישיבה בעזרה - שנאמר (דברים י״ח:ז׳) לעמוד לשרת העומדים שם לפני ה':",
+   "en": "<b>There is no sitting in the courtyard</b> – as it is stated (Deuteronomy 18:7): \"to stand to serve,\" \"who stand there before the Lord.\"",
+   "h": "9746705f"
+  },
+  "25a:6:2": {
+   "he": "אלא למלכי בית דוד - שמצינו בהן ישיבה שנאמר (שמואל ב ז׳:י״ח) ויבא המלך דוד וישב לפני ה' ויאמר מי אנכי ומי ביתי וגו':",
+   "en": "<b>Except for the kings of the house of David</b> – for we found sitting regarding them, as it is stated (II Samuel 7:18): \"And King David went in and sat before the Lord, and he said: Who am I, and what is my house,\" etc.",
+   "h": "e4cde6b6"
+  },
+  "25a:7:1": {
+   "he": "והא בעינן בית אלהים נהלך ברגש - אלמא פייס צריך להיות בבית אלהים:",
+   "en": "<b>But we require \"in the house of God we walked with the throng\"</b> – evidently the lottery must be in the house of God.",
+   "h": "d48b4bdc"
+  },
+  "25a:9:1": {
+   "he": "מתני' מי שוחט - את התמיד:",
+   "en": "<b>Mishna: Who slaughters</b> – the daily offering.",
+   "h": "7194da91"
+  },
+  "25a:10:1": {
+   "he": "הראש והרגל - של ימין בכהן אחד ושני הידים בכהן שני:",
+   "en": "<b>The head and the leg</b> – of the right, by one <i>kohen</i>; and the two forelegs by a second <i>kohen</i>.",
+   "h": "a79625c2"
+  },
+  "25a:10:2": {
+   "he": "העוקץ - הוא הזנב והרגל של שמאל בכהן שלישי:",
+   "en": "<b>The tail</b> – it is the tail, and the leg of the left, by a third <i>kohen</i>.",
+   "h": "d0e1d251"
+  },
+  "25a:10:3": {
+   "he": "החזה - הוא השומן הרואה את הקרקע וחותכין אותו מכאן ומכאן בלא ראשי צלעות:",
+   "en": "<b>The breast</b> – it is the fat that faces the ground, and they cut it from here and from here, without the ends of the ribs.",
+   "h": "85185365"
+  },
+  "25a:10:4": {
+   "he": "והגרה - הוא הצואר ובו מחובר הקנה והכבד והלב והחזה והגרה בכהן רביעי:",
+   "en": "<b>And the neck</b> – it is the neck; and attached to it are the windpipe, the liver, and the heart. And the breast and the neck by a fourth <i>kohen</i>.",
+   "h": "27a3b927"
+  },
+  "25a:10:5": {
+   "he": "ושני הדפנות - בחמישי:",
+   "en": "<b>And the two flanks</b> – by the fifth.",
+   "h": "6d88cd3c"
+  },
+  "25a:10:6": {
+   "he": "והקרבים - בששי:",
+   "en": "<b>And the innards</b> – by the sixth.",
+   "h": "aef15a27"
+  },
+  "25a:10:7": {
+   "he": "והסולת - עשרון למנחת נסכו של תמיד:",
+   "en": "<b>And the fine flour</b> – a tenth [of an <i>efa</i>], for the meal-offering of the libation of the daily offering.",
+   "h": "0aecc9a2"
+  },
+  "25a:10:8": {
+   "he": "והחביתים - חצי עשרונו של כ\"ג שקרב עם התמידין בכל יום שנאמר (ויקרא ו׳:י״ג-י״ד) מחציתה בבקר ומחציתה בערב וסמיך ליה על מחבת בשמן תעשה לכך קרוי חביתין:",
+   "en": "<b>And the griddle-cakes</b> – half the tenth of the High Priest, which is offered with the daily offerings every day, as it is stated (Leviticus 6:13–14): \"half of it in the morning and half of it in the evening,\" and adjacent to it: \"on a griddle it shall be made with oil.\" Therefore it is called griddle-cakes.",
+   "h": "b4f2529b"
+  },
+  "25a:10:9": {
+   "he": "והיין - שלש לוגין של ניסוך לכבש התמיד:",
+   "en": "<b>And the wine</b> – three <i>log</i> of libation for the lamb of the daily offering.",
+   "h": "02fecfb6"
+  },
+  "25a:10:10": {
+   "he": "י\"ג כהנים זוכין בו - בפייס זה [האחד] שלש עשרה עבודות כהנים מנויות כאן:",
+   "en": "<b>Thirteen <i>kohanim</i> merit in it</b> – in this [one] lottery: thirteen services of <i>kohanim</i> are counted here.",
+   "h": "1c66818f"
+  },
+  "25a:11:1": {
+   "he": "כדרך הילוכו - בחייו היה קרב התמיד ובגמרא מפרש לה:",
+   "en": "<b>According to the way it walks</b> – in its lifetime the daily offering was offered; and in the Gemara he explains it.",
+   "h": "f0e32009"
+  },
+  "25a:12:1": {
+   "he": "גמ' לעבודה אחת מפייסין - כגון מי שוחט ולכשיזכה מי שזכה לשחיטה שוב אין פייס לשאר י\"ב עבודות אלא כהנים שמוקפין לימינו נמשכין אחריו כפי סדר משנתנו שני לזריקה שלישי לדישון מזבח הפנימי רביעי למנורה וכן כולן:",
+   "en": "<b>Gemara: For one service they cast lots</b> – such as \"who slaughters\"; and when the one who merited the slaughter merits, there is no further lottery for the other twelve services; but the <i>kohanim</i> who are around to his right follow after him, according to the order of our mishna: the second for the sprinkling, the third for the clearing of the inner altar, the fourth for the menora, and so all of them.",
+   "h": "cf7b4970"
+  },
+  "25a:12:2": {
+   "he": "או דילמא לכל עבודה ועבודה - היו חוזרין ומוציאין אצבעותיהן למנין והזוכה זוכה:",
+   "en": "<b>Or perhaps for each and every service</b> – they would again put out their fingers for the count, and the one who merits, merits.",
+   "h": "61e68ee2"
+  },
+  "25b:1:1": {
+   "he": "לא היה פייס למחתה - כשהיו מפיסין לקטורת כדתנן מתניתין חדשים לקטורת באו והפיסו והקטורת צריכה שני כהנים א' שמוליך הקטורת להיכל ומקטירו ואחד שחותה גחלים מעל המזבח החיצון ומכניס להיכל ונותן על המזבח הפנימי להקטיר את הקטורת עליהן כדילפינן לקמן (יומא דף מה.) מקראי שגחלי מזבח הפנימי ניטלין ממזבח החיצון בכל יום וקאמר ר' יהודה לא היו מפיסין מי שזוכה במחתה אלא מי יזכה בקטורת ומי שזכה בה אומר לזה שבימינו זכה עמי במחתה אלמא לאו לכל עבודה ועבודה מפיסין:",
+   "en": "<b>There was no lottery for the pan</b> – when they cast lots for the incense, as we learned in the mishna: \"New ones for the incense, come and cast lots.\" And the incense requires two <i>kohanim</i>: one who carries the incense to the Sanctuary and burns it, and one who scoops coals from the outer altar and brings [them] into the Sanctuary and places [them] on the inner altar, to burn the incense on them, as we derive below (Yoma 45a) from verses that the coals of the inner altar are taken from the outer altar every day. And Rabbi Yehuda says: they would not cast lots for who merits the pan, but [only] who will merit the incense; and the one who merited it says to the one at his right, \"Merit the pan with me.\" Evidently they do not cast lots for each and every service.",
+   "h": "a0610adc"
+  },
+  "25b:4:1": {
+   "he": "הואיל ולא שכיחא - הקטורת אלא פעמיים ליום שאין הקטרת באה נדבה:",
+   "en": "<b>Since it is not common</b> – the incense, except twice a day, for the incense does not come as a gift-offering.",
+   "h": "9bb4a2b6"
+  },
+  "25b:4:2": {
+   "he": "ומעתרא - ומעשרת את העוסקין בה כדאמרינן לקמן בפרקין (יומא דף כו.):",
+   "en": "<b>And it makes rich</b> – and it makes rich those who engage in it, as we say below in our chapter (Yoma 26a).",
+   "h": "c54b45a2"
+  },
+  "25b:6:1": {
+   "he": "מי מקבל - דם התמיד כיון דלא מנה לה במתני' כהן שמע מינה חד מהני עביד לה:",
+   "en": "<b>Who receives</b> – the blood of the daily offering? Since the mishna did not count a <i>kohen</i> for it, learn from it that one of these performs it.",
+   "h": "02f1009e"
+  },
+  "25b:6:2": {
+   "he": "אגב חביבותיה - דזריקה שהיא עבודת מזבח לא מקבל ליה לכוליה דם ואמרינן לקמן (יומא דף מח.) צריך שיקבל את כל הדם שנאמר (ויקרא ד) ואת כל (הדם) ישפך:",
+   "en": "<b>On account of his fondness</b> – for the sprinkling, which is a service of the altar, he would not receive all the blood. And we say below (Yoma 48a): he must receive all the blood, as it is stated (Leviticus 4:7): \"and all (the blood) he shall pour out.\"",
+   "h": "39614229"
+  },
+  "25b:7:1": {
+   "he": "זימנין דשחיט זר - שהשחיטה כשרה בזר והקבלה פסולה בו שנאמר (ויקרא א׳:ה׳) ושחט את בן הבקר והקריבו הכהנים את הדם מקבלה ואילך מצות כהונה לימד על השחיטה שכשירה בזר:",
+   "en": "<b>Sometimes a non-<i>kohen</i> slaughters</b> – for the slaughter is valid by a non-<i>kohen</i>, and the receiving is invalid by him, as it is stated (Leviticus 1:5): \"and he shall slaughter the young bull, and the priests shall bring the blood\": from receiving onward is the commandment of the priesthood; it taught about the slaughter that it is valid by a non-<i>kohen</i>.",
+   "h": "3ff53fb8"
+  },
+  "25b:8:1": {
+   "he": "בן קטין - כ\"ג היה:",
+   "en": "<b>Ben Katin</b> – he was a High Priest.",
+   "h": "69fc757b"
+  },
+  "25b:8:2": {
+   "he": "י\"ב דדים - שהוא יוצק בהן מים:",
+   "en": "<b>Twelve spigots</b> – from which he pours water.",
+   "h": "25bdd99a"
+  },
+  "25b:9:1": {
+   "he": "תליסר הוי - שהרי שלש עשרה עבודות נמנו במשנתנו בעבודות פייס התמיד אלא שהשחיטה אינה טעונה קידוש ידים ורגלים אפילו כשהיא בכהן לפי שהיא עבודה שהיא כשירה בזר ואי אמרת שוחט מקבל נמצא שהוא צריך לקדש ידיו ורגליו בשביל הקבלה:",
+   "en": "<b>They would be thirteen</b> – for thirteen services were counted in our mishna among the services of the lottery of the daily offering; except that the slaughter does not require the sanctification of hands and feet, even when it is by a <i>kohen</i>, because it is a service that is valid by a non-<i>kohen</i>. And if you say the one who slaughters receives, it turns out that he must sanctify his hands and feet for the sake of the receiving.",
+   "h": "62928703"
+  },
+  "25b:10:1": {
+   "he": "אף אנן נמי תנינא - במסכת תמיד ובא לו לזרוק גרסינן:",
+   "en": "<b>We too learned [so]</b> – in tractate Tamid; and we read: \"and he came to sprinkle.\"",
+   "h": "febe2720"
+  },
+  "25b:11:1": {
+   "he": "דרך הלוכו - של צד הראש קודמין הקודם קודם:",
+   "en": "<b>The way it walks</b> – those of the head side are first: the first is first.",
+   "h": "495249b3"
+  },
+  "25b:11:2": {
+   "he": "הראש והרגל - של ימין לדברי הכל קודמת ומקרא יליף לה לקמן:",
+   "en": "<b>The head and the leg</b> – of the right, according to all, is first; and he derives it from a verse below.",
+   "h": "1bea8dac"
+  },
+  "25b:11:3": {
+   "he": "דרך הפשטו - מצד הרגלים לצד הראש:",
+   "en": "<b>The way it is flayed</b> – from the side of the legs to the side of the head.",
+   "h": "47cbca1e"
+  },
+  "25b:12:1": {
+   "he": "דרך ניתוחו - כסדר שמנתחין אותו לאחר הפשטו אבר אחר אבר וסדר ניתוחו מפורש במס' תמיד (ד' לא.) כמו שהוא סדור כאן כיצד דרך ניתוחו כו' וכשהוא מנתח נותן כל אבר ואבר למי שזכה בו וכולן עומדים שם עד שיקבלו שם כולן והולכין ומוליכין אותן לכבש זה אחר זה ובסדר הולכתן פליגי הני תנאי מר אמר הכי ומר אמר הכי:",
+   "en": "<b>The way it is dissected</b> – in the order in which they dissect it after its flaying, limb after limb. And the order of its dissection is explained in tractate Tamid (31a), as it is arranged here: \"How is the way it is dissected,\" etc. And when he dissects, he gives each and every limb to the one who merited it; and all of them stand there until all of them receive there, and they go and carry them to the ramp one after the other. And regarding the order of their carrying, these <i>tanna'im</i> disagree: one master says thus, and one master says thus.",
+   "h": "1808c649"
+  },
+  "25b:12:2": {
+   "he": "הכי גרסינן כיצד דרך ניתוחו הראש והרגל ושתי ידיו והחזה והגרה ושתי הדפנות עוקץ והרגל:",
+   "en": "This is the reading: \"How is the way it is dissected? The head and the leg, and its two forelegs, and the breast and the neck, and the two flanks, the tail and the leg.\"",
+   "h": "1af2b664"
+  },
+  "25b:12:3": {
+   "he": "דרך עילויו - דרך מיטב שלו ומבחר נתחיו המובחר קודם:",
+   "en": "<b>The way of its elevation</b> – the way of its best, and the choicest of its pieces: the choicest is first.",
+   "h": "9c99975f"
+  },
+  "25b:12:4": {
+   "he": "ה\"ג כיצד דרך עילויו הראש והרגל החזה והגרה ושתי דפנות והעוקץ והרגל ושתי ידים:",
+   "en": "This is the reading: \"How is the way of its elevation? The head and the leg, the breast and the neck, and the two flanks, and the tail and the leg, and the two forelegs.\"",
+   "h": "33604f2a"
+  },
+  "25b:13:1": {
+   "he": "והכתיב כל נתח טוב ירך וכתף - אלמא ירך מעלי מכתף:",
+   "en": "<b>But it is written: \"every good piece, the thigh and the shoulder\"</b> – evidently the thigh is better than the shoulder.",
+   "h": "52a04020"
+  },
+  "25b:13:2": {
+   "he": "בכחושה - ירך מעלי דאלים:",
+   "en": "<b>In a lean [animal]</b> – the thigh is better, for it is strong.",
+   "h": "6c3058bc"
+  },
+  "25b:14:1": {
+   "he": "תנא דידן - תנא דמתניתין לא אמר כחד מנייהו:",
+   "en": "<b>Our <i>tanna</i></b> – the <i>tanna</i> of the mishna does not say like either of them.",
+   "h": "be676904"
+  },
+  "25b:14:2": {
+   "he": "מר אזיל בתר איברא - תנא דידן הולך אחר עילוי גודל האיברים ור' יוסי הולך אחר עילוי השמן:",
+   "en": "<b>One master goes after the limb</b> – our <i>tanna</i> goes after the elevation of the size of the limbs, and Rabbi Yosei goes after the elevation of the fat.",
+   "h": "c4da4a68"
+  },
+  "25b:16:1": {
+   "he": "ואידך פדר - קרא אחרינא כתיב את הנתחים את הראש ואת הפדר:",
+   "en": "<b>And the other: the fat</b> – another verse is written: \"the pieces, the head, and the fat.\"",
+   "h": "080f4bce"
+  }
+ },
+ "review": {
+  "25b:12:2": "Lesart („הכי גרסינן“), ohne Strich, als Fließtext",
+  "25b:12:4": "Lesart („ה\"ג“), ohne Strich, als Fließtext",
+  "25b:10:1": "Lesart („גרסינן“)",
+  "25a:4:5": "Old French hebräisch belassen",
+  "25b:1:1": "lange Erklärung",
+  "24a:7:3": "lange Erklärung",
+  "24b:9:2": "lange Erklärung",
+  "25a:2:1": "verwickelte Erklärung",
+  "25b:6:2": "Klammer (הדם) im Hebräischen",
+  "25b:9:1": "lange Erklärung",
+  "25b:12:1": "lange Erklärung; Verweis „תמיד (ד' לא.)“ als 31a gesetzt",
+  "24a:1:1": "Bemerkung „גררא“ (nebenbei), Sinn prüfen",
+  "24b:17:1": "Redewendung „חמסי ועבדי“",
+  "24b:17:2": "Redewendung „מקרו ועבדי“, Sinn prüfen",
+  "25a:10:3": "Fachbegriff חזה (Brust/Fett) prüfen"
+ }
+}

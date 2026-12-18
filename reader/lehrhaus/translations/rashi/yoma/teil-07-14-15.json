@@ -1,0 +1,430 @@
+{
+ "work": "rashi",
+ "masechet": "yoma",
+ "teil": 7,
+ "range": "14-15",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-18",
+ "source": {
+  "title": "Rashi on Yoma",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "14a:1:1": {
+   "he": "לומר שאינו עובד כל היום - עד הלילה אבל בלילה אם בא להקטיר חלבים ואימורים יקטיר:",
+   "en": "<b>To say that he does not serve all the day</b> – until night; but at night, if he comes to burn fats and sacrificial portions, he may burn [them].",
+   "h": "980ec5a3"
+  },
+  "14a:1:2": {
+   "he": "גזירה שמא יאכל - כל היום אסור באכילת קדשים מן התורה אבל באנינות הלילה משנקבר המת ביום אינה מדברי תורה אלא מדברי סופרים והכי שמעינן ליה לר' יהודה במסכת זבחים (דף צט:) והכי קאמר רבי יהודה כל היום הוא באנינות ולא יקריב:",
+   "en": "<b>A decree lest he eat</b> – all the day he is forbidden to eat sacred offerings by Torah law; but the acute mourning of the night, when the dead was buried by day, is not by Torah law but by rabbinic law. And so we hear Rabbi Yehuda in tractate Zevaḥim (99b). And this is what Rabbi Yehuda says: all the day he is in acute mourning, and he shall not offer.",
+   "h": "b67f2cb4"
+  },
+  "14a:2:1": {
+   "he": "והא מיגרשא - דהכי אוקימנא דאי חזי לה דמתה קדים ועייל לבית הכנסת ומשוי ליה לגיטא דההיא דמתה גיטא למפרע:",
+   "en": "<b>But she is divorced</b> – for so we established it: that if he sees that she is dying, he goes ahead and enters the synagogue and makes the bill of divorce of the one who is dying a bill of divorce retroactively.",
+   "h": "5086a29a"
+  },
+  "14a:2:2": {
+   "he": "מי לא מיטרד - ובקדשים בעינן שמחה וגדולה דכתיב (במדבר יח ח) לך נתתים למשחה כדרך שהמלכים אוכלים (חולין קלב:):",
+   "en": "<b>Is he not distracted?</b> – and with sacred offerings we require joy and greatness, as it is written (Numbers 18:8): \"to you I have given them for greatness\" – in the manner that kings eat (Ḥullin 132b).",
+   "h": "ea03d6a2"
+  },
+  "14a:3:1": {
+   "he": "מתני' הוא זורק את הדם - של תמידין כדי שיהא רגיל ומזומן בעבודת יוה\"כ:",
+   "en": "<b>Mishna: He sprinkles the blood</b> – of the daily offerings, so that he will be accustomed and ready in the service of Yom Kippur.",
+   "h": "fbc37872"
+  },
+  "14a:3:2": {
+   "he": "ומטיב את הנרות - מדשן מן אפר הפתילות שכבו וכן כל יום ויום מטיבן בבקר שנאמר בבקר בבקר בהטיבו את הנרות וכל יום מקטירין קטורת בהיכל פרס בשחרית ופרס בין הערבים:",
+   "en": "<b>And he prepares the lamps</b> – he clears out the ash of the wicks that went out. And so each and every day they prepare them in the morning, as it is stated: \"every morning, when he prepares the lamps.\" And every day they burn incense in the Sanctuary, half a portion in the morning and half a portion in the afternoon.",
+   "h": "5be85143"
+  },
+  "14a:3:3": {
+   "he": "ושאר כל הימים אם רצה - להיטיב ולהקריב את כל קרבן שירצה מקריב ואין המשמר יכול לעכב על ידו:",
+   "en": "<b>And all other days, if he wishes</b> – to prepare [the lamps] and to offer any offering that he wishes, he offers, and the watch cannot prevent him.",
+   "h": "c608ec5e"
+  },
+  "14a:3:4": {
+   "he": "מקריב חלק בראש - ראש הוא להקטיר ולהקריב כל חלק שיבחר:",
+   "en": "<b>He offers a portion first</b> – he is first to burn and to offer any portion he chooses.",
+   "h": "df87d166"
+  },
+  "14a:3:5": {
+   "he": "ונוטל חלק - בחלוקת אכילת קדשים:",
+   "en": "<b>And he takes a portion</b> – in the division of the eating of sacred offerings.",
+   "h": "a4a291ad"
+  },
+  "14a:3:6": {
+   "he": "בראש - מנה יפה שיבחר לו:",
+   "en": "<b>First</b> – a fine portion that he chooses for himself.",
+   "h": "8b630aaa"
+  },
+  "14a:4:1": {
+   "he": "גמ' דרבי עקיבא - לקמן בשמעתין:",
+   "en": "<b>Gemara: Of Rabbi Akiva</b> – below in our passage.",
+   "h": "c3d6cc02"
+  },
+  "14a:4:2": {
+   "he": "היכי עביד עבודה - כל שבעה הרי מזין עליו:",
+   "en": "<b>How can he perform the service?</b> – all seven [days], for they sprinkle upon him.",
+   "h": "f4fc75e8"
+  },
+  "14a:5:1": {
+   "he": "על הטמא טהור ועל הטהור טמא - אם הזה על הטמא נעשה טהור ואם הזה על הטהור נעשה טמא ויליף טעמא מעל הטמא יתירא כדמפרש לקמן:",
+   "en": "<b>On the impure, pure; and on the pure, impure</b> – if he sprinkled on the impure, he becomes pure; and if he sprinkled on the pure, he becomes impure. And he derives the reason from the superfluous \"on the impure,\" as he explains below.",
+   "h": "76d37c44"
+  },
+  "14a:5:2": {
+   "he": "וחכמים אומרים - על הטמא לדרשא אתא לומר שאין דברי הזאה אמורים אלא בדברים המקבלים טומאה אבל בדברים שאין מקבלים טומאה אין הזאה הניתזת עליהן קרויה הזיה ונפקא מינה שהשיריים שיש באזוב שירי פסולי הן ואין להכשירן להזות:",
+   "en": "<b>And the Rabbis say</b> – \"on the impure\" comes for an exposition, to say that the matters of sprinkling are stated only regarding things that receive impurity. But regarding things that do not receive impurity, sprinkling that splashes onto them is not called sprinkling. And the practical difference is that the remnants that are in the hyssop are not disqualified remnants, and they are fit for sprinkling.",
+   "h": "f540e4a2"
+  },
+  "14a:6:1": {
+   "he": "כדתנן נתכוון וכו' אם יש באזוב ישנה - כלומר ראויין השיריים להזות על אדם שצריך הזאה דלא נתכוון (לו) וחוזר ושונה ואין צריך לחזור ולהטביל:",
+   "en": "<b>As we learned: [If] he intended, etc. – if there is [water] in the hyssop, he may repeat</b> – that is to say, the remnants are fit to sprinkle on a person who needs sprinkling, for he did not intend (for it); and he goes back and repeats, and he need not go back and dip [it again].",
+   "h": "2fa47fe4"
+  },
+  "14a:6:2": {
+   "he": "לא ישנה - דנפסלו במלאכה דהזאה של בהמה אין הזאה עליה והוו להו כמים שנעשית בהן מלאכה:",
+   "en": "<b>He may not repeat</b> – for they were disqualified by work, for sprinkling on an animal is not sprinkling, and they are like water with which work was done.",
+   "h": "97a48cb5"
+  },
+  "14a:9:1": {
+   "he": "למזה טהור - דדריש הכי והזה הטהור אף לאחר שהזה קראו טהור:",
+   "en": "<b>The one who sprinkles is pure</b> – for he expounds thus: \"and the pure one shall sprinkle\" – even after he sprinkled, the verse called him pure.",
+   "h": "72a75792"
+  },
+  "14a:11:1": {
+   "he": "הניחא למאן דאמר כו' - פלוגתא היא בזבחים בפרק התערובת (זבחים דף פ.):",
+   "en": "<b>This works out well according to the one who says, etc.</b> – it is a dispute in Zevaḥim, in the chapter \"The mixture\" (Zevaḥim 80a).",
+   "h": "3f449392"
+  },
+  "14a:11:2": {
+   "he": "אגבא דגברא - כל שהוא שנותן עליו מטהרו:",
+   "en": "<b>On the back of a man</b> – any amount that he puts on him purifies him.",
+   "h": "3dc9e447"
+  },
+  "14a:11:3": {
+   "he": "אבל במנא - שהוא מטבל ראשי גבעולי אזוב בו צריכה שיעור:",
+   "en": "<b>But in the vessel</b> – in which he dips the tips of the stalks of hyssop, it requires a measure.",
+   "h": "0664a9ad"
+  },
+  "14b:1:1": {
+   "he": "שיטביל ראשי גבעולין ויזה - כלומר כדי שיטבילם בהן טבילה שיהא בה להתיז ממנה:",
+   "en": "<b>That he may dip the tips of the stalks and sprinkle</b> – that is to say, enough to dip them in it with a dipping from which there is [enough] to splash.",
+   "h": "bbcdb02a"
+  },
+  "14b:2:1": {
+   "he": "כל מי שזכה כו' - שלש משניות הן בסדר התמיד סדורות זו אחר זו כסדר עבודתו מי שזכה לפייס בדישון מזבח הפנימי נוטל את וכו' וכשסיים סדר מעשה הדישון נקט בתריה מי שזכה במנורה נוטל את הטני כו' ומפרש מעשה הטבת נרות וחוזר ושונה מי שזכה בקטורת ומפרש הלכותיו אלמא כך סידרן:",
+   "en": "<b>Whoever won, etc.</b> – there are three mishnayot in the order of the daily offering, arranged one after the other according to the order of its service: \"Whoever won the lottery for clearing the ashes of the inner altar takes,\" etc. And when he finished the order of the act of clearing the ashes, he took after it: \"Whoever won the menora takes the basket,\" etc., and he explains the act of preparing the lamps; and he goes back and teaches: \"Whoever won the incense,\" and explains its laws. Evidently so he arranged them.",
+   "h": "d0d5dbd4"
+  },
+  "14b:3:1": {
+   "he": "מאן תנא תמיד רבי שמעון איש המצפה הוא - דשמעינן ליה בברייתא דאיירי בהלכות סדר התמיד:",
+   "en": "<b>Who taught Tamid? It is Rabbi Shimon of Mitzpa</b> – for we hear [of] him in a <i>baraita</i> that speaks of the laws of the order of the daily offering.",
+   "h": "bcc28191"
+  },
+  "14b:3:2": {
+   "he": "והא איפכא שמעינן ליה - דבר פלוגתייהו הוא דשמעינן ליה דפליג אסתמיה דמסכת תמיד ולא מיתוקמי סתמיה דתמיד כוותיה:",
+   "en": "<b>But we hear him the opposite</b> – a matter of their dispute is what we hear of him, that he disagrees with the unattributed [mishna] of tractate Tamid; and the unattributed [mishna] of Tamid cannot be established according to him.",
+   "h": "ac8d6df4"
+  },
+  "14b:3:3": {
+   "he": "דתנן - במסכת תמיד בא לו כהן הזורק את הדם לקרן מזרחית צפונית של מזבח נותן מתנה ראשונה מזרחה צפונה מתנה אחת כמין גאם יונית ניכרת למזרח ולצפון ומשם מקיף והולך ובא לו לקרן מערבית דרומית ונותן מערבה דרומה שהעולה טעונה שתי מתנות שהן ארבע בשתי קרנות זו כנגד אלכסונה של זו כדי שיהא מן הדם בארבע רוחות המזבח כארבע מתנות ולקמיה (טו:) מפרש מאי שנא הני תרתי קרנות:",
+   "en": "<b>For we learned</b> – in tractate Tamid: the <i>kohen</i> who sprinkles the blood came to the northeastern corner of the altar and gives the first placement northeast, one placement like a Greek <i>gamma</i>, visible to the east and to the north; and from there he goes around and comes to the southwestern corner and gives west-south. For the burnt-offering requires two placements that are four, at two corners, this one opposite the diagonal of that one, so that there will be [some] of the blood on the four sides of the altar, like four placements. And below (15b) he explains: why are these two corners different?",
+   "h": "ee9c175c"
+  },
+  "14b:4:1": {
+   "he": "ותני עלה ר' שמעון איש המצפה משנה בתמיד - במתן דם התמיד ממתן דמי כל שאר עולות לתת ממנו מתנה ראשונה אחת שהיא שתים כמו שאמרנו כמין גאם יונית ובשניה שתים שהן שתים להפסיקה ולתת מערבה תחילה ואח\"כ דרומה כדרך ביאתו שהוא מקיף ובא מן המערב לדרום וכשמגיע לקרן נותן שתי מתנות בפיסוק וטעמא מפרש לקמיה (שם ע\"א):",
+   "en": "<b>And Rabbi Shimon of Mitzpa taught regarding it: the daily offering differs</b> – in the placement of the blood of the daily offering, from the placement of the blood of all other burnt-offerings: to give from it the first placement as one that is two, as we said, like a Greek <i>gamma</i>; and at the second, two that are two – to separate it and give west first and afterward south, according to the way he comes, for he goes around and comes from the west to the south. And when he reaches the corner, he gives two placements with separation. And he explains the reason below (15a).",
+   "h": "8117a84a"
+  },
+  "14b:5:1": {
+   "he": "מאן תנא סדר יומא - מאן תנא לסדר תמיד דהך מס' דמיירי בסדר יום הכפורים דפליג אמשניות דסדר התמיד רבי שמעון איש המצפה הוא דשמעינן ליה דפליג אסתמיה דתמיד:",
+   "en": "<b>Who taught the order of the day?</b> – who taught the order of the daily offering of this tractate, which deals with the order of Yom Kippur, which disagrees with the mishnayot of the order of the daily offering? It is Rabbi Shimon of Mitzpa, whom we hear disagreeing with the unattributed [mishna] of Tamid.",
+   "h": "27eb151d"
+  },
+  "14b:6:1": {
+   "he": "הפייס השני - בפירקין דלקמן (יומא כה.) איירי בסדר ארבע פייסות שהיו שם בכל יום וקתני באסיפת קיבוץ פייס שני היו מפייסין שלש עשרה עבודות:",
+   "en": "<b>The second lottery</b> – in the chapter below (Yoma 25a) it deals with the order of the four lotteries that were there every day; and it teaches regarding the gathering of the second lottery: they would cast lots for thirteen services.",
+   "h": "3eb82d05"
+  },
+  "14b:6:2": {
+   "he": "מי שוחט ומי זורק - את דמו ומי מדשן מזבח הפנימי ומי מעלה אברי תמיד לכבש וסודרן אותן עליו ואחר כך מעלן משם למזבח משום ברוב עם הדרת מלך ומונה והולך שלש עשרה ומתפרדין וחוזרין ונאספין לאחר שעה ומכריזין לפייס שלישי כלומר באסיפה שלישית ולקמן (יומא דף כד:) מפרש למה מתפרדין וחוזרין ונאספין כדי שתהא הרגש קול בעזרה שנאמר (תהילים נ״ה:ט״ו) בבית אלהים נהלך ברגש:",
+   "en": "<b>Who slaughters and who sprinkles</b> – its blood, and who clears the ashes of the inner altar, and who brings up the limbs of the daily offering to the ramp and arranges them on it, and afterward brings them up from there to the altar, because of \"in the multitude of people is the king's glory.\" And he goes on counting thirteen; and they disperse, and return and gather after a time, and announce the third lottery, that is, in the third gathering. And below (Yoma 24b) he explains why they disperse and return and gather: so that there will be a tumult of voices in the courtyard, as it is stated (Psalms 55:15): \"in the house of God we walked with the throng.\"",
+   "h": "482441b6"
+  },
+  "14b:6:3": {
+   "he": "חדשים - כהנים שלא הקטירו קטרת מימיהם יתקבצו כולן לכאן לגורל הקטרת אבל לא ישנים דאמר לקמן (יומא דף כו.) מעולם לא שנה בה אדם לפי שהיתה מעשרת שנאמר ישימו קטורה באפך (דברים ל״ג:י׳) וכתיב בתריה ברך ה' חילו מ\"מ שמעינן מינה הטבת הנרות קודמת לקטורת:",
+   "en": "<b>New ones</b> – <i>kohanim</i> who had never burned incense in their days, all of them shall gather here for the lot of the incense; but not old ones. For he says below (Yoma 26a): no man ever repeated it, because it made [him] rich, as it is stated: \"they shall put incense before You\" (Deuteronomy 33:10), and it is written after it: \"bless, Lord, his substance.\" In any case, we learn from it that preparing the lamps precedes the incense.",
+   "h": "3043c1fc"
+  },
+  "14b:7:1": {
+   "he": "כאן בהטבת שתי נרות וכו' - לקמן בפרק שלישי (יומא דף לג.) אמרינן שמפסיק בהטבת הנרות משהטיב חמש פוסק וממתין עד שנעשה עבודה אחרת בנתים וחוזר ומטיב שתים ופליגא אבא שאול ורבנן איכא למאן דאמר בקטורת מפסיק להו ואיכא למ\"ד בשחיטת התמיד וזריקת דמו מפסיק להו ולקמן (שם:) מפרש טעמא דהפסקה ותנא דידן סבירא ליה בקטרת מפסיק להו הלכך הא דקתני קטרת ברישא בהטבת שתי נרות קאמר והא דתנן הטבה ברישא בהטבת חמש ראשונות קאמר:",
+   "en": "<b>Here, regarding preparing two lamps, etc.</b> – below in the third chapter (Yoma 33a) we say that he interrupts the preparing of the lamps: when he prepared five, he stops and waits until another service is done in between, and he goes back and prepares two. And Abba Shaul and the Rabbis disagree: there is one who says he interrupts them with the incense, and there is one who says he interrupts them with the slaughter of the daily offering and the sprinkling of its blood. And below (33b) he explains the reason for the interruption. And our <i>tanna</i> holds he interrupts them with the incense. Therefore, this that it teaches the incense first speaks of preparing two lamps; and this that we learned the preparing first speaks of preparing the first five.",
+   "h": "bac28a42"
+  },
+  "14b:8:1": {
+   "he": "והא אביי - לקמן בפ' שלישי (שם.) מסדר בגירסי דסדר מערכה עבודת כל יום ויום:",
+   "en": "<b>But Abaye</b> – below in the third chapter (33a) arranges in his version the order of the arrangement of the service of each and every day.",
+   "h": "05f7d8d8"
+  },
+  "14b:8:2": {
+   "he": "משמיה דגמרא - דבר מקובל מכל בני הישיבה שקיבלו מרבותיהם:",
+   "en": "<b>In the name of the tradition</b> – a matter received by all the members of the academy, who received it from their teachers.",
+   "h": "170ec206"
+  },
+  "14b:8:3": {
+   "he": "לא ייטיב - שבעתן ואחר כך יקטיר אלא יקטיר באמצע ואח\"כ יגמור הטבת שתים והא ליכא למימר יקטיר תחלה ואח\"כ יתחיל להיטיב קאמרי רבנן דהא קיי\"ל דבעי הפסקה וכל עבודות סדורות זו אחר זו על פי הכתובים לקמן במילתא דאביי ואי אפשר להקטיר עד לאחר זריקת דם התמיד ואי אמרת קטרת קודמת להטבת הנרות אין לך עוד עבודה להפסיקן בה:",
+   "en": "<b>He shall not prepare</b> – all seven and afterward burn [incense]; rather, he burns [it] in the middle, and afterward completes the preparing of two. And one cannot say the Rabbis say he burns first and afterward begins to prepare; for we maintain that interruption is required, and all the services are arranged one after the other according to the verses, below in the matter of Abaye; and it is impossible to burn [incense] until after the sprinkling of the blood of the daily offering. And if you say the incense precedes the preparing of the lamps, you have no other service with which to interrupt them.",
+   "h": "a4ea6e70"
+  },
+  "14b:8:4": {
+   "he": "אבא שאול אומר מטיב - את כולם קודם להקטרת והפסקה בדם התמיד:",
+   "en": "<b>Abba Shaul says: He prepares</b> – all of them before the burning, and the interruption is with the blood of the daily offering.",
+   "h": "4cc577ea"
+  },
+  "15a:1:1": {
+   "he": "מערב עד בקר - בנרות כתיב יערוך אותו אהרן ובניו מערב עד בקר:",
+   "en": "<b>\"From evening to morning\"</b> – regarding the lamps it is written: \"Aaron and his sons shall set it in order from evening to morning.\"",
+   "h": "01f8e957"
+  },
+  "15a:2:1": {
+   "he": "תן לה - למנורה מדת שמן כדי שתהא דולקת כל הלילה ושיערו חכמים חצי לוג לכל נר ונר ויש בו כדי להדליק כל הלילה של תקופת טבת ואם יותיר בקצרה יותיר:",
+   "en": "<b>Give it</b> – to the menora, a measure of oil so that it will burn all the night. And the Sages estimated half a <i>log</i> for each and every lamp, and there is in it [enough] to burn all the night of the season of Tevet; and if there is leftover in the short [nights], there will be leftover.",
+   "h": "158807c9"
+  },
+  "15a:2:2": {
+   "he": "אין לך עבודה שכשירה - כלומר אין לך עבודת יום כשירה אחר הדלקתן דדריש הכי אותו מערב ועד בקר ולא אחר מערב עד בקר:",
+   "en": "<b>You have no service that is valid</b> – that is to say, you have no service of the day that is valid after their lighting; for he expounds thus: \"it\" – \"from evening to morning,\" and not after \"from evening to morning.\"",
+   "h": "a7e42fcc"
+  },
+  "15a:3:1": {
+   "he": "דכתיב אותו - כדפרישית ועל כרחך בעידן הדלקה תהא מיקטרא קטורת קאמר אבל שחרית בסדר משמעו של מקרא סדר העבודה בהיטיבו והדר יקטירנה:",
+   "en": "<b>For \"it\" is written</b> – as I explained. And perforce, at the time of lighting the incense shall be burned, he says; but in the morning, in the order of the meaning of the verse, the order of the service is \"when he prepares,\" and afterward \"he shall burn it.\"",
+   "h": "d5043847"
+  },
+  "15a:4:1": {
+   "he": "רב פפא אמר לא קשיא - סדר יומא אסדר יומא וכו' בהטבת שתי נרות הא דתנן קטרת ברישא רבנן והא דתנן נרות ברישא אבא שאול:",
+   "en": "<b>Rav Pappa said: It is not difficult</b> – the order of the day against the order of the day, etc., regarding preparing two lamps: this that we learned the incense first is the Rabbis; and this that we learned the lamps first is Abba Shaul.",
+   "h": "7ffa5916"
+  },
+  "15a:4:2": {
+   "he": "למתניתין דהכא - דפירקא קמא (יד.):",
+   "en": "<b>For our mishna here</b> – of the first chapter (14a).",
+   "h": "69c82a7c"
+  },
+  "15a:4:3": {
+   "he": "פייס - דמתניתין דפייסות השנויה בפ' שני (דף כה.) דקתני קטרת לבסוף כאבא שאול:",
+   "en": "<b>Lottery</b> – the mishna of the lotteries taught in the second chapter (25a), which teaches the incense at the end, like Abba Shaul.",
+   "h": "c7b5fdd0"
+  },
+  "15a:5:1": {
+   "he": "אימא סיפא - דסדר יומא קתני בפ' שלישי (דף לא:) הביאו לו את התמיד לכהן גדול ביום הכפורים:",
+   "en": "<b>Say the latter clause</b> – of the order of the day, it teaches in the third chapter (31b): they brought the daily offering to the High Priest on Yom Kippur.",
+   "h": "6f83a786"
+  },
+  "15a:5:2": {
+   "he": "קרצו - חתכו חתך בו הכשר שחיטה ברוב שנים ולא כולן לפי שצריך הוא עצמו למהר וליטול מזרק לקבל הדם שכל עבודת יום הכפורים אינה כשירה אלא בו:",
+   "en": "<b>He cut it</b> – he cut in it a cut that makes the slaughter fit, through most of the two [organs], and not all of them; because he himself must hurry and take the bowl to receive the blood, for all the service of Yom Kippur is valid only through him.",
+   "h": "ce843c2a"
+  },
+  "15a:5:3": {
+   "he": "להיטיב את הנרות - ועל כרחך בשתים האחרונות קאמר דליכא למ\"ד קטורת קודמת לחמש הנרות:",
+   "en": "<b>To prepare the lamps</b> – and perforce it speaks of the last two, for there is no one who says the incense precedes the five lamps.",
+   "h": "4c33dfac"
+  },
+  "15a:5:4": {
+   "he": "רישא וסיפא - דסדר יומא רבנן וכו' בתמיה [דכל מסכת זו כמשנה אחת שעסוקה כולה בסדר כמות שהן הפסוקים סדורין והולכין]:",
+   "en": "<b>The first clause and the latter clause</b> – of the order of the day, the Rabbis, etc., in astonishment [for this whole tractate is like one mishna, which deals entirely with the order, as the verses are arranged in sequence].",
+   "h": "cab33788"
+  },
+  "15a:6:1": {
+   "he": "תנא ברישא וכו' - [בתמיה] דאוקי אביי מתניתין דפ\"ק בהטבת שתי נרות ודפרק שני בהטבת ה' נרות:",
+   "en": "<b>He taught in the first clause, etc.</b> – [in astonishment], that Abaye established the mishna of the first chapter regarding preparing two lamps, and that of the second chapter regarding preparing five lamps.",
+   "h": "f7ba35c1"
+  },
+  "15a:7:1": {
+   "he": "ואביי אמר לך - האי דפ\"ק דקתני כל שבעת הימים הוא זורק כו' לאו ביום הכפורים קאי ולא קפיד אסידרא אלא אורויי בעלמא מיירי ומלמדנו שצריך כהן גדול להיות עסוק בעבודה כל שבעה כדי שיהא רגיל ומזומן בה ביום הכפורים וסדרא דיומא הדר תני לה לכך שנה בפרק שני הטבת חמש ובפ\"ג שנה הטבת שתים:",
+   "en": "<b>And Abaye would say to you</b> – this of the first chapter, which teaches \"all seven days he sprinkles,\" etc., does not refer to Yom Kippur, and is not particular about the order; but it speaks of mere training, and teaches us that the High Priest must be occupied with the service all seven [days], so that he will be accustomed and ready in it on Yom Kippur. And the order of the day he teaches again; therefore he taught in the second chapter the preparing of five, and in the third chapter he taught the preparing of two.",
+   "h": "af69b7a9"
+  },
+  "15a:9:1": {
+   "he": "לחטאת לה' על עולת התמיד - מעשה חטאת על עולת התמיד והחטאת טעונה פיסוק מתנות שהרי דמה ניתן על ארבע קרנות אף עולת התמיד יש בה פיסוק מתנות לא שביטלו ממנו מעשה עולה שהרי עולה היא אלא שניהן נוהגין בה:",
+   "en": "<b>\"For a sin-offering to the Lord, besides the continual burnt-offering\"</b> – the act of a sin-offering upon the continual burnt-offering. And the sin-offering requires separation of placements, for its blood is placed on four corners; so too the continual burnt-offering has separation of placements. Not that they nullified from it the act of a burnt-offering, for it is a burnt-offering; but both of them apply to it.",
+   "h": "6d0e98e5"
+  },
+  "15a:10:1": {
+   "he": "ארבע שהן ארבע - על ארבע קרנות:",
+   "en": "<b>Four that are four</b> – on four corners.",
+   "h": "45c5a104"
+  },
+  "15a:11:1": {
+   "he": "לא מצינו דמים שמכפרים - כפרה אחת שלהן וחוזרין ומכפרין כפרה אחרת:",
+   "en": "<b>We have not found blood that atones</b> – one atonement of theirs and then atones another atonement.",
+   "h": "950a9840"
+  },
+  "15a:12:1": {
+   "he": "פיסוק מתנות בעלמא הוא - הואיל ושתיהן בקרן אחת אין כאן הוכחת מעשה חטאת:",
+   "en": "<b>It is a mere separation of placements</b> – since both of them are at one corner, there is no demonstration here of the act of a sin-offering.",
+   "h": "347cbd72"
+  },
+  "15a:12:2": {
+   "he": "וניתיב אחת וכו' - דם עולה ניתן למטה מחוט הסיקרא ודם החטאת למעלה וכיון דהך מתנה בתרייתא המפסקת משום מעשה חטאת עבידא תהוי למעלה כחטאת:",
+   "en": "<b>And let him place one, etc.</b> – the blood of a burnt-offering is placed below the red line, and the blood of a sin-offering above. And since this last placement, which is separated, is done because of the act of a sin-offering, let it be above, like a sin-offering.",
+   "h": "de3d9104"
+  },
+  "15a:13:1": {
+   "he": "הזה ממנו כו' - לקמן בפרק חמישי [יומא דף נג:] כשהוא מזה מדם הפר כנגד עובי של כפורת וקא ס\"ד אחת מאמצע עוביה למעלה ושבע מאמצעיתה ולמטה:",
+   "en": "<b>He sprinkled from it, etc.</b> – below in the fifth chapter [Yoma 53b], when he sprinkles from the blood of the bull opposite the thickness of the ark cover. And it entered his mind: one from the middle of its thickness upward, and seven from its middle downward.",
+   "h": "fcfac03a"
+  },
+  "15a:14:1": {
+   "he": "ומשני כמצליף - האי למטה ולמעלה דתני לא אאמצעית קאי אלא ראשונה נתן תחילה כלפי מעלה והשבע תחתיה זו למטה מזו כמצליף:",
+   "en": "<b>And he answers: like one who whips</b> – this \"below and above\" that it teaches does not refer to the middle; rather, he gave the first one at first upward, and the seven below it, this one below that one, like one who whips.",
+   "h": "54a3603a"
+  },
+  "15a:14:2": {
+   "he": "כמנגדנא - כשליח ב\"ד המכה ברצועה זו למטה מזו שאינו מכה במקום אחד ולשון מצליף לא נודע לי:",
+   "en": "<b>Like one who lashes</b> – like the agent of the court who strikes with a strap, this one below that one, for he does not strike in one place. And the expression <i>matzlif</i> is not known to me.",
+   "h": "ffd48bb7"
+  },
+  "15a:15:1": {
+   "he": "הזה על טהרו של מזבח הפנימי שבע פעמים - כמו שנאמר והזה עליו מן הדם וגו':",
+   "en": "<b>He sprinkled on the \"purity\" of the inner altar seven times</b> – as it is stated: \"and he shall sprinkle of the blood upon it,\" etc.",
+   "h": "f8d2bd5b"
+  },
+  "15a:15:2": {
+   "he": "אפלגיה - נגד אמצע גובה קירו:",
+   "en": "<b>On its half</b> – opposite the middle of the height of its wall.",
+   "h": "ab8ecf3e"
+  },
+  "15a:15:3": {
+   "he": "טיהרא - צהרים פלגא דיומא וכיון דשבע הזאות הזה המזה אי אפשר לצמצם שלא יהא מהן לא למעלה ולא למטה:",
+   "en": "<b><i>Tihara</i></b> – noon, half the day. And since the one sprinkling sprinkled seven sprinklings, it is impossible to be so precise that none of them will be either above or below.",
+   "h": "14f34d05"
+  },
+  "15b:1:1": {
+   "he": "אגופיה דמזבח - על גגו ומאי לשון טהרו על שם שמטהר ומפנה הקטורת שנשרף עליו בבקר וחותיהו אילך ואילך ומזה על מקום הגילוי כדכתיב וכעצם השמים לטוהר כמו לטהר:",
+   "en": "<b>On the altar itself</b> – on its roof. And what is the expression \"its purity\" [<i>tohoro</i>]? On account of his clearing and removing the incense that was burnt on it in the morning, and he rakes it here and there and sprinkles on the exposed place; as it is written: \"and like the very heaven for clearness [<i>latohar</i>],\" like \"to clear.\"",
+   "h": "d2850816"
+  },
+  "15b:3:1": {
+   "he": "עולה טעונה יסוד - שיהא דמה ניתן במקום שיהא יסוד למטה הימנו דהכי אמרינן בזבחים (דף נא.) אל יסוד מזבח העולה לזבחה של עולה יהא יסוד למטה הימנו:",
+   "en": "<b>A burnt-offering requires a base</b> – that its blood be placed in a place where there is a base beneath it; for so we say in Zevaḥim (51a): \"at the base of the altar of burnt-offering\" – the altar of the burnt-offering shall have a base beneath it.",
+   "h": "4cf2a732"
+  },
+  "15b:3:2": {
+   "he": "קרן מזרחית דרומית לא היה לה יסוד - כדאמרינן במסכת מדות (פ\"ג משנה א) היסוד היה מהלך על פני כל הצפון ועל פני כל המערב אוכל במזרח אמה אחת כשהצפון כלה למזרח ובדרום אמה אחת כשהמערב כלה לדרום אלמא לא היה יסוד למזרחית דרומית ואמרינן בזבחים (דף נג:) לפי שלא היתה אמה היסוד של כל המזרח ושל כל דרום בחלקו של בנימין כדמתרגמינן באחסנתיה יתבני מדבחא (בראשית מט) לפיכך לא היה יסוד לה:",
+   "en": "<b>The southeastern corner had no base</b> – as we say in tractate Middot (3:1): the base extended along the whole north and along the whole west, and occupied one cubit in the east, when the north ended at the east, and one cubit in the south, when the west ended at the south. Evidently there was no base for the southeastern [corner]. And we say in Zevaḥim (53b): because the cubit of the base of the whole east and the whole south was not in the portion of Benjamin, as we translate (Genesis 49:27) \"in his inheritance the altar shall be built\"; therefore it had no base.",
+   "h": "6896ff9d"
+  },
+  "15b:4:1": {
+   "he": "כיון דאמר מר כו' - ממתניתין דרמי בר יחזקאל היא לקמן (יומא דף נח:):",
+   "en": "<b>Since the master said, etc.</b> – it is from the <i>baraita</i> of Rami bar Yeḥezkel, below (Yoma 58b).",
+   "h": "3e571069"
+  },
+  "15b:4:2": {
+   "he": "לא יהו אלא דרך ימין למזרח - הכא לא שייך למזרח אבל בזבחים שייך למיתנייה דאיירי התם בנתינת כבש המזבח לדרום ויליף לה מן ומעלותיהו פונות קדים תן מעלותיו לדרום כדי שתהא תחילת פינותיו לקדים כשתפנה לדרך ימין דכל פינות דרך ימין הן דתני רמי בר יחזקאל עומד על שנים עשר בקר וגו' ואגב ההיא גירסא נקט בכל דוכתי למזרח ולא שייך למימר אלא דרך ימין ותו לא:",
+   "en": "<b>They shall be only by way of the right, toward the east</b> – here \"toward the east\" is not relevant; but in Zevaḥim it is relevant to teach it, for there it speaks of placing the ramp of the altar to the south, and he derives it from \"and its steps shall face east\": place its steps to the south, so that the beginning of its turnings will be to the east, when you turn by way of the right; for all turnings are by way of the right, as Rami bar Yeḥezkel taught: \"it stood upon twelve oxen,\" etc. And on account of that version he took \"toward the east\" everywhere; and it is relevant to say only \"by way of the right,\" and no more.",
+   "h": "c5742b5d"
+  },
+  "15b:4:3": {
+   "he": "ברישא בההוא פגע - כשעלה בכבש ופונה לימין פוגע בקרן מזרחית דרומית תחילה ושם אי אפשר ליתן משום דאין לה יסוד ומקיף ובא עד מזרחית צפונית ונותן ואע\"ג דמתן דם אינו עולה בכבש דהא על הרצפה עומד והכלי בידו וזורק למרחוק דכתיב וזרקו דהא למטה מן החוט הוא נותן אפילו הכי כיון שבחטאת שניתנה בעליונה של קרן צריך לעלות בכבש דרך הדרום ופונה למזרח ה\"נ בכל הדמים אע\"פ שנותנן למטה מתחיל להקיף מדרך הדרום שהוא פניו של מזבח כפתח כניסת הבית ומשם פונה לימין:",
+   "en": "<b>First he encounters that one</b> – when he went up the ramp and turned to the right, he encounters the southeastern corner first; and there it is impossible to place, because it has no base. And he goes around and comes to the northeastern and places. And even though for the placement of blood he does not go up the ramp, for he stands on the floor with the vessel in his hand and sprinkles from afar, as it is written \"and they shall sprinkle,\" for he places below the line – even so, since with a sin-offering, which is placed on the top of the corner, he must go up the ramp by way of the south and turn to the east, so too with all the blood: even though he places it below, he begins to go around from the way of the south, which is the front of the altar, like the entrance of a house, and from there he turns to the right.",
+   "h": "ba5024f3"
+  },
+  "15b:5:1": {
+   "he": "דילמא בחטאת - דראש חודש אמר רחמנא עביד ביה מעשה עולה:",
+   "en": "<b>Perhaps regarding the sin-offering</b> – of the New Moon, the Merciful One said: perform with it the act of a burnt-offering.",
+   "h": "d7fdac67"
+  },
+  "15b:5:2": {
+   "he": "לא ס\"ד דכתיב - לחטאת על עולת:",
+   "en": "<b>It should not enter your mind, for it is written</b> – \"for a sin-offering, besides the burnt-offering.\"",
+   "h": "4da8ea83"
+  },
+  "15b:6:1": {
+   "he": "תנן התם - במסכת תמיד ולא שייך למיקבעיה בגמרא דיומא אלא משום דמיירי לעיל בשינוי כהאי גוונא מאן תנא סדר יומא ר\"ש איש המצפה היא לא שמעינן ליה דאמר הכי אלא משום דשמעינן ליה דפליג אסדר תמיד מוקמי לסתמיה דפליגי אתמיד אליביה ואין שיטה כזאת מצויה בגמרא קבעה נמי להך גביה דמתוקמא נמי בהך שיטתא:",
+   "en": "<b>We learned there</b> – in tractate Tamid. And it is not relevant to fix it in the Gemara of Yoma, except because above it speaks of a change of this kind: \"Who taught the order of the day? It is Rabbi Shimon of Mitzpa.\" We did not hear him say so; but because we heard that he disagrees with the order of Tamid, we establish the unattributed [mishna] that disagrees with Tamid according to him. And such an approach is not found in the Gemara; he also fixed this one beside it, for it too is established in this approach.",
+   "h": "030fc794"
+  },
+  "15b:6:2": {
+   "he": "הממונה - הוא הסגן:",
+   "en": "<b>The appointee</b> – he is the deputy [High Priest].",
+   "h": "26ff3d4c"
+  },
+  "15b:6:3": {
+   "he": "והביאו כו' - לתמיד:",
+   "en": "<b>And they brought, etc.</b> – for the daily offering.",
+   "h": "f003250e"
+  },
+  "15b:6:4": {
+   "he": "מלשכת הטלאים - שהיו הטלאים שם מבוקרין כדתנן (ערכין דף יג.) אין פוחתין מששה טלאים המבוקרין בלשכת הטלאים:",
+   "en": "<b>From the chamber of the lambs</b> – for the lambs there were inspected, as we learned (Arakhin 13a): there are not fewer than six inspected lambs in the chamber of the lambs.",
+   "h": "971c7b19"
+  },
+  "15b:6:5": {
+   "he": "והלא - כמו והרי היא במקום פלוני:",
+   "en": "<b>And was it not</b> – like \"and behold, it is in such-and-such place.\"",
+   "h": "53374da7"
+  },
+  "15b:6:6": {
+   "he": "במקצוע צפונית מערבית - של בית המוקד שהיה טרקלין גדול והיו מסיקין בו מדורות גדולות להתחמם שם הכהנים שהולכים יחפים על רצפת עזרה שהיא של שיש והיו במקצעותיה לשכות פתוחות כקטוניות פתוחות לטרקלין כדקתני לקמן וארבע לשכות היו שם בד' המקצועות אחת לשכת הטלאים וכו':",
+   "en": "<b>In the northwestern corner</b> – of the Chamber of the Hearth, which was a large hall, and they would kindle large fires in it, for the <i>kohanim</i> to warm themselves there, for they walk barefoot on the floor of the courtyard, which is of marble. And in its corners there were chambers open, like small rooms open to the hall, as it teaches below: and there were four chambers there, in the four corners: one, the chamber of the lambs, etc.",
+   "h": "7245223d"
+  },
+  "15b:6:7": {
+   "he": "לשכת החותמות - שמניחין שם חותמות של לוקח סלתות ונסכים מן ההקדש בדמים כדתנן במסכת שקלים (דף ז:) ד' חותמות היו במקדש והיה כתוב עליהן עגל גדי זכר חוטא והן סימני כבש ואיל ופר ושלש בהמות של מצורע כל מי שמבקש נסכים בא לו אצל הממונה על החותמות ונותן לו מעות כפי נסכים שהוא צריך ומקבל ממנו חותם של אותם נסכים ובא לו אצל הממונה על הנסכים ומראה לו החותם ומקבל ממנו נסכים וכו' כדמפרש התם:",
+   "en": "<b>The chamber of the seals</b> – where they place the seals for one who buys fine flour and libations from the Temple treasury for money, as we learned in tractate Shekalim (5:4): there were four seals in the Temple, and on them was written \"calf,\" \"kid,\" \"male,\" \"sinner\"; and they are the signs for a lamb, a ram, a bull, and the three animals of the leper. Whoever seeks libations comes to the one appointed over the seals and gives him money according to the libations that he needs, and receives from him the seal of those libations; and he comes to the one appointed over the libations and shows him the seal, and receives from him libations, etc., as it explains there.",
+   "h": "5df30eda"
+  },
+  "15b:6:8": {
+   "he": "לשכת בית המוקד - לשכה קטנה שקרויה בית המוקד ופתוחה לבית המוקד הגדול:",
+   "en": "<b>The chamber of the Chamber of the Hearth</b> – a small chamber that is called the Chamber of the Hearth, and it opens to the large Chamber of the Hearth.",
+   "h": "4aa2dd8c"
+  },
+  "15b:6:9": {
+   "he": "שעושים בה לחם הפנים - של בית גרמו עושין שם מעשה לחם הפנים שהיו שם:",
+   "en": "<b>Where they make the showbread</b> – those of the House of Garmu would perform the making of the showbread there.",
+   "h": "c771bba8"
+  },
+  "15b:7:1": {
+   "he": "לבית המוקד - פתוחות לה:",
+   "en": "<b>To the Chamber of the Hearth</b> – open to it.",
+   "h": "ddb42460"
+  },
+  "15b:7:2": {
+   "he": "שתים בקודש ושתים בחול - של בית המוקד מקצתה בנויה בתוך עזרה מקודשת ומקצתה בחול:",
+   "en": "<b>Two in the sacred [area] and two in the non-sacred [area]</b> – of the Chamber of the Hearth, part of it was built within the sanctified courtyard, and part of it in the non-sacred [area].",
+   "h": "976293ec"
+  },
+  "15b:7:3": {
+   "he": "וראשי פספסין - חתיכות עצים מבדילין לסימן במקום המפסיק בין קודש לחול:",
+   "en": "<b>And the ends of mosaic stones</b> – pieces of wood marking as a sign the place that separates between sacred and non-sacred.",
+   "h": "6848f642"
+  }
+ },
+ "review": {
+  "15a:14:2": "Raschi: „das Wort מצליף ist mir nicht bekannt“",
+  "15b:6:1": "Raschis Bemerkung zur Methode der Gemara, lang und verwickelt",
+  "14b:3:3": "griechisches Gamma; lange Erklärung",
+  "14b:4:1": "lange Erklärung",
+  "14b:6:2": "lange Erklärung",
+  "14b:7:1": "lange Erklärung",
+  "14b:8:3": "lange Erklärung",
+  "15a:7:1": "lange Erklärung",
+  "15b:3:2": "lange Erklärung; Targum zu Gen 49:27",
+  "15b:4:2": "lange, verwickelte Erklärung",
+  "15b:4:3": "lange Erklärung",
+  "15b:6:7": "lange Erklärung; Verweis „שקלים (דף ז:)“ als Mischna 5:4 gesetzt, prüfen",
+  "15a:5:4": "Klammer [ … ] im Hebräischen",
+  "15a:6:1": "Klammer [בתמיה] im Hebräischen",
+  "14a:6:1": "Klammer (לו) im Hebräischen",
+  "15a:13:1": "Klammer [יומא דף נג:] im Hebräischen",
+  "15b:7:3": "פספסין als Holzstücke erklärt (Raschi), Wortsinn „Mosaik“ prüfen",
+  "14b:6:3": "Bezug „in jedem Fall lernen wir“ knapp"
+ }
+}
