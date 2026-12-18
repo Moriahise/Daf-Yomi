@@ -1,0 +1,359 @@
+{
+ "work": "rashi",
+ "masechet": "yoma",
+ "teil": 22,
+ "range": "44-45",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-18",
+ "source": {
+  "title": "Rashi on Yoma",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "44a:1:1": {
+   "he": "יכול אף בכל העזרה - לא יהא אדם עומד כשהכהן מקטיר קטרת לפני ולפנים:",
+   "en": "<b>I might think also in the whole courtyard</b> – no person shall stand when the <i>kohen</i> burns incense in the innermost [sanctum].",
+   "h": "71c5accd"
+  },
+  "44a:4:1": {
+   "he": "אין לי אלא בשעת הקטרת קטורת - לקמיה מפרש מאי משמע:",
+   "en": "<b>I have only at the time of burning the incense</b> – below he explains what implies it.",
+   "h": "6826a8b7"
+  },
+  "44a:4:2": {
+   "he": "הוי אומר זו הקטרת קטרת - דאילו מתן דמים אין שוה בכולם שהפר מכפר עליו ועל הכהנים והשעיר על ישראל:",
+   "en": "<b>You must say: this is the burning of the incense</b> – for the placing of blood is not equal for all of them: for the bull atones for him and for the <i>kohanim</i>, and the goat for Israel.",
+   "h": "3bf96653"
+  },
+  "44a:5:1": {
+   "he": "על לשון הרע - כי ההיא דקרח לשון הרע הוה דכתיב (במדבר י״ז:ו׳) אתם המיתם את עם ה' וסתם לשון הרע בחשאי הוא:",
+   "en": "<b>For slander</b> – like that of Koraḥ, which was slander, as it is written (Numbers 17:6): \"you have killed the people of the Lord\"; and slander, unspecified, is in secret.",
+   "h": "6909eb51"
+  },
+  "44a:6:1": {
+   "he": "מבין האולם ולמזבח - מכל אויר כ\"ב אמות שביניהם:",
+   "en": "<b>From between the Hall and the altar</b> – from all the open space of twenty-two cubits that is between them.",
+   "h": "3a1c055d"
+  },
+  "44a:6:2": {
+   "he": "ל\"ש אלא בשעת הקטרה דהיכל - דמזבח הפנימי שחרית וערבית שהרי סמוך לו:",
+   "en": "<b>They taught [this] only at the time of burning in the Sanctuary</b> – on the inner altar, morning and evening, for it is near it.",
+   "h": "e6fa68a7"
+  },
+  "44a:6:3": {
+   "he": "אבל בשעת הקטרה דלפני ולפנים - מהיכל שהוא סמוך לו פרשי אבל מבין האולם ולמזבח שהוא מרוחק לא פרשי:",
+   "en": "<b>But at the time of burning in the innermost [sanctum]</b> – from the Sanctuary, which is near it, they withdraw; but from between the Hall and the altar, which is distant, they do not withdraw.",
+   "h": "084d046c"
+  },
+  "44a:7:1": {
+   "he": "בשעת מתן פר כהן משיח - הבא על אחת מכל המצות שטעה בהוראת עצמו ועשה ומתן דמו על הפרוכת ועל מזבח הזהב:",
+   "en": "<b>At the time of the placing of [the blood of] the bull of the anointed <i>kohen</i></b> – who comes [to bring it] for one of all the commandments, for he erred in his own ruling and acted; and the placing of its blood is on the curtain and on the golden altar.",
+   "h": "0c90f3b3"
+  },
+  "44a:7:2": {
+   "he": "ושעירי עבודת כוכבים - ציבור שעבדו ע\"ז בהוראת בית דין מביאים פר לעולה ושעיר לחטאת כדכתיב בפרשת שלח לך אנשים (שם טו) ואותו שעיר מתן דמו על הפרוכת ואינו נאכל כדילפינן בסיפרא וסיפרי ובמסכת זבחים (דף מז.):",
+   "en": "<b>And the goats for idol worship</b> – a public that worshipped idols by a ruling of the court brings a bull for a burnt-offering and a goat for a sin-offering, as it is written in the portion Shelaḥ Lekha (ibid. 15:24). And that goat – the placing of its blood is on the curtain, and it is not eaten, as we derive in the Sifra and the Sifrei and in tractate Zevaḥim (47a).",
+   "h": "949b0da2"
+  },
+  "44a:8:1": {
+   "he": "הא מה מעלה יש כו' - האי הא כמו הרי כלומר מעתה מעלה יש בפרישה בין היכל לבין אולם ולמזבח:",
+   "en": "<b>But what enhancement is there, etc.</b> – this \"but\" [<i>ha</i>] is like \"behold\"; that is to say: from now, there is an enhancement in withdrawal between the Sanctuary and between the Hall and the altar.",
+   "h": "414c61a9"
+  },
+  "44a:8:2": {
+   "he": "בין בשעת הקטרה כו' - קא סלקא דעתיה בין בשעת הקטרה דלפני ולפנים בין שלא בשעת הקטרה דלפני ולפנים אלא בשעת מתן דמים דלפני ולפנים:",
+   "en": "<b>Whether at the time of burning, etc.</b> – it enters his mind: whether at the time of burning in the innermost [sanctum], or not at the time of burning in the innermost [sanctum], but at the time of the placing of blood in the innermost [sanctum].",
+   "h": "06e0ec38"
+  },
+  "44a:8:3": {
+   "he": "ומבין אולם ולמזבח אין פורשין - משום לפני ולפנים אלא בשעת הקטרה אבל לא בשעת מתן דמים:",
+   "en": "<b>And from between the Hall and the altar they do not withdraw</b> – on account of the innermost [sanctum], except at the time of burning, but not at the time of the placing of blood.",
+   "h": "7ad2bf91"
+  },
+  "44a:9:1": {
+   "he": "מאי לאו כו' - כדפרישית:",
+   "en": "<b>Is it not, etc.</b> – as I explained.",
+   "h": "92d47a4e"
+  },
+  "44a:10:1": {
+   "he": "לא בשעת הקטרה דהיכל - קאמר דפורשים מבין האולם ולמזבח והכי קתני כשם שפורשים מבין האולם בשעת הקטרה דהיכל כך פורשין בשעת מתן פר כהן משיח דהוי נמי בהיכל:",
+   "en": "<b>No, at the time of burning in the Sanctuary</b> – he says that they withdraw from between the Hall and the altar. And thus it teaches: just as they withdraw from between the Hall at the time of burning in the Sanctuary, so they withdraw at the time of the placing of the bull of the anointed <i>kohen</i>, which is also in the Sanctuary.",
+   "h": "a834d9f9"
+  },
+  "44a:10:2": {
+   "he": "אי הכי - דכשם שפורשין בשעת הקטרה אהיכל קאי ולא אדלפני ולפנים הא מה מעלה יש בתמיה וכי אין עוד מעלה אלא הא דשלא בשעת הקטרה דלפני לפנים דקתני שבהיכל פורשין בין בשעת הקטרה בין דהיכל בין לפני לפנים בין שלא בשעת הקטרה אלא בשעת מתן דמים בין דהיכל בין לפני ולפנים ומבין האולם ולמזבח לא פרשינן שלא בשעת הקטרה דהיא שעת מתן דמים דלפני ולפנים אלא בשעת הקטרה דהיכל דהא אפילו בשעת הקטרה יש מעלה דאילו מהיכל פרשי כו':",
+   "en": "<b>If so</b> – that \"just as they withdraw at the time of burning\" refers to the Sanctuary and not to the innermost [sanctum] – \"but what enhancement is there?\" in astonishment: is there no other enhancement but this, that not at the time of burning of the innermost [sanctum]? For it teaches that in the Sanctuary they withdraw both at the time of burning, whether of the Sanctuary or of the innermost [sanctum], and not at the time of burning but at the time of the placing of blood, whether of the Sanctuary or of the innermost [sanctum]. And from between the Hall and the altar we do not withdraw not at the time of burning, which is the time of the placing of blood of the innermost [sanctum], but [only] at the time of burning of the Sanctuary. For even at the time of burning there is an enhancement: for from the Sanctuary they withdraw, etc.",
+   "h": "1ef33ae1"
+  },
+  "44a:11:1": {
+   "he": "הא קתני - בניחותא ה\"נ קאמר האי שלא בשעת הקטרה דקאמר שלא בשעת הקטרה דהיכל קאמר אלא בשעת הקטרה היא לפני לפנים:",
+   "en": "<b>But it teaches</b> – as a statement: so too it says: this \"not at the time of burning\" that it says, it says \"not at the time of burning of the Sanctuary,\" but at the time of burning of the innermost [sanctum].",
+   "h": "6c327b79"
+  },
+  "44a:11:2": {
+   "he": "בין בשעת הקטרה - [דהיכל] והא שלא בשעת הקטרה דקתני תנא שלא בשעת הקטרה דידיה אלא בשעת הקטרה דלפני ולפנים:",
+   "en": "<b>Whether at the time of burning</b> – [of the Sanctuary]; and this \"not at the time of burning\" that it teaches, the <i>tanna</i> taught not at the time of its own burning, but at the time of burning of the innermost [sanctum].",
+   "h": "97f05246"
+  },
+  "44b:2:1": {
+   "he": "בקדושה - מתן דמים:",
+   "en": "<b>In holiness</b> – the placing of blood.",
+   "h": "941ade45"
+  },
+  "44b:2:2": {
+   "he": "שם פרישה אחת - כולה חדא מעלה היא דמהיכל פרשי [משום] לפני ולפנים בין בשביל הקטרה ובין בשביל מתן דמים ומבין האולם ולמזבח לא [פרשי] בשביל לפני לפנים כלל וכיון דאשמועינן דמשום הקטרה דלפני ולפנים לא פרשי לא איצטריך לאשמועינן משום מתן דמים:",
+   "en": "<b>The name of one withdrawal</b> – all of it is one enhancement: that from the Sanctuary they withdraw [on account of] the innermost [sanctum], whether on account of burning or on account of the placing of blood; and from between the Hall and the altar they do not [withdraw] on account of the innermost [sanctum] at all. And since it taught us that on account of the burning of the innermost [sanctum] they do not withdraw, it was not necessary to teach us on account of the placing of blood.",
+   "h": "5d2c5bf7"
+  },
+  "44b:4:1": {
+   "he": "מעלות דאורייתא - מעלות שמנו חכמים במשנה במסכת כלים בפ\"ק (משנה ח) דקאמר התם הר הבית מקודש מירושלים והחיל מהר הבית ועזרת נשים מן החיל ועזרת ישראל משל נשים ושל כהנים משל ישראל ובין האולם ולמזבח מן העזרה וההיכל מבין האולם ולמזבח דאורייתא נינהו הלכה למשה מסיני והכי גמירי להו הלכך לענין פרישה נמי דקרא לא איצטריך פרישה אלא מהיכל כדכתיב וכל אדם לא יהיה באהל מועד ואתו רבנן וגזור בין האולם ולמזבח דילמא מיקרי ועייל להיכל ולא נמשכה שאר עזרה לאותה גזירה שהרי בין אולם ולמזבח קדושה אחת היא ושאר כל העזרה קדושה אחת ובין האולם למזבח גופה גזירה והויא לה שאר עזרה גזירה לגזירה ואי סלקא דעתך מעלות דקתני התם דרבנן נינהו אבל מדאורייתא בין האולם ולמזבח וכל העזרה חדא קדושה היא מ\"ש כו':",
+   "en": "<b>The enhancements are by Torah law</b> – the enhancements that the Sages counted in the mishna in tractate Kelim, in the first chapter (1:8), where it says there: the Temple Mount is more sanctified than Jerusalem; and the rampart than the Temple Mount; and the Women's Courtyard than the rampart; and the Israelites' Courtyard than that of the women; and that of the <i>kohanim</i> than that of Israel; and between the Hall and the altar than the courtyard; and the Sanctuary than between the Hall and the altar – they are by Torah law, a <i>halakha</i> to Moses from Sinai, and so they have a tradition. Therefore with regard to withdrawal too, for the verse did not need withdrawal except from the Sanctuary, as it is written, \"and there shall be no man in the Tent of Meeting,\" and the Rabbis came and decreed [regarding] between the Hall and the altar, lest he happen to enter the Sanctuary. And the rest of the courtyard was not drawn into that decree; for between the Hall and the altar is one sanctity, and the rest of the whole courtyard is one sanctity; and between the Hall and the altar itself is a decree, and the rest of the courtyard would be a decree upon a decree. And if it should enter your mind that the enhancements taught there are rabbinic, but by Torah law between the Hall and the altar and the whole courtyard are one sanctity – what is different, etc.?",
+   "h": "78c8d417"
+  },
+  "44b:5:1": {
+   "he": "מכולה עזרה נמי [נפרשו] - משום הא גזירה גופה דהא כולה חדא גזירה:",
+   "en": "<b>From the whole courtyard too let them [withdraw]</b> – because of this decree itself, for all of it is one decree.",
+   "h": "630972b6"
+  },
+  "44b:7:1": {
+   "he": "ש\"מ - מדגזר בין האולם ולמזבח פרישה:",
+   "en": "<b>Learn from it</b> – since they decreed withdrawal [from] between the Hall and the altar:",
+   "h": "fb8f7394"
+  },
+  "44b:7:2": {
+   "he": "קדושת היכל ואולם חדא היא - ואולם נמי אהל מועד מקרי ועביד הרחקה לפרוש מבין האולם ולמזבח פרישה לכל העזרה דילמא עייל לאולם וקא עבר אלא יהיה באהל מועד:",
+   "en": "<b>The sanctity of the Sanctuary and the Hall is one</b> – and the Hall too is called the Tent of Meeting; and he made a distancing, to withdraw from between the Hall and the altar – a withdrawal for the whole courtyard – lest he enter the Hall and transgress \"there shall be no man in the Tent of Meeting.\"",
+   "h": "6ec351d4"
+  },
+  "44b:8:1": {
+   "he": "אולם ובין האולם ולמזבח חדא היא - וכי גזור אולם אטו היכל אימשיך האויר דבין האולם בההיא גזירה:",
+   "en": "<b>The Hall and between the Hall and the altar are one</b> – and when they decreed the Hall on account of the Sanctuary, the open space between the Hall [and the altar] was drawn into that decree.",
+   "h": "eaacc8d2"
+  },
+  "44b:9:1": {
+   "he": "חסה על ממונן - ואנן נמי חסינן וחתיית גחלים שוחקת את הכלי ומחסרתו:",
+   "en": "<b>It had compassion on their money</b> – and we too have compassion; and scooping coals wears down the vessel and diminishes it.",
+   "h": "a8d5d60c"
+  },
+  "44b:10:1": {
+   "he": "משום חולשא - שטורח הוא לערות מכלי אל כלי:",
+   "en": "<b>Because of weakness</b> – for it is a burden to empty from vessel to vessel.",
+   "h": "0b7d570a"
+  },
+  "44b:11:1": {
+   "he": "קב גחלים - כשמערה של ארבעת קבין לתוך של שלשה מתפזר לו קב גחלים הוא מכבדו לתוך אמה סילון של עזרה היוצאת לנחל קדרון:",
+   "en": "<b>A <i>kav</i> of coals</b> – when he empties that of four <i>kav</i> into that of three, a <i>kav</i> of coals is scattered; he sweeps it into the channel of the courtyard that goes out to the Kidron valley.",
+   "h": "b2bea477"
+  },
+  "44b:12:1": {
+   "he": "ולא רבי יוסי - דאי ר' יוסי שלשה מתפזרין:",
+   "en": "<b>And not Rabbi Yosei</b> – for if Rabbi Yosei, three are scattered.",
+   "h": "248a976e"
+  },
+  "44b:13:1": {
+   "he": "בשל קביין היה מכניס - וחותה בשל ד' קבין כרבנן שאמרו בשל ד' קבין היה חותה:",
+   "en": "<b>He would bring in with that of two <i>kav</i></b> – and he scoops with that of four <i>kav</i>, according to the Rabbis, who said: with that of four <i>kav</i> he would scoop.",
+   "h": "db022403"
+  },
+  "44b:14:1": {
+   "he": "סאה מדברית - ששת קבין מדבריות וכשבאו לירושלים הוסיפו שתות על המדות ונעשות ששת קבין מדבריות חמש ירושלמיות וכשחותה בשל סאה מדברית מערה לתוך שלשת קבין ירושלמיות נתפזרו לו קביין ירושלמיות:",
+   "en": "<b>A desert <i>se'a</i></b> – six desert <i>kav</i>. And when they came to Jerusalem, they added a sixth to the measures, and six desert <i>kav</i> became five Jerusalem [<i>kav</i>]. And when he scoops with that of a desert <i>se'a</i> [and] empties into three Jerusalem <i>kav</i>, two Jerusalem <i>kav</i> are scattered for him.",
+   "h": "dfbde391"
+  },
+  "44b:15:1": {
+   "he": "היה גלדה עבה - דופנה עבה לכך היתה כבדה:",
+   "en": "<b>Its shell was thick</b> – its wall was thick; therefore it was heavy.",
+   "h": "7a369844"
+  },
+  "44b:15:2": {
+   "he": "רך - דק:",
+   "en": "<b>Soft</b> – thin.",
+   "h": "bd0c0693"
+  },
+  "44b:16:1": {
+   "he": "ניאשתיק - טבעת בראשה שמקשקש ומשמיע קול משום ונשמע קולו בבואו וגו' (שמות כ״ח:ל״ה):",
+   "en": "<b>A rattle</b> – a ring at its top that rattles and makes a sound, because of \"and its sound shall be heard when he goes in,\" etc. (Exodus 28:35).",
+   "h": "d14aff3e"
+  },
+  "44b:17:1": {
+   "he": "וזהב הארץ ההוא טוב - מכלל דאיכא זהב סתמא:",
+   "en": "<b>\"And the gold of that land is good\"</b> – by implication there is unspecified gold.",
+   "h": "d34ef137"
+  },
+  "45a:1:1": {
+   "he": "שדומה לפז - מצהיב כמרגלית:",
+   "en": "<b>That resembles <i>paz</i></b> – gleaming like a pearl.",
+   "h": "e1b4fc27"
+  },
+  "45a:1:2": {
+   "he": "שנטווה כחוט - מפני שהוא רך:",
+   "en": "<b>That is spun like a thread</b> – because it is soft.",
+   "h": "8cfb61e7"
+  },
+  "45a:1:3": {
+   "he": "כל החנויות נסגרות - שאין מכר לזהב אחר מפני זה:",
+   "en": "<b>All the shops are closed</b> – for there is no sale for other gold because of this.",
+   "h": "8c902877"
+  },
+  "45a:2:1": {
+   "he": "תניא נמי הכי - דעל שם שדומה לדם הפרים נקרא זהב פרוים בדברי הימים (ב ג):",
+   "en": "<b>It was taught so too</b> – that because it resembles the blood of bulls [<i>parim</i>], it is called \"gold of Parvayim,\" in Chronicles (II Chronicles 3:6).",
+   "h": "7c1bd191"
+  },
+  "45a:3:1": {
+   "he": "והלא כבר נאמר - בשל כל ימות השנה ושחקת ממנה הדק:",
+   "en": "<b>But was it not already stated</b> – regarding that of all the days of the year: \"and you shall beat some of it very small.\"",
+   "h": "187894d4"
+  },
+  "45a:4:1": {
+   "he": "אלא דרך ימין - שהוא למזרח שהרי הכבש בדרום לכך עולה במזרחו של כבש שסמוך ליפנות לימין:",
+   "en": "<b>Rather, by way of the right</b> – which is to the east, for the ramp is in the south; therefore he goes up on the east of the ramp, which is near to turning to the right.",
+   "h": "0292dea5"
+  },
+  "45a:5:1": {
+   "he": "משום כבודו - להראות חשיבותו שהוא כבן בית ומקיף לצורך ושלא לצורך:",
+   "en": "<b>Because of his honor</b> – to show his importance, that he is like a member of the household and goes around whether necessary or not necessary.",
+   "h": "04ca79a3"
+  },
+  "45a:7:1": {
+   "he": "שמוסיפין לבו ביום - ליטול ממנה גחלים לקטורת של לפני ולפנים אבל קטורת של מזבח הפנימי הרי הוא כקטורת של כל השנה:",
+   "en": "<b>That they add on that day</b> – to take coals from it for the incense of the innermost [sanctum]; but the incense of the inner altar is like the incense of all the year.",
+   "h": "712db4d8"
+  },
+  "45a:8:1": {
+   "he": "של קיום האש - שאם אין אש של מערכה גדולה מתגבר מוסיפין עליו מזה:",
+   "en": "<b>Of the maintenance of the fire</b> – that if the fire of the great arrangement does not grow strong, they add to it from this.",
+   "h": "2d7f0799"
+  },
+  "45a:9:1": {
+   "he": "שלא נתעכלו - שלא ניתנו על מערכה או ניתנו ולא הספיקו להתעכל:",
+   "en": "<b>That were not consumed</b> – that were not placed on the arrangement, or were placed and had not managed to be consumed.",
+   "h": "ab3aef90"
+  },
+  "45a:11:1": {
+   "he": "להצתת האליתא - להצית בהן אור מערכה גדולה:",
+   "en": "<b>For igniting the kindling</b> – to ignite with them the fire of the great arrangement.",
+   "h": "cc13499e"
+  },
+  "45a:11:2": {
+   "he": "אליתא - קיסמים דקים:",
+   "en": "<b>Kindling</b> – thin chips.",
+   "h": "3b032024"
+  },
+  "45a:12:1": {
+   "he": "ורבי יוסי הצתת אליתא מנא ליה - שתהא בראשו של מזבח ולא יצית על הרצפה ויעלם כשהן דולקין על המזבח:",
+   "en": "<b>And Rabbi Yosei – igniting the kindling, from where does he [derive it]?</b> – that it shall be on top of the altar, and he shall not ignite [it] on the floor and bring them up when they are burning onto the altar.",
+   "h": "91086cc6"
+  },
+  "45a:12:2": {
+   "he": "ובכלי שרת - בלבוש בגדי כהונה:",
+   "en": "<b>And with service vessels</b> – wearing the priestly garments.",
+   "h": "2c825aaf"
+  },
+  "45a:12:3": {
+   "he": "וכי תעלה על דעתך - מאחר שאתה למד מן האש על המזבח תוקד בו שיהא בראשו של מזבח כלום הוצרכנו למקרא זה להטעינה כהן וכי תעלה על לב שזר קרב לגבי מזבח והלא נאמר (במדבר י״ח:ג׳) אך אל כלי הקדש ואל המזבח לא יקרבו:",
+   "en": "<b>And would it enter your mind</b> – since you derive from \"the fire on the altar shall be kept burning in it\" that it shall be on top of the altar, did we need this verse at all to require a <i>kohen</i> for it? And would it enter your mind that a non-<i>kohen</i> may approach the altar? But it is stated (Numbers 18:3): \"only to the vessels of the sanctuary and to the altar they shall not come near.\"",
+   "h": "adfbbb93"
+  },
+  "45a:12:4": {
+   "he": "אלא לימד על הצתת האליתא שלא תהא אלא על ראש המזבח - ואידך קרא לקיום האש אתא כרבי יוסי וכהונה דכתיב בהאי קרא לגופא איצטריך לה שנתינת אש צריכה כהן ולא יטלנה זר ויזרקנה למזבח:",
+   "en": "<b>Rather, it taught about igniting the kindling, that it shall be only on top of the altar</b> – and the other verse comes for the maintenance of the fire, according to Rabbi Yosei. And the priesthood that is written in this verse is needed for itself: that the placing of fire requires a <i>kohen</i>, and a non-<i>kohen</i> shall not take it and throw it onto the altar.",
+   "h": "e67357d9"
+  },
+  "45a:13:1": {
+   "he": "ורבי יהודה - אמר לך:",
+   "en": "<b>And Rabbi Yehuda</b> – would say to you:",
+   "h": "a3782331"
+  },
+  "45a:13:2": {
+   "he": "אי מהתם - מהאש על המזבח כו' אע\"ג דשמעינן מינה שהצתה בראש המזבח לא שמעינן דפסולה בזר הוה אמינא קאי זר אארעא ועביד במפוחא:",
+   "en": "<b>If from there</b> – from \"the fire on the altar,\" etc. Even though we learn from it that the igniting is on top of the altar, we do not learn that it is invalid by a non-<i>kohen</i>. I would say a non-<i>kohen</i> stands on the ground and does [it] with a bellows.",
+   "h": "3b598410"
+  },
+  "45a:14:1": {
+   "he": "מנא ליה - דבעי מערכה:",
+   "en": "<b>From where does he [derive it]?</b> – that it requires an arrangement.",
+   "h": "231ccfad"
+  },
+  "45a:14:2": {
+   "he": "נפקא ליה מואש - וא\"ו דריש:",
+   "en": "<b>He derives it from \"and the fire\"</b> – he expounds the <i>vav</i>.",
+   "h": "482da606"
+  },
+  "45b:1:1": {
+   "he": "אשר תאכל את העולה - אם אינו ענין לתחילתה דהא כתיב העולה על מוקדה תנהו לענין סופה:",
+   "en": "<b>\"Which shall consume the burnt-offering\"</b> – if it is not relevant to its beginning, for it is written, \"the burnt-offering on its pyre,\" apply it to its end.",
+   "h": "9571cd2d"
+  },
+  "45b:2:1": {
+   "he": "עיכולי עולה - פוקעין שפקעו מעל האש וקרי ביה אשר תאכל את העולה על המזבח:",
+   "en": "<b>The consumptions of the burnt-offering</b> – [pieces] that burst off from the fire; and we read regarding them, \"which shall consume the burnt-offering on the altar.\"",
+   "h": "a5f076d8"
+  },
+  "45b:4:1": {
+   "he": "אש תמיד תוקד למאי אתא - כיון דדרשת כל מוקדות דענינא:",
+   "en": "<b>\"A perpetual fire shall be kept burning\" – for what does it come?</b> – since you expounded all the pyres of the passage.",
+   "h": "82832dcb"
+  },
+  "45b:4:2": {
+   "he": "שלא תהא אלא על מזבח החיצון - דהאי קרא במזבח העולה כתיב:",
+   "en": "<b>That it shall be only on the outer altar</b> – for this verse is written regarding the altar of the burnt-offering.",
+   "h": "73aadb7a"
+  },
+  "45b:5:1": {
+   "he": "אש מחתה ומנורה - אש דיוה\"כ דלפני ולפנים ואש דמנורה דהדלקת נרות דכל יומא מניין שתהא ניטלת מעל המזבח החיצון:",
+   "en": "<b>The fire of the pan and the menora</b> – the fire of Yom Kippur for the innermost [sanctum], and the fire of the menora for the lighting of the lamps of every day: from where [do we derive] that it shall be taken from the outer altar?",
+   "h": "b50dd26b"
+  },
+  "45b:5:2": {
+   "he": "הכי גרסינן נאמר כאן אש בקטורת - דכתיב יקטירנה ואין הקטרה בלא אש:",
+   "en": "<b>This is the reading: \"Fire is stated here regarding the incense\"</b> – as it is written, \"he shall burn it,\" and there is no burning without fire.",
+   "h": "902e62e4"
+  },
+  "45b:6:1": {
+   "he": "מה להלן בסמוך לו - במזבח החיצון הסמוך לפנימי שעליו הקטורת נקטר אף מחתה ומנורה נוטל מן הסמוך לו והוא מזבח הפנימי הסמוך למנורה ולפני לפנים:",
+   "en": "<b>Just as there, from the one adjacent to it</b> – from the outer altar, which is adjacent to the inner one, on which the incense is burned; so too the pan and the menora: he takes from the one adjacent to it, and that is the inner altar, which is adjacent to the menora and to the innermost [sanctum].",
+   "h": "e3b78ab7"
+  },
+  "45b:7:1": {
+   "he": "אש תמיד - אש שאמרתי לך בה תמיד והוא של מנורה שנאמר בה להעלות נר תמיד:",
+   "en": "<b>\"A perpetual fire\"</b> – a fire regarding which I said to you \"perpetual,\" and that is of the menora, regarding which it is stated, \"to cause a lamp to burn perpetually.\"",
+   "h": "1e7c266f"
+  },
+  "45b:9:1": {
+   "he": "נאמר אש בקטורת - של כל יום:",
+   "en": "<b>Fire is stated regarding the incense</b> – of every day.",
+   "h": "3bf9e89d"
+  },
+  "45b:10:1": {
+   "he": "ולקח מלא המחתה מעל המזבח - (ויקרא טז) ומהיכן מלפני ה' מצד מערב:",
+   "en": "<b>\"And he shall take a pan full… from upon the altar\"</b> – (Leviticus 16:12). And from where? \"From before the Lord,\" from the western side.",
+   "h": "46c20ee2"
+  },
+  "45b:10:2": {
+   "he": "הכי גרסינן איזהו מזבח שמקצתו לפני ה' ואין כולו לפני ה' הוי אומר זה מזבח החיצון - איזהו מזבח שיש לחלק בו מה ממנו לפני ה' שהוזקק הכתוב לומר מלפני ה' הוי אומר זה מזבח החיצון דאילו פנימי כולו לפני ה':",
+   "en": "<b>This is the reading: \"Which altar is it that part of it is before the Lord and not all of it is before the Lord? You must say: this is the outer altar\"</b> – which altar is it in which there is to divide what of it is before the Lord, that the verse needed to say \"from before the Lord\"? You must say: this is the outer altar; for the inner one is entirely before the Lord.",
+   "h": "701c5702"
+  },
+  "45b:11:1": {
+   "he": "דוקא מלפני ה' - כנגד הפתח ממש:",
+   "en": "<b>Precisely \"from before the Lord\"</b> – actually opposite the entrance.",
+   "h": "9e37eac3"
+  }
+ },
+ "review": {
+  "45b:5:2": "Lesart („הכי גרסינן“)",
+  "45b:10:2": "Lesart („הכי גרסינן“)",
+  "44a:10:2": "sehr lange, verwickelte Erklärung",
+  "44a:11:2": "Klammer [דהיכל] im Hebräischen",
+  "44b:2:2": "Klammern [משום], [פרשי] im Hebräischen",
+  "44b:4:1": "sehr lange Erklärung (Kelim 1:8, Ma'alot)",
+  "44b:5:1": "Klammer [נפרשו] im Hebräischen",
+  "44b:14:1": "Maßrechnung (Wüsten-/Jerusalemer Kav), prüfen",
+  "44b:16:1": "Wort ניאשתיק (Klapper/Ring) prüfen",
+  "45a:12:3": "lange Erklärung",
+  "45a:2:1": "Versangabe (2 Chr 3:6) ergänzt",
+  "45a:13:2": "Bezug knapp"
+ }
+}
