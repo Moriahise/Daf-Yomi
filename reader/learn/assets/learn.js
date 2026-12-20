@@ -183,8 +183,12 @@
     for (const amud of ['a', 'b']) {
       if (data.special) {
         for (const [k, item] of (data.passages[amud] || []).entries()) {
+          // English where the Beit Midrash translation covers Penei Moshe or Bartenura.
           const voices = Object.fromEntries(Object.entries(item.comments).map(([key, comments]) =>
-            [key, { segs: comments.map(comment => ({ he: [comment], en: [] })) }]));
+            [key, { segs: comments.map((comment, k) => {
+              const en = item.commentsEn?.[key]?.[k] || '';
+              return { he: [comment], en: en ? [en] : [], by: en ? 'b' : '' };
+            }) }]));
           segs.push({ ...item, amud, n: k + 1, voices, yerushalmi: [] });
         }
         continue;
@@ -206,6 +210,7 @@
     const L = { slug: button.dataset.lhSlug, daf, base, segs, ...page,
       tractate: T(button.dataset.lhTractateEn, button.dataset.lhTractateHe), last: button.dataset.lhLast === '1',
       next: button.dataset.lhNext || '', credits: data.credits || {}, special: data.special,
+      bartenuraIntro: data.bartenuraIntro,
       source: data.source, primary: data.special === 'shekalim' ? 'yerushalmi' : data.special ? 'mishnah' : 'gemara' };
     L.title = T(`${L.tractate.en} ${daf}`, `${L.tractate.he} דף ${gem(daf)}`);
     place(L);
@@ -570,11 +575,25 @@
     const link = ref ? `<a href="https://www.sefaria.org/${esc(encodeURI(ref.replace(/ /g, '_')))}" target="_blank" rel="noopener">Sefaria ↗</a>` : '';
     return `<p class="lh-credit">${link}${c ? ` · ${esc(c.title)} (${esc(c.license)})` : ''}</p>`;
   };
-  // English Rashi translated for this Beit Midrash (reader/lehrhaus/translations/rashi), stored with the site.
-  function beitMidrashCredit(key) {
-    const c = S.L.credits[key + '_bm'];
+  // English commentary translated for this Beit Midrash (reader/lehrhaus/translations/rashi), stored with the site.
+  function beitMidrashCredit(key, credits = S.L.credits) {
+    const c = credits[key + "_bm"];
     if (!c) return '';
-    return `<p class="lh-credit">English: ${esc(c.title)} (${esc(c.license)}) · <a href="${esc(c.source)}" download>Download</a></p>`;
+    return `<p class="lh-credit">English: ${esc(c.title)}${c.license ? ' (' + esc(c.license) + ')' : ''} · <a href="${esc(c.source)}" download>Download</a></p>`;
+  }
+  function bartenuraIntro(L) {
+    if (!L.bartenuraIntro) return '';
+    const source = L.credits.bartenura;
+    const sections = Object.entries(L.bartenuraIntro).map(([ref, notes]) =>
+      `<details class="lh-context"><summary>${bi('Kinnim ' + esc(ref), 'קינים ' + esc(ref))}</summary>
+        ${notes.map(x => bilingualComment(x.he, x.en)).join('')}</details>`).join('');
+    return `<details class="lh-context" data-lh-intro>
+      <summary>${bi('Before Kinnim 23 · Bartenura on chapter 1', 'לפני קינים כג · ברטנורא על פרק א')}</summary>
+      ${sections}<p class="lh-credit"><a href="${esc(source.source)}.1" target="_blank" rel="noopener">Sefaria ↗</a>
+      · ${esc(source.title)} (${esc(source.license)})</p>${beitMidrashCredit('bartenura', L.credits)}</details>`;
+  }
+  function bilingualComment(he, en) {
+    return commentHtml(he).replace('class="lh-he-only"', 'class="l-he"') + `<p class="l-en" lang="en" dir="ltr">${en}</p>`;
   }
   function sayVoice(i, key, lead = []) {
     const s = S.L.segs[i];
@@ -600,7 +619,7 @@
       : `${nameOf(key).en} on ${sefaria}`;
     // Hebrew always; English beside it where the free translation covers this comment.
     const pieces = items.map(x => x.en.length
-      ? commentHtml(x.he[0]).replace('class="lh-he-only"', 'class="l-he"') + `<p class="l-en" lang="en" dir="ltr">${x.en[0]}</p>`
+      ? bilingualComment(x.he[0], x.en[0])
       : commentHtml(x.he[0]));
     if (!items[0].en.length) pieces[0] = (s.ref ? '<p class="l-en lh-he-note" lang="en">Hebrew commentary</p>' : HE_NOTE) + pieces[0];
     const english = (items.some(x => x.en.length && x.by !== 'b') ? creditLine(key + '_en', '') : '')
@@ -1320,6 +1339,7 @@
     const box = $('[data-lh-setup]');
     box.innerHTML = `
       ${L.guiding ? `<p class="lh-guiding">${bi(esc(L.guiding.en), esc(L.guiding.he))}</p>` : ''}
+      ${bartenuraIntro(L)}
       <section><h3>${bi('What do we learn today?', 'מה נלמד היום?')}</h3>
         ${resumeSeg ? `<label class="lh-unit lh-resume"><input type="radio" name="lh-unit" value="resume" checked><span>${bi('Continue where you stopped', 'להמשיך מהמקום שעצרתם')} · ${bi(esc(resumeUnit.short.en), esc(resumeUnit.short.he))} · ${bi(resumeRef.en, resumeRef.he)}</span></label>` : ''}
         ${otherDaf ? `<p><a class="lh-resume-link" href="${esc(otherDaf.href)}">${bi('Open the daf you were learning last', 'לפתוח את הדף שלמדתם לאחרונה')}</a></p>` : ''}

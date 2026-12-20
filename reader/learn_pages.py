@@ -18,6 +18,8 @@ from html import escape, unescape
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
+from lehrhaus import bartenura
+from lehrhaus import penei_moshe as penei_moshe_translations
 from lehrhaus import rashi as rashi_translations
 from portraits import Document
 
@@ -114,8 +116,15 @@ def special_record(cache, sheet):
         parts.append(rows)
     if not parts or len(parts) > 2:
         raise ValueError(f"Unexpected amudim in {sheet.parent.parent.name}: {len(parts)}")
-    return {"special": cache["tractate"], "source": cache["source"], "credits": cache["credits"],
-            "passages": dict(zip("ab", parts))}
+    record = {"special": cache["tractate"], "source": cache["source"], "credits": cache["credits"],
+              "passages": dict(zip("ab", parts))}
+    if cache["tractate"] in penei_moshe_translations.TRACTATES:
+        # English Penei Moshe from the Beit Midrash translation (reader/lehrhaus/translations/penei-moshe),
+        # only where the Hebrew is unchanged; without a translation the record stays as it was.
+        penei_moshe_translations.apply(record, cache)
+    elif cache["tractate"] in bartenura.TRACTATES:
+        bartenura.apply(record, cache)
+    return record
 
 
 def button(slug, daf, tractate, last, following, css_class=""):

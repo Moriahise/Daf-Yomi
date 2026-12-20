@@ -13,6 +13,8 @@ from portraits import Document
 from chavruta import add_links, published_sheets, write_revisions
 from kollel_pages import add_kollel
 from learn_pages import add_learning
+from lehrhaus.bartenura import export as export_bartenura
+from lehrhaus.penei_moshe import export as export_penei_moshe
 from lehrhaus.rashi import export as export_rashi
 from zoneinfo import ZoneInfo
 ROOT=Path(__file__).resolve().parents[1]
@@ -120,9 +122,12 @@ def build(source,output,now=None, *, sheets=()):
     learning=add_learning(output, editions)
     # Rashi in English as public downloads (downloads/rashi/), from the committed translation files only.
     rashi_downloads=export_rashi(output)
+    # Penei Moshe on Yerushalmi Shekalim in English (downloads/penei-moshe/), likewise.
+    penei_moshe_downloads=export_penei_moshe(output)
+    bartenura_downloads=export_bartenura(output)
     write_revisions(output, editions)
     validate(output)
-    return {'date':today.isoformat(),'daf':row['label']['en'],'cycle':row['cycle'],'portraits':len(profiles),'public_files':sum(p.is_file() for p in output.rglob('*')),'kollel_pages':enriched,'learn_pages':learning,'rashi_downloads':rashi_downloads}
+    return {'date':today.isoformat(),'daf':row['label']['en'],'cycle':row['cycle'],'portraits':len(profiles),'public_files':sum(p.is_file() for p in output.rglob('*')),'kollel_pages':enriched,'learn_pages':learning,'rashi_downloads':rashi_downloads,'penei_moshe_downloads':penei_moshe_downloads,'bartenura_downloads':bartenura_downloads}
 
 def validate(output):
     for page in output.rglob('*.html'):
