@@ -8,10 +8,10 @@ from pathlib import Path
 from unittest.mock import patch
 
 import learn_pages
-from lehrhaus import bartenura as B, penei_moshe as P
+from lehrhaus import bartenura as B, penei_moshe as P, korban_haedah as K
 
 SHEETS = Path(__file__).resolve().parents[1] / "site" / "shiur"
-CASES = ((P, "shekalim", 2, 22, 892), (B, "kinnim", 23, 25, 69), (B, "middot", 34, 37, 185))
+CASES = ((P, "shekalim", 2, 22, 892), (K, "shekalim", 2, 22, 1379), (B, "kinnim", 23, 25, 69), (B, "middot", 34, 37, 185))
 
 
 class TranslationTests(unittest.TestCase):
@@ -46,7 +46,9 @@ class TranslationTests(unittest.TestCase):
                             if not notes:
                                 continue
                             ids = [f"{row['ref']}:{i}" for i in range(1, len(notes) + 1)]
-                            self.assertEqual(row.pop("commentsEn"), {module.WORK: [shown[c] for c in ids]})
+                            self.assertEqual(row["commentsEn"].pop(module.WORK), [shown[c] for c in ids])
+                            if not row["commentsEn"]:
+                                del row["commentsEn"]
                             seen.update(ids)
                     self.assertEqual(before, after)
             self.assertEqual(seen, set(shown))

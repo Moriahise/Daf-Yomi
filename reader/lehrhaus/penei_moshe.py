@@ -2,7 +2,7 @@
 
 Daf Yomi learns Shekalim from the Jerusalem Talmud, so it has no Rashi. Its commentary in the guided
 learning is Penei Moshe (with Korban HaEdah), from reader/talmud/special/shekalim.json.gz. This module
-gives Penei Moshe the same treatment as reader/lehrhaus/rashi.py: parts that are only uploaded, a
+gives both commentaries (via korban_haedah.py) the same treatment as reader/lehrhaus/rashi.py: parts that are only uploaded, a
 fingerprint of the Hebrew, a standing approval, public downloads, and no network at any point.
 
 Layout (reader/lehrhaus/translations/penei-moshe/):
@@ -27,6 +27,7 @@ import gzip
 import json
 import re
 import sys
+from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 
@@ -46,6 +47,20 @@ PEREK = re.compile(r"^perek-(\d{2})\.json$")
 _SHOWN: dict = {}
 
 
+@dataclass(frozen=True)
+class Commentary:
+    key: str
+    name: str
+    translator: str
+    credit: str
+
+    def folder(self):
+        return STORE if self.key == WORK else HERE / "translations" / self.key
+
+
+PENEI = Commentary(WORK, "Penei Moshe", TRANSLATOR, CREDIT)
+
+
 def order_key(cid: str):
     return tuple(int(x) for x in ID.match(cid).groups())
 
@@ -58,7 +73,7 @@ def load_cache(tid: str, folder: Path | None = None):
         return json.load(file)
 
 
-def comments(cache, chapter: int | None = None):
+def comments(cache, chapter: int | None = None, *, work=PENEI):
     """[(id, Hebrew, English of the Yerushalmi section)] in order, for one chapter or all."""
     rows = []
     keys = sorted(cache["sections"], key=lambda k: tuple(int(x) for x in k.split(":")))
@@ -66,13 +81,13 @@ def comments(cache, chapter: int | None = None):
         if chapter is not None and int(key.split(":")[0]) != chapter:
             continue
         section = cache["sections"][key]
-        for c, he in enumerate(section.get("comments", {}).get(WORK, [])):
+        for c, he in enumerate(section.get("comments", {}).get(work.key, [])):
             rows.append((f"{key}:{c + 1}", he, section.get("en", "")))
     return rows
 
 
-def chapters(cache) -> list[int]:
-    return sorted({int(cid.split(":")[0]) for cid, _, _ in comments(cache)})
+def chapters(cache, *, work=PENEI) -> list[int]:
+    return sorted({int(cid.split(":")[0]) for cid, _, _ in comments(cache, work=work)})
 
 
 def part_name(chapter: int) -> str:
@@ -104,37 +119,45 @@ def load(tid: str, store: Path | None = None) -> dict:
     return merged
 
 
-def visible(tid: str, cache, store: Path | None = None) -> dict[str, str]:
+def visible(tid: str, cache, store: Path | None = None, *, work=PENEI) -> dict[str, str]:
     """id -> English that may be shown: approved and the Hebrew unchanged."""
-    if not approval(store) or not cache:
+    store = store or work.folder()
+    policy = approval(store)
+    if not policy or not cache or policy.get("work", WORK) != work.key:
         return {}
-    known = {cid: he for cid, he, _ in comments(cache)}
+    allowed = policy.get("chapters", {}).get(tid)
+    if work != PENEI and not allowed:
+        return {}
+    known = {cid: he for cid, he, _ in comments(cache, work=work)}
     return {cid: entry["en"] for cid, entry in load(tid, store).items()
             if entry.get("status") == "approved" and entry.get("en") and cid in known
+            and (allowed is None or int(cid.split(":")[0]) in allowed)
             and not problems(known[cid], entry["en"])
             and fingerprint(known[cid]) == entry.get("h")}
 
 
-def apply(record: dict, cache, store: Path | None = None) -> int:
+def apply(record: dict, cache, store: Path | None = None, *, work=PENEI) -> int:
     """Add commentsEn to the passages of one special record (Shekalim) and the credit line."""
     tid = cache["tractate"]
-    key = (tid, str(store or STORE), id(cache))
+    store = store or work.folder()
+    key = (work.key, tid, str(store), id(cache))
     if key not in _SHOWN:
-        _SHOWN[key] = visible(tid, cache, store)
+        _SHOWN[key] = visible(tid, cache, store, work=work)
     shown = _SHOWN[key]
     added = 0
     for rows in record.get("passages", {}).values():
         for row in rows:
-            notes = row.get("comments", {}).get(WORK, [])
+            notes = row.get("comments", {}).get(work.key, [])
             english = [shown.get(f"{row['ref']}:{c + 1}", "") for c in range(len(notes))]
-            if any(english) and WORK not in row.get("commentsEn", {}):
-                row.setdefault("commentsEn", {})[WORK] = english
+            if any(english) and work.key not in row.get("commentsEn", {}):
+                row.setdefault("commentsEn", {})[work.key] = english
                 added += sum(1 for e in english if e)
     if added:
         standing = approval(store)
-        record["credits"] = {**record["credits"], f"{WORK}_bm": {
-            "title": f"{CREDIT} · approved by {standing['by']}", "license": standing.get("license", "CC0"),
-            "source": f"../../downloads/{WORK}/{tid}.zip"}}
+        record["credits"] = {**record["credits"], f"{work.key}_bm": {
+            "title": work.credit + (f" · approved by {standing['by']}" if standing.get("by") else ""),
+            **({"license": standing["license"]} if standing.get("license") else {}),
+            "source": f"../../downloads/{work.key}/{tid}.zip"}}
     return added
 
 
@@ -155,12 +178,12 @@ def problems(he: str, en: str) -> list[str]:
 
 
 def make(tid: str, chapter: int, worksheet: Path, store: Path | None = None, cache=None, today: str | None = None,
-         force: bool = False) -> Path:
-    store = store or STORE
+         force: bool = False, *, work=PENEI) -> Path:
+    store = store or work.folder()
     cache = cache or load_cache(tid)
-    wanted = comments(cache, chapter)
+    wanted = comments(cache, chapter, work=work)
     if not wanted:
-        raise ValueError(f"No {WORK} in {tid} chapter {chapter}")
+        raise ValueError(f"No {work.key} in {tid} chapter {chapter}")
     english, review = read_worksheet(worksheet)
     expected = {cid for cid, _, _ in wanted}
     errors = [f"missing {c}" for c in sorted(expected - set(english), key=order_key)]
@@ -180,10 +203,10 @@ def make(tid: str, chapter: int, worksheet: Path, store: Path | None = None, cac
     target = store / tid / part_name(chapter)
     if target.exists() and not force:
         raise FileExistsError(f"{target.name} exists; parts are never overwritten (use the main file for corrections)")
-    cred = cache["credits"].get(WORK, {})
-    part = {"work": WORK, "masechet": tid, "perek": chapter, "translator": TRANSLATOR,
+    cred = cache["credits"].get(work.key, {})
+    part = {"work": work.key, "masechet": tid, "perek": chapter, "translator": work.translator,
             "date": today or date.today().isoformat(),
-            "source": {"title": f"Penei Moshe on {cache['source']}", "version": cred.get("title", ""),
+            "source": {"title": f"{work.name} on {cache['source']}", "version": cred.get("title", ""),
                        "license": cred.get("license", "")},
             "comments": entries}
     if review:
@@ -195,8 +218,8 @@ def make(tid: str, chapter: int, worksheet: Path, store: Path | None = None, cac
     return target
 
 
-def check(store: Path | None = None, cache_folder: Path | None = None) -> list[str]:
-    store = store or STORE
+def check(store: Path | None = None, cache_folder: Path | None = None, *, work=PENEI) -> list[str]:
+    store = store or work.folder()
     found = []
     for tid in TRACTATES:
         files = parts(tid, store)
@@ -206,11 +229,11 @@ def check(store: Path | None = None, cache_folder: Path | None = None) -> list[s
         if not cache:
             found.append(f"{tid}: no text cache")
             continue
-        known = {cid: he for cid, he, _ in comments(cache)}
+        known = {cid: he for cid, he, _ in comments(cache, work=work)}
         for file in files:
             part = json.loads(file.read_text(encoding="utf-8"))
             chapter = int(PEREK.match(file.name).group(1)) if PEREK.match(file.name) else None
-            if chapter is None or (part.get("work"), part.get("masechet"), part.get("perek")) != (WORK, tid, chapter):
+            if chapter is None or (part.get("work"), part.get("masechet"), part.get("perek")) != (work.key, tid, chapter):
                 found.append(f"{tid}/{file.name}: header does not match the file name")
                 continue
             if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", part.get("date", "")) or not part.get("translator"):
@@ -228,12 +251,12 @@ def check(store: Path | None = None, cache_folder: Path | None = None) -> list[s
 
 
 # ------------------------------------------------------------------ worksheets, status, downloads
-def prefill(tid: str, chapter: int, cache=None) -> str:
+def prefill(tid: str, chapter: int, cache=None, *, work=PENEI) -> str:
     cache = cache or load_cache(tid)
-    lines = [f"# Penei Moshe on {cache['source']} chapter {chapter} · {part_name(chapter)}",
+    lines = [f"# {work.name} on {cache['source']} chapter {chapter} · {part_name(chapter)}",
              "# One line per comment: ID<TAB>English. Lines starting with # are context. !ID<TAB>reason marks a place for review."]
     section = None
-    for cid, he, yerushalmi in comments(cache, chapter):
+    for cid, he, yerushalmi in comments(cache, chapter, work=work):
         sec = cid.rsplit(":", 1)[0]
         if sec != section:
             section = sec
@@ -243,71 +266,74 @@ def prefill(tid: str, chapter: int, cache=None) -> str:
     return "\n".join(lines) + "\n"
 
 
-def status(store: Path | None = None):
+def status(store: Path | None = None, *, work=PENEI):
+    store = store or work.folder()
     rows = []
     for tid in TRACTATES:
         cache = load_cache(tid)
         if not cache:
             continue
         done = {f.name for f in parts(tid, store)}
-        plan = chapters(cache)
+        plan = chapters(cache, work=work)
         rows.append((tid, sum(part_name(c) in done for c in plan), len(plan),
-                     len(visible(tid, cache, store)), len(comments(cache))))
+                     len(visible(tid, cache, store, work=work)), len(comments(cache, work=work))))
     return rows
 
 
-def downloads(tid: str, cache, store: Path | None = None) -> dict | None:
-    shown = visible(tid, cache, store)
+def downloads(tid: str, cache, store: Path | None = None, *, work=PENEI) -> dict | None:
+    store = store or work.folder()
+    shown = visible(tid, cache, store, work=work)
     if not shown:
         return None
     entries = load(tid, store)
     standing = approval(store)
     out = []
-    for cid, he, _ in comments(cache):
+    for cid, he, _ in comments(cache, work=work):
         row = {"id": cid, "he": clean(he)}
         if cid in shown:
             row.update(en=shown[cid], source="beit-midrash", part=entries[cid].get("part", ""))
         out.append(row)
-    return {"work": f"Penei Moshe on {cache['source']}", "masechet": tid,
-            "hebrew": {"edition": cache["credits"].get(WORK, {}).get("title", ""), "license": "Public Domain"},
-            "english": {"beit-midrash": {"title": CREDIT, "approved_by": standing["by"],
-                                         "license": standing.get("license", "CC0")}},
+    return {"work": f"{work.name} on {cache['source']}", "masechet": tid,
+            "hebrew": {"edition": cache["credits"].get(work.key, {}).get("title", ""), "license": "Public Domain"},
+            "english": {"beit-midrash": {"title": work.credit,
+                                         **({"approved_by": standing["by"]} if standing.get("by") else {}),
+                                         **({"license": standing["license"]} if standing.get("license") else {})}},
             "comments": out}
 
 
-def export(output: Path, store: Path | None = None, caches: dict | None = None) -> int:
-    """Public downloads: downloads/penei-moshe/<masechet>.json and .zip."""
-    target = output / "downloads" / WORK
+def export(output: Path, store: Path | None = None, caches: dict | None = None, *, work=PENEI) -> int:
+    """Public downloads: downloads/<work>/<masechet>.json and .zip."""
+    target = output / "downloads" / work.key
     count = 0
     for tid in TRACTATES:
         cache = (caches or {}).get(tid) or load_cache(tid)
-        data = downloads(tid, cache, store) if cache else None
+        data = downloads(tid, cache, store, work=work) if cache else None
         if not data:
             continue
         target.mkdir(parents=True, exist_ok=True)
         blob = (json.dumps(data, ensure_ascii=False, indent=1) + "\n").encode("utf-8")
         (target / f"{tid}.json").write_bytes(blob)
-        (target / f"{tid}.zip").write_bytes(_zip([(f"{WORK}/{tid}.json", blob)]))
+        (target / f"{tid}.zip").write_bytes(_zip([(f"{work.key}/{tid}.json", blob)]))
         count += 1
     return count
 
 
-def bundle(tid: str, numbers: list[int] | None, out: Path, store: Path | None = None, complete: bool = False) -> Path:
-    store = store or STORE
+def bundle(tid: str, numbers: list[int] | None, out: Path, store: Path | None = None, complete: bool = False, *, work=PENEI) -> Path:
+    store = store or work.folder()
     files = [f for f in parts(tid, store) if numbers is None or int(PEREK.match(f.name).group(1)) in numbers]
     if not files:
         raise ValueError("No parts to bundle")
-    entries = [(f"{WORK}/{tid}/{f.name}", f.read_bytes()) for f in files]
+    entries = [(f"{work.key}/{tid}/{f.name}", f.read_bytes()) for f in files]
     if complete:
-        data = downloads(tid, load_cache(tid), store)
+        data = downloads(tid, load_cache(tid), store, work=work)
         if data:
-            entries.append((f"{tid}.{WORK}.en.json", (json.dumps(data, ensure_ascii=False, indent=1) + "\n").encode()))
+            entries.append((f"{tid}.{work.key}.en.json", (json.dumps(data, ensure_ascii=False, indent=1) + "\n").encode()))
     out.write_bytes(_zip(entries))
     return out
 
 
-def main(argv=None):
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+def main(argv=None, *, work=PENEI):
+    ap = argparse.ArgumentParser(description=__doc__ if work == PENEI else work.name + " on Yerushalmi Shekalim", formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("status")
     p = sub.add_parser("prefill"); p.add_argument("masechet"); p.add_argument("perek", type=int)
@@ -320,20 +346,20 @@ def main(argv=None):
     a = ap.parse_args(argv)
     if a.cmd == "status":
         print(f"{'masechet':16} {'perakim':>9} {'shown':>7} {'comments':>9}")
-        for tid, done, total, shown, count in status():
+        for tid, done, total, shown, count in status(work=work):
             print(f"{tid:16} {done:>4}/{total:<4} {shown:>7} {count:>9}")
     elif a.cmd == "prefill":
-        sys.stdout.write(prefill(a.masechet, a.perek))
+        sys.stdout.write(prefill(a.masechet, a.perek, work=work))
     elif a.cmd == "make":
-        print(make(a.masechet, a.perek, a.worksheet, today=a.date, force=a.force))
+        print(make(a.masechet, a.perek, a.worksheet, today=a.date, force=a.force, work=work))
     elif a.cmd == "check":
-        found = check()
+        found = check(work=work)
         print("\n".join(found) or "all parts match the text cache")
         return 1 if found else 0
     elif a.cmd == "bundle":
-        print(bundle(a.masechet, a.perakim, a.out, complete=a.complete))
+        print(bundle(a.masechet, a.perakim, a.out, complete=a.complete, work=work))
     elif a.cmd == "export":
-        print(export(a.output), "masechtot")
+        print(export(a.output, work=work), "masechtot")
     return 0
 
 

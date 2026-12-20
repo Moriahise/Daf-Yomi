@@ -1,0 +1,944 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shekalim",
+ "perek": 2,
+ "translator": "ChatGPT (OpenAI), AI-assisted translation",
+ "date": "2026-12-21",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shekalim",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "comments": {
+  "2:1:1:1": {
+   "he": "מתני' <b>מצרפין שקלים לדרכונות.</b> בני העיר שקבצו שקליהם יכולין להחליפן בדרכונות והוא מטבע של זהב להקל מעליהם משאוי הדרך:",
+   "en": "<b>Mishnah. Shekels may be exchanged for darics.</b> – Townspeople who have collected their shekels may exchange them for gold coins called darics to lighten their load on the road.",
+   "h": "f964e43d"
+  },
+  "2:1:1:2": {
+   "he": "<b>שופרות.</b> תיבות שפיהן צר למעלה ומרחיב והולך כעין שופר כדי שלא יוכלו ליטול מהן כלום והיו עומדין בעזרה וכל אחד מביא שקלו ונותן בו:",
+   "en": "<b>Shofar chests.</b> – Boxes with a narrow mouth widening below like a shofar, so nothing could be taken out. They stood in the Temple court. Each person brought his shekel and put it in.",
+   "h": "162e3562"
+  },
+  "2:1:1:3": {
+   "he": "<b>במדינה.</b> בירושלים ולדברי הרמב\"ם בשאר ערי ישראל:",
+   "en": "<b>In the province.</b> – In Jerusalem, or according to Rambam, in the other towns of Israel.",
+   "h": "0cd10b76"
+  },
+  "2:1:1:4": {
+   "he": "<b>ששילחו את שקליהן.</b> ביד שליח להוליכם ללשכה:",
+   "en": "<b>Who sent their shekels.</b> – With an agent to take them to the chamber.",
+   "h": "714fefd7"
+  },
+  "2:1:1:5": {
+   "he": "<b>אם נתרמה התרומה.</b> שהיו רגילים לתרום מהקופות לצורך הקרבנות והיו תורמין על הגבוי ועל העתיד לגבות כדי שיהיה חלק הקרבנות אף לאותן שעדיין לא שקלו:",
+   "en": "<b>If the withdrawal was made.</b> – They regularly took money from the baskets for offerings, with both collections already made and future collections in mind, so even those who had yet to pay would share in the offerings.",
+   "h": "2fb30180"
+  },
+  "2:1:1:6": {
+   "he": "<b>נשבעין.</b> שלוחים לגזברים דהואיל ונתרמה התרומה על המעות הללו קודם שנאבדו הרי נעשו כאילו היו ברשות הגזברים משעה שנתרמה התרומה עליהן וכשנגנבו או אבדו ברשות הגזברים נגנבו או אבדו הלכך נשבעים השלוחים לגזברים ונפטרים ואע\"ג דאין נשבעין על ההקדשות בגמרא מתרץ לה:",
+   "en": "<b>They swear.</b> – The agents swear to the treasurers. Since the withdrawal covered this money before its loss, it was as though in the treasurers’ possession from the moment of withdrawal. It was stolen or lost in their possession. Thus the agents swear to them and are discharged. The Gemara explains how this accords with the rule against taking oaths over consecrated property.",
+   "h": "c9c23117"
+  },
+  "2:1:1:7": {
+   "he": "<b>ואם לאו.</b> שבשעה שאבדו עדיין לא נתרמה התרומה ברשות הבעלים אבדו הלכך נשבעין לאנשי העיר:",
+   "en": "<b>Otherwise.</b> – If the withdrawal had yet to be made when the money was lost, it was lost in the owners’ possession. Thus they swear to the townspeople.",
+   "h": "47cf7596"
+  },
+  "2:1:2:1": {
+   "he": "גמ' ופריך <b>ויעשו אותן מרגליות.</b> כלומר יקנו מרגליו' בעד השקלים ולא יצטרכו להוצאת הדרכים:",
+   "en": "<b>Gemara. Let them turn them into pearls.</b> – Buy pearls with the shekels and save the expense of transporting them.",
+   "h": "547b0487"
+  },
+  "2:1:2:2": {
+   "he": "<b>ומשני שמא תיזול המרגליות.</b> ויפסיד ההקדש:",
+   "en": "<b>The answer is that pearls may depreciate.</b> – The Temple treasury would suffer a loss.",
+   "h": "7d14c352"
+  },
+  "2:1:2:3": {
+   "he": "<b>כהאי דתנינן תמן.</b> בכורות פ\"ח:",
+   "en": "<b>As we learned there.</b> – Bekhorot, chapter 8.",
+   "h": "2a1856b0"
+  },
+  "2:1:2:4": {
+   "he": "<b>וכולן נפדין וכו'.</b> כלומר וכל הנפדין כגון בכור אדם והקדשות נפדין בכסף ובשוה כסף חוץ מן השקלים שהבא לשקול מחצית השקל צריך שיתן אותו כסף נקי מטבע מצוייר ולא שוה כסף ותני ושייר דאף מעשר שני והראיון אינן אלא בכסף ולא שוה כסף:",
+   "en": "<b>All may be redeemed, etc.</b> – Everything subject to redemption, such as a firstborn son or consecrated property, may be redeemed with money or its equivalent, except shekels. One must pay the half-shekel in minted pure silver, not goods of equivalent value. The list is incomplete. Second tithe and the pilgrimage appearance offering also require money.",
+   "h": "0a4281c4"
+  },
+  "2:1:2:5": {
+   "he": "<b>ואין פודין.</b> מעשר שני בכלים:",
+   "en": "<b>One may not redeem.</b> – Second tithe with utensils.",
+   "h": "c7cd6297"
+  },
+  "2:1:3:1": {
+   "he": "<b>מתניתין.</b> דתנן שהיו שופרות במדינ' דוקא דתקלין חדתין לשקלים של שנה הבאה אבל לשקלים הישנים מי שלא שקל אשתקד לא היה שופרות במדינה אלא צריך להביאן למקדש:",
+   "en": "<b>Our Mishnah.</b> – The provincial chests were only for new shekels, those for the coming year. No provincial chests existed for old shekels. Anyone who missed last year’s payment must bring it to the Temple.",
+   "h": "607e9f73"
+  },
+  "2:1:3:2": {
+   "he": "<b>ותני כן.</b> ותניא נמי הכי:",
+   "en": "<b>It is taught thus.</b> – A baraita teaches likewise.",
+   "h": "202b543b"
+  },
+  "2:1:3:3": {
+   "he": "<b>עתיקין במקדש.</b> כדתנן לקמן פ\"ו וגירסת הרמב\"ם נראה ותני כן עתיקין במקדש ועתיקין במדינה ולשון קושיא היא וכי תנן הכי:",
+   "en": "<b>Old ones in the Temple.</b> – As we learn below in chapter 6. Rambam apparently read, “Is it taught thus, old ones in the Temple and old ones in the province?” It is a question. Did we indeed learn this?",
+   "h": "5bcff9ee"
+  },
+  "2:1:3:4": {
+   "he": "<b>מתניתין.</b> דתנן נגנבו או שאבדו נשבעין ופטורין מלשלם דוקא בשומר חנם איירי:",
+   "en": "<b>Our Mishnah.</b> – The ruling that in cases of theft or loss they swear and are exempt from payment deals specifically with an unpaid guardian.",
+   "h": "0d3a0e3f"
+  },
+  "2:1:3:5": {
+   "he": "<b>אבל בשומר שכר.</b> אינו בדין זה אלא משלם בגניבה ואבידה ואינו נשבע:",
+   "en": "<b>But a paid guardian.</b> – This rule does not apply. He pays for theft or loss without taking an oath.",
+   "h": "1b82727c"
+  },
+  "2:1:3:6": {
+   "he": "<b>ליסטים מזוין.</b> גנב מזויין דאונס הוא ולשמירה זו לא קבלו עליהם:",
+   "en": "<b>An armed robber.</b> – An armed thief constitutes an unavoidable accident. They never undertook to guard against this.",
+   "h": "4feb928e"
+  },
+  "2:1:3:7": {
+   "he": "<b>ברם כמ\"ד וכו'.</b> אבל למ\"ד אין תורמין על הגבוי אפילו נתרמה התרומה נשבעין לבני העיר והן שוקלין אחרים תחתיהם:",
+   "en": "<b>But according to the one who says, etc.</b> – If the withdrawal does not cover money already collected elsewhere, even after withdrawal they swear to the townspeople, who pay other shekels in their stead.",
+   "h": "b48a04c3"
+  },
+  "2:1:4:1": {
+   "he": "<b>דר\"ש היא.</b> הא דתנן דהשומרים נשבעין אתיא כר\"ש:",
+   "en": "<b>It follows R. Shimon.</b> – The rule requiring the guardians to swear accords with R. Shimon.",
+   "h": "46091271"
+  },
+  "2:1:4:2": {
+   "he": "<b>דאר\"ש.</b> במסכת שבועות קדשים שהמפקיד חייב באחריותן כדידיה דמיין ה\"נ כיון דחייבין בני העיר לשקול תחתיהן לאו כהקדשות נינהו אבל לחכמים אין כאן שבועה דאין נשבעין על ההקדשות:",
+   "en": "<b>For R. Shimon said.</b> – In Shevuot, consecrated property for which the depositor is liable is treated as his own. Here too, since the townspeople must replace the shekels, they are not treated as consecrated property. The Sages require no oath, since one does not swear over consecrated property.",
+   "h": "66dddaf8"
+  },
+  "2:1:4:3": {
+   "he": "<b>משום שבועת תקנה.</b> מדאורייתא פטור לגמרי ורבנן הוא דתיקון לה שלא יזלזלו בשמירת ההקדשות:",
+   "en": "<b>An oath instituted by ordinance.</b> – Torah law exempts them entirely. The Rabbis instituted it to prevent carelessness in guarding consecrated property.",
+   "h": "49b1fedf"
+  },
+  "2:1:4:4": {
+   "he": "<b>ה\"ג ע\"ד דר\"י ניחא נשבעין לגזברין ואם לאו נשבעין לבני העיר משום שבועת התקנה אלא לר\"א נשבעין לבני העיר ובני העיר שוקלין אחרים תחתיהן הדא היא דר\"ש אלא נשבעין לגזברין גזברין מאי עבידתייהו.</b> וה\"פ לר\"א כיון דאין הגזברין חייבין באחריות שקלים אלו א\"כ הקדשות נינהו ואין נשבעין על ההקדשות כאלו לכ\"ע:",
+   "en": "<b>Read thus. On R. Yoḥanan’s view it is clear. They swear to the treasurers or, otherwise, to the townspeople, by ordinance. But for R. Elazar, swearing to the townspeople who replace the shekels accords with R. Shimon. As for swearing to the treasurers, what have the treasurers to do with it?</b> – For R. Elazar, since the treasurers bear no personal liability for these shekels, they are consecrated property over which all agree no oath is taken.",
+   "h": "27ebcb2f"
+  },
+  "2:1:4:5": {
+   "he": "<b>ומשני נשבעים לבני העיר.</b> ליטול שכרן במעמד הגזברין מפני שההפסד על ההקדש:",
+   "en": "<b>They swear to the townspeople.</b> – To collect their wages, in the treasurers’ presence because the treasury bears the loss.",
+   "h": "dadccd30"
+  },
+  "2:1:4:6": {
+   "he": "<b>אע\"פ שקיבלו וכו'.</b> אדר' יוחנן קאי דקאמר דשבועה זו תקנת חכמים היא שאין הקדש יוצא בלא שבועה הלכך אפילו קיבלו אנשי העיר עליהן ואמרו הואיל ואנו משלמין אין רצונינו שישבע השליח שהוא נאמן לנו אין שומעין להן שאין הקדש יוצא בלא שבועה:",
+   "en": "<b>Even if they undertook, etc.</b> – This refers to R. Yoḥanan’s statement that the Sages required an oath whenever consecrated property is lost. Even if the townspeople assume liability and say, “Since we pay, we do not want the agent to swear, for we trust him,” we disregard them. Consecrated property cannot be discharged without an oath.",
+   "h": "a2a85554"
+  },
+  "2:1:5:1": {
+   "he": "<b>חייב באחריותו.</b> אפילו לאחר שנתרמה התרומה עד שימסרנו לגזבר:",
+   "en": "<b>He is liable for it.</b> – Even after withdrawal, until he delivers it to the treasurer.",
+   "h": "b952706e"
+  },
+  "2:1:5:2": {
+   "he": "<b>הקדש ברשות גבוה בכל מקום שהוא.</b> ואפילו קודם שנתרמה פטור:",
+   "en": "<b>Consecrated property is in Heaven’s possession wherever it is.</b> – He is exempt even before withdrawal.",
+   "h": "480b75e3"
+  },
+  "2:1:5:3": {
+   "he": "<b>ובני העיר שוקלין תחתיהן.</b> ואס\"ד בי גזא דרחמנא הוא אף קודם שנתרמה יהיו בני העיר פטורין:",
+   "en": "<b>The townspeople replace them.</b> – If it is already in the Merciful One’s treasury, they should be exempt even before withdrawal.",
+   "h": "a4dcace8"
+  },
+  "2:1:5:4": {
+   "he": "<b>ומשני לא עוד היא משום שבועת התקנה.</b> אף זו מן התקנה שלא יזלזלו בהקדשות וישלחו אותן ע\"י שליח אלא כל אחד יביא שקלו בעצמו לשם דמצוה בו יותר מבשלוחו:",
+   "en": "<b>Is this not also due to the ordinance concerning the oath?</b> – This too was instituted to prevent people treating consecrated property lightly by sending it through an agent. Each should bring his own shekel there. A mitzvah is better performed personally than through an agent.",
+   "h": "60754abe"
+  },
+  "2:1:6:1": {
+   "he": "<b>תני הראשונים וכו'.</b> אנמצאו או שהחזירום הגנבים קאי דהשתא שניהם לפנינו:",
+   "en": "<b>It was taught, the first ones, etc.</b> – This concerns money found or returned by thieves, so both sets are now before us.",
+   "h": "dcf5ca10"
+  },
+  "2:1:6:2": {
+   "he": "<b>אלו ששילחו בני העיר תחלה.</b> הן הראשונים:",
+   "en": "<b>Those the townspeople sent first.</b> – These are the first ones.",
+   "h": "6e8ce357"
+  },
+  "2:1:6:3": {
+   "he": "<b>וחורנה אמר.</b> ואידך אמר:",
+   "en": "<b>The other said.</b> – The other sage said.",
+   "h": "8af17948"
+  },
+  "2:2:1:1": {
+   "he": "מתני' <b>על ידו.</b> בשבילו והלך השליח ושקלו בשביל עצמו:",
+   "en": "<b>Mishnah. On his behalf.</b> – For him, but the agent went and paid it for himself.",
+   "h": "6521c3fb"
+  },
+  "2:2:1:2": {
+   "he": "<b>אם נתרמה התרומה.</b> קודם ששקל בשביל עצמו:",
+   "en": "<b>If the withdrawal was made.</b> – Before he paid for himself.",
+   "h": "f48d136b"
+  },
+  "2:2:1:3": {
+   "he": "<b>מעל.</b> דמיד שנתרמה התרומה על העתיד לגבות היה זה השקל שנתן לו חבירו לשקול עליו ברשות הקדש וכשנתנו בשביל עצמו נהנה מן ההקדש ובגמ' מפרש מה נהנה:",
+   "en": "<b>He committed me’ilah.</b> – Once the withdrawal covered future collections, the shekel his fellow gave him to pay on his behalf belonged to the treasury. Paying for himself gave him benefit from consecrated property. The Gemara explains what benefit.",
+   "h": "8a84f668"
+  },
+  "2:2:1:4": {
+   "he": "<b>השוקל שקלו מן ההקדש.</b> שהיו בידו מעות שהקדישן לבדק הבית וכסבור שהן של חולין ושקל מהן שקלו ונתרמה התרומה וקנה בהמה באותה תרומה והקריבוה אז נתחייב השוקל קרבן מעילה אבל לא קודם לפי שאין מעילה אלא במוציא מן ההקדש לחולין אבל המוציא מהקדש להקדש אף על פי שנהנה אינו מועל אלא אחר שעשה מעשה בהקדש השני:",
+   "en": "<b>One who pays his shekel from consecrated property.</b> – He had money dedicated to Temple upkeep, thought it unconsecrated and paid his shekel from it. After withdrawal, once they bought an animal with that fund and offered it, he incurred an offering for me’ilah, and only then. Me’ilah ordinarily requires transferring sacred property to secular use. One transferring it from one sacred purpose to another, even if he benefits, incurs liability only after an act is done for the second purpose.",
+   "h": "3f9ae18d"
+  },
+  "2:2:1:5": {
+   "he": "<b>יאכל כנגדן.</b> בגמרא מפרש לה:",
+   "en": "<b>He must eat the equivalent.</b> – The Gemara explains this.",
+   "h": "487dbdb4"
+  },
+  "2:2:2:1": {
+   "he": "גמ' <b>אנן תנינן.</b> ברישא דמתניתין אם נתרמה התרומה ותנאי דבי רבי תנו אף ברישא וקרבה הבהמה ולא פליגי דתנא דידן סמיך אסיפא שמפרש בה מעילת שניהם (והרא\"פ הגיה ללא צורך):",
+   "en": "<b>Gemara. We learned.</b> – The opening clause reads, “If the withdrawal was made.” Teachers of Rabbi’s school add “and the animal was offered” even there. They agree. Our tanna relies on the closing clause to explain me’ilah in both cases. R. Eliyahu of Fulda emended the text needlessly.",
+   "h": "4195f079"
+  },
+  "2:2:2:2": {
+   "he": "<b>ה\"ג אר\"א דלא כר\"ש דר\"ש אומר.</b> לקמן ספ\"ד:",
+   "en": "<b>Read thus. R. Elazar said, this differs from R. Shimon, for R. Shimon says.</b> – Below at the end of chapter 4.",
+   "h": "db0d6b34"
+  },
+  "2:2:2:3": {
+   "he": "<b>מיד היה מקבל מעותיו.</b> ר\"ש פליג אהא דתנן התם המספק אינו מקבל את מעותיו עד שיהא המזבח מרצה ור\"ש סובר דמיד היה מקבל את מעותיו ולא חיישינן שמא יארע בהן פסול ונמצא ההקדש נפסד מפני שהכהנים זריזין הן שאפילו לא קרבה הבהמה אלא שקנו אותה כבר יצאו המעות לחולין ומעל:",
+   "en": "<b>He received his money immediately.</b> – R. Shimon disputes the ruling there that the supplier receives nothing until the altar effects acceptance. He is paid immediately. We need not fear disqualification and a loss to the treasury, since the priests are vigilant. Thus even before the animal is offered, purchase alone releases the money to secular use and he incurs me’ilah.",
+   "h": "50492e4b"
+  },
+  "2:2:2:4": {
+   "he": "<b>וקשיא.</b> אמתניתין למה מעל אילו מי שגנב עולתו של חבירו ושחטה סתם ודאי לבעלים הראשונים מכפרת א\"כ ה\"נ גבי שקלים כשניתנו ללשכה אינו ניכר השקל של מי הוא והוא נתרם סתם לשם מי שהוא וחוזר השקל לבעלים הראשונים ולמה יהא חייב קרבן מעילה:",
+   "en": "<b>There is a difficulty.</b> – Why does our Mishnah hold him liable? If one stole another’s burnt offering and slaughtered it without specifying for whom, it would certainly atone for its original owner. Likewise, once shekels enter the chamber their owners are indistinguishable. Withdrawal is made generally for whoever owns each, so the shekel reverts to its original owner. Why owe an offering for me’ilah?",
+   "h": "396337a9"
+  },
+  "2:2:2:5": {
+   "he": "<b>במסויים.</b> שניכר וידוע שהוא של שני ואיירי שעשה כמו שעשו של בית רבן גמליאל כדתנן לקמן פ\"ג שהיה מתכוין וזורקו לקופה:",
+   "en": "<b>An identifiable one.</b> – It is recognizable and known as the second man’s. He acted like Rabban Gamliel’s household, who deliberately cast it into the basket, as we learn below in chapter 3.",
+   "h": "ceb7c11e"
+  },
+  "2:2:2:6": {
+   "he": "ופריך <b>וחש לומר וכו'.</b> למה הוא מביא קרבן מעילה דלמא לא נקנה בהמה משקל זה אלא ניתותר בקופה הגדולה והן שירי הלשכה:",
+   "en": "<b>Should we not fear, etc.</b> – Why bring an offering for me’ilah? Perhaps this shekel never bought an animal but remained in the large basket as part of the chamber surplus.",
+   "h": "63cd3b1d"
+  },
+  "2:2:2:7": {
+   "he": "<b>וכי יש מעילה בשירים.</b> בתמיה:",
+   "en": "<b>Is there me’ilah with the surplus?</b> – A rhetorical question.",
+   "h": "1b4187bd"
+  },
+  "2:2:2:8": {
+   "he": "<b>אלא כר\"מ וכו'.</b> וכי נוקים סתמא דמתניתין כר\"מ דסובר יש מעילה בשיריים ולית הלכתא כוותיה אלא כר\"י דפליג עליה:",
+   "en": "<b>Only according to R. Meir, etc.</b> – Shall we attribute the anonymous Mishnah to R. Meir, who holds that me’ilah applies to the surplus, when the law follows his opponent R. Yehudah?",
+   "h": "edbdb22c"
+  },
+  "2:2:2:9": {
+   "he": "<b>ומשני עוד היא במסויים וכו'.</b> כלומר כבר אוקימנא לה במסויים וכבית ר\"ג א\"כ איכא למימר שידוע שמשקל זה קנו בהמה:",
+   "en": "<b>Again, an identifiable one, etc.</b> – We already established that it was identifiable, as with Rabban Gamliel’s household. It may therefore be known that this shekel bought an animal.",
+   "h": "3fb2c86f"
+  },
+  "2:2:3:1": {
+   "he": "<b>מה נהנה.</b> ולמה תנן שמביא קרבן מעילה דמחי דנהנה דקעביד מצוה לאו הנאה היא דמצות לאו ליהנות ניתנו:",
+   "en": "<b>What benefit did he derive?</b> – Why require an offering for me’ilah? The satisfaction of performing a mitzvah does not count as benefit, since mitzvot were not given for enjoyment.",
+   "h": "7a1ef6d7"
+  },
+  "2:2:3:2": {
+   "he": "<b>כמי שנהנה.</b> שהציל עצמו בממון ההקדש ונהנה בשקל הזה:",
+   "en": "<b>As one who benefited.</b> – He spared himself expense with consecrated funds and thus benefited from this shekel.",
+   "h": "7311e7f6"
+  },
+  "2:2:4:1": {
+   "he": "<b>כל שהוא קדש אין קדושה.</b> אחרת חל עליו הילכך שקל זה ששקל מעות מעשר שני אינו קדוש כלל לשם קרבנות:",
+   "en": "<b>Whatever is sacred cannot acquire sanctity.</b> – A second sanctity cannot attach to it. Thus the shekel paid from second-tithe money acquires no sanctity for offerings.",
+   "h": "22a2bee1"
+  },
+  "2:2:4:2": {
+   "he": "<b>כיצד הוא עושה.</b> אם שקל שקלו ממעשר שני או משביעית:",
+   "en": "<b>What should he do?</b> – If he paid his shekel from second tithe or sabbatical-year produce.",
+   "h": "162af534"
+  },
+  "2:2:4:3": {
+   "he": "<b>והשאר.</b> מעות הראשונות שנתן לשם מחצית השקל נעשין שקלים שהרי כחולין הן עכשיו:",
+   "en": "<b>The rest.</b> – The original money tendered as a half-shekel becomes shekel money, since it is now like ordinary funds.",
+   "h": "16fcfcf6"
+  },
+  "2:3:1:1": {
+   "he": "מתני' <b>המכנס מעות.</b> כינס מעט מעט פרוטה אחר פרוטה לשקלו ואמר כשהתחיל לכנס הרי אלו לשקלי וכשבא לחשוב מה שכנס מצא שהותירו על שקלו:",
+   "en": "<b>Mishnah. One who gathers coins.</b> – He saved for his shekel little by little, perutah by perutah, saying at the outset, “These are for my shekel.” On counting his savings he found more than the required amount.",
+   "h": "e98965ae"
+  },
+  "2:3:1:2": {
+   "he": "<b>מותרן נדבה.</b> יפלו לשופרות שבמקדש שעומדין להקריב בדמיהן עולת קיץ למזבח וב\"ש לטעמייהו דסברי הקדש בטעות שמיה הקדש:",
+   "en": "<b>The excess is a freewill offering.</b> – It goes into the Temple chests designated for burnt offerings to keep the altar occupied. Beit Shammai follow their view that mistaken consecration is effective.",
+   "h": "4b44992d"
+  },
+  "2:3:1:3": {
+   "he": "<b>מותרן חולין.</b> שלא נתכוין זה אלא עד כדי שקלו:",
+   "en": "<b>The excess is ordinary money.</b> – He intended only the amount of his shekel.",
+   "h": "b832a94d"
+  },
+  "2:3:1:4": {
+   "he": "<b>שוין שהמותר חולין.</b> דהוי כאומר בפירוש אם אכניס יותר משקל אביא מהן שקל והמותר יהיה חולין:",
+   "en": "<b>They agree that the excess is ordinary money.</b> – It is as if he expressly said, “If I gather more than a shekel, I will bring a shekel from it and the rest will be ordinary money.”",
+   "h": "587b96ec"
+  },
+  "2:3:1:5": {
+   "he": "<b>אלו לחטאתי.</b> אם כנס מעות ואמר הרי אלו לחטאתי מודו בית הלל שהמותר נדבה:",
+   "en": "<b>These are for my sin offering.</b> – If he collected money with this declaration, Beit Hillel agree that the excess is a freewill offering.",
+   "h": "827942d0"
+  },
+  "2:3:1:6": {
+   "he": "<b>מה בין שקלים לחטאת.</b> מאי שנא שקלים אם אמר על ידו מליאה מעות הרי אלו לשקלי שמותרן חולין ומ\"ש חטאת דמותרן נדבה:",
+   "en": "<b>How do shekels differ from a sin offering?</b> – Why is the excess ordinary money when he says of a handful of coins, “These are for my shekel,” but a freewill offering in the case of a sin offering?",
+   "h": "f8f91258"
+  },
+  "2:3:1:7": {
+   "he": "<b>שקלים יש להן קצבה.</b> דכתיב העשיר לא ירבה והדל לא ימעיט ובודאי לא היתה כוונתו אלא לשקל אבל חטאת אין קצבה אם ירצה יביא בדמים מרובים ונתפסו הדמים אפילו הן מרובין ומותרן נדבה:",
+   "en": "<b>Shekels have a fixed amount.</b> – “The rich shall not give more and the poor shall not give less.” He certainly intended only one shekel. A sin offering has no fixed price. He may spend a great sum if he wishes, so all the money acquires sanctity and the excess goes to freewill offerings.",
+   "h": "a758796a"
+  },
+  "2:3:1:8": {
+   "he": "<b>דרכונות.</b> מטבע של זהב ממדי ושויא סלע ומחצה שאז היו צריכין הרבה לעבודת הבית ושקלו הרבה:",
+   "en": "<b>Darics.</b> – A Median gold coin worth a sela and a half. Temple service then required much, so they contributed much.",
+   "h": "2fad2981"
+  },
+  "2:3:1:9": {
+   "he": "<b>חזרו לשקול סלעים.</b> כמשמעו סלע שלם:",
+   "en": "<b>They went back to paying sela’im.</b> – Literally, a whole sela.",
+   "h": "4758cbf6"
+  },
+  "2:3:1:10": {
+   "he": "<b>טבעין.</b> חצי סלע:",
+   "en": "<b>Teva’in.</b> – Half a sela.",
+   "h": "9281891c"
+  },
+  "2:3:1:11": {
+   "he": "<b>דינרין.</b> רביעית סלע:",
+   "en": "<b>Dinars.</b> – A quarter of a sela.",
+   "h": "9cac7d78"
+  },
+  "2:3:1:12": {
+   "he": "<b>ולא קבלו מהן.</b> דרשאין להוסיף אשקל דאורייתא כפי הצורך ולא לפחות ממנו:",
+   "en": "<b>They would not accept them.</b> – One may increase the Torah’s shekel as needed but may not reduce it.",
+   "h": "86de8b33"
+  },
+  "2:3:1:13": {
+   "he": "<b>אעפ\"כ יד כולם שוה.</b> עני ועשיר שוקלין בשוה כפי אשר קבלו עליהן לשקול אבל חטאת לעולם אינו שוה שזה מביא בסלע וזה בשתים וזה בשלש:",
+   "en": "<b>Even so, everyone gives equally.</b> – Rich and poor pay equally, according to what they undertook. Sin offerings vary continually. One pays a sela, another two, another three.",
+   "h": "8fbf0768"
+  },
+  "2:3:2:1": {
+   "he": "גמ' <b>מה פליגין.</b> כי פליגי:",
+   "en": "<b>Gemara. Where do they disagree?</b> – In what case is their dispute?",
+   "h": "f3b15789"
+  },
+  "2:3:2:2": {
+   "he": "<b>במכנס פרוטרוט.</b> פרוטה פרוט' וכדפרישית במתני':",
+   "en": "<b>When gathering small change.</b> – Perutah by perutah, as I explained in the Mishnah.",
+   "h": "d020f38c"
+  },
+  "2:3:2:3": {
+   "he": "<b>אבל.</b> אם נטל ידו מליאה מעות ואמר אלו לשקלי ויש בו מותר ד\"ה מודים שהמותר נדבה:",
+   "en": "<b>But.</b> – If he took a handful of coins and said, “These are for my shekel,” and there was an excess, all agree that it goes to freewill offerings.",
+   "h": "8940e638"
+  },
+  "2:3:2:4": {
+   "he": "<b>מה בין וכו'.</b> וקס\"ד דר\"ש לכ\"ע קאמר למלתיה:",
+   "en": "<b>What difference, etc.</b> – We initially assume R. Shimon speaks according to all opinions.",
+   "h": "b6944916"
+  },
+  "2:3:2:5": {
+   "he": "<b>מה אנן קיימין.</b> רבי שמעון אהי קאי דקאמר מה בין וכו':",
+   "en": "<b>What case are we considering?</b> – To which case does R. Shimon refer when asking, “What difference,” etc.?",
+   "h": "281a037a"
+  },
+  "2:3:2:6": {
+   "he": "<b>מה עביד וכו'.</b> כלומר ור\"י במאי מוקים מתניתין:",
+   "en": "<b>What does he do, etc.</b> – How does R. Yoḥanan interpret the Mishnah?",
+   "h": "65285b7e"
+  },
+  "2:3:2:7": {
+   "he": "<b>פתר לה.</b> למתני' דר\"ש אמכנס פרוטרוט אליבא דב\"ה קאי מ\"ט קאמר מותרן חולין:",
+   "en": "<b>He explains it.</b> – R. Shimon’s statement concerns gathering small change according to Beit Hillel. He explains why they say the excess is ordinary money.",
+   "h": "b87c5c66"
+  },
+  "2:3:2:8": {
+   "he": "ופריך <b>והא תנינן.</b> בסוף פרקין מותר שקלים חולין. וקס\"ד דמתניתין אתיא ככולי עלמא:",
+   "en": "<b>But we learned.</b> – At the end of our chapter, “The surplus of shekels is ordinary money.” We assume this Mishnah follows all opinions.",
+   "h": "79dbb54c"
+  },
+  "2:3:3:1": {
+   "he": "<b>נשמעינה מן הדא.</b> כמו תא שמע:",
+   "en": "<b>Let us learn it from this.</b> – Like saying, “Come and hear.”",
+   "h": "f757096a"
+  },
+  "2:3:3:2": {
+   "he": "<b>ה\"ג אותה השניה רועה.</b> עד שיסתאב ויפלו דמיה לנדבה:",
+   "en": "<b>Read thus. The second grazes.</b> – Until it develops a blemish. Its proceeds then go to freewill offerings.",
+   "h": "af83535f"
+  },
+  "2:3:3:3": {
+   "he": "<b>ה\"נ אלו לנדבה.</b> יפלו המותר מהן:",
+   "en": "<b>Here too, these go to freewill offerings.</b> – Their excess goes toward them.",
+   "h": "123a92d2"
+  },
+  "2:3:3:4": {
+   "he": "<b>האיך אתה אומר אלו.</b> סתמא דש\"ס פריך איך קאמרת דהשני לנדבה לא יהא אלא כנוטל הרבה מעות ואמר הרי אלו לשקלי דתנן לב\"ה מותרן חולין ולר' ביבי אפילו לב\"ש מותרן חולין כ\"ש הכא שאמר בטעות הרי אלו לשקלי שמותרן חולין:",
+   "en": "<b>How can you say these, etc.?</b> – The anonymous Gemara asks how you can assign the second to freewill offerings. At most it resembles taking many coins and saying, “These are for my shekel.” Beit Hillel say the excess is ordinary money, and according to R. Bibi even Beit Shammai agree. All the more so here where he made that declaration in error.",
+   "h": "b4cd6b0b"
+  },
+  "2:3:4:1": {
+   "he": "<b>כשמוען.</b> כמשמען סלעים:",
+   "en": "<b>As they sound.</b> – Literally, sela’im.",
+   "h": "9e682edb"
+  },
+  "2:3:4:2": {
+   "he": "<b>קרטין.</b> רביעית סלע:",
+   "en": "<b>Kartin.</b> – A quarter of a sela.",
+   "h": "000a28b8"
+  },
+  "2:3:4:3": {
+   "he": "<b>מן הדא.</b> הא דאמרינן שבימי עזרא שקלו דרכון שלם שמעינן מהך קרא:",
+   "en": "<b>From this.</b> – We learn from this verse that in Ezra’s days they contributed a whole daric.",
+   "h": "83130c00"
+  },
+  "2:3:4:4": {
+   "he": "<b>ג' פעמים בשנה.</b> ודרכון הוא סלע וחצי שהן שלשה שקלים:",
+   "en": "<b>Three times a year.</b> – A daric is a sela and a half, equivalent to three shekels.",
+   "h": "a151dcb0"
+  },
+  "2:3:4:5": {
+   "he": "<b>מכאן שאין מטריחין.</b> נדבות על הציבור יותר מג' פעמים בשנה:",
+   "en": "<b>From here we learn not to burden.</b> – The community with donations more than three times a year.",
+   "h": "526b847e"
+  },
+  "2:3:4:6": {
+   "he": "<b>מכאן לג' סאין וכו'.</b> דתנן בפ\"ג בג' קופות של ג' סאין היו תורמין את הלשכה ג' פעמים בשנה ילפינן מדאמר עזרא לשלש השקל ג' פעמים בשנה:",
+   "en": "<b>From here we derive three se’ah, etc.</b> – Chapter 3 teaches that they withdrew from the chamber three times a year with three baskets holding three se’ah each. We derive this from Ezra’s words, “a third of a shekel,” three times a year.",
+   "h": "ea84e513"
+  },
+  "2:3:5:1": {
+   "he": "<b>לפי שחטאו.</b> בעגל במחצית היום:",
+   "en": "<b>Because they sinned.</b> – With the calf at midday.",
+   "h": "cda57c67"
+  },
+  "2:3:5:2": {
+   "he": "<b>וחרנה אמר.</b> ואידך אמר:",
+   "en": "<b>The other said.</b> – The other sage said.",
+   "h": "cb304cfd"
+  },
+  "2:3:5:3": {
+   "he": "<b>גרמסין.</b> שם מטבע שהיתה בימי משה:",
+   "en": "<b>Garmasin.</b> – The name of a coin in Moshe’s days.",
+   "h": "9cb45ce4"
+  },
+  "2:3:5:4": {
+   "he": "<b>שעברו עלי' הדברות.</b> כשחטאו בעגל:",
+   "en": "<b>Which they transgressed, the commandments.</b> – When they sinned with the calf.",
+   "h": "806e71c3"
+  },
+  "2:3:5:5": {
+   "he": "<b>בעשרים כסף.</b> היינו דינרין דסלע ד' דינרין ופדיון בכור חמש סלעים:",
+   "en": "<b>For twenty pieces of silver.</b> – That is, dinars. A sela is four dinars, and redeeming a firstborn costs five sela’im.",
+   "h": "210ea1d4"
+  },
+  "2:3:5:6": {
+   "he": "<b>טבע.</b> הן שני דינרין חצי הסלע דבנימין לא היה עמהן:",
+   "en": "<b>A teva.</b> – Two dinars, half a sela, since Binyamin was not with them.",
+   "h": "6c47ecf8"
+  },
+  "2:4:1:1": {
+   "he": "מתני' <b>מותר שקלים חולין.</b> אם היתה ידו מלאה מעות ואמר אלו לשקלי מותרן חולין:",
+   "en": "<b>Mishnah. Surplus shekel money is ordinary money.</b> – If his hand was full of coins and he said, “These are for my shekel,” the excess is ordinary money.",
+   "h": "1b02c2e2"
+  },
+  "2:4:1:2": {
+   "he": "<b>עשירית האיפה.</b> מפרש בגמ':",
+   "en": "<b>A tenth of an ephah.</b> – Explained in the Gemara.",
+   "h": "6c1ea36e"
+  },
+  "2:4:1:3": {
+   "he": "<b>מותר עולה עולה.</b> אם הפריש מעות לקנות עולה ונתותרו יביא באותן המעות עולה אחרת:",
+   "en": "<b>Surplus funds for a burnt offering go to a burnt offering.</b> – If he set aside money to buy a burnt offering and had some left, he brings another burnt offering with that money.",
+   "h": "51cb3336"
+  },
+  "2:4:1:4": {
+   "he": "<b>מותר פסח שלמים.</b> מפרש בגמרא:",
+   "en": "<b>Surplus for a Pesaḥ offering goes to peace offerings.</b> – Explained in the Gemara.",
+   "h": "78297ab7"
+  },
+  "2:4:1:5": {
+   "he": "<b>מותר נזירים.</b> אם גבו מעות לקרבנות נזירים ונתותרו ישמרום עד שיקחו מהם קרבנות לנזירים אחרים ואם נזיר אחד הפריש מעות לקרבנותיו ונתותרו המותר לנדבה לקיץ המזבח:",
+   "en": "<b>Surplus funds for nazirites.</b> – If money collected for nazirites’ offerings remains, it is kept to purchase offerings for other nazirites. If an individual nazirite set aside money for his offerings, the excess goes to voluntary offerings to keep the altar occupied.",
+   "h": "cdd105bd"
+  },
+  "2:4:2:1": {
+   "he": "גמ' <b>עד דאנא תמן.</b> כשהייתי בבבל שמעתי ששאל ר\"י לשמואל:",
+   "en": "<b>Gemara. While I was there.</b> – When I was in Babylonia I heard Rav Yehudah ask Shmuel.",
+   "h": "fef1495b"
+  },
+  "2:4:2:2": {
+   "he": "<b>הפריש שקלו ומת.</b> מה יעשה בו:",
+   "en": "<b>He set aside his shekel and died.</b> – What should be done with it?",
+   "h": "302eeb01"
+  },
+  "2:4:2:3": {
+   "he": "<b>מותר עשירית האיפה שלו.</b> של כהן הגדול שניתותרו מה יעשה בו:",
+   "en": "<b>The surplus of his tenth of an ephah.</b> – What should be done with the High Priest’s surplus?",
+   "h": "fbf1069d"
+  },
+  "2:4:2:4": {
+   "he": "<b>יוליכם לים המלח.</b> לא נהנין ולא מועלין בו:",
+   "en": "<b>He must take it to the Dead Sea.</b> – One may derive no benefit, but me’ilah does not apply.",
+   "h": "8204de36"
+  },
+  "2:4:2:5": {
+   "he": "<b>מה עביד לה ר\"י.</b> איך מתרץ למתניתין:",
+   "en": "<b>How does R. Yoḥanan deal with it?</b> – How does he explain the Mishnah?",
+   "h": "5b0cfb24"
+  },
+  "2:4:2:6": {
+   "he": "<b>של מנחת חוטא.</b> שמקריב בדלי דלות מותרו לקיץ המזבח דבמקום חטאת הוא אבל עשירית האיפה של כהן הגדול לא מיקרי חטאת לענין זה שיהא מותרו נדבה:",
+   "en": "<b>Of a sinner’s meal offering.</b> – An utterly destitute person brings it in place of a sin offering, so its surplus keeps the altar occupied. The High Priest’s tenth of an ephah is not considered a sin offering for purposes of assigning the surplus to freewill offerings.",
+   "h": "210fb5bf"
+  },
+  "2:4:3:1": {
+   "he": "<b>על דא עליל אבא בר אבא.</b> על הא דמייתי בסמוך הקשה לי אבוה דשמואל דאיהו אבא בר אבא:",
+   "en": "<b>On this Abba bar Abba challenged me.</b> – Shmuel’s father, Abba bar Abba, challenged me on what follows.",
+   "h": "1dfac6da"
+  },
+  "2:4:3:2": {
+   "he": "<b>דאינון אמרין.</b> שבני בבל אומרים:",
+   "en": "<b>For they say.</b> – The Babylonians say.",
+   "h": "b9c1f181"
+  },
+  "2:4:3:3": {
+   "he": "<b>ואם מן הצאן קרבנו וכו'.</b> לאו קרא יתירא קא דריש אלא משמעותא דקרא משמע ליה הכי ואם דבר הבא מן הצאן דהיינו פסח שאינו בא אלא מן הצאן היה קרבנו הרי הוא לזבח שלמים ועל כרחך שלא בזמנו קאמר דאי בזמנו הא ילפינן לעיל דפסול א\"נ מדכתב לעיל אם מן הבקר קרבנו מכלל דהכא בצאן מיירי וא\"כ מן הצאן מיותר לדרשא:",
+   "en": "<b>If his offering is from the flock, etc.</b> – He derives this from the plain sense rather than a redundant verse. If his offering was something that comes only from the flock, namely Pesaḥ, it becomes a peace offering. This must be outside its time, since we learned above that in its time it is invalid. Alternatively, since the preceding verse says, “If his offering is from the herd,” this one must concern the flock. “From the flock” is therefore available for exposition.",
+   "h": "a364aa66"
+  },
+  "2:4:3:4": {
+   "he": "<b>התיבון הרי עולה מן הצאן.</b> מנ\"ל דקרב דוקא שלמים דלמא קרב נמי עול' א\"נ דלמא האי לזבח שלמים למותר עולה דקרב שלמים קאתי וזה נראה יותר:",
+   "en": "<b>They objected, a burnt offering too comes from the flock.</b> – How do we know it becomes specifically a peace offering? Perhaps it can also become a burnt offering. Alternatively, perhaps “for a sacrifice of peace offerings” teaches that a surplus burnt offering becomes a peace offering. This seems more likely.",
+   "h": "9943bed9"
+  },
+  "2:4:3:5": {
+   "he": "<b>ומשני דבר שאינו בא אלא מן הצאן.</b> מן הצאן קדריש:",
+   "en": "<b>Something coming only from the flock.</b> – He expounds “from the flock.”",
+   "h": "740a042e"
+  },
+  "2:4:3:6": {
+   "he": "<b>התיבון הרי אשם.</b> דלמא האי מן הצאן במותר אשם כתיב דאשם נמי איל תמים מן הצאן הוא ואינו בא מן הבקר:",
+   "en": "<b>They objected, what of a guilt offering?</b> – Perhaps “from the flock” concerns a surplus guilt offering, which likewise requires an unblemished ram from the flock and cannot come from cattle.",
+   "h": "c5edc191"
+  },
+  "2:4:3:7": {
+   "he": "<b>דבר הבא מכל הצאן.</b> בכבשים ובעזים כגון פסח לאפוקי אשם דאינו בא מן העזים אלא מן האילים בלבד:",
+   "en": "<b>Something coming from the entire flock.</b> – From sheep or goats, like Pesaḥ. This excludes a guilt offering, which comes only from rams, never goats.",
+   "h": "b1cce2ac"
+  },
+  "2:4:3:8": {
+   "he": "<b>בכל אתר וכו'.</b> בכל מקום אתה אומר מן למעט כגון מן הבהמה להוציא את הרובע והנרבע מן הבקר להוציא את הנעבד והכא אתה אומר לרבות פסח שהוא דבר הבא מכל הצאן:",
+   "en": "<b>Everywhere, etc.</b> – Everywhere “from” limits. “From the beasts” excludes an animal involved in bestiality, actively or passively, and “from the herd” excludes one worshipped. Yet here you take it to include Pesaḥ, which comes from all kinds of flock animals.",
+   "h": "45949e4d"
+  },
+  "2:4:3:9": {
+   "he": "<b>ה\"נ.</b> כי מוקמינן ליה בפסח מן להוציא הוא דלא אתי בן שתי שנים ולא אתי נקבה ומיהו הצאן מכל מין צאן משמע בין כבשים בין עזים ומיעוטא דמן לנקבות אתא ואי לאו ה\"א דהצאן הוה מוקמינן ליה לאשם והוה ממעטים ממן שאינו בא אלא מן האילים בלבד:",
+   "en": "<b>Here too.</b> – Even for Pesaḥ, “from” excludes a two-year-old and a female. “The flock” implies every species, sheep and goats alike, while “from” excludes females. Without the definite article in “the flock,” we would apply it to a guilt offering and take “from” to restrict it to rams.",
+   "h": "662b9177"
+  },
+  "2:4:3:10": {
+   "he": "<b>ואין משנין דבר שהוא לאכילה.</b> כגון פסח בדבר שאינו לאכילה כגון עולה שהיא כולה כליל:",
+   "en": "<b>One cannot change something meant to be eaten.</b> – Such as Pesaḥ, into something inedible, like a burnt offering consumed entirely on the altar.",
+   "h": "3ff24510"
+  },
+  "2:4:3:11": {
+   "he": "<b>ואין משנין קדשים קלים.</b> דהיינו פסח לעולה שהיא קדשי קדשים:",
+   "en": "<b>One cannot change offerings of lesser sanctity.</b> – Such as Pesaḥ, into a burnt offering of the highest sanctity.",
+   "h": "e88bc684"
+  },
+  "2:4:3:12": {
+   "he": "ה\"ג אר\"י על דא אמר רבי חנינא:",
+   "en": "Read thus. R. Yoḥanan said, concerning this R. Ḥanina said.",
+   "h": "3b2e4b93"
+  },
+  "2:4:3:13": {
+   "he": "<b>אלא אם כן.</b> עקרו בשחיטה ששחטו לשם שלמים אבל אם שחטו לשם עולה פסול:",
+   "en": "<b>Only if.</b> – He displaced its designation at slaughter by slaughtering it as a peace offering. If he slaughtered it as a burnt offering, it is invalid.",
+   "h": "d5dfe67c"
+  },
+  "2:4:3:14": {
+   "he": "<b>ואני אומר.</b> דכל שלא לשמו בפסח כשר ואפילו שחטו לשם עולה:",
+   "en": "<b>But I say.</b> – Any different designation is valid for Pesaḥ here, even slaughtering it as a burnt offering.",
+   "h": "e01d2923"
+  },
+  "2:4:3:15": {
+   "he": "<b>לזבח שלמים.</b> קרא יתירא הוא דהוה מצי למיכתב לשלמים:",
+   "en": "<b>For a sacrifice of peace offerings.</b> – “Sacrifice” is superfluous. It could have said simply “for peace offerings.”",
+   "h": "2d1be9a9"
+  },
+  "2:4:3:16": {
+   "he": "<b>כל שהוא זבח.</b> כלומר לכל זבח שיזבחנו לשלמים יהיה:",
+   "en": "<b>Whatever is a sacrifice.</b> – Whatever sacrifice he slaughters it as, it becomes a peace offering.",
+   "h": "7360ac8d"
+  },
+  "2:4:3:17": {
+   "he": "<b>הכי גרסינן משתנה למחשבת פסול או לא.</b> אם שחטו לשם עולה מיבעיא ליה אם אותה המחשבה הפוסלת בעולה פוסלת גם בו או לא:",
+   "en": "<b>Read thus. Does it change for purposes of disqualifying intent or not?</b> – If he slaughtered it as a burnt offering, does an intention that disqualifies a burnt offering disqualify this too?",
+   "h": "8eb92cb0"
+  },
+  "2:4:3:18": {
+   "he": "<b>היאך עבידא.</b> היכי דמי:",
+   "en": "<b>How so?</b> – What is the case?",
+   "h": "d375c818"
+  },
+  "2:4:3:19": {
+   "he": "<b>מ\"מ פסול הוא.</b> דאף אם שחט שלמים לזרוק דמו למחר פסול:",
+   "en": "<b>It is invalid in any event.</b> – Even a peace offering slaughtered with intent to dash its blood tomorrow is invalid.",
+   "h": "bb44622c"
+  },
+  "2:4:3:20": {
+   "he": "<b>ה\"ג שחטו ע\"מ להקטיר מבשרו למחר אין תימר וכו'.</b> וה\"פ אם משתנה הוא למחשבת פסול אם חישב על העולה להקטיר בשרו למחר פגול ואם אינו משתנה ה\"ל כחישב על בשר שלמים להקטיר מבשרו למחר דפסול הוא ולא פיגול:",
+   "en": "<b>Read thus. He slaughtered it intending to burn some of its meat tomorrow. If you say, etc.</b> – If its status changes for disqualifying intent, intending to burn a burnt offering’s meat tomorrow makes it piggul. Otherwise it resembles intending to burn some of a peace offering’s meat tomorrow, which invalidates it without making it piggul.",
+   "h": "3eb66e10"
+  },
+  "2:4:4:1": {
+   "he": "<b>לשמו ושלא לשמו בשאר ימות השנה.</b> מיבעיא ליה פסח ששחטו בשאר ימות השנה לשמו ושלא לשמו כשר הוא או פסול:",
+   "en": "<b>For its own sake and another purpose during the rest of the year.</b> – Is a Pesaḥ offering slaughtered with both intentions during the rest of the year valid or invalid?",
+   "h": "cd2b0d82"
+  },
+  "2:4:4:2": {
+   "he": "<b>מכיון שאין לו שם.</b> דלפסח לאו זמניה הוא ולשלמים לא אקדשיה:",
+   "en": "<b>Since it has no designation.</b> – It is out of season for Pesaḥ, and he never dedicated it as a peace offering.",
+   "h": "b0bba223"
+  },
+  "2:4:4:3": {
+   "he": "<b>נעשה כשוחטו.</b> בשתיקה דתרווייהו לא מהני ואם שחטו בסתם כשר:",
+   "en": "<b>It is as if he slaughtered it.</b> – In silence, since neither intention takes effect. Slaughter without specifying is valid.",
+   "h": "47c1b2e1"
+  },
+  "2:4:4:4": {
+   "he": "<b>אמר ליה וא\"כ ואפילו שחטו.</b> בשאר ימות השנה לשמו לזרוק דמו שלא לשמו יהא כשר דליהוי משעה ראשונה כשוחט לשמו ושלא לשמו דכשר:",
+   "en": "<b>He said to him, if so, even if he slaughtered it.</b> – During the rest of the year for its own sake, intending to dash its blood for another purpose, it should be valid. From the outset it resembles slaughter with both intentions, which is valid.",
+   "h": "eaa10667"
+  },
+  "2:4:4:5": {
+   "he": "<b>מאן אמר בשתיקה כשר וכו'.</b> מעיקרא דדינא קשיא מנ\"ל למימר דשחט בשתיקה כשר או נאמר בעינן עקירה משום פסח לכך בשתיקה פסול:",
+   "en": "<b>Who says slaughter in silence is valid, etc.?</b> – The very premise is questionable. How do we know silent slaughter is valid? Perhaps one must actively displace the Pesaḥ designation, making silence invalid.",
+   "h": "3714a280"
+  },
+  "2:4:5:1": {
+   "he": "<b>והוא שקרבה וכו'.</b> אמתניתין קאי הא דתנן מותר נזיר לנדבה דוקא שקרב החטאת לבסוף שהנזיר מביא ג' בהמות חטאת ועולה ושלמים וכשקרב החטאת לבסוף ה\"ל מותר חטאת שהוא לנדבה:",
+   "en": "<b>Provided it was offered, etc.</b> – The Mishnah assigns a nazirite’s surplus to freewill offerings only when the sin offering came last. He brings three animals, a sin offering, a burnt offering and a peace offering. When the sin offering comes last, its surplus goes to freewill offerings.",
+   "h": "24df15d2"
+  },
+  "2:4:5:2": {
+   "he": "<b>ה\"ג אלו הן מעות סתומים כל שדמי חטאת.</b> שמתו בעליהן היו מעורבות בהן ואפילו הפרישו הבעלים בחייהן דמי חטאת מתוכן אפ\"ה ה\"ל כמעות סתומין וכאלו עדיין הן מעורבין בתוכו וילכו לים המלח לא נהנין ולא מועלין והיינו כרבי זעירא:",
+   "en": "<b>Read thus. What are unspecified funds? Any in which money for a sin offering.</b> – Whose owners died had been mixed. Even if the owners separated the sin-offering money in their lifetime, the funds are still treated as unspecified, as if mixed. They go to the Dead Sea. Benefit is forbidden but me’ilah does not apply. This accords with R. Zeira.",
+   "h": "7c094801"
+  },
+  "2:4:5:3": {
+   "he": "<b>ה\"ג אלו לחטאת והשאר לשאר נזירות ומת דמי חטאת ילכו לים המלח לא נהנין ולא מועלים והשאר רוצה להביא בהן עולה יביא שלמים יביא ומועלין בכולן ואין מועלין.</b> כ\"ה בתוספתא פ\"ק דמעילה. וה\"פ דאין מועלין במקצתן דלמא דמי שלמים נינהו ואין מועלין בשלמים:",
+   "en": "<b>Read thus. These are for a sin offering and the rest for my other nazirite obligations. If he dies, the sin-offering money goes to the Dead Sea. No benefit or me’ilah. With the rest one may bring either a burnt offering or peace offerings. Me’ilah applies to the whole but not to part.</b> – So reads Tosefta Me’ilah, chapter 1. Part may be peace-offering money, to which me’ilah does not apply.",
+   "h": "5ba3ca90"
+  },
+  "2:4:5:4": {
+   "he": "<b>ולא אמר אם מת יפלו לנדבה.</b> כמותר חטאת והיינו כרב חסדא:",
+   "en": "<b>It does not say that if he dies they go to freewill offerings.</b> – As surplus sin-offering money would. This accords with Rav Ḥisda.",
+   "h": "40a00115"
+  },
+  "2:4:6:1": {
+   "he": "<b>שאין לך לחם וכו'.</b> שלא מצינו שיהא לחם קרב בפני עצמו:",
+   "en": "<b>For there is no bread, etc.</b> – We find no bread offered independently here.",
+   "h": "abb5a092"
+  },
+  "2:4:6:2": {
+   "he": "<b>שאין לך נזירות באה בלא לחם.</b> דמתחלה כשקיבל נזירות על עצמו נתחייב להביא לחם משל עצמו:",
+   "en": "<b>There is no naziriteship without bread.</b> – When he first undertook naziriteship he became obliged to supply bread of his own.",
+   "h": "6ca13e00"
+  },
+  "2:4:6:3": {
+   "he": "<b>לפום כן.</b> כמו לפיכך:",
+   "en": "<b>For that reason.</b> – Meaning therefore.",
+   "h": "964a87cb"
+  },
+  "2:4:6:4": {
+   "he": "<b>סברין מימר.</b> סברוה בני הישיבה לומר היינו מותר לחמו היינו מותר נסכיו דשניהן ירקבו:",
+   "en": "<b>They thought to say.</b> – The academy thought surplus bread and surplus libations were alike and both must be left to rot.",
+   "h": "05d633c4"
+  },
+  "2:4:6:5": {
+   "he": "<b>קדשי קדשים אינון.</b> וקדשי קדשים מותרן נדבה:",
+   "en": "<b>They are of the highest sanctity.</b> – The surplus of such offerings goes to freewill offerings.",
+   "h": "b576ed4f"
+  },
+  "2:4:6:6": {
+   "he": "<b>אהן דאמרן.</b> הא דאמרן דסובר ר\"ח דמותר לחם דוקא הוא דירקב אבל מותר נסכים לא דקדשי קדשים הן:",
+   "en": "<b>What we said.</b> – Rav Ḥisda maintains that only surplus bread rots, unlike surplus libations, which are of the highest sanctity.",
+   "h": "c5601791"
+  },
+  "2:4:6:7": {
+   "he": "<b>א\"ל יפלו לנדבה.</b> דשקלים לקדשי קדשים באין:",
+   "en": "<b>He told him, they go to freewill offerings.</b> – Shekels are used for offerings of the highest sanctity.",
+   "h": "e5431816"
+  },
+  "2:4:6:8": {
+   "he": "<b>ר\"א אומר יפלו לנדבה.</b> ועשירית האיפה קדשי קדשים היא דכתיב בה חטאת:",
+   "en": "<b>R. Elazar says they go to freewill offerings.</b> – The tenth of an ephah is of the highest sanctity since Scripture calls it a sin offering.",
+   "h": "4d093a03"
+  },
+  "2:5:1:1": {
+   "he": "מתני' <b>מותר שבויים.</b> אם גבו צדקה לצורך פדיון שבויים וניתותר ישמרום עד שיפדו בהם שבויים אחרים אבל אם פירשו לשבוי זה זכה אותו שבוי במותר:",
+   "en": "<b>Mishnah. Surplus funds for captives.</b> – Surplus charity collected to ransom captives is kept for other captives. If designated for a particular captive, he acquires the excess.",
+   "h": "f866854a"
+  },
+  "2:5:1:2": {
+   "he": "<b>מותר עני.</b> אם גבו מעות לקנות לו מלבוש וניתותר נותנין המותר לאותו עני:",
+   "en": "<b>Surplus funds for a poor person.</b> – If money collected to buy him clothing remains, give him the excess.",
+   "h": "7db5ff71"
+  },
+  "2:5:1:3": {
+   "he": "<b>מותר המתים.</b> אם גבו מעות לצורך קבורת מת סתם המותר לקבורת מתים אחרים אבל למת זה המותר ליורשיו דאחולי אחיל המת זילותיה לגבי יורשיו:",
+   "en": "<b>Surplus funds for the dead.</b> – Surplus from a general burial collection goes toward other burials. If collected for this deceased person, it goes to his heirs, for he waives the indignity for their sake.",
+   "h": "21fb15a6"
+  },
+  "2:5:1:4": {
+   "he": "<b>יהא מונח עד שיבוא אליהו.</b> מספקא ליה אי מחיל המת זילותיה לגבי יורשיו או לא הלכך יהא מונח:",
+   "en": "<b>Let it remain until Eliyahu comes.</b> – He is uncertain whether the deceased waives the indignity for his heirs. Thus the money remains untouched.",
+   "h": "305be8c7"
+  },
+  "2:5:1:5": {
+   "he": "<b>בונין לו נפש על קברו.</b> פשיטא ליה לר' נתן דלא מחיל הלכך בונים לו מצבה על קברו מאותו מותר שכבר זכה בו המת:",
+   "en": "<b>They build a monument over his grave.</b> – R. Natan is certain he does not waive it. They therefore build a gravestone with the surplus already acquired by the deceased.",
+   "h": "9ad3872e"
+  },
+  "2:5:2:1": {
+   "he": "גמ' <b>גבו לו.</b> לצרכי המת שסברו שאין לו צרכי קבורה ונמצא שיש לו:",
+   "en": "<b>Gemara. They collected for him.</b> – For the deceased, thinking he lacked burial provisions, and discovered he had them.",
+   "h": "346cee6c"
+  },
+  "2:5:2:2": {
+   "he": "<b>מותר המת ליורשיו.</b> ואף זה למותר המת דמיא והרי הוא ליורשיו:",
+   "en": "<b>The deceased’s surplus belongs to his heirs.</b> – This too resembles surplus burial funds, so it belongs to his heirs.",
+   "h": "a8fca355"
+  },
+  "2:5:2:3": {
+   "he": "<b>הגע עצמך.</b> אמור לנפשיך דלא דמיין שהנותנין לא כיונו אלא לזכות להמת וכיון שיש לו לא זכה בו המת מעולם ואיך יזכו יורשיו בו הלכך מחזירין אותו להנותנים אם אפשר או מניחין לצורך מתים אחרים:",
+   "en": "<b>Consider.</b> – These cases differ. Donors intended only to benefit the deceased. Since he already had enough, he never acquired the money. How could his heirs acquire it? Return it to the donors if possible, or keep it for other burials.",
+   "h": "6c670bc1"
+  },
+  "2:5:2:4": {
+   "he": "<b>א\"ל.</b> ר' ירמיה בכעס על שהשיב על דבריו הלא אין אתה יודע אלא מה שאמרתי לך ודבר זה לא אמרתי לך ומנא לך להשיב:",
+   "en": "<b>He told him.</b> – R. Yirmeyah, angered by his objection, said, “You know only what I taught you, and I never taught you this. On what basis do you object?”",
+   "h": "346b5106"
+  },
+  "2:5:3:1": {
+   "he": "<b>אין פודין שבוי בשבוי.</b> אם גבו מעות לצורך שבוי זה אסור לשנותו לצורך שבוי אחר ואפילו השני עדיף מהראשון:",
+   "en": "<b>One captive cannot be redeemed with another’s funds.</b> – Money collected for this captive may not be diverted to another, even one with a stronger claim.",
+   "h": "d6dc17ab"
+  },
+  "2:5:3:2": {
+   "he": "<b>ואין גובין טלית בטלית.</b> אם גבו מעות לקנות בהם טלית זה אסור לשנותו לקנות בהן טלית אחר:",
+   "en": "<b>Nor collect for one garment in place of another.</b> – Money collected to buy this garment may not be used for a different one.",
+   "h": "e66d6102"
+  },
+  "2:5:3:3": {
+   "he": "<b>ואין ממחין ביד פרנסין.</b> והן הגבאין לעשות כך לשנות הצדקות למה שצריכין אותן ביותר דמעיקרא אדעתא דהכי ניתנו שאם יצטרכו שישנו אותן הגבאין:",
+   "en": "<b>One does not restrain the administrators.</b> – The charity collectors may redirect funds where most needed. The donations were made from the outset on the understanding that collectors could reassign them if necessary.",
+   "h": "0cfe36f1"
+  },
+  "2:5:3:4": {
+   "he": "<b>דבריהן.</b> שאומרין דבר הלכה משמן זהו זכרונן:",
+   "en": "<b>Their words.</b> – A halakhah repeated in their name is their memorial.",
+   "h": "9d5c0acd"
+  },
+  "2:5:4:1": {
+   "he": "<b>ר\"י הוה מסמיך.</b> לפי שבעל בשר היה הוצרך להשען על אדם אחר בהליכתו:",
+   "en": "<b>R. Yoḥanan leaned.</b> – Being heavy, he needed another person’s support when walking.",
+   "h": "5ab326c9"
+  },
+  "2:5:4:2": {
+   "he": "<b>ה\"ג הוה מסמיך ואזיל על ר\"ח בר אבא.</b> והוה ר\"א רואה ר' יוחנן עובר וטמן עצמו בפניו שלא יראנו:",
+   "en": "<b>Read thus. He walked leaning on R. Ḥiyya bar Abba.</b> – R. Elazar saw R. Yoḥanan passing and hid so he would not see him.",
+   "h": "ff40344a"
+  },
+  "2:5:4:3": {
+   "he": "<b>תרתין מילין וכו'.</b> שני דברים רעים עשה ר\"א זה שעלה מבבל במאי דטמן עצמו חדא שנראה שאין זה כבודו שישאל בשלומי ועוד גדולה מזו נראה שאינני כדאי לדבר עמו לכך הוא מטמר עצמו:",
+   "en": "<b>Two things, etc.</b> – By hiding, this R. Elazar who came up from Babylonia did two wrongs. First he seems to consider greeting me beneath his dignity. Worse, he seems to think me unworthy of conversation, so he hides.",
+   "h": "985fab58"
+  },
+  "2:5:4:4": {
+   "he": "<b>כך.</b> המנהג בבבל שהקטן אינו שואל בשלום הגדול מפני כבודו של הגדול שהן מקיימין הך קרא ראוני נערים ונחבאו וגו':",
+   "en": "<b>Thus.</b> – In Babylonia a younger man refrains from greeting a greater one out of respect, fulfilling “Young men saw me and hid,” etc.",
+   "h": "5c36ba16"
+  },
+  "2:5:4:5": {
+   "he": "<b>א\"ל.</b> ר' יעקב מהו למיעבר קמי צלם ששמו אדורא:",
+   "en": "<b>He said to him.</b> – R. Yaakov asked, “May one pass in front of the idol called Adora?”",
+   "h": "30cb6ac6"
+  },
+  "2:5:4:6": {
+   "he": "<b>א\"ל.</b> ר\"י מה אתה חולק ליה כבוד שאין אתה רוצה לעבור לפניו בלא תשורה אלא עבור לפניו וסמי עיניו:",
+   "en": "<b>He said to him.</b> – R. Yoḥanan replied, “Why honor it by hesitating to pass without a gift? Pass before it and blind its eyes!”",
+   "h": "20f3706a"
+  },
+  "2:5:4:7": {
+   "he": "<b>א\"ל.</b> רבי יעקב א\"כ שפיר עביד ר\"א דלא עבר לפניך כיון דנהיגין דאין הקטן שואל בשלום הגדול דין הוא שיטמר מפניו:",
+   "en": "<b>He said to him.</b> – R. Yaakov replied, “Then R. Elazar did well to avoid passing before you. Since their custom is that a lesser man does not greet a greater one, he should hide.”",
+   "h": "50077cb6"
+  },
+  "2:5:4:8": {
+   "he": "<b>ועוד עבד וכו'.</b> א\"ל רבי יוחנן לר' יעקב ועוד אחת עשה לי ר\"א הבבלי הזה שאמר דבר הלכה ששמע ממני ולא אמרה משמי:",
+   "en": "<b>Moreover he did, etc.</b> – R. Yoḥanan told R. Yaakov, “This Babylonian R. Elazar did something else to me. He repeated a halakhah he heard from me without citing me.”",
+   "h": "cba8d870"
+  },
+  "2:5:4:9": {
+   "he": "<b>בנגר שיש בראשו גלוסטרא.</b> שראשו עב וראוי לשחיקת התומים ולשאר תשמיש ונחלקו בו אם מותר להשתמש בו בשבת לנעול בו הדלת ר\"א אוסר ורבי יוסי מתיר לפי שיש תורת כלי עליו ומותר לטלטלו:",
+   "en": "<b>A bolt with a knob at its head.</b> – Its thick end serves to crush garlic and for other uses. They disputed whether one may bolt a door with it on Shabbat. R. Eliezer forbids it. R. Yose permits it because it has the status of a utensil and may be moved.",
+   "h": "e975ca4f"
+  },
+  "2:5:4:10": {
+   "he": "<b>ה\"ג ור\"י בן קסמא שמו אמר תמהני אם לא הוה בה\"כ זה ע\"ז.</b> הרי דאין לכעוס על דברים הנעשים בבהמ\"ד:",
+   "en": "<b>Read thus. His name was R. Yose ben Kisma. He said, I wonder whether this synagogue will not become a house of idolatry.</b> – Hence one should not grow angry over events in the study hall.",
+   "h": "7bccd85c"
+  },
+  "2:5:4:11": {
+   "he": "<b>וחזר ר\"י ואמר הכדין מחבריה.</b> וכי מה אתם מדמין נדון שלפנינו להתם דהתם חברים היו ולא היה להם לכעוס אבל ר\"א תלמידי הוא ומותר לי לכעוס עליו:",
+   "en": "<b>R. Yoḥanan replied, is this like the case of colleagues?</b> – How can you compare the cases? They were colleagues and should not have grown angry. R. Elazar is my disciple and I may be angry with him.",
+   "h": "c76c863d"
+  },
+  "2:5:4:12": {
+   "he": "<b>כן צוה יהושע.</b> העיד עליו המקרא שכל מה שעשה מפי משה עשה אפילו מה שאמר סתם שהרי אי אפשר בכל דבר ודבר שאמר יהושע אמר כך אמר משה ואפילו הכי אסהיד קרא דמפי משה הוה אלא שהכל יודעין וכו':",
+   "en": "<b>So Yehoshua commanded.</b> – Scripture testifies that everything he did came from Moshe, even what he said without attribution. Surely Yehoshua could not preface every statement with “Thus said Moshe.” Yet Scripture attests it came from Moshe, for everyone knew, etc.",
+   "h": "b3e14acf"
+  },
+  "2:5:5:1": {
+   "he": "<b>מאי כולי האי.</b> דקפיד על ר\"א שלא אמר הלכה משמו:",
+   "en": "<b>Why all this?</b> – Why was he so particular about R. Elazar’s omission of his name?",
+   "h": "dd9c23df"
+  },
+  "2:5:5:2": {
+   "he": "<b>ומשני דבעי וכו'.</b> שרצה שיאמרו שמועה משמו אף לאחר מיתתו ואם בחייו לא יאמרו משמו כ\"ש לאחר מותו:",
+   "en": "<b>He wanted, etc.</b> – He wanted teachings repeated in his name even after death. If people omitted his name in his lifetime, how much more so after death.",
+   "h": "bd29762f"
+  },
+  "2:5:5:3": {
+   "he": "<b>שיהא חי וקיים לעולמים.</b> בעה\"ז הרי אמר הודיעני ה' קיצי ומדת ימי מה היא:",
+   "en": "<b>That he should live forever.</b> – In this world? He himself said, “Tell me, HaShem, my end and the measure of my days.”",
+   "h": "2e28c08c"
+  },
+  "2:5:5:4": {
+   "he": "<b>רוחשות.</b> נעות:",
+   "en": "<b>They stir.</b> – They move.",
+   "h": "0d51bd3e"
+  },
+  "2:5:5:5": {
+   "he": "<b>דובב שפתי ישנים.</b> רישיה דקרא וחכך כיין הטוב הולך לדודי למישרים:",
+   "en": "<b>Making sleepers’ lips move.</b> – The verse begins, “Your palate is like fine wine, flowing smoothly to my beloved.”",
+   "h": "c2477668"
+  },
+  "2:5:5:6": {
+   "he": "<b>כומר.</b> כלי שמניחין בו ענבים עד שמתחממין והיין נוח לצאת:",
+   "en": "<b>A grape vat.</b> – A vessel where grapes are kept until they warm and the wine flows easily.",
+   "h": "a5f52917"
+  },
+  "2:5:5:7": {
+   "he": "<b>דובב.</b> היין רוחש ונע ויוצא למעלה:",
+   "en": "<b>It stirs.</b> – The wine moves, bubbles and rises.",
+   "h": "2cf6bd95"
+  },
+  "2:5:5:8": {
+   "he": "<b>קונדיטין.</b> כוס של דבש עם יין ופלפלין:",
+   "en": "<b>Conditum.</b> – A cup of honey with wine and pepper.",
+   "h": "fc8c9d50"
+  },
+  "2:5:5:9": {
+   "he": "<b>חמר עתיק.</b> יין ישן:",
+   "en": "<b>Aged wine.</b> – Old wine.",
+   "h": "01dba7d6"
+  },
+  "2:5:5:10": {
+   "he": "<b>אע\"ג.</b> שכבר עבר זמן מה ששתה עדיין טעמו בפיו ובהא פליגי מ\"ד כמאן דשתה קונדיטון בעינן נמי שעשה מעשים טובים בעה\"ז כמו שיש בקונדיטין עוד בשמים טובים אבל אמירת הלכה לחוד לא מהני ומ\"ד כמאן דשתה חמר עתיק לעולם מהניא ליה אמירת ההלכה שיהו שפתותיו דובבות בקבר:",
+   "en": "<b>Although.</b> – Some time after drinking, its taste remains in his mouth. They differ here. The comparison to conditum requires good deeds in this world too, like the fine spices it contains. Repeating a halakhah alone is insufficient. According to the aged-wine comparison, repeating the teaching always suffices to move his lips in the grave.",
+   "h": "3805b21e"
+  },
+  "2:5:6:1": {
+   "he": "<b>ה\"ג רב גידל אמר האומר שמועה בשם אומרה וכו'.</b> יראה בעל שמועה כאילו עומד לנגדו שע\"י כן יגיד הדבר על אופנו דעיקר הלימוד מרבו בראיית פנים דכתיב והיו עיניך רואות את מוריך:",
+   "en": "<b>Read thus. Rav Giddel said, one who repeats a teaching in its author’s name, etc.</b> – He should picture its author standing before him. This helps him report it accurately, since learning from one’s teacher depends chiefly on seeing his face, as it says, “Your eyes shall see your teachers.”",
+   "h": "b5156cac"
+  },
+  "2:5:6:2": {
+   "he": "<b>אך בצלם.</b> שעומד לנגדו והיינו צלם של רבו יתנהג האיש האומר השמועה:",
+   "en": "<b>Only in an image.</b> – The person repeating the teaching should be guided by the image before him, namely his teacher’s image.",
+   "h": "14e21d8e"
+  },
+  "2:5:6:3": {
+   "he": "<b>ה\"ג כתיב רב אדם וכו' זה שאר כל אדם.</b> וה\"פ רוב בני אדם יקרא איש תורתו ואינו מקפיד לומר בשם האומרו. ל\"א הרב שבאדם כלומר מי שהוא גדול בתורה יקרא כל איש ואיש תורת חסד שהיה על לשונו שיאמרו שמועות משמו מפי השמועה בלבד כן פירש ביפה מראה וראשון נראה לי:",
+   "en": "<b>Read thus. It is written, most men, etc. This means people generally.</b> – Most men call the Torah their own, taking no care to name the source. Alternatively, a great Torah scholar calls on everyone to repeat the Torah of kindness on his lips in his name even on hearsay alone. So explains Yefeh Mar’eh. I prefer the first reading.",
+   "h": "e3599da3"
+  },
+  "2:5:6:4": {
+   "he": "<b>זה ר\"ז.</b> שאינו אומר שמועה בשם אדם אלא א\"כ נתאמת לו מי אמרה:",
+   "en": "<b>This is R. Zeira.</b> – He attributes no teaching to someone until certain who said it.",
+   "h": "accab844"
+  },
+  "2:5:6:5": {
+   "he": "<b>ה\"ג דאמר ר\"ז לית אנן צריכין חוששין לשמעתתיה דרב ששת.</b> וכ\"ה בפ\"ק דשבת וה\"פ אין אנו צריכין לחוש לשמועות שאמר רב ששת בשם הגדולים:",
+   "en": "<b>Read thus. R. Zeira said, we need not heed Rav Sheshet’s reports.</b> – So too in Shabbat, chapter 1. We need not rely on teachings Rav Sheshet attributed to the great sages.",
+   "h": "581c778f"
+  },
+  "2:5:6:6": {
+   "he": "<b>דהוא גברא מפתחא.</b> שעיניו סתומות וכמו שקורין לסומא סגי נהור כך קורין אותו מפתחא לשון פתוח וכיון שאינו יכול לראות האנשים ששומע מפיהם ואפשר שמא איניש אחרינא והוא טועה בטביעת קלא כן פירש בי\"מ ולי נראה כיון שאינו רואה אינו יכול לכוון הדברים שהרי אי אפשר לו לאמרה כאילו בעל השמועה עומד לנגדו שהרי לא ראה אותו מעולם הלכך אין סומכין עליו בזה:",
+   "en": "<b>For he was a man of open eyes.</b> – His eyes were closed. As a blind man is called “full of light,” so he is called “open.” Unable to see his informants, he may have mistaken another person’s voice. So explains Yefeh Mar’eh. I think his blindness prevented precision because he could not picture a teacher he had never seen standing before him. Thus we do not rely on him in this respect.",
+   "h": "53912430"
+  },
+  "2:5:6:7": {
+   "he": "<b>ה\"ג חכים ר' לבר פדה דאת אמר שמעתא משמיה.</b> וה\"פ וכי מכיר אתה לבר פדה שאתה אומר שמועה משמו שמא המגידים לך משמו משקרים. ל\"א שמא בר פדה לא אמרה אלא איניש אחרינא אמרה:",
+   "en": "<b>Read thus. Does Rabbi know Bar Padda, that you cite him?</b> – Do you recognize Bar Padda? Perhaps those reporting in his name lie. Alternatively, perhaps someone else said it.",
+   "h": "d3104e80"
+  },
+  "2:5:6:8": {
+   "he": "<b>א\"ל ר\"י אמרה משמיה.</b> וחזקתו שאינו משקר:",
+   "en": "<b>He replied, R. Yoḥanan cited him.</b> – He is presumed truthful.",
+   "h": "34e4341c"
+  },
+  "2:5:7:1": {
+   "he": "<b>אין דור שאין בו ליצנים.</b> משום דבעי מימר שבדורו של דוד היו ליצנים והוא היה שמח במיתתו לכך מייתי ליה הכא:",
+   "en": "<b>No generation lacks mockers.</b> – This is brought here to tell of mockers in David’s generation and how he rejoiced even at the prospect of death.",
+   "h": "07ead970"
+  },
+  "2:5:7:2": {
+   "he": "<b>אימת יבנה בה\"מ.</b> משום דהקב\"ה אמר לו רק אתה לא תבנה הבית נמצא חיי דוד מעכבין בנין בה\"מ והיו אומרים מתי ימות ויבנה ביהמ\"ק:",
+   "en": "<b>When will the Temple be built?</b> – The Holy One told him, “Only you shall not build the House.” David’s continued life delayed its construction. They asked when he would die so the Temple could be built.",
+   "h": "554dadd6"
+  },
+  "2:5:7:3": {
+   "he": "<b>יבא עלי.</b> לשון שבועה הוא יבא עליו כך וכך אם לא שכדבריו כן הוא:",
+   "en": "<b>May it come upon me.</b> – An oath invoking such and such a consequence if his words are untrue.",
+   "h": "9ebe0ec2"
+  },
+  "2:5:7:4": {
+   "he": "<b>שמחתי באומרים לי בית ה' נלך.</b> אע\"ג שמיתתו תלויה בו כמו שמצינו במשה במלחמת מדין:",
+   "en": "<b>I rejoiced when they said to me, let us go to the House of HaShem.</b> – Even though it entailed his death, as we find with Moshe and the war against Midian.",
+   "h": "654ce51c"
+  },
+  "2:5:7:5": {
+   "he": "<b>והיה כי ימלאו ימיך וכו'.</b> קרא יתירא הוא דה\"מ למכתב והיה כי תשכב או כי תלך אל אבותיך והיה כי ימלאו ימיך ל\"ל:",
+   "en": "<b>When your days are fulfilled, etc.</b> – The words are redundant. It could say, “When you lie down” or “when you go to your fathers.” Why add “when your days are fulfilled”?",
+   "h": "0b1c715e"
+  },
+  "2:5:7:6": {
+   "he": "<b>ימים שלימים אני מונה לך.</b> אע\"ג שע\"י אריכת ימיו מתעכב בנין הבית אני ממלא לך שנותיך מיום ליום שמעשיו חביבין לפני הקב\"ה מבנין בה\"מ:",
+   "en": "<b>I count complete days for you.</b> – Though prolonging your days delays construction, I will fill your years to the day. His deeds are dearer to the Holy One than building the Temple.",
+   "h": "1a174928"
+  },
+  "2:5:7:7": {
+   "he": "הדרן עלך מצרפין שקלים",
+   "en": "We shall return to you, Metzarfin Shekalim.",
+   "h": "65774ae1"
+  }
+ }
+}

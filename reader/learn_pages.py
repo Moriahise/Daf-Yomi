@@ -19,6 +19,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 from lehrhaus import bartenura
+from lehrhaus import korban_haedah
 from lehrhaus import penei_moshe as penei_moshe_translations
 from lehrhaus import rashi as rashi_translations
 from portraits import Document
@@ -122,6 +123,7 @@ def special_record(cache, sheet):
         # English Penei Moshe from the Beit Midrash translation (reader/lehrhaus/translations/penei-moshe),
         # only where the Hebrew is unchanged; without a translation the record stays as it was.
         penei_moshe_translations.apply(record, cache)
+        korban_haedah.apply(record, cache)
     elif cache["tractate"] in bartenura.TRACTATES:
         bartenura.apply(record, cache)
     return record

@@ -1,0 +1,754 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shekalim",
+ "perek": 7,
+ "translator": "ChatGPT (OpenAI), AI-assisted translation",
+ "date": "2026-12-21",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shekalim",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "comments": {
+  "7:1:1:1": {
+   "he": "מתני' <b>יפלו לשקלים.</b> דבתר קרוב אזלינן כדכתיב והיתה העיר הקרובה אל החלל:",
+   "en": "<b>Mishnah. They go to shekels.</b> – We follow proximity, as written, “The city nearest the slain man.”",
+   "h": "54d53423"
+  },
+  "7:1:1:2": {
+   "he": "<b>מחצה על מחצה יפלו לנדבה.</b> בגמרא מפרש טעמא:",
+   "en": "<b>Equidistant, they go to voluntary offerings.</b> – The Gemara explains why.",
+   "h": "76f3ddab"
+  },
+  "7:1:1:3": {
+   "he": "<b>מחצה על מחצה יפלו ללבונה.</b> דלבונה היא עצמה קרבן ועצים מכשירי קרבן:",
+   "en": "<b>Equidistant, they go to frankincense.</b> – Frankincense is itself an offering. Wood facilitates an offering.",
+   "h": "255a1680"
+  },
+  "7:1:1:4": {
+   "he": "<b>מחצה על מחצה יפלו לגוזלי עולה.</b> מפרש בגמ':",
+   "en": "<b>Equidistant, they go to young birds for burnt offerings.</b> – Explained in the Gemara.",
+   "h": "dc10625e"
+  },
+  "7:1:2:1": {
+   "he": "גמ' ופריך <b>לא צורכא.</b> לא היה לו לתנא לשנות אלא מעות שנמצאו בין שקלים לקינים שהרי שופר של שקלים היה סמוך לקינים כפי סדר השנוי בפ' דלעיל ולא לנדבה שהנדבה בסוף ושקלים בראש:",
+   "en": "<b>Gemara. Should it not have taught.</b> – Money found between shekels and bird pairs? In the preceding chapter’s order, the shekel chest stood near the bird pairs, far from voluntary offerings, with shekels first and voluntary offerings last.",
+   "h": "56f68a6d"
+  },
+  "7:1:2:2": {
+   "he": "<b>ומשני כמין כובליי'.</b> פי' בעיגול סביב היו עומדין והיו השקלים סמוך לנדבה מצד א':",
+   "en": "<b>Like a ring.</b> – They stood in a circle, so the shekels adjoined voluntary offerings on one side.",
+   "h": "ac42c19f"
+  },
+  "7:1:2:3": {
+   "he": "ופריך <b>לא צורכא.</b> לא הל\"ל אלא מחצה למחצה יפלו לשקלים שמביאין מהן קרבנות ציבור הקבועים משא\"כ נדבה שאינן אלא לקיץ המזבח:",
+   "en": "<b>Should it not have taught.</b> – Equidistant money goes to shekels, since they fund regular communal offerings, whereas voluntary donations supply only the altar’s summer offerings?",
+   "h": "795f5dd1"
+  },
+  "7:1:2:4": {
+   "he": "<b>ומשני אית דבעי וכו'.</b> יש שרצו לתרץ דהיינו טעמא דלא יפלו לשקלים דלפעמים יתותרו השקלים ושירי שקלים לחומת העיר ולא לקרבנות באין נמצא שהנדבה חמורה ממנה:",
+   "en": "<b>Some wished, etc.</b> – Some explained that shekels may remain over, and the balance funds the city wall instead of offerings. Voluntary offerings thus have the stricter status.",
+   "h": "71c93b7e"
+  },
+  "7:1:2:5": {
+   "he": "<b>מחצה למחצה.</b> שקלים שנמצאו במחצה למחצה ה\"ל כשקל שמתו בעליו שנופל לנדבה כדמסיק:",
+   "en": "<b>Equidistant.</b> – Shekels found midway are like a shekel whose owner died, which goes to voluntary offerings, as concluded below.",
+   "h": "3069a3cd"
+  },
+  "7:1:2:6": {
+   "he": "<b>עד דאנא תמן.</b> כשהייתי בבבל שמעתי ששאל ר\"י לשמואל הפריש שקלו ומת מה יעשה בו:",
+   "en": "<b>While I was there.</b> – In Babylonia I heard Rav Yehudah ask Shmuel what to do when someone set aside his shekel and died.",
+   "h": "d1fbe8e9"
+  },
+  "7:1:2:7": {
+   "he": "<b>מותר עשירית האיפה שלו.</b> של כה\"ג מה יעשה בו:",
+   "en": "<b>The surplus of his tenth of an ephah.</b> – What should be done with the High Priest’s surplus?",
+   "h": "81cf08a6"
+  },
+  "7:1:2:8": {
+   "he": "<b>יוליכם לים המלח.</b> לא נהנין ולא מועלין בו:",
+   "en": "<b>Take it to the Dead Sea.</b> – Benefit is forbidden but me’ilah does not apply.",
+   "h": "8204de36"
+  },
+  "7:1:3:1": {
+   "he": "<b>וקשיא ויש חטאת וכו'.</b> אמתני' פריך דתני בין קינין וכו' מחצה למחצה יפלו לגוזל עולה בשלמא קרוב לגוזלי עולה כיון דמדאורייתא אזלינן בתר קורבה הוה כאילו הן ודאי גוזלי עולה אלא מחצה על מחצה דמספיקא שדינן להו לגוזלי עולה קשיא וכי חטאת יכול להקריב עולה מספק:",
+   "en": "<b>A difficulty, can a sin offering, etc.?</b> – Our Mishnah assigns money midway between pairs and young burnt offerings to the latter. If closer to burnt offerings, Torah law follows proximity and we treat it as certainly theirs. But when equidistant we assign it in doubt. Can one bring a sin offering as a burnt offering on mere doubt?",
+   "h": "a1cf0799"
+  },
+  "7:1:3:2": {
+   "he": "<b>ומשני תנאי ב\"ד הוא על המותרות שיקרבו עולות.</b> אע\"ג דמותרות חטאת הן ה\"נ תנאי בית דין הוא שיקרבו עולות:",
+   "en": "<b>The court stipulated that surpluses be offered as burnt offerings.</b> – Even surplus sin offerings. Here too the court stipulated they become burnt offerings.",
+   "h": "7b972390"
+  },
+  "7:1:3:3": {
+   "he": "ופריך <b>האשה הזאת.</b> שהביאה המעות הללו במה תתכפר כלומר שמא מקיני חובה נפלו ובמה תתכפר שהרי לא הקריבה חטאתה:",
+   "en": "<b>This woman.</b> – How will the woman who brought the money obtain atonement? Perhaps it came from obligatory pairs and her sin offering was never brought.",
+   "h": "b6f6830e"
+  },
+  "7:1:3:4": {
+   "he": "<b>ומשני תנאי ב\"ד הוא המספק את הקינין מספק את הפסולות.</b> ואף זו מן הפסולות היא וצריך המספק קינין ליתן קינין כפי המעות הנמצאים ושוחטן חטאת על הספק דחטאת העוף באה על הספק ואינה נאכלת:",
+   "en": "<b>The court stipulated that the supplier of bird pairs supply replacements for invalid ones.</b> – This too counts as invalid. The supplier must provide pairs corresponding to the money found and slaughter the sin offering in doubt, since a bird sin offering may be brought in doubt but is not eaten.",
+   "h": "6290791f"
+  },
+  "7:1:3:5": {
+   "he": "ופריך <b>לא צורכא.</b> וכי לא היה צריך לתנא לשנות נמי בין קטורת לעצים ובין לבונה לזהב לכפורת מה דינם:",
+   "en": "<b>Should it not have taught.</b> – Also the law between incense and wood and between frankincense and gold for the vessels?",
+   "h": "dbe9285f"
+  },
+  "7:1:3:6": {
+   "he": "<b>ומשני ותניתה בסיפא.</b> כבר תנא בסיפא זה הכלל הולכין אחר הקרוב וכו' ומרבינן הכל בזה הכלל ומיהו הנך דתני איצטריך לאשמעי' שום חידוש כדשנינן:",
+   "en": "<b>He taught it at the end.</b> – The closing rule, “Follow the nearer,” etc., includes all cases. The examples specified each teach something new, as explained.",
+   "h": "c6876856"
+  },
+  "7:2:1:1": {
+   "he": "מתני' <b>לעולם מעשר.</b> אפי' כל השנה כולה לפי שעולי רגלים אינן מספיקין להוציא כל מעשר שני שלהם ברגלים ומניחין אותן לקרוביהם או לאהוביהן בטובת הנאה והן אוכלין אותן בקדושתן ועיקר אכילת מעות מעשר שלמים היו מביאין מהן הלכך לוקחין מהן בהמות ואע\"ג דאיכא למימר שמא מן המוכרין נפלו ונתחללו כבר כיון דלוקחין הוי רובא שהרי כמה אנשים לוקחים מתגר א' אמרי' דלוקחין הן ולא נתחללו והרי הן מעשר:",
+   "en": "<b>Mishnah. Always second tithe.</b> – Even throughout the year. Pilgrims cannot spend all their second-tithe money during festivals. They leave it with relatives or friends as a favor, who use it in sanctity. Most tithe money used for food bought peace offerings, so they purchased animals. Perhaps the sellers dropped it after its sanctity was released, but buyers outnumber sellers, many buying from one dealer. We therefore assign it to buyers, before redemption, and it remains second tithe.",
+   "h": "663ddc05"
+  },
+  "7:2:1:2": {
+   "he": "<b>בהר הבית חולין.</b> ואתיא ברגל שרוב מעות שביד בני אדם אז הן של מעשר אפ\"ה הוי חולין דאזלינן בתר רובא דשתא ואימור מקמי רגל נפיל:",
+   "en": "<b>On the Temple Mount, ordinary money.</b> – Even at a festival when most money people hold is tithe money. We follow the majority of the year and suppose it fell before the festival.",
+   "h": "c671ab33"
+  },
+  "7:2:1:3": {
+   "he": "<b>בירושלים.</b> שלא בשוק הבהמות:",
+   "en": "<b>In Jerusalem.</b> – Outside the animal market.",
+   "h": "d27d7b6b"
+  },
+  "7:2:1:4": {
+   "he": "<b>בשעת הרגל הכל מעשר.</b> ולא אזלינן בתר רוב שתא לפי ששוקי ירושלים עשוי להתכבד בכל יום ואי נפל מקודם כבר נמצאו אבל הר הבית לא היה עשוי להתכבד לפי שהוא גבוה והרוח מכבד ומסיר כל האבק וגם אין אדם רשאי ליכנס להר הבית באבק שברגליו לפיכך אין אבק מצוי שם:",
+   "en": "<b>At festival time all is tithe.</b> – We disregard the majority of the year because Jerusalem’s markets are swept daily. Earlier losses would already have been found. The Temple Mount was not swept regularly. Its elevation lets the wind sweep away dust, and one may not enter with dusty feet, so little dust collects there.",
+   "h": "52e5afd8"
+  },
+  "7:2:1:5": {
+   "he": "<b>אברים עולות.</b> כיון שמנותח כדרך הנתוח המפורש בעולות בידוע שהן של עולות:",
+   "en": "<b>Limbs are burnt offerings.</b> – The prescribed cuts for burnt offerings identify them as such.",
+   "h": "6dc10b61"
+  },
+  "7:2:1:6": {
+   "he": "<b>וחתיכות חטאות.</b> דאין אוכלין בעזרה אלא חטאות ואשמות:",
+   "en": "<b>Pieces are sin offerings.</b> – Only sin offerings and guilt offerings are eaten in the court.",
+   "h": "b0d22477"
+  },
+  "7:2:1:7": {
+   "he": "<b>בירושלים זבחי שלמים.</b> דרוב בשר הנאכל בירושלים הוי שלמים:",
+   "en": "<b>In Jerusalem, peace offerings.</b> – Most meat eaten in Jerusalem is from peace offerings.",
+   "h": "912f2de8"
+  },
+  "7:2:1:8": {
+   "he": "<b>זה וזה.</b> בין שנמצא בעזרה בין שנמצא בירושלים תעובר צורתן לפי שנפסל בהיסח הדעת אסורין באכילה ואין לזלזל בהן ולשרפן עד שיפסלו בודאי הלכך טעונין עיבור צורה והיינו שיפסלו בנותר ועבור צורה דשלמים עד יום השלישי:",
+   "en": "<b>Both.</b> – Whether found in the court or Jerusalem, let their form pass. A lapse in supervision disqualifies them for eating, yet one may not dishonor them by burning them before certain disqualification. Wait until their time expires, for peace offerings until the third day.",
+   "h": "7969261c"
+  },
+  "7:2:1:9": {
+   "he": "<b>נמצאו בגבולין.</b> בערי ישראל:",
+   "en": "<b>Found in the provinces.</b> – In Israel’s towns.",
+   "h": "d7c69468"
+  },
+  "7:2:1:10": {
+   "he": "<b>איברין נבילות.</b> שכן דרך שחותכין הנבילות לאיברים ומשליכין ברחובות שיאכלוהו הכלבים:",
+   "en": "<b>Limbs are carcass meat.</b> – Carcasses are commonly cut into limbs and thrown into the streets for dogs.",
+   "h": "25c9c8ed"
+  },
+  "7:2:1:11": {
+   "he": "<b>חתיכות מותרין.</b> שאין דרך לחתוך לחתיכות קטנות אלא הכשרות למכרן או לתת אותן לקדירה:",
+   "en": "<b>Pieces are permitted.</b> – Only kosher meat is normally cut into small pieces for sale or cooking.",
+   "h": "3d2eaf91"
+  },
+  "7:2:1:12": {
+   "he": "<b>שהבשר מרובה.</b> ואין חותכין הבשר לחתיכות קטנות אלא מבשלים אותו איברים איברים:",
+   "en": "<b>When meat is plentiful.</b> – People cook whole limbs instead of cutting small pieces.",
+   "h": "ee097744"
+  },
+  "7:2:2:1": {
+   "he": "גמ' ופריך <b>לא צורכא.</b> לא ה\"ל לתנא למתני אלא בהר הבית קדש דודאי מתרומת הלשכה נפל שהרי אין אדם רשאי לכנוס לשם במעות צרורין בסדינן:",
+   "en": "<b>Gemara. Should it not have taught.</b> – Money on the Temple Mount is sacred, surely lost from the chamber withdrawal, since nobody may enter with money tied in his cloth?",
+   "h": "6bae759a"
+  },
+  "7:2:2:2": {
+   "he": "<b>חזקה שאין הכהן.</b> הגזבר אין מוציא מעות מן הלשכה אלא אם כן נתחלל הלכך כל הנמצא בהר הבית חולין:",
+   "en": "<b>It is presumed that the priest.</b> – The treasurer takes no money from the chamber until its sanctity has been transferred. Thus all money found on the Temple Mount is ordinary.",
+   "h": "8d0c1d6b"
+  },
+  "7:2:3:1": {
+   "he": "<b>הסיע דעת.</b> היסח הדעת מן הקדשים אע\"ג דפסולין טעונין עיבור צורה קודם שריפתו:",
+   "en": "<b>He diverted attention.</b> – Even when a lapse of supervision disqualifies sacred food, its form must pass before burning.",
+   "h": "e63ff63b"
+  },
+  "7:2:3:2": {
+   "he": "מתניתא אמרה כן כלומר מתני' נמי דייקי:",
+   "en": "<b>The teaching says so.</b> – Our Mishnah too implies this.",
+   "h": "b3e9f6d2"
+  },
+  "7:2:3:3": {
+   "he": "<b>ויאות.</b> בתמיה וכי שפיר קאמרת דלמא במתני' אין הטעם משום היסח הדעת דכל שהוא בעזרה לא מיקרי היסח הדעת דליכא למיחש לשום טומאה והכא היינו טעמא דפסול שמא כבר נתעברה צורתו לפיכך טעון עיבור צורה ודאי אבל כל שנפסל בהיסח הדעת בודאי אפי' עיבור צורה אין צריך:",
+   "en": "<b>Is that right?</b> – Perhaps the Mishnah’s reason is different. Nothing in the court counts as unsupervised, since impurity need not be feared. Here perhaps its time has already expired, so one must wait for certain expiry. Where a lapse definitely invalidates it, no waiting may be needed.",
+   "h": "b849aa3c"
+  },
+  "7:2:4:1": {
+   "he": "<b>לוקין עליה משום נבילה.</b> דודאי נבלה היא:",
+   "en": "<b>One receives lashes for it as carcass meat.</b> – It is certainly a carcass.",
+   "h": "c6792d58"
+  },
+  "7:2:4:2": {
+   "he": "<b>חתיכות מותרות לא ממש.</b> דמותרות לאכול ה\"נ איברים נבלות נבלות ממש דלוקין עלייהו:",
+   "en": "<b>Are pieces not actually permitted?</b> – They are permitted for eating. Likewise limbs really are carcass meat, incurring lashes.",
+   "h": "88f29bdd"
+  },
+  "7:2:5:1": {
+   "he": "<b>אם היו מחרוזות.</b> קשורות זו בזו מותרות דודאי נפלו מיד אדם בשוגג:",
+   "en": "<b>If strung together.</b> – Tied together they are permitted, since someone certainly dropped them by accident.",
+   "h": "beb3fe86"
+  },
+  "7:2:5:2": {
+   "he": "<b>נתחלפו לו.</b> אינו יודע איזו היא:",
+   "en": "<b>They became confused for him.</b> – He does not know which it is.",
+   "h": "169e165b"
+  },
+  "7:2:5:3": {
+   "he": "<b>חושש.</b> ומספיקא אסורות כולן אבל אין לוקין עליו דכל קבוע כמחצה על מחצה דמי:",
+   "en": "<b>He must be concerned.</b> – Doubt forbids them all but there are no lashes, since a fixed source counts as evenly balanced.",
+   "h": "7f86d4b8"
+  },
+  "7:2:5:4": {
+   "he": "<b>ולנמצאות הולכין אחר הרוב.</b> דכל דפריש מרובא פריש וכודאי טריפה הוא ולוקין עליו וכן אם הרוב כשירות אם פריש מותר אפילו באכילה:",
+   "en": "<b>For found items follow the majority.</b> – Anything separated is presumed to come from the majority. Thus it is certainly tereifah and incurs lashes. Conversely, if most are kosher, a separated piece may even be eaten.",
+   "h": "36c604e1"
+  },
+  "7:2:6:1": {
+   "he": "<b>הנמצא ביד עכו\"ם.</b> בשר הנמצא ביד עכו\"ם כאילו נמצא ברה\"ר אם רוב טבחי ישראל מותר:",
+   "en": "<b>Found in a gentile’s possession.</b> – Meat held by a gentile is like meat found in public. If most butchers are Jewish, it is permitted.",
+   "h": "fe22a738"
+  },
+  "7:2:6:2": {
+   "he": "<b>הוה מסמך.</b> היה סמיך על רבי מנא וראה עכו\"ם א' חותך בשר מן הסוס ויוצא לחוץ:",
+   "en": "<b>He was leaning.</b> – Leaning on R. Mana, he saw a gentile cut meat from a horse and go outside.",
+   "h": "8ea649bb"
+  },
+  "7:2:6:3": {
+   "he": "<b>א\"ל הא דאר\"י הנמצא ביד עכו\"ם כנמצא ברה\"ר.</b> ומותר אמאי ניחוש דלמא מן בהמתו חתך ואפי' מקולין וטבחי ישראל נינהו יש לאוסרו:",
+   "en": "<b>He told him, R. Yoḥanan said what a gentile holds is like a public find.</b> – Why permit it? Perhaps he cut it from his own animal. Even where the meat market and butchers are Jewish it should be forbidden.",
+   "h": "7594d8f0"
+  },
+  "7:2:6:4": {
+   "he": "<b>א\"ל.</b> הכי אר\"י רבי והוא שראו העכו\"ם יוצא מן המקולין של ישראל אז סמכינן להתירו:",
+   "en": "<b>He replied.</b> – My teacher R. Yoḥanan said we rely on this permission only when the gentile was seen leaving the Jewish meat market.",
+   "h": "1eea6712"
+  },
+  "7:2:6:5": {
+   "he": "<b>חד בר נש וכו'.</b> אדם אחד בציפורי הלך ליקח בשר מן הטבח ולא נתן לו:",
+   "en": "<b>A certain man, etc.</b> – A man in Tzippori went to buy meat from a butcher who refused him.",
+   "h": "2d1d03ec"
+  },
+  "7:2:6:6": {
+   "he": "<b>א\"ל.</b> לחד עכו\"ם שיקח לו והביא לו:",
+   "en": "<b>He asked.</b> – A gentile to buy it for him, and he brought it.",
+   "h": "0ef29171"
+  },
+  "7:2:6:7": {
+   "he": "<b>א\"ל.</b> האי בר נש לטבח לא לקחתי בע\"כ ממך שהעכו\"ם הביא לי:",
+   "en": "<b>He told him.</b> – The man said to the butcher, “Did I not get it from you against your will? The gentile brought it to me.”",
+   "h": "5afc708a"
+  },
+  "7:2:6:8": {
+   "he": "<b>אמר.</b> הטבח ולאו בשר נבילה מכרתי להעכו\"ם:",
+   "en": "<b>He said.</b> – The butcher answered, “Did I not sell the gentile carcass meat?”",
+   "h": "7de23600"
+  },
+  "7:2:6:9": {
+   "he": "<b>מעשה זה בא לפני רבי.</b> ושאל לו אם נאמן הטבח לאסרו:",
+   "en": "<b>The incident came before Rabbi.</b> – He was asked whether the butcher was believed to forbid the meat.",
+   "h": "9c6ba118"
+  },
+  "7:2:6:10": {
+   "he": "<b>ואמר.</b> רבי לאו כל כמיניה לאסור מקולין דציפורי וכיון שלא הכריזו טריפה בו ביום הבשר מותר:",
+   "en": "<b>He said.</b> – Rabbi said, “He has no power to prohibit the Tzippori meat market.” Since no tereifah was announced that day the meat is permitted.",
+   "h": "fe5052e0"
+  },
+  "7:2:7:1": {
+   "he": "<b>רב ירד לבבל.</b> ראה אותן שהן מקילין באיסור בשר להניחו ביד עכו\"ם והחמיר עלייהו ואסר כל בשר שנתעלם מן העין וכדמסיק:",
+   "en": "<b>Rav went down to Babylonia.</b> – Seeing their laxity in leaving meat with gentiles, he imposed stringency and forbade any meat lost from sight, as follows.",
+   "h": "3ea8d4a4"
+  },
+  "7:2:7:2": {
+   "he": "<b>חד בר נש.</b> אדם אחד הלך לרחוץ בשר בנהר ונפל מידו והלך לו חזר ורצה ללקחו מתוך הנהר א\"ל רב אסור לך בשר זה שאני אומר הראשון שטפו נהר והביא בשר אחר של נבילה במקומו:",
+   "en": "<b>A certain man.</b> – He went to wash meat in the river. It slipped away. When he returned to retrieve it, Rav said, “This meat is forbidden to you. I say the river swept yours away and brought carcass meat in its place.”",
+   "h": "801ec97d"
+  },
+  "7:2:7:3": {
+   "he": "<b>חד בר נש.</b> אדם אחד הוה מהלך בשוק טעון בשר בא עוף ששמו דיה וחטפו ממנו והשליכו במקום אחר ורצה האדם ההוא לחזור ללקחו א\"ל רב אסור לך הא שאני אומר בשר נבילה היתה נושאת וזרקתו והאי שלקחו ממנו אכלה:",
+   "en": "<b>A certain man.</b> – As he carried meat through the market a kite snatched it and dropped meat elsewhere. When he sought to recover it, Rav said, “This is forbidden to you. I say the bird dropped carcass meat it had been carrying and ate what it took from you.”",
+   "h": "dc735eff"
+  },
+  "7:2:8:1": {
+   "he": "<b>גינאי.</b> נהר ששמו גינאי שטף נודות של יין של ישראל ומצאוהו אח\"כ:",
+   "en": "<b>Ginai.</b> – A river called Ginai swept away Jews’ wineskins, later found.",
+   "h": "f9ab0331"
+  },
+  "7:2:8:2": {
+   "he": "<b>יחכמון וכו'.</b> יראו שופכי יין אם מכירין שזו היא קשריהן שקושרין הנודות יחד ויש להן סימן בקשרים מותרים:",
+   "en": "<b>Let them recognize, etc.</b> – Let the wine handlers examine whether they recognize their own knots tying the skins together. Identifying marks in the knots permit them.",
+   "h": "f13b1a88"
+  },
+  "7:2:8:3": {
+   "he": "<b>נוקניקה.</b> מין קנקן נמצא בבה\"כ של עיר ששמה בולי והיה מלא יין:",
+   "en": "<b>Nukneka.</b> – A kind of jug found full of wine in the synagogue of a town called Buli.",
+   "h": "369a5035"
+  },
+  "7:2:8:4": {
+   "he": "<b>אמר יחכמון וכו'.</b> יראו רושמי החביות בסיקרי אם יכירו שהוא מרושם שלהם ה\"ל סימן ומותר:",
+   "en": "<b>He said, let them recognize, etc.</b> – Let those marking barrels with red paint examine it. Recognizing their mark provides identification and permits it.",
+   "h": "407e4a72"
+  },
+  "7:2:10:1": {
+   "he": "<b>באסרטא דגופתא.</b> ברחוב של עיר ששמה גופתא:",
+   "en": "<b>In the street of Gufta.</b> – In the street of a town called Gufta.",
+   "h": "cb4a6ca4"
+  },
+  "7:2:10:2": {
+   "he": "<b>משונת הים.</b> מקום שהים מגיע לשם בשעה שהוא סוער:",
+   "en": "<b>The sea’s reach.</b> – The place reached by the sea in a storm.",
+   "h": "e2cf6f7d"
+  },
+  "7:2:10:3": {
+   "he": "<b>משום שחיטת העכו\"ם.</b> דאזלינן בתר רוב מהלכי דרכים ובדרך ההוא היו הרוב ישראל:",
+   "en": "<b>On account of gentile slaughter.</b> – We follow the majority of travelers. Most on that road were Jews.",
+   "h": "9a0a2e8d"
+  },
+  "7:2:10:4": {
+   "he": "<b>ואשתכח דבית ר'.</b> ונתברר אח\"כ שהיה הגדי משל בית ר' וכדין התירוהו:",
+   "en": "<b>It proved to be Rabbi’s household’s.</b> – The kid later proved to belong to Rabbi’s household, confirming the ruling permitting it.",
+   "h": "38ed5776"
+  },
+  "7:2:11:1": {
+   "he": "<b>עיגול דגובנא.</b> עיגול של גבינה מצאו בפונדק של לוי והיו שם רוב ישראל:",
+   "en": "<b>A round of cheese.</b> – A round of cheese was found at Levi’s inn, where most people were Jews.",
+   "h": "54dda23e"
+  },
+  "7:2:11:2": {
+   "he": "<b>ומשום רוב מהלכי דרכים.</b> ולא אסרו משום גבינות העכו\"ם:",
+   "en": "<b>And because of the majority of travelers.</b> – They did not prohibit it as gentile cheese.",
+   "h": "577e3bb3"
+  },
+  "7:2:11:3": {
+   "he": "<b>ואשתכח מן דר' אלעזר בר' יוסי.</b> ומצאו שהיה הגבינה של ראבר\"י וכדין התירוהו (והר\"א פולדא לא דק):",
+   "en": "<b>It proved to be R. Elazar son of R. Yose’s.</b> – They discovered the cheese belonged to him and had rightly permitted it. R. Eliyahu of Fulda was imprecise here.",
+   "h": "caf090c6"
+  },
+  "7:2:12:1": {
+   "he": "<b>א\"ר מנא.</b> לפני ר' יוסי ואנו רואין שחכמים מכריזין אפילו מוצאין בפלטיא הגדולה ושאר מקומות כיוצא בהן:",
+   "en": "<b>R. Mana said.</b> – Before R. Yose, “We see the Sages announce finds even in the great public square and similar places.”",
+   "h": "a2cf808d"
+  },
+  "7:2:12:2": {
+   "he": "<b>א\"ל אתה.</b> אם היית מוצא דבר לא היית נוטלו לעצמך ורבי יונה אביך לא אמר כן אלא אמר הלואי שאמצא מציאה לפני' מן פיוסריס והוא מקום שרבים מצויין שם ולא אכריזנה:",
+   "en": "<b>He replied, you.</b> – “You would not keep an object if you found it. Your father R. Yonah spoke differently. He said, ‘If only I could find something inside Piyosris,’ a crowded place, ‘I would not announce it.’”",
+   "h": "9a6036de"
+  },
+  "7:2:12:3": {
+   "he": "<b>אפילו כן.</b> סתמא דש\"ס קאמר אפ\"ה פעם אחת מצא ר' יונה לפנים מן פיוסרוס והחמיר על עצמו והכריזו:",
+   "en": "<b>Even so.</b> – The anonymous Gemara says that nevertheless R. Yonah once found something inside Piyosris and went beyond his obligation by announcing it.",
+   "h": "484665ea"
+  },
+  "7:3:1:1": {
+   "he": "מתני' <b>זכרים עולות.</b> שאנו תולין שיצאו מירושלים ורוב זכרים שבירושלים הן עולות ורוב נקבות זבחי שלמים:",
+   "en": "<b>Mishnah. Males are burnt offerings.</b> – We assume they strayed from Jerusalem, where most males are burnt offerings and most females peace offerings.",
+   "h": "426eb4bd"
+  },
+  "7:3:1:2": {
+   "he": "<b>הראוי לפסחים.</b> זכר בן שנה מן הכבשים או מן העזים פסחים והמוצאו מותר להקריבו לפסחו:",
+   "en": "<b>Suitable for Pesaḥ offerings.</b> – Yearling males from sheep or goats are deemed Pesaḥ offerings. The finder may offer one for his own Pesaḥ.",
+   "h": "6d9a5570"
+  },
+  "7:3:1:3": {
+   "he": "<b>קודם לרגל שלשים יום.</b> משעה שמתחילין לדרוש בהל' פסח ואדם מפריש את פסחו:",
+   "en": "<b>Thirty days before the festival.</b> – From when they begin expounding the laws of Pesaḥ and a person sets aside his offering.",
+   "h": "31318d57"
+  },
+  "7:3:1:4": {
+   "he": "<b>ממשכנין את מוצאיה.</b> המוצא עולות או שלמים היו ממשכנין אותו עד שיביא נסכיה משלו שלשה עשרוני' לפר ושני עשרונים לאיל ועשרון לכבש:",
+   "en": "<b>They took security from its finder.</b> – A finder of burnt offerings or peace offerings had to give security until he supplied libations at his own expense, three tenths of an ephah for a bull, two for a ram and one for a lamb.",
+   "h": "450c411a"
+  },
+  "7:3:1:5": {
+   "he": "<b>מניחין אותה ובורחין.</b> כדי שלא להתחייב בנסכיה:",
+   "en": "<b>They left it and fled.</b> – To avoid liability for its libations.",
+   "h": "9809d4bc"
+  },
+  "7:3:1:6": {
+   "he": "<b>שבעה דברים.</b> קחשיב להו ואזיל:",
+   "en": "<b>Seven provisions.</b> – He proceeds to enumerate them.",
+   "h": "cdb6956a"
+  },
+  "7:3:1:7": {
+   "he": "<b>עכו\"ם ששלח עולתו.</b> דדרשינן איש איש שעכו\"ם נודרים נדרים ונדבות כישראל:",
+   "en": "<b>A gentile who sent his burnt offering.</b> – “Any man” teaches that gentiles may make vows and donations like Israel.",
+   "h": "e74cf808"
+  },
+  "7:3:1:8": {
+   "he": "<b>שתהא מנחתו עשירית האיפה.</b> שכהן גדול מקריב בכל יום מחציתה בבוקר ומחציתה בערב:",
+   "en": "<b>That his meal offering, a tenth of an ephah.</b> – The High Priest offers it daily, half in the morning and half in the evening.",
+   "h": "82b2cff2"
+  },
+  "7:3:1:9": {
+   "he": "<b>קריבה משל ציבור.</b> בגמ' מפרש טעמייהו דר\"ש ור' יהודה:",
+   "en": "<b>Is offered at communal expense.</b> – The Gemara explains R. Shimon’s and R. Yehudah’s reasons.",
+   "h": "b9c41ddd"
+  },
+  "7:3:1:10": {
+   "he": "<b>ושלימה היתה קריבה.</b> כשהיא באה משל ציבור לר\"ש או משל יורשים לר\"י עשרון שלם היתה קריבה ולא חצי עשרון ובגמרא מפרש מנ\"ל:",
+   "en": "<b>It was offered whole.</b> – When funded by the community according to R. Shimon, or the heirs according to R. Yehudah, a full tenth was offered instead of half a tenth. The Gemara derives this.",
+   "h": "17d10112"
+  },
+  "7:3:1:11": {
+   "he": "<b>שיהיו הכהנים נאותים בהן.</b> דוקא לאכילת קרבנות אבל לאכילת חולין אפילו אותן הנאכלין בעזרה כדי שיאכלו הקרבנות על השובע אין ניאותין בהן:",
+   "en": "<b>The priests may use them.</b> – Only for eating offerings. They may not use them for ordinary food, even food eaten in the court so as to eat the offerings in satiety.",
+   "h": "65cb91b2"
+  },
+  "7:3:1:12": {
+   "he": "<b>שלא יהיו מועלין באפרה.</b> בגמ' מפרש לה:",
+   "en": "<b>Me’ilah shall not apply to its ashes.</b> – The Gemara explains this.",
+   "h": "322d0b22"
+  },
+  "7:3:1:13": {
+   "he": "<b>ועל הקינין הפסולות.</b> המחוייבין קינין מביאין מעות ונותנין לשופר וב\"ד לוקחין המעות וקונין בהן קינין והבעלים הולכים להם וסומכין על הב\"ד שיקריבו קיניהן ואם פרחו הקינים או נמצאו פסולים תנאי ב\"ד הוא שיקחו אחרים מתרומת הלשכה ומקנים אותן לבעלי' ויוצאים בהן ידי חובתן:",
+   "en": "<b>And concerning invalid bird pairs.</b> – Those owing pairs put money into the chest. The court buys pairs with it. The owners depart relying on the court to offer them. If birds escape or prove invalid, the court stipulated that replacements be bought from the chamber withdrawal and assigned to the owners to fulfill their obligation.",
+   "h": "d3701184"
+  },
+  "7:3:1:14": {
+   "he": "<b>המספק את הקינים.</b> אותן שפסקו עם הגזברים למכור להם כל הקינין הצריכין הוא חייב להחליף כל שימצא בו פסול:",
+   "en": "<b>The supplier of the pairs.</b> – Whoever contracted with the treasurers to sell all necessary pairs must replace every bird found invalid.",
+   "h": "74388734"
+  },
+  "7:3:2:1": {
+   "he": "גמ' <b>לבא בדמיהן שנו.</b> כלומר איהי ודאי לא קרבה וה\"ק אם בא אדם זה המוצאה לעשות לה תקנה ובא לקבל על עצמו חוב כל דמים שהוא בספק ולהוציאה לחולין ולהקדיש את דמיה אם זכר הוא נתחייב אף בדמי עולה דחיישינן שמא עולות הן:",
+   "en": "<b>Gemara. They taught this regarding payment of their value.</b> – The animal itself certainly cannot be offered directly. If the finder wishes to remedy matters by undertaking every possible monetary liability, releasing the animal to ordinary use and dedicating its value, for a male he must cover even the value of a burnt offering, since it may be one.",
+   "h": "1d49f79b"
+  },
+  "7:3:2:2": {
+   "he": "<b>אומרים לאדם וכו'.</b> דכל בהמות הקדש הראויה למזבח אסור לחללן דכתיב אם בהמה טמאה ופדה בערכך ואמר מר בבעלי מומין שיפדו הכתוב מדבר אבל תמימים לא וזה שבא לימלך ולחוב בדמיה וכי נאמר לו עמוד וחטא לחללה מזיד בשביל שתזכה לתקן הקרבתה של בהמה זו:",
+   "en": "<b>Do we tell a person, etc.?</b> – Sacred animals fit for the altar may not be redeemed. “If an unclean animal … redeem according to your valuation” refers, the master says, to blemished animals to be redeemed, excluding unblemished ones. Shall we advise a man asking to assume its value to sin deliberately by redeeming it so he may merit arranging its sacrifice?",
+   "h": "cffc89ea"
+  },
+  "7:3:2:3": {
+   "he": "<b>אם רוב זכרים עולות.</b> וה\"פ דמתני' אם רוב בהמות שנמצאו זכרים כולן עולות ואם רובן נקבות אף זכרים שבהן שלמים:",
+   "en": "<b>If most males are burnt offerings.</b> – The Mishnah means that if most animals found are male, all are burnt offerings. If most are female, even the males among them are peace offerings.",
+   "h": "e2cf7c40"
+  },
+  "7:3:2:4": {
+   "he": "ופריך <b>ואין השלמים באין מן הזכרים.</b> נמי וא\"כ אף זכרים ניחוש שמא שלמים הן:",
+   "en": "<b>Do peace offerings not come from males?</b> – Then even males might be peace offerings.",
+   "h": "38f295a1"
+  },
+  "7:3:2:5": {
+   "he": "<b>ומשני כיצד הוא עושה מוציאן לחולן.</b> ע\"מ שחזרו להיות עולות ואין זה חטא דהא עכ\"פ מקריבה ע\"ג המזבח ויותר נ\"ל דאף זה מן הקושיא אף לר\"י קשיא כיצד הוא עושה וכו' אלא שמוציאן לחולין א\"כ אף לר' הושעיא ל\"ק ומשני דתנאי ב\"ד הוא וכו' ול\"ק לר\"י:",
+   "en": "<b>How does he proceed? He releases them to ordinary use.</b> – On condition they become burnt offerings again. This is no sin, since he offers them on the altar in any event. I prefer to include this in the question. R. Yoḥanan too must explain how he proceeds. If he releases them, R. Hoshayah likewise faces no difficulty. The answer that the court stipulated this resolves the objection to R. Yoḥanan.",
+   "h": "8210bec3"
+  },
+  "7:3:2:6": {
+   "he": "<b>כמה דאת אמר תמן.</b> בריש פרקין:",
+   "en": "<b>As you say there.</b> – At the beginning of our chapter.",
+   "h": "c85f89bd"
+  },
+  "7:3:2:7": {
+   "he": "<b>תנאי ב\"ד הוא על האובדות שיקריבו עולות.</b> הלכך לא חיישינן דלמא שלמים הן:",
+   "en": "<b>The court stipulated that lost animals become burnt offerings.</b> – Thus we need not fear they were peace offerings.",
+   "h": "f4afaaee"
+  },
+  "7:3:2:8": {
+   "he": "<b>אין זה מזיד.</b> בתמיה וכי אין זה כמחלל מזיד שלמים על עולות:",
+   "en": "<b>Is this not deliberate?</b> – Is this not like deliberately exchanging the sanctity of peace offerings for burnt offerings?",
+   "h": "95b966db"
+  },
+  "7:3:2:9": {
+   "he": "<b>מכיון שתנאי ב\"ד הוא.</b> עקרו לשם שלמים מיניה וכאלו לא נתקדש מעולם לשם שלמים ואין זה מחלל במזיד:",
+   "en": "<b>Since the court stipulated it.</b> – They removed the peace-offering designation. It is as if the animal had never been dedicated as a peace offering. This is no deliberate profanation.",
+   "h": "62d7c903"
+  },
+  "7:3:3:1": {
+   "he": "<b>עד דאנא תמן.</b> כשהייתי בבבל שמעתי ששאל ר\"י לשמואל הפריש שקלו ומת מה יעשה בו:",
+   "en": "<b>While I was there.</b> – In Babylonia I heard Rav Yehudah ask Shmuel what to do when someone set aside his shekel and died.",
+   "h": "d1fbe8e9"
+  },
+  "7:3:3:2": {
+   "he": "<b>מותר עשירית האיפה של כה\"ג.</b> כגון שהפריש מעות לעשירית האיפה של היום וניתותר שאינו ראוי למחר מה יעשה בו:",
+   "en": "<b>The High Priest’s surplus tenth of an ephah.</b> – If money set aside for today’s tenth remains and cannot be used tomorrow, what should be done with it?",
+   "h": "2d938e69"
+  },
+  "7:3:3:3": {
+   "he": "<b>יוליכם לים המלח.</b> לא נהנין ולא מועלין בו:",
+   "en": "<b>Take it to the Dead Sea.</b> – Benefit is forbidden but me’ilah does not apply.",
+   "h": "8204de36"
+  },
+  "7:3:4:1": {
+   "he": "<b>חוצה אותה ואח\"כ מקדשה.</b> אבל הכלי שמודדין בו העשרון לא היה קודש:",
+   "en": "<b>He divides it and then consecrates it.</b> – The vessel measuring the tenth was not sacred.",
+   "h": "d069d786"
+  },
+  "7:3:4:2": {
+   "he": "<b>מקדשה.</b> כל העשרון בעשרון:",
+   "en": "<b>He consecrates it.</b> – The whole tenth in the tenth-ephah measure.",
+   "h": "79de4906"
+  },
+  "7:3:4:3": {
+   "he": "<b>ה\"ג מקריב מחצה ומחצה אבד.</b> כ\"ה במנחות פרק התכלת ואיירי כגון שנטמא מחצה של בין הערביים שמביא עשרון שלם וחוציהו ומקריב מחצה ומחצה אבד שמעינן דאינה קדושה לחצאין אלא כולו בבת אחת וכיון דלא צריך למחצה השני שכבר נתקדש הרי הוא אבד וקשיא לר\"י:",
+   "en": "<b>Read thus. He offers half and half is lost.</b> – So in Menaḥot, chapter HaTekhelet. If the afternoon half became impure, he brings a full tenth, divides it, offers half and loses half. This shows it is consecrated all at once, not in halves. Since the second half is already sacred and unnecessary, it is lost. This challenges R. Yoḥanan.",
+   "h": "0a9431b4"
+  },
+  "7:3:4:4": {
+   "he": "<b>שכן אפי' מעות.</b> שניתותר מעשירית האיפה סובר ר\"י שילכו לים המלח דה\"ל מותר עשירית האיפה וכדאמר ר\"י בסמוך וכ\"ש הסולת שניתותר:",
+   "en": "<b>For even money.</b> – R. Yoḥanan holds that even surplus money for the tenth goes to the Dead Sea as surplus of the tenth, as he says nearby. All the more so leftover flour.",
+   "h": "1e6b8fe9"
+  },
+  "7:3:4:5": {
+   "he": "ה\"ג מתניתא פליגא על ר\"י נמצאו וכו':",
+   "en": "Read thus. The teaching contradicts R. Yoḥanan. It turns out, etc.",
+   "h": "b1e96891"
+  },
+  "7:3:4:6": {
+   "he": "<b>נמצאו ב' חציין וכו'.</b> קאי אכה\"ג שהקריב מחצה שחרית ומינו אחר תחתיו מביא עשרון שלם וחוצהו ומקריב ומחצה אבד נמצאו ב' חצאין אובדין וב' חצאים קריבין:",
+   "en": "<b>It turns out that two halves, etc.</b> – If the High Priest offered half in the morning and another was appointed in his place, the successor brings a whole tenth, divides it and offers half, losing half. Thus two halves are lost and two offered.",
+   "h": "1e21f9b6"
+  },
+  "7:3:4:7": {
+   "he": "<b>תעובר צורתו.</b> ויפסול בלינה וקשיא לר\"י למה ליה עיבור צורה ולמה יוצא לבית השריפה הא לא נתקדש מעולם ואי משום מותר עשירית האיפה יוליכם לים המלח אבל שריפה לא צריך:",
+   "en": "<b>Let its form pass.</b> – Let it become invalid overnight. For R. Yoḥanan, why wait for this, and why take it to be burned? It was never consecrated. If treated as surplus of the tenth, take it to the Dead Sea. Burning is unnecessary.",
+   "h": "5d594d62"
+  },
+  "7:3:4:8": {
+   "he": "<b>פתר לה.</b> למתני' כר\"י דאמר עשרון מקדש וכיון שצריך ליתנו לתוך העשרון כדי לחצותו דלכ\"ע למצוה צריך להביא עשרון שלם מביתו כדי לחצותו א\"כ כבר נתקדש ויוצא לבית השריפה:",
+   "en": "<b>He explains it.</b> – The Mishnah follows the view that the tenth-ephah measure consecrates. He must put it in this measure to divide it, since all agree that proper performance requires bringing a whole tenth from home to divide. Thus it is already sacred and must be burned.",
+   "h": "aef89080"
+  },
+  "7:3:4:9": {
+   "he": "<b>כשהכהן מתקרב תחלה לעבודה.</b> והיינו יום חינוכו צריך להביא עשירית האיפה משלו שנאמר זה קרבן אהרן ובניו אשר יקריבו לה' ביום המשח אותו עשירית האיפה וגו' ובניו היינו כהנים הדיוטים:",
+   "en": "<b>When a priest first approaches service.</b> – On his initiation day he must bring his own tenth of an ephah, as written, “This is the offering of Aharon and his sons which they shall offer HaShem on the day he is anointed, a tenth of an ephah,” etc. “His sons” means ordinary priests.",
+   "h": "5364d91e"
+  },
+  "7:3:4:10": {
+   "he": "<b>ועובד בידו.</b> הוא עצמו מקריבם:",
+   "en": "<b>He serves with his own hand.</b> – He offers them himself.",
+   "h": "128696fa"
+  },
+  "7:3:4:11": {
+   "he": "<b>בו ביום נתקרב בתחלה לעבודה.</b> כהן שלא עבד כל ימיו ונתמנה להיות כהן גדול:",
+   "en": "<b>That day he first approached service.</b> – A priest who never served before and was appointed High Priest.",
+   "h": "d15ef22a"
+  },
+  "7:3:4:12": {
+   "he": "<b>מביא שתים.</b> שתי מנחות מעשירי' האיפה:",
+   "en": "<b>He brings two.</b> – Two meal offerings of a tenth of an ephah each.",
+   "h": "9ef438b1"
+  },
+  "7:3:4:13": {
+   "he": "<b>אחת לחינוכו.</b> ככהן הדיוט:",
+   "en": "<b>One for his initiation.</b> – As an ordinary priest.",
+   "h": "f284a73a"
+  },
+  "7:3:4:14": {
+   "he": "<b>ואחת לחובת היום.</b> שהוא חביתי כ\"ג שמקריב בכל יום:",
+   "en": "<b>One for the day’s obligation.</b> – The High Priest’s daily griddle cakes.",
+   "h": "0134d612"
+  },
+  "7:3:5:1": {
+   "he": "<b>תופיני.</b> כתיב מרבכת תביאנה תפיני וקדריש בשעת הבאה אז תאפנה אבל לא בלילה שלפניו:",
+   "en": "<b>Tufinei.</b> – “Bring it scalded, tufinei.” He expounds this to mean bake it when bringing it, rather than the previous night.",
+   "h": "cdee241c"
+  },
+  "7:3:5:2": {
+   "he": "<b>ואין בשחרית תופיני.</b> היינו קודם עלות השחר לא יאפו אותן:",
+   "en": "<b>No tufinei in the early morning.</b> – They may not bake them before dawn.",
+   "h": "727e7a49"
+  },
+  "7:3:5:3": {
+   "he": "ופריך <b>והא תנינן.</b> בתמיד פ\"ק:",
+   "en": "<b>But we learned.</b> – Tamid, chapter 1.",
+   "h": "81f53e43"
+  },
+  "7:3:5:4": {
+   "he": "<b>העמידו עושי חביתין.</b> בשחרית קודם עלות השחר לעשותו חביתין. ושמעינן שבלילה היתה נאפית:",
+   "en": "<b>They roused the griddle-cake makers.</b> – Early before dawn to make the cakes. This suggests they were baked at night.",
+   "h": "7264fe4d"
+  },
+  "7:3:5:5": {
+   "he": "<b>ומשני לעשות חמין.</b> לרככם העמידוהו אז אבל לאפות לא היו אופין עד עלות השחר (ודברי ה\"ר אליהו פולדא בסוגיא זו אינן מחוורים):",
+   "en": "<b>To prepare hot water.</b> – They roused them then to soften the cakes, but baking waited until dawn. R. Eliyahu of Fulda’s explanation of this passage is unclear.",
+   "h": "69fc4719"
+  },
+  "7:3:5:6": {
+   "he": "<b>מטגנה.</b> במחבת ואח\"כ אופה אותה בתנור:",
+   "en": "<b>He fries it.</b> – In a pan, then bakes it in the oven.",
+   "h": "35e2e64e"
+  },
+  "7:3:5:7": {
+   "he": "<b>תיאפנה נא.</b> בשעת אפייתה בתנור תהא נא כמו אל תאכלו ממנה נא כלומר תהא מבושלת קצת ולא כל צרכה והיינו טגון דבהא מודו כ\"ע דתרווייהו בעינן דכתיב על מחבת בשמן וכתב תופיני:",
+   "en": "<b>Bake it partially cooked.</b> – When it enters the oven it should be na, as in “Do not eat it underdone,” meaning partly cooked by frying. All agree both processes are needed, since Scripture says “in a pan with oil” and also tufinei.",
+   "h": "8a64a3a7"
+  },
+  "7:3:5:8": {
+   "he": "<b>תיאפנה רכה.</b> אפיות הרבה אופה ומטגנה ואופה:",
+   "en": "<b>Bake it soft.</b> – Repeated baking. He bakes, fries and bakes again.",
+   "h": "1f886aa2"
+  },
+  "7:3:5:9": {
+   "he": "<b>תיאפנה נוי.</b> בשעת אפייתה בתנור תהא נאה ואם מטגנה תחלה הרי היא שחורה מן השמן ומן המחבת:",
+   "en": "<b>Bake it beautifully.</b> – It should look beautiful when baked in the oven. Frying first would blacken it with oil and the pan.",
+   "h": "2387cf61"
+  },
+  "7:3:5:10": {
+   "he": "<b>אתיין אילין פלגוותא וכו'.</b> כלומר פלוגתא דאמוראי אתיין כפלוגתא דהנך תנאי וכדמסיק:",
+   "en": "<b>These disputes correspond, etc.</b> – The amoraim’s dispute parallels that of these tannaim, as concluded below.",
+   "h": "775b208d"
+  },
+  "7:3:6:1": {
+   "he": "<b>לא סוף דבר שמת.</b> לאו דוקא שמת כה\"ג מביא השני עשרון שלם מביתו אלא אפי' נטמא הכה\"ג נמי הדין כן:",
+   "en": "<b>Not only if he died.</b> – The successor brings a whole tenth from home even if the High Priest merely became impure.",
+   "h": "70b7f797"
+  },
+  "7:3:6:2": {
+   "he": "<b>ואפי' נדחה ממום.</b> בעיי' היא אם נדחה הכה\"ג מחמת מום אם קרב מחציתו או משל שני ופשיט מהא דתני ריב\"פ מברדליה דאפי' נדחה ממום מביא השני עשרון שלם מביתו:",
+   "en": "<b>Even if displaced by a blemish?</b> – If the High Priest is disqualified by a blemish, do they offer his remaining half or the successor’s? R. Yehudah bar Pazi of Bardelya’s teaching settles this. Even for a blemish the successor brings a full tenth from home.",
+   "h": "c64f44b5"
+  },
+  "7:3:6:3": {
+   "he": "<b>ת\"ל והכהן המשיח תחתיו מבניו יעשה אותה.</b> דמשל יורשים קריבה עד שיעמוד אחר:",
+   "en": "<b>Scripture says, the priest anointed in his stead from his sons shall make it.</b> – It is offered from the heirs’ resources until a successor takes office.",
+   "h": "4e00be07"
+  },
+  "7:3:6:4": {
+   "he": "<b>יכול יקריבו.</b> היורשים לחצאין כמו שהיה אביהן עושה:",
+   "en": "<b>Could they offer.</b> – Could the heirs offer it in halves as their father did?",
+   "h": "9ec64a10"
+  },
+  "7:3:6:5": {
+   "he": "<b>אותה כולה.</b> וה\"ק כשהאחד מבניו יקריב לאחר שמת אביו יעשה אותה כולה ולא חציה:",
+   "en": "<b>It, the whole.</b> – When one of his sons offers after his father’s death, he makes it whole, not half.",
+   "h": "ad85397f"
+  },
+  "7:3:6:6": {
+   "he": "<b>ממי שהבריות שלו.</b> ממי שהעולם שלו וקס\"ד דהיינו מתרומת הלשכה שכבר הקדישו הציבור לשמים:",
+   "en": "<b>From Him to whom all creatures belong.</b> – From the Master of the world. We assume this means the chamber withdrawal already dedicated to Heaven by the community.",
+   "h": "9c4b710b"
+  },
+  "7:3:6:7": {
+   "he": "<b>כליל להקטרה.</b> שלא יעשו ממנה שיריים לאכילה. ל\"א שיקטירו שלימה ולא לחצאין כל זמן שהיא קריבה משל ציבור דקריבה שלימה לא פליגי בה ר\"י ור\"ש:",
+   "en": "<b>Entirely for burning.</b> – Leave no remainder for eating. Alternatively, burn it whole instead of in halves while supplied by the community. R. Yehudah and R. Shimon agree it is offered whole.",
+   "h": "471c848f"
+  },
+  "7:3:7:1": {
+   "he": "<b>תמן הוא אומר משל יורשין.</b> במתני' קאמר דתנאי ב\"ד הוא שיבא משל ציבור משמע מדאורייתא באה משל יורשין:",
+   "en": "<b>There he says from the heirs.</b> – Our Mishnah says a court stipulation charges the community. This implies that Torah law charges the heirs.",
+   "h": "28194bf3"
+  },
+  "7:3:7:2": {
+   "he": "<b>והכא.</b> בברייתא דריש מקרא דמשל ציבור:",
+   "en": "<b>Here.</b> – In the baraita he derives communal funding from Scripture.",
+   "h": "e40b0c53"
+  },
+  "7:3:7:3": {
+   "he": "<b>ולא יאות הוא מקשי.</b> בתמיה דודאי שפיר קא מקשי א\"נ בניחותא דלאו שפיר מקשה דידע ר\"ח בר בא דשני תקנות הוו:",
+   "en": "<b>Is his objection not sound?</b> – As a question, he is certainly right. Alternatively, as a statement, the objection is unsound since R. Ḥiyya bar Ba knew there were two enactments.",
+   "h": "e3503683"
+  },
+  "7:3:7:4": {
+   "he": "<b>הייתי אומר.</b> שיגבו מכל ישראל לצורך עשירית האיפה ותנאי ב\"ד הוא שתבא מתרומת הלשכה אבל לעולם מן התורה משל ציבור:",
+   "en": "<b>I would have thought.</b> – They would collect from all Israel for the tenth. The court stipulated use of the chamber withdrawal. The Torah nevertheless requires communal funding.",
+   "h": "d6920dda"
+  },
+  "7:3:8:1": {
+   "he": "<b>בעי.</b> הא דתני במתני' ושלימה היתה קריבה מי אמרינן שלימה שחרית ושלימה בין הערבים:",
+   "en": "<b>He asked.</b> – Does “it was offered whole” in our Mishnah mean a whole one in the morning and another whole one in the afternoon?",
+   "h": "6258ff45"
+  },
+  "7:3:8:2": {
+   "he": "<b>ה\"ג ושלימה בין הערבים או שלימה שחרי' ובטילה בין הערבי'.</b> וכ\"ה בהתכלת:",
+   "en": "<b>Read thus. And a whole one in the afternoon, or a whole one in the morning and none in the afternoon?</b> – So in HaTekhelet.",
+   "h": "73d1fa85"
+  },
+  "7:3:8:3": {
+   "he": "<b>כד תהא פשיטא ליה.</b> כלומר את\"ל דשלימה שחרית ושלימה בין הערבים:",
+   "en": "<b>When that is clear to him.</b> – Assuming a whole one is offered both morning and afternoon.",
+   "h": "bd92ab05"
+  },
+  "7:3:8:4": {
+   "he": "<b>ג' לוגין מה הן.</b> דלעשירית האיפה היה הכה\"ג מביא ג' לוגין וקמיבעיא ליה כשמת כה\"ג והיתה המנחה כפולה בסולת אם היתה כפולה גם בשמן או לא:",
+   "en": "<b>What of the three log?</b> – The High Priest brought three log of oil for the tenth. When he dies and the flour is doubled, is the oil doubled too?",
+   "h": "7c1b5dbd"
+  },
+  "7:3:8:5": {
+   "he": "<b>אוף הדא צריכה ליה.</b> גם זה מבעיא ליה:",
+   "en": "<b>This too is uncertain to him.</b> – He asks this as well.",
+   "h": "604d2255"
+  },
+  "7:3:8:6": {
+   "he": "<b>ב' קמצין מה הן.</b> דסבירא ליה לחזקיה כאבא יוסי בן דוסתאי שסובר בהתכלת דבכל יום היה כהן גדול מביא ב' קומצין לבונה ומקריב אחד מהן בשחרית ואחד בין הערבים ואמר רבי יוחנן התם דהלכתא כאבא יוסי וקמיבעיא ליה כשהוא מביאה שלימה בשחרית ושלימה בין הערבים אם מביא כל פעם ב' קומצין או דלמא בקומץ אחד סגי:",
+   "en": "<b>What of two handfuls?</b> – Ḥizkiyah follows Abba Yose ben Dostai, who holds in HaTekhelet that the High Priest brought two handfuls of frankincense daily, offering one each morning and afternoon. R. Yoḥanan there rules accordingly. When offering a full tenth each time, does he bring two handfuls each time, or does one suffice?",
+   "h": "f5f70401"
+  },
+  "7:3:8:7": {
+   "he": "<b>כלום למדו לקומץ.</b> כלומר דלבונה בעי קומץ למדו ממנחת חוטא כדתניא בפרק דלעיל:",
+   "en": "<b>From where did they learn a handful?</b> – The requirement of a handful of frankincense was derived from a sinner’s meal offering, as taught in the preceding chapter.",
+   "h": "3a771707"
+  },
+  "7:3:8:8": {
+   "he": "<b>מה להלן ב' קמצין.</b> לכל עשרון קומץ לבונה דס\"ל כי היכי דבעינן שיעור שמן לכל עשרון אפי' נעשו הרבה עשרונות בכלי אחד כדתנן בפרק שתי מדות הכי נמי בעינן קומץ לבונה לכל עשרון הוא הדין כאן דכופל הסולת כופל נמי הקומצין:",
+   "en": "<b>Just as there two handfuls.</b> – A handful of frankincense for each tenth. He holds that just as each tenth requires its oil measure even when many tenths share one vessel, as taught in Shtei Middot, each tenth needs a handful of frankincense. Here too doubling the flour doubles the handfuls.",
+   "h": "7e3159a6"
+  },
+  "7:3:8:9": {
+   "he": "<b>ומשני מה תמן צריכה ליה.</b> כי היכא דמיבעי' ליה גבי תביתי כהן גדול אם כופל הקומצין הכי נמי מיבעיא ליה במביא מנחות הרבה בכלי אחד אם צריך קומץ לבונה לכל אחד או סגי ליה בקומץ אחד יהיו המנחות ששים או אחד ובגי' הירושלמי שבבבלי לא גרסי' כאן מה תמן צריכא ליה:",
+   "en": "<b>There too he is uncertain.</b> – Just as he questions doubling the handfuls for the High Priest’s cakes, he questions whether many meal offerings in one vessel need a handful of frankincense each or a single handful whether the offerings number sixty or one. The Yerushalmi text printed in the Bavli omits “there too he is uncertain” here.",
+   "h": "f57f6c01"
+  },
+  "7:3:8:10": {
+   "he": "<b>כלום למדו שלשה לוגין.</b> דחביתין בעינן ג' לוגין אלא מתמיד שנאמר גבי חביתין מנחת תמיד הרי היא לו כמנחת תמיד מה להלן שלשה לוגין לעשרון אף כאן ג' לוגין לעשרון:",
+   "en": "<b>From where did they learn three log?</b> – The cakes’ three log derive solely from the daily offering. They are called “a continual meal offering,” like the daily offering’s meal offering. Just as there three log accompany a tenth, so here.",
+   "h": "fbd9903c"
+  },
+  "7:3:8:11": {
+   "he": "<b>ומשני מה תמן צריכה ליה.</b> כי היכא דקמיבעיא ליה בחביתין ה\"נ מבעיא ליה בתמיד כגון שלא הקריב מנחה בבקר שמביאה אפילו בערב דכתיב ומנחתם ונסכיהם בלילה או למחר אם צריך ג' לוגין לכל אחת או דסגי להו בג' לוגין א\"נ ומה תמן וכו' מדברי רבי חזקיה הוא דקאמר לרבי יוסה שהשיב על דבריו דקאמר דלא קמיבעיא ליה לר' יוחנן אקומץ דדומיא דמנחת חוטא הוא וקאר\"ח א\"כ מאי קמיבעיא ליה לר\"י מג' לוגין נילף מתמיד אלא ודאי מאי דגלי גלי מאי דלא גלי לא גלי א\"כ ה\"ה לענין קומצין והראשון נ\"ל עיקר:",
+   "en": "<b>There too he is uncertain.</b> – Just as with the cakes, he questions the daily offering. If he omitted the morning meal offering, he may bring it in the evening, for “their meal offerings and libations” permits night or the next day. Does each need three log or do three suffice together? Alternatively, “and there,” etc., is Ḥizkiyah’s answer to R. Yose, who said R. Yoḥanan had no question about a handful because it resembles a sinner’s offering. Then why ask about three log? Derive it from the daily offering! Surely only what was revealed is known. The same applies to handfuls. I consider the first explanation primary.",
+   "h": "10c96c66"
+  },
+  "7:3:9:1": {
+   "he": "<b>בדין היה שימעלו.</b> באפר פרה אלא שתנאי ב\"ד הוא שאין מועלין באפרה:",
+   "en": "<b>By rights me’ilah should apply.</b> – To the heifer’s ashes, except that the court stipulated otherwise.",
+   "h": "a647948f"
+  },
+  "7:3:9:2": {
+   "he": "ופריך <b>והא תני חטאת.</b> היא דכתיב בפרה ללמדך שמועלין בה כשאר חטאות עד שלא היתה להן שעת היתר לכהנים:",
+   "en": "<b>But it was taught, a sin offering.</b> – The heifer is called this to teach that me’ilah applies to it like other sin offerings before they have ever been permitted to priests.",
+   "h": "2a2aba79"
+  },
+  "7:3:9:3": {
+   "he": "ה\"ג היא בה מועלין ואין מועלין באפרה:",
+   "en": "Read thus. “It” means me’ilah applies to it but not to its ashes.",
+   "h": "82c72113"
+  },
+  "7:3:9:4": {
+   "he": "<b>משתקשקין בה.</b> באפרה היו מתרפאין ונותנים אותה ע\"ג מכותיהן דאפר מרפא מכה:",
+   "en": "<b>They treated themselves with it.</b> – They used the ashes medicinally, applying them to wounds because ashes heal wounds.",
+   "h": "c8a2e350"
+  },
+  "7:3:9:5": {
+   "he": "<b>כיון שנגדרו.</b> ופרשו מספק הזאות אם נטמאו בספק טומאת המת לא היו מזין עליו שלא ימעלו בה:",
+   "en": "<b>Once they restrained themselves.</b> – They refrained even from sprinkling in doubtful cases of corpse impurity lest they commit me’ilah.",
+   "h": "82bf38ba"
+  },
+  "7:3:10:1": {
+   "he": "<b>האשה הזאת במה היא מתכפרת.</b> ל\"ג ליה הכא ואגב גררא דר\"פ מייתי ליה לכאן:",
+   "en": "<b>How does this woman obtain atonement?</b> – Omit this here. It was carried over from the chapter’s beginning.",
+   "h": "8eaef27d"
+  },
+  "7:3:10:2": {
+   "he": "<b>ואת האובדות.</b> שנאבד המעות בין שקלים לנדבה וכדאמרי' לעיל בר\"פ דאל\"כ האשה הזאת במה מתכפרת:",
+   "en": "<b>And the lost ones.</b> – Money lost between the shekel and freewill chests, as at the beginning of the chapter. Otherwise how does this woman obtain atonement?",
+   "h": "03ed252d"
+  },
+  "7:3:10:3": {
+   "he": "הדרן עלך פ' מעות שנמצאו",
+   "en": "We shall return to you, chapter Money Found.",
+   "h": "ab480244"
+  }
+ }
+}

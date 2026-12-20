@@ -104,7 +104,7 @@ class WorkTests(unittest.TestCase):
         empty.mkdir()
         with mock.patch.object(P, "STORE", empty):
             before = learn_pages.special_record(self.cache, sheets[-1])
-        self.assertFalse(any("commentsEn" in row for rows in before["passages"].values() for row in rows))
+        self.assertFalse(any("penei-moshe" in row.get("commentsEn", {}) for rows in before["passages"].values() for row in rows))
         self.assertNotIn("penei-moshe_bm", before["credits"])
         P.make("shekalim", 8, self.worksheet(8), store=self.store, cache=self.cache, today="2026-12-20")
         P._SHOWN.clear()
