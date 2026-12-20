@@ -1,0 +1,407 @@
+{
+ "work": "rashi",
+ "masechet": "yoma",
+ "teil": 37,
+ "range": "74-75",
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-20",
+ "source": {
+  "title": "Rashi on Yoma",
+  "version": "Vilna Edition",
+  "fetched": "2026-12-05"
+ },
+ "comments": {
+  "74a:1:1": {
+   "he": "ואליבא דר' עקיבא דאמר - במס' שבועות (דף יט:) אדם הנשבע שלא אוכל סתם אוסר עצמו בכל שהוא דהכי תנן שבועה שלא אוכל ואכל כל שהוא ר' עקיבא מחייב וחכמים פוטרים הלכך הא דקתני חייב אי כרבנן סבירא ליה מוקמינן ליה במפרש ואי כרבי עקיבא סבירא ליה מוקמינן ליה אפי' בסתם ורבי שמעון פוטר ר' שמעון לטעמיה דאמר בכל שהוא נמי מושבע מסיני הוא דתניא במסכת מכות (דף יז.) ר' שמעון אומר כל שהוא למכות ולא אמרו כזית אלא לענין קרבן ואי סבירא ליה לריש לקיש דחצי שיעור אסור מדרבנן היכי מוקי לה להא דתני חייב באוכל חצי שיעור והרי אף עליו מושבע משום לאו דלא תסור (דברים יז):",
+   "en": "<b>And according to Rabbi Akiva, who said</b> – in tractate Shevuot (19b): a person who swears \"I will not eat\" without specifying forbids himself with any amount; for thus we learned: \"An oath that I will not eat, and he ate any amount – Rabbi Akiva deems him liable, and the Rabbis exempt.\" Therefore, this that it teaches \"liable\": if he holds like the Rabbis, we establish it where he specified; and if he holds like Rabbi Akiva, we establish it even without specifying. \"And Rabbi Shimon exempts\" – Rabbi Shimon follows his reasoning, who said that regarding any amount too one is sworn from Sinai; as it was taught in tractate Makkot (17a): \"Rabbi Shimon says: any amount for lashes, and they said an olive-bulk only with regard to an offering.\" And if Reish Lakish holds that half a measure is forbidden by rabbinic law, how does he establish this that teaches \"liable\" for one who eats half a measure? But regarding it too he is sworn, because of the prohibition \"you shall not turn aside\" (Deuteronomy 17:11).",
+   "h": "96bf0781"
+  },
+  "74a:2:1": {
+   "he": "וכי תימא כיון דאית ליה היתר מן התורה - אין זה מושבע מסיני וכי משתבע עליה חיילא שבועה ומיחייב עלה:",
+   "en": "<b>And if you say: since it has a permission by Torah law</b> – this one is not sworn from Sinai; and when he swears regarding it, the oath takes effect and he is liable for it.",
+   "h": "9715d8e1"
+  },
+  "74a:2:2": {
+   "he": "שבועת העדות - שחייב הכתוב עליה קרבן שבועה שנאמר (ויקרא ה׳:א׳) ושמעה קול אלה:",
+   "en": "<b>The oath of testimony</b> – for which the verse makes one liable for an oath-offering, as it is stated (Leviticus 5:1): \"and he heard the voice of an oath.\"",
+   "h": "73974592"
+  },
+  "74a:2:3": {
+   "he": "והוינן בה למעוטי מאי - דלא תנן במתני' בהדיא הא תנא ליה רישא נוהגת באנשים ולא בנשים ברחוקים ולא בקרובים בכשרין ולא בפסולין:",
+   "en": "<b>And we discussed it: to exclude what?</b> – which we did not learn explicitly in the mishna; but he already taught it in the first clause: \"it applies to men and not to women, to those not related and not to relatives, to the fit and not to the unfit.\"",
+   "h": "d12dbf3c"
+  },
+  "74a:2:4": {
+   "he": "למעוטי מלך - דתנן ביה (סנהדרין דף יח.) לא מעיד ולא מעידין אותו:",
+   "en": "<b>To exclude a king</b> – regarding whom we learned (Sanhedrin 18a): he does not testify, and they do not testify about him.",
+   "h": "d50fd3ba"
+  },
+  "74a:3:1": {
+   "he": "למעוטי משחק בקוביא - בעירבון דהוי גזלן מדרבנן ופסול לעדות:",
+   "en": "<b>To exclude one who plays with dice</b> – for a stake, who is a robber by rabbinic law and is disqualified from testimony.",
+   "h": "5a312d02"
+  },
+  "74a:3:2": {
+   "he": "מדאורייתא מיחזא חזי - דלא הוי גזלן דאורייתא אלא שגזל מידו כמו ויגזל את החנית מיד המצרי ( כג) כך מפרש בב\"ק (דף עט:):",
+   "en": "<b>By Torah law he is fit</b> – for he is not a robber by Torah law, unless he robbed from his hand, like \"and he robbed the spear from the hand of the Egyptian\" (II Samuel 23:21); thus it is explained in Bava Kamma (79b).",
+   "h": "1001304d"
+  },
+  "74a:4:1": {
+   "he": "אם לא יגיד - משמע מי שהגדה שלו מועלת לבעל הדין והאי לא מהניא הגדה דידיה הואיל ולא מקבלינן לה מדרבנן:",
+   "en": "<b>\"If he does not tell\"</b> – it implies one whose telling is effective for the litigant; and the telling of this one is not effective, since we do not accept it by rabbinic law.",
+   "h": "094ca378"
+  },
+  "74a:5:1": {
+   "he": "וכל היכא דענוש כרת לא תני אסור - דקשיא לך לעיל אסור ענוש כרת הוא:",
+   "en": "<b>And wherever one is punished with <i>karet</i>, it does not teach \"forbidden\"</b> – for it was difficult for you above: \"forbidden\"? It is punished with <i>karet</i>!",
+   "h": "23f55809"
+  },
+  "74a:6:1": {
+   "he": "איבעית אימא כי קתני - מתניתין אשארא משום רחיצה וסיכה דליכא כרת תנא אסור:",
+   "en": "<b>If you wish, say: when it teaches</b> – the mishna, [it refers] to the rest: because of washing and anointing, where there is no <i>karet</i>, it taught \"forbidden.\"",
+   "h": "2a9e0f79"
+  },
+  "74a:6:2": {
+   "he": "שאר סיפרי - דלאו תורת כהנים ספר וידבר ואלה הדברים:",
+   "en": "<b>The other books</b> – that are not Torat Kohanim: the book \"And He spoke\" [Numbers] and \"These are the words\" [Deuteronomy].",
+   "h": "6d8e76b1"
+  },
+  "74a:6:3": {
+   "he": "שבתון - וגבי עינוי כתיב וכי היכי דשבתון האמור בשבת אסמכו ביה רבנן שאר מלאכות שלא היו במשכן ואינה מלאכה גמורה ה\"נ שבתון דגבי עינוי דכתיב שבתון הוא לכם ועניתם להוסיף על עינוי אכילה ושתיה קאתי:",
+   "en": "<b>\"A Sabbath of rest\" [<i>shabbaton</i>]</b> – is written regarding affliction. And just as on \"<i>shabbaton</i>\" stated regarding Shabbat the Rabbis relied for the other labors that were not in the Tabernacle and are not a complete labor, so too \"<i>shabbaton</i>\" regarding affliction – for it is written, \"it is a Sabbath of rest for you, and you shall afflict\" – comes to add to affliction [beyond] eating and drinking.",
+   "h": "7be091a2"
+  },
+  "74a:8:1": {
+   "he": "אין לי אלא שישנו בעונש ישנו באזהרה - גבי חלב קאי דעונשו ואזהרתו סמוכים זה לזה כל חלב שור וכשב ועז לא תאכלו הרי אזהרה וסמיך ליה כי כל אוכל חלב מן הבהמה הרי עונש אין לי שיהא מוזהר אלא על כשיעור שהוא ענוש עליו כרת דגבי עונש לא כתיב כל אחלב אלא אאוכל דכתיב כי כל אוכל חלב:",
+   "en": "<b>I have only that which is in the punishment is in the warning</b> – it refers to fat, whose punishment and warning are adjacent to one another: \"you shall not eat any fat of ox, or sheep, or goat\" – this is the warning; and adjacent to it, \"for whoever eats the fat of the animal\" – this is the punishment. I have only that he is warned regarding the measure for which he is punished with <i>karet</i>; for regarding the punishment \"any\" is not written on the fat, but on the eater, as it is written, \"for whoever eats fat.\"",
+   "h": "3cebfda5"
+  },
+  "74a:8:2": {
+   "he": "כוי - שהוא ספק ואין בו כרת וחצי שיעור שאינו בעונש מניין שהוא באזהרה:",
+   "en": "<b>A <i>koy</i></b> – which is a doubt, and there is no <i>karet</i> for it; and half a measure, which is not in the punishment – from where [do we derive] that it is in the warning?",
+   "h": "9038bfa6"
+  },
+  "74a:8:3": {
+   "he": "תלמוד לומר כל חלב - לא תאכלו הכא כתיב כל אחלב כלומר אפילו כל שהוא:",
+   "en": "<b>The verse states, \"any fat\"</b> – \"you shall not eat\": here \"any\" is written on the fat, that is to say, even any amount.",
+   "h": "e9b88537"
+  },
+  "74b:1:1": {
+   "he": "הא דאמר רב אידי בר אבין - בכריתות בפרק דם שחיטה (כריתות דף כא.) אף כל לאתויי כוי דקתני התם כל דם לא תאכלו לעוף ולבהמה מה עוף ובהמה מיוחדים וכו':",
+   "en": "<b>This that Rav Idi bar Avin said</b> – in Keritot, in the chapter \"The blood of slaughter\" (Keritot 21a): \"'any' too, to include a <i>koy</i>\"; for it teaches there: \"'any blood you shall not eat, of bird or of animal' – just as bird and animal are distinct,\" etc.",
+   "h": "c9900b13"
+  },
+  "74b:1:2": {
+   "he": "אתא קרא לרבויי ספיקא - בתמיה אטו קמי שמיא ספיקא הוא אי בהמה הוי אי חיה הוי:",
+   "en": "<b>A verse came to include a doubt?</b> – in astonishment: is it a doubt before Heaven, whether it is a domesticated animal or a wild animal?",
+   "h": "e1af697d"
+  },
+  "74b:2:1": {
+   "he": "מה - מצות מלאכת שבת שב ואל תעשה הוא אף מצות עינוי שב ואל תעשה דבר המבטל ממך את העינוי הוא ואין זו אלא כגון הני דמתניתין לא יאכל ולא ישתה ולא ירחץ:",
+   "en": "<b>Just as</b> – the commandment of labor on Shabbat is \"sit and do not do,\" so too the commandment of affliction is \"sit and do not do\" a thing that nullifies the affliction from you; and this is only such as those of the mishna: he shall not eat, and shall not drink, and shall not wash.",
+   "h": "dca274bf"
+  },
+  "74b:3:1": {
+   "he": "מה מלאכה לא חלקת בה - בכל צדדיה אסורה אף עינוי נמי שאיסורו בכל צדדיו קאמר יצאו חמה וצנה שאם ישב הרי הוא בעינוי ואם לא ישב אינו מצוה לישב:",
+   "en": "<b>Just as labor – you did not distinguish in it</b> – it is forbidden in all its aspects; so too affliction, whose prohibition is in all its aspects, it says. This excludes heat and cold: for if he sits [in them] he is in affliction, and if he does not sit, he is not commanded to sit.",
+   "h": "eb2d04fa"
+  },
+  "74b:4:1": {
+   "he": "מה מלאכה דבר שחייבין עליו במקום אחר - כרת כי הכא כגון בשבת אף עינוי בדבר אכילה קאמר שמצינו שחייב עליו במקום אחר כגון פיגול ונותר:",
+   "en": "<b>Just as labor is a thing for which one is liable in another place</b> – <i>karet</i>, like here, such as on Shabbat; so too affliction refers to a matter of eating, for which we found that one is liable in another place, such as <i>piggul</i> and <i>notar</i>.",
+   "h": "3dbd3b26"
+  },
+  "74b:10:1": {
+   "he": "ואם נפשך לומר - ואם יש בידך להשיב על זה הרי ראיה אחרת דקרא של תענו את נפשותיכם עינוי שהוא אבידת הנפש בתוך חלל הגוף מיירי:",
+   "en": "<b>And if you wish to say</b> – and if you have [an answer] in your hand to reply to this, here is another proof: that the verse \"you shall afflict your souls\" speaks of an affliction that is the loss of the soul within the cavity of the body.",
+   "h": "b9921c75"
+  },
+  "74b:10:2": {
+   "he": "וכי תימא בעריות קמשתעי קרא - כלומר עינוי דתשמיש קא משתעי קרא דתשמיש נמי אקרי עינוי כדלקמן (יומא דף עז.) וחייבין עליו כרת במקום אחר כגון עריות:",
+   "en": "<b>And if you say the verse speaks of forbidden relations</b> – that is to say, the verse speaks of the affliction of marital relations; for marital relations too are called affliction, as below (Yoma 77a), and one is liable for it <i>karet</i> in another place, such as forbidden relations.",
+   "h": "8ef0ee73"
+  },
+  "74b:11:1": {
+   "he": "ונאמר להלן עינוי - ויענך וירעיבך (דברים ח):",
+   "en": "<b>And affliction is stated further on</b> – \"and He afflicted you and let you hunger\" (Deuteronomy 8:3).",
+   "h": "f90f6cbf"
+  },
+  "74b:12:1": {
+   "he": "ונילף מואם תענה את בנותי - דמוקי ליה לקמן (שם.) אתשמיש:",
+   "en": "<b>And let us derive from \"if you afflict my daughters\"</b> – which below (ibid.) is established as referring to marital relations.",
+   "h": "3ceebf9f"
+  },
+  "74b:12:2": {
+   "he": "עינוי דרבים - יוה\"כ לכל ישראל ואכילת המן לכל ישראל:",
+   "en": "<b>An affliction of the many</b> – Yom Kippur is for all Israel, and the eating of the manna was for all Israel.",
+   "h": "4d2473a8"
+  },
+  "74b:13:1": {
+   "he": "עינוי בידי שמים - יום הכפורים מצות מלך היא וכן עינוי המן:",
+   "en": "<b>An affliction at the hands of Heaven</b> – Yom Kippur is a decree of the King, and likewise the affliction of the manna.",
+   "h": "44780f12"
+  },
+  "74b:14:1": {
+   "he": "ה\"ג המאכילך מן במדבר וגו' רבי אמי ורבי אסי וכו' - ולית הכא רומיא דקראי אלא קרא מפרש המאכילך למען ענותך אוכל ומעונה:",
+   "en": "<b>This is the reading: \"Who fed you manna in the desert,\" etc. – Rabbi Ami and Rabbi Asi, etc.</b> – and there is no contradiction of verses here; but the verse explains \"who fed you… in order to afflict you\": he eats and is afflicted.",
+   "h": "7e0f3731"
+  },
+  "74b:14:2": {
+   "he": "אין לו פת בסלו - אוכל היום ודואג על למחר:",
+   "en": "<b>He has no bread in his basket</b> – he eats today and worries about tomorrow.",
+   "h": "b802b09e"
+  },
+  "74b:14:3": {
+   "he": "אינו רואה ואוכל - אכילת המן טועם טעם כל המינים ואינו רואה אלא מן:",
+   "en": "<b>He does not see and eat</b> – [in] the eating of the manna he tastes the taste of all kinds, and sees only manna.",
+   "h": "5a5fe1a4"
+  },
+  "75a:1:1": {
+   "he": "עינו בכוסו - אוהב שכרות:",
+   "en": "<b>His eye is in his cup</b> – he loves drunkenness.",
+   "h": "ee63c27b"
+  },
+  "75a:1:2": {
+   "he": "כל העולם דומה עליו כמישור - ממון אחרים דומה לו היתר:",
+   "en": "<b>The whole world seems to him like a plain</b> – the money of others seems to him permitted.",
+   "h": "4c093c8e"
+  },
+  "75a:2:1": {
+   "he": "דאגה - פחד שדואג על הפסד שום דבר פן יבואהו:",
+   "en": "<b>Worry</b> – fear, that he worries about the loss of something, lest it come upon him.",
+   "h": "a7e9d233"
+  },
+  "75a:2:2": {
+   "he": "ישיחנה לאחרים - שמא ישיאוהו עצה:",
+   "en": "<b>Let him tell it to others</b> – perhaps they will give him advice.",
+   "h": "1e6677c1"
+  },
+  "75a:4:1": {
+   "he": "יורד עמו לחייו - בכל דבר שהוא יכול להקניטו ולהפסידו הוא יורד:",
+   "en": "<b>He goes down with him for his life</b> – in every matter in which he can provoke him and cause him loss, he goes down.",
+   "h": "2174f3ba"
+  },
+  "75a:6:1": {
+   "he": "עריות - דנאסרו להם במדבר ודגה לשון תשמיש כמו וידגו לרוב (בראשית מח):",
+   "en": "<b>Forbidden relations</b> – which were forbidden to them in the desert. And \"fish\" [<i>daga</i>] is an expression of marital relations, as in \"and let them multiply [<i>veyidgu</i>] abundantly\" (Genesis 48:16).",
+   "h": "011d40e6"
+  },
+  "75a:7:1": {
+   "he": "ומחתה פיה - מקנחת פיה של מטה כמו כאשר ימחה הצלחת (מלכים ב כ״א:י״ג) כמי שמקנח את הקערה:",
+   "en": "<b>\"And wipes her mouth\"</b> – she wipes her lower mouth, as in \"as one wipes a dish\" (II Kings 21:13), like one who wipes the bowl.",
+   "h": "87437bb2"
+  },
+  "75a:7:2": {
+   "he": "דאמר מר - במסכת סוטה בפרק קמא (דף יא:):",
+   "en": "<b>For the master said</b> – in tractate Sota, in the first chapter (11b).",
+   "h": "c20166a3"
+  },
+  "75a:8:1": {
+   "he": "לא פרצי בהו - לא היו פרוצים בעריות במצרים:",
+   "en": "<b>They were not unrestrained in them</b> – they were not unrestrained in forbidden relations in Egypt.",
+   "h": "c98174a9"
+  },
+  "75a:8:2": {
+   "he": "הנך דאסירין - אותן שהיו נאסרות לבני נח כגון הנך דאמרינן בסנהדרין (דף נז:) ערוה שב\"ד של ישראל ממיתין עליה בן נח מוזהר עליה והן בכו על הנוספות:",
+   "en": "<b>Those that were forbidden</b> – those that were forbidden to the descendants of Noah, such as those regarding which we say in Sanhedrin (57b): a forbidden relation for which the court of Israel executes, a descendant of Noah is warned regarding it. And they wept over the additional ones.",
+   "h": "8ddd5c7f"
+  },
+  "75a:10:1": {
+   "he": "הללו לא טעמו - שהן קשין לעוברות ומיניקות כדאמרינן בספרי משל אומר לאשה לא תאכלי בצל מפני התינוק:",
+   "en": "<b>These they did not taste</b> – for they are harmful to pregnant and nursing women, as we say in Sifrei: a parable says to a woman, \"do not eat onion, because of the infant.\"",
+   "h": "457ef2eb"
+  },
+  "75a:11:1": {
+   "he": "והוא כזרע גד לבן אמר רבי אסי - זרע הגד אינו לבן אבל עגול הוא והכי קאמר קרא והוא עגול כזרע גד ולבן כמרגלית:",
+   "en": "<b>\"And it was like coriander seed, white\" – Rabbi Asi said</b> – coriander seed is not white, but it is round; and thus the verse says: and it was round like coriander seed, and white like a pearl.",
+   "h": "ccfc627b"
+  },
+  "75a:11:2": {
+   "he": "כגידא - גרעין של אליינדרי:",
+   "en": "<b>Like <i>gidda</i></b> – the pit of <span lang=\"he\" dir=\"rtl\">אליינדרי</span>.",
+   "h": "908ba97a"
+  },
+  "75a:11:3": {
+   "he": "שדומה לזרע פשתן - שגם הוא עגול:",
+   "en": "<b>That resembles flax seed</b> – for it too is round.",
+   "h": "0d3fe322"
+  },
+  "75a:12:1": {
+   "he": "אם בן תשעה וכו' - לפי שנאמר (שמות ט״ז:י״ח) וימודו בעומר בין שליקט הרבה בין שליקט מעט מוצא עומר לגולגולת ואם נמצא יתר בבית הראשון בידוע שבן תשעה לראשון הוא ואם בבית האחרון בידוע שבן האחרון הוא:",
+   "en": "<b>If it is a nine-month [child], etc.</b> – because it is stated (Exodus 16:18), \"and they measured it with an <i>omer</i>\": whether one gathered much or gathered little, he found an <i>omer</i> per head. And if the extra was found in the house of the first [husband], it is known that it is a nine-month [child] of the first; and if in the house of the last, it is known that it is the son of the last.",
+   "h": "d4f1d6fa"
+  },
+  "75a:13:1": {
+   "he": "שמלבין עונותיהן - מתוך שהיו דואגים שמא לא ירד מן למחר היו משעבדים לבם למקום:",
+   "en": "<b>That whitens their sins</b> – because they worried lest the manna not come down the next day, they would subjugate their heart to the Omnipresent.",
+   "h": "80cc516c"
+  },
+  "75a:15:1": {
+   "he": "הוא סרח עלי - ותובעתו כתובתה:",
+   "en": "<b>He wronged me</b> – and she claims from him her marriage contract.",
+   "h": "1e1b44cd"
+  },
+  "75a:16:1": {
+   "he": "ירד המן עליו - אלמא בתוך המחנה יורד וכתב ויצא העם ולקטו יציאה מחוץ למחנה משמע וכתיב שטו משמע למקום רחוק כמו משוט בארץ (איוב א):",
+   "en": "<b>The manna came down upon it</b> – evidently it comes down within the camp. And it is written, \"and the people went out and gathered,\" [and] going out implies outside the camp; and it is written, \"they roamed,\" which implies to a distant place, as in \"from roaming in the land\" (Job 1:7).",
+   "h": "3f264dda"
+  },
+  "75a:17:1": {
+   "he": "לחם - משמע אפוי:",
+   "en": "<b>Bread</b> – implies baked.",
+   "h": "2b80624e"
+  },
+  "75a:17:2": {
+   "he": "עוגות - משמע קודם אפייה:",
+   "en": "<b>Cakes</b> – implies before baking.",
+   "h": "1728c73d"
+  },
+  "75a:21:1": {
+   "he": "בשר שאלו שלא כהוגן - מתוך כרס מלאה שהרי מקנה רב היה להם:",
+   "en": "<b>Meat, which they requested improperly</b> – out of a full belly, for they had much livestock.",
+   "h": "68682a2a"
+  },
+  "75a:21:2": {
+   "he": "שלא כהוגן - ירד להם עם חשיכה שעה שאינה ראויה לתקן אותה עד שעת הסעודה:",
+   "en": "<b>Improperly</b> – it came down to them at nightfall, a time that is not fit to prepare it by the time of the meal.",
+   "h": "a4ca03a6"
+  },
+  "75b:1:1": {
+   "he": "לחם ששאלו כהוגן - שאי אפשר להיות בלא לחם:",
+   "en": "<b>Bread, which they requested properly</b> – for it is impossible to be without bread.",
+   "h": "3036e53e"
+  },
+  "75b:1:2": {
+   "he": "ניתן להם כהוגן - בבוקר שיש שהות להכינו:",
+   "en": "<b>Was given to them properly</b> – in the morning, when there is time to prepare it.",
+   "h": "eb4fe2d4"
+  },
+  "75b:1:3": {
+   "he": "שלא כהוגן - ירד להם עם חשיכה שעה שאינה ראויה לתקן אותה עד שעת הסעודה:",
+   "en": "<b>Improperly</b> – it came down to them at nightfall, a time that is not fit to prepare it by the time of the meal.",
+   "h": "a4ca03a6"
+  },
+  "75b:1:4": {
+   "he": "כעין יממא - באור האבוקה:",
+   "en": "<b>Like daytime</b> – by the light of the torch.",
+   "h": "d81e5d4b"
+  },
+  "75b:1:5": {
+   "he": "וקבע להם זמן סעודה - בבקר ובערב:",
+   "en": "<b>And He fixed for them a time for meals</b> – in the morning and in the evening.",
+   "h": "1f3e2c56"
+  },
+  "75b:3:1": {
+   "he": "שירד להם דבר שטעון שחיטה - ומלמד שהשליו דבר שטעון שחיטה היה:",
+   "en": "<b>That there came down to them a thing that requires slaughter</b> – and it teaches that the quail was a thing that requires slaughter.",
+   "h": "e4061b61"
+  },
+  "75b:4:1": {
+   "he": "וזבחת כאשר צויתיך - ולא מצינו בתורה ציווי הזביחה היאך מכאן אתה למד שנמסרו לו הלכות שחיטה על פה:",
+   "en": "<b>\"And you shall slaughter as I commanded you\"</b> – and we did not find in the Torah the command of slaughter, how [it is done]; from here you learn that the laws of slaughter were transmitted to him orally.",
+   "h": "3967a2c7"
+  },
+  "75b:4:2": {
+   "he": "משטיחין - השליו היה עשוי לפניהן על הארץ משטיחין ליטריד\"ש בלעז:",
+   "en": "<b>Spread out</b> – the quail was arranged before them on the ground. \"Spread out,\" in Old French <span lang=\"he\" dir=\"rtl\">ליטריד\"ש</span>.",
+   "h": "b9395b00"
+  },
+  "75b:5:1": {
+   "he": "לחם יפה לבחורים ושמן לזקנים ודבש לתינוקות כתיב שמן כטעם לשד השמן ואין זה לשון שומן אלא לשון שמן לפיכך טעמו נקוד למעלה ומ\"ם שלו נקוד פתח קטן ולפי שהוא סוף פסוק נהפך השי\"ן לינקד בקמץ גדול:",
+   "en": "Bread for young men, and oil for old men, and honey for infants. It is written: \"its taste was like the taste of a cake [<i>leshad</i>] of oil\" [<i>hashamen</i>]; and this is not an expression of fat [<i>shuman</i>], but an expression of oil [<i>shemen</i>]. Therefore \"its taste\" is marked [with the accent] above, and its <i>mem</i> is pointed with a small <i>pataḥ</i>; and because it is the end of the verse, the <i>shin</i> changed to be pointed with a large <i>kamatz</i>.",
+   "h": "3b2dc0da"
+  },
+  "75b:6:1": {
+   "he": "כסילוים - קוצים בלשון ארמי:",
+   "en": "<b>Like <i>silonim</i></b> – thorns, in the Aramaic language.",
+   "h": "650b5bca"
+  },
+  "75b:7:1": {
+   "he": "ומותבינן לה בתנורא - כך מנהגם לצלות שפודיהם בתנור:",
+   "en": "<b>And we put it in the oven</b> – thus was their custom, to roast their spits in the oven.",
+   "h": "edb9b767"
+  },
+  "75b:7:2": {
+   "he": "ותפח - מרוב שומנו הוא נתפח ונעשה עב:",
+   "en": "<b>And it swelled</b> – from the abundance of its fat it swelled and became thick.",
+   "h": "86492eef"
+  },
+  "75b:7:3": {
+   "he": "אתליסר ריפי - זו על זו ריפי ככרות:",
+   "en": "<b>On thirteen loaves</b> – one on top of the other; <i>rifei</i> are loaves.",
+   "h": "273d56bc"
+  },
+  "75b:7:4": {
+   "he": "ותחתונה אינה נאכלת - מרוב השומן הנבלע בה וכל שכן העליונות:",
+   "en": "<b>And the lowest is not eaten</b> – from the abundance of fat absorbed in it; and all the more so the upper ones.",
+   "h": "c27aa601"
+  },
+  "75b:8:1": {
+   "he": "משתכח ליה - היו נמצאות לו בין חביותיו שהיו ממציאין לו מן השמים:",
+   "en": "<b>It would be found for him</b> – they would be found for him among his barrels, for they would provide [them] for him from Heaven.",
+   "h": "1010706b"
+  },
+  "75b:8:2": {
+   "he": "רב חסדא - חמוה דרבא הוה ורבו הוה:",
+   "en": "<b>Rav Ḥisda</b> – was the father-in-law of Rava, and was his teacher.",
+   "h": "78399f9f"
+  },
+  "75b:8:3": {
+   "he": "ובדיל רבה - בזכות הרב היה אוכל התלמיד:",
+   "en": "<b>And for the sake of the teacher</b> – in the merit of the teacher the student would eat.",
+   "h": "5dd47004"
+  },
+  "75b:9:1": {
+   "he": "כתיב ותעל שכבת הטל - והנה על פני המדבר כשהיה הטל עולה מן הארץ לקראת החמה כדרכו היה נראה על פני המדבר דק מחספש למדנו שהיה הטל מכסה את המן עד שעה שהטל עולה לקראת החמה וכתיב ירד המן עליו אלמא טל מלמטה:",
+   "en": "<b>It is written, \"and the layer of dew went up\"</b> – \"and behold, on the face of the desert\": when the dew went up from the ground toward the sun, as is its way, it appeared on the face of the desert, \"fine, flaky.\" We learned that the dew covered the manna until the time that the dew went up toward the sun. And it is written, \"the manna came down upon it\" – evidently the dew was below.",
+   "h": "471bd8a3"
+  },
+  "75b:9:2": {
+   "he": "קופסא - אשקרו\"ן בלעז:",
+   "en": "<b>A box</b> – <span lang=\"he\" dir=\"rtl\">אשקרו\"ן</span> in Old French.",
+   "h": "f63e2f65"
+  },
+  "75b:10:1": {
+   "he": "נימח על פיסת היד - מחוספס נוטריקון:",
+   "en": "<b>It melts on the palm of the hand</b> – \"<i>meḥuspas</i>\" [flaky] is a <i>notarikon</i>.",
+   "h": "796e091d"
+  },
+  "75b:10:2": {
+   "he": "נבלע באיברים - אינו יוצא מן המעיים:",
+   "en": "<b>It is absorbed in the limbs</b> – it does not go out from the intestines.",
+   "h": "3eabb884"
+  },
+  "75b:13:1": {
+   "he": "לאחר שסרחו - שנתלוננו על כך שאמרו בלחם הקלוקל (במדבר כא):",
+   "en": "<b>After they sinned</b> – that they complained about it, when they said \"this miserable bread\" (Numbers 21:5).",
+   "h": "7c5258bc"
+  },
+  "75b:14:1": {
+   "he": "לא לפניהם ולא לצידיהם - שאין יודעים לאיזה צד עננים הולכים:",
+   "en": "<b>Neither before them nor to their sides</b> – for they do not know to which side the clouds go.",
+   "h": "90dccfa6"
+  },
+  "75b:14:2": {
+   "he": "אלא לאחוריהם - דיודעים הם שלא יחזרו לאחוריהן ואותן שלפנים צריכין לצאת לסוף המחנה מאחור:",
+   "en": "<b>But behind them</b> – for they know that they will not turn back; and those who are in front must go out to the end of the camp behind.",
+   "h": "027cca85"
+  }
+ },
+ "review": {
+  "74a:1:1": "lange Erklärung (Schwuot 19b, Makkot 17a)",
+  "74a:6:3": "verwickelte Erklärung (Schabbaton)",
+  "74a:8:1": "lange Erklärung",
+  "75b:4:2": "Old French ליטריד\"ש hebräisch belassen",
+  "75b:9:2": "Old French אשקרו\"ן hebräisch belassen (escrin?)",
+  "75a:11:2": "אליינדרי unbestimmt, hebräisch belassen",
+  "75b:5:1": "ohne Strich, als Fließtext; Vokalisierung/Akzente (לשד השמן) prüfen",
+  "74b:14:1": "Lesart („ה\"ג“)",
+  "74a:3:2": "Versangabe „( כג)“ unvollständig, als 2 Sam 23:21 gesetzt",
+  "75a:6:1": "Wortspiel דגה/וידגו; Tonfall",
+  "75a:7:1": "Tonfall (Euphemismus)",
+  "75a:12:1": "Bezug prüfen (Vaterschaft, Omer)",
+  "75b:10:1": "Notarikon מחוספס",
+  "75b:7:3": "Wortsinn ריפי",
+  "74a:8:2": "Koi, Begriff"
+ }
+}
