@@ -3,6 +3,9 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
+
+import kollel
 
 from build import ROOT
 from kollel import parse_chidon, parse_insights
@@ -37,6 +40,38 @@ class KollelTests(unittest.TestCase):
         data = parse_chidon(CHIDON, "https://dafyomi.co.il/x/chidon/x-cd-alla.htm")
         self.assertEqual([q["n"] for q in data["dafim"]["15"]], ["ב", "ג"])
         self.assertEqual(data["dafim"]["15"][1]["ref"], "טו:")
+
+    def test_hebrew_chart_decoding_preserves_niqqud_and_legacy_pages(self):
+        url = "https://dafyomi.co.il/kinim/hebcharts/ml-tl-023.htm"
+        html = '<div id="content"><p class="textline">קינים דף כג.</p><table><tr><td>תָּמִיד</td></tr></table></div>'
+        for charset, codec in (("windows-1255", "cp1255"), ("ISO-8859-8", "cp1255"), ("UTF-8", "utf-8-sig")):
+            body = (f'<meta charset="{charset}">' + html).encode(codec)
+            with self.subTest(charset=charset), patch.object(kollel, "urlopen") as request:
+                request.return_value.__enter__.return_value.read.return_value = body
+                parsed = kollel.parse_charts(kollel.get(url, 0), url)
+                self.assertIn("קינים דף כג.", parsed["html"])
+                self.assertIn("<td>תָּמִיד</td>", parsed["html"])
+
+    def test_damaged_chart_refresh_preserves_previous_chart_and_source(self):
+        url = "https://dafyomi.co.il/kinim/hebcharts/ml-tl-023.htm"
+        source = {"url": url, "sha256": "previous"}
+        chart = {"html": "<p>קינים דף כג.</p>", "dedication": ""}
+        old = {"dafim": {"23": {"charts": chart, "sources": {"charts": source}}}}
+        damaged = '<div id="content"><p>\ufffd\ufffd</p></div>'
+        with patch.object(kollel, "load", return_value=old), patch.object(kollel, "save"), \
+                patch.object(kollel, "discover", return_value={"charts": url}), \
+                patch.object(kollel, "get", return_value=damaged):
+            result = kollel.fetch("kinnim", [23], refresh=True, log=lambda _: None)["dafim"]["23"]
+        self.assertIn("Invalid character encoding", result["errors"][0])
+        self.assertEqual(result["charts"], chart)
+        self.assertEqual(result["sources"]["charts"], source)
+
+    def test_cached_chart_bodies_contain_no_replacement_characters(self):
+        for path in kollel.DATA.glob("*.json"):
+            for daf, record in json.loads(path.read_text(encoding="utf-8"))["dafim"].items():
+                if "charts" in record:
+                    if "\ufffd" in record["charts"]["html"]:
+                        self.fail(f"Damaged Hebrew chart in {path.stem} {daf}")
 
     def test_labels(self):
         self.assertEqual(gematria(15), "טו")

@@ -334,6 +334,10 @@ def parse_charts(markup, url):
         return None  # older masechtot keep their Hebrew charts as PDF only
     html = render(content, url, INLINE | TABLE, keep_link)
     html = re.sub(r"(\s*\n){2,}", "\n", html).strip()
+    # Some legacy headers mix UTF-8 and Windows-1255. Check the actual chart
+    # after extracting it, not unrelated bytes elsewhere on the source page.
+    if "\ufffd" in html:
+        raise ValueError("Invalid character encoding in Hebrew chart: " + url)
     return {**header_meta(root), "html": html} if clean_text(content.text()) else None
 
 
@@ -435,6 +439,10 @@ def fetch(tid, dafim=None, refresh=False, delay=1.2, log=print):
             except ValueError as error:  # one odd page must not stop a whole masechet
                 log(f"{tid} {daf}: {kind} skipped ({error})")
                 record.setdefault("errors", []).append(f"{kind}: {error}")
+                previous = data["dafim"].get(key, {})
+                if kind == "charts" and previous.get("charts"):
+                    record["charts"] = previous["charts"]
+                    record["sources"]["charts"] = previous["sources"]["charts"]
                 continue
             if parsed:
                 record[kind] = parsed
