@@ -19,7 +19,7 @@ from lehrhaus.penei_moshe import export as export_penei_moshe
 from lehrhaus.rashi import export as export_rashi
 from zoneinfo import ZoneInfo
 ROOT=Path(__file__).resolve().parents[1]
-READER_BYTE_LIMIT=400_000_000  # Reader assets, complete tractate collections and the Kollel Iyun Hadaf panels (about 23 KB per daf); GitHub Pages allows 1 GB.
+READER_BYTE_LIMIT=900_000_000  # Keep 100 MB below the GitHub Pages 1 GB published site limit.
 PUBLIC={'index.html','404.html','robots.txt','sitemap.xml','.nojekyll','about/index.html','sources/index.html','tractates/index.html'}
 PUBLIC|={'assets/'+n for n in ['site.css','site.js','sources.css','source-library.js','sefaria-navigation.js','mark.svg','daf.css','daf.js','portraits.css']}
 PUBLIC|={'data/'+n for n in ['calendar.json','catalogue.json','source-provenance.json','sefaria-library.json','daf-calendar.json']}
@@ -128,8 +128,37 @@ def build(source,output,now=None, *, sheets=()):
     korban_haedah_downloads=export_korban_haedah(output)
     bartenura_downloads=export_bartenura(output)
     write_revisions(output, editions)
-    validate(output)
-    return {'date':today.isoformat(),'daf':row['label']['en'],'cycle':row['cycle'],'portraits':len(profiles),'public_files':sum(p.is_file() for p in output.rglob('*')),'kollel_pages':enriched,'learn_pages':learning,'rashi_downloads':rashi_downloads,'penei_moshe_downloads':penei_moshe_downloads,'bartenura_downloads':bartenura_downloads,'korban_haedah_downloads':korban_haedah_downloads}
+    yerushalmi_pages, yerushalmi_downloads = build_yerushalmi(output)
+    return {'date':today.isoformat(),'daf':row['label']['en'],'cycle':row['cycle'],'portraits':len(profiles),'public_files':sum(p.is_file() for p in output.rglob('*')),'kollel_pages':enriched,'learn_pages':learning,'rashi_downloads':rashi_downloads,'penei_moshe_downloads':penei_moshe_downloads,'bartenura_downloads':bartenura_downloads,'korban_haedah_downloads':korban_haedah_downloads,'yerushalmi_downloads':yerushalmi_downloads,'yerushalmi_pages':yerushalmi_pages}
+
+def build_yerushalmi(output):
+    """Include the optional reader and its navigation together, or validate the original site alone."""
+    pages = None
+    script = output / "assets/site.js"
+    original = script.read_bytes()
+    try:
+        import yerushalmi_pages as pages
+        from lehrhaus.yerushalmi import export
+        downloads = export(output)
+        count = pages.add_yerushalmi(output)
+        if not count or not (output / "yerushalmi/index.html").is_file():
+            raise ValueError("no Yerushalmi index")
+        navigation = (pages.ASSET_DIR / "navigation.js").read_bytes()
+        if pages.size(output) + len(navigation) + 1 > READER_BYTE_LIMIT - 5_000_000:
+            raise ValueError("the site would come within 5 MB of READER_BYTE_LIMIT")
+        # No edits to the source site or to existing HTML. Include the link only for successful builds.
+        script.write_bytes(original + b"\n" + navigation)
+        validate(output)
+        return count, downloads
+    except Exception as error:
+        if pages is not None:
+            pages.remove(output)
+        if script.read_bytes() != original:
+            script.write_bytes(original)
+        print("::warning title=Yerushalmi pages skipped::" + type(error).__name__ + ": " + str(error), file=sys.stderr)
+        validate(output)  # Fail on real problems with the original reader.
+        return 0, 0
+
 
 def validate(output):
     for page in output.rglob('*.html'):
