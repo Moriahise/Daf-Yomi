@@ -1,0 +1,509 @@
+{
+ "work": "penei-moshe",
+ "masechet": "berakhot",
+ "perek": 1,
+ "teil": 3,
+ "template": {
+  "stand": "81750630",
+  "created": "2026-12-22",
+  "halakhot": [
+   "1:2",
+   "1:3",
+   "1:4"
+  ],
+  "comments": 60,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Berakhot",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "1:2:1:1": {
+   "he": "מתני' <b>משיכיר בין תכלת ללבן.</b> בין חוטי תכלת לחוטי לבן שבציצית:",
+   "h": "86180a75",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>From when one can distinguish between blue and white.</b> – Between the threads of blue (<i>tekhelet</i>) and the threads of white in the tzitzit.",
+   "note": ""
+  },
+  "1:2:1:2": {
+   "he": "<b>בין תכלת לכרתן.</b> כרתן כרישין פו\"רש בלעז וצבע התכלת קרוב לגוון כרתן:",
+   "h": "4f81bc23",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Between blue and leek-green.</b> – <i>Karatan</i> are leeks, <i>porro</i> in the vernacular; the color of <i>tekhelet</i> is close to the hue of leeks.",
+   "note": ""
+  },
+  "1:2:1:3": {
+   "he": "<b>עד הנץ החמה.</b> עד שעה שהחמה מתחלת לזרוח בראשי ההרים:",
+   "h": "883f5457",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Until sunrise.</b> – Until the time the sun begins to shine on the mountain tops.",
+   "note": ""
+  },
+  "1:2:1:4": {
+   "he": "<b>עד שלש שעות.</b> ביום עד סוף שעה שלישית שהוא רביע היום בזמן שהימים והלילות שוין ולעולם זמן ק\"ש הוא עד רביע היום בין שהימים ארוכים בין קצרים וכן הא דתנן לקמן תפלת השחר עד ד' שעות ביום היינו עד שליש היום ולפי ששליש היום הוא ד' שעות בזמן שהימים והלילות שוין נקט ד' שעות וכל מקום שנזכר במשנה כך וכך שעות ביום על דרך זה אתה צריך לחשוב ולדון:",
+   "h": "442c4a5f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Until three hours.</b> – Of the day: until the end of the third hour, which is a quarter of the day when days and nights are equal. The time of the Shema is always until a quarter of the day, whether the days are long or short. And likewise what we learn below, \"the morning prayer until four hours of the day,\" means until a third of the day; because a third of the day is four hours when days and nights are equal, it says four hours. Wherever \"such and such hours of the day\" is mentioned in the Mishnah, you must reckon and judge in this way.",
+   "note": ""
+  },
+  "1:2:1:5": {
+   "he": "<b>שכן דרך בני מלכים.</b> שאין עומדין ממטתן עד סוף שעה שלישית. ורחמנא דאמר ובקומך עד שעה שכל בני אדם עומדים ממטתן קאמר והלכ' כר' יהושע ומיהו לכתחל' צריך לכוון לקרות ק\"ש עם הנץ החמה כמו שהיו הותיקין עושים:",
+   "h": "c60fc537",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For such is the way of princes.</b> – Who do not rise from their beds until the end of the third hour. When the Merciful One says \"and when you rise up\" (Deuteronomy 6:7), He means until the time all people rise from their beds. The halakha follows Rabbi Yehoshua; nevertheless, in the first place one should aim to recite the Shema at sunrise, as the <i>vatikin</i> used to do.",
+   "note": ""
+  },
+  "1:2:1:6": {
+   "he": "<b>לא הפסיד.</b> כלומר לא הפסיד מלברך לפניה ולאחריה אלא אע\"פ שעברה עונתה קורא ומברך לפניה ולאחריה:",
+   "h": "8a75ad35",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He has not lost.</b> – That is, he has not lost the blessings before and after it; rather, although its time has passed, he recites it and says the blessings before and after it.",
+   "note": ""
+  },
+  "1:2:1:7": {
+   "he": "<b>כאדם שהוא קורא בתורה.</b> אע\"פ שלא יצא ידי חובת ק\"ש בעונתה יש לו קבול שכר כקורא בתורה:",
+   "h": "e65761e9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like a person who reads in the Torah.</b> – Although he has not fulfilled the obligation of the Shema at its time, he receives reward like one who reads in the Torah.",
+   "note": ""
+  },
+  "1:2:2:1": {
+   "he": "גמ' <b>כיני מתניתא.</b> כן צריך לפרש בין תכלת שבה שבציצית ללבן שבה כדמפרש ואזיל דמ\"ט דרבנן דכתיב וראיתם אותו מן הסמוך לו משובחין בציצית בין תכלת ללבן הסמוך לו לראותו אז הוא עונת ק\"ש:",
+   "h": "73112a16",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>So is the Mishnah.</b> – So one must explain it: between its blue – that of the tzitzit – and its white, as he goes on to explain. What is the Rabbis' reason? For it is written \"and you shall see it\" (Numbers 15:39): from what is next to it. Once one can discern in the tzitzit between the blue and the white next to it, to see it, then is the time of the Shema.",
+   "note": ""
+  },
+  "1:2:2:2": {
+   "he": "<b>כדי שיהא ניכר בין הצבועין.</b> ר\"א דריש וראיתם אותו דקאי על תכלת דלעיל מיניה ומשיכיר תכלת בין שאר הצבועין הקרובים לגוון תכלת:",
+   "h": "9eb29b8c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So that it be recognizable among the dyed colors.</b> – Rabbi Eliezer expounds \"and you shall see it\" as referring to the blue just before it: once one can recognize the blue among other dyed colors that are close to the hue of blue.",
+   "note": ""
+  },
+  "1:2:3:1": {
+   "he": "<b>וראיתם אותה אין כתיב כאן.</b> דהוה משמע דקאי על אותה מצוה:",
+   "h": "c5b3ed23",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And you shall see her\" is not written here.</b> – Which would have implied that it refers to the commandment (<i>mitzvah</i>, feminine).",
+   "note": ""
+  },
+  "1:2:4:1": {
+   "he": "אחרים אומרים וראיתם אותו משמע על האדם העומד לנגדו וסתם ראיה ד' אמות הויא וכדמפרש רב חסדא בהדא דאחרים באיזו חבירו מיירי:",
+   "h": "899b655e",
+   "temple": "",
+   "note_required": false,
+   "en": "\"Others say: 'and you shall see him'\" implies the person standing opposite him, and ordinary seeing is at four cubits; and as Rav Ḥisda explains, [according to] the Others, which fellow is meant.",
+   "note": ""
+  },
+  "1:2:4:2": {
+   "he": "<b>אם ברגיל.</b> חבירו הרגיל עמו אפי' רחוק כמה ממנו מכירו בראיה בעלמא ואם בשאינו רגיל שלא ראה אותו אפי' קרוב לו ביותר אינו מכירו ומאי משיכיר דקאמרי:",
+   "h": "72fce466",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If one who is familiar.</b> – His fellow who is familiar to him, even at a great distance he recognizes him at a mere glance; and if one who is not familiar, whom he has not seen, even very close to him he does not recognize him. So what is \"once he can recognize\" that they speak of?",
+   "note": ""
+  },
+  "1:2:4:3": {
+   "he": "<b>ואתי לקיצין.</b> לפעמים הוא בא והולך לו באכסניא הזה וזהו רגיל ואינו רגיל:",
+   "h": "2fa0f1cf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And comes at intervals.</b> – Sometimes he comes and goes at this inn; that is \"familiar and not familiar.\"",
+   "note": ""
+  },
+  "1:2:5:1": {
+   "he": "<b>לערוד.</b> חמור הבר:",
+   "h": "a830108f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A wild ass.</b> – The wild donkey.",
+   "note": ""
+  },
+  "1:2:5:2": {
+   "he": "<b>הוא בעי מימר.</b> רב חסדא דמפרש לעיל להא דאחרים הוא היה מפרש ג\"כ להך פלוגתא דתנאי דפליגי בפלוגתא דר\"א ורבנן במתני':",
+   "h": "a189dcc9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He wants to say.</b> – Rav Ḥisda, who explained above the [view] of the Others, also explained this dispute of Tannaim, that they disagree in the dispute of Rabbi Eliezer and the Rabbis in the Mishnah.",
+   "note": ""
+  },
+  "1:2:5:3": {
+   "he": "<b>מן מר.</b> מאן דאמר בין זאב לכלב וכו' ס\"ל כמאן דאמר בין תכלת לכרתן דצריך שיאור היום ביותר כדי שיכיר בין הצבע הקרוב כמעט לצבע אחר וזהו השיעור בעצמו משיכיר בין זאב לכלב או בין החמור לערוד:",
+   "h": "cef9800d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The one who says.</b> – The one who says \"between a wolf and a dog, etc.\" holds like the one who says \"between blue and leek-green,\" that the day must be quite light in order to distinguish between a color and another color almost close to it; and that is the very measure of \"once one can distinguish between a wolf and a dog, or between a donkey and a wild ass.\"",
+   "note": ""
+  },
+  "1:2:5:4": {
+   "he": "<b>ומאן דאמר כדי שיהא אדם רחוק וכו'.</b> ס\"ל כמ\"ד בין תכלת ללבן שהוא יותר קודם שבמעט אורה יכול להבחין ביניהם וכן להכיר חבירו הרגיל ואינו רגיל ברחוק ד' אמות:",
+   "h": "39af5229",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the one who says: so that a person be distant, etc.</b> – Holds like the one who says \"between blue and white,\" which is earlier, for with a little light one can distinguish between them; and likewise to recognize one's fellow, familiar and not familiar, at a distance of four cubits.",
+   "note": ""
+  },
+  "1:2:5:5": {
+   "he": "<b>יראוך עם שמש.</b> מוראך והיינו ק\"ש שהם מקבלין עליהם מלכות שמים עם שמש עם הנץ החמה:",
+   "h": "e64be5b2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"They will fear You with the sun\" (Psalms 72:5).</b> – Your fear, that is the Shema, in which they accept upon themselves the kingdom of Heaven \"with the sun\" – at sunrise.",
+   "note": ""
+  },
+  "1:2:5:6": {
+   "he": "<b>היו משכימין.</b> מעט קודם הנץ החמה כדי שיסמכו לה התפילה עם הנץ החמה:",
+   "h": "7cf6f42e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They would rise early.</b> – A little before sunrise, so as to join the prayer to it at sunrise.",
+   "note": ""
+  },
+  "1:2:6:1": {
+   "he": "<b>תני.</b> בתוספתא פ\"ק והתם קאמר שהיו עוסקין בצרכי ציבור:",
+   "h": "c07c3407",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – In the Tosefta, chapter one; and there it says that they were occupied with the needs of the community.",
+   "note": ""
+  },
+  "1:2:6:2": {
+   "he": "<b>שמא נתייאשו מק\"ש.</b> לפי שעסוקין במצות ופטורין מק\"ש:",
+   "h": "f2dd78e1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Perhaps they had given up on the Shema.</b> – Because they were occupied with commandments and exempt from the Shema.",
+   "note": ""
+  },
+  "1:2:6:3": {
+   "he": "<b>וכבר היתה החמה על ראשי ההרים.</b> כשקראו הם:",
+   "h": "385b1814",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the sun was already on the mountain tops.</b> – When they recited.",
+   "note": ""
+  },
+  "1:2:7:1": {
+   "he": "<b>מטפטפת.</b> מתחלת לזרוח:",
+   "h": "4ca5af87",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Dripping.</b> – Beginning to shine.",
+   "note": ""
+  },
+  "1:2:7:2": {
+   "he": "<b>הלכה כר' יהושע בשוכח.</b> אם שכח לקרותה בהנץ החמה יכול לקרותה עד ג' שעות כר' יהושע:",
+   "h": "d442c865",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The halakha follows Rabbi Yehoshua for one who forgot.</b> – If he forgot to recite it at sunrise, he may recite it until three hours, like Rabbi Yehoshua.",
+   "note": ""
+  },
+  "1:2:7:3": {
+   "he": "<b>מגיב ליה חבריה.</b> השיב לו חבירו וכי שייך לומר הלכה בשוכח ולא היה לך לומר אלא אם שכח קורא כר' יהושע:",
+   "h": "9622438a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His colleague answered him.</b> – His colleague replied: can one say \"halakha\" for one who forgot? You should only have said \"if he forgot, he recites according to Rabbi Yehoshua.\"",
+   "note": ""
+  },
+  "1:2:7:4": {
+   "he": "<b>כך היא הלכה.</b> אלא אימא כך היא הלכה כר' יהושע ואפי' לכתחילה ולא אמרו בשוכח אלא כדי לזרז אח האדם שיהא קורא בעונתה בהנץ החמה שהיא למצוה מן המובחר:",
+   "h": "77927cb9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So is the halakha.</b> – Rather say: so is the halakha, according to Rabbi Yehoshua, even in the first place; and they said \"for one who forgot\" only to urge a person to recite it at its time, at sunrise, which is the choicest way of the commandment.",
+   "note": ""
+  },
+  "1:2:8:1": {
+   "he": "<b>תמן תנינן.</b> פ\"ק דשבת מפסיקין לק\"ש וכו' ומפרשי הכי אמוראי מ\"ט:",
+   "h": "83936fb0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we have learned.</b> – Chapter one of Shabbat: \"One interrupts for the Shema, etc.\"; and the Amoraim explain why.",
+   "note": ""
+  },
+  "1:2:8:2": {
+   "he": "<b>תפילה אינה ד\"ת.</b> אלא מדרבנן:",
+   "h": "9a394f63",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Prayer is not a Torah matter.</b> – But rabbinic.",
+   "note": ""
+  },
+  "1:2:8:3": {
+   "he": "<b>קשייתה.</b> הקשיתו לפני ר' יוסי דאפי' תימר דק\"ש כולה אינה צריכה כוונה ולפיכך קאמרת דמפסיקין וקורין ואע\"פ שטרוד הוא ואינו יכול לכוון מי לא מודית דמיהת ג' פסוקים הראשונים צריכין הן כוונה והרי אינו יכול לכוון:",
+   "h": "3861beab",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I raised a difficulty.</b> – I raised it before Rabbi Yose: even if you say that the whole Shema does not require intention – and therefore you say that one interrupts and recites, even though he is preoccupied and cannot concentrate – do you not agree that at least the first three verses require intention? Yet he cannot concentrate!",
+   "note": ""
+  },
+  "1:2:8:4": {
+   "he": "<b>מן גו דאינון ציבחר.</b> מתוך שהן מועט יכול לכוון דעתו אף שהוא טרוד:",
+   "h": "6656f415",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Since they are few.</b> – Since they are few, he can direct his mind even though he is preoccupied.",
+   "note": ""
+  },
+  "1:2:9:1": {
+   "he": "<b>כגון אנו שעסוקין בתלמוד תורה.</b> תמיד ואין אנו מפסיקין לדברים אחרים:",
+   "h": "74a1d190",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Such as we, who are occupied with the study of Torah.</b> – Constantly, and we do not interrupt for other things.",
+   "note": ""
+  },
+  "1:2:9:2": {
+   "he": "<b>דין כדעתיה וכו'.</b> ואזלו לטעמייהו ר' יוחנן דקאמר הלואי שיתפלל אדם כל היום אלמא חשיבא ליה תפילה מתלמוד תורה והלכך הוא דקאמר דמפסיקין לתפילה ואפי' מת\"ת:",
+   "h": "a2e08d22",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one follows his view, etc.</b> – They follow their reasoning. Rabbi Yoḥanan, who says \"would that a person pray all day,\" hence regards prayer as more important than the study of Torah; therefore he says that one interrupts for prayer, even from the study of Torah.",
+   "note": ""
+  },
+  "1:2:9:3": {
+   "he": "<b>וחד דעביד ליה כל צורכיה.</b> ולהתפלל בו גם על צורכיו ולא בפה הזה שהוא יגע בתורה אלמא חשיבא ליה תלמוד תורה יותר מן התפילה:",
+   "h": "343230ba",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one that would do all his needs.</b> – And to pray with it also for his needs, and not with this mouth that toils in Torah. Hence he regards the study of Torah as more important than prayer.",
+   "note": ""
+  },
+  "1:2:9:4": {
+   "he": "<b>חזר ואמר.</b> דלא היא ואין להרהר אחר מדותיו של הקב\"ה שברא לאדם פה אחד דמה עכשיו כשהפה אחד הוא אין העולם יכול להתקיים מלשון הרע שלו אם היו לו שתי פיות עאכ\"ו:",
+   "h": "76d731fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He retracted and said.</b> – That it is not so, and one must not question the ways of the Holy One, blessed be He, who created a person with one mouth. For now, when there is one mouth, the world cannot survive its evil speech; if he had two mouths, all the more so!",
+   "note": ""
+  },
+  "1:2:9:5": {
+   "he": "<b>אתיא דר' יוחנן כר\"ח בן עקביא.</b> דס\"ל כותבי ספרים שהן כעוסקין בתורה ומפסיקין גם לתפילה:",
+   "h": "bc037438",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yoḥanan's [view] goes like Rabbi Ḥanina ben Akavya.</b> – Who holds that scribes, who are like those occupied with Torah, interrupt even for prayer.",
+   "note": ""
+  },
+  "1:2:9:6": {
+   "he": "<b>דתני.</b> בתוספתא פ\"ק:",
+   "h": "78081e55",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For it is taught.</b> – In the Tosefta, chapter one.",
+   "note": ""
+  },
+  "1:2:9:7": {
+   "he": "<b>ולא מודי.</b> וכי לא מודי רשב\"י שמפסיקין מד\"ת לעשות המצוה ולקיימה בזמנה כגון סוכה ולולב וכיוצא בהן והרי עיקר הלימוד הוא על מנת לעשות וא\"כ אמאי לא הפסיק כדי לקיים מצות קריאת שמע:",
+   "h": "4adf2362",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And does he not agree?</b> – Does Rabbi Shimon bar Yoḥai not agree that one interrupts words of Torah to perform a commandment and fulfill it at its time, such as sukkah and lulav and the like? Surely the essence of study is in order to do. If so, why did he not interrupt in order to fulfill the commandment of the Shema?",
+   "note": ""
+  },
+  "1:2:9:8": {
+   "he": "<b>זהו שינון.</b> משום דמצות ק\"ש שינון ודיבור הוא ואין מבטלין דיבור הלימוד מפני לימוד אחר:",
+   "h": "cdd751b4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This is recitation.</b> – Because the commandment of the Shema is recitation and speech, and one does not set aside the speech of study for another study.",
+   "note": ""
+  },
+  "1:2:9:9": {
+   "he": "<b>והא תנינן וכו'.</b> ומשמע הא ק\"ש בעונתה חביבה יותר מד\"ת ומשני היא היא כלומר לר\"ש היא היא כדאמר ר' יודן לפי שהיה ר\"ש תדיר בד\"ת ולפיכך אין ק\"ש בעונתה חביבה יותר מד\"ת וכי קתני במתני' לשאר כל אדם הוא דקאמר:",
+   "h": "726ac62a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But we have learned, etc.</b> – Which implies that the Shema at its time is more beloved than words of Torah. He answers: \"it is the same\"; that is, for Rabbi Shimon it is the same, as Rabbi Yudan said: because Rabbi Shimon was constantly in words of Torah, therefore the Shema at its time is not more beloved than words of Torah; and when the Mishnah teaches [so], it speaks of all other people.",
+   "note": ""
+  },
+  "1:2:9:10": {
+   "he": "<b>א\"ר אבא מרי.</b> בלאו הכי ל\"ק דלא תנינן אלא כאדם שהוא קורא בתורה והיינו מקרא ותידוק מינה הא בעונתה כמשנה היא וא\"כ ר\"ש שהיה לומד במשנה א\"צ להפסיק אפי' בעונתה:",
+   "h": "bea65588",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Abba Mari said.</b> – In any case there is no difficulty, for we learned only \"like a person who reads in the Torah,\" that is, Scripture; and infer from it that at its time it is like Mishnah. If so, Rabbi Shimon, who studied Mishnah, need not interrupt even at its time.",
+   "note": ""
+  },
+  "1:2:9:11": {
+   "he": "<b>ר\"ש בן יוחי כדעתיה.</b> דאמר לקמן פ' כל כתבי העוסק במקרא מדה שאינה מדה היא ואינו כעוסק במשנה:",
+   "h": "2e3e89a1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Shimon bar Yoḥai follows his view.</b> – For he says below, in the chapter \"All sacred writings\" (Shabbat chapter sixteen): one who occupies himself with Scripture – it is a quality that is not a quality, and he is not like one who occupies himself with Mishnah.",
+   "note": ""
+  },
+  "1:2:9:12": {
+   "he": "<b>ורבנן עבדי מקרא כמשנה.</b> והלכך לא מפרשי להמתני' כר\"ש ומפסיקין לק\"ש מד\"ת:",
+   "h": "83b6c21e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Rabbis treat Scripture like Mishnah.</b> – Therefore they do not explain the Mishnah like Rabbi Shimon, and one interrupts words of Torah for the Shema.",
+   "note": ""
+  },
+  "1:3:1:1": {
+   "he": "מתני' <b>יטו.</b> על צדיהם דכתיב בשכבך דרך שכיבה:",
+   "h": "b4c15a3a",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>They should recline.</b> – On their sides, for it is written \"when you lie down\" – in the manner of lying down.",
+   "note": ""
+  },
+  "1:3:1:2": {
+   "he": "<b>יעמדו.</b> דכתיב ובקומך דרך קימה:",
+   "h": "01ede7f0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They should stand.</b> – For it is written \"and when you rise up\" – in the manner of rising.",
+   "note": ""
+  },
+  "1:3:1:3": {
+   "he": "<b>כדרכן.</b> בין בקימה בין בישיבה בין בשכיבה בין בהליכה:",
+   "h": "671e5324",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In their own way.</b> – Whether standing, sitting, lying down or walking.",
+   "note": ""
+  },
+  "1:3:2:1": {
+   "he": "גמ' <b>הא דב\"ה מקיימין תרין קריא.</b> דידהו וקרא דב\"ש אלא דב\"ש מה מקיימין קרא דב\"ה:",
+   "h": "22cae46c",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Beit Hillel uphold two verses.</b> – Their own, and the verse of Beit Shammai; but Beit Shammai – how do they uphold the verse of Beit Hillel?",
+   "note": ""
+  },
+  "1:3:2:2": {
+   "he": "<b>בשבתך בביתך פרט לעוסקים במצות.</b> דמשמע בשבת דידך שאתה עוסק בדברי רשות:",
+   "h": "aba28e8f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"When you sit in your house\" – excluding those occupied with commandments.</b> – For it implies \"your sitting,\" in which you are occupied with optional matters.",
+   "note": ""
+  },
+  "1:3:2:3": {
+   "he": "<b>ובלכתך בדרך פרט לחתנים.</b> דמשמע בלכת דידך שאתה טרוד בדבר רשות פרט לחתן שטרוד במצוה:",
+   "h": "a086ba6e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And when you walk on the way\" – excluding bridegrooms.</b> – For it implies \"your walking,\" in which you are preoccupied with an optional matter; excluding a bridegroom, who is preoccupied with a commandment.",
+   "note": ""
+  },
+  "1:4:1:1": {
+   "he": "מתני' <b>אמר ר' טרפון וכו' כדיי היית.</b> ראוי היית ליהרג ואם היית מת היית מתחייב בנפשך:",
+   "h": "462ea17a",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Rabbi Tarfon said, etc. You would have deserved it.</b> – You deserved to be killed, and had you died, you would have been liable for your own life.",
+   "note": ""
+  },
+  "1:4:1:2": {
+   "he": "גמ' <b>חברייא בשם ר' יוחנן וכו'.</b> גרסינן להא פ' י\"א דסנהדרין הלכה ד' ובפ\"ב דע\"ז דודים ד\"ס לד\"ת כלומר קרובים הן לד\"ת וחביבים הן כד\"ת:",
+   "h": "ea63e4ca",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>The colleagues in the name of Rabbi Yoḥanan, etc.</b> – We read this in chapter eleven of Sanhedrin, halakha four, and in chapter two of Avodah Zarah: \"the words of the scribes are kin (<i>dodim</i>) to the words of Torah\" – that is, they are close to the words of Torah and as beloved as the words of Torah.",
+   "note": ""
+  },
+  "1:4:2:1": {
+   "he": "<b>וחכך כיין הטוב.</b> חכך של סופרים כיין הטוב של תורה:",
+   "h": "ce426454",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And your palate like the best wine\" (Song of Songs 7:10).</b> – The palate of the scribes is like the good wine of the Torah.",
+   "note": ""
+  },
+  "1:4:2:2": {
+   "he": "<b>כי טובים דודיך.</b> דברי סופרים הקרובים לד\"ת וחביבים יותר מיינה של תורה:",
+   "h": "7d9c325b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"For your love (<i>dodekha</i>) is better\" (Song of Songs 1:2).</b> – The words of the scribes, which are close to the words of Torah, are more beloved than the wine of the Torah.",
+   "note": ""
+  },
+  "1:4:3:1": {
+   "he": "<b>יש בהן קולין.</b> כלומר לפעמים תמצא בהן יותר קולא מד\"ס שהן חמורין לעולם כדקתני במתני' דסנהדרין ומייתי לקמיה:",
+   "h": "c0f9a8a3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Some of them are lenient.</b> – That is, sometimes you will find more leniency in them than in the words of the scribes, which are always stringent, as taught in the Mishnah of Sanhedrin, which he brings next.",
+   "note": ""
+  },
+  "1:4:3:2": {
+   "he": "<b>דכתיב אל תטיפו יטיפון.</b> מקרא הוא במיכה שהנביא אמרה הם בשם ה' שראוי למנוע מהן דברי נביאות הואיל ואינם משגיחין ומבזין דבריו כמו שאמר אל תטיפו יטיפון לא יטיפו לאלה לא יסג כלימות לפי שאינם חפצים אלא בדברי שקר וכזב כמו שמסיים שם לו איש הלך רוח ושקר כזב אטיף לך ליין ולשכר והיה מטיף העם הזה ולפיכך צוה השם למנוע דברי נביאות מהם אבל בדברי הזקנים לא מצינו כן אלא אף ע\"פ שאינם משגיחים אמרה תורה והגידו לך את דבר המשפט וענש להממרים ואינם שומעין לדבריהם הרי חמורים הם דברי זקינים מדברי נביאים:",
+   "h": "d06b57c6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For it is written \"Do not preach – they preach\" (Micah 2:6).</b> – It is a verse in Micah: the prophet says that they [say] in the Lord's name that it is fitting to withhold from them words of prophecy, since they pay no heed and despise His words, as he said: \"'Do not preach,' they preach; they shall not preach to these; reproaches shall not cease\" – because they desire only words of falsehood and deceit, as he concludes there: \"If a man walking in wind and falsehood lies: 'I will preach to you of wine and strong drink,' he would be the preacher of this people\" (Micah 2:11). Therefore the Lord commanded to withhold words of prophecy from them. But with the words of the elders we do not find so; rather, even if they pay no heed, the Torah said \"and they shall tell you the word of judgment\" (Deuteronomy 17:9) and punished those who rebel and do not listen to their words. Thus the words of the elders are more stringent than the words of prophets.",
+   "note": ""
+  },
+  "1:4:3:3": {
+   "he": "<b>פלימנטרין.</b> הבא בשליחות המלך לעשות ולפקח על דבר פרטי נקרא פלימאנטרוס בלשון רומי:",
+   "h": "7288ccf5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Palmantarin</i>.</b> – One who comes on the king's mission to carry out and supervise a particular matter is called a <i>palmantaros</i> in the Roman language.",
+   "note": ""
+  },
+  "1:4:3:4": {
+   "he": "<b>סמנטרין.</b> סימן כתב ואות מהמלך:",
+   "h": "6aadc23a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Samantarin</i>.</b> – A written sign and token from the king.",
+   "note": ""
+  },
+  "1:4:3:5": {
+   "he": "<b>ברם הכא ע\"פ התורה אשר יורוך.</b> אשר הם אומרים כך ציותה התורה מבלתי אות וסימן תאמין להם:",
+   "h": "4596b8e6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But here: \"according to the Torah which they shall teach you\" (Deuteronomy 17:11).</b> – When they say \"so the Torah commanded,\" believe them without a sign or token.",
+   "note": ""
+  },
+  "1:4:4:1": {
+   "he": "<b>הדא דתימר.</b> דעבדינן כב\"ה משיצא בת קול כדלקמן:",
+   "h": "15fe23d9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What you say.</b> – That we act according to Beit Hillel, is from when the heavenly voice went forth, as below.",
+   "note": ""
+  },
+  "1:4:4:2": {
+   "he": "<b>הדין דתימר.</b> להא דאמרן הרוצה להחמיר וכו' או כקולי וכחומרי ב\"ש עושה עד שלא יצאת בת קול שהלכה כב\"ה לעולם:",
+   "h": "bbc47dd0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This that you say.</b> – This that we said, \"one who wants to be stringent, etc.\" – or acts according to the leniencies and stringencies of Beit Shammai – was before the heavenly voice went forth that the halakha always follows Beit Hillel.",
+   "note": ""
+  },
+  "1:4:4:3": {
+   "he": "<b>ביבנה.</b> כשהיו סנהדרין קבועין ביבנה:",
+   "h": "c8c7fda4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In Yavne.</b> – When the Sanhedrin was established in Yavne.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

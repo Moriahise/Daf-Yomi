@@ -1,0 +1,812 @@
+{
+ "work": "penei-moshe",
+ "masechet": "berakhot",
+ "perek": 1,
+ "teil": 4,
+ "template": {
+  "stand": "89f6ea9b",
+  "created": "2026-12-22",
+  "halakhot": [
+   "1:5",
+   "1:6"
+  ],
+  "comments": 98,
+  "temple_notes": 2,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Berakhot",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "1:5:1:1": {
+   "he": "מתני' <b>בשחר מברך שתים לפניה.</b> יוצר אור ואהבה:",
+   "h": "37ae7aed",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>In the morning he says two blessings before it.</b> – <i>Yotzer Or</i> and <i>Ahavah</i>.",
+   "note": ""
+  },
+  "1:5:1:2": {
+   "he": "<b>ואחת לאחריה.</b> אמת ויציב:",
+   "h": "f0308b50",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one after it.</b> – <i>Emet ve-Yatziv</i>.",
+   "note": ""
+  },
+  "1:5:1:3": {
+   "he": "<b>ובערב מברך שתים לפניה.</b> מעריב ערבים ואהבת עולם ושתים לאחריה אמת ואמונה והשכיבנו:",
+   "h": "f8bb1f7f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And in the evening he says two blessings before it.</b> – <i>Ma'ariv Aravim</i> and <i>Ahavat Olam</i>; and two after it, <i>Emet ve-Emunah</i> and <i>Hashkivenu</i>.",
+   "note": ""
+  },
+  "1:5:1:4": {
+   "he": "<b>אחת ארוכה ואחת קצרה.</b> אשתים שלפניה קאי בין בשחרית בין בערבית ארוכה היא שפותחת בברוך וחותמת בברוך וזהו יוצר אור וכן מעריב ערבים. קצרה היא אהבה בשחרית ובערבית שחותמת בברוך ואינה פותחת בברוך:",
+   "h": "144387ec",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One long and one short.</b> – This refers to the two before it, both in the morning and in the evening. The long one is the one that opens with \"Blessed\" and closes with \"Blessed,\" namely <i>Yotzer Or</i>, and likewise <i>Ma'ariv Aravim</i>. The short one is <i>Ahavah</i>, in the morning and in the evening, which closes with \"Blessed\" but does not open with \"Blessed.\"",
+   "note": ""
+  },
+  "1:5:1:5": {
+   "he": "<b>מקום שאמרו להאריך.</b> לפתוח ולחתום בברוך:",
+   "h": "008f86ab",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Where they said to lengthen.</b> – To open and close with \"Blessed.\"",
+   "note": ""
+  },
+  "1:5:1:6": {
+   "he": "<b>אינו רשאי לקצר.</b> שלא לפתוח או שלא לחתום:",
+   "h": "0a555788",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He may not shorten.</b> – By not opening or not closing.",
+   "note": ""
+  },
+  "1:5:1:7": {
+   "he": "<b>לקצר.</b> שלא לפתוח בברוך או שלא לחתום אינו רשאי להאריך לפתוח בברוך או לחתום:",
+   "h": "f600e9f9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To shorten.</b> – [Where they said] not to open with \"Blessed\" or not to close, he may not lengthen by opening with \"Blessed\" or closing.",
+   "note": ""
+  },
+  "1:5:1:8": {
+   "he": "<b>לחתום.</b> אקצרה קאי דמקום שאמרו לחתום בברוך ולא לפתוח אינו רשאי לשנות שלא לחתום ולפתוח בברוך:",
+   "h": "0e3e3eaa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To close.</b> – This refers to the short one: where they said to close with \"Blessed\" and not to open, he may not change by not closing and opening with \"Blessed.\"",
+   "note": ""
+  },
+  "1:5:1:9": {
+   "he": "<b>ושלא לחתום.</b> מקום שאמרו שלא לחתום כגון ברכת הפירות וברכת המצות אינו רשאי לחתום:",
+   "h": "7cf780b4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And not to close.</b> – Where they said not to close, such as the blessing over fruits and the blessing over commandments, he may not close.",
+   "note": ""
+  },
+  "1:5:2:1": {
+   "he": "גמ' <b>שתהא הגיית היום והלילה שוין.</b> ולפיכך תיקנו בשחר שתים לפניה ואחת לאחריה וג' פרשיות של ק\"ש הרי שלש ג\"כ ובערבית לחד מ\"ד לקמן שאין אומרים כי אם ב' פרשיות של ק\"ש תיקנו שתים לפניה ושתים לאחריה ובזה היום והלילה שוין:",
+   "h": "e993fbf8",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>That the recitation of day and night be equal.</b> – Therefore they instituted in the morning two before it and one after it, and the three sections of the Shema – thus three as well; and in the evening, according to one opinion below that only two sections of the Shema are said, they instituted two before it and two after it. Thereby day and night are equal.",
+   "note": ""
+  },
+  "1:5:2:2": {
+   "he": "<b>על שם שבע ביום הללתיך.</b> ר' יהושע בן לוי טעמא דכל הברכות הללו קאמר דשחרית ודערבית:",
+   "h": "b779dfe3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of \"Seven times a day I praise You\" (Psalms 119:164).</b> – Rabbi Yehoshua ben Levi gives the reason for all these blessings, of the morning and of the evening.",
+   "note": ""
+  },
+  "1:5:2:3": {
+   "he": "<b>כל המקיים שבע ביום הללתיך.</b> וקורא ק\"ש עם ברכותיה שלפניה ושלאחריה בשחרית ובערבית:",
+   "h": "550181b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whoever fulfills \"Seven times a day I praise You.\"</b> – And recites the Shema with its blessings before and after it in the morning and in the evening.",
+   "note": ""
+  },
+  "1:5:3:1": {
+   "he": "<b>מפני מה קורין שתי פרשיות הללו בכל יום.</b> שמע והיה אם שמוע שאומרין אותן בבקר ובערב דאלו פ' ויאמר פלוגתא היא לקמן בפרקין אם מזכירין יציאת מצרים בלילות:",
+   "h": "fc01306c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Why does one recite these two sections every day?</b> – <i>Shema</i> and <i>Ve-hayah im shamoa</i>, which are said morning and evening; for the section <i>Vayomer</i> is disputed below in our chapter, whether one mentions the Exodus at night.",
+   "note": ""
+  },
+  "1:5:3:2": {
+   "he": "<b>מפני שעשרת הדברות כלולין בהן.</b> כדמפרש ואזיל דבפסוק ראשון כלולין ב' דברות הראשונות אנכי ולא יהיה לך וכן כולן בכל הג' פרשיות ורובן בב' פרשיות הראשונות הן. והנכון דגרסי' מפני מה קורין ג' פרשיות הללו וכאידך מ\"ד:",
+   "h": "e1d821f3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because the Ten Commandments are included in them.</b> – As he goes on to explain: in the first verse are included the first two commandments, \"I am\" and \"You shall have no [other gods]\"; and likewise all of them in the three sections, most of them in the first two sections. The correct reading is \"Why does one recite these three sections,\" as with the other opinion.",
+   "note": ""
+  },
+  "1:5:3:3": {
+   "he": "<b>למען תזכרו.</b> ועשיתם את כל מצותי וזו היא מצות שבת כדדריש רבי:",
+   "h": "f51acf66",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"That you may remember\" (Numbers 15:40).</b> – \"And do all My commandments\"; and this is the commandment of the Sabbath, as Rabbi expounds.",
+   "note": ""
+  },
+  "1:5:3:4": {
+   "he": "<b>כבד את אביך ואת אמך.</b> למען יאריכון ימיך וזהו נרמז בפסוק למען ירבו ימיכם וימי בניכם שאם תקיימו מצוה זו ירבו ימיכם וכן ימי בניכם אם הם יקיימו:",
+   "h": "b9b03ed2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Honor your father and your mother.\"</b> – \"That your days may be long\" (Exodus 20:12); and this is hinted in the verse \"that your days and the days of your children may be multiplied\" (Deuteronomy 11:21): if you fulfill this commandment your days will be multiplied, and likewise the days of your children, if they fulfill it.",
+   "note": ""
+  },
+  "1:5:3:5": {
+   "he": "<b>כתיב תנה בני לבך לי ועיניך.</b> דריש ועיניך אדלעיל שאם תתן לי לבך ועיניך אז דרכי תצרנה כדמסיים אמר הקב\"ה וכו':",
+   "h": "83673398",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is written: \"My son, give me your heart, and let your eyes [observe my ways]\" (Proverbs 23:26).</b> – He expounds \"and your eyes\" with what precedes: if you give Me your heart and your eyes, then \"my ways they will observe,\" as he concludes, \"the Holy One, blessed be He, said, etc.\"",
+   "note": ""
+  },
+  "1:5:3:6": {
+   "he": "<b>וכתיב וה' אלהים אמת.</b> כלומר אחר שיאמר אלהיכם צריך לומר אמת ולא יפסיק כדכתיב וה' אלהים אמת ובכאן נרמז שלא יעיד שקר כ\"א אמת כמו שהקב\"ה הוא אמת וכדמסיים ר' לוי לקמיה ואיידי דדריש מלת אמת מייתי נמי להאי דר' בון דדריש בפ\"ק דסנהדרין הלכה א' על הא דאמר התם חותמו של הקב\"ה אמת ומהו אמת. ולמה חותמו אמת א\"ר בון שהוא אלהים חיים ומלך עולם ונוטריקון של אמת אלהים מלך תמיד:",
+   "h": "05f2fd6c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is written: \"But the Lord God is truth\" (Jeremiah 10:10).</b> – That is, after saying \"your God\" one must say \"true\" and not interrupt, as it is written \"but the Lord God is truth.\" Here it is hinted that one must not testify falsely but only truth, just as the Holy One, blessed be He, is truth, as Rabbi Levi concludes next. And since he expounds the word \"truth,\" he also brings this [statement] of Rabbi Bun, who expounds in chapter one of Sanhedrin, halakha one, on what is said there, \"the seal of the Holy One, blessed be He, is truth\": what is \"truth\"? Why is His seal truth? Rabbi Bun said: that He is the living God and eternal King. And the acronym of <i>emet</i> (truth) is <i>Elohim Melekh Tamid</i> (God, King forever).",
+   "note": ""
+  },
+  "1:5:3:7": {
+   "he": "<b>ביתך ולא בית חבירך.</b> ובזה נרמז כל הדבור לא תחמוד שאם חומד לבית חבירו סוף שיחמוד אשתו וכל אשר לו:",
+   "h": "3b6623df",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Your house,\" and not your fellow's house.</b> – Thereby the whole commandment \"You shall not covet\" is hinted: for if he covets his fellow's house, in the end he will covet his wife and all that he has.",
+   "note": ""
+  },
+  "1:5:4:1": {
+   "he": "<b>תמן תנינן.</b> פ\"ה דתמיד:",
+   "h": "1a36625f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – Chapter five of Tamid.",
+   "note": "The scene is the Chamber of Hewn Stone (<i>lishkat ha-gazit</i>) in the Temple Courtyard, on every morning of the year. After the lots for the morning service had been cast and the limbs of the <i>tamid</i> lamb laid on the ramp, the officer of the lots (<i>ha-memuneh</i>) told the priests \"Say one blessing,\" and they blessed, read the Ten Commandments and the three sections of the Shema, and blessed the people with three blessings – <i>Emet ve-Yatziv</i>, the <i>Avodah</i> and the Priestly Blessing (Mishnah Tamid 4:3–5:1). Then the lot for the incense was cast. The Gemara's question – which \"one blessing\" this was – depends on the hour: the east was already lit, but the sun had not yet risen, which is why it could not be <i>Yotzer ha-Me'orot</i> (1:5:6:1 below)."
+  },
+  "1:5:4:2": {
+   "he": "<b>זו ברכת תורה.</b> לפי שקורין בעשרת הדברות היו צריכין לברך ברכת התורה בתחילה:",
+   "h": "babea935",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That is the blessing over the Torah.</b> – Because they read the Ten Commandments, they had to say the blessing over the Torah first.",
+   "note": ""
+  },
+  "1:5:4:3": {
+   "he": "<b>זאת אומרת שאין הברכות של ק\"ש מעכבות.</b> שהרי לא בירכו ברכות שלפניה:",
+   "h": "772fc9e6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This says that the blessings of the Shema do not invalidate.</b> – For they did not say the blessings before it.",
+   "note": ""
+  },
+  "1:5:4:4": {
+   "he": "<b>אין מן הדא לית ש\"מ כלום.</b> דהיינו טעמא שלא היו מברכין ברכות ק\"ש משום שקורין בתחילה עשרת הדברות והן הן גופה של קריאת שמע כדלעיל ועל עשרת הדברות לא תיקנו ברכות וברכת התורה כבר בירכו והיינו כדרב מתנה וכו' כלומר שאם היו יכולין לקרות גם בגבולין לעשרת הדברות לא היו צריכין ג\"כ לברך ברכות ק\"ש אחרי כן שכבר יצאו בקריאת הדברות שנכללו בהן כל ג' פרשיות של ק\"ש:",
+   "h": "6d30f7e6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From this nothing can be learned.</b> – For this is the reason they did not say the blessings of the Shema: because they first read the Ten Commandments, and they are the very body of the Shema, as above; and for the Ten Commandments they did not institute blessings, and the blessing over the Torah they had already said. That is like [the statement of] Rav Matana, etc. That is, if they could have read the Ten Commandments in the provinces too, they would not have needed to say the blessings of the Shema afterwards either, for they would already have fulfilled [their obligation] by reading the Commandments, in which all three sections of the Shema are included.",
+   "note": ""
+  },
+  "1:5:5:1": {
+   "he": "<b>ר' חונה וכו'.</b> כלומר דמפרשי מפני מה בדין היה לקרות גם לפ' בלק ובלעם:",
+   "h": "243e0ce3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥuna, etc.</b> – That is, they explain why it would have been fitting to read the section of Balak and Bilam as well.",
+   "note": ""
+  },
+  "1:5:5:2": {
+   "he": "<b>מפני שכתיב בה שכיבה וקימה.</b> כרע שכב כארי וכלביא מי יקימנו ודמי לבשכבך ובקומך שהקב\"ה שומרנו בשכבנו ובקומנו לשכוב שלוים ושקטים כארי וכלביא ולפיכך היה בדין שיהו קורין ג\"כ פרשה זו אי לאו משום טורח צבור:",
+   "h": "c5e2f50a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because lying down and rising are written in it.</b> – \"He crouched, he lay down like a lion, and like a lioness – who shall rouse him?\" (Numbers 24:9); this resembles \"when you lie down and when you rise up,\" for the Holy One, blessed be He, guards us when we lie down and when we rise, to lie down at peace and tranquil like a lion and a lioness. Therefore it would have been fitting to read this section too, were it not for the burden on the community.",
+   "note": ""
+  },
+  "1:5:5:3": {
+   "he": "<b>יציאה ומלכות.</b> יציאת מצרים אל מוציאם ממצרים ומלכות ותרועת מלך בו:",
+   "h": "5bc47757",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Exodus and kingship.</b> – The Exodus: \"God who brought them out of Egypt\" (Numbers 23:22); and kingship: \"and the shout of a king is among them\" (Numbers 23:21).",
+   "note": ""
+  },
+  "1:5:5:4": {
+   "he": "<b>בתורה בנביאים ובכתובים.</b> מחסדי המקום עלינו שלא אבה לשמוע אל עצתם בנביאים עמי זכר נא מה יעץ בלק מלך מואב ומה ענה אותו בלעם בן בעור ובכתובים בנחמיה ביום ההוא נקרא בספר משה וגו' אשר לא יבא עמוני ומואבי וגו' כי לא קדמו וגו' וישכור עליו את בלעם לקללו ויהפוך אלהינו את הקללה לברכה:",
+   "h": "4bd47e6b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the Torah, in the Prophets and in the Writings.</b> – Of the kindnesses of the Omnipresent toward us, that He did not consent to listen to their counsel. In the Prophets: \"My people, remember now what Balak king of Moab counseled, and what Bilam son of Beor answered him\" (Micah 6:5). And in the Writings, in Nehemiah: \"On that day they read in the book of Moses, etc., that an Ammonite and Moabite shall not enter, etc., because they did not meet, etc., and hired Bilam against him to curse him; and our God turned the curse into a blessing\" (Nehemiah 13:1–2).",
+   "note": ""
+  },
+  "1:5:6:1": {
+   "he": "<b>מה בירכו וכו'.</b> כמו אמר מר הוא ופריך והלא לא בירכו יוצר המאורו' ומשני ר' שמואל מפני שעדיין לא יצאו המאורות שהיו משכימין מקודם ואיך תימר יוצר המאורות:",
+   "h": "5a478ed9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What did they bless, etc.</b> – Like \"the master said\" is it. He objects: but they did not say <i>Yotzer ha-Me'orot</i>! Rabbi Shmuel answers: because the luminaries had not yet come out, for they rose early before that; so how can you say <i>Yotzer ha-Me'orot</i>?",
+   "note": "The priests' recital in the Chamber of Hewn Stone came before sunrise because the morning service itself began in the dark: the ashes were removed at or before cockcrow, and the <i>tamid</i> was slaughtered as soon as the watchman on the roof announced that the east was lit \"as far as Hebron\" (Mishnah Tamid 1:2; 3:2; Yoma 3:1). The Shema in the Chamber followed directly after the limbs were laid on the ramp (Tamid 4:3), so the sun – the \"luminaries\" of <i>Yotzer ha-Me'orot</i> – had not yet risen. Rabbi Shmuel's answer shows how the Temple timetable determined which blessings the priests said."
+  },
+  "1:5:8:1": {
+   "he": "<b>צריך לברך.</b> ברכת התורה:",
+   "h": "9b0b56db",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He must bless.</b> – The blessing over the Torah.",
+   "note": ""
+  },
+  "1:5:8:2": {
+   "he": "<b>לאחר ק\"ש א\"צ לברך.</b> שכבר נפטר באהבה רבה:",
+   "h": "fe9a6f44",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>After the Shema he need not bless.</b> – For he has already been exempted by <i>Ahavah Rabbah</i>.",
+   "note": ""
+  },
+  "1:5:8:3": {
+   "he": "<b>והוא ששנה על אתר.</b> מיד דהואיל ואין ברכת אהבה רבה נתקנה על התורה אלא דמ\"מ פוטרת היא הלכך דוקא אם למד מיד אח\"כ:",
+   "h": "8fc2bfde",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided he studied on the spot.</b> – Immediately; for since the blessing <i>Ahavah Rabbah</i> was not instituted for the Torah, but nevertheless exempts, therefore [it does so] only if he studied immediately afterwards.",
+   "note": ""
+  },
+  "1:5:9:1": {
+   "he": "<b>כי מאחרים היו.</b> אנשי משמר הם היו משכימין וקורין שלא להפסיק בעבודה אבל אנשי מעמד והם ישראל הבאים לעמוד בשעת הקרבה והיו מסייעין אותם במה שהם יכולין מאחרין וקורין היו:",
+   "h": "de6e5544",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>For they were late.</b> – The men of the watch used to rise early and recite, so as not to interrupt the service; but the men of the <i>ma'amad</i> – they are the Israelites who came to stand at the time of the offering and helped them in what they could – were late and recited [late].",
+   "note": "Here the two groups in the Temple are contrasted. The \"men of the watch\" (<i>anshei mishmar</i>) were the priests of the week's watch, whose service started before dawn; they recited the Shema early so as not to interrupt the service. The \"men of the <i>ma'amad</i>\" were lay Israelites – along with Levites – attached to each of the twenty-four watches, who stood in the Courtyard as the representatives of all Israel while the daily offerings were brought, \"for how can a person's offering be brought while he is not standing over it?\" (Mishnah Ta'anit 4:2; Bavli Ta'anit 27a). Since they were not busy before dawn, they recited later in the morning, and the baraita warns that by then the time of the Shema may already have passed."
+  },
+  "1:5:9:2": {
+   "he": "<b>הוינן נפקינן לתעניתא.</b> כשגוזרין תענית על הציבור ומתוך שהיו מאחרין להתאסף היו קורין ק\"ש אחר ג' שעות ואע\"פ כן לא היה ר' יוחנן מוחה בידם:",
+   "h": "3ded378b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>We used to go out for the fast.</b> – When they decreed a fast on the community; and because they were slow to assemble, they recited the Shema after three hours, and nevertheless Rabbi Yoḥanan did not protest.",
+   "note": ""
+  },
+  "1:5:9:3": {
+   "he": "<b>והלא כבר קראו אותה בעונתה.</b> לצאת ידי חובת ק\"ש בזמנה ומה שהם קורין עכשיו אינו אלא כדי לעמוד בתפלה מתוך דברי תורה:",
+   "h": "0a6af4ba",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But had they not already recited it at its time?</b> – To fulfill the obligation of the Shema at its time; and what they recite now is only in order to stand in prayer from within words of Torah.",
+   "note": ""
+  },
+  "1:5:9:4": {
+   "he": "<b>מפני ההדיוטות.</b> שאינם יודעין שקראו מקודם לכן שלא יהיו אומרים שעכשיו הם קורין אותה בעונתה ויוצאין י\"ח אף לאחר ג' שעות:",
+   "h": "dea868a4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of the unlearned.</b> – Who do not know that they recited earlier, so that they should not say that now they are reciting it at its time and fulfill the obligation even after three hours.",
+   "note": ""
+  },
+  "1:5:10:1": {
+   "he": "<b>אלו ברכות וכו'.</b> תוספתא היא בפ\"ק:",
+   "h": "440114a0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>These are blessings, etc.</b> – It is a Tosefta in chapter one.",
+   "note": ""
+  },
+  "1:5:10:2": {
+   "he": "<b>אם תלמיד חכם הוא אם בור הוא.</b> אם מאריך הוא במקום שאינו ראוי להאריך:",
+   "h": "351ad68b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whether he is a Torah scholar or an ignoramus.</b> – If he lengthens where it is not fitting to lengthen.",
+   "note": ""
+  },
+  "1:5:10:3": {
+   "he": "<b>ברכת המזון.</b> ברכת היין על הכוס:",
+   "h": "e1a65760",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The blessing over food.</b> – The blessing over wine on the cup.",
+   "note": ""
+  },
+  "1:5:10:4": {
+   "he": "<b>הא כל שאר הברכות אדם מאריך.</b> בתמיה והיכי קתני אלו ברכות שמקצרין בהן דמשמע דהני דוקא וכי שאר כל הברכות מאריכין בהן:",
+   "h": "b79304a4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So with all other blessings a person lengthens?</b> – In astonishment. How can it teach \"these are the blessings in which one is brief,\" implying only these? Does one lengthen in all other blessings?",
+   "note": ""
+  },
+  "1:5:10:5": {
+   "he": "<b>אמר חזקיה מן מה דתני וכו'.</b> כלומר על כרחך לאו דוקא קתני בתוספתא אלו ברכות שמקצרין בהן שהרי ממה דתני בברייתא המאריך במקום שלא הוזכר בהדיא להאריך ה\"ז מגונה והמקצר ה\"ז משובח א\"כ ש\"מ שאין זה כלל במה שאמרו אלו ברכות שמקצרין בהן ולאו דוקא הוא:",
+   "h": "8234a55e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Ḥizkiya said: from what is taught, etc.</b> – That is, perforce the Tosefta does not teach precisely \"these are the blessings in which one is brief.\" For from what is taught in the baraita – \"one who lengthens,\" where it is not explicitly mentioned to lengthen, \"is to be censured, and one who is brief is to be praised\" – it follows that what they said, \"these are the blessings in which one is brief,\" is not a rule and is not precise.",
+   "note": ""
+  },
+  "1:5:10:6": {
+   "he": "<b>בגואל ישראל בתענית.</b> כמו ששנינו בפ\"ב דתענית שמתחיל להאריך בגואל ישראל ומוסיף עוד שש ברכות זכרונות ושופרות וכו' והיינו דקא מתמה הא בשש שהוא מוסיף אינו מאריך והלא מאריכין בהם כדקתני התם:",
+   "h": "1fab5da6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Go'el Yisrael</i> on a fast.</b> – As we learned in chapter two of Ta'anit: he begins to lengthen in <i>Go'el Yisrael</i> and adds a further six blessings – <i>Zikhronot</i>, <i>Shofarot</i>, etc. That is why he wonders: so in the six that he adds he does not lengthen? But one does lengthen in them, as is taught there.",
+   "note": ""
+  },
+  "1:5:10:7": {
+   "he": "<b>א\"ר יוסה.</b> רבותא קמ\"ל דאפי' בגואל ישראל שהיא מעין י\"ח שלא תאמר וכו' לפום כן צריך למימר שאף בגואל ישראל עצמו מאריכין בתענית מי שענה את אברהם אבינו בהר המוריה וכו. ומסיים בא\"י גואל ישראל:",
+   "h": "9029ec3f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose said.</b> – It teaches us a novelty: even in <i>Go'el Yisrael</i>, which is of the Eighteen [Blessings], lest you say, etc. Therefore it was necessary to say that even in <i>Go'el Yisrael</i> itself one lengthens on a fast: \"He who answered Abraham our father on Mount Moriah, etc.,\" and concludes \"Blessed are You, Lord, Redeemer of Israel.\"",
+   "note": ""
+  },
+  "1:5:12:1": {
+   "he": "<b>הראה כריעה לפני רבי וכו'.</b> ובפ' החליל גריס קידה נועץ שני גודליו בארץ ושוחה ונושק את הריצפה וזוקף ואם כן בריכה היא כפיפה מעט בברכים:",
+   "h": "e3c0775f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He demonstrated bowing before Rabbi, etc.</b> – In the chapter \"The flute\" (Sukkah chapter five) we read: <i>kidah</i> – he presses his two thumbs into the ground, bends, kisses the floor and straightens up. If so, <i>berikhah</i> is a slight bending at the knees.",
+   "note": ""
+  },
+  "1:5:13:1": {
+   "he": "<b>כגון הדין נקדים.</b> כעין המנוקד ומצוייר על הכותל כך היה עומד מבלתי תנועה אנה ואנה כ\"א באימה וביראה וזהו כפיו פרושות השמים ודוגמתו שנינו בפ\"ק דמעשרות החרובין משינקדו ומפרש הש\"ס משיעשו נקודות נקודות שחורות:",
+   "h": "c6dbedb8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like this <i>nakdis</i>.</b> – Like what is dotted and painted on the wall: so he stood without moving to and fro, but in awe and fear; and that is \"his palms spread out to heaven.\" Similar to it we learned in chapter one of Ma'aserot, \"carobs, once they are dotted,\" and the Talmud explains: once they form black dots.",
+   "note": ""
+  },
+  "1:5:13:2": {
+   "he": "<b>ככפים הללו שלא חטפו וכו'.</b> כלומר דרבי אלעזר דריש דלהכי פירש כפיו להראות ככפים הללו שהן עכשיו פרושות ואין בהם כלום כך לא נהנה מכל האוצרו' שהקדיש דוד אביו לבנין בית המקדש כלום:",
+   "h": "9dbe8485",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Like these palms that seized nothing, etc.</b> – That is, Rabbi Elazar expounds that he spread out his palms to show: just as these palms are now spread out and there is nothing in them, so he derived no benefit at all from all the treasures that David his father had consecrated for the building of the Temple.",
+   "note": "The verse describes Solomon at the dedication of the First Temple, rising from before the altar where he had knelt with his hands spread toward heaven (1 Kings 8:22, 54). David had amassed great treasures of gold, silver and bronze and consecrated them for the House he was not permitted to build (1 Chronicles 22:14; 29:2–5), and anything consecrated to the Temple treasury is forbidden for private benefit under the law of <i>me'ilah</i> (Leviticus 5:15–16). Rabbi Elazar bar Avina reads Solomon's empty, open palms as a public declaration that none of the sacred funds had stuck to his hands; the parallel in Bavli Berakhot 31b and Midrash Tehillim also link this prayer to the Temple dedication."
+  },
+  "1:5:14:1": {
+   "he": "<b>עם הש\"צ בהודאה.</b> כשאומר מודים וכדמפרש ר' זעירא שהחובה במודי' בלבד הוא:",
+   "h": "c0a3f17b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With the prayer leader at the Thanksgiving.</b> – When he says <i>Modim</i>; and as Rabbi Ze'ira explains, the obligation is at <i>Modim</i> only.",
+   "note": ""
+  },
+  "1:5:14:2": {
+   "he": "<b>רבי זעירא סבר לקרובה.</b> קרובה הוא הפיוט שאומרים בשעת חזרת הב\"צ במודים כדלקמן מודים אנחנו לך וכו' ודוגמתו ברבה פ' אמור בפסוק ולקחתם לכם מהו מכל אבקת רוכל דהוה קריי ותני ופייטן ודרשן ופי' בערוך קרוב ופייטן כלומר דאע\"ג דר' זעירא אמר דאין החיוב כ\"א במודים בלבד ולא בסוף הברכה מכל מקום היה מחמיר על עצמו ומאריך בפיוט המודים שאומר כדי לשוח עם הש\"צ תחלה וסוף. סבר. מצפה מלשון שמא תאמר אבד סברם הוא:",
+   "h": "c50425a5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ze'ira waited for the <i>kerovah</i>.</b> – The <i>kerovah</i> is the liturgical poem said during the prayer leader's repetition at <i>Modim</i>, as below, \"We give thanks to You, etc.\" Similarly in Rabbah, parashat Emor, on the verse \"And you shall take for yourselves\" (Leviticus 23:40): what is \"of all the powders of the merchant\" (Song of Songs 3:6)? One who was a reader and a reciter, a <i>paytan</i> and a preacher; and the Arukh explains <i>karov</i> as <i>paytan</i>. That is, although Rabbi Ze'ira said that the obligation is only at <i>Modim</i>, and not at the end of the blessing, nevertheless he was strict with himself and lengthened the <i>Modim</i> poem that he said, so as to bow with the prayer leader at the beginning and the end. <i>Savar</i>: he waited, from the expression \"lest you say their hope (<i>sivram</i>) is lost\" (Esther 9:1).",
+   "note": ""
+  },
+  "1:5:14:3": {
+   "he": "<b>ולא שמיע.</b> ומתמה הש\"ס ומה היא השאלה מהו דין לחישה וכי לא שמיע ליה מה דאמר ר' חלבו וכו' שנוהגין לומר כנוסחאות הללו:",
+   "h": "6461ea7f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And had he not heard?</b> – The Talmud wonders: what is this question, \"what is this whispering\"? Had he not heard what Rabbi Ḥelbo said, etc., that they customarily say these versions?",
+   "note": ""
+  },
+  "1:5:14:4": {
+   "he": "<b>או הדא.</b> או נוסח הזה או הזה ולא אמרין כולהון:",
+   "h": "34524e1e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Either this.</b> – Either this version or that one, and they do not say all of them.",
+   "note": ""
+  },
+  "1:5:15:1": {
+   "he": "כהדין חרדונא כמו הצב הזה כשהוא שוחה ראשו זקוף אלא כל עצמותי וגו' ואף ראשו יהא כפוף:",
+   "h": "730629c1",
+   "temple": "",
+   "note_required": false,
+   "en": "\"Like this lizard\": like the tortoise, which when it bows keeps its head erect. Rather, \"all my bones, etc.\" (Psalms 35:10): his head too should be bent.",
+   "note": ""
+  },
+  "1:5:15:2": {
+   "he": "<b>מילתא דחנן בר בא פליגא.</b> אהא דקדריש מכל עצמותי תאמרנה ה' מי כמוך דמשמע שאף בהזכרת השם צריך שיהא גם ראשו כפוף במקום שאמרו לשוח אבל ר' חנן לא ס\"ל הכי אלא כהאי דאמר לחברייא בשמיה דרב והוטב זה גם בעיני שמואל דכשבא להזכיר את השם זוקף:",
+   "h": "8794d32c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Ḥanan bar Ba's statement disagrees.</b> – With what he expounded from \"All my bones shall say: Lord, who is like You?\", which implies that even when mentioning the Name one must keep his head bent where they said to bow. But Rabbi Ḥanan does not hold so; rather as he told the colleagues in Rav's name, and this was pleasing also in Shmuel's eyes: when he comes to mention the Name he straightens up.",
+   "note": ""
+  },
+  "1:5:15:3": {
+   "he": "<b>לא מסתברא אלא מפני שמי ניחת הוא.</b> דמשמע דאף בהזכרת השם צריך שיהא שחוח וניחת:",
+   "h": "9134ff4a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is reasonable only [from] \"he was dismayed before My name\" (Malachi 2:5).</b> – Which implies that even when mentioning the Name one must be bowed and dismayed.",
+   "note": ""
+  },
+  "1:5:15:4": {
+   "he": "<b>אילו הוה כתיב בשמי ניחת.</b> שפיר הוי קאמרת אבל השתא דכתיב מפני שמי הכי הוא משמע דמכבר קודם שהזכיר את השם ניחת הוא:",
+   "h": "1e775378",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Had it been written \"at My name he was dismayed.\"</b> – You would have spoken well; but now that it is written \"before My name,\" it implies that already before he mentioned the Name he was dismayed.",
+   "note": ""
+  },
+  "1:5:16:1": {
+   "he": "<b>ר' אמי אמר ר' יוחנן הוה מעבר.</b> ר' יוחנן היה מעביר אלו ששוחין יותר מדאי ור' חייא בר בא אמר לא היה נוהג ר' יוחנן להעביר בשביל כך אלא גער בהם שלא יעשו כן:",
+   "h": "355cdcd4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ammi said: Rabbi Yoḥanan used to remove.</b> – Rabbi Yoḥanan used to remove those who bowed too much. And Rabbi Ḥiyya bar Ba said: Rabbi Yoḥanan was not accustomed to remove [them] for this, but rebuked them not to do so.",
+   "note": ""
+  },
+  "1:5:17:1": {
+   "he": "<b>אלו ברכות שפותחין וכו'.</b> תוספתא בפ\"ק:",
+   "h": "38b425c3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>These are the blessings that open, etc.</b> – A Tosefta in chapter one.",
+   "note": ""
+  },
+  "1:5:17:2": {
+   "he": "<b>כגון ק\"ש.</b> כלומר ברכה הסמוכה לק\"ש. וכך שנוי בתוספתא ולא גריס שם ותפילה ולפי גי' הספר י\"ל דעל ברכה שלאחר ק\"ש וסמוכה לתפילה קאמר דהוי כעין ברכה הסמוכה לחבירתה לאותה שלפני ק\"ש דלא מיחשבא ק\"ש הפסק כיון דהברכות בשבילה נתקנו:",
+   "h": "d0cfcbf6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Such as the Shema.</b> – That is, a blessing next to the Shema. So it is taught in the Tosefta, and it does not read there \"and prayer.\" According to the reading of the book, one may say that it speaks of the blessing after the Shema, which is next to the prayer: it is like a blessing next to its fellow, to the one before the Shema, for the Shema is not reckoned an interruption, since the blessings were instituted for it.",
+   "note": ""
+  },
+  "1:5:18:1": {
+   "he": "<b>הרי גאולה.</b> ברכת אשר גאלנו שאנו אומרים לאחר הלל בלילי פסח והלא סמוכה היא לברכת הלל ואפ\"ה היא פותחת בברוך:",
+   "h": "dfaf3c99",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But there is \"redemption.\"</b> – The blessing <i>Asher Ge'alanu</i>, which we say after Hallel on Passover nights; it is next to the blessing over Hallel, yet it opens with \"Blessed.\"",
+   "note": ""
+  },
+  "1:5:18:2": {
+   "he": "<b>שנייא היא.</b> אשר גאלנו דהאמר ר' יוחנן בהלל אם שמע בבית הכנסת כמו שנוהגין הספרדים לאומרו אחר תפילת ערבית יצא ושוב אין צריך לברך עליו בבית והשתא לא הויא ברכת גאולה סמוכה ולפיכך תקנו אותה בפתיחה לעולם:",
+   "h": "ffb77da6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is different.</b> – <i>Asher Ge'alanu</i>; for Rabbi Yoḥanan said of Hallel that if he heard it in the synagogue – as the Sephardim customarily say it after the evening prayer – he has fulfilled [his obligation] and need not bless over it again at home. Now the blessing of redemption is not next [to another], and therefore they instituted it always with an opening.",
+   "note": ""
+  },
+  "1:5:18:3": {
+   "he": "<b>והא סופה.</b> שהיא חותמת בברוך וקס\"ד דהודאה בעלמא היא ולא הויא אלא כמטבע הקצר כברכת הפירות ואמאי חותמין בה בברכה:",
+   "h": "6a555f45",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But its end.</b> – That it closes with \"Blessed.\" He assumed that it is mere thanksgiving and only like a short formula, like the blessing over fruits; so why does one close it with a blessing?",
+   "note": ""
+  },
+  "1:5:18:4": {
+   "he": "<b>א\"ל שתים הנה.</b> ברכת הגאולה זו לאו ברכה אחת היא אלא דכוללת שתי גאולות אחת להבא בקשת רחמים על העתיד כן ה' אלהינו יגיענו למועדים וכו' ונאכל שם מן הפסחים וכו' ואחת הודאה לשעבר אשר גאלנו וכו' ונמצאת הראשונה פותחת בברוך ואינה חותמת והשניה חותמת ואינה פותחת:",
+   "h": "7e24c794",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: they are two.</b> – This blessing of redemption is not one blessing but includes two redemptions: one for the future, a plea for mercy regarding what is to come – \"so, Lord our God, bring us to festivals, etc., and we will eat there of the offerings and of the Passover sacrifices, etc.\" – and one thanksgiving for the past, \"who redeemed us, etc.\" So the first opens with \"Blessed\" and does not close, and the second closes and does not open.",
+   "note": ""
+  },
+  "1:5:19:1": {
+   "he": "<b>והרי הבדלה.</b> שהיא פותחת בברוך ואף ע\"פ שהיא סמוכה לברכת המאור:",
+   "h": "a251251e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But there is Havdalah.</b> – Which opens with \"Blessed,\" even though it is next to the blessing over the light.",
+   "note": ""
+  },
+  "1:5:19:2": {
+   "he": "<b>שנייא היא.</b> הבדלה דלאו ברכה סמוכה לחבירתה מדינא היא שהרי יכול הוא לפזרן כל ברכה וברכה בפני עצמה כמו שהיה רבי נוהג שהיה מפזרן וחוזר וכוללן על הכוס:",
+   "h": "adbb8c98",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is different.</b> – Havdalah is not by law a blessing next to its fellow, for one may separate them, each blessing by itself, as Rabbi used to do: he separated them and then combined them again over the cup.",
+   "note": ""
+  },
+  "1:5:20:1": {
+   "he": "<b>הרי נברך.</b> כלומר דהקושיא על ברכת הזן היא אמאי פותחת בברוך הרי סמוכה לברכת הזימון נברך שאכלנו הויא:",
+   "h": "a7645562",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But there is <i>Nevarekh</i>.</b> – That is, the difficulty concerns the blessing <i>Ha-Zan</i>: why does it open with \"Blessed\"? It is next to the blessing of the invitation, \"Let us bless Him of whose [food] we have eaten.\"",
+   "note": ""
+  },
+  "1:5:20:2": {
+   "he": "<b>שנייא היא.</b> ברכת הזן שהרי אם היו שנים דליכא ברכת הזימון ולא הויא סמוכה וצריך לפתוח בברוך וכיון שלפעמים פותחת בברוך תקנו אותה בפתיחה לעולם:",
+   "h": "b45ce085",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is different.</b> – The blessing <i>Ha-Zan</i>: for if there were two, there is no blessing of invitation and it is not next [to another], and one must open with \"Blessed.\" Since sometimes it opens with \"Blessed,\" they instituted it always with an opening.",
+   "note": ""
+  },
+  "1:5:20:3": {
+   "he": "<b>הרי הזן את הכל.</b> האי מקשה נמי קס\"ד דכמטבע קצר הויא וא\"כ אמאי חותמת בברוך הזן את הכל:",
+   "h": "eb0b817e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But there is \"who feeds all.\"</b> – This questioner too assumed that it is like a short formula; if so, why does it close with \"Blessed … who feeds all\"?",
+   "note": ""
+  },
+  "1:5:21:1": {
+   "he": "<b>הרי הטוב והמטיב.</b> שהיא פותחת בברוך והיא סמוכה לחבירתה הויא:",
+   "h": "b9ec44bb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But there is <i>Ha-Tov ve-ha-Metiv</i>.</b> – Which opens with \"Blessed,\" yet it is next to its fellow.",
+   "note": ""
+  },
+  "1:5:21:2": {
+   "he": "<b>שנייא היא.</b> דברכה שנתחדשה אח\"כ היא כדאמר רב הונא שתקנו אותה על הרוגי ביתר ולהכירא תקנוה בפתיחה כאלו לא נסמכה:",
+   "h": "1b878e0e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is different.</b> – For it is a blessing that was added later, as Rav Huna said, that they instituted it for those slain at Betar; and as a distinguishing sign they instituted it with an opening, as though it were not next [to another].",
+   "note": ""
+  },
+  "1:5:22:1": {
+   "he": "<b>הא קדושא.</b> קידוש היום בשבתות ובי\"ט שפותחת בברוך והא סמוכה לברכת היין היא:",
+   "h": "8d3dca9b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But there is Kiddush.</b> – The sanctification of the day on Sabbaths and festivals, which opens with \"Blessed,\" yet it is next to the blessing over wine.",
+   "note": ""
+  },
+  "1:5:22:2": {
+   "he": "<b>שנייא היא.</b> שאף היא לפעמים אינה סמוכה שהרי אם היה יושב ושותה מבעוד יום וקדש עליו היום שאינו חוזר ומברך על היין:",
+   "h": "96252e97",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is different.</b> – For it too is sometimes not next [to another]: if he was sitting and drinking while it was still day and the day became sanctified upon him, he does not bless over the wine again.",
+   "note": ""
+  },
+  "1:5:22:3": {
+   "he": "<b>והא סופה.</b> קדוש היום שהיא חותמת בברוך ואמאי:",
+   "h": "876e7b39",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But its end.</b> – The sanctification of the day, which closes with \"Blessed\" – why?",
+   "note": ""
+  },
+  "1:5:22:4": {
+   "he": "<b>א\"ר מנא.</b> השתא מסיק לטעמא דכולהו ברכות לפי שטופס ברכות כך הוא כדר' יודן דכל שהוא מטבע קצר וכו' וסופה דהזן נמי לא קשיא דמטבע ארוך הויא וכן ברכת הגאולה לא צריכין לטעמא דשתי גאולו' אלא הואיל ומטבע ארוך הויא לפיכך חותם בה בברוך:",
+   "h": "625b53fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Mana said.</b> – Now he concludes the reason for all the blessings: because such is the pattern of blessings, as Rabbi Yudan [says]: whatever is a short formula, etc. And the end of <i>Ha-Zan</i> is no difficulty either, for it is a long formula; and likewise the blessing of redemption does not need the reason of two redemptions, but since it is a long formula, therefore he closes it with \"Blessed.\"",
+   "note": ""
+  },
+  "1:5:23:1": {
+   "he": "<b>כל הברכות אחר חותמיהן.</b> קס\"ד דה\"ק הכל הולך אחר החיתום והיינו דמקשי עלה כדלקמן:",
+   "h": "d85d28b3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All blessings follow their closings.</b> – He assumed that this is what it means: everything follows the closing; and that is why he objects to it, as below.",
+   "note": ""
+  },
+  "1:5:23:2": {
+   "he": "<b>אין אומרים ברכה פסוק.</b> אין חותמין הברכה בפסוק כגון בא\"י גואלינו ה' צבאות וגו' וכיוצא בזה:",
+   "h": "b14f1230",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One does not make a verse the blessing.</b> – One does not close the blessing with a verse, such as \"Blessed are You, Lord, our Redeemer, the Lord of hosts, etc.,\" and the like.",
+   "note": ""
+  },
+  "1:5:23:3": {
+   "he": "<b>מכיון דתימר אחר חיתומיהן אין אומרין ברכה פסוק.</b> בתמיה ובפ\"ב דתענית גריס ויימר ברכה פסוק והיינו הך לפי דס\"ד לפרש אחר חיתומיהן כדלקמיה:",
+   "h": "c093d017",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Since you say \"after their closings,\" one does not make a verse the blessing?</b> – In astonishment. In chapter two of Ta'anit the reading is \"and let him make a verse the blessing\"; it is the same, since he assumed to explain \"after their closings\" as follows.",
+   "note": ""
+  },
+  "1:5:23:4": {
+   "he": "<b>אמרין חכימי הדין טלייא.</b> בלשון תמיה חכם הוא זה הבחור דלפי סברתו הוא מקשה:",
+   "h": "e8f36af7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They said: this youth is wise.</b> – In astonishment: this young man is wise, for he objects according to his own reasoning.",
+   "note": ""
+  },
+  "1:5:23:5": {
+   "he": "<b>דהוא סבר.</b> לפרש מהו אחר חיתומיהן דקאמר היינו לענין האי דינא שאם עמד בשחרית ביוצר אור ושכח והזכיר את של ערבית מעריב ערבים וחזר ונזכר וחתם בשל שחרית יצא וזהו אחר חיתומיהן אנו הולכין והלכך יצא ולפיכך הוא מקשה דא\"כ היכי אמרת אין אומרין ברכה פסוק הרי אם חתם בשל שחרית והוא יוצר אור א\"כ הברכה פסוק הוא כדכתיב יוצר אור וגו' אבל באמת לאו היינו פירושא דאחר חיתומיהן אלא כדרב אחא דאמר כל הברכות כעין חותמותיהן מענין שהוא מזכיר בסוף נוסח הברכה כך הוא חותם כגון עוזר ומושיע ומגן בא\"י מגן אברהם וכן כולן ולעולם אין חותמין הברכה בפסוק:",
+   "h": "d9553963",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For he thought.</b> – To explain what \"after their closings\" means: that it refers to this law, that if he stood in the morning at <i>Yotzer Or</i> and forgot and mentioned that of the evening, <i>Ma'ariv Aravim</i>, then remembered and closed with that of the morning, he has fulfilled [his obligation]; that is, we go after their closings, and therefore he has fulfilled it. Therefore he objects: if so, how can you say one does not make a verse the blessing? If he closed with that of the morning, which is <i>Yotzer Or</i>, the blessing is a verse, as it is written \"who forms light, etc.\" (Isaiah 45:7). But in truth that is not the meaning of \"after their closings\"; rather it is as Rav Aḥa said: all blessings are like their closings – according to the subject he mentions at the end of the blessing's text, so he closes, such as \"Helper, Savior and Shield; blessed are You, Lord, Shield of Abraham,\" and likewise all of them. And one never closes a blessing with a verse.",
+   "note": ""
+  },
+  "1:5:23:6": {
+   "he": "<b>ואילין דאמרין צהלי וגו'.</b> נוהגין היו לומר אחר ברכת הפטרה פסוק הזה ואין בו משום ברכה בחותם פסוק הואיל וכבר חתם בנוסח הברכה עצמה ואינו אלא כמוסיף בדברים:",
+   "h": "38b6e729",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And those who say \"Shout and sing, O inhabitant of Zion,\" etc. (Isaiah 12:6).</b> – They used to say this verse after the blessing over the Haftarah; and there is no [problem of] closing a blessing with a verse, since he has already closed with the text of the blessing itself, and he is only adding words.",
+   "note": ""
+  },
+  "1:6:1:1": {
+   "he": "מתני' <b>מזכירין יציאת מצרים בלילות.</b> פרשת ציצית אומרים אותה בק\"ש של ערבית ואע\"פ שאין לילה זמן ציצית דכתיב וראיתם אותו פרט לכסות לילה אומרים אותה מפני יציאת מצרים שבה:",
+   "h": "96c54337",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One mentions the Exodus at night.</b> – The section of tzitzit is said in the evening Shema, even though night is not the time for tzitzit, for it is written \"and you shall see it\" (Numbers 15:39), excluding night clothing; one says it because of the Exodus in it.",
+   "note": ""
+  },
+  "1:6:1:2": {
+   "he": "<b>כבן שבעים שנה.</b> הייתי נראה זקן ולא זקן ממש אלא שהלבינו שערותיו יום שמינו אותו נשיא כדי שיראה זקן וראוי לנשיאות ואותו היום דרש בן זומא מקרא זה:",
+   "h": "c3e5f0ec",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like a man of seventy years.</b> – I looked old, but not truly old; rather his hair turned white on the day they appointed him <i>Nasi</i>, so that he would look old and fit for the office of <i>Nasi</i>. And on that day Ben Zoma expounded this verse.",
+   "note": ""
+  },
+  "1:6:1:3": {
+   "he": "<b>ולא זכיתי.</b> לא נצחתי לחכמים:",
+   "h": "1197413a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And I did not merit.</b> – I did not prevail over the Sages.",
+   "note": ""
+  },
+  "1:6:2:1": {
+   "he": "גמ' <b>אע\"פ שנכנס לגדולה.</b> שמינוהו לנשיא כדאמרינן לקמן פרק תפלת השחר:",
+   "h": "df66d9ef",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Even though he entered into greatness.</b> – That they appointed him <i>Nasi</i>, as we say below in the chapter \"The morning prayer\" (Berakhot chapter four).",
+   "note": ""
+  },
+  "1:6:2:2": {
+   "he": "<b>האריך ימים.</b> שאמר הריני כבן שבעים שנה:",
+   "h": "f90d7ac4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He lived long.</b> – For he said \"I am like a man of seventy years.\"",
+   "note": ""
+  },
+  "1:6:2:3": {
+   "he": "<b>הדא אמרה שהגדולה מקצרת ימים.</b> כדאמרי' אוי לרבנות שמקברת את בעליה ולהכי קאמר הריני כבן שבעים דאם שזכיתי לגדולה עם כל זה הארכתי ימים:",
+   "h": "1be59f4a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This says that greatness shortens days.</b> – As we say: woe to authority, which buries its holders. That is why he says \"I am like a man of seventy\": although I have merited greatness, nevertheless I have lived long.",
+   "note": ""
+  },
+  "1:6:3:1": {
+   "he": "<b>תמן.</b> בבבל אמרין לא יתחיל פ' ויאמר בלילה אבל אם התחיל גומר ורבנן דהכא אמרין מתחיל ואינו גומר ואינהו מפרשי להמתני' דקתני מזכירין יציאת מצרים בלילות כדרב דאחר שהתחיל בתחילת הפרשה אומר מודים אנחנו לך שהוצאתנו ממצרים וכו' כדמסיק:",
+   "h": "6f236298",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There.</b> – In Babylonia they say: one should not begin the section <i>Vayomer</i> at night, but if he began he completes it. And the Rabbis here say: he begins and does not complete. They explain the Mishnah, which teaches \"one mentions the Exodus at night,\" according to Rav: after he has begun the beginning of the section, he says \"We give thanks to You that You brought us out of Egypt, etc.,\" as he concludes.",
+   "note": ""
+  },
+  "1:6:3:2": {
+   "he": "<b>מתני' פליגא על רבנן דתמן ויאמר אינו נוהג אלא ביום.</b> כדתנן לקמן בפ\"ב וקשיא לרבנן דתמן דס\"ל דגומר כל הפרשה ומשני דה\"ק כל פ' ויאמר אינו נוהג אלא ביום שהרי בהתחלתה כתובה מצות ציצית ואינה נוהגת בלילה ולפיכך אינהו דאמרי לא יתחיל אבל אם כבר התחיל ואמר ועשו להם ציצית גומרה משום יציאת מצרים שבה:",
+   "h": "731b097a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Mishnah disagrees with the Rabbis there: <i>Vayomer</i> applies only by day.</b> – As we learn below in chapter two; and this is difficult for the Rabbis there, who hold that he completes the whole section. He answers that this is what it means: the whole section <i>Vayomer</i> applies only by day, for at its beginning the commandment of tzitzit is written, and it does not apply at night. Therefore they say one should not begin; but if he has already begun and said \"and they shall make for themselves tzitzit,\" he completes it because of the Exodus in it.",
+   "note": ""
+  },
+  "1:6:4:1": {
+   "he": "<b>חמיתון.</b> ראה אותן נוהגין לכתחילה להתחיל ולגמור ותאמר הש\"ס ולא שמיע דתמן אמרין לא יתחיל וכלומר דלא כדשמעינן לעיל דרבנן דתמן ס\"ל דלא יתחיל לכתחילה:",
+   "h": "497fa861",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He saw them.</b> – He saw them customarily beginning and completing in the first place. And the Talmud wonders: had he not heard that there they say one should not begin? That is, not as we heard above, that the Rabbis there hold one should not begin in the first place.",
+   "note": ""
+  },
+  "1:6:5:1": {
+   "he": "<b>היך הוה אבוך נהוג עביד.</b> משום דר' זעירא עלה מבבל לא\"י ולפיכך שאלו אם היה נוהג כאן כרבנן דהכא או כמנהגו בתחילה כרבנן דתמן:",
+   "h": "ad214ed2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How did your father conduct himself?</b> – Because Rabbi Ze'ira went up from Babylonia to the Land of Israel; therefore they asked whether here he followed the Rabbis here, or his original custom, the Rabbis there.",
+   "note": ""
+  },
+  "1:6:5:2": {
+   "he": "<b>מסתברא דר' יוסה.</b> כמו שאמר ר' יוסה מפני שר' זעירא היה נוהג להיות מחמיר על עצמו כמו דאינון מחמירין בבבל והיה מתנהג כוותייהו:",
+   "h": "1e997531",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is reasonable [like] Rabbi Yose.</b> – As Rabbi Yose said, because Rabbi Ze'ira was accustomed to be strict with himself, as they are strict in Babylonia, and he conducted himself like them.",
+   "note": ""
+  },
+  "1:6:6:1": {
+   "he": "<b>צריך להזכיר יציאת מצרים באמת ויציב.</b> מפני שיש בה הודאה על החסד שעשה עם אבותיכו ועמנו:",
+   "h": "2a76e117",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He must mention the Exodus in <i>Emet ve-Yatziv</i>.</b> – Because it contains thanksgiving for the kindness He did with our fathers and with us.",
+   "note": ""
+  },
+  "1:6:7:1": {
+   "he": "<b>מלכות.</b> מלכותו ואמונתו לעד קיימת ומלכנו מלך אבותינו. צריך להזכיר את כולן. ככולהו תנאי וצריך ג\"כ לומר צור ישראל וגואלו כדי לסמוך גאולה לתפילה:",
+   "h": "62ae15be",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Kingship.</b> – \"His kingship and His faithfulness endure forever\" and \"our King, the King of our fathers.\" \"He must mention all of them\": like all the Tannaim; and he must also say \"Rock of Israel and its Redeemer,\" so as to join redemption to prayer.",
+   "note": ""
+  },
+  "1:6:7:2": {
+   "he": "אם לא הזכיר תורה בברכת הארץ על המזון:",
+   "h": "f5635281",
+   "temple": "",
+   "note_required": false,
+   "en": "If he did not mention Torah in the blessing of the Land in Grace after Meals.",
+   "note": ""
+  },
+  "1:6:8:1": {
+   "he": "<b>שנייא היא.</b> התם דקמסדרו לשבחיה דרחמנא מה דהוה מעיקרא שעד שהוא אברם בחרת בו ושמת שמו אברהם:",
+   "h": "928a1d0d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is different.</b> – There, where they set out the praise of the Merciful One, what was at first: \"while he was Abram You chose him,\" and You made his name Abraham.",
+   "note": ""
+  },
+  "1:6:9:1": {
+   "he": "<b>ודכוותה.</b> נימא נמי הקורא לשרה שרי עובר בעשה:",
+   "h": "20e83e40",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And similarly.</b> – Let us also say: one who calls Sarah \"Sarai\" transgresses a positive commandment.",
+   "note": ""
+  },
+  "1:6:9:2": {
+   "he": "<b>הוא.</b> בלבד נצטווה עליה דכתיב לא תקרא את שמה שרי כי שרה שמה אבל גביה כתיב ולא יקרא עוד שמך אברם לא יקרא כלל:",
+   "h": "a9791218",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He.</b> – Alone was commanded regarding her, for it is written \"you shall not call her name Sarai, for Sarah is her name\" (Genesis 17:15); but of him it is written \"and your name shall no longer be called Abram\" (Genesis 17:5) – it shall not be called at all.",
+   "note": ""
+  },
+  "1:6:9:3": {
+   "he": "<b>שני.</b> שם השני ישראל ניתוסף לו להיות לשם העיקר ושם הראשון יעקב לא נעקר ממנו:",
+   "h": "47af2626",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The second.</b> – The second name, Israel, was added to him to be the main name, and the first name, Jacob, was not uprooted from him.",
+   "note": ""
+  },
+  "1:6:10:1": {
+   "he": "<b>עד כאן בצדיקים.</b> הוא דמצינו שנקראו בשמם עד שלא נולדו אבל ברשעים זורו רשעים מרחם ולא יזכר שמם וישמעאל תחילתו צדיק כדדרשינן מבאשר הוא שם וכן אמרינן שעשה תשובה בסוף ימיו:",
+   "h": "03689e95",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So far with the righteous.</b> – It is [with them] that we find they were called by their name before they were born; but with the wicked, \"the wicked are estranged from the womb\" (Psalms 58:4), and their name shall not be remembered. And Ishmael was righteous at the beginning, as we expound from \"where he is\" (Genesis 21:17); and likewise we say that he repented at the end of his days.",
+   "note": ""
+  },
+  "1:6:11:1": {
+   "he": "<b>שלא להזכיר יציאת מצרים לעתיד לבא.</b> והלכך לא דריש לקרא דלמען תזכור כדדרשי חכמים במתני':",
+   "h": "ae9ddbba",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not to mention the Exodus in the future to come.</b> – Therefore he does not expound the verse \"that you may remember\" (Deuteronomy 16:3) as the Sages expound it in the Mishnah.",
+   "note": ""
+  },
+  "1:6:11:2": {
+   "he": "הדרן עלך מאימתי",
+   "h": "72d60972",
+   "temple": "",
+   "note_required": false,
+   "en": "We return to you, chapter \"From when.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}

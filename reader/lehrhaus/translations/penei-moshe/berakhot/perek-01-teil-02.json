@@ -1,0 +1,755 @@
+{
+ "work": "penei-moshe",
+ "masechet": "berakhot",
+ "perek": 1,
+ "teil": 2,
+ "template": {
+  "stand": "d749fa19",
+  "created": "2026-12-22",
+  "halakhot": [
+   "1:1"
+  ],
+  "comments": 91,
+  "temple_notes": 3,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Berakhot",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "1:1:16:1": {
+   "he": "<b>מאן פליג.</b> על ענין כוכבים דלעיל וקאמר ר' חנינא חברהון דרבנן הוא פליג דבעי על הא דאמר לעיל שלשה לילה דכמה דאת אמר וכו':",
+   "h": "678aab83",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Who disagrees?</b> – About the matter of the stars above. He says that Rabbi Ḥanina, the colleague of the Rabbis, is the one who disagrees, for he asks about what was said above, \"three are night\": just as you say, etc.",
+   "note": ""
+  },
+  "1:1:16:2": {
+   "he": "<b>אע\"פ שהחמה נתונה באמצע הרקיע.</b> כלומר באמצע עובי הרקיע ועדיין לא נגמר שקיעתה ואפ\"ה מחשבית ללילה וא\"כ ואימר אף בשחרית כן שאע\"פ שכבר התחילה החמה לצאת הואיל והיא עדיין בעובי הרקיע לילה הויא דלעולם כל זמן שהיא בתוך עובי הרקיע נדון אותה כלילה ואכן קי\"ל מעלות השחר יממא הוא ואמאי:",
+   "h": "6ad29988",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even though the sun is in the middle of the firmament.</b> – That is, in the middle of the thickness of the firmament, and its setting is not yet complete; nevertheless you reckon it as night. If so, say the same in the morning: even though the sun has already begun to come out, since it is still within the thickness of the firmament it is night; for whenever it is within the thickness of the firmament we should judge it as night. Yet we hold that from the break of dawn it is day. Why?",
+   "note": ""
+  },
+  "1:1:16:3": {
+   "he": "<b>א\"ר אבא כתיב השמש יצא.</b> דברי ר' אבא ג\"כ מעין הקושיא דר' חנינא הם כתיב השמש יצא וכתיב ובא השמש ונימא דמקיש יציאתו לביאתו דמה ביאתו משיתכסה מן הבריות אתה מחשבו ללילה ואף על פי שעדיין השמש בתוך עובי הרקיע אף יציאתו לכשיתודע לבריות דוקא אבל כל זמן שהוא בתוך עובי הרקיע לא מיקרי השמש יצא על הארץ ומפני מה אנחנו מחשבין היום מעלות השחר:",
+   "h": "ae7cb964",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Abba said: it is written \"the sun came out.\"</b> – Rabbi Abba's words too are of the same kind as Rabbi Ḥanina's difficulty. It is written \"the sun came out upon the earth\" (Genesis 19:23), and it is written \"and when the sun sets\" (Leviticus 22:7); let us say that [Scripture] compares its coming out to its setting. Just as with its setting, from when it is hidden from people you reckon it as night, even though the sun is still within the thickness of the firmament, so its coming out is only when it becomes known to people; but as long as it is within the thickness of the firmament it is not called \"the sun came out upon the earth.\" So why do we reckon the day from the break of dawn?",
+   "note": ""
+  },
+  "1:1:16:4": {
+   "he": "<b>אמר ר' בא.</b> היינו טעמא דכתיב הבוקר אור א\"כ התורה קראה לאור בוקר אע\"פ שעדיין לא נתודע השמש להבריות אור השחר קרויה בוקר:",
+   "h": "552b65b8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ba said.</b> – This is the reason: for it is written \"the morning was light\" (Genesis 44:3). If so, the Torah called the light \"morning\": even though the sun is not yet known to people, the light of dawn is called morning.",
+   "note": ""
+  },
+  "1:1:16:5": {
+   "he": "<b>תני ר' ישמעאל.</b> מהכתוב הזה שבתורה למדנו כן דכתיב וילקטו אותו בבקר בבקר בא הכתוב כדי ליתן תחום לבוקרו של בוקר וזהו בוקר דעלות השחר לבוקר של זריחת השמש:",
+   "h": "b54eee12",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yishmael taught.</b> – From this verse in the Torah we learn so, for it is written \"and they gathered it morning by morning\" (Exodus 16:21): the verse comes to set a boundary to the morning of the morning, that is, [to distinguish] the morning of the break of dawn from the morning of sunrise.",
+   "note": ""
+  },
+  "1:1:17:1": {
+   "he": "אמר ר' יוסי בר בון בלאו הכי לא מצית אמרת לידון עובי של הרקיע ללילה אף בשחרית לפי שאם אומר את ליתן עובי של הרקיע ללילה בין בערבית בין בשחרית א\"כ נמצאת אומר שאין היום והלילה שוין כלומר שאין אנחנו יכולין לכוין בשום זמן שיהיו היום והלילה שוין דנהי דבערבית אנחנו מחשבין ללילה משעה שהתחילה החמה לכנוס בעובי הרקיע מ\"מ בשחרית אין אנו יודעין באיזה שעה נכנסת למעלה לתוך עובי הרקיע כדי לחשוב יום אותה השעה ואנן תנינן בברייתא באחד של תקופת ניסן ושל תשרי היום והלילה שוין הן ומהיכן כיונו זה על יום הראשון של התקופות האלו אם לא שנאמר דיש גבול הנראה לעין ולחשוב ליום מאותה שעה והיינו עלות השחר:",
+   "h": "0e05bc87",
+   "temple": "",
+   "note_required": false,
+   "en": "Rabbi Yose bar Bun said: in any case you cannot say to judge the thickness of the firmament as night also in the morning. For if you say to assign the thickness of the firmament to the night both in the evening and in the morning, you will find yourself saying that day and night are not equal – that is, we could not determine any time at which day and night are equal. For granted that in the evening we reckon it as night from the time the sun begins to enter the thickness of the firmament, in the morning we do not know at what hour it enters upward into the thickness of the firmament, so as to reckon that hour as day. Yet we learned in a baraita: on the first [day] of the season of Nisan and of Tishrei, day and night are equal. From where did they determine this about the first day of these seasons, unless we say that there is a limit visible to the eye from which to reckon the day, namely the break of dawn?",
+   "note": ""
+  },
+  "1:1:17:2": {
+   "he": "<b>אמר ר' הונא נלפינה.</b> דבר זה למדנו ג\"כ מדרך הארץ שכשהמלך התחיל לצאת מהפלטין שלו הכל אומרים המלך יצא אע\"פ שעדיין לא יצא ממש ולא נתגלה לעין הבריות וכך השמש אף על פי שעדיין היא בתוך עובי הרקיע נפיק מיקרי ושייך לומר השמש יצא:",
+   "h": "0f8529bc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Huna said: let us learn it.</b> – This matter we also learned from the way of the world: when the king begins to go out of his palace, everyone says \"the king has gone out,\" even though he has not actually gone out yet nor been revealed to people's eyes. So the sun: even though it is still within the thickness of the firmament, it is called \"going out,\" and one may say \"the sun came out.\"",
+   "note": ""
+  },
+  "1:1:17:3": {
+   "he": "<b>שרי עליל.</b> אבל כשהמלך התחיל להכנס להפלטין אינם אומרים נכנס עד שעה שיכנס וכלומר שיתכסה מעין הבריות כך השמש בביאתו משעה שיתכסה מהעין להכנס בעובי הרקיע ובא השמש קרינן ביה:",
+   "h": "8722e7a4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He begins to enter.</b> – But when the king begins to enter the palace, they do not say \"he has entered\" until he enters – that is, until he is hidden from people's eyes. So the sun at its setting: from the time it is hidden from the eye to enter the thickness of the firmament, we call it \"the sun has set.\"",
+   "note": ""
+  },
+  "1:1:18:1": {
+   "he": "<b>תרין אמוראין.</b> פליגי בפירושא דלהשוות את רגליו:",
+   "h": "9de7a833",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Two Amoraim.</b> – Disagree about the explanation of \"to put his feet together.\"",
+   "note": ""
+  },
+  "1:1:18:2": {
+   "he": "<b>מ\"ד ככהנים.</b> האי להשוות זה לפני זה הוא עקב בצד גודל כמו שהיו הכהנים מהלכין ע\"ג הכבש של המזבח ומ\"ד כמלאכים להשוות זה אצל זה הוא דכתיב ישרה:",
+   "h": "155074e0",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>The one who says: like the priests.</b> – This \"putting together\" is one before the other, that is, heel beside big toe, as the priests used to walk on the ramp of the altar. And the one who says \"like the angels\" [means] putting together one beside the other, as it is written \"straight\" (Ezekiel 1:7).",
+   "note": "The outer altar had no steps: \"You shall not go up by steps to My altar, that your nakedness not be uncovered on it\" (Exodus 20:23). The priests went up by a sloping ramp (<i>kevesh</i>) on its south side, thirty-two cubits long and sixteen wide (Mishnah Middot 3:3), and to keep the same modesty on the ramp they walked with small steps, heel next to toe, without striding (Mekhilta Yitro 11; Rashi on Exodus 20:23). One view here takes this priestly gait at the altar as the model for the person standing in prayer, who is likened to one serving before the altar."
+  },
+  "1:1:18:3": {
+   "he": "<b>אין להם קפיצין.</b> חוליות ברגליהם שיכולין לקבוץ אותן כדי לישב אלא תמיד עומדין הן דכתיב קמייא קרי ביה קיימיא:",
+   "h": "dd18a012",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They have no joints.</b> – Joints in their legs that they could bend in order to sit; rather they are always standing, as it is written \"<i>kaimaya</i>\" (Daniel 7:16) – read it \"<i>kayamaya</i>\" (those who stand).",
+   "note": ""
+  },
+  "1:1:19:1": {
+   "he": "<b>זה שרואה את הכהנים בבהכ\"נ.</b> כשנושאין את כפיהם:",
+   "h": "eff7e1ec",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who sees the priests in the synagogue.</b> – When they raise their hands [for the Priestly Blessing].",
+   "note": ""
+  },
+  "1:1:19:2": {
+   "he": "<b>אם היי ארבע.</b> ואם היום הוא שנושאין כפיהם ארבע פעמים בו כגון בתעניות במעמדות וביה\"כ כדתנן ריש פ\"ד דתענית:",
+   "h": "486186cc",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>If there were four.</b> – And if it is a day on which they raise their hands four times, such as on fast days, at the <i>ma'amadot</i>, and on Yom Kippur, as we learned at the beginning of chapter four of Ta'anit.",
+   "note": "The <i>ma'amadot</i> were the lay delegations linked to the twenty-four priestly watches: while a watch served in the Temple, its delegation stood by as representatives of all Israel at the daily offerings, and those who remained in their towns gathered to pray and read the Creation account (Mishnah Ta'anit 4:2–3). On such days, on public fasts and on Yom Kippur there were four services – Shacharit, Musaf, Minḥah and Ne'ilah – and the priests raised their hands at each (Mishnah Ta'anit 4:1). The Priestly Blessing itself goes back to the Temple, where it was said after the morning <i>tamid</i> with the Divine Name as written and without breaks between the verses (Mishnah Tamid 7:2; Sotah 7:6). The verses quoted here, \"you who stand in the house of the Lord at night\" (Psalms 134:1–3), likewise speak of the priests and Levites serving in the Sanctuary."
+  },
+  "1:1:19:3": {
+   "he": "<b>חוזר.</b> חלילה באלו הפסוקים:",
+   "h": "0f000b2c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He goes back.</b> – Around again with these verses.",
+   "note": ""
+  },
+  "1:1:19:4": {
+   "he": "<b>תליתיאתא.</b> בפעם השלישית אומר כמו בפעם הראשונה וברביעית כמו בפעם השניה שהוא תפילת מוסף וכך אמר בנעילה:",
+   "h": "c313e6c1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The third.</b> – At the third time he says as at the first, and at the fourth as at the second, which is the Musaf prayer; and so he says at Ne'ilah.",
+   "note": ""
+  },
+  "1:1:20:1": {
+   "he": "<b>מאיילת השחר.</b> הוא כעין שני עמודים הנראין במזרח כדלקמן:",
+   "h": "73e55d6e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From the \"hind of dawn.\"</b> – It is like two pillars that appear in the east, as below.",
+   "note": ""
+  },
+  "1:1:20:2": {
+   "he": "<b>וכמו השחר עלה.</b> זהו האיר המזרח ויאיצו וגו' ומדכתיב בתריה השמש יצא וגו' ד' תיבות עד ולוט בא רמז לד' מילין:",
+   "h": "b7a9f625",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And when dawn rose\" (Genesis 19:15).</b> – That is the lighting of the east, \"and they urged, etc.\" And since it is written after it \"the sun came out, etc.,\" four words until \"and Lot came\" hint at four mil.",
+   "note": ""
+  },
+  "1:1:20:3": {
+   "he": "<b>ומן.</b> וכי מן סדום לצוער ד' מילין והלא יותר הוון:",
+   "h": "3f29608f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And from.</b> – Is it [only] four mil from Sodom to Zoar? Surely it was more!",
+   "note": ""
+  },
+  "1:1:20:4": {
+   "he": "<b>היה מקדר.</b> היה מקצר לפניהן הדרך בכדי שיבואי לצוער עם הנץ החמה והביא אותו בשיעור מן מהלך ד' מילין וכדפרישית דתיבות על הארץ מיותר אלא לרמז על ד' מילין:",
+   "h": "02caefa7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He was shortening.</b> – He shortened the way for them, so that they would come to Zoar at sunrise, and brought it to the measure of a walk of four mil; as I explained, the words \"upon the earth\" are superfluous except to hint at four mil.",
+   "note": ""
+  },
+  "1:1:20:5": {
+   "he": "<b>כמו.</b> היה צריך לומר כמו וכתיב וכמו השחר עלה משמע שיש עוד דבר הדומה לשיעור הזה ונלמד מחבירו הוא וכבר למדנו דמשהאיר המזרח עד נץ החמה ד' מילין א\"כ מאילת השחר עד שיאיר המזרח ג\"כ ד' מילין:",
+   "h": "0590637d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like.</b> – It should have said \"like\" (<i>kemo</i>), yet it is written \"and like\" (<i>ukhemo</i>) dawn rose: this implies there is another thing resembling this measure, and it is learned from its fellow. We have already learned that from the lighting of the east until sunrise is four mil; if so, from the hind of dawn until the east lights up is also four mil.",
+   "note": ""
+  },
+  "1:1:21:1": {
+   "he": "<b>מאן דאמר כוכבתא היא טעיא.</b> טעות הוא לפרש כן שהרי אנו רואין לאותו כוכב שמכנין כוכב השחר לפעמים הוא מקדים ועולה ולפעמים הוא מתאחר:",
+   "h": "927115e8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whoever says it is the star is mistaken.</b> – It is a mistake to explain so, for we see that the star called the morning star sometimes rises early and sometimes late.",
+   "note": ""
+  },
+  "1:1:21:2": {
+   "he": "<b>מאי כדון.</b> ומהו זה שנקרא איילת השחר:",
+   "h": "3f7e710d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What then?</b> – And what is this that is called the hind of dawn?",
+   "note": ""
+  },
+  "1:1:21:3": {
+   "he": "<b>כמין תרין דקורנין דנהור.</b> כמין קרניים המתפצלים לכאן ולכאן במזרח ונראין כעמודים המאירין:",
+   "h": "761ace40",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like two horns of light.</b> – Like horns branching this way and that in the east, appearing as luminous pillars.",
+   "note": ""
+  },
+  "1:1:21:4": {
+   "he": "<b>דלמא.</b> מעשה בר' חייה רבה וכו' בקריצתה בהשכמה קודם שהאיר היום:",
+   "h": "5dee9061",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It happened.</b> – An incident with Rabbi Ḥiyya the Great, etc. \"In its twinkling\": early, before the day became light.",
+   "note": ""
+  },
+  "1:1:21:5": {
+   "he": "<b>בי רבי.</b> אדם גדול וכן הוא ביומא ריש פ\"ג:",
+   "h": "0e706bb6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Bei Rabbi.</b> – A great man; and so it is in Yoma, beginning of chapter three.",
+   "note": ""
+  },
+  "1:1:21:6": {
+   "he": "<b>מ\"ט כי אשב בחשך ה' אור לי.</b> כלומר הגלות הוא החשך והגאולה אורה וכשם שהאור בשחר בא מעט מעט והולך ומתרבה כך גאולתן של ישראל שנדמה לאור וכך היה בימי מרדכי ואסתר:",
+   "h": "cd310528",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is the reason? \"Though I sit in darkness, the Lord is a light for me\" (Micah 7:8).</b> – That is, the exile is the darkness and the redemption light; and just as light at dawn comes little by little and goes on increasing, so is the redemption of Israel, which is likened to light. And so it was in the days of Mordekhai and Esther.",
+   "note": ""
+  },
+  "1:1:22:1": {
+   "he": "<b>ואתיא דר' חנינא.</b> גרסינן וכן גריס ביומא דר' חנינא הוא דאמר לעיל מאיילת השחר וכו' ד' מיל וזהו כר' יודא וכו' עד שהחמה נוסרת ברקיע וכו' וזהו משיאיר המזרח עד שתנץ החמה:",
+   "h": "bb5e532a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi Ḥanina's [statement] goes.</b> – So we read, and so it is read in Yoma: it is Rabbi Ḥanina who said above \"from the hind of dawn, etc., four mil,\" and that follows Rabbi Yuda, etc., \"until the sun saws through the firmament, etc.\"; and that is from when the east lights up until sunrise.",
+   "note": ""
+  },
+  "1:1:22:2": {
+   "he": "<b>חוג חוג לגזירה שוה.</b> ויליף חוג דארץ ודתהום מחוג השמים:",
+   "h": "a5124fd1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Circle,\" \"circle,\" for a <i>gezera shava</i>.</b> – He derives the \"circle\" of the earth and of the deep from the \"circle\" of the heavens.",
+   "note": ""
+  },
+  "1:1:23:1": {
+   "he": "<b>עץ חיים מהלך חמש מאות שנה.</b> איידי דאיירי בעובי הרקיע מייתי נמי להא:",
+   "h": "0db72f78",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Tree of Life is a walk of five hundred years.</b> – Since [the Gemara] is dealing with the thickness of the firmament, it brings this too.",
+   "note": ""
+  },
+  "1:1:23:2": {
+   "he": "<b>לא סוף דבר נופו אלא אפי' קורתו.</b> כלומר לא תימא דסביבות העץ ותחת נופיו הוא דהוי כחשבון הזה וא\"כ אין בעובי עצו כ\"א השליש דת\"ק שנה דכל שיש ברחבו טפח הקיפו שלשה טפחים אלא אפילו עובי קורתו ועצו הוא מהלך ת\"ק שנה וחשבון עובי קורתו בלבד הוא דנקט בברייתא א\"נ לא סוף דבר נופו כלומר דנופו ג\"כ בחשבון הוא אלא עובי קורתו וסביבו בלבד הוא דקאמר:",
+   "h": "1dca040d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not only its crown but even its trunk.</b> – That is, do not say that it is around the tree and under its branches that it has this measure; then the thickness of its trunk would be only a third of five hundred years, for anything with a handbreadth's width has a circumference of three handbreadths. Rather, even the thickness of its trunk and wood is a walk of five hundred years; and the baraita speaks of the thickness of its trunk alone. Alternatively, \"not only its crown\" – that is, its crown too is in the reckoning; but [the baraita] speaks of the thickness of its trunk and its surroundings alone.",
+   "note": ""
+  },
+  "1:1:23:3": {
+   "he": "על פלגי מים על כל פילוג המים:",
+   "h": "f6c348c3",
+   "temple": "",
+   "note_required": false,
+   "en": "\"By streams of water\" (Psalms 1:3) – by all the divisions of the waters.",
+   "note": ""
+  },
+  "1:1:23:4": {
+   "he": "<b>תמצית כור תרקב שותה.</b> מהמים שמשקין בית כור שהוא ל' סאין יכולין להשקות מתמציתו שיעור זריעת תרקב שהוא ג' קבין תרי וקב וזהו חד מששים לבית כור שהסאה הוא ו' קבין וכן הגן שותה מתמצית העדן שהוא א' מששים שבעדן:",
+   "h": "9fea7dcb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A <i>tarkav</i> drinks the remainder of a <i>kor</i>.</b> – From the water that irrigates a <i>kor</i>-field, which is thirty <i>se'ah</i>, one can irrigate with its remainder the sowing area of a <i>tarkav</i>, which is three <i>kav</i> – two and a <i>kav</i>. That is one sixtieth of a <i>kor</i>-field, for a <i>se'ah</i> is six <i>kav</i>. And likewise the Garden drinks from the remainder of Eden, which is one sixtieth of Eden.",
+   "note": ""
+  },
+  "1:1:23:5": {
+   "he": "<b>רבנן אמרין וכו'.</b> פליגי על ר' יודה דלעיל דאמר עוביו של רקוע מהלך חמשים שנה כדמסיימו וכשם וכו':",
+   "h": "dc5d5f30",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Rabbis say, etc.</b> – They disagree with Rabbi Yuda above, who said the thickness of the firmament is a walk of fifty years, as they conclude: \"and just as, etc.\"",
+   "note": ""
+  },
+  "1:1:23:6": {
+   "he": "<b>יהי רקיע בתוך.</b> באמצע וכפי המרחק מלמעלה שהוא בין רקיע לרקיע והמרחק מלמטה שהוא מן השמים עד הארץ כך הוא עוביו באמצע:",
+   "h": "44d18e39",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Let there be a firmament in the midst\" (Genesis 1:6).</b> – In the middle: as the distance above, which is between firmament and firmament, and the distance below, which is from the heavens to the earth, so is its thickness in the middle.",
+   "note": ""
+  },
+  "1:1:24:1": {
+   "he": "<b>מלתיה דר' חנינא פליגא וכו'.</b> דאמר שהן דקין ועשוין כטס הזה:",
+   "h": "892219c1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥanina's statement disagrees, etc.</b> – For he said that they are thin and made like this plate.",
+   "note": ""
+  },
+  "1:1:24:2": {
+   "he": "<b>יכול שהן נתרפין.</b> אח\"כ מזמן לזמן:",
+   "h": "0c5ee580",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One might think they slacken.</b> – Afterwards, from time to time.",
+   "note": ""
+  },
+  "1:1:25:1": {
+   "he": "<b>על ידי שהות רפה.</b> בשהוי הזמן נתרפה:",
+   "h": "32d48530",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Through time, slack.</b> – With the passing of time it slackens.",
+   "note": ""
+  },
+  "1:1:25:2": {
+   "he": "<b>ר\"ש בן לקיש אמר בנוהג שבעולם אדם נוסך כלים וכו'.</b> כלומר דר\"ל דריש לסיפי' דקרא כראי מוצק על תולדות השמים ולא על השמים עצמם:",
+   "h": "b42454c6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Shimon ben Lakish said: in the way of the world a person casts vessels, etc.</b> – That is, Resh Lakish expounds the end of the verse, \"like a cast mirror\" (Job 37:18), as referring to the products of the heavens and not to the heavens themselves.",
+   "note": ""
+  },
+  "1:1:25:3": {
+   "he": "<b>על הא דר\"ש בן לקיש וכו'.</b> כלומר דכך הוא רמוז בפ' ע\"י סמיכות הכתובים דעל תולדות הוא אמורות:",
+   "h": "482f3d74",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>On this [view] of Rabbi Shimon ben Lakish, etc.</b> – That is, so it is hinted in the passage through the juxtaposition of the verses, that it is said of the products.",
+   "note": ""
+  },
+  "1:1:25:4": {
+   "he": "<b>וכתיב אלה תולדות השמים וגו'.</b> לומר שאע\"פ שזמן נכנס וזמן יוצא הם בהבראם וכיום עשות אותם:",
+   "h": "eff9a518",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is written \"These are the products of the heavens, etc.\" (Genesis 2:4).</b> – To say that even though time comes in and time goes out, they are as when they were created, as on the day they were made.",
+   "note": ""
+  },
+  "1:1:26:1": {
+   "he": "<b>ארבע אשמורות וכו'.</b> וכל אשמורה ג' שעות ולפרושי עד סוף האשמורה ראשונה דמתני' קאי:",
+   "h": "4e132180",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Four watches, etc.</b> – And each watch is three hours; and this is to explain \"until the end of the first watch\" of the Mishnah.",
+   "note": ""
+  },
+  "1:1:26:2": {
+   "he": "<b>ר' נתן אומר שלש דכתיב ראש אשמורת התיכונה.</b> האמצעית אלמא דשלש הן:",
+   "h": "823b97b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Natan says: three, for it is written \"the beginning of the middle watch\" (Judges 7:19).</b> – The middle one; hence there are three.",
+   "note": ""
+  },
+  "1:1:27:1": {
+   "he": "<b>וכתיב קדמו עיני אשמורות.</b> שתים והן חצות לילה:",
+   "h": "9800f370",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is written \"My eyes anticipated the watches\" (Psalms 119:148).</b> – Two, and they are midnight.",
+   "note": ""
+  },
+  "1:1:27:2": {
+   "he": "<b>פעמים חצות לילה וכו'.</b> ולא דשתי אשמורות הן הן חצות לילה:",
+   "h": "b35ef670",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Sometimes midnight, etc.</b> – And not that two watches are the same as midnight.",
+   "note": ""
+  },
+  "1:1:27:3": {
+   "he": "<b>מכל מקום לא הוה שחרא אתיא.</b> כלומר אף שלפעמים היה מקדים ולפעמים מאחר אבל לעולם לא היה השחר בא ומצא לדוד כשהוא ישן:",
+   "h": "7f502c35",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In any case, dawn did not come.</b> – That is, even though sometimes he rose early and sometimes late, the dawn never came and found David asleep.",
+   "note": ""
+  },
+  "1:1:27:4": {
+   "he": "<b>איתעיר יקרי וכו'.</b> וקרא הכי מידרש עורה כבודי מלפני כבוד בוראי ולפיכך אעירה סתר:",
+   "h": "cf5819d9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>My glory, awake, etc.</b> – And the verse is expounded thus: \"Awake, my glory\" (Psalms 57:9) before the glory of my Creator; therefore \"I will awaken the dawn.\"",
+   "note": ""
+  },
+  "1:1:27:5": {
+   "he": "<b>והיה יצרו מקטרגו.</b> ומפתה אותו:",
+   "h": "b5b7803b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And his inclination would accuse him.</b> – And entice him.",
+   "note": ""
+  },
+  "1:1:27:6": {
+   "he": "<b>המנגן.</b> משמע הידוע ומנגן מאיליו:",
+   "h": "f9dd748a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The player.</b> – Implies the known one, and it played by itself.",
+   "note": ""
+  },
+  "1:1:28:1": {
+   "he": "<b>סופה של שנית.</b> ובאיכה רבתי גריס ראשה של שנית וסופה של שלישית כלומר בשתי אשמורות האמצעות הוא מדבר שהן מתכנות את הלילה:",
+   "h": "ee20043c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The end of the second.</b> – In Eikhah Rabbah the reading is \"the beginning of the second and the end of the third\"; that is, he speaks of the two middle watches, which divide the night in the middle.",
+   "note": ""
+  },
+  "1:1:28:2": {
+   "he": "<b>אמר ר' מנא ויאות.</b> בתמיה ומי כתיב תיכונות לא תיכונה כתיב דמשמע אחת:",
+   "h": "8f8f15c0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Mana said: and is that right?</b> – In astonishment: is \"middle ones\" written? \"Middle one\" is written, which implies one.",
+   "note": ""
+  },
+  "1:1:28:3": {
+   "he": "<b>קדמייתא לא מתחשבא.</b> כלומר אלא הכי בעינן לשנויי אליבא דר' דלעולם ד' משמרות הויין והא דכתיב התיכונה משום שהראשונה אינה בחשבון של שומרי המחנה לפי שעדיין הבריות ניעורין הן ואין דרכן להשים שומרים תחילת הלילה:",
+   "h": "3c88d6e2",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>The first is not counted.</b> – That is, rather we must answer thus according to Rabbi: there are always four watches, and it is written \"the middle\" because the first is not in the count of the camp's guards, since people are still awake and it is not customary to set guards at the beginning of the night.",
+   "note": "\"The beginning of the middle watch\" comes from Gideon's attack on the Midianite camp (Judges 7:19), and the debate over three or four watches runs through the Temple sources as well. The Mishnah speaks of \"the first watch\" for the evening Shema, and Mishnah Middot 1:2 describes the officer of the Temple Mount going round \"each watch\" with torches; in Mishnah Tamid 1:2 the ashes were removed at cockcrow or near it, and on festivals \"at the first watch.\" Penei Moshe's answer – that the first part of the night is not counted because people are still awake and no guard is set – explains why a count of the guarded night can begin later than the night itself."
+  },
+  "1:1:29:1": {
+   "he": "<b>אין בעיתון מתעסקין באורייתא.</b> אם אתם רוצים להתעסק בתורה כל הלילה תזהרו לקרות שמע קודם חצות ואח\"כ תתעסקו בתורה:",
+   "h": "569b7169",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If you want to engage in Torah.</b> – If you want to engage in Torah all night, take care to recite the Shema before midnight, and afterwards engage in Torah.",
+   "note": ""
+  },
+  "1:1:29:2": {
+   "he": "<b>מילתיה אמרה.</b> שמעינן ממילתיה דס\"ל שהלכה כחכמים דזמן קריאת שמע עד חצות:",
+   "h": "dec57d3b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His words say.</b> – We learn from his words that he holds the halakha follows the Sages, that the time of the Shema is until midnight.",
+   "note": ""
+  },
+  "1:1:29:3": {
+   "he": "<b>מילתיה אמרה.</b> וש\"מ עוד ממילתיה דס\"ל שאומר דברים אחר אמת ויציב והיינו אמת ואמונה והם היו רגילין לומר גם בערבית אמת ויציב כל זאת כדמשמע לקמן דקאמר פתר לה באמת ויציב סל שחרית אלמא דגם בערבית היו אומרים אמת ויציב וכלומר דע\"כ דס\"ל שאומרים פסוקים אחר ברכות ק\"ש של ערבית קודם התפלה ואין חוששין לסמוך גאולה לתפלה בק\"ש של ערבית משום דתפלות באמצע תקנום דאי לאו הכי מפני מה הזהירם על ק\"ש בלבד ולא הזכיר להם כלום מתפלה אלא מפני שכבר התפללו תפלת ערבית מקודם א\"כ מילתי' אמרה שאומר דברי' אחר אמת ויציב כלו' שאינו צריך לקרות שמע סמוך לשינתו ושלא יפסיק בדברים אחרים דהא אמר להם אתון קרייה שמע ומתעסקין בתורה אח\"כ אלמא דק\"ש של ערבית לאו דוקא סמוך לשינה והא דקאמר אחר אמת ויציב לישנא דמתני' נקט בין ויאמר לאמת ויציב לא יפסיק ומפני סמסיימין אחר ק\"ש באמת נקט הכי ור' ייסא ס\"ל דיכול לומר איזה דברים ופסוקים אחר ק\"ש של ערבית והכי מוכח מדלקמן:",
+   "h": "e5fee76b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His words say.</b> – And we learn further from his words that he holds one may say [other] words after <i>Emet ve-Yatziv</i> – that is, <i>Emet ve-Emunah</i>; and they used to say <i>Emet ve-Yatziv</i> in the evening too, as is implied below, where he says \"explain it as <i>Emet ve-Yatziv</i> of the morning,\" hence in the evening too they said <i>Emet ve-Yatziv</i>. That is, perforce he holds that one says verses after the blessings of the evening Shema before the Amidah, and one is not concerned to join redemption to prayer in the evening Shema, because the evening prayer was instituted in the middle [of the evening]. For otherwise, why did he warn them only about the Shema and mention nothing about prayer? Rather, because they had already prayed the evening prayer earlier. If so, his words say that one says words after <i>Emet ve-Yatziv</i>; that is, one need not recite the Shema close to his sleep without interrupting with other words, for he told them \"recite the Shema and engage in Torah afterwards.\" Hence the evening Shema is not necessarily close to sleep. And when he says \"after <i>Emet ve-Yatziv</i>,\" he uses the language of the Mishnah, \"between <i>Vayomer</i> and <i>Emet ve-Yatziv</i> one should not interrupt\" (Mishnah Berakhot 2:2); and because the Shema is concluded with <i>Emet</i>, he speaks so. Rabbi Yisa holds that one may say some words and verses after the evening Shema, and so it is proven from what follows.",
+   "note": ""
+  },
+  "1:1:29:4": {
+   "he": "<b>בבית הכנסת.</b> עם הציבור:",
+   "h": "d908e79e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the synagogue.</b> – With the congregation.",
+   "note": ""
+  },
+  "1:1:29:5": {
+   "he": "<b>בערב לא יצא ידי חובתו.</b> כדאמרי' לעיל בריש ההלכה אין קורין אותה בבית הכנסת בשביל לצאת ידי חובתו אלא כדי לעמוד בתפלה מתוך דבר של תורה:",
+   "h": "2ba0ba66",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the evening he has not fulfilled his obligation.</b> – As we said above at the beginning of the halakha: one does not recite it in the synagogue to fulfill one's obligation, but in order to stand in prayer from within words of Torah.",
+   "note": ""
+  },
+  "1:1:29:6": {
+   "he": "<b>מה בין הקורא בשחרית ומה בין הקורא בערבית.</b> כלומר ומפני מה באמת לא תקנו לקרות בערבית גם בבהכ\"נ בזמנה ולא יהא צריך כל א' וא' לחזור ולקרות בביתו:",
+   "h": "bb84560a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is the difference between one who recites in the morning and one who recites in the evening?</b> – That is, why indeed did they not institute that in the evening too it be recited in the synagogue at its time, so that each and every one need not go back and recite it at home?",
+   "note": ""
+  },
+  "1:1:29:7": {
+   "he": "<b>בשביל להבריח את המזיקין.</b> הלכך הואיל ובלאו הכי צריך כל א' וא' לקרות בביתו סמוך למטתו לא רצו לתקן שיהו הכל קוראין ביחד בזמנו שלא יסמוכו על זה ולא יקרא שוב סמוך למטתו:",
+   "h": "1ddcda42",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In order to drive away the demons.</b> – Therefore, since each one must in any case recite it at home close to his bed, they did not want to institute that all recite together at its time, lest they rely on this and not recite again close to their bed.",
+   "note": ""
+  },
+  "1:1:29:8": {
+   "he": "<b>מילתיה אמרה שאין אומר דברים אחר אמת ויציב.</b> ש\"מ דרב הונא ס\"ל שאין צריך להפסיק בדברים אחרים בין ר\"ש לשינה דתקנת ק\"ש סמוך למטתו להבריח את המזיקין והכי ס\"ל ר' שמואל בר נחמני דלקמיה שכך למדנו ממנהגו:",
+   "h": "35a0a603",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His words say that one does not say [other] words after <i>Emet ve-Yatziv</i>.</b> – We learn that Rav Huna holds that one should not interrupt with other words between the Shema and sleep, for the Shema close to his bed was instituted to drive away the demons. And so holds Rabbi Shmuel bar Naḥmani below, as we learned from his practice.",
+   "note": ""
+  },
+  "1:1:29:9": {
+   "he": "<b>כד הוה נחית לעיבורה.</b> כשהיה יורד לעיבור השנה והיה מקבלו ר' יעקב גרוסה בביתו ור\"ז היה מטמין עצמו בין הקופות שלא ירגישו בו והיה רוצה לשמוע מנהגו בק\"ש:",
+   "h": "04be79c5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he went down for the intercalation.</b> – When he went down for the intercalation of the year, Rabbi Yaakov Gerosa would host him in his house, and Rabbi Ze'ira hid himself among the baskets so that they would not notice him, wanting to hear his practice with the Shema.",
+   "note": ""
+  },
+  "1:1:29:10": {
+   "he": "<b>עד דהוא שקע מיניה גו שינתיה.</b> ולא היה אומר דברים ופסוקים אחרים אחר ק\"ש:",
+   "h": "effdb65c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Until he sank into his sleep.</b> – And he did not say other words and verses after the Shema.",
+   "note": ""
+  },
+  "1:1:29:11": {
+   "he": "<b>אמרו בלבבכם.</b> זהו ק\"ש שצריך כוונת הלב וסמיך ליה על משכבכם:",
+   "h": "e39854a1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Say in your heart\" (Psalms 4:5).</b> – That is the Shema, which requires intention of the heart; and next to it, \"upon your bed.\"",
+   "note": ""
+  },
+  "1:1:30:1": {
+   "he": "<b>קרי מזמורים בתרה.</b> דק\"ש קודם השינה:",
+   "h": "377b708a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He recited psalms after it.</b> – After the Shema before sleep.",
+   "note": ""
+  },
+  "1:1:30:2": {
+   "he": "<b>והא תני אין אומר דברים אחר אמת ויציב.</b> וקס\"ד דאק\"ש של ערבית קאי וכהאי מ\"ד דאין להפסיק בפסוקים אחרים בין ק\"ש לשינה:",
+   "h": "239bf9e4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But it is taught: one does not say [other] words after <i>Emet ve-Yatziv</i>.</b> – He assumed that it refers to the evening Shema, like the one who says one should not interrupt with other verses between the Shema and sleep.",
+   "note": ""
+  },
+  "1:1:30:3": {
+   "he": "<b>פתר לה באמת ויציב של שחרית.</b> ודינא אחריתא קמ\"ל בהאי ברייתא דצריך לסמוך גאולה לתפילה בשחרית וכדרב זעירא:",
+   "h": "55a830ed",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He explains it as <i>Emet ve-Yatziv</i> of the morning.</b> – And this baraita teaches us another law: one must join redemption to prayer in the morning, as [stated by] Rav Ze'ira.",
+   "note": ""
+  },
+  "1:1:30:4": {
+   "he": "<b>יהיו לרצון אמרי פי.</b> וסיפיה דקרא צורי וגואלי וסמיך ליה יענך ה' בתפילה:",
+   "h": "44c16527",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"May the words of my mouth be acceptable\" (Psalms 19:15).</b> – The end of the verse is \"my Rock and my Redeemer,\" and next to it, \"The Lord answer you\" (Psalms 20:2) – in prayer.",
+   "note": ""
+  },
+  "1:1:30:5": {
+   "he": "<b>אין פסול נוגע.</b> מובטח לו שלא יארע שום פסול אח\"כ באותו קרבן:",
+   "h": "bbbd0482",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>No disqualification touches.</b> – He is assured that no disqualification will befall that offering afterwards.",
+   "note": "Laying on of hands (<i>semikhah</i>) was done on most offerings of individuals: the owner pressed both hands with all his strength on the animal's head between its horns and confessed or gave thanks (Leviticus 1:4; 3:2; Mishnah Menaḥot 9:8). The rule \"immediately after laying on of hands comes slaughter\" (Bavli Menaḥot 93b) required that it be done in the same place where the animal was slaughtered – in the Temple Courtyard, at the north side for offerings of the most holy grade – so that nothing intervened between them. Rabbi Yose bar Bun's promise that \"no disqualification touches that offering\" refers to the many ways an offering could be invalidated between slaughter and the sprinkling of blood or the eating (wrong intention, leaving overnight, impurity, going out of bounds)."
+  },
+  "1:1:30:6": {
+   "he": "<b>ואיתצדית באנגריא.</b> ונלכדתי במס באותו היום שכפו אותי להביא הדס לפלטין של מלך:",
+   "h": "7624c63c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And I was caught for forced labor.</b> – And I was seized for a levy that day, and they forced me to bring myrtle to the king's palace.",
+   "note": ""
+  },
+  "1:1:30:7": {
+   "he": "<b>רבו היא.</b> וכי זה דבר גדול הוא לך הא אית בני אינשי שנותנין ממון בשביל להכיר הפלטין ולראות המלך:",
+   "h": "8602173f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is greatness.</b> – Is this a great thing for you? There are people who give money in order to come to know the palace and see the king!",
+   "note": ""
+  },
+  "1:1:30:8": {
+   "he": "<b>שבא והרתיק.</b> ודפק:",
+   "h": "60481b05",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Who came and knocked.</b> – And rapped.",
+   "note": ""
+  },
+  "1:1:30:9": {
+   "he": "<b>עוד הוא הפליג.</b> גם המלך הפליג ממנו:",
+   "h": "2b7fab73",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He too had gone off.</b> – The king too had gone away from him.",
+   "note": ""
+  },
+  "1:1:31:1": {
+   "he": "<b>אתיא דרבן גמליאל כר' שמעון.</b> דאמר דיוצא בק\"ש של ערבית אם קראה לפני עמוד השחר:",
+   "h": "a94ceaed",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabban Gamliel's [view] goes like Rabbi Shimon.</b> – Who said that one fulfills the evening Shema if he recited it before dawn.",
+   "note": ""
+  },
+  "1:1:31:2": {
+   "he": "<b>הא ר\"ג כר\"ש בערבית.</b> כלומר בק\"ש של ערבית ודאי שמענו דס\"ל כוותיה והא הוא דמבעיא לן אם אף בשחרית כן דס\"ל נמי כוותיה כשקורא מיד אחר עמוד השחר יוצא י\"ח או דיבא כהאי דאמר ר' זעירא הקורא עם אנשי המשמר לא יצא מפני שמשכימין היו לקרותה מיד אחר עלות השחר ועיקר זמנה בשחרית עם הנץ החמה ולא ס\"ל ר\"ג כוותיה דר\"ש בשל שחרית ולא איפשיטא אליבא דר\"ג:",
+   "h": "483c7ec6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So Rabban Gamliel [holds] like Rabbi Shimon in the evening.</b> – That is, about the evening Shema we have certainly heard that he holds like him. What we ask is whether in the morning too he holds like him, that when one recites immediately after dawn he fulfills his obligation; or perhaps it is like what Rabbi Ze'ira said: one who recites with the men of the watch has not fulfilled [his obligation], because they used to rise early and recite it immediately after the break of dawn, whereas its essential time in the morning is at sunrise – and Rabban Gamliel does not hold like Rabbi Shimon about the morning. It is not resolved according to Rabban Gamliel.",
+   "note": "The \"men of the watch\" (<i>anshei mishmar</i>) are the priests of the watch on duty in the Temple that week. Their service began before dawn: lots were cast for clearing the ashes while it was still dark, and the officer would send a priest up to see whether the east had lit up \"as far as Hebron\" before the <i>tamid</i> could be slaughtered (Mishnah Tamid 1:2; 3:2; Yoma 3:1). Because their work started so early, they recited the morning Shema at first light, before the time when most people – and the ideal practice of the <i>vatikin</i> – recite it, at sunrise. Rabbi Ze'ira's ruling that one who recites \"with the men of the watch\" has not fulfilled his obligation shows how the Temple schedule could run ahead of the ordinary time of the commandment."
+  },
+  "1:1:32:1": {
+   "he": "<b>פיסקא מעשה שבאו בניו וכו'.</b> ור\"ג פליג על רבנן ועבד עובדא כוותיהו בתמיה והא ר\"מ וכו' כדמייתי לקמן:",
+   "h": "59df4c5a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Section: \"It happened that his sons came, etc.\"</b> – And does Rabban Gamliel disagree with the Rabbis and act in practice according to his own [view]? In astonishment. But Rabbi Meir, etc., as he brings below.",
+   "note": ""
+  },
+  "1:1:34:1": {
+   "he": "<b>והן.</b> והיכא אשכחן להא דפליג ר\"מ עם רבנן ואפ\"ה לא עבד עובדא כוותיה:",
+   "h": "fd4a8a50",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And where.</b> – And where do we find that Rabbi Meir disagreed with the Rabbis and nevertheless did not act in practice according to his own [view]?",
+   "note": ""
+  },
+  "1:1:34:2": {
+   "he": "<b>כהאי דתנינן תמן.</b> בפ\"ב דאהלות:",
+   "h": "ddbe1bb0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>As we learned there.</b> – In chapter two of Ohalot.",
+   "note": ""
+  },
+  "1:1:34:3": {
+   "he": "<b>השדרה והגלגלת מב' מתים.</b> חצי חוליות השדרה ממת זה וחצי חוליות השדרה ממת זה וכן הגלגלת:",
+   "h": "b77cfb1f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The spine and the skull from two corpses.</b> – Half the vertebrae of the spine from this corpse and half the vertebrae from that corpse; and likewise the skull.",
+   "note": ""
+  },
+  "1:1:34:4": {
+   "he": "<b>אבר מן החי מב' אנשים.</b> חצי אבר נתלש מחי זה וחצי אבר כזה נתלש מחי אחר ונראין כאבר אחד:",
+   "h": "7ba54d6f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A limb from the living from two people.</b> – Half a limb torn from this living person and half such a limb torn from another living person, and they look like one limb.",
+   "note": ""
+  },
+  "1:1:34:5": {
+   "he": "<b>ר\"ע מטמא.</b> באהל וחכמים מטהרין מטומאת אהל:",
+   "h": "90d1981f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Akiva declares it impure.</b> – In a tent, and the Sages declare it pure of tent-impurity.",
+   "note": ""
+  },
+  "1:1:34:6": {
+   "he": "<b>התחילו מר\"ע.</b> למנות והוא טיהר ומשום חכמים דפליגי עליה:",
+   "h": "3d5a650d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They began with Rabbi Akiva.</b> – To count, and he declared it pure, on account of the Sages who disagreed with him.",
+   "note": ""
+  },
+  "1:1:35:1": {
+   "he": "<b>כהאי דתנינן תמן.</b> פ\"ט דשביעית כל הספיחין מותרין לכל בשביעית דהא דכתיב את ספיח קצירך לא תקצור היינו שלא יקצור כדרך שקוצר בכל שנה אלא קוצר מעט מעט ואוכל:",
+   "h": "cda6c7b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>As we learned there.</b> – Chapter nine of Shevi'it: all aftergrowths are permitted to everyone in the Sabbatical year, for what is written, \"the aftergrowth of your harvest you shall not reap\" (Leviticus 25:5), means that he should not reap in the way he reaps every year, but reaps little by little and eats.",
+   "note": ""
+  },
+  "1:1:35:2": {
+   "he": "<b>חוץ מספיחי כרוב.</b> שאין כיוצא בהם בירקות שדה שדרך רוב האדם לזורעם בגינות וגזרו עליהן חכמים שמא יזרעם בגינה ויאמר ספיחין הן:",
+   "h": "6604b2f9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Except the aftergrowth of cabbage.</b> – For there is nothing like them among wild vegetables, since most people sow them in gardens; and the Sages decreed against them, lest he sow them in a garden and say they are aftergrowths.",
+   "note": ""
+  },
+  "1:1:35:3": {
+   "he": "<b>כל הספיחין אסורין.</b> מדבריהם ואפי' מיני תבואה וקטנית גזרו עליהם מטעם זה ורשב\"י עבד עובדא בשמיטתא כוותייהו דחכמים כדמסיים ואזיל וא\"כ כל אלו לא סמכו על עצמן למעשה ומפני מה ר\"ג דפליג עם רבנן ועבד עובדא כוותיה:",
+   "h": "9e626fb6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All aftergrowths are forbidden.</b> – By their [rabbinic] words; even kinds of grain and legumes they decreed against for this reason. And Rabbi Shimon bar Yoḥai acted in the Sabbatical year according to the Sages, as he goes on to conclude. If so, all these did not rely on themselves in practice; so why did Rabban Gamliel, who disagreed with the Rabbis, act in practice according to his own [view]?",
+   "note": ""
+  },
+  "1:1:36:1": {
+   "he": "<b>שנייא הכא שהיא לשינון.</b> ללימוד ואינו מפסיד בקריאת שמע ואפי' לאחר שעבר זמן ודחי לה הש\"ס להאי שינויא דאם כן מעתה אף משיעלה עמוד השחר יקרא ולמה אמר להן אם לא עלה עמוד השחר:",
+   "h": "3be221a6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is different here, for it is for study.</b> – For learning, and he loses nothing by reciting the Shema even after its time has passed. The Talmud rejects this answer: if so, then let him recite even after dawn has broken; so why did he tell them \"if dawn has not broken\"?",
+   "note": ""
+  },
+  "1:1:37:1": {
+   "he": "<b>יאית דבעי מימר.</b> דשאני הכא דתמן בהני עובדי היו יכולין לקיים דברי חכמים ולפיכך לא סמכו על דעת עצמן למעשה אבל הכא כבר עבר זמן דחכמים ולפיכך אמר לון עבידו עובדא כוותי דידי:",
+   "h": "b4dcb58c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And some want to say.</b> – That it is different here: there, in those cases, they could fulfill the words of the Sages, and therefore they did not rely on their own opinion in practice; but here the Sages' time had already passed, and therefore he told them: act in practice according to my [view].",
+   "note": ""
+  },
+  "1:1:37:2": {
+   "he": "<b>פיסקא ולא זו בלבד וכו'.</b> אנן תנינן אכילת פסחים. היו גורסין במתני' גם אכילת פסחים שמצותן עד שיעלה עמוד השחר:",
+   "h": "ac1c0b64",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Section: \"And not only this, etc.\" We have learned \"the eating of Passover offerings.\"</b> – They used to read in the Mishnah also \"the eating of Passover offerings,\" whose obligation is until dawn breaks.",
+   "note": ""
+  },
+  "1:1:37:3": {
+   "he": "<b>רבנן.</b> דאינהו סברי דמדאורייתא זמן אכילת פסחים כל הלילה:",
+   "h": "c51e18a9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Rabbis.</b> – For they hold that by Torah law the time for eating Passover offerings is the whole night.",
+   "note": ""
+  },
+  "1:1:37:4": {
+   "he": "<b>רבי אליעזר.</b> דס\"ל דמדאורייתא הוא עד חצות:",
+   "h": "1a5dec8c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Eliezer.</b> – For he holds that by Torah law it is until midnight.",
+   "note": ""
+  },
+  "1:1:37:5": {
+   "he": "<b>נאמר כאן לילה.</b> ואכלו את הבשר בלילה הזה ונאמר להלן ועברתי בארץ מצרים בלילה הזה:",
+   "h": "6cf2c848",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Night\" is said here.</b> – \"And they shall eat the meat on this night\" (Exodus 12:8); and it is said there, \"And I will pass through the land of Egypt on this night\" (Exodus 12:12).",
+   "note": ""
+  },
+  "1:1:37:6": {
+   "he": "<b>ולית כאן אכילת פסחים אפי' כרבנן.</b> כלומר דלא היא דאפי' לרבנן דס\"ל דמן התורה זמן אכילת פסחים כל הלילה אפ\"ה לא מצינן למיתני בהדי אינך דאם עבר חצות מותרין עכ\"פ לאכלן או להקטירן עד עלות השחר דלא אמרו חכמים אלא לכתחילה אבל באכילת פסחים לא משכחת לה אפי' בדיעבד שהרי גזרו חכמים טומאה עליהן כדתנן בסוף פסחים הפסח אחר חצות מטמא את הידים:",
+   "h": "21fb8b8e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the eating of Passover offerings does not belong here, even according to the Rabbis.</b> – That is, not so; for even according to the Rabbis, who hold that by Torah law the time for eating Passover offerings is the whole night, it still cannot be taught together with the others. For with those, if midnight has passed, they are in any case permitted to eat or burn them until dawn breaks, since the Sages spoke only of the first instance; but with the eating of Passover offerings this is not found even after the fact, for the Sages decreed impurity on them, as we learned at the end of Pesachim: \"The Passover offering after midnight makes the hands impure\" (Mishnah Pesachim 10:9).",
+   "note": "The Passover offering was slaughtered in the Temple Courtyard on the afternoon of the fourteenth of Nisan in three shifts, its blood thrown on the altar and its fats burned, and the roasted meat was eaten that night in Jerusalem by the registered company (Exodus 12; Mishnah Pesachim 5:5–10). Rabbi Eliezer derives from the parallel \"this night\" of the plague of the firstborn, which came at midnight (Exodus 12:29), that the Torah's limit is midnight. Even for the Rabbis, who allow the whole night by Torah law, the Sages decreed that Passover meat left after midnight makes the hands impure (Mishnah Pesachim 10:9), so that no one would be tempted to keep eating it near dawn, when it would become <i>notar</i>; that is why, unlike fats and limbs, it has no \"after the fact\" until dawn."
+  },
+  "1:1:38:1": {
+   "he": "<b>כל הנאכלין ליום א' קדשים קלים.</b> כלומר אע\"ג דאיכא קדשי קדשי' הנאכלין ליום א' כחטאת ואשם ותיבת כל הוא דדייק דלא תני והנאכלין ליום א' הלכך קאמר דאי הוה תני הכי ה\"א דלא גזרו חכמים לכתחילה עד חצות אלא בקדשי קדשי' דחמירי ואע\"ג דלענין חיובא דנותר שוין הן מ\"מ מכיון דהאוכלין בקדשי קלים מרובים הן ביותר שנאכלין לכל אדם סד\"א דלא גזרו בהן למיעבד הרחקה כמו בקדשי קדשים דהאוכלין מועטין הן שאינן נאכלין אלא לזכרי כהונה וחיישינן טפי דלא אתו לידי נותר ומש\"ה קאמר כל הנאכלין דאפי' קדשי קלים אמרו בהן חכמים עד חצות ומשום סייג כדמפרש ואזיל דשמא יטעה ויבא לידי חיוב:",
+   "h": "56642956",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All that are eaten for one day – offerings of lesser holiness.</b> – That is, although there are offerings of the most holy grade that are eaten for one day, such as the sin offering and the guilt offering, the word \"all\" is precise, for it does not teach \"and those eaten for one day.\" Therefore he says: had it taught so, I would have said that the Sages decreed \"until midnight\" in the first place only for the most holy offerings, which are more stringent. For although they are equal with regard to liability for <i>notar</i>, since those who eat offerings of lesser holiness are far more numerous – for they are eaten by anyone – one might have thought they did not decree a distancing for them as for the most holy offerings, whose eaters are few, for they are eaten only by male priests, and we are more concerned that they not come to <i>notar</i>. That is why he says \"all that are eaten\": even with offerings of lesser holiness the Sages said \"until midnight,\" as a fence, as he goes on to explain – lest one err and come to liability.",
+   "note": "The two grades of offerings differ in who may eat them and where. Most holy offerings (<i>kodshei kodashim</i>) – the sin and guilt offerings among them – were eaten only by male priests, inside the Temple Courtyard, for a day and the following night until midnight (Leviticus 6:19; 7:6; Mishnah Zevachim 5:3–5). Offerings of lesser holiness (<i>kodashim kalim</i>), such as the thanksgiving offering, were eaten by anyone who was pure, anywhere within the walls of Jerusalem, and some for two days and a night (Mishnah Zevachim 5:6–7). Penei Moshe reads the Mishnah's \"all\" as extending the Sages' midnight fence to the thanksgiving offering too, because its many lay eaters in the city were the more likely to let it become <i>notar</i>."
+  }
+ },
+ "review": {}
+}

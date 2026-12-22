@@ -1,0 +1,492 @@
+{
+ "work": "penei-moshe",
+ "masechet": "berakhot",
+ "perek": 2,
+ "teil": 1,
+ "template": {
+  "stand": "d6fae9c8",
+  "created": "2026-12-22",
+  "halakhot": [
+   "2:1",
+   "2:2"
+  ],
+  "comments": 58,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Berakhot",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "2:1:1:1": {
+   "he": "מתני' <b>היה קורא בתורה.</b> בזמן ק\"ש והוא קורא אותה בתורה:",
+   "h": "73b85ccf",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>He was reading in the Torah.</b> – At the time of the Shema, and he was reading it in the Torah [scroll].",
+   "note": ""
+  },
+  "2:1:1:2": {
+   "he": "<b>אם כיון לבו.</b> לצאת ידי חובת ק\"ש יצא ואם לאו לא יצא וכמ\"ד מצות צריכות כונה שיהא מכוון לצאת י\"ח ומ\"ד מצות אין צריכות כונה מפרש אם כיון לבו לקרות ולאפוקי בקורא להגיה את הספר אם יש בו טעות דאפי' לקריאה נמי לא מתכוין א\"נ שהקורא להגיה אינו קורא התיבות כנקודתן אלא קורא ככתיבתן כדי להבין בחסרות ויתירות ובקריאה כזו לא יצא:",
+   "h": "cc6d79c0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If he directed his heart.</b> – To fulfill the obligation of the Shema, he has fulfilled it; and if not, he has not – according to the one who says commandments require intention, that he intend to fulfill the obligation. And the one who says commandments do not require intention explains: if he directed his heart to read – excluding one who reads to correct the scroll if there is an error in it, for he does not even intend to read; alternatively, one who reads to correct does not read the words according to their vocalization but according to their spelling, so as to understand the defective and plene spellings, and with such a reading he has not fulfilled [his obligation].",
+   "note": ""
+  },
+  "2:1:1:3": {
+   "he": "<b>בפרקים.</b> מפרש במתני' דלקמן מה הן הפרקים:",
+   "h": "a6da86e7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Between the sections.</b> – The Mishnah below explains what the sections are.",
+   "note": ""
+  },
+  "2:1:1:4": {
+   "he": "<b>שואל מפני הכבוד.</b> שואל בשלום אדם נכבד שראוי להקדים לו שלום:",
+   "h": "b3ec802d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He greets out of respect.</b> – He greets an honored person whom it is fitting to greet first.",
+   "note": ""
+  },
+  "2:1:1:5": {
+   "he": "<b>ומשיב.</b> ואין צ\"ל שמשיב לו שלום אם הקדים לו:",
+   "h": "c1438245",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And answers.</b> – And needless to say he returns his greeting if he greeted him first.",
+   "note": ""
+  },
+  "2:1:1:6": {
+   "he": "<b>ובאמצע.</b> הפרק שואל מפני היראה אדם שהוא ירא מפניו כגון אביו או רבו וכ\"ש אם מתירא ממנו שלא יהרגהו ואין צ\"ל שמשיב לו שלום אבל מפני הכבוד לא:",
+   "h": "20dde104",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And in the middle.</b> – Of the section, he greets out of fear a person whom he fears, such as his father or his teacher, and all the more so if he is afraid of him lest he kill him; and needless to say he returns his greeting. But out of respect, no.",
+   "note": ""
+  },
+  "2:1:1:7": {
+   "he": "<b>ר' יהודה אומר באמצע.</b> הפרק שואל בשלום מי שירא ממנו ומשיב שלום לאדם נכבד:",
+   "h": "690d7d9c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yehuda says: in the middle.</b> – Of the section he greets one whom he fears, and returns the greeting of an honored person.",
+   "note": ""
+  },
+  "2:1:1:8": {
+   "he": "<b>ומשיב שלום לכל אדם.</b> שהקדים לו שלום והלכה כר' יהודה ובכל מקום שאסור להפסיק כך אסור לדבר בלשון הקדש כמו שאר הלשונות:",
+   "h": "071816f1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And returns the greeting of any person.</b> – Who greeted him first. The halakha follows Rabbi Yehuda. And wherever it is forbidden to interrupt, it is forbidden to speak in the Holy Tongue just as in other languages.",
+   "note": ""
+  },
+  "2:1:2:1": {
+   "he": "גמ' <b>זאת אומרת שאין הברכות מעכבות.</b> מדלא תני אלא אם כיון לבו לצאת בק\"ש והרי הוא קורא בתורה ולא בירך ברכת הק\"ש ש\"מ שאין ברכות ק\"ש מעכבות:",
+   "h": "50853e5d",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>This says that the blessings do not invalidate.</b> – Since it teaches only \"if he directed his heart\" to fulfill the Shema, and he is reading in the Torah and did not say the blessings of the Shema, we learn that the blessings of the Shema do not invalidate.",
+   "note": ""
+  },
+  "2:1:3:1": {
+   "he": "<b>אם אומר את שהוא צריך לברך.</b> דברי ר' יוסה הכי מתפרשין דלמאי דדייק ר' בא ממתני' דאין הברכות מעכבות מדלא קתני מידי מהברכות ועלה קאמר דהאי לאו דיוקא הוא וכדמותבינן לקמן והיינו דאקדים לה להאי מילתא וכדלקמיה:",
+   "h": "2644b7a4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If you say that he must bless.</b> – Rabbi Yose's words are explained thus: regarding what Rabbi Ba inferred from the Mishnah, that the blessings do not invalidate since it teaches nothing about the blessings, he says that this is no inference, as we object below; and that is why he prefaces this matter, as follows.",
+   "note": ""
+  },
+  "2:1:3:2": {
+   "he": "<b>אם אומר את וכו'.</b> כלומר הא לכשתמצי לומר שצריך הוא לברך דהוה סבירא לן דהברכות מעכבות א\"כ ודאי הוא שאם בירך שצריך שיכוין את לבו בכל הג' פרשיות שהרי אם אפי' הברכות מעכבות פשיטא הוא דכל ג' הפרשיות מעכבות ועד שיכוין לבו בכולן לצאת ידי חובתו והשתא קשיא על עיקר דיוקא דידך כדמסיק:",
+   "h": "d3dbf9d5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If you say, etc.</b> – That is: if you were to say that he must bless, holding that the blessings invalidate, then certainly, if he blessed, he must direct his heart in all three sections. For if even the blessings invalidate, it is obvious that all three sections invalidate, and [he does not fulfill his obligation] until he directs his heart in all of them. And now there is a difficulty with the very basis of your inference, as he concludes.",
+   "note": ""
+  },
+  "2:1:3:3": {
+   "he": "<b>התיבון.</b> על האי דיוקא דר' בא:",
+   "h": "e79c4e44",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They objected.</b> – Against Rabbi Ba's inference.",
+   "note": ""
+  },
+  "2:1:3:4": {
+   "he": "<b>ואינו מפסיק ולא תנינתה.</b> וכי אינו מפסיק הוא בין פרשה של ק\"ש לפרשה אחרת שבה שהרי הוא קורא בתורה כסדר וכמה וכמה פרשיות איכא בין חדא פ' של ק\"ש לחברתה ואפ\"ה לא תנינתה להאי דינא במתני' וזה היה צריך התנא להשמיענו דהא איכא למ\"ד לקמן שאם הפסיק בק\"ש כדי לקרות את כולה לא יצא ידי חובתו:",
+   "h": "2492733d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And does he not interrupt? Yet we did not learn it.</b> – Does he not interrupt between one section of the Shema and another section of it? For he is reading in the Torah in order, and there are many sections between one section of the Shema and the next; and nevertheless we did not learn this law in the Mishnah. And this the Tanna ought to have taught us, for there is one opinion below that if he interrupted in the Shema for as long as it takes to read all of it, he has not fulfilled his obligation.",
+   "note": ""
+  },
+  "2:1:3:5": {
+   "he": "<b>והכא אע\"ג דלא תנינתה צריך לברך.</b> כלומר והשתא הכא נמי לענין הברכות מנא לך למידק שאינן מעכבות מדלא קתני לה במתני' הרי לא קתני נמי מדינא דהפסקה מידי ועל כרחך לומר דלא קתני הכא אלא מה דשייך לגופא דדינא דאין הקורא כדרכו יוצא י\"ח עד שיכוין לבו לצאת ומברכות ומהפסקה לא איירי הכא מידי ולעולם אימא לך שצריך הוא לברך:",
+   "h": "0ada4aa4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And here, even though we did not learn it, he must bless.</b> – That is, here too regarding the blessings: from where do you infer that they do not invalidate because the Mishnah does not teach it? It also teaches nothing about the law of interruption. Perforce you must say that it teaches here only what pertains to the law itself, that one reading in the usual way does not fulfill his obligation until he directs his heart to fulfill it; about blessings and interruption it speaks of nothing here. And indeed I would say to you that he must bless.",
+   "note": ""
+  },
+  "2:1:3:6": {
+   "he": "<b>זאת אומרת צריך לכוין את לבו בכולן.</b> השתא שואל הש\"ס למאי דקאמר בירך צריך וכו' אי דנקטינן הכי באמת לדינא שעד שיכוין בכולן ואע\"ג דלא משכחת לה בלא הפסק בין פרשה לפרשה הא לא קשיא מידי דאימא אין הכי נמי שצריך שיקרא פ' שניה אח\"כ מיד בלא הפסקה וכן פ' השלישית דהא קאמרת דלא איירינן הכא מדינא דהפסקה ולא איירי התנא אלא מדינא דכוונה ואם כן מי נימא עד שיכוין בכולן:",
+   "h": "6df83e8b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This says he must direct his heart in all of them.</b> – Now the Talmud asks, regarding what he said, \"if he blessed he must, etc.\": if we really hold so as law – that [he does not fulfill] until he intends in all of them – then, although it cannot be found without an interruption between section and section, this is no difficulty at all; for say indeed that he must read the second section immediately afterwards without interruption, and likewise the third, since you say that we are not dealing here with the law of interruption, and the Tanna speaks only of the law of intention. If so, shall we say [he does not fulfill] until he intends in all of them?",
+   "note": ""
+  },
+  "2:1:3:7": {
+   "he": "<b>נשמעינה מן הדא דר' אחי וכו'.</b> בתוספתא פ\"ב דעיקר הכוונה בפרק ראשון הוא וכדמפרש ר' חנינא טעמא דכל מה שכתוב בפ' ראשון ואהבת וגו' ושננתם וקשרתם כתוב בפ' שני וכבר יצא י\"ח בכוונת פ' הראשון:",
+   "h": "c785e8fb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us learn it from this [statement] of Rabbi Aḥai, etc.</b> – In the Tosefta, chapter two: the essential intention is in the first section. And Rabbi Ḥanina explains the reason: everything written in the first section – \"and you shall love,\" \"and you shall teach them,\" \"and you shall bind them\" – is written in the second section, and he has already fulfilled his obligation by intending in the first section.",
+   "note": ""
+  },
+  "2:1:4:1": {
+   "he": "<b>מעתה וכו'.</b> ולמה קורין לפרק השני:",
+   "h": "e477fcce",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If so, etc.</b> – Why does one read the second section?",
+   "note": ""
+  },
+  "2:1:4:2": {
+   "he": "<b>הראשון ליחיד.</b> דהכל הוא בלשון יחיד ובפרק השני נאמר בלשון רבים לציבור:",
+   "h": "986234f8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The first is for the individual.</b> – For all of it is in the singular, and in the second section it is said in the plural, for the community.",
+   "note": ""
+  },
+  "2:1:4:3": {
+   "he": "<b>והראשון לתלמוד.</b> שאינו מפורש בו כ\"כ מעשיית המצות כמו בוהיה אם שמוע תשמעו אל מצותי שהוא למעשה:",
+   "h": "2bfecbd6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the first is for study.</b> – For it is not so explicit in it about performing the commandments as in \"And it shall be, if you will diligently obey My commandments,\" which is for practice.",
+   "note": ""
+  },
+  "2:1:5:1": {
+   "he": "<b>ותני.</b> בברייתא כן ושננתם מפסוק הזה ואילך די בשינון לבדו:",
+   "h": "db694ec7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is taught.</b> – In a baraita, so: from the verse \"and you shall teach them diligently\" onward, recitation alone suffices.",
+   "note": ""
+  },
+  "2:1:6:1": {
+   "he": "<b>מה.</b> שאלה היא וכי אם היה יושב צריך הוא לעמוד וקאמר דלא כן הוא אלא אם היה מהלך צריך הוא לעמוד:",
+   "h": "648615c5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What.</b> – It is a question: if he was sitting, must he stand? And he says that it is not so; rather, if he was walking, he must stand.",
+   "note": ""
+  },
+  "2:1:7:1": {
+   "he": "<b>ובלבד בד'.</b> אבל בא' לא יאריך כלל וכן בחי\"ת לא יאריך כל כך:",
+   "h": "75212c70",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided at the <i>dalet</i>.</b> – But at the <i>alef</i> he should not lengthen at all, and at the <i>ḥet</i> he should not lengthen so much.",
+   "note": ""
+  },
+  "2:1:7:2": {
+   "he": "<b>הוה מאריך סגין.</b> הרבה יותר מדאי:",
+   "h": "2353f56e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He used to lengthen greatly.</b> – Much more than enough.",
+   "note": ""
+  },
+  "2:1:8:1": {
+   "he": "<b>ולינא חמי לרבי.</b> איני רואה לרבי כשהוא לומד עם התלמידים שהוא מקבל עליו עול מלכות שמים וא\"ל כשאתה רואה אותו נתן ידו על פניו אז הוא אומר פסוק הראשון ומקבל עליו עול מלכות שמים:",
+   "h": "41fafd74",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And I do not see Rabbi.</b> – I do not see Rabbi, when he studies with the students, accepting upon himself the yoke of the kingdom of Heaven. He said to him: when you see him put his hand over his face, then he says the first verse and accepts upon himself the yoke of the kingdom of Heaven.",
+   "note": ""
+  },
+  "2:1:8:2": {
+   "he": "<b>לית אפשר דלא יטי מילה.</b> אי אפשר שלא ינטה לאיזה דבר בשמועה שהוא שונה שלא יהא מוזכר מיציאת מצרים לפי שהוא מהדר אחר זה:",
+   "h": "f0777675",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is impossible that he not turn to a word.</b> – It is impossible that he not incline to some matter in the teaching he studies in which the Exodus is not mentioned, for he looks for it.",
+   "note": ""
+  },
+  "2:1:8:3": {
+   "he": "<b>לית הדא אמרה.</b> וכי לאו ש\"מ ממילתיה דרבי שאינו צריך כוונה אלא בפסוק הראשון בלבד שהרי ר' חייה אמר שהוא מקבל עול מלכות שמים באותה שעה ולא יותר ואנן הא אמרינן לעיל דצריך כוונה בג' פסוקים הראשונים:",
+   "h": "61dd77a3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Does this not say?</b> – Do we not learn from Rabbi's [practice] that intention is required only in the first verse? For Rabbi Ḥiyya said that he accepts the yoke of the kingdom of Heaven at that moment and no more; yet we said above that intention is required in the first three verses.",
+   "note": ""
+  },
+  "2:1:8:4": {
+   "he": "<b>א\"ל אדא יתנה עד ושננתם.</b> אדא. בתוך כך כלומר בתוך כך שהוא מניח ידיו על פניו יכול היא לשנות ולומר עד ושננתם ולכוין בהם. אף בהלל ובקריאת מגילה כן. אם הפסיק ושהה כדי לגמור את כולה חוזר לראש:",
+   "h": "bd718f0b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: meanwhile (<i>ada</i>) he recites until \"and you shall teach them.\"</b> – <i>Ada</i>: in the meantime. That is, while he places his hands over his face, he can recite and say until \"and you shall teach them\" and intend in them. \"Likewise with Hallel and the reading of the Megillah: if he interrupted and paused long enough to finish all of it, he goes back to the beginning.\"",
+   "note": ""
+  },
+  "2:1:11:1": {
+   "he": "<b>רב הונא בשם רב.</b> צ\"ל וכן הוא בפ\"ב דמגילה בהלכה ב':",
+   "h": "7df657cd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rav Huna in the name of Rav.</b> – So one should read, and so it is in chapter two of Megillah, halakha two.",
+   "note": ""
+  },
+  "2:1:11:2": {
+   "he": "<b>אפי' שמען.</b> לתשע תקיעות בט' שעות יצא:",
+   "h": "7e14f2b7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even if he heard them.</b> – Nine blasts in nine hours, he has fulfilled [his obligation].",
+   "note": ""
+  },
+  "2:1:11:3": {
+   "he": "<b>עד דאנא תמן צריכא לי.</b> בעוד שהייתי בבבל הוה מספקא לי בדין זה וכשעליתי לכאן שמעתי משמיה דר' יוחנן שאפי' אם שמען בכל היום כולו יצא:",
+   "h": "d2554692",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>While I was there, I was in doubt.</b> – While I was still in Babylonia I was in doubt about this law, and when I went up here I heard in Rabbi Yoḥanan's name that even if he heard them throughout the whole day, he has fulfilled [his obligation].",
+   "note": ""
+  },
+  "2:1:11:4": {
+   "he": "<b>היה זה צריך פשוטה ראשונה.</b> שעדיין לא שמע כלום והאחר שמע כולן חוץ מפשוטה האחרונה ושמעו תקיעה אחת מהו שמוציאין ידי שתיהן ולא איפשיטא:",
+   "h": "63861c0e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one needs the first simple blast.</b> – For he has not yet heard anything, and the other heard all of them except the last simple blast; and they heard one blast – does it fulfill the obligation of both? It is not resolved.",
+   "note": ""
+  },
+  "2:1:12:1": {
+   "he": "<b>ק\"ש וברכותיה.</b> הא דאמרינן אם הפסיק כדי לגמור את כולה לא יצא מאי אם כולה דקאמר היינו ק\"ש עם ברכותיה או היא ולא ברכותיה או אפי' כדי לומר ברכותיה ולא היא:",
+   "h": "2eeca934",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Shema and its blessings.</b> – What we said, \"if he interrupted long enough to finish all of it, he has not fulfilled [his obligation]\" – what is \"all of it\"? The Shema with its blessings, or it without its blessings, or even long enough to say its blessings without it?",
+   "note": ""
+  },
+  "2:1:12:2": {
+   "he": "<b>הפסיק שלישה.</b> כלומר אם לא הפסיק בהפסקה אחת כדי לגמור את כולה אלא הפסיק כדי לגמור שליש וקרא וחזר והפסיק כדי שליש וכן אח\"כ עוד כדי שליש מהו שיצטרפו להפסקה כדי שיעור כולה ולא איפשטו הני בעיות:",
+   "h": "aa58c0d9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He interrupted a third.</b> – That is, if he did not interrupt in one interruption long enough to finish all of it, but interrupted long enough to finish a third, and read, and again interrupted long enough for a third, and likewise afterwards for another third: do they combine into an interruption of the measure of all of it? These questions are not resolved.",
+   "note": ""
+  },
+  "2:1:12:3": {
+   "he": "<b>בקורא משערין.</b> וכן הא דאמרינן הפסיק וכו' בקורא משערינן או בקריאת סתם כל אדם משערינן:",
+   "h": "9a18d2fc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Does one measure by the reader?</b> – And likewise what we say, \"he interrupted, etc.\": does one measure by the reader, or by the ordinary reading of any person?",
+   "note": ""
+  },
+  "2:1:12:4": {
+   "he": "<b>מסתברא בקורא.</b> משערין כל א' וא' לפי קריאתו:",
+   "h": "7d951697",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is reasonable: by the reader.</b> – One measures each one according to his reading.",
+   "note": ""
+  },
+  "2:1:14:1": {
+   "he": "<b>נפק אנא ידי חובתי.</b> אם אני גומרה אח\"כ. מדקדק במצוותא סגין הורי ליה. כלומר אם מה שהוא הורה לו שיצא י\"ח אע\"פ שמפסיק בה הוראה זו לדינא היא שהרי הוא יודע דר\"ש בר אבא מדקדק הרבה במצות ומחמיר על עצמו ואפ\"ה הורה לו כך א\"כ להלכה ס\"ל לר\"א כן או דילמא בשביל דר\"ש בר אבא תש כח הוא ולא היה רוצה להטריחו לפיכך היה מקיל לו אבל לדינא לא ס\"ל לר\"א הכי:",
+   "h": "efd66c9b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Do I fulfill my obligation?</b> – If I finish it afterwards. \"He is very meticulous in the commandments – did he rule for him?\" That is: what he ruled for him, that he fulfills his obligation even though he interrupts in it – was this ruling according to the law? For he knows that Rabbi Shimon bar Abba is very meticulous in the commandments and strict with himself, and nevertheless he ruled so for him; if so, Rabbi Elazar holds so as halakha. Or perhaps, because Rabbi Shimon bar Abba was weak and he did not want to burden him, he was lenient with him, but by law Rabbi Elazar does not hold so?",
+   "note": ""
+  },
+  "2:1:14:2": {
+   "he": "<b>א\"ל בפירוש פליגין.</b> לדינא ר\"א ור' יוחנן וס\"ל לר\"א להלכה דיצא ידי חובתו אע\"פ שהפסיק בה:",
+   "h": "3d8a256e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: they disagree explicitly.</b> – By law, Rabbi Elazar and Rabbi Yoḥanan; and Rabbi Elazar holds as halakha that he has fulfilled his obligation even though he interrupted in it.",
+   "note": ""
+  },
+  "2:1:14:3": {
+   "he": "<b>מה פליגין.</b> עד כאן ל\"פ אלא בק\"ש דוקא מפני שהיא עשויה פרקים פרקים שאין פרשיות שבה סמוכות זו לזו בתורה:",
+   "h": "8735b566",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Where do they disagree?</b> – They disagree only with the Shema specifically, because it is made of separate sections, whose passages are not adjacent to one another in the Torah.",
+   "note": ""
+  },
+  "2:1:14:4": {
+   "he": "<b>אבל בהלל.</b> שפרשיות שלו תכופות זו לזו וכן במגילה אף ר\"א מודי דאם הפסיק אפי' בין פרק לפרק כדי לגמור את כולו לא יצא וצריך לחזור לראש:",
+   "h": "a20bce6d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But with Hallel.</b> – Whose passages follow closely one upon another, and likewise with the Megillah, even Rabbi Elazar agrees that if he interrupted, even between section and section, long enough to finish all of it, he has not fulfilled [his obligation] and must go back to the beginning.",
+   "note": ""
+  },
+  "2:1:15:1": {
+   "he": "<b>ועוד מן הדא דתני וכו'.</b> כלומר מהכא נמי שמעינן דצריך התלמיד שישאל בשלום רבו ויאמר לו שלום עליך רבי כדקאמר לקמן:",
+   "h": "45f3660d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And further from this that is taught, etc.</b> – That is, from here too we learn that the student must greet his teacher and say to him \"Peace be upon you, my master,\" as he says below.",
+   "note": ""
+  },
+  "2:1:15:2": {
+   "he": "<b>קרע.</b> על מתו שהיה נדמה לו שמת וחזרה בו נשמה ואח\"כ מת אם לאלתר מת אינו צריך לחזור ולקרוע:",
+   "h": "2898e592",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He tore.</b> – For his dead, when it seemed to him that he had died, and his soul returned to him, and afterwards he died: if he died immediately, he need not tear again.",
+   "note": ""
+  },
+  "2:1:16:1": {
+   "he": "<b>והיה ר' אלעזר.</b> תלמידו רואה אותו ומטמין עצמו מלפניו:",
+   "h": "db21786d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi Elazar.</b> – His student, saw him and hid himself before him.",
+   "note": ""
+  },
+  "2:1:16:2": {
+   "he": "<b>זעירא לא שאיל בשלמיה דרבה.</b> זהו דרך ארץ שלהם שאין הקטן שואל בשלום מי שגדול ממנו שלא יטריח אותו להשיבו:",
+   "h": "91fc911c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The lesser does not greet the greater.</b> – This is their custom: the lesser does not greet one greater than himself, so as not to trouble him to answer.",
+   "note": ""
+  },
+  "2:1:16:3": {
+   "he": "<b>מי מהלכין.</b> בעוד שהיו מהלכין וראו בית המדרש וא\"ל הכא הוה ר\"מ יתיב כו' וכן כ\"ע ידעין דר\"א תלמיד שלך ואע\"פ שאינו אומר השמועה בפירוש משמך:",
+   "h": "f1cfd822",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>While they were walking.</b> – While they were walking they saw a study house, and he said to him: \"Here Rabbi Meir used to sit, etc.\" So too everyone knows that Rabbi Elazar is your student, even though he does not say the teaching explicitly in your name.",
+   "note": ""
+  },
+  "2:1:16:4": {
+   "he": "<b>מהו מיעבור.</b> אח\"כ שאל ר' יעקב לר' יוחנן מהו לעבור לפני אהדורי צלמא ע\"ז א' שהיתה עומדת על הדרך ובפ\"ב דשקלים גריס ארורי עכו\"ם:",
+   "h": "6ed02591",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What about passing.</b> – Afterwards Rabbi Yaakov asked Rabbi Yoḥanan: what about passing before the <i>ahadurei tzalma</i> – an idol that stood on the road? In chapter two of Shekalim the reading is \"the cursed of idolatry.\"",
+   "note": ""
+  },
+  "2:1:16:5": {
+   "he": "<b>מה איתפליג ליה איקר.</b> אם רוצה אתה לחלוק לו כבוד שלא לעבור לפניו אלא אדרב' עבור לפניו ולסמות את עיניו א\"ל אם כן ר' אלעזר יאות עביד שאינו נראה לפניך כשאתה עובר דזהו הכבוד שלך:",
+   "h": "2ab4e40b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Do you want to give it honor?</b> – If you want to give it honor by not passing before it – on the contrary, pass before it and blind its eyes! He said to him: if so, Rabbi Elazar did well in not appearing before you when you pass, for that is your honor.",
+   "note": ""
+  },
+  "2:1:16:6": {
+   "he": "אמר ר' יוחנן יעקב בר אידי יודע אתה לפייס וכן הוא שם:",
+   "h": "dc97c8a9",
+   "temple": "",
+   "note_required": false,
+   "en": "Rabbi Yoḥanan said: Yaakov bar Idi, you know how to appease. And so it is there.",
+   "note": ""
+  },
+  "2:1:17:1": {
+   "he": "<b>ור' יוחנן בעי וכו'.</b> לפי שאף דוד ביקש עליה רחמים:",
+   "h": "8a910b2e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi Yoḥanan wanted, etc.</b> – Because David too prayed for mercy about it.",
+   "note": ""
+  },
+  "2:1:17:2": {
+   "he": "<b>מהניא ליה.</b> ומה הנאה יש לו:",
+   "h": "1cc586b7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What does it help him?</b> – And what benefit does he have?",
+   "note": ""
+  },
+  "2:1:18:1": {
+   "he": "<b>אע\"פ שמתכונין להכעיסני.</b> שהן יודעין שכל זמן שאני חי לא יבנה שאמר לו הקדוש ב\"ה והיה כי ימלאו ימיך וגו':",
+   "h": "0e751f95",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even though they intend to anger me.</b> – For they know that as long as I live it will not be built, since the Holy One, blessed be He, told him \"And when your days are fulfilled, etc.\" (2 Samuel 7:12).",
+   "note": "David prepared everything for the Temple – the site on Mount Moriah, bought from Araunah (2 Samuel 24:18–25), the plans, the divisions of priests and Levites, and vast stores of materials (1 Chronicles 22; 28–29) – but was told that his son would build it, after his own death (2 Samuel 7:12–13; 1 Chronicles 22:8–10). The scoffers' taunt \"When will we go to the House of the Lord?\" was therefore a way of asking when David would die; he turned it into \"I rejoiced when they said to me, let us go to the House of the Lord\" (Psalms 122:1). God's answer in the halakha – that the justice and charity David did were dearer than the offerings Solomon would bring there (Proverbs 21:3) – sets the Temple's sacrifices in the frame of the prophetic call to righteousness."
+  },
+  "2:1:19:1": {
+   "he": "<b>מפני מה הוא משיב.</b> לר' מאיר בין הפרקים אי דוקא מפני היראה וה\"ק שואל מפני הכבוד אם הוא חייב בכבודו כגון אביו או רבו אז שואל הוא והאי ומשיב ה\"ק אם אינו חייב בכבודו אלא שעושה לו כבוד מפני היראה אז משיב הוא לו אבל אינו שואל. או אפי' מפני הכבוד והאי ומשיב ואצ\"ל הוא דקאמר:",
+   "h": "76214b61",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For what reason does he answer?</b> – According to Rabbi Meir, between the sections: is it specifically out of fear, and this is what it means: he greets out of respect if he is obligated to honor him, such as his father or teacher – then he greets; and \"and answers\" means: if he is not obligated to honor him, but shows him honor out of fear, then he answers him but does not greet. Or even out of respect, and \"and answers\" is [in the sense of] \"needless to say\"?",
+   "note": ""
+  },
+  "2:1:19:2": {
+   "he": "<b>נשמעינה מן הדא ובאמצע שואל מפני היראה ומשיב מפני היראה דר\"מ.</b> גרסינן וזה מוכח הוא מדלקמן. כלומר ע\"כ האי ומשיב דבאמצע לר\"מ היינו מפני היראה דא\"א לפרש בענין אחר וש\"מ הא בקדמיתא בין הפרקים שואל מפני הכבוד ומשיב מפני הכבוד וכולהו ואצ\"ל דמשיב קאמר. ובאמצע וכו'. השתא מפרש לה להאי ומשיב דבאמצע לר\"מ אם מפני היראה ואצ\"ל קאמר או דוקא מפני הכבוד שאינו רשאי להקדים שלום לזה כ\"א משיב הוא לו:",
+   "h": "78e79549",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us learn it from this: \"and in the middle he greets out of fear and answers out of fear\" – Rabbi Meir.</b> – So we read, and this is proven from what follows. That is, perforce the \"and answers\" in the middle, according to Rabbi Meir, is out of fear, for it cannot be explained otherwise. We learn that in the first [clause], between the sections, he greets out of respect and answers out of respect, and all the more so; \"needless to say he answers\" is what it says. \"And in the middle, etc.\": now he explains this \"and answers\" in the middle according to Rabbi Meir – whether it is out of fear and means \"needless to say,\" or specifically out of respect, that he may not greet this one first but only answers him.",
+   "note": ""
+  },
+  "2:1:19:3": {
+   "he": "<b>נשמעינה מן הדא דר' יהודה אומר באמצע וכו'.</b> וא\"כ ע\"כ הא קדמיתא היינו באמצע לר\"מ שואל מפני היראה ומשיב מפני היראה ואצ\"ל קאמר דאל\"כ היינו דר' יהודה:",
+   "h": "23b7e44b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us learn it from this [statement] of Rabbi Yehuda: in the middle, etc.</b> – If so, perforce the first [clause], in the middle according to Rabbi Meir, is: he greets out of fear and answers out of fear, and it means \"needless to say\"; for otherwise it would be the same as Rabbi Yehuda's [view].",
+   "note": ""
+  },
+  "2:1:20:1": {
+   "he": "<b>עד כדון.</b> לא שמענו אלא באמצע הפרשה למר כדאית ליה ולמר כדאית ליה:",
+   "h": "9c52d645",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So far.</b> – We have heard only about the middle of the section, for each master as he holds.",
+   "note": ""
+  },
+  "2:1:20:2": {
+   "he": "<b>ואפי' באמצע הפסוק.</b> אם מותר להפסיק אף באמצע הפסוק לכל חד כדאית ליה וקאמר דר' ירמיה מדמי דרך דמיון הוא מראה א\"נ מרמז גרסי' ולא היה מדבר ור' יונה היה משתעי:",
+   "h": "8b36ce53",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And even in the middle of the verse.</b> – Whether it is permitted to interrupt even in the middle of the verse, for each as he holds. And he says that Rabbi Yirmeya would make signs – he would show by way of gesture; alternatively one reads \"he would hint,\" and he did not speak; and Rabbi Yona would speak.",
+   "note": ""
+  },
+  "2:1:20:3": {
+   "he": "<b>ודברת בם מכאן שיש לך רשות לדבר בם.</b> לכשתצטרך להפסיק כמו במתני':",
+   "h": "80c9a792",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And you shall speak of them\" (Deuteronomy 6:7) – from here, that you have permission to speak in them.</b> – When you need to interrupt, as in the Mishnah.",
+   "note": ""
+  },
+  "2:2:1:1": {
+   "he": "מתני' <b>בין ויאמר לאמת ויציב לא יפסיק.</b> כדמפרש בגמרא דכתיב וה' אלהים אמת הלכך אין להפסיק בין אני ה' אלהיכם לאמת וכן הלכה:",
+   "h": "04be32cc",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Between <i>Vayomer</i> and <i>Emet ve-Yatziv</i> he should not interrupt.</b> – As the Gemara explains, for it is written \"But the Lord God is truth\" (Jeremiah 10:10). Therefore one should not interrupt between \"I am the Lord your God\" and \"truth.\" And so is the halakha.",
+   "note": ""
+  },
+  "2:2:2:1": {
+   "he": "גמ' <b>אמר ר' לוי וכו'.</b> וכשאומר אני ה' אלהיכם צריך לומר אמת מיד בלי שום הפסק ואחר שאומר אמת אז הוא דינו כבאמצע הפרק:",
+   "h": "bf04b850",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Rabbi Levi said, etc.</b> – When he says \"I am the Lord your God,\" he must say \"truth\" immediately without any interruption; and after he says \"truth,\" its law is as in the middle of a section.",
+   "note": ""
+  }
+ },
+ "review": {}
+}
