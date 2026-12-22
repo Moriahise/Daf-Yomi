@@ -1,0 +1,703 @@
+{
+ "work": "penei-moshe",
+ "masechet": "shabbat",
+ "perek": 1,
+ "teil": 5,
+ "template": {
+  "stand": "5332ede1",
+  "created": "2026-12-22",
+  "halakhot": [
+   "1:7",
+   "1:8",
+   "1:9",
+   "1:10",
+   "1:11"
+  ],
+  "comments": 84,
+  "temple_notes": 3,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "1:7:1:1": {
+   "he": "מתני' <b>אין פורשין מצודות וכו' אלא כדי שיצודו מבעוד יום.</b> משום שאם עשה כן בשבת חייב אם נכנסו לתוכה בשעת פרישתו הלכך גזור ב\"ש אף מבע\"י וב\"ה מתירין עם חשיכה ויהיו ניצודין והולכין כל השבת כולה:",
+   "h": "f467c056",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One does not spread traps, etc., unless they will catch while it is still day.</b> – Because if he did so on Shabbat he is liable if they entered it at the time of spreading it; therefore Beit Shammai decreed even while it is still day. And Beit Hillel permit at dark, and they go on being trapped all of Shabbat.",
+   "note": ""
+  },
+  "1:7:2:1": {
+   "he": "גמ' <b>מי מודיע.</b> אם נצודו מבעוד יום אם לא וקאמר דרואין אם נתקלקלה המצודה מבע\"י דבר בריא הוא שכבר ניצודו ומחמת כן נתקלקלה שקילקלו אותה כשנכנסין לתוכה ואם לאו דבר בריא הוא שעדיין לא ניצודו ופריך דאפי' נתקלקלה המצודה אכתי איכא למיחש שמא מאליה נתקלקלה או אחד בא וקלקלה ומנא ידע אם ניצודו:",
+   "h": "4a0679d6",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Who informs?</b> – Whether they were trapped while it was still day or not? And it says that one looks: if the trap was disturbed while it was still day, it is a certain thing that they were already trapped, and because of this it was disturbed, for they disturbed it when they entered it; and if not, it is a certain thing that they were not yet trapped. And he objects: even if the trap was disturbed, there is still room for concern that perhaps it was disturbed by itself or someone came and disturbed it; and from where does one know whether they were trapped?",
+   "note": ""
+  },
+  "1:7:2:2": {
+   "he": "<b>בפורסת.</b> המצודה בחורשין מיירי דמסתמא מצויין הן החיות בחורשין ובכדי שיצודו קאמרי דהואיל דאיכא שהות שיצודו מבע\"י תלינן דכבר ניצודו הואיל ומצויין הן ביערות:",
+   "h": "342dfe1b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Where it is spread.</b> – The trap, in forests, it speaks of; for presumably animals are common in forests. And \"enough that they will be trapped\" it says, for since there is time for them to be trapped while it is still day, we assume that they were already trapped, since they are common in the woods.",
+   "note": ""
+  },
+  "1:7:2:3": {
+   "he": "<b>תדע לך שהוא כן.</b> דבחורשין איירי דהא דומיא דדגים קתני וכי דגים לא מצויין הן בכל הנהרות והכא נמי במקום שחיה ועוף מצויין הן:",
+   "h": "6b99ce5c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Know that it is so.</b> – That it speaks of forests; for it teaches it alongside fish – and are fish not common in all rivers? And here too, in a place where animals and birds are common.",
+   "note": ""
+  },
+  "1:7:3:1": {
+   "he": "<b>ר' חייא בשם רבי אתקין להלכה.</b> האי סוגיא גרסי' לה לקמן בריש פ\"ג דביצה והתם הוא דשייכא ואיידי דאיירי במצודות מייתי לה נמי הכא דתנינן שם מצודות חיה ועופות ודגים שעשאן מעי\"ט לא יטול מהן בי\"ט אא\"כ ידוע שניצודו מבע\"י ועלה קאמר דר' חייא התקין כך להלכה בשם רבי דספק מוכן אסור לאכלו בי\"ט ולא כר\"ג דפליג התם:",
+   "h": "2c12cbe0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥiyya in the name of Rabbi established it as halakha.</b> – This discussion we read below at the beginning of chapter three of Beitzah, and there it belongs; and since it deals with traps, it brings it here too. For we learned there: \"Traps for animals, birds and fish that one made on the eve of a festival – he should not take from them on the festival unless it is known that they were trapped while it was still day.\" And on it he says that Rabbi Ḥiyya established so as halakha in the name of Rabbi: that what is doubtfully prepared is forbidden to eat on the festival; and not like Rabban Gamliel, who disagrees there.",
+   "note": ""
+  },
+  "1:7:3:2": {
+   "he": "<b>סברין מימר מותרין למחר.</b> אדר\"ג דהתם קאי דקתני במתני' שם מעשה בעכו\"ם אחד שהביא דגים לר\"ג ואמר מותרין הן אלא שאין רצוני לקבל הימנו ופליגי אליבא דר\"ג בפירושא דמותרין הן דקאמר דגריס התם ר' זעירא בשם רב סברין מימר מותרין למחר קאמר דאינהו מפרשי דר\"ג לא פליג את\"ק ומותרין למחר למוצאי י\"ט בכדי שיעשו קמ\"ל דאלו ביום טוב מודה דאסור משום ספק מוכן:",
+   "h": "59f32729",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They wanted to say: permitted tomorrow.</b> – It refers to Rabban Gamliel there, for it teaches in the Mishnah there: \"An incident with a gentile who brought fish to Rabban Gamliel, and he said: they are permitted, but I do not wish to accept from him.\" And they disagree according to Rabban Gamliel about the explanation of \"they are permitted\" that he says; for it reads there: \"Rabbi Ze'ira in the name of Rav: they wanted to say, 'permitted tomorrow' he said.\" For they explain that Rabban Gamliel does not disagree with the first Tanna, and [they are] permitted tomorrow, at the end of the festival, after the time it takes to do [the work]; it teaches us that on the festival he agrees that it is forbidden because of doubtful preparation.",
+   "note": ""
+  },
+  "1:7:3:3": {
+   "he": "<b>ר' חזקיה וכו' מותרין ממש.</b> קאמר אף בי\"ט דסברין מימר לר\"ג דספיקן התירו ס\"ל ופליג את\"ק וכן פליגי ר' חנינא וכו' עם ר' יוחנן אליבא דר\"ג דמר ס\"ל דספק הכן אסור ס\"ל לר\"ג ומותרין למחר קאמר ור' יוחנן קאמר דר\"ג ספק הכן מותר סבירא ליה ומותרין ממש קאמר:",
+   "h": "abf2e525",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥizkiya, etc. – actually permitted.</b> – He says, even on the festival; for they wanted to say that Rabban Gamliel holds \"its doubt they permitted,\" and disagrees with the first Tanna. And likewise Rabbi Ḥanina, etc., disagree with Rabbi Yoḥanan according to Rabban Gamliel: one holds that Rabban Gamliel holds doubtful preparation is forbidden, and \"permitted tomorrow\" he said; and Rabbi Yoḥanan says that Rabban Gamliel holds doubtful preparation is permitted, and \"actually permitted\" he said.",
+   "note": ""
+  },
+  "1:7:4:1": {
+   "he": "<b>ר' חייה רבה ור\"ש ברבי.</b> פליגי בדבר הבא ביד העכו\"ם אם שייך בו הכנה או לא דחד אמר העכו\"ם צריך הכן כלומר אף מה שבידי העכו\"ם צריך הכנה מבעוד יום ואידך אמר לא צריך הכן ורישא דמתני' דהתם במצודות של ישראל מיירי להאי מ\"ד דאלו ביד העכו\"ם אין אסור משום הכנה:",
+   "h": "53d166c3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥiyya the Great and Rabbi Shimon son of Rabbi.</b> – They disagree about something that comes from a gentile, whether preparation applies to it or not. One says \"a gentile requires preparation\" – that is, even what is in the hands of a gentile requires preparation while it is still day; and the other says it does not require preparation. And the first clause of the Mishnah there speaks, according to this one who says [so], of traps of an Israelite; for those in the hand of a gentile are not forbidden because of preparation.",
+   "note": ""
+  },
+  "1:7:4:2": {
+   "he": "<b>ולא ידעין וכו'.</b> ופשיט לה מן האי עובדא:",
+   "h": "93164e58",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And we do not know, etc.</b> – And he resolves it from this incident.",
+   "note": ""
+  },
+  "1:7:4:3": {
+   "he": "<b>דרב מיעני נתאחר לבא לפני ר\"ח רבה דודו בי\"ט ושאל לו היכן הייתה וא\"ל שיירתא הוה עברה.</b> כצ\"ל וכך היא בביצה שם והייתי אוכל מינה תאנים שהביאו:",
+   "h": "bf650d85",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For Rav was late in coming before Rabbi Ḥiyya the Great, his uncle, on the festival, and he asked him: where were you? And he said to him: a caravan was passing.</b> – So one should read, and so it is in Beitzah there; \"and I was eating from it figs\" that they brought.",
+   "note": ""
+  },
+  "1:7:4:4": {
+   "he": "<b>הוי הוא.</b> ר' חייא הוא דאמר שאין העכו\"ם צריך הכן שהרי קיבל דבריו ממנו ולא א\"ל היאך אכלת התאנים שלהן שמא נלקטו היום:",
+   "h": "079ec72f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is he.</b> – Rabbi Ḥiyya is the one who says that a gentile does not require preparation; for he accepted his words from him and did not say to him: how did you eat their figs? Perhaps they were picked today.",
+   "note": ""
+  },
+  "1:7:5:1": {
+   "he": "<b>אזל לאנטוירס.</b> מקום של נכרים והיו שם בי\"ט ואייתו ליה דורמסקין פרוני\"ט בלע\"ז ואכל וחד תלמיד דריב\"ל אזל לתמן ולא אכל מהן ואתא ואמר קמיה רביה והגיד לו שזה התלמיד דר' סימאי אכל שם מהן וא\"ל ריב\"ל שבקיה דהוא נהג בשיטתיה דר' סימאי רביה דקסבר אין מה שביד העכו\"ם צריך הכן:",
+   "h": "8f22f7fc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He went to Antipatris.</b> – A place of gentiles, and they were there on the festival; and they brought him damsons, <i>prunes</i> in the vernacular, and he ate. And a certain student of Rabbi Yehoshua ben Levi went there and did not eat of them; and he came and said it before his teacher, and told him that this student of Rabbi Simai ate of them there. And Rabbi Yehoshua ben Levi said to him: leave him, for he follows the method of Rabbi Simai his teacher, who holds that what is in the hand of a gentile does not require preparation.",
+   "note": ""
+  },
+  "1:7:5:2": {
+   "he": "<b>דמדניות שבכרם.</b> ענבים שנשארו קשים נקראין כן ומניחין אותן לימות החורף ואם הובאו בשבת או בי\"ט הרי אלו אסורות שאין דרכן ליפול מעצמן וחיישינן שמא נלקטו היום:",
+   "h": "49afe484",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Dimdemaniyot</i> of the vineyard.</b> – Grapes that remained hard are called so, and they leave them for the winter days; and if they were brought on Shabbat or a festival they are forbidden, for it is not their way to fall by themselves, and we are concerned lest they were picked today.",
+   "note": ""
+  },
+  "1:7:5:3": {
+   "he": "<b>שיצים שבכפים.</b> שיצים הן סופי תמרים שנמצאו בכף הדקל הרי אלו מותרין שדרכן ליפול מעצמן ולא חיישינן מידי:",
+   "h": "49246610",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Shitzim</i> of the fronds.</b> – <i>Shitzim</i> are the last dates found in the frond of the palm; they are permitted, for their way is to fall by themselves, and we are not concerned at all.",
+   "note": ""
+  },
+  "1:8:1:1": {
+   "he": "מתני' <b>אין מוכרין.</b> חפץ לעכו\"ם וכן לא ישאילנו ולא יתן לו במתנה ואין טוענין עמו על החמור ואין מגביהין עליו את המשאוי משום דמיחזי כמסייעו להוליך בשבת ואפילו בדבר דלא שייך בו משום שביתת כלים ומשום דמיחזי כשליחו ושליחותיה קעביד:",
+   "h": "00e64483",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One does not sell.</b> – An object to a gentile, and likewise he should not lend it to him nor give it to him as a gift; and one does not load with him on the donkey, and one does not lift the load onto him – because it looks as though he helps him carry on Shabbat, even with something to which [the law of] resting of vessels does not apply; and because it looks like his agent, and he carries out his agency.",
+   "note": ""
+  },
+  "1:8:1:2": {
+   "he": "<b>אלא כדי שיגיע למקום קרוב.</b> כלומר שיהא המקום שרוצה להוליכו קרוב שיוליכנו שם מבעוד יום:",
+   "h": "0bb9a98c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Unless he will reach a near place.</b> – That is, that the place to which he wants to take it be near, so that he takes it there while it is still day.",
+   "note": ""
+  },
+  "1:8:1:3": {
+   "he": "<b>וב\"ה מתירין.</b> ודוקא שיצא מפתח ביתו של הישראל קודם לחשיכה לפי שכל זמן שהוא בביתו אינו ידוע אימתי נתן לו וכשיוצא מביתו בשבת וחפץ ישראל בידו יראה כמי שמכרו לו בשבת:",
+   "h": "bd469024",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Beit Hillel permit.</b> – And specifically that he leaves the entrance of the Israelite's house before dark; because as long as he is in his house it is not known when he gave it to him, and when he leaves his house on Shabbat with the Israelite's object in his hand, it will look as though he sold it to him on Shabbat.",
+   "note": ""
+  },
+  "1:8:2:1": {
+   "he": "גמ' <b>איזהו מקום קרוב.</b> דודאי לא נתנו בית שמאי דבריהן לשיעורין דלפעמים ביתו של עכו\"ם קרוב ביותר ולפעמים אינו קרוב כל כך וקאמר דיבוא זה כהאי דאמר שמואל בפ' שואל על הא דתנינן עכו\"ם שהביא חלילין בשבת לא יספיד בהן ישראל אא\"כ באו ממקום קרוב וכגון ממקום הנקרא חוטרא לנהרדעא ואוף הכא כן:",
+   "h": "f1381f3e",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>What is a near place?</b> – For certainly Beit Shammai did not give their words to measures, for sometimes the gentile's house is very near and sometimes not so near. And it says: let this come like what Shmuel said in the chapter \"One who borrows,\" regarding what we learned: \"A gentile who brought flutes on Shabbat – an Israelite should not eulogize with them unless they came from a near place,\" for example from the place called Ḥutra to Nehardea; and here too it is so.",
+   "note": ""
+  },
+  "1:8:2:2": {
+   "he": "<b>אית דבעי מימר.</b> על דברי בית שמאי דמתני' קאי דפליגי אליבייהו איכא דאמרי עד כדי שיגיע העכו\"ם לביתו מבעוד יום ואיכא דאמרי עד שהוא מגיע לעירו מפני שיכול הוא להניחו שם:",
+   "h": "b637254c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Some want to say.</b> – It refers to the words of Beit Shammai in the Mishnah, and they disagree according to them: some say, until the gentile can reach his house while it is still day; and some say, until he reaches his city, because he can leave it there.",
+   "note": ""
+  },
+  "1:8:2:3": {
+   "he": "<b>כדי שיצא מפתח ביתו.</b> של הישראל ויקדש עליו היום כלומר שיצא קודם שחשיכה ויקדש היום. ומפרש ר' יוחנן וקאמר זו דברי ר' יוסי בברייתא אליבא דרבי עקיבא וקמ\"ל דר\"ע לא בא לחלוק על דברי בית הלל במתני' אלא דקאמר להכריע על דברי ב\"ה ולפרש אותם כלומר הא דב\"ה מתירין דוקא בכדי שיצא העכו\"ם מפתח ביתו של ישראל קודם שקידש היום וכדפרישי' במתני':",
+   "h": "1ff58937",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So that he leaves the entrance of his house.</b> – Of the Israelite, and the day becomes sanctified on him; that is, that he leaves before dark and then the day is sanctified. And Rabbi Yoḥanan explains and says: this is the words of Rabbi Yose in the baraita according to Rabbi Akiva. And it teaches us that Rabbi Akiva does not come to disagree with the words of Beit Hillel in the Mishnah, but, as it says, \"to decide regarding the words of Beit Hillel\" and explain them: that is, what Beit Hillel permit is specifically so that the gentile leaves the entrance of the Israelite's house before the day is sanctified, as I explained in the Mishnah.",
+   "note": ""
+  },
+  "1:8:2:4": {
+   "he": "<b>אין נותנין לעכו\"ם על מנת לצאת.</b> במזונות מיירי והכי תנינן בברייתא בהדיא דאין נותנין מזונות לעכו\"ם בשבת על מנת שיוציא אותם מחצירו של ישראל וכן לכלב ואם נטלן ויצא אין זקוק לו:",
+   "h": "99ce57c6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One does not give to a gentile on condition that he go out.</b> – It speaks of food; and so we learned explicitly in a baraita: one does not give food to a gentile on Shabbat on condition that he carry it out of the Israelite's courtyard, and likewise to a dog; and if he took it and went out, one need not be concerned about him.",
+   "note": ""
+  },
+  "1:8:3:1": {
+   "he": "<b>תני.</b> בתוספתא דע\"ז בפ\"ק שנוייה היא ג\"כ בפ\"ק דע\"ז בהאי תלמודא בהלכה א' וגירסא דהכא עיקרית בהא דלקמן וברישא יש כאן חילוף התיבות והכי גריס לה בתוספתא ובהש\"ס שם אומנין ישראל שהיו עושין אצל העכו\"ם ביום אידן בתוך ביתו של ישראל מותר ובתוך ביתו של נכרי אסור. וטעמא דשכר יום אידן אסור כשהוא בביתו של עכו\"ם משום דהעכו\"ם אזיל ומודה לעכו\"ם שישראל צריכין לאומנתו אבל בביתו של ישראל לא איכפת ליה. ולפי העתקת הגי' דהכא אדין שבת קאי וקיצר הש\"ס ולא הביא דין דיום אידם כאן. ובדין דשבת איפכא הוא דהויא וכדגריס הכא:",
+   "h": "5171c073",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – In the Tosefta of Avodah Zarah in chapter one. It is also taught in chapter one of Avodah Zarah in this Talmud, in halakha one; and the reading here is the main one regarding what follows. And in the first clause there is here an interchange of words, and so it reads in the Tosefta and in the Talmud there: \"Israelite craftsmen who were working for a gentile on his festival day: within the house of the Israelite it is permitted, and within the house of the gentile it is forbidden.\" And the reason that the wage of their festival day is forbidden when he is in the house of the gentile is because the gentile goes and gives thanks to the idol that Israelites need his craft; but in the house of the Israelite he does not care. And according to the copying of the reading here, it refers to the law of Shabbat, and the Talmud abbreviated and did not bring the law of their festival day here. And in the law of Shabbat it is the reverse, as it reads here.",
+   "note": ""
+  },
+  "1:8:3:2": {
+   "he": "אומנים עכו\"ם וכו' בתוך ביתו של ישראל אסור ובתוך בתיהן מותר:",
+   "h": "4e3c0951",
+   "temple": "",
+   "note_required": false,
+   "en": "Gentile craftsmen, etc. – within the house of the Israelite it is forbidden, and within their houses it is permitted.",
+   "note": ""
+  },
+  "1:8:3:3": {
+   "he": "<b>במה דברים אמורים בקיבולת.</b> אם קיבל העכו\"ם את כל המלאכה בקיבולת לשלם לו בעדה כך וכך בהא הוא דאמרו בבתיהן מותר אבל בשכיר יום אסור דמיחזי כשוכרו לעשות המלאכה ביום השבת:",
+   "h": "11c6eff2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When was this said? With contract work.</b> – If the gentile took on the whole work as a contract, to be paid for it so-and-so much – in this they said that in their houses it is permitted; but with a day laborer it is forbidden, for it looks as though he hired him to do the work on the Sabbath day.",
+   "note": ""
+  },
+  "1:8:3:4": {
+   "he": "<b>בד\"א.</b> דבקבולת מותר בבית העכו\"ם בתלוש מן הקרקע אבל במחובר לקרקע כלומר אם הוא לצורך מחובר לקרקע כגון שמסתת אבנים לשוקען בבנין אפילו בביתו של עכו\"ם אסור:",
+   "h": "056cce2e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When was this said?</b> – That with contract work it is permitted in the gentile's house – with what is detached from the ground; but with what is attached to the ground – that is, if it is for the need of something attached to the ground, for example he dresses stones to set them into a building – even in the gentile's house it is forbidden.",
+   "note": ""
+  },
+  "1:8:3:5": {
+   "he": "<b>בעיר אחרת.</b> ואם היתה המלאכה בעיר אחרת שלא בעיר שהישראל דר בה בין כך ובין כך מותר וכדמפרש ואזיל דבין בתלוש וכו' דמכיון דבעיר אחרת הוא אפילו בשכירות ובמחובר מותר לפי שאינו ידוע שהמלאכה של הישראל היא:",
+   "h": "60dbd5a4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In another city.</b> – And if the work was in another city, not in the city where the Israelite lives, \"either way\" it is permitted, as he goes on to explain, \"whether detached,\" etc.; for since it is in another city, even with hiring and with what is attached it is permitted, because it is not known that the work is the Israelite's.",
+   "note": ""
+  },
+  "1:8:3:6": {
+   "he": "<b>אמר ר' אילא.</b> דלא כך אני מפרש אלא האי בין כך ובין כך אסיפא בלחוד הוא דקאי דקאסר במחובר אפילו בקבולת ועלה קאמר דבעיר אחרת מותר בין בתלוש בין במחובר אבל בשכירות אפילו בעיר אחרת אסור:",
+   "h": "bb630fcf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ila said.</b> – That I do not explain it so; rather this \"either way\" refers only to the last clause, which forbids what is attached even with contract work; and on this it says that in another city it is permitted whether detached or attached. But with hiring, even in another city it is forbidden.",
+   "note": ""
+  },
+  "1:8:3:7": {
+   "he": "<b>בשבת.</b> כדאמרן. וכן באבל כדמחלק דבבית האבל אסור ובבית אחר מותר ודוקא בקבולת וכו'. ובע\"ז ג\"כ לענין דמחלק בין קבולת ובין שכירות ובד\"א בתלוש וכו' אבל לענין בית ישראל ובית העכו\"ם איפכא הוא דהויא וכדתני בתוספתא דבביתו של ישראל מותר ובבית העכו\"ם אסור:",
+   "h": "947b6deb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Regarding Shabbat.</b> – As we said. And likewise regarding a mourner, as it distinguishes that in the mourner's house it is forbidden and in another house it is permitted, and specifically with contract work, etc. And regarding idolatry too, regarding what it distinguishes between contract work and hiring, and \"when was this said? with what is detached,\" etc. But regarding the house of the Israelite and the house of the gentile it is the reverse, as it teaches in the Tosefta, that in the Israelite's house it is permitted and in the gentile's house it is forbidden.",
+   "note": ""
+  },
+  "1:8:4:1": {
+   "he": "<b>אין משלחין איגרות ביד עכו\"ם וכו'.</b> תוספתא היא במכילתין בפ' י\"ד:",
+   "h": "ed653ae7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One does not send letters by the hand of a gentile, etc.</b> – It is a Tosefta in our tractate in chapter fourteen.",
+   "note": ""
+  },
+  "1:8:5:1": {
+   "he": "<b>אין מפרישין לים הגדול.</b> בספינה:",
+   "h": "f7de3203",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One does not set out on the Great Sea.</b> – In a ship.",
+   "note": ""
+  },
+  "1:8:5:2": {
+   "he": "<b>לא בע\"ש וכו'.</b> מפני ששלשה ימים הראשונים צער הוא לו משום שינוי וסת ואין לו עונג שבת עד שיהא רגיל באויר הים ודוקא בימים אבל בשאר נהרות בריאות ועונג הוא לאדם:",
+   "h": "766f783f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not on Sabbath eve, etc.</b> – Because the first three days are suffering for him, due to the change of routine, and he has no Sabbath delight until he is accustomed to the sea air. And specifically on seas; but on other rivers [the air] is healthy and it is a delight for a person.",
+   "note": ""
+  },
+  "1:8:5:3": {
+   "he": "<b>כגון מצור לצידון.</b> כלומר אפילו בע\"ש כמו שהיו מהלכין מצור לצידון שהוא מהלך יום אחד והולכין לשם יום השוק שהי' בע\"ש והואיל ופורש בשביל דבר של סכנה שצריך הוא לילך ממקומו מותר:",
+   "h": "9bd81a9c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Such as from Tyre to Sidon.</b> – That is, even on Sabbath eve – as they would travel from Tyre to Sidon, which is a journey of one day, and they went there on market day, which was Sabbath eve. And since he sets out for something of danger, that he must go from his place, it is permitted.",
+   "note": ""
+  },
+  "1:8:6:1": {
+   "he": "<b>אין מקיפין על עיר של עכו\"ם.</b> לכבוש אותה:",
+   "h": "4868ffa9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One does not besiege a city of gentiles.</b> – To conquer it.",
+   "note": ""
+  },
+  "1:8:6:2": {
+   "he": "<b>אבל במלחמת חובה.</b> כמו מלחמת ז' עממין אפילו בשבת מותר שכן מצינו וכו'. כלומר מדכתיב בהציווי כה תעשה ששת ימים וביום השביעי תסבו את העיר שבע פעמים. וכתיב אח\"כ ויסבו את העיר וגו' כה עשו ששת ימים ויהי ביום השביעי וישכימו וגו' והוה ליה למיכתב ויהי ממחרת ומדכתיב ביום השביעי ללמדנו שיום השביעי זה שבת היה:",
+   "h": "421123b1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But in an obligatory war.</b> – Such as the war of the seven nations, even on Shabbat it is permitted, for so we found, etc. That is, since it is written in the command, \"thus you shall do six days … and on the seventh day you shall go around the city seven times\" (Joshua 6:3–4), and it is written afterwards \"and they went around the city,\" etc., \"so they did six days; and on the seventh day they rose early,\" etc. (Joshua 6:14–15). And it should have written \"and on the next day\"; and since it is written \"on the seventh day,\" [it is] to teach us that this seventh day was Shabbat.",
+   "note": ""
+  },
+  "1:8:6:3": {
+   "he": "<b>וכתיב עד רדתה אפילו בשבת.</b> האי במלחמת הרשות כתיב אלא דה\"ק ובמלחמת הרשות נמי אם התחילו מקודם אין מפסיקין דכתיב עד רדתה אפילו בשבת:",
+   "h": "72fe2a98",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is written \"until it falls\" (Deuteronomy 20:20) – even on Shabbat.</b> – This is written of an optional war, and this is what it means: in an optional war too, if they began beforehand, they do not interrupt, as it is written \"until it falls,\" even on Shabbat.",
+   "note": ""
+  },
+  "1:9:1:1": {
+   "he": "מתני' <b>אין נותנין עורות לעבדן.</b> למעבד עורות:",
+   "h": "a697321c",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One does not give hides to the tanner.</b> – To process hides.",
+   "note": ""
+  },
+  "1:9:1:2": {
+   "he": "<b>עם השמש.</b> בעוד השמש על הארץ ובלבד שיצא העכו\"ם מביתו של ישראל קודם שחשיכה כדפרישית במתני' דלעיל:",
+   "h": "5723cd20",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With the sun.</b> – While the sun is still on the earth; provided that the gentile leaves the Israelite's house before dark, as I explained in the Mishnah above.",
+   "note": ""
+  },
+  "1:9:1:3": {
+   "he": "נוהגין היו בית אבא שהיו מחמירין על עצמן והיו נותנין כלי לבן שהוא קשה לכבס ג' ימים קודם לשבת ואין הלכה אלא כב\"ה:",
+   "h": "2657d09f",
+   "temple": "",
+   "note_required": false,
+   "en": "\"My father's house was accustomed\" – that they were strict with themselves and would give white garments, which are hard to launder, three days before Shabbat; and the halakha follows only Beit Hillel.",
+   "note": ""
+  },
+  "1:9:1:4": {
+   "he": "<b>ושוין אלו ואלו.</b> ב\"ש וב\"ה שטוענין הזיתים מקורת בית הבד וכן הענבים בעגולי הגת קודם לחשיכה ובהא מודו ב\"ש שא\"צ שיגמר מבע\"י ומשום דכי נמי עביד להו בשבת ליכא הכא חיובא דחטאת לפי שאין דרך ליתן הקורה ע\"ג הזיתים עד שטוחנין אותן תחלה ברחיים וכן הענבים דורכין אותן ברגל תחלה והמשקין זבין מאליהן והלכך לא גזור בהו ב\"ש ונותנין אותן סמוך לחשיכה והן זבין והולכין כל השבת כולה:",
+   "h": "0caabe8a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And these and those agree.</b> – Beit Shammai and Beit Hillel, that one loads the olives with the beam of the olive press, and likewise the grapes with the circles of the winepress, before dark. And in this Beit Shammai agree that it need not be completed while it is still day; because even if he does them on Shabbat, there is no liability of a sin offering here, for it is not the way to put the beam on the olives until one grinds them first in a mill, and likewise the grapes one first treads with the foot, and the liquids flow by themselves. And therefore Beit Shammai did not decree on them, and one puts them close to dark and they go on flowing all of Shabbat.",
+   "note": ""
+  },
+  "1:9:2:1": {
+   "he": "גמ' <b>עד איכן.</b> קאמרי ב\"ש עד שיעשו מבע\"י וכמה הוא השיעור וקאמר יבוא זה כהאי דאמר ר' יוחנן וכו' לעיל דשיעור עיבוד עורות עד כדי הילוך ד' מיל. וכה\"ג איתמר נמי לקמן פ' ואלו עוברין גבי בצק החרש וכו' עד כדי הילוך ד' מיל:",
+   "h": "8d780147",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Until when?</b> – Beit Shammai say \"until they will be done while it is still day\"; and how much is the measure? And it says: let this come like what Rabbi Yoḥanan said, etc., above, that the measure of processing hides is up to the time of walking four <i>mil</i>. And likewise it is said below in the chapter \"And these pass\" (Pesaḥim chapter three), regarding \"deaf dough,\" etc., \"up to the time of walking four <i>mil</i>.\"",
+   "note": ""
+  },
+  "1:9:2:2": {
+   "he": "<b>וכא.</b> כלומר והכא נמי כן לב\"ש שצריך כדי ד' מיל מבע\"י:",
+   "h": "1df15f39",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And here.</b> – That is, and here too it is so for Beit Shammai, that he needs [time for] four <i>mil</i> while it is still day.",
+   "note": ""
+  },
+  "1:9:2:3": {
+   "he": "<b>נתן כליו וכו'.</b> ובא ומצאו עובד בו בשבת אסור להנות ממנו דיודע הוא שהמלאכה נעשית בשבת:",
+   "h": "d9d304d4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He gave his garments, etc.</b> – And he came and found him working on it on Shabbat: it is forbidden to benefit from it, for he knows that the work was done on Shabbat.",
+   "note": ""
+  },
+  "1:9:2:4": {
+   "he": "<b>א\"ר יודן ויימר לו דלא יעביד.</b> יאמר להעכו\"ם שיפסיק ולא יעשה עוד ואם לא ישמע לו לא איכפת ליה להישראל:",
+   "h": "9e540396",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yudan said: let him tell him not to work.</b> – Let him tell the gentile to stop and not to do any more; and if he does not listen to him, the Israelite need not care.",
+   "note": ""
+  },
+  "1:9:2:5": {
+   "he": "<b>הא דתימר.</b> שיש למחות בידו אם בטובת הנאה בלבד הוא שעושה להישראל אבל בשכיר עכו\"ם א\"צ למחות דבעבידתיה הוא עסוק ואדעתיה דנפשיה קא עביד:",
+   "h": "f3b1833f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What you say.</b> – That one must protest against him: if it is only as a favor that he does it for the Israelite; but with a gentile hired [worker] one need not protest, for he is busy with his own work, and he does it for his own sake.",
+   "note": ""
+  },
+  "1:9:4:1": {
+   "he": "<b>אמר רשב\"ג וכו'.</b> לפי דרכנו למדנו מדבריו שהלבנים קשים לכבס וכו' ולפיכך היה צריך שלשה ימים:",
+   "h": "000d32bc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabban Shimon ben Gamliel said, etc.</b> – In passing we learned from his words that white garments are hard to launder, etc., and therefore three days were needed.",
+   "note": ""
+  },
+  "1:9:4:2": {
+   "he": "<b>ושוין וכו'.</b> ומפרש ר' שמואל וכו' טעמייהו דב\"ש דמודו בהא לפי שכבר כל טיפה וטיפה נעקרה בתחלה והמשקין זבין מאליהן:",
+   "h": "22218abe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they agree, etc.</b> – And Rabbi Shmuel, etc., explains the reason of Beit Shammai, that they agree in this: because every drop was already uprooted at the start, and the liquids flow by themselves.",
+   "note": ""
+  },
+  "1:9:4:3": {
+   "he": "<b>מהו ליגע.</b> בשבת במשקה המושך מהן ופליגי ר' אחא ורבנן. דקסרין אליבא דר' יוסי ב\"ח דר' אחא אמר דדרך בעיא הוה בעי לה ורבנן דקיסרין אמרין דפלוגתא היא דר' יוחנן אמר אסור ור' יוסי ב\"ח שרי לה בהדיא ולא מספקא ליה:",
+   "h": "eb4ac710",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What about touching?</b> – On Shabbat, the liquid flowing from them. And Rabbi Aḥa and the Rabbis of Caesarea disagree according to Rabbi Yose bar Ḥanina: for Rabbi Aḥa says that he asked it as a question, and the Rabbis of Caesarea say that it is a dispute, for Rabbi Yoḥanan says it is forbidden and Rabbi Yose bar Ḥanina permits it explicitly and is not in doubt.",
+   "note": ""
+  },
+  "1:9:4:4": {
+   "he": "<b>מתניתא.</b> אשכחן ברייתא דפליגא על ר' יוסי ב\"ח דקתני בהדיא ושוין ב\"ש וב\"ה שלא יגע במושך מהן בשבת:",
+   "h": "07efe411",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A baraita.</b> – We found a baraita that disagrees with Rabbi Yose bar Ḥanina, for it teaches explicitly: \"And Beit Shammai and Beit Hillel agree that one should not touch what flows from them on Shabbat.\"",
+   "note": ""
+  },
+  "1:10:1:1": {
+   "he": "מתני' <b>אין צולין בשר בצל וביצה.</b> ע\"ג האש אלא כדי שיצולו מבעוד יום ויהיו ראויין לאכילה ואם נצלו כמאכל בן דרוסאי כבר ראויין הן לאכילה ואם נשארין הן אח\"כ ע\"ג האש בשבת כדי שיצילו הרבה מותר מפני שהן כדבר המצטמק ורע לו וליכא נמי למיחש שמא יחתה בגחלים שאם יעשה כן יחרוך וישרוף אותן יכל כה\"ג אין חוששין לכך:",
+   "h": "3508da3a",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One does not roast meat, onion and egg.</b> – On the fire, unless they will be roasted while it is still day and be fit for eating. And if they were roasted as the food of Ben Derosai, they are already fit for eating; and if they remain afterwards on the fire on Shabbat to be roasted more, it is permitted, because they are like something that shrinks and is bad for it, and there is also no concern lest he stir the coals, for if he does so he will scorch and burn them; and in all such cases we are not concerned about this.",
+   "note": ""
+  },
+  "1:10:1:2": {
+   "he": "מתני' <b>אין נותנין פת לתנור עם חשיכה.</b> סמוך לחשיכה וכן החררה ע\"ג גחלים אלא כדי שיקרומו כל פניה מבע\"י:",
+   "h": "76913768",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One does not put bread into the oven at dark.</b> – Close to dark, and likewise the cake on coals, unless its whole surface will form a crust while it is still day.",
+   "note": ""
+  },
+  "1:10:1:3": {
+   "he": "<b>ר' אליעזר אומר כדי שיקרום התחתון שלה.</b> זהו תחתון המודבק בתנור ובהכי סגי והלכה כר\"א:",
+   "h": "e67b666a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Eliezer says: so that its lower side forms a crust.</b> – This is the lower side, which is stuck to the oven, and with this it suffices; and the halakha follows Rabbi Eliezer.",
+   "note": ""
+  },
+  "1:10:2:1": {
+   "he": "גמ' <b>תבשיל שנתבשל כל צורכו מותר לשהותו.</b> בשבת על גבי כירה ואפי' אינה קטומה בעפר כדרך שמפזרין עליה שלא תוסיף הבל בשבת ולהפיג חומה:",
+   "h": "b94980ec",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>A dish that was fully cooked may be left.</b> – On Shabbat on a stove, even if it is not banked with ash as one scatters on it so that it does not add heat on Shabbat and to diminish its heat.",
+   "note": ""
+  },
+  "1:10:2:2": {
+   "he": "<b>רבי זעירא בעי.</b> על זה דניחא בשר בצל וביצה מצטמק ורע לו אבל זה התבשיל מצטמק ויפה לו ואת אמר הכין דמותר לשהותו ע\"ג כירה שאינה קטומה והרי מתבשל הוא בשבת ביותר והוא יפה לו:",
+   "h": "ba422743",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ze'ira asked.</b> – About this: granted, meat, onion and egg shrink and it is bad for them; but this dish shrinks and it is good for it, and you say so – that it is permitted to leave it on a stove that is not banked? For it cooks more on Shabbat, and it is good for it.",
+   "note": ""
+  },
+  "1:10:2:3": {
+   "he": "דילמא דלא איתאמרת דרבנן מתירין אלא בחמין שבחמין מצטמק ורע להן:",
+   "h": "0a43e72e",
+   "temple": "",
+   "note_required": false,
+   "en": "Perhaps what the Rabbis permitted was said only about hot water, for hot water shrinks and it is bad for it.",
+   "note": ""
+  },
+  "1:10:2:4": {
+   "he": "<b>אתא ר' שמואל.</b> וקאמר דלא פשיטא ליה לר' זעירא אפי' בחמין אלא דבעי קא מיבעיא ליה אם אסור לשהות חמין שהוחמו כל צרכן מפני שמצטמק ויפה להן או לא. א\"נ דכי אתא ר' שמואל אמר דהכי בעי ר\"ז עלה והרי חמין וכו' אסור ומכ\"ש בתבשיל והכי משמע מדלקמן דלר\"ז פשיטא ליה דבחמין ג\"כ אסור:",
+   "h": "74b0c616",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Shmuel came.</b> – And said that even regarding hot water it is not obvious to Rabbi Ze'ira, but he asks whether it is forbidden to leave hot water that was fully heated, because it shrinks and it is good for it, or not. Alternatively, when Rabbi Shmuel came, he said that so Rabbi Ze'ira asked about it: \"but hot water,\" etc., \"is forbidden,\" and all the more so a dish. And so it is implied from below, that for Rabbi Ze'ira it is obvious that hot water too is forbidden.",
+   "note": ""
+  },
+  "1:10:2:5": {
+   "he": "תבשיל של בשר שור שנתבשל מבעוד יום כמאכל בן דרוסאי מותר להחזירה ע\"ג כירה אם היא קטומה:",
+   "h": "27a073f9",
+   "temple": "",
+   "note_required": false,
+   "en": "A dish of ox meat that was cooked while it was still day as the food of Ben Derosai – it is permitted to return it onto a stove if it is banked.",
+   "note": ""
+  },
+  "1:10:2:6": {
+   "he": "<b>ואתייא.</b> הא כהאי דאמר ר' יעקב בשם ר' יוחנן השופת את הקדירה בשבת ע\"ג גחלים מתרין בו ואומרים לו לכשיתבשל כמאכל בן דרוסאי אסור הוא אלמא דהמאכל בן דרוסאי ראוי לאכילה הוא והלכך אם נתבשל כך מבעוד יום מותר להחזירה בשבת ע\"ג כירה קטומה:",
+   "h": "6143751a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it comes.</b> – This is like what Rabbi Yaakov said in the name of Rabbi Yoḥanan: one who sets a pot on coals on Shabbat – they warn him and tell him: when it is cooked as the food of Ben Derosai, it is forbidden. Evidently the food of Ben Derosai is fit for eating; and therefore if it was cooked so while it was still day, it is permitted to return it on Shabbat onto a banked stove.",
+   "note": ""
+  },
+  "1:10:2:7": {
+   "he": "<b>חמין שהוחמה כל צרכן וכו'.</b> ור\"ז בעי על זה והרי לשהות אסור וכהאי דקאמר ר' שמואל לעיל בשם ר\"ז ולהחזיר מותר בתמיה:",
+   "h": "069548ea",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Hot water that was fully heated, etc.</b> – And Rabbi Ze'ira asks about this: leaving is forbidden, as Rabbi Shmuel says above in the name of Rabbi Ze'ira, and returning is permitted? In astonishment.",
+   "note": ""
+  },
+  "1:10:2:8": {
+   "he": "<b>דילמא לא איתאמרת.</b> הא אלא על פסח וכהאי דכי אתא ר' אחא וקאמר הכי בשם ר\"ש כרבי דפסח שנצלה כל צורכו מותר להחזירו ע\"ג כירה אפי' שאינה קטומה וטעמא דבני חבורה זריזין הן וליכא למיגזר בהו מידי כדאמרינן לקמן:",
+   "h": "912ac07a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Perhaps it was said only.</b> – This, only regarding the Passover offering; and as when Rabbi Aḥa came and said so in the name of Rabbi Shimon son of Rabbi: that a Passover offering that was fully roasted may be returned onto a stove even if it is not banked. And the reason is that members of a group (<i>ḥavurah</i>) are diligent, and there is nothing to decree regarding them, as we say below.",
+   "note": ""
+  },
+  "1:10:3:1": {
+   "he": "גמ' <b>זריזות הן הנשים בפת וכו'.</b> כדמפרש טעמא שהפת אין דרכו לאכול כשהוא רותח הרבה דקשה הוא להגוף והלכך כשקרמו פניה סגי ולא חיישינן שמא תניחו כך ושיאפה עוד בשבת אבל תבשיל דרכו לאכול רותח והלכך חיישינן ועד שיתבשל כל צורכו מבעוד יום:",
+   "h": "088c104d",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Women are more diligent with bread, etc.</b> – As he explains the reason: that bread is not usually eaten when very hot, for it is hard on the body; therefore when its surface has formed a crust it suffices, and we are not concerned lest she leave it so and it bake more on Shabbat. But a dish is usually eaten boiling hot; therefore we are concerned, and [it must be] until it is fully cooked while it is still day.",
+   "note": ""
+  },
+  "1:10:3:2": {
+   "he": "<b>תמן.</b> בבבל אמרין פת חמה חמתה בצידה. כלומר האוכל פת חמה ביותר החמימות בצידה שמביאה חמימות הרבה להגוף וקשה מאוד:",
+   "h": "8a205218",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There.</b> – In Babylonia they say: hot bread – its heat is at its side. That is, one who eats very hot bread – the heat is at its side, for it brings much heat to the body and is very hard.",
+   "note": ""
+  },
+  "1:10:3:3": {
+   "he": "<b>צירעה צונין.</b> מי שנשכו צירעה רפואתו בצונן ולעקרב רפואתו חמין ומאן דמיחלף לה סכנה ואיידי דאיירי בפת חמה מייתי נמי להא:",
+   "h": "a439488f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A wasp – cold water.</b> – One whom a wasp stung, his remedy is with cold water; and for a scorpion his remedy is hot water; and whoever reverses it, it is danger. And since it deals with hot bread, it also brings this.",
+   "note": ""
+  },
+  "1:10:4:1": {
+   "he": "<b>מודה ר\"א בלחם הפנים שאינה קרויה לחם עד שיקרומו כל פניה בתנור.</b> דכתיב ואפיתה אותה עד שתהא אפויה כל צרכה:",
+   "h": "a16c7629",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Rabbi Eliezer agrees regarding the showbread that it is not called bread until its whole surface forms a crust in the oven.</b> – For it is written \"and you shall bake it\" (Leviticus 24:5), until it is baked fully.",
+   "note": "The showbread (<i>leḥem ha-panim</i>) consisted of twelve loaves of fine flour, arranged every Shabbat in two rows on the golden Table in the Sanctuary, with frankincense beside them, and eaten by the priests the following Shabbat in the holy place (Leviticus 24:5–9). It was kneaded and baked on Sabbath eve, since its baking did not override the Sabbath (Mishnah Menaḥot 11:2). Because the Torah says \"and you shall bake it,\" even Rabbi Eliezer – who elsewhere is satisfied with a crust on the underside of a loaf – agrees that the showbread counts as baked bread only once its whole surface has formed a crust in the oven."
+  },
+  "1:11:1:1": {
+   "he": "מתני' <b>משלשלין את הפסח לתנור.</b> מורידין אותו לצלותו ועל שהתנורים שלהם היו פיהן למעלה נקט הכי בל' מורידין:",
+   "h": "379f28be",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Mishnah: <b>One lowers the Passover offering into the oven.</b> – One lowers it to roast it; and because their ovens had their opening above, it uses the term \"lowering.\"",
+   "note": "The Passover lamb was slaughtered in the Temple Courtyard on the afternoon of the fourteenth of Nisan and had to be roasted whole over fire – \"its head with its legs and its inner parts\" – and not eaten raw or boiled (Exodus 12:8–9). The roasting was done in Jerusalem, usually on a spit of pomegranate wood hung into an oven open at the top (compare Mishnah Pesaḥim 7:1–2). When the fifteenth fell on Shabbat, the lamb could be let down into the oven as darkness fell, because the members of each group gathered for the offering were diligent and could be trusted not to stir the coals."
+  },
+  "1:11:1:2": {
+   "he": "<b>עם חשיכה.</b> וטעמא מפני שבני חבורה זריזין הם ולא אתו לחתויי בגחלים התירו סמוך לחשיכה ולא גזרו מידי:",
+   "h": "26dcbeeb",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>At dark.</b> – And the reason: because members of a group are diligent and will not come to stir the coals, they permitted close to dark and did not decree anything.",
+   "note": ""
+  },
+  "1:11:1:3": {
+   "he": "<b>ומאחיזין את האור במדורות בית המוקד.</b> לשכה גדולה היתה בעזרה ובית המוקד נקראת שהיו מסיקין בה מדורה תמיד כדי שיחמו בה הכהנים שהולכין יחף על הרצפה של שיש. והתירו חכמים אם מאחז את האור של המדורה במעט סמוך לחשיכה ולא חששו שמא יבאו להבערה משתחשך מפני שהכהנים זריזין הן:",
+   "h": "c0dcb4a9",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>And one lets the fire take hold in the pyre of the <i>Beit ha-Moked</i>.</b> – There was a large chamber in the Courtyard, and it was called <i>Beit ha-Moked</i> because they kindled a fire in it continually so that the priests, who walk barefoot on the marble floor, could warm themselves by it. And the Sages permitted letting the fire of the pyre take hold slightly close to dark, and they were not concerned lest they come to kindle after it grew dark, because the priests are diligent.",
+   "note": "The <i>Beit ha-Moked</i>, \"the chamber of the hearth,\" was a large domed building on the north side of the Temple Courtyard, partly within the sanctified area and partly outside it, where the priests of the watch slept at night, the senior ones guarding the keys of the Courtyard (Mishnah Middot 1:6–8; Tamid 1:1). A fire burned there continually, because the priests served barefoot on the stone floor and in linen garments and needed to warm themselves. Since \"the priests are diligent,\" the Sages did not fear that they would come to stoke the fire on Shabbat, and allowed it to be lit close to dark – a leniency granted only in the Temple."
+  },
+  "1:11:1:4": {
+   "he": "<b>ובגבולין.</b> לא התירו סמוך לחשיכה עד כדי שתאחז האור ברובה של המדורה בכדי שתהא שלהבת עולה מאליה ואם לאו אסור ליהנות ממנה בשבת שמא יחתה בגחלים להבעירה:",
+   "h": "af6a658e",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And in the provinces.</b> – They did not permit close to dark until the fire takes hold in the majority of the pyre, so that the flame rises by itself; and if not, it is forbidden to benefit from it on Shabbat, lest he stir the coals to kindle it.",
+   "note": ""
+  },
+  "1:11:1:5": {
+   "he": "<b>ר' יהודה אומר בפחמין כל שהוא.</b> כלומר אף במדורה שבגבולין הנעשית מפחמין התירו כמה שהתירו במדורת בית המוקד להאחז האור סמוך לחשיכה בכל שהוא מפני שאין דרך מדורה של פחמין להיות כבה והולכת ולא חיישינן בה שמא יחתה בגחלים והכי מפרשינן בגמרא:",
+   "h": "7852fd56",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Yehuda says: with charcoal, any amount.</b> – That is, even with a pyre in the provinces made of charcoal they permitted, as much as they permitted with the pyre of the <i>Beit ha-Moked</i>, to let the fire take hold close to dark with any amount, because it is not the way of a charcoal pyre to go on dying out, and we are not concerned with it lest he stir the coals. And so we explain in the Gemara.",
+   "note": ""
+  },
+  "1:11:2:1": {
+   "he": "גמ' <b>תמן תנינן.</b> בסוף פ' תמיד נשחט גבי מעש' הפסח בשבת יצאת כת הראשונה וישבה לה בהר הבית והשניה בחיל והשלישית במקומה עומדת חשיכה יצאו וצלו את פסחיהן מפני שאין צליית הפסח דוחה את השבת. אלמא אע\"ג דצליית הפסח מצות עשה היא החמירו בה לענין שבת. והכא את אמר הכין משלשלין את הפסח בתנור עם חשיכה בתמיה הא מ\"מ נצלה כולו בשבת הוא. ומשני ר' יוסי שאני הכא דאין כאן אלא גזירת חכמים שהרי קודם שחשיכה מורידין אותו לתנור ומשום שמא יחתה בגחלים בשבת ליכא למיחש בו לפי שהחבורות זריזות הן ומדכרי אהדדי ולא אתו לחתויי:",
+   "h": "20df8478",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "Gemara: <b>There we learned.</b> – At the end of the chapter \"The <i>tamid</i> is slaughtered\" (Pesaḥim chapter five), regarding the procedure of the Passover offering on Shabbat: \"The first group went out and sat on the Temple Mount, the second in the <i>ḥel</i>, and the third stood in its place. When it grew dark, they went out and roasted their Passover offerings,\" because the roasting of the Passover offering does not override Shabbat. Evidently, even though the roasting of the Passover offering is a positive commandment, they were strict about it regarding Shabbat. And here you say so – \"one lowers the Passover offering into the oven at dark\"? In astonishment; for at any rate it is roasted entirely on Shabbat. And Rabbi Yose answers: here it is different, for there is here only a decree of the Sages, since before dark they lower it into the oven; and as for the concern lest he stir the coals on Shabbat, there is no concern with it, because the groups are diligent and remind one another, and will not come to stir.",
+   "note": "Mishnah Pesaḥim 5:5–10 describes the slaughter of the Passover offerings in the Temple Courtyard in three successive groups. When the fourteenth of Nisan fell on Shabbat, the slaughter and the offering of the fats on the altar overrode the Sabbath, but carrying the lambs home did not; so the first group waited on the Temple Mount, the second in the <i>ḥel</i>, the rampart between the Temple Mount and the Courtyard, and the third stayed in the Courtyard, and only at nightfall did they go out to roast their offerings (Pesaḥim 5:10). Since the roasting itself did not override Shabbat, the Yerushalmi asks how our Mishnah lets the lamb be lowered into the oven at dusk; Rabbi Yose answers that the groups are diligent and will not stir the fire."
+  },
+  "1:11:3:1": {
+   "he": "<b>פסח מחזירו את שלם וכו'.</b> מילתא באנפי נפשה היא אם צלו את הפסח מבעוד יום ונמצא שאינו נצלה כל צרכו ורוצה להחזירו לתנור עם חשיכה שיהא נגמר צלוייו מאיליו בשבת אם עדיין שלם הוא כדרך שצולין את הפסח על ראשו ועל כרעיו וקרבו יכול אתה להחזירו ואם מחותך הוא שרצה לראות אם נצלה כל צרכו וחתך ממנו וכשמצאו שעדיין לא עמר בא להחזירו אין אתה יכול להחזירו ואע\"ג דבעלמא כשנצלה מבע\"י כמאכל בן דרוסאי מותר לקיימו ע\"ג האש בשבת הכא בפסח לא התירו להחזירו כשהוא מחותך כדמפרש ר' שמואל לטעמא:",
+   "h": "dbfb4ab4",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>The Passover offering – you return it whole, etc.</b> – It is a matter by itself: if they roasted the Passover offering while it was still day and it turned out that it was not fully roasted, and he wants to return it to the oven at dark so that its roasting is completed by itself on Shabbat – if it is still whole, in the manner in which one roasts the Passover offering, \"with its head and its legs and its inner parts,\" you may return it; but if it is cut up – because he wanted to see whether it was fully roasted and cut from it, and when he found that it was not yet done he comes to return it – you may not return it. And even though in general, when it was roasted while it was still day as the food of Ben Derosai, it is permitted to keep it on the fire on Shabbat, here with the Passover offering they did not permit returning it when it is cut up, as Rabbi Shmuel explains the reason.",
+   "note": ""
+  },
+  "1:11:3:2": {
+   "he": "<b>מפני פסולו.</b> כלומר שמאחר שחתכו ועדיין לא נצלה כל צרכו נעשה פסול ואי אתה יכול להחזירו:",
+   "h": "53de42f6",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Because of its invalidity.</b> – That is, since he cut it and it was not yet fully roasted, it became invalid, and you cannot return it.",
+   "note": "The Passover offering had to be roasted whole, \"its head with its legs and its inner parts\" (Exodus 12:9), so a lamb that was cut up before it was fully roasted could no longer be completed in the required manner, and it was also forbidden to eat it \"raw\" (<i>na</i>), half-roasted (Exodus 12:9). Hence Rabbi Shmuel's term \"its invalidity\": a cut lamb is spoiled as a Passover offering. Returning it to the oven on Shabbat would mean roasting it afresh on the Sabbath, which the Sages forbade, and the strict rule also teaches people to roast the offering fully while it is still day."
+  },
+  "1:11:3:3": {
+   "he": "<b>אמר ר' יוסי ויאות הוא.</b> להטעם דקאמר שהרי לאוכלו כך אין אתה יכול דכתיב אל תאכלו ממנו נא ולצלותו אין אתה יכול שלא יהא נראה כצולה בתחלה בשבת שהרואה לא ידע שנצלה חציו מבעוד יום ויסבור שבתחלה צולהו בשבת:",
+   "h": "bde18f53",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Yose said: and it is fitting.</b> – This reason that he says; for to eat it so you cannot, as it is written \"do not eat of it raw\" (Exodus 12:9); and to roast it you cannot, so that it should not look like one roasting on Shabbat; for the onlooker does not know that half of it was roasted while it was still day, and will think that he roasts it from the start on Shabbat.",
+   "note": ""
+  },
+  "1:11:3:4": {
+   "he": "<b>מתוך שאת אומר שהוא מותר וכו'.</b> כלומר ואם אתה אומר לו שמותר הוא להחזירו כשהוא מחותך אף הוא אינו צולה אותו כל צרכו מבע\"י בעודו שלם. לפי שיסמוך על כך אם אראה שלא נצלה כל צרכו אחזירנו ונמצא הוי כצולה ואינו שלם וכצולה בתחלה בשבת אבל מתוך שאתה מחמיר ואומר לו שהוא אסור אף הוא יהא נזהר לצלות אותו כל צורכו מבעוד יום ולא יבא לידי צליית נא. ומיהו אם הוא עדיין שלם לא גזרו בו שהרי נגמר צלויו כמצותו:",
+   "h": "e7af2644",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Since you say that it is permitted, etc.</b> – That is, if you tell him that it is permitted to return it when it is cut up, he too will not roast it fully while it is still day, while it is whole; because he will rely on this – \"if I see that it is not fully roasted, I will return it\" – and it turns out to be like roasting it when it is not whole, and like roasting from the start on Shabbat. But since you are strict and tell him that it is forbidden, he too will take care to roast it fully while it is still day and will not come to [eating it] raw. However, if it is still whole they did not decree regarding it, for its roasting is completed according to its commandment.",
+   "note": ""
+  },
+  "1:11:3:5": {
+   "he": "<b>ר\"א בר' יוסי שאל.</b> האי שאלה לאו בע\"ש הוא דמיירי אלא בשאר ימות החול. אם צליו כשהוא שלם ואחר כך חתכו לחתיכות מהו שיחזירנו על גבי האש כדי למשחנו בשמן וכיוצא בו אם אסור הוא מפני שצולהו עכשיו כשהוא מחותך או דילמא הואיל ונצלה לגמרי בהיותו שלם ומה שחוזר לצלותו מחותך אינו אלא בשביל המשיחה שיקלטנו היטב על גבי האש שפיר דמי ולא נפשטה הבעיא:",
+   "h": "b5115942",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Elazar son of Rabbi Yose asked.</b> – This question does not speak of Sabbath eve but of other weekdays: if he roasted it while it was whole and afterwards cut it into pieces, may he return it onto the fire in order to anoint it with oil and the like? Is it forbidden, because he now roasts it while it is cut up; or perhaps, since it was fully roasted while it was whole, and what he roasts it again cut up is only for the sake of the anointing, so that it absorbs it well on the fire, it is fine? And the question was not resolved.",
+   "note": ""
+  },
+  "1:11:4:1": {
+   "he": "<b>ארבע מדורות כל שהן.</b> כלומר אינן צריכין שיאחז האור מבעוד יום ברובן אלא בכל שהן סגי לפי שדרכן להיות דולקין והולכין:",
+   "h": "b794811d",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Four pyres, any amount.</b> – That is, they do not need the fire to take hold while it is still day in the majority of them, but any amount suffices, because their way is to go on burning.",
+   "note": ""
+  },
+  "1:11:4:2": {
+   "he": "<b>מדורת הגפת.</b> פסולת של זיתים ושל זבל שמתחממת ודולקת והולכת ושל חלב או שומן וכיוצא בו מדבר הניתך וכן מדורת הגרעינן של תמרה לאחר שיבשו כל אלו כל שהן ואין צריכין רוב:",
+   "h": "2ba45487",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>A pyre of olive pulp.</b> – The refuse of olives; and of manure, which heats up and goes on burning; and of fat or grease and the like, of something that melts; and likewise a pyre of date pits after they have dried – all these, any amount, and they do not need a majority.",
+   "note": ""
+  },
+  "1:11:5:1": {
+   "he": "<b>ר' בא בשם ר' חייה בר אשי.</b> קאמר דוקא בחותל והוא סל של עלי לולבין ומלא גרעינין בכל שהן אבל שלא בחותל צריכין רוב מפני שמפוזרין ומופרשין הן זה מזה:",
+   "h": "748c78d3",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Ba in the name of Rabbi Ḥiyya bar Ashi.</b> – Says: specifically in a <i>ḥotal</i>, which is a basket of palm leaves, full of pits – any amount; but not in a <i>ḥotal</i>, they need a majority, because they are scattered and separated from one another.",
+   "note": ""
+  },
+  "1:11:5:2": {
+   "he": "<b>ר' בא וכו'.</b> והדר אמר ר' בא בשם ר' חייא בר אשי דאפילו בחותל שהוא מלא גלעינין אם מכונסות הן בתוכו שהן מונחות רצופות זו אצל זו די ברובן ואם מפוזרות ונפרדות הן צריכין רוב של כל פרידה ופרידה מהגרעינין. ושואל הש\"ס מה ופליג אם האי לישנא אחרינא הוא ופליג על הא דר' בא בשם ר\"ח בר אשי קמייתא דקאמר בחותל מלא גלעינין שיעורן בכל שהן:",
+   "h": "0dce7d9e",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Ba, etc.</b> – And Rabbi Ba again said in the name of Rabbi Ḥiyya bar Ashi that even in a <i>ḥotal</i> full of pits: if they are gathered in it, that they lie packed one beside the other, a majority of them suffices; and if they are scattered and separate, a majority of each and every one of the pits is needed. And the Talmud asks: \"What, does it disagree?\" Is this another version, and does it disagree with the first [statement] of Rabbi Ba in the name of Rabbi Ḥiyya bar Ashi, who says that with a <i>ḥotal</i> full of pits their measure is any amount?",
+   "note": ""
+  },
+  "1:11:5:3": {
+   "he": "<b>וקאמר דלא פליגי אלא.</b> כאן בבריאות שהן חזקות כשנתייבשו ובהא קאמר בכל שהן לפי שבהאחז האור במקצת מהן דולקות והולכות כולן זו מזו. וכאן בתשות שאינן יבשות ממש ויש בהן קצת לחלוחית הלכך אפילו הן בחותל אם מכונסות ורצופות זא\"ז ברובן ואם לאו ברוב כל פרידה ופרידה:",
+   "h": "558a0015",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And it says that they do not disagree, but.</b> – Here with healthy ones, which are strong when they have dried; in this it says \"any amount,\" because when the fire takes hold in some of them they all go on burning one from another. And here with weak ones, which are not entirely dry and have some moisture in them; therefore even if they are in a <i>ḥotal</i>, if they are gathered and packed one against the other, a majority of them; and if not, a majority of each and every one.",
+   "note": ""
+  },
+  "1:11:6:1": {
+   "he": "<b>חריות.</b> של דקל מלמטה ושאר עצים מלמעלה כיון שעלה האור בנתיים מותר וא\"צ רוב לפי שהחריות יבשות הן ודולקין והולכין ומבעירין את העצים שעליהן:",
+   "h": "3e65a289",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Palm branches.</b> – Of a date palm below and other wood above: once the fire has risen between them it is permitted, and a majority is not needed, because the palm branches are dry and go on burning and kindle the wood that is on them.",
+   "note": ""
+  },
+  "1:11:7:1": {
+   "he": "<b>קורה ורובה ברוב הקיפה.</b> כלומר קורה יחידית צריך שיאחז האור ברובה ומאי רובה ברוב הקיפה. וקאמר הש\"ס דאכתי איכא למיבעי מהו רוב הקיפה אם ממקום אחד במקום שאחז בה האור או עד שיהלך האור ברוב היקף של כולה ולא איפשיטא:",
+   "h": "b2c80a15",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>A beam, and most of it, by the majority of its circumference.</b> – That is, a single beam needs the fire to take hold in most of it. And what is \"most of it\"? \"By the majority of its circumference.\" And the Talmud says that one still needs to ask what \"the majority of its circumference\" is: whether in one place, where the fire took hold of it, or until the fire goes around most of the circumference of all of it. And it was not resolved.",
+   "note": ""
+  },
+  "1:11:7:2": {
+   "he": "<b>אשכחן.</b> ברייתא דתני גבי קורה יחידית עד שתיפסל מלעשות מלאכה בה שכבר נשחתת מחמת האור מליצלח למלאכה:",
+   "h": "dc65cfc9",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>We found.</b> – A baraita that teaches regarding a single beam: \"until it is disqualified from being used for work,\" for it is already ruined by the fire so that it is no longer fit for work.",
+   "note": ""
+  },
+  "1:11:8:1": {
+   "he": "<b>כיני מתני' אף בפחמין כל שהן.</b> אדברי ר' יהודה דמתני' קאי דכך צריך לפרש דבריו דאף בפחמין שיעורן בכל שהן וקמ\"ל דפליג ר' יהודה אדת\"ק דלא קאמר אלא במדורת בית המוקד היא שהתירו בכל שהוא אבל לא בגבולין בשום מדורה ועל זה קאמר ר' יהודה אף במדורת פחמין כל שהן ואפילו בגבולין:",
+   "h": "60e16cbd",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>So is the Mishnah: \"even with charcoal, any amount.\"</b> – It refers to the words of Rabbi Yehuda in the Mishnah, that so one must explain his words: \"even with charcoal, its measure is any amount.\" And it teaches us that Rabbi Yehuda disagrees with the first Tanna, who says only that with the pyre of the <i>Beit ha-Moked</i> they permitted any amount, but not in the provinces with any pyre; and on this Rabbi Yehuda says: even with a pyre of charcoal, any amount, and even in the provinces.",
+   "note": ""
+  },
+  "1:11:8:2": {
+   "he": "הדרן עלך יציאות השבת",
+   "h": "67cadd3c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "We return to you, chapter \"The goings-out of Shabbat.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}

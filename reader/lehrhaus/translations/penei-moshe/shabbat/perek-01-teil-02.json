@@ -1,0 +1,875 @@
+{
+ "work": "penei-moshe",
+ "masechet": "shabbat",
+ "perek": 1,
+ "teil": 2,
+ "template": {
+  "stand": "1b2bb0dd",
+  "created": "2026-12-22",
+  "halakhot": [
+   "1:1"
+  ],
+  "comments": 106,
+  "temple_notes": 8,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "1:1:10:1": {
+   "he": "<b>דרך כרמלית.</b> כגון דרך האיצטבא דלאו להילוך עבידא או כיוצא בזה חייב דמהלך לאו כעומד דמי ולא הוי כדנח בכרמלית:",
+   "h": "97e632d0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>By way of a <i>karmelit</i>.</b> – For example, by way of a bench, which is not made for walking, or the like: he is liable, for one who walks is not like one who stands, and it is not as though it rested in the <i>karmelit</i>.",
+   "note": ""
+  },
+  "1:1:10:2": {
+   "he": "<b>מן המוציא לאחריו.</b> דבר זה נלמד מדין המוציא לאחריו כדמסיק ואזיל מן הדא דתנינן בפ' המצניע המתכוין וכו' פטור דזה נתכוון לשמירה מעילה ועלתה בידו שמירה פחותה אבל אם נתכוין להוציא לאחריו והיא שמירה פחותה ובא לו לפניו חייב קתני מיהת דהמוציא משא לאחריו חייב:",
+   "h": "a99f6700",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From one who carries behind him.</b> – This matter is learned from the law of one who carries behind him, as he goes on to conclude: from what we learned in the chapter \"One who stores away\" (Shabbat chapter ten): \"One who intends [to carry], etc., is exempt,\" for he intended a guarding from above and achieved a lesser guarding; \"but if he intended to carry it behind him,\" which is a lesser guarding, \"and it came in front of him, he is liable.\" It teaches at any rate that one who carries a burden behind him is liable.",
+   "note": ""
+  },
+  "1:1:10:3": {
+   "he": "ואפשר שלא יעשה ביניו לבין הכותל כרמלית כלומר שהרי זה המוציא משאוי לאחריו וכי היאך אפשר לו להזהר שלא יעשה הוצאה זו כדרך כרמלית שהיא בינו ובין כותל הבית דדרך הבית היא שיש לו צדדין והוו צידי ר\"ה וכרמלית הן וכשהמשא לאחריו אינו יכול להשגיח אם המשא נוטה להצדדין והוה ליה כמוציא מרה\"י לר\"ה דרך כרמלית וקתני חייב:",
+   "h": "57ac99cc",
+   "temple": "",
+   "note_required": false,
+   "en": "\"And is it possible that he does not make a <i>karmelit</i> between himself and the wall?\" That is, for this one who carries a load behind him – how is it possible for him to take care not to do this carrying out by way of a <i>karmelit</i>, which is between him and the wall of the house? For the way of a house is that it has sides, and they are the sides of the public domain and are a <i>karmelit</i>; and when the burden is behind him he cannot watch whether the burden leans toward the sides, and it is like carrying from a private domain to a public domain by way of a <i>karmelit</i>; and it teaches that he is liable.",
+   "note": ""
+  },
+  "1:1:10:4": {
+   "he": "<b>אמר ר' יוסי.</b> דלא היא דמהאי דינא לא שמעינן דתיפתר שהיו פניו הפוכות לכותל הבית ויצא דרך אחוריו וע\"י כך יצא משאוי שלו בתחלה מפתח הבית וכשפניו הפיכות רואה הוא שלא תהא המשא נוטה לכאן ולכאן והרי זה מוציא מרה\"י לר\"ה להדיא:",
+   "h": "6316c967",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose said.</b> – That it is not so, for we do not learn it from this law: explain it where his face was turned toward the wall of the house and he went out backwards, so that his load went out first from the entrance of the house; and when his face is turned [to it], he sees that the burden does not lean here and there, and this is carrying from a private domain directly to a public domain.",
+   "note": ""
+  },
+  "1:1:10:5": {
+   "he": "<b>וזו לא דרך הוצאה הוא.</b> אם מוציא דרך אחוריו ואמאי חייב וכי דרך הוצאה בכך:",
+   "h": "f92966e9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And is this not the way of carrying out?</b> – If he carries out by way of his back, why is he liable? Is that the way of carrying out?",
+   "note": ""
+  },
+  "1:1:10:6": {
+   "he": "<b>אמר ליה.</b> אין דודאי דרך הוצאה בכך שכן הכתפין האומנין עבדין כן שנושאין משא כבידה על כתפיהן ויוצאין דרך אחוריהן וע\"י כך הן רואין ונזהרין שלא תשמט המשא אנה ואנה מעליהן:",
+   "h": "29428084",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – Yes, certainly this is the way of carrying out, for skilled porters do so: they carry a heavy burden on their shoulders and go out backwards, and by this they see and take care that the burden does not slip here and there off them.",
+   "note": ""
+  },
+  "1:1:10:7": {
+   "he": "<b>והיידא אמרה.</b> אלא מאיזה דין דמתני' הוא דשמעינן דהמוציא דרך כרמלית חייב:",
+   "h": "ec340612",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And which says it?</b> – Rather, from which law of the Mishnah do we hear that one who carries out by way of a <i>karmelit</i> is liable?",
+   "note": ""
+  },
+  "1:1:10:8": {
+   "he": "<b>דא.</b> האי מתניתין וכהאי דאמר ר' אחא ור' מיישא בשם ר' יוחנן דנלמד מהך מתני' דתנינן בפ' הנזכר המוציא אוכלין ונתנן על האסקופה בין שחזר והוציאן בין שהוציאן אחר פטור והא אסקופה לאו כרמלית היא בתמיה כלומר דהא על כרחך דהאי אסקופה שהיא כרמלית מיירי כגון שהיא גבוה משלשה ועד עשרה ולא עד בכלל דדין כרמלית יש לה דאי אסקופה רה\"ר כגון שרבים מכתפין עליה אמאי פטור בשנתנו על האסקופה הא אפיק מרה\"י לרה\"ר ואי אסקופה רה\"י שהיא גבוה עשרה ורחבו ארבעה אמאי כשחזר והוציאן פטור הא קא מפיק מרה\"י לרה\"ר אלא ודאי כרמלית וקתני ונתנן על האסקופה הוא דפטור הא אם לא נתנן אלא הוציאן דרך האסקופה חייב אלמא המוציא מרה\"י לר\"ה דרך כרמלית חייב:",
+   "h": "f92bb866",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This.</b> – This Mishnah, as Rabbi Aḥa and Rabbi Maysha said in the name of Rabbi Yoḥanan, that it is learned from this Mishnah which we learned in the chapter mentioned: \"One who carries out food and puts it on the threshold, whether he again carried it out or another carried it out, is exempt.\" And is the threshold not a <i>karmelit</i>? In astonishment. That is, for perforce this threshold, which is a <i>karmelit</i>, is dealt with as where it is higher than three and up to ten [handbreadths], ten not included, for it has the law of a <i>karmelit</i>. For if the threshold were a public domain – for example, the many carry loads on it – why is he exempt when he put it on the threshold? He carried from a private domain to a public domain. And if the threshold were a private domain, being ten high and four wide, why is he exempt when he again carried it out? He carries from a private domain to a public domain. Rather certainly it is a <i>karmelit</i>, and it teaches \"and put it on the threshold\" – then he is exempt; hence if he did not put it there but carried it out by way of the threshold, he is liable. Evidently one who carries from a private domain to a public domain by way of a <i>karmelit</i> is liable.",
+   "note": ""
+  },
+  "1:1:10:9": {
+   "he": "<b>ובאיש לר' יוסי דלא אמר' מן גרמיה.</b> כששמע כך מר' מנא הורע בעינו על שלא אמר הוא בעצמו כך דודאי מהאי מתני' שפיר הוא דש\"מ להא:",
+   "h": "e2023fdf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it was bad for Rabbi Yose that he did not say it himself.</b> – When he heard this from Rabbi Mana, it was bad in his eyes that he had not said so himself; for certainly from this Mishnah it is well learned.",
+   "note": ""
+  },
+  "1:1:11:1": {
+   "he": "<b>הכל מודים בזורק שהוא חייב.</b> אפלוגתא דבן עזאי ורבנן קאי כדמייתי לקמן דפליגי במרה\"י לר\"ה דרך כרמלית ורב הונא ורב יהודא בשם רב פליגי בענין אוקימתא דהפלוגתא דבן עזאי ורבנן דרב הונא בשם רב קאמר דהכל מודים ואפילו בן עזאי דס\"ל המהלך כעומד דמי מודה הוא בזורק מרה\"י לר\"ה דרך כרמלית שהוא חייב דהא לא נח בכרמלית:",
+   "h": "f06b2c39",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All agree regarding one who throws, that he is liable.</b> – It refers to the dispute of Ben Azzai and the Rabbis, as he brings below, that they disagree regarding [carrying] from a private domain to a public domain by way of a <i>karmelit</i>. And Rav Huna and Rav Yehuda in the name of Rav disagree about how to set the dispute of Ben Azzai and the Rabbis. Rav Huna in the name of Rav says that all agree – even Ben Azzai, who holds that one who walks is like one who stands – regarding one who throws from a private domain to a public domain by way of a <i>karmelit</i>, that he is liable, since it did not rest in the <i>karmelit</i>.",
+   "note": ""
+  },
+  "1:1:11:2": {
+   "he": "<b>דברי הכל היא שאין אויר כרמלית כממשה.</b> כלומר משום דלדברי הכל אין אויר כרמלית נחשב ככרמלית ממש והלכך מודים בזורק דרך אויר כרמלית שהוא חייב:",
+   "h": "6ac71fe2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is the opinion of all that the air of a <i>karmelit</i> is not like its substance.</b> – That is, because according to all the air of a <i>karmelit</i> is not considered like the actual <i>karmelit</i>; therefore they agree regarding one who throws through the air of a <i>karmelit</i> that he is liable.",
+   "note": ""
+  },
+  "1:1:11:3": {
+   "he": "<b>ומה פליגין.</b> כי פליגי במוציא מרה\"י לר\"ה דרך כרמלית דבן עזאי פוטר דס\"ל המהלך כעומד ומניח דמי ורבנן מחייבי דלא עבדין המהלך כמניח:",
+   "h": "71ca7c79",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And where do they disagree?</b> – They disagree regarding one who carries from a private domain to a public domain by way of a <i>karmelit</i>: Ben Azzai exempts, for he holds that one who walks is like one who stands and sets down, and the Rabbis make him liable, for they do not treat one who walks as one who sets down.",
+   "note": ""
+  },
+  "1:1:11:4": {
+   "he": "<b>ע\"ד דבן עזאי אין אדם מתחייב בתוך ד\"א לעולם.</b> כלומר היכי משכחת לה אליביה מעביר ד' אמות בר\"ה שיהא חייב דהרי לעולם אינו מעביר אלא בתוך ד' אמות דמכיון שהוציא להחפץ ממקומו ומעבירו נעשה כמו שהניחו על כל אמה ואמה דהא ס\"ל המהלך כעומד ומניח דמי וא\"כ יהא פטור ולא משני הכא מידי:",
+   "h": "d3f32747",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to Ben Azzai, a person never becomes liable within four cubits.</b> – That is, how can you find according to him [a case] of one who moves [an object] four cubits in a public domain that he should be liable? For he always moves it only within four cubits; for as soon as he took the object from its place and moves it, it is as if he set it down at each and every cubit, since he holds that one who walks is like one who stands and sets down; and if so he should be exempt. And here he does not answer anything.",
+   "note": ""
+  },
+  "1:1:12:1": {
+   "he": "<b>ר' יהודה בשם רבי קאמר דלא כרב הונא בשמיה אלא הכל מודים.</b> אפילו החכמים במוציא מרה\"י לר\"ה דרך כרמלית שהוא פטור משום דלדברי הכל ס\"ל שהמהלך כמניח דמי ולא פליגי אלא בזורק דבן עזאי עושה אויר כרמלית כממשה של כרמלית והוה ליה כנח בכרמלית ורבנן לא עבדין אויר כרמלית כממשה:",
+   "h": "ec637296",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rav Yehuda in the name of Rav says, not as Rav Huna in his name, but all agree.</b> – Even the Sages, regarding one who carries from a private domain to a public domain by way of a <i>karmelit</i>, that he is exempt; because according to all they hold that one who walks is like one who sets down. And they disagree only regarding one who throws: Ben Azzai treats the air of a <i>karmelit</i> as the substance of a <i>karmelit</i>, and it is as if it rested in the <i>karmelit</i>; and the Rabbis do not treat the air of a <i>karmelit</i> as its substance.",
+   "note": ""
+  },
+  "1:1:13:1": {
+   "he": "<b>מתני' מסייעא לדין.</b> אשכחן חדא ברייתא דמסייעא לרב הונא דאוקי פלוגתייהו במוציא ומתני' מסייעא לרב יהודא דאוקי פלוגתייהו בזורק:",
+   "h": "7018a740",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A Mishnah supports this one.</b> – We found one baraita that supports Rav Huna, who sets their dispute regarding one who carries out, and a Mishnah supports Rav Yehuda, who sets their dispute regarding one who throws.",
+   "note": ""
+  },
+  "1:1:13:2": {
+   "he": "היה עומד בר\"ה תוספתא היא בפי\"א זרק מן האסרטיא לדיר או לסהר דרך בקעה חייב (ובתוספתא דפוס ט\"ס שם) ואם הוציא פטור והיינו כרב הונא ובן עזאי קתני לה. והיותר נכון דנתחלפו התיבות בהעתקה וכצ\"ל מתני' מסייעא לרב יהודה היה עומד בר\"ה וזרק לדיר וכו' ומוקי לה לסתמא דהתוספתא כחכמים דס\"ל בזורק חייב ובמוציא פטור ומתני' מסייעא לרב הונא המוציא אוכלין ונתנן על האסקופה וכו' דקתני בהדיא דלרבנן חייב במוציא דרך כרמלית ובן עזאי פוטר והיינו כרב הונא:",
+   "h": "a4f7d24e",
+   "temple": "",
+   "note_required": false,
+   "en": "\"If he was standing in the public domain\" – it is a Tosefta in chapter eleven: \"If he threw from the highway (<i>istratya</i>) into a pen or corral by way of a valley, he is liable\" (and in the printed Tosefta there is a scribal error there), \"and if he carried it out, he is exempt\"; and this is according to Rav Huna, and it teaches it [as the view of] Ben Azzai. And more correct is that the words were interchanged in copying, and one should read: \"A Mishnah supports Rav Yehuda: if he was standing in the public domain and threw into a pen,\" etc. And he sets the anonymous Tosefta as the Sages, who hold that one who throws is liable and one who carries out is exempt. \"And a Mishnah supports Rav Huna: one who carries out food and puts it on the threshold,\" etc., which teaches explicitly that according to the Rabbis he is liable for carrying out by way of a <i>karmelit</i>, and Ben Azzai exempts; and this is according to Rav Huna.",
+   "note": ""
+  },
+  "1:1:13:3": {
+   "he": "<b>והא תנינן.</b> במתני' דכריתות שהובא לעיל רבי מאיר אומר וכו' והשתא בשלמא על דעתיה דרב הונא דמוקי פלוגתייהו במוציא א\"כ האי תנא דאמרו לו דסבירא ליה חיובא דשבת במניח דוקא ולא במהלך האי דלא כבן עזאי אלא כרבנן אלא על דעתיה דר' יהודה דהכל מודים במוציא שהוא פטור א\"כ האי כמאן דלא כבן עזאי ודלא כרבנן. אמר ר' חנינא הא ל\"ק דמני האי תנא דאמרו לו חכמים שהן בשיטת בן עזאי וכדאמרן לעיל דר' יוסי היא דס\"ל כבן עזאי דהמהלך כמניח דמי וכדמפרשינן להא לעיל:",
+   "h": "22fe60b6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But we learned.</b> – In the Mishnah of Keritot brought above: \"Rabbi Meir says,\" etc. Now, granted according to Rav Huna, who sets their dispute regarding one who carries out: then this Tanna of \"they said to him,\" who holds that the liability of Shabbat is specifically for setting down and not for walking, is not according to Ben Azzai but according to the Rabbis. But according to Rav Yehuda, [who says] that all agree regarding one who carries out that he is exempt – according to whom is this? Neither according to Ben Azzai nor according to the Rabbis. Rabbi Ḥanina said: this is not difficult, for who is this Tanna of \"they said to him\"? The Sages who are of the method of Ben Azzai, as we said above, that it is Rabbi Yose, who holds like Ben Azzai that one who walks is like one who sets down, as we explained above.",
+   "note": ""
+  },
+  "1:1:14:1": {
+   "he": "<b>וקדם וקלטה.</b> שנעקר ממקומו וקלט וקיבלה מהו ולקמן מפרש לה הבעיא:",
+   "h": "dbcb9bf7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he ran ahead and caught it.</b> – That he moved from his place and caught and received it: what is [the law]? And below he explains the question.",
+   "note": ""
+  },
+  "1:1:14:2": {
+   "he": "<b>ולאו מתני' היא.</b> ומאי קא מיבעיא ליה דהא תנן לקמן בסוף פרק הזורק קלטה אחר וכו' פטור ופירשה ר' שמואל בשם ר' זעירא בחוטף כן כלומר דכאן בהאי מתניתין בחוטף מיירי שקידם האחר וחטף. וקילטה מן האויר הא אם קלט לתוך ידו וקיבלה חייב הזורק וכדמפרש להטעם דמה בין נחה לארץ ומה בין נחה לתוך ידו של חבירו והרי הזורק הזה עשה כל המלאכה:",
+   "h": "21e2d181",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And is it not a Mishnah?</b> – And what is he asking? For we learned below at the end of the chapter \"One who throws\" (Shabbat chapter eleven): \"Another caught it, etc., he is exempt.\" And Rabbi Shmuel in the name of Rabbi Ze'ira explained it: \"This is with one who snatches\" – that is, here in this Mishnah it speaks of one who snatches, where the other ran ahead and snatched and caught it from the air; but if he caught it into his hand and received it, the thrower is liable, as he explains the reason: what is the difference between where it rested on the ground and where it rested in his fellow's hand? And this thrower did the whole labor.",
+   "note": ""
+  },
+  "1:1:14:3": {
+   "he": "<b>תמן למה הוא חייב.</b> כלומר דהשתא מסיק להקושיא דמאי קא מיבעיא ליה לר' יוחנן הא שמעינן לפי האי פירושא דמתני' דהזורק דאם קלטה לתוך ידו חייב וא\"כ כמה דתימר דתמן הוא חייב ה\"נ אם קלטה הוא בעצמו יהא חייב:",
+   "h": "df93c547",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There, why is he liable?</b> – That is, now he concludes the difficulty: what is Rabbi Yoḥanan asking? For we hear, according to this explanation of the Mishnah of \"One who throws,\" that if he caught it into his hand, he is liable; if so, just as you say that there he is liable, so too if he caught it himself he should be liable.",
+   "note": ""
+  },
+  "1:1:14:4": {
+   "he": "ומשני דלא דמי דתמן הוא זורק ואחר הוא שקיבל וא\"כ הוי ליה כמו הזורק ונח בארץ דמ\"ש אם נחה בארץ או שנחה לתוך ידו של חבירו אבל הכא היא זרק והוא בעצמו קיבל דאיכא למימר דהואיל דהויא להו שתי כחות אע\"ג דבאדם אחד הוא כשני בני אדם דמי והוי כשנים שעשו את המלאכה ולא מיחייב:",
+   "h": "5cd84d2b",
+   "temple": "",
+   "note_required": false,
+   "en": "And he answers that it is not similar: for there he threw and another received; and if so it is like one who throws and it rested on the ground – what difference is there whether it rested on the ground or in his fellow's hand? But here he threw and he himself received; and one may say that since they are two forces, even though it is in one person, it is like two people, and it is like two who did the labor, and he is not liable.",
+   "note": ""
+  },
+  "1:1:14:5": {
+   "he": "<b>ותהא פשיטא ליה שהוא פטור.</b> אי הכי לידוק איפכא דדוקא אם קלטה אחר בידו הוא דחייב כדדייקינן ממתני' דהזורק אבל הכא מכיון שהוא בעצמו לא הספיק לו עד שתניח ונעקר ממקומו וקלטה מסתברא שהוא פטור:",
+   "h": "2a06bbca",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Then let it be obvious to him that he is exempt.</b> – If so, let us infer the reverse: that specifically if another caught it in his hand he is liable, as we inferred from the Mishnah of \"One who throws\"; but here, since he himself did not wait until it rested, but moved from his place and caught it, it is reasonable that he is exempt.",
+   "note": ""
+  },
+  "1:1:14:6": {
+   "he": "<b>אילו זרק בימין.</b> כלומר דהש\"ס מהדר דלא היא דלפטורא נמי לאו פשיטא ליה דמה אלו זרק בימין והוציא את ידו השמאלית חוץ לד' אמות וקלט בשמאל שמא אינו חייב:",
+   "h": "e48e1660",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If he threw with the right.</b> – That is, the Talmud replies that it is not so, for regarding exemption too it is not obvious to him; for what if he threw with the right and put out his left hand beyond four cubits and caught it with the left – is he not liable?",
+   "note": ""
+  },
+  "1:1:14:7": {
+   "he": "<b>מן הדין פיו.</b> כלומר וכ\"ת היא גופה מנא לך שהוא חייב וקאמר מן הדין מילתא אתה יכול לפשוט לזה והיינו פיו וכלומר דודאי אם לאחר שזרק ד' אמות בר\"ה רץ וקיבלה בפיו ודאי הנחה היא וחייב וכדמסיק ואזיל דכי פיו לאו כאחר הוא דמ\"ש אם נחה ביד חבירו ומ\"ש אם נחה בפיו שהושיטו וקיבלו וא\"כ ה\"ה שמאלו דכאחר הוא שקיבלה דמי וחייב הזורק:",
+   "h": "73cccef5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From the law of his mouth.</b> – That is, and if you say: from where do you know this itself, that he is liable? He says: from this matter you can resolve it, namely his mouth. That is, certainly if after he threw four cubits in the public domain he ran and received it in his mouth, certainly it is a setting down and he is liable, as he goes on to conclude: is not his mouth like another? For what difference is there whether it rested in his fellow's hand or whether it rested in his mouth, which he stretched out and received it? And if so, the same applies to his left, which is as though another received it, and the thrower is liable.",
+   "note": ""
+  },
+  "1:1:14:8": {
+   "he": "<b>אמר ר' יודן וכו'.</b> כלומר דר' יודן ורבנן דקסרין וכו' פליגי בענין הבעיא דר' יוחנן במאי הוא דקא מיבעיא לי' דר' יודן קאמר דבזרק בימין וקלט בשמאל פשיטא ליה שחייב דהוי כזורק ונח בידו השמאלית לסוף ד' אמות ומה צריכא ומספקא ליה בזורק בימין וקלט בימין דע\"כ היה צריך שיעקר ממקומו לסוף ד' אמות ולקבלה והוי ליה ככח אחר ואיכא לדמויי לשני ב\"א וליפטר:",
+   "h": "a36f7da1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yudan said, etc.</b> – That is, Rabbi Yudan and the Rabbis of Caesarea, etc., disagree about the matter of Rabbi Yoḥanan's question, what it is that he asks. Rabbi Yudan says that if he threw with the right and caught with the left, it is obvious to him that he is liable, for it is like one who throws and it rested in his left hand at the end of four cubits. What he needed and was in doubt about is one who throws with the right and caught with the right; for perforce he had to move from his place to the end of four cubits to receive it, and it is like another force, and one may compare it to two people, and he should be exempt.",
+   "note": ""
+  },
+  "1:1:14:9": {
+   "he": "<b>רבנן דקיסרין וכו'.</b> אמרי דאפי' זרק בימין וקלט בשמאל נמי צריכה ומספקא ליה לר' יוחנן:",
+   "h": "ad48d695",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Rabbis of Caesarea, etc.</b> – Say that even if he threw with the right and caught with the left, it too is needed, and Rabbi Yoḥanan is in doubt.",
+   "note": ""
+  },
+  "1:1:14:10": {
+   "he": "<b>חייב.</b> כלומר מי נימא דחייב או לא:",
+   "h": "bc9128af",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Liable.</b> – That is, shall we say that he is liable, or not?",
+   "note": ""
+  },
+  "1:1:14:11": {
+   "he": "<b>אין תימר פיו.</b> כלומר וכי תימא ומ\"ט לא איפשט ליה מפיו דודאי אם קיבלה לסוף ד' אמות בפיו חייב הוא דהיינו הנחה מעלייתא להכי קאמר דלא דמיא שמאל לפיו דקיבלה בפיו כיון שאכלה כאחר הוא כלומר דמסתמא מה שמקבל בפיו באוכל מיירי שזרק דבר שהוא אוכל ורץ לקבלה בפיו ואכלה וא\"כ כקיבלה אחר לתוך ידו דמי וחייב כדלעיל אבל הכא שקיבלה בידו שמאלית ידו כאחר הוא. בתמיה הא איכא למימר שכיון שהוא בעצמו קיבלה לא מיחייב דאכתי שתי כחות הויא ואיכא לדמויי לשני ב\"א:",
+   "h": "f63e114e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If you say his mouth.</b> – That is, and if you say: why is it not resolved for him from his mouth, for certainly if he received it at the end of four cubits in his mouth he is liable, for that is a proper setting down – therefore he says that the left is not like his mouth. For when he received it in his mouth, since he ate it, it is like another; that is, presumably what he receives in his mouth speaks of food: he threw something that is food and ran to receive it in his mouth and ate it; and if so it is as though another received it into his hand, and he is liable, as above. But here, where he received it in his left hand – is his hand like another? In astonishment; for one may say that since he himself received it, he is not liable, for they are still two forces, and one may compare it to two people.",
+   "note": ""
+  },
+  "1:1:14:12": {
+   "he": "<b>ר' מנא בעי.</b> להאי סברא דרבנן דקסרין א\"כ מעתה הוציא לגרוגרת בשתי ידיו יהא פטור משום דהויא ליה כשנים שעשו מלאכה אחת ופטורין:",
+   "h": "fe8f66e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Mana asked.</b> – According to this reasoning of the Rabbis of Caesarea: if so, then if he carried out [the size of] a dried fig with both his hands, let him be exempt, because it is like two who did one labor, who are exempt.",
+   "note": ""
+  },
+  "1:1:14:13": {
+   "he": "<b>א\"ל ר' חייה בר אדא ודא הוא בעשותה.</b> בתמיה והיכי סלקא אדעתיך למיפטר בכה\"ג משים שנים שעשו מלאכה הרי כאן הוא עשה כל ההוצאה ומאי איכפת לן אם בידו אחת הוציא או בשתי ידיו דהא ולא כן תני יחיד שעשה חייב וכו' דבעשותה כתיב. וה\"נ היינו בעשותה וכי קא מיבעיא לן אם זרק וקלט בידו האחרת דכשתי כחות במלאכה הוו ואיכא לדמויי לשנים שעשאוה:",
+   "h": "fd104109",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥiyya bar Adda said to him: and is this \"in doing it\"?</b> – In astonishment: how could it occur to you to exempt in such a case because of two who did a labor? Here he did the whole carrying out; and what does it matter to us whether he carried it out with one hand or with both hands? \"And is it not taught: a single person who did it is liable,\" etc.? For \"in doing it\" (Leviticus 4:27) is written; and this too is \"in doing it.\" And what we ask is only whether he threw and caught with his other hand, for they are like two forces in the labor, and one may compare it to two who did it.",
+   "note": ""
+  },
+  "1:1:15:1": {
+   "he": "<b>וקלט גשמים מאויר מחיצות.</b> של רשות היחיד והוציא חייב וכדמפרש ר' בון בחוטף מיירי כאן כלומר שחטף מהגשמים שהונחו ע\"ג מחיצת רשות היחיד וכגון בכותל משופע:",
+   "h": "df490032",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And caught rain from the air of the partitions.</b> – Of the private domain, and carried it out: he is liable. And as Rabbi Bun explains, here it speaks of one who snatches; that is, he snatched from the rain that rested on the partition of the private domain, for example on a sloping wall.",
+   "note": ""
+  },
+  "1:1:15:2": {
+   "he": "<b>הא אם קלט פטור.</b> כלומר שקלט מן האויר וקבל והוציא פטור כדמפרש הטעם דמה בין נתן לו אחר לתוך ידו והוציא ומה בין נתנו לו שמים הא איהו לא עביד עקירה:",
+   "h": "8599308d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But if he caught it, he is exempt.</b> – That is, if he caught it from the air and received it and carried it out, he is exempt, as he explains the reason: what is the difference between where another put it into his hand and he carried it out, and where Heaven gave it to him? For he did not make an uprooting.",
+   "note": ""
+  },
+  "1:1:15:3": {
+   "he": "<b>אתיא כרבי.</b> האי דר' יוחנן כרבי הוא דעביד אויר מחיצות כממשה של המחיצה וכדאמר רבי לקמן בהלכה והו\"ל כנוטל מתוך רה\"י:",
+   "h": "0bbfe128",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It comes according to Rabbi.</b> – This [statement] of Rabbi Yoḥanan is according to Rabbi, who treats the air of partitions as the substance of the partition, as Rabbi says below in the halakha; and it is like taking from within the private domain.",
+   "note": ""
+  },
+  "1:1:16:1": {
+   "he": "<b>אסור להחזירה.</b> דהוי כמכניס מרשות הרבים לרשות היחיד:",
+   "h": "a02e5b5c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is forbidden to bring it back.</b> – For it is like bringing in from the public domain to the private domain.",
+   "note": ""
+  },
+  "1:1:16:2": {
+   "he": "<b>כמאן דאמר אסור להשתמש באויר עשרה.</b> של רה\"ר דקלוטה באויר רה\"ר כמונח ברה\"ר דמיא:",
+   "h": "94fb39fd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to the one who says it is forbidden to use the air of ten.</b> – Of the public domain; for what is held in the air of the public domain is like what is placed in the public domain.",
+   "note": ""
+  },
+  "1:1:16:3": {
+   "he": "<b>אית תניי תני מותר.</b> להחזירה:",
+   "h": "d5210fd5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Some Tannaim teach: it is permitted.</b> – To bring it back.",
+   "note": ""
+  },
+  "1:1:16:4": {
+   "he": "<b>הוון.</b> בני הישיבה:",
+   "h": "e38acaee",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They were.</b> – The members of the academy.",
+   "note": ""
+  },
+  "1:1:16:5": {
+   "he": "בעיין מימר דמ\"ד מותר בשיש שם רוחב ארבעה במקום שפשט את ידו לחוץ והוו כמרה\"י לרה\"י ומותר ומאן דאמר אסור כשאין שם רוחב ד' בחוץ והשתא להאי מאן דאמר דמתיר בשיש שם רוחב ד' ע\"כ דס\"ל דאין אויר רה\"ר כר\"ה ולפיכך מקום שיש בו רוחב ד' אע\"פ שאינה גבוה עשרה לאו כר\"ה היא:",
+   "h": "73c03d34",
+   "temple": "",
+   "note_required": false,
+   "en": "They wanted to say that the one who says \"it is permitted\" [speaks] where there is a width of four in the place where he stretched his hand outside, and it is like from a private domain to a private domain, and it is permitted; and the one who says \"it is forbidden,\" where there is no width of four outside. And now, according to this one who permits where there is a width of four, perforce he holds that the air of the public domain is not like the public domain; and therefore a place that has a width of four, even though it is not ten high, is not like the public domain.",
+   "note": ""
+  },
+  "1:1:16:6": {
+   "he": "<b>אמר ר' יוסי בר' בון.</b> דלא היא אלא דבין זה וכו' דכ\"ע מודים דאויר רה\"ר כרה\"ר דמי כל היכא שאין כאן רחב ד' וגבוה עשרה:",
+   "h": "6ad0f46e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose son of Rabbi Bun said.</b> – That it is not so; rather \"both in this and in that,\" etc. – for all agree that the air of the public domain is like the public domain wherever there is not here [a surface] four wide and ten high.",
+   "note": ""
+  },
+  "1:1:16:7": {
+   "he": "<b>מאי כדין.</b> והשתא במאי פליגי הני תנאי וקאמר דלא פליגי אלא מאן דאמר אסור כשפשט ידו לחוץ למטה מעשרה דאויר רה\"ר היא ומאן דאמר מותר למעלה מעשרה דמקום פטור הוא:",
+   "h": "507cbb17",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What then?</b> – And now in what do these Tannaim disagree? And he says that they disagree only [in this]: the one who says \"forbidden,\" when he stretched his hand outside below ten, which is the air of the public domain; and the one who says \"permitted,\" above ten, which is an exempt place.",
+   "note": ""
+  },
+  "1:1:17:1": {
+   "he": "<b>העני חייב וכו' והוא שתהא ידו של עני בתוך עשרה לקרקע.</b> אבבא שניה דהרישא קאי פשט בעל הבית את ידו לחוץ וכו' בעל הבית חייב והעני פטור וקאמר שמואל דהא דבעל הבית מתחייב בנתן לתוך ידו של עני או שנטל מתוכה וכו' הינו דוקא בשידו של עני בתוך עשרה לקרקע היא דכל למטה מעשרה רשות הרבים היא אבל אם היתה ידו למעלה מעשרה פטור הבעה\"ב דלאו הנחה. וכן לא העקירה בר\"ה הן ובבבא דרישא פשט העני את ידו לפנים וכו' בזה ודאי לא בעינן שתהא ידו של בע\"ה בתוך עשרה דהא ביתא כמאן דמליא דמי:",
+   "h": "724955d4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"The poor man is liable,\" etc. – \"provided that the poor man's hand is within ten of the ground.\"</b> – It refers to the second case of the first clause, \"the householder stretched out his hand outside,\" etc., \"the householder is liable and the poor man is exempt.\" And Shmuel says that what [we said], that the householder becomes liable when he put into the poor man's hand or took from it, etc., is specifically where the poor man's hand is within ten of the ground, for all that is below ten is the public domain; but if his hand was above ten, the householder is exempt, for it is not a setting down; and likewise the uprooting is not in the public domain. But in the case of the first clause, \"the poor man stretched out his hand inside,\" etc., in this certainly we do not require that the householder's hand be within ten, for a house is considered as if it were full.",
+   "note": ""
+  },
+  "1:1:17:2": {
+   "he": "<b>ברחוק מן הכותל ארבעה.</b> כלומר דבעינן נמי שיהא העני עומד ברחוק מן כותל הבית ארבעה טפחים שכל פחות מד' טפחים לכותל נחשב כצדי ר\"ה וכקרן זוית הסמוכה לר\"ה דלאו להלוך עבידא וכרמלית הוא דהויא:",
+   "h": "a324bb05",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Where it is four distant from the wall.</b> – That is, we also require that the poor man stand four handbreadths distant from the wall of the house; for all that is less than four handbreadths from the wall is considered like the sides of the public domain and like a corner adjacent to the public domain, which is not made for walking, and it is a <i>karmelit</i>.",
+   "note": ""
+  },
+  "1:1:17:3": {
+   "he": "<b>בשהיו פניו.</b> של העני הפוכות לפלטיא וכלומר דר' אלעזר מוסיף וס\"ל דאע\"פ שהוא רחוק מן הכותל ד' טפחים מ\"מ בעינן נמי שיהא אחוריו להבית ופניו כלפי ר\"ה דאז כשהבע\"ה נותן לתוך ידו הוי כמוציא מרה\"י לר\"ה אבל אם היו פניו הפוכות להכותל מכיון דבינו לבין הכותל לא ניחא תשמישיה הרי ידו כנתונה בכרמלית היא:",
+   "h": "c4486920",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Where his face was.</b> – Of the poor man, turned toward the plaza. That is, Rabbi Elazar adds and holds that even though he is four handbreadths distant from the wall, nevertheless we also require that his back be to the house and his face toward the public domain; for then, when the householder puts into his hand, it is like carrying from a private domain to a public domain. But if his face was turned toward the wall, since between him and the wall its use is not convenient, his hand is as if placed in a <i>karmelit</i>.",
+   "note": ""
+  },
+  "1:1:18:1": {
+   "he": "<b>ר' חסדא בשם אשי קנה נעוץ בר\"ה גבוה עשרה טפחים מותר לכאן ולכאן.</b> כצ\"ל והכי גריס להא לקמן בסוף הלכה דהרי מכיון שאין כאן רחב ד' לא מיקריא רשות בפ\"ע. ומקום פטור הוא ומותר להשתמש ממנו לרה\"י וכן לר\"ה. וגי' העתקת הספרים נשתבש אגב הא דלקמן:",
+   "h": "d50ea4c7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So one should read: \"Rav Ḥisda in the name of Ashi: a reed stuck in the public domain, ten handbreadths high, is permitted [for use] here and there.\"</b> – And so it reads below at the end of the halakha; for since there is no width of four here, it is not called a domain by itself, and it is an exempt place, and it is permitted to use from it to the private domain and likewise to the public domain. And the reading of the copied books was corrupted on account of what follows.",
+   "note": ""
+  },
+  "1:1:18:2": {
+   "he": "<b>תרבוס שהוא עומד בר\"ה.</b> תרבוס הוא כלי של עור כעין ארגז ובמשנה פכ\"ד דכלים שלשה תרבוסין הן וקמ\"ל דאע\"ג דכלי הוא מכיון שהוא גבוה עשרה ורחב ארבעה כרשות בפ\"ע הוא ואם הוא עומד בר\"ה המשתמש מת כו לר\"ה כמשתמש מרה\"י לר\"ה וכן מר\"ה לתוכו. וכן אתה אומר במנורה:",
+   "h": "e085dc13",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>A <i>tarbos</i> that stands in the public domain.</b> – A <i>tarbos</i> is a leather vessel like a chest, and in the Mishnah of chapter twenty-four of Kelim [it says]: \"There are three [kinds of] <i>tarbosin</i>.\" And it teaches us that even though it is a vessel, since it is ten high and four wide it is like a domain by itself; and if it stands in the public domain, one who uses from within it to the public domain is like one who uses from a private domain to a public domain, and likewise from the public domain into it. And likewise you say regarding the lampstand (<i>menorah</i>).",
+   "note": "The rule that a movable object ten handbreadths high and four wide forms a private domain of its own is learned, as the next passage shows (1:1:19–20), from the Tabernacle and its vessels: from the Ark with its cover, ten handbreadths high, and from the Levites' wagons on which the boards were carried. The <i>tarbos</i>, the lampstand and the board on a reed are everyday examples of the same measure. The lampstand is mentioned beside them because its broad crown, like the cups and flowers of the Tabernacle's Menorah (Exodus 25:31–34), can provide the required surface."
+  },
+  "1:1:18:3": {
+   "he": "<b>ופרחה.</b> שעושין בגוף המנורה בראשו כעין פרח:",
+   "h": "dbae948b",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>And its flower.</b> – That they make in the body of the lampstand at its top, like a flower.",
+   "note": "The word for the top of the lampstand, <i>peraḥ</i>, \"flower,\" is the term the Torah uses for the ornaments of the golden Menorah of the Tabernacle: each branch had cups (<i>gevi'im</i>), knobs (<i>kaftorim</i>) and flowers (<i>peraḥim</i>) (Exodus 25:31–34; 37:17–20). An ordinary lampstand in the street was made in the same style, with a flower-shaped crown at the top. If that crown is four handbreadths wide and stands ten handbreadths high, it is a private domain in the middle of the public domain."
+  },
+  "1:1:18:4": {
+   "he": "<b>לא סוף דבר מנורה.</b> לאו דוקא מנורה שרחבה היא נראית אלא אפי' קנה בר\"ה גבוה עשרה וטבלא נתונה בראשו והיא רחבה ארבעה כרשות בפ\"ע היא:",
+   "h": "57c087f5",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Not only a lampstand.</b> – Not specifically a lampstand, whose breadth is visible, but even a reed in the public domain, ten high, with a board placed on its top that is four wide, is like a domain by itself.",
+   "note": "Rabbi Mana extends the rule from the lampstand, whose flower-shaped crown is part of its design, to any reed with a board on top. The criterion is the shape of the object – ten handbreadths high, four wide at the top – and not its importance or function. The source of that measure, the Ark and its cover in the Holy of Holies, is discussed in the next section (1:1:19)."
+  },
+  "1:1:19:1": {
+   "he": "<b>מנין למעלה מעשרה שהיא רשות אחרת.</b> דאמרינן עד עשרה באויר ר\"ה כר\"ה היא ולמעלה מקום פטור הוא וכן להא דאמרינן בכל דוכתי מחיצה גבוה עשרה ומנין:",
+   "h": "78f7de18",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From where [do we know] that above ten is another domain?</b> – For we say that up to ten in the air of the public domain is like the public domain, and above it is an exempt place; and likewise regarding what we say everywhere, \"a partition ten high\" – from where?",
+   "note": ""
+  },
+  "1:1:19:2": {
+   "he": "<b>מה דיבור שנאמר להלן.</b> כי מן השמים דברתי עמכם ורשות אחרת נקראת דכתיב השמים שמים לה' והארץ נתן לבני אדם ומעולם לא ירדה השכינה למטה מעשרה הרי מרשות אחרת דיבר:",
+   "h": "f1bdb24b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Just as the speech stated there.</b> – \"That I have spoken with you from heaven\" (Exodus 20:19), and it is called another domain, as it is written \"The heavens are the heavens of the Lord, but the earth He has given to the children of men\" (Psalms 115:16); and the Divine Presence never descended below ten – hence He spoke from another domain.",
+   "note": ""
+  },
+  "1:1:19:3": {
+   "he": "<b>אף דיבר שנאמר כאן.</b> במעל הכפורת רשות אחרת שהיה הדיבור מלמעלה מעשרה:",
+   "h": "34e77dd9",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>So too the speech stated here.</b> – \"From above the cover (<i>kapporet</i>)\" (Exodus 25:22) is another domain, for the speech was from above ten.",
+   "note": "God's promise to Moses was \"There I will meet with you, and I will speak with you from above the cover, from between the two cherubim that are upon the Ark of the Testimony\" (Exodus 25:22). The Ark stood in the Holy of Holies, first of the Tabernacle and then of Solomon's Temple; the voice came from the space above its golden cover between the cherubim. Since the speech at Sinai came \"from heaven,\" a separate domain, the speech from above the cover is likewise from a separate domain – and the Ark with its cover measured exactly ten handbreadths. From this the halakha learns that the space above ten handbreadths is a domain of its own, in line with the tradition that the Divine Presence never descended below ten handbreadths."
+  },
+  "1:1:19:4": {
+   "he": "<b>וארון לא תשעה טפחים הוא.</b> דהא כתיב ואמה וחצי קומתו ואמה בת ששה היא:",
+   "h": "d3e5be80",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And is the Ark not nine handbreadths?</b> – For it is written \"and a cubit and a half its height\" (Exodus 25:10), and a cubit is six [handbreadths].",
+   "note": ""
+  },
+  "1:1:19:5": {
+   "he": "<b>בכפורת טפח.</b> עם הטפח של הכפורת הרי כאן עשרה:",
+   "h": "693c3337",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>And the cover is a handbreadth.</b> – With the handbreadth of the cover, there are ten here.",
+   "note": "The Ark was a cubit and a half high (Exodus 25:10); with a cubit of six handbreadths that is nine handbreadths. The cover (<i>kapporet</i>), a slab of pure gold that lay on top with the cherubim beaten out of it (Exodus 25:17–21), is reckoned as one handbreadth thick, so that the Ark with its cover reaches ten. The Torah gives the cover's length and width but not its thickness; the next comments discuss how that handbreadth is known."
+  },
+  "1:1:19:6": {
+   "he": "<b>ולא נתנה שיעור קומתה.</b> שהוא מדת עוביה וזה אינו מפורש בכתוב:",
+   "h": "c1be84bc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And did not give the measure of its height.</b> – Which is the measure of its thickness, and this is not stated explicitly in Scripture.",
+   "note": ""
+  },
+  "1:1:19:7": {
+   "he": "<b>תלמדינה מכלי קטן שבמקדש.</b> והוא המסגרת של השלחן דכתיב ביה ועשית לו מסגרת טפח סביב:",
+   "h": "2f5c2b6c",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Learn it from the smallest vessel in the Sanctuary.</b> – And this is the frame (<i>misgeret</i>) of the Table, of which it is written \"and you shall make for it a frame of a handbreadth all around\" (Exodus 25:25).",
+   "note": "The Table of the showbread, which stood in the Sanctuary on the north side, had a frame \"a handbreadth\" wide all around (Exodus 25:25) – the smallest measure given for any part of the Tabernacle's vessels. Rabbi Ḥananya bar Shmuel's baraita proposes deriving the thickness of the cover from it. The Gemara then raises the \"crown of gold\" (<i>zer</i>) of the Table (Exodus 25:24), whose size is not given and which may have been minimal, and finally derives the handbreadth from the word \"face\" in \"upon the face of the cover eastward\" (Leviticus 16:14), since no \"face\" is less than a handbreadth."
+  },
+  "1:1:19:8": {
+   "he": "<b>או אינו.</b> אלא דילפינן מן הזר שלו כדכתיב ועשית זר זהב ולא היה אלא כל שהוא:",
+   "h": "7d7c0fad",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Or is it only.</b> – Rather, that we learn from its crown, as it is written \"and you shall make a crown of gold\" (Exodus 25:24), and it was only of any size.",
+   "note": ""
+  },
+  "1:1:19:9": {
+   "he": "מאי כדון והשתא מנלן דהכפרת היה טפח:",
+   "h": "c7c6d97f",
+   "temple": "",
+   "note_required": false,
+   "en": "\"What then?\" – And now, from where do we know that the cover was a handbreadth?",
+   "note": ""
+  },
+  "1:1:19:10": {
+   "he": "<b>פני.</b> דכתיב על פני הכפרת קדמה ואין פנים פחות מטפח:",
+   "h": "b7b86f6b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Face (<i>penei</i>).</b> – For it is written \"upon the face of the cover eastward\" (Leviticus 16:14), and there is no face less than a handbreadth.",
+   "note": ""
+  },
+  "1:1:20:1": {
+   "he": "<b>ר' יוסי בעי.</b> על הא דיליף מהארון וכפרת דמעתה אלו מגדל שהיה עומד בתוך הבית וגבוה כמה שמא תאמר שאינו מותר להשתמש מתוכו לבית ומהבית לתוכו דרשות בפ\"ע הוא בתמיה דהא מכיון דילפית מהארון שהיה במשכן א\"כ וכי נימא נמי במגדל העומד בתוך הבית כן:",
+   "h": "60f8aa97",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose asked.</b> – About what he derives from the Ark and the cover: then, if a chest stood inside the house and was very high – might you say that it is not permitted to use from within it to the house and from the house into it, because it is a domain by itself? In astonishment: since you derive it from the Ark that was in the Tabernacle, should we also say the same about a chest standing inside a house?",
+   "note": ""
+  },
+  "1:1:20:2": {
+   "he": "<b>אלא בשעה שהיה מרבע להן את הרוחות אנן קיימין.</b> כלומר אלא דבלאו הכי אין לנו ללמוד מהכתוב הזה על פני הכפרת כלום דלאו ללמדינו מדת קומת הכפרת בא אלא משום דכתיב ולקח מדם הפר והזה באצבעו על פני הכפרת קדמה ולפני הכפרת יזה שבע פעמים ולהורות בענין הזאות מרבוע הרוחות הוא בא שמזה אחת למעלה וזהו על פני הכפרת קדמה ושבע למטה וכדמפרש במתני' בפ\"ה דיומא כמצליף ובענין זה אנן מפרשין להכתוב הזה ולא מצינו ללמוד משם מדת קומת הכפרת:",
+   "h": "99545991",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Rather we are dealing with the time when it was \"squaring the directions\" for them.</b> – That is, rather, even apart from this, we cannot learn anything from this verse \"upon the face of the cover,\" for it does not come to teach us the measure of the cover's height, but because it is written \"and he shall take of the blood of the bull and sprinkle with his finger upon the face of the cover eastward, and before the cover he shall sprinkle seven times\" (Leviticus 16:14); and it comes to instruct regarding the sprinklings, the squaring of the directions: that he sprinkles one upward – and that is \"upon the face of the cover eastward\" – and seven downward, as is explained in the Mishnah in chapter five of Yoma, \"like one who whips.\" And in this way we explain this verse, and we cannot learn from there the measure of the cover's height.",
+   "note": "The verse speaks of the High Priest's service on the Day of Atonement: inside the Holy of Holies he sprinkled the blood of his bull and later of the goat \"upon the face of the cover eastward, and before the cover seven times\" (Leviticus 16:14–15). In the Second Temple, when the Ark was no longer there, he sprinkled toward the place where it had stood – once upward and seven times downward, \"like one who whips\" (Mishnah Yoma 5:3–4). Penei Moshe reads the objection as saying that the phrase \"face of the cover\" is there to direct the sprinklings, and so cannot also serve to give the cover's thickness."
+  },
+  "1:1:20:3": {
+   "he": "<b>ניחא.</b> השתא מהדר לעיל דאף למאי דיליף מארון וכפרת הניחא למ\"ד בפי\"ז דכלים דכל אמות שהיו במקדש באמת בת ששה טפחים הן ברם כמ\"ד באמת בת חמשה הן א\"כ לדידיה וארון לאו שבעה טפחים ומחצה הוא דאמה וחצי קומתו כתיב ולא מצית למילף גבוה עשרה מהארון וכפרת:",
+   "h": "e75b580e",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>It works well.</b> – Now he returns to the above: even for the one who learns it from the Ark and the cover, it works well according to the one who says in chapter seventeen of Kelim that all the cubits in the Temple were cubits of six handbreadths. But according to the one who says they were cubits of five, then for him is the Ark not seven and a half handbreadths? For \"a cubit and a half its height\" is written, and you cannot learn [a height of] ten from the Ark and the cover.",
+   "note": "The derivation depends on the size of the cubit used in the Tabernacle and Temple. Mishnah Kelim 17:10 records a dispute: on one view all the cubits there were of the middle size, six handbreadths; on Rabbi Yehuda's view the building cubit was six handbreadths but the cubit for the vessels was five. With a five-handbreadth cubit the Ark was only seven and a half handbreadths high, and even with the cover it would not reach ten. Therefore those who hold this view must learn the measure of ten from elsewhere – from the wagons of the Tabernacle, as the next comments explain."
+  },
+  "1:1:20:4": {
+   "he": "<b>חד יליף לה מן ארון.</b> דס\"ל כמ\"ד באמת בת ששה ואידך דס\"ל כמ\"ד בת חמשה יליף מן עגלות שהיו במשכן ולקמן בעי מנין שהן גבוהות עשרה:",
+   "h": "5af8ad06",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One learns it from the Ark.</b> – For he holds like the one who says a cubit of six; and the other, who holds like the one who says [a cubit] of five, learns it from the wagons that were in the Tabernacle. And below he asks from where [we know] that they were ten high.",
+   "note": ""
+  },
+  "1:1:20:5": {
+   "he": "<b>ולא ידעין.</b> אנחנו מאן יליף לה מן ארון וכו' אלא דמסתברא דבית ר' ינאי הן דילפין לה מן ארון דבית ר' ינאי מתרצין לעיל דעם הכפרת טפח היא חשבון העשרה דילפינן מהארון:",
+   "h": "64d8d2b7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And we do not know.</b> – We do not know who learns it from the Ark, etc.; but it is reasonable that it is the school of Rabbi Yannai who learn it from the Ark, for the school of Rabbi Yannai answer above that with the cover, a handbreadth, there is the count of ten that we learn from the Ark.",
+   "note": ""
+  },
+  "1:1:20:6": {
+   "he": "<b>ר' זעירא בעי.</b> על הילפותא מהעגלות דמנין שהיו גבוהות עשרה הא אינו מפורש לנו מן הכתוב:",
+   "h": "5111ae4e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ze'ira asked.</b> – About the derivation from the wagons: from where [do we know] that they were ten high? For this is not stated explicitly to us in Scripture.",
+   "note": ""
+  },
+  "1:1:20:7": {
+   "he": "<b>אמר ר' יוסי ואפילו תאמר שהן גבוהות עשרה.</b> דהכי גמירי לה מ\"מ קשיא היכי ילפינן מינייהו דגבוה עשרה ורחב ארבעה רשות בפני עצמו מיקרי דהא ולא כן תני ר' נחמי' עגלות צב כתיב מלמד שהיו מכוסין כד\"א בצבים ובפרדים וכמין קמרסטא היו ולשון המשנה בפט\"ז דכלים הוא כסוי קמטרא טהור והוא כעין תיבה העשויה לשמירת הבגדים והא אנן ממה דהוה במשכן הוא דילפינן וא\"כ בעגלות כאלו דרך פתחיהן היו משתמשין בהן ולא מצית למילף מינייהו אלא דין החור בכותל שהוא סמוך לר\"ה כדמסיק ואזיל להקושיא:",
+   "h": "38667035",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose said: and even if you say that they were ten high.</b> – For so we have it by tradition; nevertheless it is difficult how we learn from them that [an object] ten high and four wide is called a domain by itself. For has not Rabbi Neḥemya taught: \"covered wagons (<i>agalot tzav</i>)\" (Numbers 7:3) is written, which teaches that they were covered, as it says \"on litters (<i>tzabbim</i>) and on mules\" (Isaiah 66:20), and they were like a <i>kamarsta</i>. And it is the language of the Mishnah in chapter sixteen of Kelim, \"the cover of a <i>kamatra</i> is pure\"; and it is like a chest made for storing garments. And we learn from what was in the Tabernacle; if so, with wagons like these, they would use them by way of their openings, and you could learn from them only the law of a hole in a wall that is adjacent to the public domain, as he goes on to conclude the difficulty.",
+   "note": "The wagons were the gift of the twelve tribal princes at the dedication of the Tabernacle: six \"covered wagons\" and twelve oxen, given to the Levite families of Gershon and Merari to transport the curtains, boards, bars, pillars and sockets of the Tabernacle in the wilderness (Numbers 7:1–9). According to the tradition cited here they were ten handbreadths high. The Yerushalmi uses them, alongside the Ark, as the model for a \"domain\" ten handbreadths high and four wide, because the labors of Shabbat and their measures are learned from the work done for the Tabernacle."
+  },
+  "1:1:20:8": {
+   "he": "<b>אילו חור בר\"ה וכו' שמא אינו אסור להשתמש מתוכו לר\"ה ומר\"ה לתוכו.</b> כלומר דודאי אסור הוא דבחור כה\"ג שהוא בכותל הסמוך לר\"ה כ\"ע מודים שאסור להשתמש מתוכו לר\"ה וכגון זה הוא דמצינו למילף מהעגלות שהיו משתמשין מפתחן והן גבוהות עשרה ורחבן ד' והוי כעין חור בר\"ה כמו כן אבל אכתי היאך ילפינן משם לדבר העומד בר\"ה גבוה עשרה ורחב ארבעה שאסור להשתמש מעל גביו לר\"ה ומר\"ה לעל גביו דהא כעין זה לא היו משתמשין בהן ולא הוה במשכן:",
+   "h": "f098b23e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If there were a hole in the public domain, etc. – is it not forbidden to use from within it to the public domain and from the public domain into it?</b> – That is, certainly it is forbidden; for with a hole like this, which is in a wall adjacent to the public domain, all agree that it is forbidden to use from within it to the public domain. And it is something like this that we could learn from the wagons, which they used from their openings, and they were ten high and four wide, and it is like a hole in the public domain. But still, how do we learn from there for something standing in the public domain, ten high and four wide, that it is forbidden to use from on top of it to the public domain and from the public domain onto it? For in this manner they did not use them, and it was not in the Tabernacle.",
+   "note": ""
+  },
+  "1:1:20:9": {
+   "he": "<b>אלא וכו'.</b> כלו' אלא אימא הכי שבשעה שהיו מושיטין את הקרשים מזו לזו לסדר עליהן תרוטות היו פתוחות למעלה לפי ארכן ורחבן כדי שיכולין לסדרן יפה והשתא אם היו גבוהות עשרה שפיר הוא דילפינן מהעגלות לדבר גבוה עשרה ורחב ד' בר\"ה שאסור להשתמש מעל גבו לר\"ה ומר\"ה לעל גבו דהכי הוה במשכן:",
+   "h": "144ef4da",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rather, etc.</b> – That is, rather say thus: at the time when they would hand the boards from one to another to arrange them on them, they were open (<i>terutot</i>) above along their length and width, so that they could arrange them well. And now, if they were ten high, we well learn from the wagons for something ten high and four wide in the public domain that it is forbidden to use from on top of it to the public domain and from the public domain onto it; for so it was in the Tabernacle.",
+   "note": ""
+  },
+  "1:1:20:10": {
+   "he": "<b>תרוטות.</b> מלשון המשנה דפ\"ב דמדות ולא היו תרוטות אלא מוקפות:",
+   "h": "7007021d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Terutot</i>.</b> – From the language of the Mishnah of chapter two of Middot: \"and they were not open (<i>terutot</i>), but surrounded.\"",
+   "note": ""
+  },
+  "1:1:21:1": {
+   "he": "<b>שניהם פטורין.</b> קתני במתני' בבבות דהסיפא ומפרש ר' יעקב בשם ר' יוחנן משום דזה כשנים שעשו מלאכה אחת וכדפרישית במתני':",
+   "h": "55236a26",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Both are exempt.</b> – It teaches in the Mishnah in the cases of the last clause, and Rabbi Yaakov in the name of Rabbi Yoḥanan explains: because this is like two who did one labor, as I explained in the Mishnah.",
+   "note": ""
+  },
+  "1:1:21:2": {
+   "he": "<b>נתן לו אחר חבילה.</b> של איזה משאוי על כתיפו והוא ברה\"י ושכח והוציאה דאיהו לא עביד עקירת החפץ אלא עקירת הגוף מהו:",
+   "h": "9ba49a97",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Another put a bundle for him.</b> – Of some load on his shoulder while he was in the private domain, and he forgot and carried it out, so that he did not make the uprooting of the object but the uprooting of the body: what is [the law]?",
+   "note": ""
+  },
+  "1:1:21:3": {
+   "he": "<b>במחזרה תניינא.</b> במהדורא בתרא של רבי השיב וא\"ל שהוא חייב:",
+   "h": "5a2e2786",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the second recension.</b> – In the later recension of Rabbi he answered and said to him that he is liable.",
+   "note": ""
+  },
+  "1:1:21:4": {
+   "he": "<b>שאינו דומה לאותה.</b> ששנינו שאם נתן הבע\"ה לתוך ידו של העני הפשוטה לפנים והוציא שניהן פטורין וכדמפרש הש\"ס לטעמיה:",
+   "h": "73e7b85a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For it is not like that one.</b> – Which we learned, that if the householder put into the poor man's hand stretched inside and he carried it out, both are exempt, as the Talmud explains its reason.",
+   "note": ""
+  },
+  "1:1:21:5": {
+   "he": "<b>סבר רבי כיון שעקר את רגלו כמו שעקר את החפץ.</b> דעקירת גופו מרה\"י כעקירת חפץ ממקומו דמי אבל ידו דמתני' בתר גופא גריר והוי כהאי רשות שהוא עומד בתוכו:",
+   "h": "660365ae",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi holds: since he uprooted his feet, it is as if he uprooted the object.</b> – For the uprooting of his body from the private domain is like the uprooting of an object from its place; but the hand of the Mishnah is drawn after the body and is like the domain in which he stands.",
+   "note": ""
+  },
+  "1:1:21:6": {
+   "he": "<b>על דעתיה דרבי.</b> ובעי הש\"ס אליבא דרבי דס\"ל לענין עקירה אמרי' עקירת גופו כעקירת חפץ הוא אם לענין הנחה נמי נימא הכי וכגון שהיה עומד בר\"ה וזרק נגד הרה\"י וקידם היא וקלט לרה\"י כלומר שקלט את החפץ מהכותל שהוא לרה\"י שיונח שם מהו אם מחשבינן להא כהנחה ברה\"י:",
+   "h": "85bcd100",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to Rabbi.</b> – And the Talmud asks according to Rabbi, who holds regarding uprooting that we say the uprooting of his body is like the uprooting of an object: shall we also say so regarding setting down? For example, he was standing in the public domain and threw toward the private domain, and ran ahead and caught it in the private domain – that is, he caught the object from the wall that belongs to the private domain, [before] it rested there: what is [the law]? Do we consider this as a setting down in the private domain?",
+   "note": ""
+  },
+  "1:1:21:7": {
+   "he": "<b>ולא רבי הוא.</b> ומתמה הש\"ס על השואל וכי לא אליבא דרבי אתה שואל והא רבי עביד אויר מחיצות כממשן כדאמרינן לעיל גבי היה עומד בר\"ה וקלט גשמים מאויר מחיצות והכא נמי מכיון שזה קלט החפץ מאויר מחיצה של רה\"י הרי זה כהנחה ברה\"י ממש:",
+   "h": "cb749486",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And is it not Rabbi?</b> – And the Talmud is astonished at the questioner: are you not asking according to Rabbi? For Rabbi treats the air of partitions as their substance, as we said above regarding \"he was standing in the public domain and caught rain from the air of the partitions.\" And here too, since this one caught the object from the air of a partition of the private domain, it is like an actual setting down in the private domain.",
+   "note": ""
+  },
+  "1:1:21:8": {
+   "he": "<b>לא צורכה דלא וכו'.</b> כלומר ולא צריכה להבעיא אלא בכה\"ג שאם היה עומד ברה\"י וזרק ורץ לר\"ה וקידם וקילטה שם מהו מי אמרי' דהנחה זו כמו הנחה בר\"ה וחייב:",
+   "h": "98ba50a5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is needed only, etc.</b> – That is, the question is needed only in such a case: if he was standing in the private domain and threw and ran to the public domain and ran ahead and caught it there – what is [the law]? Do we say that this setting down is like a setting down in the public domain, and he is liable?",
+   "note": ""
+  },
+  "1:1:21:9": {
+   "he": "<b>אשכח תני.</b> בברייתא בהדיא דרבי פוטר בזה עד שתניח מאליה בר\"ה דהנחה כזו מחמת שקידם וקילט לתוך ידו לאו הנחה בר\"ה היא:",
+   "h": "4cd38ff8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was found taught.</b> – In a baraita, explicitly, that Rabbi exempts in this until it rests by itself in the public domain; for such a setting down, through his running ahead and catching it into his hand, is not a setting down in the public domain.",
+   "note": ""
+  },
+  "1:1:22:1": {
+   "he": "<b>שלשתן אמרו דבר אחד.</b> לענין דאויר הרשות כרשות עצמה דמי:",
+   "h": "6d12790d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All three of them said one thing.</b> – Regarding [the principle] that the air of a domain is like the domain itself.",
+   "note": ""
+  },
+  "1:1:22:2": {
+   "he": "<b>רבי וכו'.</b> הא דאמרן:",
+   "h": "f82b6ff9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi, etc.</b> – This is what we said.",
+   "note": ""
+  },
+  "1:1:22:3": {
+   "he": "<b>בן עזאי וכו'.</b> כדלעיל להאי מ\"ד דבזורק דרך כרמלית פליגי בן עזאי ורבנן:",
+   "h": "ccb00310",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Ben Azzai, etc.</b> – As above, according to the one who says that Ben Azzai and the Rabbis disagree regarding one who throws by way of a <i>karmelit</i>.",
+   "note": ""
+  },
+  "1:1:22:4": {
+   "he": "<b>ר\"ע עביד אויר ר\"ה כממשה.</b> כהאי דתנינן בריש הזורק מרה\"י לרה\"י ור\"ה באמצע ר\"ע מחייב וחכמים פוטרין:",
+   "h": "b2f10e31",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Akiva treats the air of the public domain as its substance.</b> – As we learned at the beginning of [the chapter] \"One who throws\": \"[One who throws] from a private domain to a private domain, with a public domain in the middle – Rabbi Akiva makes him liable and the Sages exempt.\"",
+   "note": ""
+  },
+  "1:1:23:1": {
+   "he": "<b>ארבע רשויות לשבת.</b> תוספתא היא בריש מכלתין:",
+   "h": "797aa200",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There are four domains for Shabbat.</b> – It is a Tosefta at the beginning of our tractate.",
+   "note": ""
+  },
+  "1:1:23:2": {
+   "he": "<b>ומבואות שאינן מפולשין.</b> והתם גריס חצר של רבים ומבואות שאינן מפולשין עירבו מותרין לא עירבו אסורין. ולאו מחשבון רשויות הן דהא בין כך ובין כך רה\"י הן ולחשבון רשות הד' גריס שם בסיפא אדם עומד על האסקופה נותן לבע\"ה ובע\"ה נותן לו וזהו מקום פטור כגון דלית בה ד' על ד' דסתם אסקופה רחבה ד' ואינה גבוה עשרה והאי כרמלית היא כדקחשיב לקמן:",
+   "h": "1f86bf40",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And alleys that are not open-ended.</b> – And there it reads: \"A courtyard of the many and alleys that are not open-ended: if they made an <i>eruv</i>, they are permitted; if they did not make an <i>eruv</i>, they are forbidden.\" And they are not in the count of domains, for in any case they are a private domain. And for the count of the fourth domain it reads there in the last clause: \"A person stands on the threshold and gives to the householder, and the householder gives to him\"; and this is an exempt place, for example where it does not have four by four, for an ordinary threshold is four wide and not ten high, and this is a <i>karmelit</i>, as it counts below.",
+   "note": ""
+  },
+  "1:1:24:1": {
+   "he": "<b>אף אנן תנינן.</b> במתני' לכולהן דקחשיב בברייתא:",
+   "h": "b87dd33f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>We too learned.</b> – In the Mishnah, all of them that it counts in the baraita.",
+   "note": ""
+  },
+  "1:1:24:2": {
+   "he": "<b>דתנינן תמן.</b> בפ' הזורק וכו' ולא סוף דבר ד' אמות בים אלא אפי' זרק כמה וכמה בכל הים פטור וכו' אלא אמידי דתנינן הזורק ד' אמות בר\"ה חייב תני הכי לפטורא בכרמלית:",
+   "h": "20bcc058",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For we learned there.</b> – In the chapter \"One who throws,\" etc.: \"And not only four cubits in the sea, but even if he threw a great distance in the whole sea, he is exempt,\" etc. Rather, on what we learned, \"one who throws four cubits in the public domain is liable,\" it teaches so for exemption in a <i>karmelit</i>.",
+   "note": ""
+  },
+  "1:1:24:3": {
+   "he": "<b>בקעה.</b> דתנינן בפ\"ו דטהרות הבקעה בימות החמה שאין בה זריעה רה\"י לשבת דלאו הילוך לרבים הוא דאין רגילין להסתלק מן הדרך ולילך בהשדה:",
+   "h": "37fe6386",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A valley.</b> – For we learned in chapter six of Tohorot: \"A valley in the summer,\" when it has no sowing, \"is a private domain for Shabbat,\" for it is not a walkway for the many, since they are not accustomed to depart from the road and walk in the field.",
+   "note": ""
+  },
+  "1:1:24:4": {
+   "he": "<b>ור\"ה לטומאה.</b> דהא מיהת לאו מקום סתירה הוא שיש בני אדם נכנסין לתוכה וספק טומאה בר\"ה טהור דמסוטה גמרי' לה שאינה אלא במקום סתירה:",
+   "h": "38685651",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And a public domain for impurity.</b> – For at any rate it is not a place of seclusion, for there are people who enter it; and a doubt of impurity in the public domain is pure, for we learn it from the <i>sotah</i>, that it [applies] only in a place of seclusion.",
+   "note": ""
+  },
+  "1:1:24:5": {
+   "he": "<b>ובימות הגשמים ר\"ה לכאן ולכאן.</b> כלו' דהש\"ס גריס הכי בהאי מתני' וכדמסיק ואזיל שאם אתה אומר כהאי גי' דגריס במתני' רה\"י לכאן ולכאן קשיא דמעתה לא תהא טעונה הקפת כלי בהמה לא בימות החמה ולא בימות הגשמים ואנן תנינן בפ\"ק דעירובין שיירא שחנתה בבקעה והקיפוה בכלי בהמה מטלטלין בתוכה אבל להאי גי' דגריס ר\"ה לכאן ולכאן מוקמינן להאי מתני' דעירובין בימות הגשמים ומ\"מ לאו ר\"ה גמורה היא אלא כרמלית. והא דקרי לה ר\"ה לפי שאינה רה\"י:",
+   "h": "e35b0416",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And in the rainy season it is a public domain for both.\"</b> – That is, the Talmud reads so in this Mishnah, as he goes on to conclude: for if you say according to the reading in the Mishnah, \"a private domain for both,\" it is difficult: then it should not require surrounding with animal equipment, neither in summer nor in the rainy season; and we learned in chapter one of Eruvin: \"A caravan that camped in a valley and surrounded it with animal equipment – they may carry within it.\" But according to this reading, which reads \"a public domain for both,\" we set this Mishnah of Eruvin in the rainy season. And nevertheless it is not a complete public domain but a <i>karmelit</i>; and that it calls it a public domain is because it is not a private domain.",
+   "note": ""
+  },
+  "1:1:24:6": {
+   "he": "<b>אסטווה דתנינן.</b> בסוף פ' כל גגות וכן גשרים מפולשין וכו' וחכמים אוסרין דדין איצטבא להן והוו כרמלית והיינו דקתני וחכמים אוסרין אבל לא מחייבין:",
+   "h": "1c1ea3dc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A bench (<i>istava</i>), for we learned.</b> – At the end of the chapter \"All roofs\" (Eruvin chapter nine): \"And likewise open-ended bridges – one may carry under them on Shabbat; [the words of Rabbi Yehuda]. And the Sages forbid,\" for they have the law of a bench and are a <i>karmelit</i>. And this is what it teaches, \"and the Sages forbid,\" but they do not make one liable.",
+   "note": ""
+  },
+  "1:1:24:7": {
+   "he": "<b>אסקופה וכו'.</b> כדפרישית לעיל:",
+   "h": "d53218d7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A threshold, etc.</b> – As I explained above.",
+   "note": ""
+  },
+  "1:1:24:8": {
+   "he": "<b>כרמלית.</b> מה זה השם תני ר' חייא על שם כרמל דמפרשינן רך ומלא לא לח ולא יבש אלא בינוני וה\"נ לא רה\"י ולא ר\"ה אלא בינוני וזהו כרמלית:",
+   "h": "54f42117",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Karmelit</i>.</b> – What is this name? Rabbi Ḥiyya taught: after <i>karmel</i>, which we explain as \"soft and full\" (<i>rakh malei</i>), neither moist nor dry but intermediate; and so too here, neither a private domain nor a public domain but intermediate, and this is a <i>karmelit</i>.",
+   "note": ""
+  },
+  "1:1:24:9": {
+   "he": "<b>כגון חנותיה דבר יוסטיני.</b> שם אדם אחד ורגל רבים מצויים שם לפיכך אינה רה\"י כשאר חנות ור\"ה נמי לא הוי דאינו עשוי להילוך רבים ממש:",
+   "h": "b5c57677",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Such as the shops of Bar Yustini.</b> – The name of a certain man; and many people frequented there, therefore it is not a private domain like other shops; and it is not a public domain either, for it is not actually made for the walking of the many.",
+   "note": ""
+  },
+  "1:1:24:10": {
+   "he": "<b>חצר של רבים וכו'.</b> סיפא דהתוספתא דלעיל הוא:",
+   "h": "bdb6c392",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A courtyard of the many, etc.</b> – It is the last clause of the Tosefta above.",
+   "note": ""
+  },
+  "1:1:25:1": {
+   "he": "<b>סימטיות.</b> כמו סימטא השנויה במקומות הרבה והיא שביל שבין העמודים שהם ברחבה ותולין התגרים בהם להפרקמטיא שלהם נידון ככרמלית:",
+   "h": "388027be",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Simtiyot</i>.</b> – Like <i>simta</i>, which is taught in many places, and it is a path between the pillars that are in a plaza, on which merchants hang [their goods] for their trade: it is judged like a <i>karmelit</i>.",
+   "note": ""
+  },
+  "1:1:25:2": {
+   "he": "<b>פירחי העמודים.</b> שעשוין בלמטה שבהן כעין פרחים לנוי:",
+   "h": "7c326a13",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The flowers of the pillars.</b> – Which are made at their lower part like flowers, for beauty.",
+   "note": ""
+  },
+  "1:1:25:3": {
+   "he": "<b>לכן צריכה בגבוה שלשה.</b> לא צריכה אא\"כ הם גבוהין שלשה דכל פחות מג' כארעא סמיכתא היא:",
+   "h": "e42dce6b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This is needed where they are three high.</b> – It is needed only if they are three high; for whatever is less than three is like solid ground.",
+   "note": ""
+  },
+  "1:1:25:4": {
+   "he": "<b>כל המעכב דריסה בר\"ה.</b> כל מקום שהוא מעכב את דריסת הרגל בר\"ה אין נידונין אלא ככרמלית מפני שאין נוח להילוך לא הויא כר\"ה:",
+   "h": "78231cee",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whatever hinders walking in the public domain.</b> – Any place that hinders the treading of the foot in the public domain is judged only like a <i>karmelit</i>; since it is not convenient for walking, it is not like the public domain.",
+   "note": ""
+  },
+  "1:1:25:5": {
+   "he": "<b>אפי' קוצין אפי' זכוכית.</b> שאפשר לדרוס עליהן בסנדלין שעל רגלו אפ\"ה מעכבין את הדריסה להדיא הן:",
+   "h": "e7d90f7d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even thorns, even glass.</b> – For although one could tread on them with the sandals on his foot, nevertheless they plainly hinder treading.",
+   "note": ""
+  },
+  "1:1:25:6": {
+   "he": "<b>לכן צריכה.</b> להכי היא דאיצטריך לאשמועינן להוא שאפי' אינן גבוהין שלשה לאו כארעא חשיבי הואיל ואין נוח לדרוס עליהן דאי בגבוהין שלשה מאי למימרא:",
+   "h": "4641b75c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This is needed.</b> – For this it needed to teach us: that even if they are not three high, they are not considered like the ground, since it is not convenient to tread on them; for if they were three high, what need is there to say it?",
+   "note": ""
+  },
+  "1:1:26:1": {
+   "he": "<b>איסקופה שאמרו.</b> בברייתא דלעיל למיחשביה כרמלית ברחבה ד' ואינה גבוה עשרה דאם תימר שהיא גבוה עשרה ורחב ד' רשות בפ\"ע היא ואפי' עומדת בר\"ה רה\"י הוא ואין תימר שגבוה עשרה ואינה רחבה ארבעה א\"כ הדא דאמר רב חסדא בשם אשי לעיל בהפיסקא דקנה נעץ בר\"ה אע\"פ שגבוה עשרה הואיל ואין כאן רחב ד' מותר לטלטל לרה\"י ממנה וכן ממנה לר\"ה דמקום פטור בעלמא הוא:",
+   "h": "26799782",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The threshold that they spoke of.</b> – In the baraita above, to count it as a <i>karmelit</i>, is four wide and not ten high. For if you say that it is ten high and four wide, it is a domain by itself, and even if it stands in the public domain it is a private domain. And if you say that it is ten high and not four wide, then this is what Rav Ḥisda said in the name of Ashi above in the passage \"a reed stuck in the public domain\": even though it is ten high, since there is not here a width of four, it is permitted to carry to the private domain from it and likewise from it to the public domain, for it is simply an exempt place.",
+   "note": ""
+  },
+  "1:1:26:2": {
+   "he": "<b>ובלבד שלא יחליף.</b> שלא יעמוד אדם במקום פטור ויטול מרה\"י ליתן לר\"ה ואע\"ג דהוא דרך מקום פטור אסור ומ\"מ הואיל והוא עומד שם הוי כנח במקום פטור ולא מיחייב עלה אלא דלכתחילה לא יעשה כך:",
+   "h": "0d91a383",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided that he does not exchange.</b> – That a person should not stand in an exempt place and take from the private domain to give to the public domain; and although it is by way of an exempt place, it is forbidden. Nevertheless, since he stands there, it is like resting in an exempt place, and he is not liable for it; only in the first place he should not do so.",
+   "note": ""
+  },
+  "1:1:26:3": {
+   "he": "<b>אלא כן אנן קיימין.</b> אלא ע\"כ אסקופה שאמרו שהיא כרמלית בשאינה לא רחבה ארבעה ולא גבוה עשרה כזהו דין כרמלית עליה:",
+   "h": "76c4029f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rather we are dealing.</b> – Rather perforce the threshold that they said is a <i>karmelit</i> is where it is neither four wide nor ten high; such a one has the law of a <i>karmelit</i>.",
+   "note": ""
+  },
+  "1:1:27:1": {
+   "he": "<b>אסקופה שלפני הפתח אחרים אומרים וכו'.</b> בסיפא דהתוספתא קתני לה וכדמפרש ואזיל במה אנן קיימין אם באסקופה מקורה שמשקוף הפתח הוא קירוי עליה א\"כ אפי' הפתח נעול תחשב כולה כלפנים דסתם משקוף רחב ד' ואמרי' ביה פי תקרה יורד וסותם הואיל ויש בהחלל עובי ארבעה ולא מהני נעילת דלת לבטל כאן המחיצה שהיא ע\"י גוד אחית. ואם בשאינה מקורה שאין בליטת המשקוף עליה א\"כ אפי' הפתח פתוח נחשבת כולה כלחוץ דמה מהני פתיחת דלת הבית להאסקופה שהיא בחוץ ואין שום קירוי עליה:",
+   "h": "f1f70916",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"The threshold in front of the entrance – others say,\" etc.</b> – It teaches it in the last clause of the Tosefta, as he goes on to explain. With what are we dealing? If with a roofed threshold, that the lintel of the entrance is a roof over it, then even if the entrance is locked it should be considered entirely as inside; for an ordinary lintel is four wide, and we say of it \"the edge of the ceiling descends and closes,\" since its space has a thickness of four; and the locking of the door does not help to nullify the partition here, which is by \"extend downward.\" And if where it is not roofed, that the projection of the lintel is not over it, then even if the entrance is open it is considered entirely as outside; for what does the opening of the door of the house help the threshold, which is outside and has no roof over it?",
+   "note": ""
+  },
+  "1:1:27:2": {
+   "he": "<b>אלא כן קיימין בשחצייה מקורה וחצייה אינה מקורה.</b> וכגון שקירויה כלפי פנים היא הלכך פתח פתוח כולה כלפנים נחשבת ולקמן פריך עלה ואם הפתח נעול כולה כלחוץ היא דהואיל ואין כאן תקרה על כולה למימר ביה חודו החיצון יורד וסותם והדלת נעול היא אפי' אותה חצייה שהיא מקורה נחשבת כלחוץ דאין שיעור רחב ד' עליה למימר בקירוי הזה גוד אחית:",
+   "h": "44f60348",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rather we are dealing where half of it is roofed and half of it is not roofed.</b> – For example, its roofing is toward the inside; therefore when the entrance is open it is considered entirely as inside – and below he objects to it – and if the entrance is locked it is entirely as outside. For since there is no ceiling over all of it to say of it \"its outer edge descends and closes,\" and the door is locked, even that half of it which is roofed is considered as outside, for there is not over it a width of four to say of this roofing \"extend downward.\"",
+   "note": ""
+  },
+  "1:1:27:3": {
+   "he": "<b>מהו נעול כלחוץ.</b> ומפרש לה דלענין מאי אמרי' שנחשבת כולה כלחוץ כשהדלת נעול:",
+   "h": "ddef50a9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is \"locked – entirely as outside\"?</b> – And he explains regarding what we say that it is considered entirely as outside when the door is locked.",
+   "note": ""
+  },
+  "1:1:27:4": {
+   "he": "<b>מותר וכו'.</b> כלו' לענין להשתמש ולטלטל מתוכה לר\"ה ומר\"ה לתוכה וכן לענין זה כשהיה בדלת הפתח חור אסור להשתמש מתוכה להחור ומהחור לתוכה דחור הדלת נחשב לרה\"י ועיקר הרבותא משום הך סיפא איצטריך ליה דלא תימא הואיל וחור הדלת פתות לתוכה מותר להשתמש ממנו לתוכה ומתוכה לו הלכך קמ\"ל דלעולם כשהדלת נעול נחשבת הוא כלחוץ לענין הכל:",
+   "h": "86a6a2f5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is permitted, etc.</b> – That is, regarding using and carrying from within it to the public domain and from the public domain into it. And likewise regarding this: when there was a hole in the door of the entrance, it is forbidden to use from within it to the hole and from the hole into it, for the hole of the door is considered a private domain. And the main novelty is needed for this last clause, that you should not say: since the hole of the door is open into it, it is permitted to use from it into it and from it into it; therefore it teaches us that always, when the door is locked, it is considered as outside regarding everything.",
+   "note": ""
+  },
+  "1:1:27:5": {
+   "he": "<b>ר' נתן אומר וכו'.</b> ר' נתן פליג על אחרים וקאמר. דבהא מודינא לכו שאם הפתח נעול כולה כלחוץ דאין כאן תורת גוד אחית הואיל ואין הקירוי כ\"א על החצייה והדלת נעול היא שדינן לכולה כלחוץ אבל כשהפתח פתוח בהא פליגנא עלייכו ולדידי הכי הוא דמסתברא למימר שחצייה שהיא מקורה שדינן לה כלפנים דנחשבת להבית הואיל והיא מקורה והפתח פתוח היא אבל חצייה האחרת שאינה מקורה לעולם היא כלחוץ דלא מהני לה פתיחת הדלת וכדמסיק ואזיל לטעמיה דר' נתן דהא וכי לא כן סברינן מימר דהכא באסקופה רחבה ארבעה עסקינן ואת אמרת דמאחר שינעל הפתח כולה כלחוץ היא הואיל וחצייה שכלפי חוץ אינה מקורה וכדפרישית א\"כ ש\"מ דאף כשהפתח פתוח חצייה האחרת לעולם כלחוץ היא וכדאמרן:",
+   "h": "278961a7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Natan says, etc.</b> – Rabbi Natan disagrees with the \"others\" and says: in this I agree with you, that if the entrance is locked it is entirely as outside, for there is here no law of \"extend downward,\" since the roofing is only over half of it, and the door is locked, so that we cast all of it as outside. But when the entrance is open, in this I disagree with you, and according to me it is reasonable to say that the half that is roofed we cast as inside, for it is considered part of the house, since it is roofed and the entrance is open; but the other half, which is not roofed, is always as outside, for the opening of the door does not help it. As he goes on to conclude the reason of Rabbi Natan: for do we not hold that here we are dealing with a threshold four wide, and you said that once the entrance is locked it is entirely as outside, since the half toward the outside is not roofed, as I explained? If so, we learn that even when the entrance is open, the other half is always as outside, as we said.",
+   "note": ""
+  }
+ },
+ "review": {}
+}
