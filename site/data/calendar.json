@@ -1,46 +1,8 @@
 {
   "schema": 1,
-  "calculated_at": "2026-12-21T21:02:17.149359+02:00",
+  "calculated_at": "2026-12-22T03:30:20.308931+02:00",
   "timezone": "Asia/Jerusalem",
   "days": [
-    {
-      "date": "2026-12-21",
-      "cycle": 14,
-      "day_in_cycle": 2543,
-      "tractate_id": "arakhin",
-      "tractate": {
-        "en": "Arakhin",
-        "he": "ערכין"
-      },
-      "daf": 34,
-      "label": {
-        "en": "Arakhin 34",
-        "he": "ערכין דף 34"
-      },
-      "references": [
-        "Arakhin 34a",
-        "Arakhin 34b"
-      ],
-      "source_links": [
-        "https://www.sefaria.org/Arakhin_34a",
-        "https://www.sefaria.org/Arakhin_34b"
-      ],
-      "id": "cycle-14-arakhin-34",
-      "target_shabbat": "2026-12-21",
-      "hebrew_date": "י״א טבת תשפ״ז",
-      "israel": {
-        "en": "Arakhin 34",
-        "he": "ערכין דף 34"
-      },
-      "diaspora": {
-        "en": "Arakhin 34",
-        "he": "ערכין דף 34"
-      },
-      "different_readings": false,
-      "festival": null,
-      "festival_he": null,
-      "has_weekly_parashah": false
-    },
     {
       "date": "2026-12-22",
       "cycle": 14,
@@ -3408,6 +3370,44 @@
       "diaspora": {
         "en": "Tamid 30",
         "he": "תמיד דף 30"
+      },
+      "different_readings": false,
+      "festival": null,
+      "festival_he": null,
+      "has_weekly_parashah": false
+    },
+    {
+      "date": "2027-03-21",
+      "cycle": 14,
+      "day_in_cycle": 2633,
+      "tractate_id": "tamid",
+      "tractate": {
+        "en": "Tamid",
+        "he": "תמיד"
+      },
+      "daf": 31,
+      "label": {
+        "en": "Tamid 31",
+        "he": "תמיד דף 31"
+      },
+      "references": [
+        "Tamid 31a",
+        "Tamid 31b"
+      ],
+      "source_links": [
+        "https://www.sefaria.org/Tamid_31a",
+        "https://www.sefaria.org/Tamid_31b"
+      ],
+      "id": "cycle-14-tamid-31",
+      "target_shabbat": "2027-03-21",
+      "hebrew_date": "י״ב אדר ב׳ תשפ״ז",
+      "israel": {
+        "en": "Tamid 31",
+        "he": "תמיד דף 31"
+      },
+      "diaspora": {
+        "en": "Tamid 31",
+        "he": "תמיד דף 31"
       },
       "different_readings": false,
       "festival": null,
