@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-21",
+ "stand": "2026-12-22",
  "start": {
   "masechet": "bekhorot",
   "daf": 30,
@@ -73,8 +73,8 @@
    "he": "תמיד",
    "first": "2027-03-16",
    "last": "2027-03-23",
-   "open": 1,
-   "complete": false
+   "open": 0,
+   "complete": true
   },
   {
    "cycle": 14,
@@ -163,7 +163,7 @@
    "he": "סוכה",
    "first": "2028-12-10",
    "last": "2029-02-02",
-   "open": 4537,
+   "open": 4336,
    "complete": false
   },
   {
@@ -502,17 +502,6 @@
    "n": 1,
    "units": [
     {
-     "work": "bartenura",
-     "masechet": "tamid",
-     "label": "Einbau ins Lehrhaus (Hebräisch + Englisch Alpert, CC-BY)",
-     "open": 1
-    }
-   ]
-  },
-  {
-   "n": 2,
-   "units": [
-    {
      "work": "penei-moshe",
      "masechet": "niddah",
      "label": "ganzer Jeruschalmi (Text zuerst lokal anlegen)",
@@ -521,7 +510,7 @@
    ]
   },
   {
-   "n": 3,
+   "n": 2,
    "units": [
     {
      "work": "penei-moshe",
@@ -532,7 +521,7 @@
    ]
   },
   {
-   "n": 4,
+   "n": 3,
    "units": [
     {
      "work": "penei-moshe",
@@ -579,7 +568,7 @@
    ]
   },
   {
-   "n": 5,
+   "n": 4,
    "units": [
     {
      "work": "korban-haedah",
@@ -626,7 +615,7 @@
    ]
   },
   {
-   "n": 6,
+   "n": 5,
    "units": [
     {
      "work": "korban-haedah",
@@ -673,7 +662,7 @@
    ]
   },
   {
-   "n": 7,
+   "n": 6,
    "units": [
     {
      "work": "korban-haedah",
@@ -720,7 +709,7 @@
    ]
   },
   {
-   "n": 8,
+   "n": 7,
    "units": [
     {
      "work": "korban-haedah",
@@ -767,7 +756,7 @@
    ]
   },
   {
-   "n": 9,
+   "n": 8,
    "units": [
     {
      "work": "penei-moshe",
@@ -814,7 +803,7 @@
    ]
   },
   {
-   "n": 10,
+   "n": 9,
    "units": [
     {
      "work": "korban-haedah",
@@ -861,7 +850,7 @@
    ]
   },
   {
-   "n": 11,
+   "n": 10,
    "units": [
     {
      "work": "penei-moshe",
@@ -908,7 +897,7 @@
    ]
   },
   {
-   "n": 12,
+   "n": 11,
    "units": [
     {
      "work": "korban-haedah",
@@ -955,7 +944,7 @@
    ]
   },
   {
-   "n": 13,
+   "n": 12,
    "units": [
     {
      "work": "korban-haedah",
@@ -1002,7 +991,7 @@
    ]
   },
   {
-   "n": 14,
+   "n": 13,
    "units": [
     {
      "work": "korban-haedah",
@@ -1049,7 +1038,7 @@
    ]
   },
   {
-   "n": 15,
+   "n": 14,
    "units": [
     {
      "work": "korban-haedah",
@@ -1096,7 +1085,7 @@
    ]
   },
   {
-   "n": 16,
+   "n": 15,
    "units": [
     {
      "work": "korban-haedah",
@@ -1143,7 +1132,7 @@
    ]
   },
   {
-   "n": 17,
+   "n": 16,
    "units": [
     {
      "work": "penei-moshe",
@@ -1190,7 +1179,7 @@
    ]
   },
   {
-   "n": 18,
+   "n": 17,
    "units": [
     {
      "work": "korban-haedah",
@@ -1237,7 +1226,7 @@
    ]
   },
   {
-   "n": 19,
+   "n": 18,
    "units": [
     {
      "work": "penei-moshe",
@@ -1284,7 +1273,7 @@
    ]
   },
   {
-   "n": 20,
+   "n": 19,
    "units": [
     {
      "work": "penei-moshe",
@@ -1331,7 +1320,7 @@
    ]
   },
   {
-   "n": 21,
+   "n": 20,
    "units": [
     {
      "work": "penei-moshe",
@@ -1357,7 +1346,7 @@
    ]
   },
   {
-   "n": 22,
+   "n": 21,
    "units": [
     {
      "work": "penei-moshe",
@@ -1404,7 +1393,7 @@
    ]
   },
   {
-   "n": 23,
+   "n": 22,
    "units": [
     {
      "work": "korban-haedah",
@@ -1451,7 +1440,7 @@
    ]
   },
   {
-   "n": 24,
+   "n": 23,
    "units": [
     {
      "work": "korban-haedah",
@@ -1498,7 +1487,7 @@
    ]
   },
   {
-   "n": 25,
+   "n": 24,
    "units": [
     {
      "work": "korban-haedah",
@@ -1545,7 +1534,7 @@
    ]
   },
   {
-   "n": 26,
+   "n": 25,
    "units": [
     {
      "work": "korban-haedah",
@@ -1592,7 +1581,7 @@
    ]
   },
   {
-   "n": 27,
+   "n": 26,
    "units": [
     {
      "work": "penei-moshe",
@@ -1632,7 +1621,7 @@
    ]
   },
   {
-   "n": 28,
+   "n": 27,
    "units": [
     {
      "work": "penei-moshe",
@@ -1679,7 +1668,7 @@
    ]
   },
   {
-   "n": 29,
+   "n": 28,
    "units": [
     {
      "work": "korban-haedah",
@@ -1726,7 +1715,7 @@
    ]
   },
   {
-   "n": 30,
+   "n": 29,
    "units": [
     {
      "work": "penei-moshe",
@@ -1773,7 +1762,7 @@
    ]
   },
   {
-   "n": 31,
+   "n": 30,
    "units": [
     {
      "work": "korban-haedah",
@@ -1785,7 +1774,7 @@
    ]
   },
   {
-   "n": 32,
+   "n": 31,
    "units": [
     {
      "work": "penei-moshe",
@@ -1832,7 +1821,7 @@
    ]
   },
   {
-   "n": 33,
+   "n": 32,
    "units": [
     {
      "work": "korban-haedah",
@@ -1879,7 +1868,7 @@
    ]
   },
   {
-   "n": 34,
+   "n": 33,
    "units": [
     {
      "work": "korban-haedah",
@@ -1926,7 +1915,7 @@
    ]
   },
   {
-   "n": 35,
+   "n": 34,
    "units": [
     {
      "work": "penei-moshe",
@@ -1973,7 +1962,7 @@
    ]
   },
   {
-   "n": 36,
+   "n": 35,
    "units": [
     {
      "work": "korban-haedah",
@@ -2020,7 +2009,7 @@
    ]
   },
   {
-   "n": 37,
+   "n": 36,
    "units": [
     {
      "work": "penei-moshe",
@@ -2067,7 +2056,7 @@
    ]
   },
   {
-   "n": 38,
+   "n": 37,
    "units": [
     {
      "work": "korban-haedah",
@@ -2114,7 +2103,7 @@
    ]
   },
   {
-   "n": 39,
+   "n": 38,
    "units": [
     {
      "work": "penei-moshe",
@@ -2161,7 +2150,7 @@
    ]
   },
   {
-   "n": 40,
+   "n": 39,
    "units": [
     {
      "work": "korban-haedah",
@@ -2208,7 +2197,7 @@
    ]
   },
   {
-   "n": 41,
+   "n": 40,
    "units": [
     {
      "work": "penei-moshe",
@@ -2255,7 +2244,7 @@
    ]
   },
   {
-   "n": 42,
+   "n": 41,
    "units": [
     {
      "work": "penei-moshe",
@@ -2302,7 +2291,7 @@
    ]
   },
   {
-   "n": 43,
+   "n": 42,
    "units": [
     {
      "work": "korban-haedah",
@@ -2349,7 +2338,7 @@
    ]
   },
   {
-   "n": 44,
+   "n": 43,
    "units": [
     {
      "work": "korban-haedah",
@@ -2396,7 +2385,7 @@
    ]
   },
   {
-   "n": 45,
+   "n": 44,
    "units": [
     {
      "work": "korban-haedah",
@@ -2443,7 +2432,7 @@
    ]
   },
   {
-   "n": 46,
+   "n": 45,
    "units": [
     {
      "work": "penei-moshe",
@@ -2490,7 +2479,7 @@
    ]
   },
   {
-   "n": 47,
+   "n": 46,
    "units": [
     {
      "work": "korban-haedah",
@@ -2530,7 +2519,7 @@
    ]
   },
   {
-   "n": 48,
+   "n": 47,
    "units": [
     {
      "work": "penei-moshe",
@@ -2577,7 +2566,7 @@
    ]
   },
   {
-   "n": 49,
+   "n": 48,
    "units": [
     {
      "work": "korban-haedah",
@@ -2624,7 +2613,7 @@
    ]
   },
   {
-   "n": 50,
+   "n": 49,
    "units": [
     {
      "work": "korban-haedah",
@@ -2671,7 +2660,7 @@
    ]
   },
   {
-   "n": 51,
+   "n": 50,
    "units": [
     {
      "work": "korban-haedah",
@@ -2718,7 +2707,7 @@
    ]
   },
   {
-   "n": 52,
+   "n": 51,
    "units": [
     {
      "work": "penei-moshe",
@@ -2765,7 +2754,7 @@
    ]
   },
   {
-   "n": 53,
+   "n": 52,
    "units": [
     {
      "work": "korban-haedah",
@@ -2812,7 +2801,7 @@
    ]
   },
   {
-   "n": 54,
+   "n": 53,
    "units": [
     {
      "work": "korban-haedah",
@@ -2859,7 +2848,7 @@
    ]
   },
   {
-   "n": 55,
+   "n": 54,
    "units": [
     {
      "work": "korban-haedah",
@@ -2906,7 +2895,7 @@
    ]
   },
   {
-   "n": 56,
+   "n": 55,
    "units": [
     {
      "work": "penei-moshe",
@@ -2953,7 +2942,7 @@
    ]
   },
   {
-   "n": 57,
+   "n": 56,
    "units": [
     {
      "work": "korban-haedah",
@@ -3000,7 +2989,7 @@
    ]
   },
   {
-   "n": 58,
+   "n": 57,
    "units": [
     {
      "work": "penei-moshe",
@@ -3047,7 +3036,7 @@
    ]
   },
   {
-   "n": 59,
+   "n": 58,
    "units": [
     {
      "work": "korban-haedah",
@@ -3094,7 +3083,7 @@
    ]
   },
   {
-   "n": 60,
+   "n": 59,
    "units": [
     {
      "work": "korban-haedah",
@@ -3134,26 +3123,8 @@
    ]
   },
   {
-   "n": 61,
+   "n": 60,
    "units": [
-    {
-     "work": "rashi",
-     "masechet": "sukkah",
-     "label": "Teil 1 (Daf 2–3)",
-     "open": 55
-    },
-    {
-     "work": "rashi",
-     "masechet": "sukkah",
-     "label": "Teil 2 (Daf 4–5)",
-     "open": 60
-    },
-    {
-     "work": "rashi",
-     "masechet": "sukkah",
-     "label": "Teil 3 (Daf 6–7)",
-     "open": 86
-    },
     {
      "work": "rashi",
      "masechet": "sukkah",
@@ -3171,12 +3142,7 @@
      "masechet": "sukkah",
      "label": "Teil 6 (Daf 12–13)",
      "open": 111
-    }
-   ]
-  },
-  {
-   "n": 62,
-   "units": [
+    },
     {
      "work": "rashi",
      "masechet": "sukkah",
@@ -3194,7 +3160,12 @@
      "masechet": "sukkah",
      "label": "Teil 9 (Daf 18–19)",
      "open": 92
-    },
+    }
+   ]
+  },
+  {
+   "n": 61,
+   "units": [
     {
      "work": "penei-moshe",
      "masechet": "sukkah",
@@ -3215,12 +3186,7 @@
      "label": "Perek 1 Teil 1",
      "open": 68,
      "file": "korban-haedah/sukkah/perek-01-teil-01.json"
-    }
-   ]
-  },
-  {
-   "n": 63,
-   "units": [
+    },
     {
      "work": "korban-haedah",
      "masechet": "sukkah",
@@ -3241,7 +3207,12 @@
      "label": "Perek 1 Teil 4",
      "open": 54,
      "file": "korban-haedah/sukkah/perek-01-teil-04.json"
-    },
+    }
+   ]
+  },
+  {
+   "n": 62,
+   "units": [
     {
      "work": "rashi",
      "masechet": "sukkah",
@@ -3259,12 +3230,7 @@
      "masechet": "sukkah",
      "label": "Teil 12 (Daf 24–25)",
      "open": 84
-    }
-   ]
-  },
-  {
-   "n": 64,
-   "units": [
+    },
     {
      "work": "rashi",
      "masechet": "sukkah",
@@ -3283,7 +3249,12 @@
      "label": "Perek 2 Teil 1",
      "open": 106,
      "file": "penei-moshe/sukkah/perek-02-teil-01.json"
-    },
+    }
+   ]
+  },
+  {
+   "n": 63,
+   "units": [
     {
      "work": "korban-haedah",
      "masechet": "sukkah",
@@ -3303,12 +3274,7 @@
      "masechet": "sukkah",
      "label": "Teil 15 (Daf 30–31)",
      "open": 62
-    }
-   ]
-  },
-  {
-   "n": 65,
-   "units": [
+    },
     {
      "work": "rashi",
      "masechet": "sukkah",
@@ -3326,7 +3292,12 @@
      "masechet": "sukkah",
      "label": "Teil 18 (Daf 36–37)",
      "open": 93
-    },
+    }
+   ]
+  },
+  {
+   "n": 64,
+   "units": [
     {
      "work": "rashi",
      "masechet": "sukkah",
@@ -3345,12 +3316,7 @@
      "label": "Perek 3 Teil 1",
      "open": 115,
      "file": "penei-moshe/sukkah/perek-03-teil-01.json"
-    }
-   ]
-  },
-  {
-   "n": 66,
-   "units": [
+    },
     {
      "work": "penei-moshe",
      "masechet": "sukkah",
@@ -3371,7 +3337,12 @@
      "label": "Perek 3 Teil 1",
      "open": 113,
      "file": "korban-haedah/sukkah/perek-03-teil-01.json"
-    },
+    }
+   ]
+  },
+  {
+   "n": 65,
+   "units": [
     {
      "work": "korban-haedah",
      "masechet": "sukkah",
@@ -3391,12 +3362,7 @@
      "masechet": "sukkah",
      "label": "Teil 21 (Daf 42–43)",
      "open": 101
-    }
-   ]
-  },
-  {
-   "n": 67,
-   "units": [
+    },
     {
      "work": "rashi",
      "masechet": "sukkah",
@@ -3414,7 +3380,12 @@
      "masechet": "sukkah",
      "label": "Teil 24 (Daf 48–49)",
      "open": 108
-    },
+    }
+   ]
+  },
+  {
+   "n": 66,
+   "units": [
     {
      "work": "penei-moshe",
      "masechet": "sukkah",
@@ -3435,12 +3406,7 @@
      "label": "Perek 4 Teil 3",
      "open": 50,
      "file": "penei-moshe/sukkah/perek-04-teil-03.json"
-    }
-   ]
-  },
-  {
-   "n": 68,
-   "units": [
+    },
     {
      "work": "korban-haedah",
      "masechet": "sukkah",
@@ -3461,7 +3427,12 @@
      "label": "Perek 4 Teil 3",
      "open": 34,
      "file": "korban-haedah/sukkah/perek-04-teil-03.json"
-    },
+    }
+   ]
+  },
+  {
+   "n": 67,
+   "units": [
     {
      "work": "korban-haedah",
      "masechet": "sukkah",
@@ -3481,12 +3452,7 @@
      "masechet": "sukkah",
      "label": "Teil 25 (Daf 50–51)",
      "open": 90
-    }
-   ]
-  },
-  {
-   "n": 69,
-   "units": [
+    },
     {
      "work": "rashi",
      "masechet": "sukkah",
@@ -3505,7 +3471,12 @@
      "label": "Perek 5 Teil 1",
      "open": 54,
      "file": "penei-moshe/sukkah/perek-05-teil-01.json"
-    },
+    }
+   ]
+  },
+  {
+   "n": 68,
+   "units": [
     {
      "work": "penei-moshe",
      "masechet": "sukkah",
@@ -3526,12 +3497,7 @@
      "label": "Perek 5 Teil 1",
      "open": 55,
      "file": "korban-haedah/sukkah/perek-05-teil-01.json"
-    }
-   ]
-  },
-  {
-   "n": 70,
-   "units": [
+    },
     {
      "work": "korban-haedah",
      "masechet": "sukkah",
@@ -3552,7 +3518,12 @@
      "label": "Perek 5 Teil 4",
      "open": 15,
      "file": "korban-haedah/sukkah/perek-05-teil-04.json"
-    },
+    }
+   ]
+  },
+  {
+   "n": 69,
+   "units": [
     {
      "work": "korban-haedah",
      "masechet": "sukkah",
@@ -3563,7 +3534,7 @@
    ]
   },
   {
-   "n": 71,
+   "n": 70,
    "units": [
     {
      "work": "rashi",
@@ -3604,7 +3575,7 @@
    ]
   },
   {
-   "n": 72,
+   "n": 71,
    "units": [
     {
      "work": "rashi",
@@ -3650,7 +3621,7 @@
    ]
   },
   {
-   "n": 73,
+   "n": 72,
    "units": [
     {
      "work": "korban-haedah",
@@ -3687,7 +3658,7 @@
    ]
   },
   {
-   "n": 74,
+   "n": 73,
    "units": [
     {
      "work": "rashi",
@@ -3733,7 +3704,7 @@
    ]
   },
   {
-   "n": 75,
+   "n": 74,
    "units": [
     {
      "work": "korban-haedah",
@@ -3770,7 +3741,7 @@
    ]
   },
   {
-   "n": 76,
+   "n": 75,
    "units": [
     {
      "work": "korban-haedah",
@@ -3814,7 +3785,7 @@
    ]
   },
   {
-   "n": 77,
+   "n": 76,
    "units": [
     {
      "work": "penei-moshe",
@@ -3859,7 +3830,7 @@
    ]
   },
   {
-   "n": 78,
+   "n": 77,
    "units": [
     {
      "work": "penei-moshe",
@@ -3892,7 +3863,7 @@
    ]
   },
   {
-   "n": 79,
+   "n": 78,
    "units": [
     {
      "work": "rashi",
@@ -3933,7 +3904,7 @@
    ]
   },
   {
-   "n": 80,
+   "n": 79,
    "units": [
     {
      "work": "rashi",
@@ -3976,7 +3947,7 @@
    ]
   },
   {
-   "n": 81,
+   "n": 80,
    "units": [
     {
      "work": "penei-moshe",
@@ -4023,7 +3994,7 @@
    ]
   },
   {
-   "n": 82,
+   "n": 81,
    "units": [
     {
      "work": "rashi",
@@ -4068,7 +4039,7 @@
    ]
   },
   {
-   "n": 83,
+   "n": 82,
    "units": [
     {
      "work": "rashi",
@@ -4113,7 +4084,7 @@
    ]
   },
   {
-   "n": 84,
+   "n": 83,
    "units": [
     {
      "work": "rashi",
@@ -4157,7 +4128,7 @@
    ]
   },
   {
-   "n": 85,
+   "n": 84,
    "units": [
     {
      "work": "korban-haedah",
@@ -4190,7 +4161,7 @@
    ]
   },
   {
-   "n": 86,
+   "n": 85,
    "units": [
     {
      "work": "rashi",
@@ -4225,7 +4196,7 @@
    ]
   },
   {
-   "n": 87,
+   "n": 86,
    "units": [
     {
      "work": "rashi",
@@ -4263,7 +4234,7 @@
    ]
   },
   {
-   "n": 88,
+   "n": 87,
    "units": [
     {
      "work": "korban-haedah",
@@ -4309,7 +4280,7 @@
    ]
   },
   {
-   "n": 89,
+   "n": 88,
    "units": [
     {
      "work": "penei-moshe",
@@ -4355,7 +4326,7 @@
    ]
   },
   {
-   "n": 90,
+   "n": 89,
    "units": [
     {
      "work": "rashi",
@@ -4399,7 +4370,7 @@
    ]
   },
   {
-   "n": 91,
+   "n": 90,
    "units": [
     {
      "work": "korban-haedah",
@@ -4443,7 +4414,7 @@
    ]
   },
   {
-   "n": 92,
+   "n": 91,
    "units": [
     {
      "work": "penei-moshe",
@@ -4490,7 +4461,7 @@
    ]
   },
   {
-   "n": 93,
+   "n": 92,
    "units": [
     {
      "work": "korban-haedah",
@@ -4537,7 +4508,7 @@
    ]
   },
   {
-   "n": 94,
+   "n": 93,
    "units": [
     {
      "work": "korban-haedah",
@@ -4584,7 +4555,7 @@
    ]
   },
   {
-   "n": 95,
+   "n": 94,
    "units": [
     {
      "work": "korban-haedah",
@@ -4603,7 +4574,7 @@
    ]
   },
   {
-   "n": 96,
+   "n": 95,
    "units": [
     {
      "work": "rashi",
@@ -4644,7 +4615,7 @@
    ]
   },
   {
-   "n": 97,
+   "n": 96,
    "units": [
     {
      "work": "rashi",
@@ -4690,7 +4661,7 @@
    ]
   },
   {
-   "n": 98,
+   "n": 97,
    "units": [
     {
      "work": "penei-moshe",
@@ -4737,7 +4708,7 @@
    ]
   },
   {
-   "n": 99,
+   "n": 98,
    "units": [
     {
      "work": "korban-haedah",
@@ -4784,7 +4755,7 @@
    ]
   },
   {
-   "n": 100,
+   "n": 99,
    "units": [
     {
      "work": "korban-haedah",
@@ -4829,7 +4800,7 @@
    ]
   },
   {
-   "n": 101,
+   "n": 100,
    "units": [
     {
      "work": "penei-moshe",
@@ -4875,7 +4846,7 @@
    ]
   },
   {
-   "n": 102,
+   "n": 101,
    "units": [
     {
      "work": "rashi",
@@ -4918,7 +4889,7 @@
    ]
   },
   {
-   "n": 103,
+   "n": 102,
    "units": [
     {
      "work": "penei-moshe",
@@ -4965,7 +4936,7 @@
    ]
   },
   {
-   "n": 104,
+   "n": 103,
    "units": [
     {
      "work": "penei-moshe",
@@ -4998,7 +4969,7 @@
    ]
   },
   {
-   "n": 105,
+   "n": 104,
    "units": [
     {
      "work": "rashi",
@@ -5033,7 +5004,7 @@
    ]
   },
   {
-   "n": 106,
+   "n": 105,
    "units": [
     {
      "work": "penei-moshe",
@@ -5080,7 +5051,7 @@
    ]
   },
   {
-   "n": 107,
+   "n": 106,
    "units": [
     {
      "work": "rashi",
@@ -5117,7 +5088,7 @@
    ]
   },
   {
-   "n": 108,
+   "n": 107,
    "units": [
     {
      "work": "rashi",
@@ -5158,7 +5129,7 @@
    ]
   },
   {
-   "n": 109,
+   "n": 108,
    "units": [
     {
      "work": "penei-moshe",
@@ -5205,7 +5176,7 @@
    ]
   },
   {
-   "n": 110,
+   "n": 109,
    "units": [
     {
      "work": "korban-haedah",
@@ -5245,7 +5216,7 @@
    ]
   },
   {
-   "n": 111,
+   "n": 110,
    "units": [
     {
      "work": "rashi",
@@ -5287,7 +5258,7 @@
    ]
   },
   {
-   "n": 112,
+   "n": 111,
    "units": [
     {
      "work": "penei-moshe",
@@ -5334,7 +5305,7 @@
    ]
   },
   {
-   "n": 113,
+   "n": 112,
    "units": [
     {
      "work": "korban-haedah",
@@ -5378,7 +5349,7 @@
    ]
   },
   {
-   "n": 114,
+   "n": 113,
    "units": [
     {
      "work": "rashi",
@@ -5424,7 +5395,7 @@
    ]
   },
   {
-   "n": 115,
+   "n": 114,
    "units": [
     {
      "work": "korban-haedah",
@@ -5470,7 +5441,7 @@
    ]
   },
   {
-   "n": 116,
+   "n": 115,
    "units": [
     {
      "work": "rashi",
@@ -5514,7 +5485,7 @@
    ]
   },
   {
-   "n": 117,
+   "n": 116,
    "units": [
     {
      "work": "penei-moshe",
@@ -5561,7 +5532,7 @@
    ]
   },
   {
-   "n": 118,
+   "n": 117,
    "units": [
     {
      "work": "korban-haedah",
@@ -5608,7 +5579,7 @@
    ]
   },
   {
-   "n": 119,
+   "n": 118,
    "units": [
     {
      "work": "korban-haedah",
@@ -5620,7 +5591,7 @@
    ]
   },
   {
-   "n": 120,
+   "n": 119,
    "units": [
     {
      "work": "rashi",
@@ -5661,7 +5632,7 @@
    ]
   },
   {
-   "n": 121,
+   "n": 120,
    "units": [
     {
      "work": "rashi",
@@ -5706,7 +5677,7 @@
    ]
   },
   {
-   "n": 122,
+   "n": 121,
    "units": [
     {
      "work": "korban-haedah",
@@ -5751,7 +5722,7 @@
    ]
   },
   {
-   "n": 123,
+   "n": 122,
    "units": [
     {
      "work": "rashi",
@@ -5796,7 +5767,7 @@
    ]
   },
   {
-   "n": 124,
+   "n": 123,
    "units": [
     {
      "work": "korban-haedah",
@@ -5839,7 +5810,7 @@
    ]
   },
   {
-   "n": 125,
+   "n": 124,
    "units": [
     {
      "work": "rashi",
@@ -5885,7 +5856,7 @@
    ]
   },
   {
-   "n": 126,
+   "n": 125,
    "units": [
     {
      "work": "rashi",
@@ -5926,7 +5897,7 @@
    ]
   },
   {
-   "n": 127,
+   "n": 126,
    "units": [
     {
      "work": "rashi",
@@ -5972,7 +5943,7 @@
    ]
   },
   {
-   "n": 128,
+   "n": 127,
    "units": [
     {
      "work": "korban-haedah",
@@ -6017,7 +5988,7 @@
    ]
   },
   {
-   "n": 129,
+   "n": 128,
    "units": [
     {
      "work": "penei-moshe",
@@ -6061,7 +6032,7 @@
    ]
   },
   {
-   "n": 130,
+   "n": 129,
    "units": [
     {
      "work": "rashi",
@@ -6105,7 +6076,7 @@
    ]
   },
   {
-   "n": 131,
+   "n": 130,
    "units": [
     {
      "work": "korban-haedah",
@@ -6150,7 +6121,7 @@
    ]
   },
   {
-   "n": 132,
+   "n": 131,
    "units": [
     {
      "work": "korban-haedah",
@@ -6192,7 +6163,7 @@
    ]
   },
   {
-   "n": 133,
+   "n": 132,
    "units": [
     {
      "work": "rashi",
@@ -6237,7 +6208,7 @@
    ]
   },
   {
-   "n": 134,
+   "n": 133,
    "units": [
     {
      "work": "penei-moshe",
@@ -6284,7 +6255,7 @@
    ]
   },
   {
-   "n": 135,
+   "n": 134,
    "units": [
     {
      "work": "rashi",
@@ -6327,7 +6298,7 @@
    ]
   },
   {
-   "n": 136,
+   "n": 135,
    "units": [
     {
      "work": "rashi",
@@ -6371,7 +6342,7 @@
    ]
   },
   {
-   "n": 137,
+   "n": 136,
    "units": [
     {
      "work": "penei-moshe",
@@ -6417,7 +6388,7 @@
    ]
   },
   {
-   "n": 138,
+   "n": 137,
    "units": [
     {
      "work": "rashi",
@@ -6463,7 +6434,7 @@
    ]
   },
   {
-   "n": 139,
+   "n": 138,
    "units": [
     {
      "work": "korban-haedah",
@@ -6507,7 +6478,7 @@
    ]
   },
   {
-   "n": 140,
+   "n": 139,
    "units": [
     {
      "work": "penei-moshe",
@@ -6554,7 +6525,7 @@
    ]
   },
   {
-   "n": 141,
+   "n": 140,
    "units": [
     {
      "work": "rashi",
@@ -6599,7 +6570,7 @@
    ]
   },
   {
-   "n": 142,
+   "n": 141,
    "units": [
     {
      "work": "korban-haedah",
@@ -6644,7 +6615,7 @@
    ]
   },
   {
-   "n": 143,
+   "n": 142,
    "units": [
     {
      "work": "rashi",
@@ -6689,7 +6660,7 @@
    ]
   },
   {
-   "n": 144,
+   "n": 143,
    "units": [
     {
      "work": "korban-haedah",
@@ -6735,7 +6706,7 @@
    ]
   },
   {
-   "n": 145,
+   "n": 144,
    "units": [
     {
      "work": "korban-haedah",
@@ -6747,7 +6718,7 @@
    ]
   },
   {
-   "n": 146,
+   "n": 145,
    "units": [
     {
      "work": "rashi",
@@ -6788,7 +6759,7 @@
    ]
   },
   {
-   "n": 147,
+   "n": 146,
    "units": [
     {
      "work": "rashi",
@@ -6834,7 +6805,7 @@
    ]
   },
   {
-   "n": 148,
+   "n": 147,
    "units": [
     {
      "work": "korban-haedah",
@@ -6879,7 +6850,7 @@
    ]
   },
   {
-   "n": 149,
+   "n": 148,
    "units": [
     {
      "work": "rashi",
@@ -6921,7 +6892,7 @@
    ]
   },
   {
-   "n": 150,
+   "n": 149,
    "units": [
     {
      "work": "penei-moshe",
@@ -6967,7 +6938,7 @@
    ]
   },
   {
-   "n": 151,
+   "n": 150,
    "units": [
     {
      "work": "rashi",
@@ -7009,7 +6980,7 @@
    ]
   },
   {
-   "n": 152,
+   "n": 151,
    "units": [
     {
      "work": "penei-moshe",
@@ -7056,7 +7027,7 @@
    ]
   },
   {
-   "n": 153,
+   "n": 152,
    "units": [
     {
      "work": "korban-haedah",
@@ -7098,7 +7069,7 @@
    ]
   },
   {
-   "n": 154,
+   "n": 153,
    "units": [
     {
      "work": "rashi",
@@ -7144,7 +7115,7 @@
    ]
   },
   {
-   "n": 155,
+   "n": 154,
    "units": [
     {
      "work": "korban-haedah",
@@ -7188,7 +7159,7 @@
    ]
   },
   {
-   "n": 156,
+   "n": 155,
    "units": [
     {
      "work": "rashi",
@@ -7225,7 +7196,7 @@
    ]
   },
   {
-   "n": 157,
+   "n": 156,
    "units": [
     {
      "work": "penei-moshe",
@@ -7270,7 +7241,7 @@
    ]
   },
   {
-   "n": 158,
+   "n": 157,
    "units": [
     {
      "work": "penei-moshe",
@@ -7315,7 +7286,7 @@
    ]
   },
   {
-   "n": 159,
+   "n": 158,
    "units": [
     {
      "work": "rashi",
@@ -7360,7 +7331,7 @@
    ]
   },
   {
-   "n": 160,
+   "n": 159,
    "units": [
     {
      "work": "rashi",
@@ -7404,7 +7375,7 @@
    ]
   },
   {
-   "n": 161,
+   "n": 160,
    "units": [
     {
      "work": "korban-haedah",
@@ -7448,7 +7419,7 @@
    ]
   },
   {
-   "n": 162,
+   "n": 161,
    "units": [
     {
      "work": "penei-moshe",
@@ -7493,7 +7464,7 @@
    ]
   },
   {
-   "n": 163,
+   "n": 162,
    "units": [
     {
      "work": "rashi",
@@ -7538,7 +7509,7 @@
    ]
   },
   {
-   "n": 164,
+   "n": 163,
    "units": [
     {
      "work": "rashi",
@@ -7583,7 +7554,7 @@
    ]
   },
   {
-   "n": 165,
+   "n": 164,
    "units": [
     {
      "work": "rashi",
@@ -7629,7 +7600,7 @@
    ]
   },
   {
-   "n": 166,
+   "n": 165,
    "units": [
     {
      "work": "korban-haedah",
@@ -7665,7 +7636,7 @@
    ]
   },
   {
-   "n": 167,
+   "n": 166,
    "units": [
     {
      "work": "penei-moshe",
@@ -7705,7 +7676,7 @@
    ]
   },
   {
-   "n": 168,
+   "n": 167,
    "units": [
     {
      "work": "rashi",
@@ -7746,7 +7717,7 @@
    ]
   },
   {
-   "n": 169,
+   "n": 168,
    "units": [
     {
      "work": "penei-moshe",
@@ -7791,7 +7762,7 @@
    ]
   },
   {
-   "n": 170,
+   "n": 169,
    "units": [
     {
      "work": "rashi",
@@ -7834,7 +7805,7 @@
    ]
   },
   {
-   "n": 171,
+   "n": 170,
    "units": [
     {
      "work": "rashi",
@@ -7878,7 +7849,7 @@
    ]
   },
   {
-   "n": 172,
+   "n": 171,
    "units": [
     {
      "work": "korban-haedah",
@@ -7920,7 +7891,7 @@
    ]
   },
   {
-   "n": 173,
+   "n": 172,
    "units": [
     {
      "work": "rashi",
@@ -7965,7 +7936,7 @@
    ]
   },
   {
-   "n": 174,
+   "n": 173,
    "units": [
     {
      "work": "rashi",
@@ -8008,7 +7979,7 @@
    ]
   },
   {
-   "n": 175,
+   "n": 174,
    "units": [
     {
      "work": "penei-moshe",
@@ -8054,7 +8025,7 @@
    ]
   },
   {
-   "n": 176,
+   "n": 175,
    "units": [
     {
      "work": "rashi",
@@ -8097,7 +8068,7 @@
    ]
   },
   {
-   "n": 177,
+   "n": 176,
    "units": [
     {
      "work": "penei-moshe",
@@ -8143,7 +8114,7 @@
    ]
   },
   {
-   "n": 178,
+   "n": 177,
    "units": [
     {
      "work": "korban-haedah",
@@ -8186,7 +8157,7 @@
    ]
   },
   {
-   "n": 179,
+   "n": 178,
    "units": [
     {
      "work": "rashi",
@@ -8230,7 +8201,7 @@
    ]
   },
   {
-   "n": 180,
+   "n": 179,
    "units": [
     {
      "work": "korban-haedah",
@@ -8272,7 +8243,7 @@
    ]
   },
   {
-   "n": 181,
+   "n": 180,
    "units": [
     {
      "work": "rashi",
@@ -8311,7 +8282,7 @@
    ]
   },
   {
-   "n": 182,
+   "n": 181,
    "units": [
     {
      "work": "rashi",
@@ -8354,7 +8325,7 @@
    ]
   },
   {
-   "n": 183,
+   "n": 182,
    "units": [
     {
      "work": "korban-haedah",
@@ -8398,7 +8369,7 @@
    ]
   },
   {
-   "n": 184,
+   "n": 183,
    "units": [
     {
      "work": "penei-moshe",
@@ -8444,7 +8415,7 @@
    ]
   },
   {
-   "n": 185,
+   "n": 184,
    "units": [
     {
      "work": "rashi",
@@ -8489,7 +8460,7 @@
    ]
   },
   {
-   "n": 186,
+   "n": 185,
    "units": [
     {
      "work": "rashi",
@@ -8532,7 +8503,7 @@
    ]
   },
   {
-   "n": 187,
+   "n": 186,
    "units": [
     {
      "work": "penei-moshe",
@@ -8579,7 +8550,7 @@
    ]
   },
   {
-   "n": 188,
+   "n": 187,
    "units": [
     {
      "work": "rashi",
@@ -8624,7 +8595,7 @@
    ]
   },
   {
-   "n": 189,
+   "n": 188,
    "units": [
     {
      "work": "korban-haedah",
@@ -8668,7 +8639,7 @@
    ]
   },
   {
-   "n": 190,
+   "n": 189,
    "units": [
     {
      "work": "rashi",
@@ -8711,7 +8682,7 @@
    ]
   },
   {
-   "n": 191,
+   "n": 190,
    "units": [
     {
      "work": "penei-moshe",
@@ -8758,7 +8729,7 @@
    ]
   },
   {
-   "n": 192,
+   "n": 191,
    "units": [
     {
      "work": "korban-haedah",
@@ -8801,7 +8772,7 @@
    ]
   },
   {
-   "n": 193,
+   "n": 192,
    "units": [
     {
      "work": "rashi",
@@ -8847,7 +8818,7 @@
    ]
   },
   {
-   "n": 194,
+   "n": 193,
    "units": [
     {
      "work": "korban-haedah",
@@ -8892,7 +8863,7 @@
    ]
   },
   {
-   "n": 195,
+   "n": 194,
    "units": [
     {
      "work": "penei-moshe",
@@ -8937,7 +8908,7 @@
    ]
   },
   {
-   "n": 196,
+   "n": 195,
    "units": [
     {
      "work": "penei-moshe",
@@ -8984,7 +8955,7 @@
    ]
   },
   {
-   "n": 197,
+   "n": 196,
    "units": [
     {
      "work": "rashi",
@@ -9013,7 +8984,7 @@
    ]
   },
   {
-   "n": 198,
+   "n": 197,
    "units": [
     {
      "work": "rashi",
@@ -9058,7 +9029,7 @@
    ]
   },
   {
-   "n": 199,
+   "n": 198,
    "units": [
     {
      "work": "penei-moshe",
@@ -9105,7 +9076,7 @@
    ]
   },
   {
-   "n": 200,
+   "n": 199,
    "units": [
     {
      "work": "korban-haedah",
@@ -9152,7 +9123,7 @@
    ]
   },
   {
-   "n": 201,
+   "n": 200,
    "units": [
     {
      "work": "korban-haedah",
@@ -9196,7 +9167,7 @@
    ]
   },
   {
-   "n": 202,
+   "n": 201,
    "units": [
     {
      "work": "penei-moshe",
@@ -9243,7 +9214,7 @@
    ]
   },
   {
-   "n": 203,
+   "n": 202,
    "units": [
     {
      "work": "korban-haedah",
@@ -9290,7 +9261,7 @@
    ]
   },
   {
-   "n": 204,
+   "n": 203,
    "units": [
     {
      "work": "rashi",
@@ -9335,7 +9306,7 @@
    ]
   },
   {
-   "n": 205,
+   "n": 204,
    "units": [
     {
      "work": "penei-moshe",
@@ -9382,7 +9353,7 @@
    ]
   },
   {
-   "n": 206,
+   "n": 205,
    "units": [
     {
      "work": "korban-haedah",
@@ -9427,7 +9398,7 @@
    ]
   },
   {
-   "n": 207,
+   "n": 206,
    "units": [
     {
      "work": "rashi",
@@ -9472,7 +9443,7 @@
    ]
   },
   {
-   "n": 208,
+   "n": 207,
    "units": [
     {
      "work": "korban-haedah",
@@ -9517,7 +9488,7 @@
    ]
   },
   {
-   "n": 209,
+   "n": 208,
    "units": [
     {
      "work": "rashi",
@@ -9561,7 +9532,7 @@
    ]
   },
   {
-   "n": 210,
+   "n": 209,
    "units": [
     {
      "work": "penei-moshe",
@@ -9608,7 +9579,7 @@
    ]
   },
   {
-   "n": 211,
+   "n": 210,
    "units": [
     {
      "work": "korban-haedah",
@@ -9654,7 +9625,7 @@
    ]
   },
   {
-   "n": 212,
+   "n": 211,
    "units": [
     {
      "work": "penei-moshe",
@@ -9700,7 +9671,7 @@
    ]
   },
   {
-   "n": 213,
+   "n": 212,
    "units": [
     {
      "work": "rashi",
@@ -9738,7 +9709,7 @@
    ]
   },
   {
-   "n": 214,
+   "n": 213,
    "units": [
     {
      "work": "penei-moshe",
@@ -9778,7 +9749,7 @@
    ]
   },
   {
-   "n": 215,
+   "n": 214,
    "units": [
     {
      "work": "rashi",
@@ -9819,7 +9790,7 @@
    ]
   },
   {
-   "n": 216,
+   "n": 215,
    "units": [
     {
      "work": "rashi",
@@ -9865,7 +9836,7 @@
    ]
   },
   {
-   "n": 217,
+   "n": 216,
    "units": [
     {
      "work": "korban-haedah",
@@ -9908,7 +9879,7 @@
    ]
   },
   {
-   "n": 218,
+   "n": 217,
    "units": [
     {
      "work": "penei-moshe",
@@ -9952,7 +9923,7 @@
    ]
   },
   {
-   "n": 219,
+   "n": 218,
    "units": [
     {
      "work": "rashi",
@@ -9991,7 +9962,7 @@
    ]
   },
   {
-   "n": 220,
+   "n": 219,
    "units": [
     {
      "work": "rashi",
@@ -10026,7 +9997,7 @@
    ]
   },
   {
-   "n": 221,
+   "n": 220,
    "units": [
     {
      "work": "rashi",
@@ -10070,7 +10041,7 @@
    ]
   },
   {
-   "n": 222,
+   "n": 221,
    "units": [
     {
      "work": "korban-haedah",
@@ -10114,7 +10085,7 @@
    ]
   },
   {
-   "n": 223,
+   "n": 222,
    "units": [
     {
      "work": "rashi",
@@ -10157,7 +10128,7 @@
    ]
   },
   {
-   "n": 224,
+   "n": 223,
    "units": [
     {
      "work": "penei-moshe",
@@ -10204,7 +10175,7 @@
    ]
   },
   {
-   "n": 225,
+   "n": 224,
    "units": [
     {
      "work": "rashi",
@@ -10241,7 +10212,7 @@
    ]
   },
   {
-   "n": 226,
+   "n": 225,
    "units": [
     {
      "work": "korban-haedah",
@@ -10272,7 +10243,7 @@
    ]
   },
   {
-   "n": 227,
+   "n": 226,
    "units": [
     {
      "work": "rashi",
@@ -10316,7 +10287,7 @@
    ]
   },
   {
-   "n": 228,
+   "n": 227,
    "units": [
     {
      "work": "korban-haedah",
@@ -10361,7 +10332,7 @@
    ]
   },
   {
-   "n": 229,
+   "n": 228,
    "units": [
     {
      "work": "korban-haedah",
@@ -10398,7 +10369,7 @@
    ]
   },
   {
-   "n": 230,
+   "n": 229,
    "units": [
     {
      "work": "rashi",
@@ -10437,7 +10408,7 @@
    ]
   },
   {
-   "n": 231,
+   "n": 230,
    "units": [
     {
      "work": "rashi",
@@ -10478,7 +10449,7 @@
    ]
   },
   {
-   "n": 232,
+   "n": 231,
    "units": [
     {
      "work": "rashi",
@@ -10519,7 +10490,7 @@
    ]
   },
   {
-   "n": 233,
+   "n": 232,
    "units": [
     {
      "work": "rashi",
@@ -10560,7 +10531,7 @@
    ]
   },
   {
-   "n": 234,
+   "n": 233,
    "units": [
     {
      "work": "rashi",
@@ -10605,7 +10576,7 @@
    ]
   },
   {
-   "n": 235,
+   "n": 234,
    "units": [
     {
      "work": "penei-moshe",
@@ -10652,7 +10623,7 @@
    ]
   },
   {
-   "n": 236,
+   "n": 235,
    "units": [
     {
      "work": "korban-haedah",
@@ -10699,7 +10670,7 @@
    ]
   },
   {
-   "n": 237,
+   "n": 236,
    "units": [
     {
      "work": "korban-haedah",
@@ -10739,7 +10710,7 @@
    ]
   },
   {
-   "n": 238,
+   "n": 237,
    "units": [
     {
      "work": "rashi",
@@ -10780,7 +10751,7 @@
    ]
   },
   {
-   "n": 239,
+   "n": 238,
    "units": [
     {
      "work": "rashi",
@@ -10825,7 +10796,7 @@
    ]
   },
   {
-   "n": 240,
+   "n": 239,
    "units": [
     {
      "work": "penei-moshe",
@@ -10872,7 +10843,7 @@
    ]
   },
   {
-   "n": 241,
+   "n": 240,
    "units": [
     {
      "work": "korban-haedah",
@@ -10914,7 +10885,7 @@
    ]
   },
   {
-   "n": 242,
+   "n": 241,
    "units": [
     {
      "work": "rashi",
@@ -10953,7 +10924,7 @@
    ]
   },
   {
-   "n": 243,
+   "n": 242,
    "units": [
     {
      "work": "korban-haedah",
@@ -10992,7 +10963,7 @@
    ]
   },
   {
-   "n": 244,
+   "n": 243,
    "units": [
     {
      "work": "rashi",
@@ -11021,7 +10992,7 @@
    ]
   },
   {
-   "n": 245,
+   "n": 244,
    "units": [
     {
      "work": "rashi",
@@ -11067,7 +11038,7 @@
    ]
   },
   {
-   "n": 246,
+   "n": 245,
    "units": [
     {
      "work": "korban-haedah",
@@ -11093,7 +11064,7 @@
    ]
   },
   {
-   "n": 247,
+   "n": 246,
    "units": [
     {
      "work": "penei-moshe",
@@ -11104,7 +11075,7 @@
    ]
   },
   {
-   "n": 248,
+   "n": 247,
    "units": [
     {
      "work": "rashi",
@@ -11145,7 +11116,7 @@
    ]
   },
   {
-   "n": 249,
+   "n": 248,
    "units": [
     {
      "work": "rashi",
@@ -11186,7 +11157,7 @@
    ]
   },
   {
-   "n": 250,
+   "n": 249,
    "units": [
     {
      "work": "rashi",
@@ -11227,7 +11198,7 @@
    ]
   },
   {
-   "n": 251,
+   "n": 250,
    "units": [
     {
      "work": "rashi",
@@ -11268,7 +11239,7 @@
    ]
   },
   {
-   "n": 252,
+   "n": 251,
    "units": [
     {
      "work": "rashi",
@@ -11309,7 +11280,7 @@
    ]
   },
   {
-   "n": 253,
+   "n": 252,
    "units": [
     {
      "work": "rashi",
@@ -11350,7 +11321,7 @@
    ]
   },
   {
-   "n": 254,
+   "n": 253,
    "units": [
     {
      "work": "rashi",
@@ -11391,7 +11362,7 @@
    ]
   },
   {
-   "n": 255,
+   "n": 254,
    "units": [
     {
      "work": "rashi",
@@ -11432,7 +11403,7 @@
    ]
   },
   {
-   "n": 256,
+   "n": 255,
    "units": [
     {
      "work": "rashi",
@@ -11473,7 +11444,7 @@
    ]
   },
   {
-   "n": 257,
+   "n": 256,
    "units": [
     {
      "work": "rashi",
@@ -11508,7 +11479,7 @@
    ]
   },
   {
-   "n": 258,
+   "n": 257,
    "units": [
     {
      "work": "penei-moshe",
@@ -11519,7 +11490,7 @@
    ]
   },
   {
-   "n": 259,
+   "n": 258,
    "units": [
     {
      "work": "rashi",
@@ -11560,7 +11531,7 @@
    ]
   },
   {
-   "n": 260,
+   "n": 259,
    "units": [
     {
      "work": "rashi",
@@ -11601,7 +11572,7 @@
    ]
   },
   {
-   "n": 261,
+   "n": 260,
    "units": [
     {
      "work": "rashi",
@@ -11642,7 +11613,7 @@
    ]
   },
   {
-   "n": 262,
+   "n": 261,
    "units": [
     {
      "work": "rashi",
@@ -11677,7 +11648,7 @@
    ]
   },
   {
-   "n": 263,
+   "n": 262,
    "units": [
     {
      "work": "rashi",
@@ -11712,7 +11683,7 @@
    ]
   },
   {
-   "n": 264,
+   "n": 263,
    "units": [
     {
      "work": "rashi",
@@ -11753,7 +11724,7 @@
    ]
   },
   {
-   "n": 265,
+   "n": 264,
    "units": [
     {
      "work": "rashi",
@@ -11794,7 +11765,7 @@
    ]
   },
   {
-   "n": 266,
+   "n": 265,
    "units": [
     {
      "work": "rashi",
@@ -11829,7 +11800,7 @@
    ]
   },
   {
-   "n": 267,
+   "n": 266,
    "units": [
     {
      "work": "rashi",
@@ -11870,7 +11841,7 @@
    ]
   },
   {
-   "n": 268,
+   "n": 267,
    "units": [
     {
      "work": "rashi",
@@ -11911,7 +11882,7 @@
    ]
   },
   {
-   "n": 269,
+   "n": 268,
    "units": [
     {
      "work": "rashi",
@@ -11928,7 +11899,7 @@
    ]
   },
   {
-   "n": 270,
+   "n": 269,
    "units": [
     {
      "work": "penei-moshe",
@@ -11939,7 +11910,7 @@
    ]
   },
   {
-   "n": 271,
+   "n": 270,
    "units": [
     {
      "work": "rashi",
@@ -11980,7 +11951,7 @@
    ]
   },
   {
-   "n": 272,
+   "n": 271,
    "units": [
     {
      "work": "rashi",
@@ -12021,7 +11992,7 @@
    ]
   },
   {
-   "n": 273,
+   "n": 272,
    "units": [
     {
      "work": "rashi",
@@ -12038,7 +12009,7 @@
    ]
   },
   {
-   "n": 274,
+   "n": 273,
    "units": [
     {
      "work": "rashi",
@@ -12079,7 +12050,7 @@
    ]
   },
   {
-   "n": 275,
+   "n": 274,
    "units": [
     {
      "work": "rashi",
@@ -12124,7 +12095,7 @@
    ]
   },
   {
-   "n": 276,
+   "n": 275,
    "units": [
     {
      "work": "penei-moshe",
@@ -12171,7 +12142,7 @@
    ]
   },
   {
-   "n": 277,
+   "n": 276,
    "units": [
     {
      "work": "korban-haedah",
@@ -12215,7 +12186,7 @@
    ]
   },
   {
-   "n": 278,
+   "n": 277,
    "units": [
     {
      "work": "penei-moshe",
@@ -12261,7 +12232,7 @@
    ]
   },
   {
-   "n": 279,
+   "n": 278,
    "units": [
     {
      "work": "rashi",
@@ -12298,7 +12269,7 @@
    ]
   },
   {
-   "n": 280,
+   "n": 279,
    "units": [
     {
      "work": "penei-moshe",
@@ -12345,7 +12316,7 @@
    ]
   },
   {
-   "n": 281,
+   "n": 280,
    "units": [
     {
      "work": "rashi",
@@ -12388,7 +12359,7 @@
    ]
   },
   {
-   "n": 282,
+   "n": 281,
    "units": [
     {
      "work": "korban-haedah",
@@ -12434,7 +12405,7 @@
    ]
   },
   {
-   "n": 283,
+   "n": 282,
    "units": [
     {
      "work": "korban-haedah",
@@ -12470,7 +12441,7 @@
    ]
   },
   {
-   "n": 284,
+   "n": 283,
    "units": [
     {
      "work": "penei-moshe",
@@ -12516,7 +12487,7 @@
    ]
   },
   {
-   "n": 285,
+   "n": 284,
    "units": [
     {
      "work": "rashi",
@@ -12551,7 +12522,7 @@
    ]
   },
   {
-   "n": 286,
+   "n": 285,
    "units": [
     {
      "work": "rashi",
@@ -12588,7 +12559,7 @@
    ]
   },
   {
-   "n": 287,
+   "n": 286,
    "units": [
     {
      "work": "penei-moshe",
@@ -12635,7 +12606,7 @@
    ]
   },
   {
-   "n": 288,
+   "n": 287,
    "units": [
     {
      "work": "korban-haedah",
@@ -12679,7 +12650,7 @@
    ]
   },
   {
-   "n": 289,
+   "n": 288,
    "units": [
     {
      "work": "rashi",
@@ -12724,7 +12695,7 @@
    ]
   },
   {
-   "n": 290,
+   "n": 289,
    "units": [
     {
      "work": "rashi",
@@ -12768,7 +12739,7 @@
    ]
   },
   {
-   "n": 291,
+   "n": 290,
    "units": [
     {
      "work": "korban-haedah",
@@ -12804,7 +12775,7 @@
    ]
   },
   {
-   "n": 292,
+   "n": 291,
    "units": [
     {
      "work": "rashi",
@@ -12833,7 +12804,7 @@
    ]
   },
   {
-   "n": 293,
+   "n": 292,
    "units": [
     {
      "work": "rashi",
@@ -12862,7 +12833,7 @@
    ]
   },
   {
-   "n": 294,
+   "n": 293,
    "units": [
     {
      "work": "rashi",
@@ -12899,7 +12870,7 @@
    ]
   },
   {
-   "n": 295,
+   "n": 294,
    "units": [
     {
      "work": "korban-haedah",
@@ -12946,7 +12917,7 @@
    ]
   },
   {
-   "n": 296,
+   "n": 295,
    "units": [
     {
      "work": "korban-haedah",
@@ -12986,7 +12957,7 @@
    ]
   },
   {
-   "n": 297,
+   "n": 296,
    "units": [
     {
      "work": "rashi",
@@ -13030,7 +13001,7 @@
    ]
   },
   {
-   "n": 298,
+   "n": 297,
    "units": [
     {
      "work": "rashi",
@@ -13071,7 +13042,7 @@
    ]
   },
   {
-   "n": 299,
+   "n": 298,
    "units": [
     {
      "work": "rashi",
@@ -13116,7 +13087,7 @@
    ]
   },
   {
-   "n": 300,
+   "n": 299,
    "units": [
     {
      "work": "penei-moshe",
@@ -13135,7 +13106,7 @@
    ]
   },
   {
-   "n": 301,
+   "n": 300,
    "units": [
     {
      "work": "rashi",
@@ -13176,7 +13147,7 @@
    ]
   },
   {
-   "n": 302,
+   "n": 301,
    "units": [
     {
      "work": "penei-moshe",
@@ -13223,7 +13194,7 @@
    ]
   },
   {
-   "n": 303,
+   "n": 302,
    "units": [
     {
      "work": "korban-haedah",
@@ -13270,7 +13241,7 @@
    ]
   },
   {
-   "n": 304,
+   "n": 303,
    "units": [
     {
      "work": "korban-haedah",
@@ -13314,7 +13285,7 @@
    ]
   },
   {
-   "n": 305,
+   "n": 304,
    "units": [
     {
      "work": "penei-moshe",
@@ -13360,7 +13331,7 @@
    ]
   },
   {
-   "n": 306,
+   "n": 305,
    "units": [
     {
      "work": "rashi",
@@ -13403,7 +13374,7 @@
    ]
   },
   {
-   "n": 307,
+   "n": 306,
    "units": [
     {
      "work": "penei-moshe",
@@ -13448,7 +13419,7 @@
    ]
   },
   {
-   "n": 308,
+   "n": 307,
    "units": [
     {
      "work": "rashi",
@@ -13493,7 +13464,7 @@
    ]
   },
   {
-   "n": 309,
+   "n": 308,
    "units": [
     {
      "work": "penei-moshe",
@@ -13537,7 +13508,7 @@
    ]
   },
   {
-   "n": 310,
+   "n": 309,
    "units": [
     {
      "work": "penei-moshe",
@@ -13581,7 +13552,7 @@
    ]
   },
   {
-   "n": 311,
+   "n": 310,
    "units": [
     {
      "work": "penei-moshe",
@@ -13607,7 +13578,7 @@
    ]
   },
   {
-   "n": 312,
+   "n": 311,
    "units": [
     {
      "work": "penei-moshe",
@@ -13618,7 +13589,7 @@
    ]
   },
   {
-   "n": 313,
+   "n": 312,
    "units": [
     {
      "work": "rashi",
@@ -13659,7 +13630,7 @@
    ]
   },
   {
-   "n": 314,
+   "n": 313,
    "units": [
     {
      "work": "rashi",
@@ -13700,7 +13671,7 @@
    ]
   },
   {
-   "n": 315,
+   "n": 314,
    "units": [
     {
      "work": "rashi",
@@ -13735,7 +13706,7 @@
    ]
   },
   {
-   "n": 316,
+   "n": 315,
    "units": [
     {
      "work": "rashi",
@@ -13776,7 +13747,7 @@
    ]
   },
   {
-   "n": 317,
+   "n": 316,
    "units": [
     {
      "work": "rashi",
@@ -13817,7 +13788,7 @@
    ]
   },
   {
-   "n": 318,
+   "n": 317,
    "units": [
     {
      "work": "rashi",
@@ -13858,7 +13829,7 @@
    ]
   },
   {
-   "n": 319,
+   "n": 318,
    "units": [
     {
      "work": "rashi",
@@ -13869,7 +13840,7 @@
    ]
   },
   {
-   "n": 320,
+   "n": 319,
    "units": [
     {
      "work": "penei-moshe",
@@ -13880,7 +13851,7 @@
    ]
   },
   {
-   "n": 321,
+   "n": 320,
    "units": [
     {
      "work": "rashi",
@@ -13915,7 +13886,7 @@
    ]
   },
   {
-   "n": 322,
+   "n": 321,
    "units": [
     {
      "work": "rashi",
@@ -13926,7 +13897,7 @@
    ]
   },
   {
-   "n": 323,
+   "n": 322,
    "units": [
     {
      "work": "rashi",
@@ -13967,7 +13938,7 @@
    ]
   },
   {
-   "n": 324,
+   "n": 323,
    "units": [
     {
      "work": "rashi",
@@ -14008,7 +13979,7 @@
    ]
   },
   {
-   "n": 325,
+   "n": 324,
    "units": [
     {
      "work": "rashi",
@@ -14049,7 +14020,7 @@
    ]
   },
   {
-   "n": 326,
+   "n": 325,
    "units": [
     {
      "work": "rashi",
@@ -14090,7 +14061,7 @@
    ]
   },
   {
-   "n": 327,
+   "n": 326,
    "units": [
     {
      "work": "rashi",
@@ -14131,7 +14102,7 @@
    ]
   },
   {
-   "n": 328,
+   "n": 327,
    "units": [
     {
      "work": "rashi",
@@ -14172,7 +14143,7 @@
    ]
   },
   {
-   "n": 329,
+   "n": 328,
    "units": [
     {
      "work": "rashi",
@@ -14213,7 +14184,7 @@
    ]
   },
   {
-   "n": 330,
+   "n": 329,
    "units": [
     {
      "work": "rashi",
@@ -14254,7 +14225,7 @@
    ]
   },
   {
-   "n": 331,
+   "n": 330,
    "units": [
     {
      "work": "rashi",
@@ -14295,7 +14266,7 @@
    ]
   },
   {
-   "n": 332,
+   "n": 331,
    "units": [
     {
      "work": "rashi",
@@ -14330,7 +14301,7 @@
    ]
   },
   {
-   "n": 333,
+   "n": 332,
    "units": [
     {
      "work": "rashi",
@@ -14371,7 +14342,7 @@
    ]
   },
   {
-   "n": 334,
+   "n": 333,
    "units": [
     {
      "work": "rashi",
@@ -14412,7 +14383,7 @@
    ]
   },
   {
-   "n": 335,
+   "n": 334,
    "units": [
     {
      "work": "rashi",
@@ -14453,7 +14424,7 @@
    ]
   },
   {
-   "n": 336,
+   "n": 335,
    "units": [
     {
      "work": "rashi",
@@ -14494,7 +14465,7 @@
    ]
   },
   {
-   "n": 337,
+   "n": 336,
    "units": [
     {
      "work": "rashi",
@@ -14535,7 +14506,7 @@
    ]
   },
   {
-   "n": 338,
+   "n": 337,
    "units": [
     {
      "work": "rashi",
@@ -14576,7 +14547,7 @@
    ]
   },
   {
-   "n": 339,
+   "n": 338,
    "units": [
     {
      "work": "rashi",
@@ -14611,7 +14582,7 @@
    ]
   },
   {
-   "n": 340,
+   "n": 339,
    "units": [
     {
      "work": "rashi",
@@ -14652,7 +14623,7 @@
    ]
   },
   {
-   "n": 341,
+   "n": 340,
    "units": [
     {
      "work": "rashi",
@@ -14693,7 +14664,7 @@
    ]
   },
   {
-   "n": 342,
+   "n": 341,
    "units": [
     {
      "work": "rashi",
@@ -14704,7 +14675,7 @@
    ]
   },
   {
-   "n": 343,
+   "n": 342,
    "units": [
     {
      "work": "rashi",
@@ -14745,7 +14716,7 @@
    ]
   },
   {
-   "n": 344,
+   "n": 343,
    "units": [
     {
      "work": "rashi",
@@ -14780,7 +14751,7 @@
    ]
   },
   {
-   "n": 345,
+   "n": 344,
    "units": [
     {
      "work": "rashi",
@@ -14815,7 +14786,7 @@
    ]
   },
   {
-   "n": 346,
+   "n": 345,
    "units": [
     {
      "work": "rashi",
@@ -14850,7 +14821,7 @@
    ]
   },
   {
-   "n": 347,
+   "n": 346,
    "units": [
     {
      "work": "rashi",
@@ -14879,7 +14850,7 @@
    ]
   },
   {
-   "n": 348,
+   "n": 347,
    "units": [
     {
      "work": "rashi",
@@ -14914,7 +14885,7 @@
    ]
   },
   {
-   "n": 349,
+   "n": 348,
    "units": [
     {
      "work": "rashi",
@@ -14955,7 +14926,7 @@
    ]
   },
   {
-   "n": 350,
+   "n": 349,
    "units": [
     {
      "work": "rashi",
@@ -14990,7 +14961,7 @@
    ]
   },
   {
-   "n": 351,
+   "n": 350,
    "units": [
     {
      "work": "rashi",
@@ -15025,7 +14996,7 @@
    ]
   },
   {
-   "n": 352,
+   "n": 351,
    "units": [
     {
      "work": "rashi",
@@ -15066,7 +15037,7 @@
    ]
   },
   {
-   "n": 353,
+   "n": 352,
    "units": [
     {
      "work": "rashi",
@@ -15107,7 +15078,7 @@
    ]
   },
   {
-   "n": 354,
+   "n": 353,
    "units": [
     {
      "work": "rashi",
@@ -15142,7 +15113,7 @@
    ]
   },
   {
-   "n": 355,
+   "n": 354,
    "units": [
     {
      "work": "rashi",
@@ -15171,7 +15142,7 @@
    ]
   },
   {
-   "n": 356,
+   "n": 355,
    "units": [
     {
      "work": "rashi",
@@ -15368,8 +15339,8 @@
    "sunday": "2027-03-14",
    "shabbat": "2027-03-20",
    "dafim": "Kinnim 24–25 · Tamid 26–30",
-   "due_open": 1,
-   "cumulative": 1
+   "due_open": 0,
+   "cumulative": 0
   },
   {
    "band": "Tzav 5787",
@@ -15377,7 +15348,7 @@
    "shabbat": "2027-03-27",
    "dafim": "Tamid 31–33 · Middot 34–37",
    "due_open": 0,
-   "cumulative": 1
+   "cumulative": 0
   },
   {
    "band": "Shemini 5787",
@@ -15385,7 +15356,7 @@
    "shabbat": "2027-04-03",
    "dafim": "Niddah 2–8",
    "due_open": 600,
-   "cumulative": 601
+   "cumulative": 600
   },
   {
    "band": "Tazria 5787",
@@ -15393,7 +15364,7 @@
    "shabbat": "2027-04-10",
    "dafim": "Niddah 9–15",
    "due_open": 0,
-   "cumulative": 601
+   "cumulative": 600
   },
   {
    "band": "Metzora 5787",
@@ -15401,7 +15372,7 @@
    "shabbat": "2027-04-17",
    "dafim": "Niddah 16–22",
    "due_open": 0,
-   "cumulative": 601
+   "cumulative": 600
   },
   {
    "band": "Shabbat Pesach 5787",
@@ -15409,7 +15380,7 @@
    "shabbat": "2027-04-24",
    "dafim": "Niddah 23–29",
    "due_open": 0,
-   "cumulative": 601
+   "cumulative": 600
   },
   {
    "band": "Acharei Mot 5787",
@@ -15417,7 +15388,7 @@
    "shabbat": "2027-05-01",
    "dafim": "Niddah 30–36",
    "due_open": 0,
-   "cumulative": 601
+   "cumulative": 600
   },
   {
    "band": "Kedoshim 5787",
@@ -15425,7 +15396,7 @@
    "shabbat": "2027-05-08",
    "dafim": "Niddah 37–43",
    "due_open": 0,
-   "cumulative": 601
+   "cumulative": 600
   },
   {
    "band": "Emor 5787",
@@ -15433,7 +15404,7 @@
    "shabbat": "2027-05-15",
    "dafim": "Niddah 44–50",
    "due_open": 0,
-   "cumulative": 601
+   "cumulative": 600
   },
   {
    "band": "Behar 5787",
@@ -15441,7 +15412,7 @@
    "shabbat": "2027-05-22",
    "dafim": "Niddah 51–57",
    "due_open": 0,
-   "cumulative": 601
+   "cumulative": 600
   },
   {
    "band": "Bechukotai 5787",
@@ -15449,7 +15420,7 @@
    "shabbat": "2027-05-29",
    "dafim": "Niddah 58–64",
    "due_open": 0,
-   "cumulative": 601
+   "cumulative": 600
   },
   {
    "band": "Bamidbar 5787",
@@ -15457,7 +15428,7 @@
    "shabbat": "2027-06-05",
    "dafim": "Niddah 65–71",
    "due_open": 0,
-   "cumulative": 601
+   "cumulative": 600
   },
   {
    "band": "Shabbat Shavuos 5787",
@@ -15465,7 +15436,7 @@
    "shabbat": "2027-06-12",
    "dafim": "Niddah 72–73 · Berakhot 2–6",
    "due_open": 2066,
-   "cumulative": 2667
+   "cumulative": 2666
   },
   {
    "band": "Nasso 5787",
@@ -15473,7 +15444,7 @@
    "shabbat": "2027-06-19",
    "dafim": "Berakhot 7–13",
    "due_open": 0,
-   "cumulative": 2667
+   "cumulative": 2666
   },
   {
    "band": "Behaalotcha 5787",
@@ -15481,7 +15452,7 @@
    "shabbat": "2027-06-26",
    "dafim": "Berakhot 14–20",
    "due_open": 0,
-   "cumulative": 2667
+   "cumulative": 2666
   },
   {
    "band": "Shelach 5787",
@@ -15489,7 +15460,7 @@
    "shabbat": "2027-07-03",
    "dafim": "Berakhot 21–27",
    "due_open": 0,
-   "cumulative": 2667
+   "cumulative": 2666
   },
   {
    "band": "Korach 5787",
@@ -15497,7 +15468,7 @@
    "shabbat": "2027-07-10",
    "dafim": "Berakhot 28–34",
    "due_open": 0,
-   "cumulative": 2667
+   "cumulative": 2666
   },
   {
    "band": "Chukat-Balak 5787",
@@ -15505,7 +15476,7 @@
    "shabbat": "2027-07-17",
    "dafim": "Berakhot 35–41",
    "due_open": 0,
-   "cumulative": 2667
+   "cumulative": 2666
   },
   {
    "band": "Pinchas 5787",
@@ -15513,7 +15484,7 @@
    "shabbat": "2027-07-24",
    "dafim": "Berakhot 42–48",
    "due_open": 0,
-   "cumulative": 2667
+   "cumulative": 2666
   },
   {
    "band": "Matot-Masei 5787",
@@ -15521,7 +15492,7 @@
    "shabbat": "2027-07-31",
    "dafim": "Berakhot 49–55",
    "due_open": 0,
-   "cumulative": 2667
+   "cumulative": 2666
   },
   {
    "band": "Devarim 5787",
@@ -15529,7 +15500,7 @@
    "shabbat": "2027-08-07",
    "dafim": "Berakhot 56–62",
    "due_open": 0,
-   "cumulative": 2667
+   "cumulative": 2666
   },
   {
    "band": "Vaetchanan 5787",
@@ -15537,7 +15508,7 @@
    "shabbat": "2027-08-14",
    "dafim": "Berakhot 63–64 · Shabbat 2–6",
    "due_open": 1177,
-   "cumulative": 3844
+   "cumulative": 3843
   },
   {
    "band": "Eikev 5787",
@@ -15545,7 +15516,7 @@
    "shabbat": "2027-08-21",
    "dafim": "Shabbat 7–13",
    "due_open": 0,
-   "cumulative": 3844
+   "cumulative": 3843
   },
   {
    "band": "Reeh 5787",
@@ -15553,7 +15524,7 @@
    "shabbat": "2027-08-28",
    "dafim": "Shabbat 14–20",
    "due_open": 572,
-   "cumulative": 4416
+   "cumulative": 4415
   },
   {
    "band": "Shoftim 5787",
@@ -15561,7 +15532,7 @@
    "shabbat": "2027-09-04",
    "dafim": "Shabbat 21–27",
    "due_open": 0,
-   "cumulative": 4416
+   "cumulative": 4415
   },
   {
    "band": "Ki Tetzei 5787",
@@ -15569,7 +15540,7 @@
    "shabbat": "2027-09-11",
    "dafim": "Shabbat 28–34",
    "due_open": 0,
-   "cumulative": 4416
+   "cumulative": 4415
   },
   {
    "band": "Ki Tavo 5787",
@@ -15577,7 +15548,7 @@
    "shabbat": "2027-09-18",
    "dafim": "Shabbat 35–41",
    "due_open": 660,
-   "cumulative": 5076
+   "cumulative": 5075
   },
   {
    "band": "Nitzavim-Vayelech 5787",
@@ -15585,7 +15556,7 @@
    "shabbat": "2027-09-25",
    "dafim": "Shabbat 42–48",
    "due_open": 252,
-   "cumulative": 5328
+   "cumulative": 5327
   },
   {
    "band": "Shabbat Rosh Hashana 5788",
@@ -15593,7 +15564,7 @@
    "shabbat": "2027-10-02",
    "dafim": "Shabbat 49–55",
    "due_open": 246,
-   "cumulative": 5574
+   "cumulative": 5573
   },
   {
    "band": "Haazinu 5788",
@@ -15601,7 +15572,7 @@
    "shabbat": "2027-10-09",
    "dafim": "Shabbat 56–62",
    "due_open": 750,
-   "cumulative": 6324
+   "cumulative": 6323
   },
   {
    "band": "Shabbat Succos 5788",
@@ -15609,7 +15580,7 @@
    "shabbat": "2027-10-16",
    "dafim": "Shabbat 63–69",
    "due_open": 1165,
-   "cumulative": 7489
+   "cumulative": 7488
   },
   {
    "band": "Shabbat Shmini Atzeres 5788",
@@ -15617,7 +15588,7 @@
    "shabbat": "2027-10-23",
    "dafim": "Shabbat 70–76",
    "due_open": 368,
-   "cumulative": 7857
+   "cumulative": 7856
   },
   {
    "band": "Bereshit 5788",
@@ -15625,7 +15596,7 @@
    "shabbat": "2027-10-30",
    "dafim": "Shabbat 77–83",
    "due_open": 359,
-   "cumulative": 8216
+   "cumulative": 8215
   },
   {
    "band": "Noach 5788",
@@ -15633,7 +15604,7 @@
    "shabbat": "2027-11-06",
    "dafim": "Shabbat 84–90",
    "due_open": 229,
-   "cumulative": 8445
+   "cumulative": 8444
   },
   {
    "band": "Lech Lecha 5788",
@@ -15641,7 +15612,7 @@
    "shabbat": "2027-11-13",
    "dafim": "Shabbat 91–97",
    "due_open": 254,
-   "cumulative": 8699
+   "cumulative": 8698
   },
   {
    "band": "Vayera 5788",
@@ -15649,7 +15620,7 @@
    "shabbat": "2027-11-20",
    "dafim": "Shabbat 98–104",
    "due_open": 327,
-   "cumulative": 9026
+   "cumulative": 9025
   },
   {
    "band": "Chayei Sara 5788",
@@ -15657,7 +15628,7 @@
    "shabbat": "2027-11-27",
    "dafim": "Shabbat 105–111",
    "due_open": 751,
-   "cumulative": 9777
+   "cumulative": 9776
   },
   {
    "band": "Toldot 5788",
@@ -15665,7 +15636,7 @@
    "shabbat": "2027-12-04",
    "dafim": "Shabbat 112–118",
    "due_open": 297,
-   "cumulative": 10074
+   "cumulative": 10073
   },
   {
    "band": "Vayetzei 5788",
@@ -15673,7 +15644,7 @@
    "shabbat": "2027-12-11",
    "dafim": "Shabbat 119–125",
    "due_open": 246,
-   "cumulative": 10320
+   "cumulative": 10319
   },
   {
    "band": "Vayishlach 5788",
@@ -15681,7 +15652,7 @@
    "shabbat": "2027-12-18",
    "dafim": "Shabbat 126–132",
    "due_open": 507,
-   "cumulative": 10827
+   "cumulative": 10826
   },
   {
    "band": "Vayeshev 5788",
@@ -15689,7 +15660,7 @@
    "shabbat": "2027-12-25",
    "dafim": "Shabbat 133–139",
    "due_open": 243,
-   "cumulative": 11070
+   "cumulative": 11069
   },
   {
    "band": "Miketz 5788",
@@ -15697,7 +15668,7 @@
    "shabbat": "2028-01-01",
    "dafim": "Shabbat 140–146",
    "due_open": 0,
-   "cumulative": 11070
+   "cumulative": 11069
   },
   {
    "band": "Vayigash 5788",
@@ -15705,7 +15676,7 @@
    "shabbat": "2028-01-08",
    "dafim": "Shabbat 147–153",
    "due_open": 0,
-   "cumulative": 11070
+   "cumulative": 11069
   },
   {
    "band": "Vayechi 5788",
@@ -15713,7 +15684,7 @@
    "shabbat": "2028-01-15",
    "dafim": "Shabbat 154–157 · Eruvin 2–4",
    "due_open": 883,
-   "cumulative": 11953
+   "cumulative": 11952
   },
   {
    "band": "Shemot 5788",
@@ -15721,7 +15692,7 @@
    "shabbat": "2028-01-22",
    "dafim": "Eruvin 5–11",
    "due_open": 0,
-   "cumulative": 11953
+   "cumulative": 11952
   },
   {
    "band": "Vaera 5788",
@@ -15729,7 +15700,7 @@
    "shabbat": "2028-01-29",
    "dafim": "Eruvin 12–18",
    "due_open": 353,
-   "cumulative": 12306
+   "cumulative": 12305
   },
   {
    "band": "Bo 5788",
@@ -15737,7 +15708,7 @@
    "shabbat": "2028-02-05",
    "dafim": "Eruvin 19–25",
    "due_open": 0,
-   "cumulative": 12306
+   "cumulative": 12305
   },
   {
    "band": "Beshalach 5788",
@@ -15745,7 +15716,7 @@
    "shabbat": "2028-02-12",
    "dafim": "Eruvin 26–32",
    "due_open": 591,
-   "cumulative": 12897
+   "cumulative": 12896
   },
   {
    "band": "Yitro 5788",
@@ -15753,7 +15724,7 @@
    "shabbat": "2028-02-19",
    "dafim": "Eruvin 33–39",
    "due_open": 0,
-   "cumulative": 12897
+   "cumulative": 12896
   },
   {
    "band": "Mishpatim 5788",
@@ -15761,7 +15732,7 @@
    "shabbat": "2028-02-26",
    "dafim": "Eruvin 40–46",
    "due_open": 287,
-   "cumulative": 13184
+   "cumulative": 13183
   },
   {
    "band": "Terumah 5788",
@@ -15769,7 +15740,7 @@
    "shabbat": "2028-03-04",
    "dafim": "Eruvin 47–53",
    "due_open": 471,
-   "cumulative": 13655
+   "cumulative": 13654
   },
   {
    "band": "Tetzaveh 5788",
@@ -15777,7 +15748,7 @@
    "shabbat": "2028-03-11",
    "dafim": "Eruvin 54–60",
    "due_open": 0,
-   "cumulative": 13655
+   "cumulative": 13654
   },
   {
    "band": "Ki Tisa 5788",
@@ -15785,7 +15756,7 @@
    "shabbat": "2028-03-18",
    "dafim": "Eruvin 61–67",
    "due_open": 517,
-   "cumulative": 14172
+   "cumulative": 14171
   },
   {
    "band": "Vayakhel-Pekudei 5788",
@@ -15793,7 +15764,7 @@
    "shabbat": "2028-03-25",
    "dafim": "Eruvin 68–74",
    "due_open": 0,
-   "cumulative": 14172
+   "cumulative": 14171
   },
   {
    "band": "Vayikra 5788",
@@ -15801,7 +15772,7 @@
    "shabbat": "2028-04-01",
    "dafim": "Eruvin 75–81",
    "due_open": 379,
-   "cumulative": 14551
+   "cumulative": 14550
   },
   {
    "band": "Tzav 5788",
@@ -15809,7 +15780,7 @@
    "shabbat": "2028-04-08",
    "dafim": "Eruvin 82–88",
    "due_open": 403,
-   "cumulative": 14954
+   "cumulative": 14953
   },
   {
    "band": "Shabbat Pesach 5788",
@@ -15817,7 +15788,7 @@
    "shabbat": "2028-04-15",
    "dafim": "Eruvin 89–95",
    "due_open": 775,
-   "cumulative": 15729
+   "cumulative": 15728
   },
   {
    "band": "Shemini 5788",
@@ -15825,7 +15796,7 @@
    "shabbat": "2028-04-22",
    "dafim": "Eruvin 96–102",
    "due_open": 0,
-   "cumulative": 15729
+   "cumulative": 15728
   },
   {
    "band": "Tazria-Metzora 5788",
@@ -15833,7 +15804,7 @@
    "shabbat": "2028-04-29",
    "dafim": "Eruvin 103–105 · Pesachim 2–5",
    "due_open": 690,
-   "cumulative": 16419
+   "cumulative": 16418
   },
   {
    "band": "Acharei Mot-Kedoshim 5788",
@@ -15841,7 +15812,7 @@
    "shabbat": "2028-05-06",
    "dafim": "Pesachim 6–12",
    "due_open": 0,
-   "cumulative": 16419
+   "cumulative": 16418
   },
   {
    "band": "Emor 5788",
@@ -15849,7 +15820,7 @@
    "shabbat": "2028-05-13",
    "dafim": "Pesachim 13–19",
    "due_open": 0,
-   "cumulative": 16419
+   "cumulative": 16418
   },
   {
    "band": "Behar-Bechukotai 5788",
@@ -15857,7 +15828,7 @@
    "shabbat": "2028-05-20",
    "dafim": "Pesachim 20–26",
    "due_open": 670,
-   "cumulative": 17089
+   "cumulative": 17088
   },
   {
    "band": "Bamidbar 5788",
@@ -15865,7 +15836,7 @@
    "shabbat": "2028-05-27",
    "dafim": "Pesachim 27–33",
    "due_open": 0,
-   "cumulative": 17089
+   "cumulative": 17088
   },
   {
    "band": "Nasso 5788",
@@ -15873,7 +15844,7 @@
    "shabbat": "2028-06-03",
    "dafim": "Pesachim 34–40",
    "due_open": 0,
-   "cumulative": 17089
+   "cumulative": 17088
   },
   {
    "band": "Behaalotcha 5788",
@@ -15881,7 +15852,7 @@
    "shabbat": "2028-06-10",
    "dafim": "Pesachim 41–47",
    "due_open": 417,
-   "cumulative": 17506
+   "cumulative": 17505
   },
   {
    "band": "Shelach 5788",
@@ -15889,7 +15860,7 @@
    "shabbat": "2028-06-17",
    "dafim": "Pesachim 48–54",
    "due_open": 511,
-   "cumulative": 18017
+   "cumulative": 18016
   },
   {
    "band": "Korach 5788",
@@ -15897,7 +15868,7 @@
    "shabbat": "2028-06-24",
    "dafim": "Pesachim 55–61",
    "due_open": 653,
-   "cumulative": 18670
+   "cumulative": 18669
   },
   {
    "band": "Chukat 5788",
@@ -15905,7 +15876,7 @@
    "shabbat": "2028-07-01",
    "dafim": "Pesachim 62–68",
    "due_open": 481,
-   "cumulative": 19151
+   "cumulative": 19150
   },
   {
    "band": "Balak 5788",
@@ -15913,7 +15884,7 @@
    "shabbat": "2028-07-08",
    "dafim": "Pesachim 69–75",
    "due_open": 907,
-   "cumulative": 20058
+   "cumulative": 20057
   },
   {
    "band": "Pinchas 5788",
@@ -15921,7 +15892,7 @@
    "shabbat": "2028-07-15",
    "dafim": "Pesachim 76–82",
    "due_open": 0,
-   "cumulative": 20058
+   "cumulative": 20057
   },
   {
    "band": "Matot-Masei 5788",
@@ -15929,7 +15900,7 @@
    "shabbat": "2028-07-22",
    "dafim": "Pesachim 83–89",
    "due_open": 463,
-   "cumulative": 20521
+   "cumulative": 20520
   },
   {
    "band": "Devarim 5788",
@@ -15937,7 +15908,7 @@
    "shabbat": "2028-07-29",
    "dafim": "Pesachim 90–96",
    "due_open": 386,
-   "cumulative": 20907
+   "cumulative": 20906
   },
   {
    "band": "Vaetchanan 5788",
@@ -15945,7 +15916,7 @@
    "shabbat": "2028-08-05",
    "dafim": "Pesachim 97–103",
    "due_open": 310,
-   "cumulative": 21217
+   "cumulative": 21216
   },
   {
    "band": "Eikev 5788",
@@ -15953,7 +15924,7 @@
    "shabbat": "2028-08-12",
    "dafim": "Pesachim 104–110",
    "due_open": 0,
-   "cumulative": 21217
+   "cumulative": 21216
   },
   {
    "band": "Reeh 5788",
@@ -15961,7 +15932,7 @@
    "shabbat": "2028-08-19",
    "dafim": "Pesachim 111–117",
    "due_open": 0,
-   "cumulative": 21217
+   "cumulative": 21216
   },
   {
    "band": "Shoftim 5788",
@@ -15969,7 +15940,7 @@
    "shabbat": "2028-08-26",
    "dafim": "Pesachim 118–121 · Shekalim 2–4",
    "due_open": 0,
-   "cumulative": 21217
+   "cumulative": 21216
   },
   {
    "band": "Ki Tetzei 5788",
@@ -15977,7 +15948,7 @@
    "shabbat": "2028-09-02",
    "dafim": "Shekalim 5–11",
    "due_open": 0,
-   "cumulative": 21217
+   "cumulative": 21216
   },
   {
    "band": "Ki Tavo 5788",
@@ -15985,7 +15956,7 @@
    "shabbat": "2028-09-09",
    "dafim": "Shekalim 12–18",
    "due_open": 0,
-   "cumulative": 21217
+   "cumulative": 21216
   },
   {
    "band": "Nitzavim-Vayelech 5788",
@@ -15993,7 +15964,7 @@
    "shabbat": "2028-09-16",
    "dafim": "Shekalim 19–22 · Yoma 2–4",
    "due_open": 577,
-   "cumulative": 21794
+   "cumulative": 21793
   },
   {
    "band": "Haazinu 5789",
@@ -16001,7 +15972,7 @@
    "shabbat": "2028-09-23",
    "dafim": "Yoma 5–11",
    "due_open": 0,
-   "cumulative": 21794
+   "cumulative": 21793
   },
   {
    "band": "Shabbat Yom Kippur 5789",
@@ -16009,7 +15980,7 @@
    "shabbat": "2028-09-30",
    "dafim": "Yoma 12–18",
    "due_open": 0,
-   "cumulative": 21794
+   "cumulative": 21793
   },
   {
    "band": "Shabbat Succos 5789",
@@ -16017,7 +15988,7 @@
    "shabbat": "2028-10-07",
    "dafim": "Yoma 19–25",
    "due_open": 450,
-   "cumulative": 22244
+   "cumulative": 22243
   },
   {
    "band": "Bereshit 5789",
@@ -16025,7 +15996,7 @@
    "shabbat": "2028-10-14",
    "dafim": "Yoma 26–32",
    "due_open": 540,
-   "cumulative": 22784
+   "cumulative": 22783
   },
   {
    "band": "Noach 5789",
@@ -16033,7 +16004,7 @@
    "shabbat": "2028-10-21",
    "dafim": "Yoma 33–39",
    "due_open": 399,
-   "cumulative": 23183
+   "cumulative": 23182
   },
   {
    "band": "Lech Lecha 5789",
@@ -16041,7 +16012,7 @@
    "shabbat": "2028-10-28",
    "dafim": "Yoma 40–46",
    "due_open": 0,
-   "cumulative": 23183
+   "cumulative": 23182
   },
   {
    "band": "Vayera 5789",
@@ -16049,7 +16020,7 @@
    "shabbat": "2028-11-04",
    "dafim": "Yoma 47–53",
    "due_open": 577,
-   "cumulative": 23760
+   "cumulative": 23759
   },
   {
    "band": "Chayei Sara 5789",
@@ -16057,7 +16028,7 @@
    "shabbat": "2028-11-11",
    "dafim": "Yoma 54–60",
    "due_open": 0,
-   "cumulative": 23760
+   "cumulative": 23759
   },
   {
    "band": "Toldot 5789",
@@ -16065,7 +16036,7 @@
    "shabbat": "2028-11-18",
    "dafim": "Yoma 61–67",
    "due_open": 329,
-   "cumulative": 24089
+   "cumulative": 24088
   },
   {
    "band": "Vayetzei 5789",
@@ -16073,7 +16044,7 @@
    "shabbat": "2028-11-25",
    "dafim": "Yoma 68–74",
    "due_open": 588,
-   "cumulative": 24677
+   "cumulative": 24676
   },
   {
    "band": "Vayishlach 5789",
@@ -16081,7 +16052,7 @@
    "shabbat": "2028-12-02",
    "dafim": "Yoma 75–81",
    "due_open": 0,
-   "cumulative": 24677
+   "cumulative": 24676
   },
   {
    "band": "Vayeshev 5789",
@@ -16089,15 +16060,15 @@
    "shabbat": "2028-12-09",
    "dafim": "Yoma 82–88",
    "due_open": 0,
-   "cumulative": 24677
+   "cumulative": 24676
   },
   {
    "band": "Miketz 5789",
    "sunday": "2028-12-10",
    "shabbat": "2028-12-16",
    "dafim": "Sukkah 2–8",
-   "due_open": 825,
-   "cumulative": 25502
+   "due_open": 624,
+   "cumulative": 25300
   },
   {
    "band": "Vayigash 5789",
@@ -16105,7 +16076,7 @@
    "shabbat": "2028-12-23",
    "dafim": "Sukkah 9–15",
    "due_open": 289,
-   "cumulative": 25791
+   "cumulative": 25589
   },
   {
    "band": "Vayechi 5789",
@@ -16113,7 +16084,7 @@
    "shabbat": "2028-12-30",
    "dafim": "Sukkah 16–22",
    "due_open": 615,
-   "cumulative": 26406
+   "cumulative": 26204
   },
   {
    "band": "Shemot 5789",
@@ -16121,7 +16092,7 @@
    "shabbat": "2029-01-06",
    "dafim": "Sukkah 23–29",
    "due_open": 744,
-   "cumulative": 27150
+   "cumulative": 26948
   },
   {
    "band": "Vaera 5789",
@@ -16129,7 +16100,7 @@
    "shabbat": "2029-01-13",
    "dafim": "Sukkah 30–36",
    "due_open": 370,
-   "cumulative": 27520
+   "cumulative": 27318
   },
   {
    "band": "Bo 5789",
@@ -16137,7 +16108,7 @@
    "shabbat": "2029-01-20",
    "dafim": "Sukkah 37–43",
    "due_open": 624,
-   "cumulative": 28144
+   "cumulative": 27942
   },
   {
    "band": "Beshalach 5789",
@@ -16145,7 +16116,7 @@
    "shabbat": "2029-01-27",
    "dafim": "Sukkah 44–50",
    "due_open": 774,
-   "cumulative": 28918
+   "cumulative": 28716
   },
   {
    "band": "Yitro 5789",
@@ -16153,7 +16124,7 @@
    "shabbat": "2029-02-03",
    "dafim": "Sukkah 51–56 · Beitzah 2",
    "due_open": 1042,
-   "cumulative": 29960
+   "cumulative": 29758
   },
   {
    "band": "Mishpatim 5789",
@@ -16161,7 +16132,7 @@
    "shabbat": "2029-02-10",
    "dafim": "Beitzah 3–9",
    "due_open": 275,
-   "cumulative": 30235
+   "cumulative": 30033
   },
   {
    "band": "Terumah 5789",
@@ -16169,7 +16140,7 @@
    "shabbat": "2029-02-17",
    "dafim": "Beitzah 10–16",
    "due_open": 790,
-   "cumulative": 31025
+   "cumulative": 30823
   },
   {
    "band": "Tetzaveh 5789",
@@ -16177,7 +16148,7 @@
    "shabbat": "2029-02-24",
    "dafim": "Beitzah 17–23",
    "due_open": 527,
-   "cumulative": 31552
+   "cumulative": 31350
   },
   {
    "band": "Ki Tisa 5789",
@@ -16185,7 +16156,7 @@
    "shabbat": "2029-03-03",
    "dafim": "Beitzah 24–30",
    "due_open": 750,
-   "cumulative": 32302
+   "cumulative": 32100
   },
   {
    "band": "Vayakhel-Pekudei 5789",
@@ -16193,7 +16164,7 @@
    "shabbat": "2029-03-10",
    "dafim": "Beitzah 31–37",
    "due_open": 725,
-   "cumulative": 33027
+   "cumulative": 32825
   },
   {
    "band": "Vayikra 5789",
@@ -16201,7 +16172,7 @@
    "shabbat": "2029-03-17",
    "dafim": "Beitzah 38–40 · Rosh Hashanah 2–5",
    "due_open": 936,
-   "cumulative": 33963
+   "cumulative": 33761
   },
   {
    "band": "Tzav 5789",
@@ -16209,7 +16180,7 @@
    "shabbat": "2029-03-24",
    "dafim": "Rosh Hashanah 6–12",
    "due_open": 298,
-   "cumulative": 34261
+   "cumulative": 34059
   },
   {
    "band": "Shabbat Pesach 5789",
@@ -16217,7 +16188,7 @@
    "shabbat": "2029-03-31",
    "dafim": "Rosh Hashanah 13–19",
    "due_open": 233,
-   "cumulative": 34494
+   "cumulative": 34292
   },
   {
    "band": "Shabbat Pesach 5789",
@@ -16225,7 +16196,7 @@
    "shabbat": "2029-04-07",
    "dafim": "Rosh Hashanah 20–26",
    "due_open": 994,
-   "cumulative": 35488
+   "cumulative": 35286
   },
   {
    "band": "Shemini 5789",
@@ -16233,7 +16204,7 @@
    "shabbat": "2029-04-14",
    "dafim": "Rosh Hashanah 27–33",
    "due_open": 488,
-   "cumulative": 35976
+   "cumulative": 35774
   },
   {
    "band": "Tazria-Metzora 5789",
@@ -16241,7 +16212,7 @@
    "shabbat": "2029-04-21",
    "dafim": "Rosh Hashanah 34–35 · Taanit 2–6",
    "due_open": 986,
-   "cumulative": 36962
+   "cumulative": 36760
   },
   {
    "band": "Acharei Mot-Kedoshim 5789",
@@ -16249,7 +16220,7 @@
    "shabbat": "2029-04-28",
    "dafim": "Taanit 7–13",
    "due_open": 317,
-   "cumulative": 37279
+   "cumulative": 37077
   },
   {
    "band": "Emor 5789",
@@ -16257,7 +16228,7 @@
    "shabbat": "2029-05-05",
    "dafim": "Taanit 14–20",
    "due_open": 1272,
-   "cumulative": 38551
+   "cumulative": 38349
   },
   {
    "band": "Behar-Bechukotai 5789",
@@ -16265,7 +16236,7 @@
    "shabbat": "2029-05-12",
    "dafim": "Taanit 21–27",
    "due_open": 1120,
-   "cumulative": 39671
+   "cumulative": 39469
   },
   {
    "band": "Bamidbar 5789",
@@ -16273,7 +16244,7 @@
    "shabbat": "2029-05-19",
    "dafim": "Taanit 28–31 · Megillah 2–4",
    "due_open": 1647,
-   "cumulative": 41318
+   "cumulative": 41116
   },
   {
    "band": "Nasso 5789",
@@ -16281,7 +16252,7 @@
    "shabbat": "2029-05-26",
    "dafim": "Megillah 5–11",
    "due_open": 263,
-   "cumulative": 41581
+   "cumulative": 41379
   },
   {
    "band": "Behaalotcha 5789",
@@ -16289,7 +16260,7 @@
    "shabbat": "2029-06-02",
    "dafim": "Megillah 12–18",
    "due_open": 502,
-   "cumulative": 42083
+   "cumulative": 41881
   },
   {
    "band": "Shelach 5789",
@@ -16297,7 +16268,7 @@
    "shabbat": "2029-06-09",
    "dafim": "Megillah 19–25",
    "due_open": 1257,
-   "cumulative": 43340
+   "cumulative": 43138
   },
   {
    "band": "Korach 5789",
@@ -16305,7 +16276,7 @@
    "shabbat": "2029-06-16",
    "dafim": "Megillah 26–32",
    "due_open": 286,
-   "cumulative": 43626
+   "cumulative": 43424
   },
   {
    "band": "Chukat 5789",
@@ -16313,7 +16284,7 @@
    "shabbat": "2029-06-23",
    "dafim": "Moed Katan 2–8",
    "due_open": 939,
-   "cumulative": 44565
+   "cumulative": 44363
   },
   {
    "band": "Balak 5789",
@@ -16321,7 +16292,7 @@
    "shabbat": "2029-06-30",
    "dafim": "Moed Katan 9–15",
    "due_open": 1497,
-   "cumulative": 46062
+   "cumulative": 45860
   },
   {
    "band": "Pinchas 5789",
@@ -16329,7 +16300,7 @@
    "shabbat": "2029-07-07",
    "dafim": "Moed Katan 16–22",
    "due_open": 356,
-   "cumulative": 46418
+   "cumulative": 46216
   },
   {
    "band": "Matot-Masei 5789",
@@ -16337,7 +16308,7 @@
    "shabbat": "2029-07-14",
    "dafim": "Moed Katan 23–29",
    "due_open": 203,
-   "cumulative": 46621
+   "cumulative": 46419
   },
   {
    "band": "Devarim 5789",
@@ -16345,7 +16316,7 @@
    "shabbat": "2029-07-21",
    "dafim": "Chagigah 2–8",
    "due_open": 747,
-   "cumulative": 47368
+   "cumulative": 47166
   },
   {
    "band": "Vaetchanan 5789",
@@ -16353,7 +16324,7 @@
    "shabbat": "2029-07-28",
    "dafim": "Chagigah 9–15",
    "due_open": 814,
-   "cumulative": 48182
+   "cumulative": 47980
   },
   {
    "band": "Eikev 5789",
@@ -16361,7 +16332,7 @@
    "shabbat": "2029-08-04",
    "dafim": "Chagigah 16–22",
    "due_open": 869,
-   "cumulative": 49051
+   "cumulative": 48849
   },
   {
    "band": "Reeh 5789",
@@ -16369,7 +16340,7 @@
    "shabbat": "2029-08-11",
    "dafim": "Chagigah 23–27 · Yevamot 2–3",
    "due_open": 825,
-   "cumulative": 49876
+   "cumulative": 49674
   },
   {
    "band": "Shoftim 5789",
@@ -16377,7 +16348,7 @@
    "shabbat": "2029-08-18",
    "dafim": "Yevamot 4–10",
    "due_open": 269,
-   "cumulative": 50145
+   "cumulative": 49943
   },
   {
    "band": "Ki Tetzei 5789",
@@ -16385,7 +16356,7 @@
    "shabbat": "2029-08-25",
    "dafim": "Yevamot 11–17",
    "due_open": 756,
-   "cumulative": 50901
+   "cumulative": 50699
   },
   {
    "band": "Ki Tavo 5789",
@@ -16393,7 +16364,7 @@
    "shabbat": "2029-09-01",
    "dafim": "Yevamot 18–24",
    "due_open": 393,
-   "cumulative": 51294
+   "cumulative": 51092
   },
   {
    "band": "Nitzavim 5789",
@@ -16401,7 +16372,7 @@
    "shabbat": "2029-09-08",
    "dafim": "Yevamot 25–31",
    "due_open": 727,
-   "cumulative": 52021
+   "cumulative": 51819
   },
   {
    "band": "Vayelech 5790",
@@ -16409,7 +16380,7 @@
    "shabbat": "2029-09-15",
    "dafim": "Yevamot 32–38",
    "due_open": 1028,
-   "cumulative": 53049
+   "cumulative": 52847
   },
   {
    "band": "Haazinu 5790",
@@ -16417,7 +16388,7 @@
    "shabbat": "2029-09-22",
    "dafim": "Yevamot 39–45",
    "due_open": 292,
-   "cumulative": 53341
+   "cumulative": 53139
   },
   {
    "band": "Shabbat Succos 5790",
@@ -16425,7 +16396,7 @@
    "shabbat": "2029-09-29",
    "dafim": "Yevamot 46–52",
    "due_open": 619,
-   "cumulative": 53960
+   "cumulative": 53758
   },
   {
    "band": "Bereshit 5790",
@@ -16433,7 +16404,7 @@
    "shabbat": "2029-10-06",
    "dafim": "Yevamot 53–59",
    "due_open": 622,
-   "cumulative": 54582
+   "cumulative": 54380
   },
   {
    "band": "Noach 5790",
@@ -16441,7 +16412,7 @@
    "shabbat": "2029-10-13",
    "dafim": "Yevamot 60–66",
    "due_open": 765,
-   "cumulative": 55347
+   "cumulative": 55145
   },
   {
    "band": "Lech Lecha 5790",
@@ -16449,7 +16420,7 @@
    "shabbat": "2029-10-20",
    "dafim": "Yevamot 67–73",
    "due_open": 1054,
-   "cumulative": 56401
+   "cumulative": 56199
   },
   {
    "band": "Vayera 5790",
@@ -16457,7 +16428,7 @@
    "shabbat": "2029-10-27",
    "dafim": "Yevamot 74–80",
    "due_open": 364,
-   "cumulative": 56765
+   "cumulative": 56563
   },
   {
    "band": "Chayei Sara 5790",
@@ -16465,7 +16436,7 @@
    "shabbat": "2029-11-03",
    "dafim": "Yevamot 81–87",
    "due_open": 1066,
-   "cumulative": 57831
+   "cumulative": 57629
   },
   {
    "band": "Toldot 5790",
@@ -16473,7 +16444,7 @@
    "shabbat": "2029-11-10",
    "dafim": "Yevamot 88–94",
    "due_open": 289,
-   "cumulative": 58120
+   "cumulative": 57918
   },
   {
    "band": "Vayetzei 5790",
@@ -16481,7 +16452,7 @@
    "shabbat": "2029-11-17",
    "dafim": "Yevamot 95–101",
    "due_open": 1219,
-   "cumulative": 59339
+   "cumulative": 59137
   },
   {
    "band": "Vayishlach 5790",
@@ -16489,7 +16460,7 @@
    "shabbat": "2029-11-24",
    "dafim": "Yevamot 102–108",
    "due_open": 880,
-   "cumulative": 60219
+   "cumulative": 60017
   },
   {
    "band": "Vayeshev 5790",
@@ -16497,7 +16468,7 @@
    "shabbat": "2029-12-01",
    "dafim": "Yevamot 109–115",
    "due_open": 819,
-   "cumulative": 61038
+   "cumulative": 60836
   },
   {
    "band": "Miketz 5790",
@@ -16505,7 +16476,7 @@
    "shabbat": "2029-12-08",
    "dafim": "Yevamot 116–122",
    "due_open": 616,
-   "cumulative": 61654
+   "cumulative": 61452
   },
   {
    "band": "Vayigash 5790",
@@ -16513,7 +16484,7 @@
    "shabbat": "2029-12-15",
    "dafim": "Ketubot 2–8",
    "due_open": 1109,
-   "cumulative": 62763
+   "cumulative": 62561
   },
   {
    "band": "Vayechi 5790",
@@ -16521,7 +16492,7 @@
    "shabbat": "2029-12-22",
    "dafim": "Ketubot 9–15",
    "due_open": 874,
-   "cumulative": 63637
+   "cumulative": 63435
   },
   {
    "band": "Shemot 5790",
@@ -16529,7 +16500,7 @@
    "shabbat": "2029-12-29",
    "dafim": "Ketubot 16–22",
    "due_open": 338,
-   "cumulative": 63975
+   "cumulative": 63773
   },
   {
    "band": "Vaera 5790",
@@ -16537,7 +16508,7 @@
    "shabbat": "2030-01-05",
    "dafim": "Ketubot 23–29",
    "due_open": 848,
-   "cumulative": 64823
+   "cumulative": 64621
   },
   {
    "band": "Bo 5790",
@@ -16545,7 +16516,7 @@
    "shabbat": "2030-01-12",
    "dafim": "Ketubot 30–36",
    "due_open": 354,
-   "cumulative": 65177
+   "cumulative": 64975
   },
   {
    "band": "Beshalach 5790",
@@ -16553,7 +16524,7 @@
    "shabbat": "2030-01-19",
    "dafim": "Ketubot 37–43",
    "due_open": 921,
-   "cumulative": 66098
+   "cumulative": 65896
   },
   {
    "band": "Yitro 5790",
@@ -16561,7 +16532,7 @@
    "shabbat": "2030-01-26",
    "dafim": "Ketubot 44–50",
    "due_open": 347,
-   "cumulative": 66445
+   "cumulative": 66243
   },
   {
    "band": "Mishpatim 5790",
@@ -16569,7 +16540,7 @@
    "shabbat": "2030-02-02",
    "dafim": "Ketubot 51–57",
    "due_open": 845,
-   "cumulative": 67290
+   "cumulative": 67088
   },
   {
    "band": "Terumah 5790",
@@ -16577,7 +16548,7 @@
    "shabbat": "2030-02-09",
    "dafim": "Ketubot 58–64",
    "due_open": 420,
-   "cumulative": 67710
+   "cumulative": 67508
   },
   {
    "band": "Tetzaveh 5790",
@@ -16585,7 +16556,7 @@
    "shabbat": "2030-02-16",
    "dafim": "Ketubot 65–71",
    "due_open": 985,
-   "cumulative": 68695
+   "cumulative": 68493
   },
   {
    "band": "Ki Tisa 5790",
@@ -16593,7 +16564,7 @@
    "shabbat": "2030-02-23",
    "dafim": "Ketubot 72–78",
    "due_open": 670,
-   "cumulative": 69365
+   "cumulative": 69163
   },
   {
    "band": "Vayakhel 5790",
@@ -16601,7 +16572,7 @@
    "shabbat": "2030-03-02",
    "dafim": "Ketubot 79–85",
    "due_open": 810,
-   "cumulative": 70175
+   "cumulative": 69973
   },
   {
    "band": "Pekudei 5790",
@@ -16609,7 +16580,7 @@
    "shabbat": "2030-03-09",
    "dafim": "Ketubot 86–92",
    "due_open": 576,
-   "cumulative": 70751
+   "cumulative": 70549
   },
   {
    "band": "Vayikra 5790",
@@ -16617,7 +16588,7 @@
    "shabbat": "2030-03-16",
    "dafim": "Ketubot 93–99",
    "due_open": 574,
-   "cumulative": 71325
+   "cumulative": 71123
   },
   {
    "band": "Tzav 5790",
@@ -16625,7 +16596,7 @@
    "shabbat": "2030-03-23",
    "dafim": "Ketubot 100–106",
    "due_open": 1171,
-   "cumulative": 72496
+   "cumulative": 72294
   },
   {
    "band": "Shemini 5790",
@@ -16633,7 +16604,7 @@
    "shabbat": "2030-03-30",
    "dafim": "Ketubot 107–112 · Nedarim 2",
    "due_open": 587,
-   "cumulative": 73083
+   "cumulative": 72881
   },
   {
    "band": "Tazria 5790",
@@ -16641,7 +16612,7 @@
    "shabbat": "2030-04-06",
    "dafim": "Nedarim 3–9",
    "due_open": 137,
-   "cumulative": 73220
+   "cumulative": 73018
   },
   {
    "band": "Metzora 5790",
@@ -16649,7 +16620,7 @@
    "shabbat": "2030-04-13",
    "dafim": "Nedarim 10–16",
    "due_open": 411,
-   "cumulative": 73631
+   "cumulative": 73429
   },
   {
    "band": "Shabbat Pesach 5790",
@@ -16657,7 +16628,7 @@
    "shabbat": "2030-04-20",
    "dafim": "Nedarim 17–23",
    "due_open": 610,
-   "cumulative": 74241
+   "cumulative": 74039
   },
   {
    "band": "Acharei Mot 5790",
@@ -16665,7 +16636,7 @@
    "shabbat": "2030-04-27",
    "dafim": "Nedarim 24–30",
    "due_open": 260,
-   "cumulative": 74501
+   "cumulative": 74299
   },
   {
    "band": "Kedoshim 5790",
@@ -16673,7 +16644,7 @@
    "shabbat": "2030-05-04",
    "dafim": "Nedarim 31–37",
    "due_open": 487,
-   "cumulative": 74988
+   "cumulative": 74786
   },
   {
    "band": "Emor 5790",
@@ -16681,7 +16652,7 @@
    "shabbat": "2030-05-11",
    "dafim": "Nedarim 38–44",
    "due_open": 224,
-   "cumulative": 75212
+   "cumulative": 75010
   },
   {
    "band": "Behar 5790",
@@ -16689,7 +16660,7 @@
    "shabbat": "2030-05-18",
    "dafim": "Nedarim 45–51",
    "due_open": 790,
-   "cumulative": 76002
+   "cumulative": 75800
   },
   {
    "band": "Bechukotai 5790",
@@ -16697,7 +16668,7 @@
    "shabbat": "2030-05-25",
    "dafim": "Nedarim 52–58",
    "due_open": 442,
-   "cumulative": 76444
+   "cumulative": 76242
   },
   {
    "band": "Bamidbar 5790",
@@ -16705,7 +16676,7 @@
    "shabbat": "2030-06-01",
    "dafim": "Nedarim 59–65",
    "due_open": 697,
-   "cumulative": 77141
+   "cumulative": 76939
   },
   {
    "band": "Shabbat Shavuos 5790",
@@ -16713,7 +16684,7 @@
    "shabbat": "2030-06-08",
    "dafim": "Nedarim 66–72",
    "due_open": 504,
-   "cumulative": 77645
+   "cumulative": 77443
   },
   {
    "band": "Nasso 5790",
@@ -16721,7 +16692,7 @@
    "shabbat": "2030-06-15",
    "dafim": "Nedarim 73–79",
    "due_open": 535,
-   "cumulative": 78180
+   "cumulative": 77978
   },
   {
    "band": "Behaalotcha 5790",
@@ -16729,7 +16700,7 @@
    "shabbat": "2030-06-22",
    "dafim": "Nedarim 80–86",
    "due_open": 192,
-   "cumulative": 78372
+   "cumulative": 78170
   },
   {
    "band": "Shelach 5790",
@@ -16737,7 +16708,7 @@
    "shabbat": "2030-06-29",
    "dafim": "Nedarim 87–91 · Nazir 2–3",
    "due_open": 459,
-   "cumulative": 78831
+   "cumulative": 78629
   },
   {
    "band": "Korach 5790",
@@ -16745,7 +16716,7 @@
    "shabbat": "2030-07-06",
    "dafim": "Nazir 4–10",
    "due_open": 556,
-   "cumulative": 79387
+   "cumulative": 79185
   },
   {
    "band": "Chukat-Balak 5790",
@@ -16753,7 +16724,7 @@
    "shabbat": "2030-07-13",
    "dafim": "Nazir 11–17",
    "due_open": 425,
-   "cumulative": 79812
+   "cumulative": 79610
   },
   {
    "band": "Pinchas 5790",
@@ -16761,7 +16732,7 @@
    "shabbat": "2030-07-20",
    "dafim": "Nazir 18–24",
    "due_open": 525,
-   "cumulative": 80337
+   "cumulative": 80135
   },
   {
    "band": "Matot-Masei 5790",
@@ -16769,7 +16740,7 @@
    "shabbat": "2030-07-27",
    "dafim": "Nazir 25–31",
    "due_open": 530,
-   "cumulative": 80867
+   "cumulative": 80665
   },
   {
    "band": "Devarim 5790",
@@ -16777,7 +16748,7 @@
    "shabbat": "2030-08-03",
    "dafim": "Nazir 32–38",
    "due_open": 868,
-   "cumulative": 81735
+   "cumulative": 81533
   },
   {
    "band": "Vaetchanan 5790",
@@ -16785,7 +16756,7 @@
    "shabbat": "2030-08-10",
    "dafim": "Nazir 39–45",
    "due_open": 176,
-   "cumulative": 81911
+   "cumulative": 81709
   },
   {
    "band": "Eikev 5790",
@@ -16793,7 +16764,7 @@
    "shabbat": "2030-08-17",
    "dafim": "Nazir 46–52",
    "due_open": 750,
-   "cumulative": 82661
+   "cumulative": 82459
   },
   {
    "band": "Reeh 5790",
@@ -16801,7 +16772,7 @@
    "shabbat": "2030-08-24",
    "dafim": "Nazir 53–59",
    "due_open": 340,
-   "cumulative": 83001
+   "cumulative": 82799
   },
   {
    "band": "Shoftim 5790",
@@ -16809,7 +16780,7 @@
    "shabbat": "2030-08-31",
    "dafim": "Nazir 60–66",
    "due_open": 699,
-   "cumulative": 83700
+   "cumulative": 83498
   },
   {
    "band": "Ki Tetzei 5790",
@@ -16817,7 +16788,7 @@
    "shabbat": "2030-09-07",
    "dafim": "Sotah 2–8",
    "due_open": 1183,
-   "cumulative": 84883
+   "cumulative": 84681
   },
   {
    "band": "Ki Tavo 5790",
@@ -16825,7 +16796,7 @@
    "shabbat": "2030-09-14",
    "dafim": "Sotah 9–15",
    "due_open": 860,
-   "cumulative": 85743
+   "cumulative": 85541
   },
   {
    "band": "Nitzavim-Vayelech 5790",
@@ -16833,7 +16804,7 @@
    "shabbat": "2030-09-21",
    "dafim": "Sotah 16–22",
    "due_open": 845,
-   "cumulative": 86588
+   "cumulative": 86386
   },
   {
    "band": "Shabbat Rosh Hashana 5791",
@@ -16841,7 +16812,7 @@
    "shabbat": "2030-09-28",
    "dafim": "Sotah 23–29",
    "due_open": 942,
-   "cumulative": 87530
+   "cumulative": 87328
   },
   {
    "band": "Haazinu 5791",
@@ -16849,7 +16820,7 @@
    "shabbat": "2030-10-05",
    "dafim": "Sotah 30–36",
    "due_open": 967,
-   "cumulative": 88497
+   "cumulative": 88295
   },
   {
    "band": "Shabbat Succos 5791",
@@ -16857,7 +16828,7 @@
    "shabbat": "2030-10-12",
    "dafim": "Sotah 37–43",
    "due_open": 738,
-   "cumulative": 89235
+   "cumulative": 89033
   },
   {
    "band": "Shabbat Shmini Atzeres 5791",
@@ -16865,7 +16836,7 @@
    "shabbat": "2030-10-19",
    "dafim": "Sotah 44–49 · Gittin 2",
    "due_open": 1755,
-   "cumulative": 90990
+   "cumulative": 90788
   },
   {
    "band": "Bereshit 5791",
@@ -16873,7 +16844,7 @@
    "shabbat": "2030-10-26",
    "dafim": "Gittin 3–9",
    "due_open": 259,
-   "cumulative": 91249
+   "cumulative": 91047
   },
   {
    "band": "Noach 5791",
@@ -16881,7 +16852,7 @@
    "shabbat": "2030-11-02",
    "dafim": "Gittin 10–16",
    "due_open": 679,
-   "cumulative": 91928
+   "cumulative": 91726
   },
   {
    "band": "Lech Lecha 5791",
@@ -16889,7 +16860,7 @@
    "shabbat": "2030-11-09",
    "dafim": "Gittin 17–23",
    "due_open": 260,
-   "cumulative": 92188
+   "cumulative": 91986
   },
   {
    "band": "Vayera 5791",
@@ -16897,7 +16868,7 @@
    "shabbat": "2030-11-16",
    "dafim": "Gittin 24–30",
    "due_open": 795,
-   "cumulative": 92983
+   "cumulative": 92781
   },
   {
    "band": "Chayei Sara 5791",
@@ -16905,7 +16876,7 @@
    "shabbat": "2030-11-23",
    "dafim": "Gittin 31–37",
    "due_open": 791,
-   "cumulative": 93774
+   "cumulative": 93572
   },
   {
    "band": "Toldot 5791",
@@ -16913,7 +16884,7 @@
    "shabbat": "2030-11-30",
    "dafim": "Gittin 38–44",
    "due_open": 464,
-   "cumulative": 94238
+   "cumulative": 94036
   },
   {
    "band": "Vayetzei 5791",
@@ -16921,7 +16892,7 @@
    "shabbat": "2030-12-07",
    "dafim": "Gittin 45–51",
    "due_open": 1006,
-   "cumulative": 95244
+   "cumulative": 95042
   },
   {
    "band": "Vayishlach 5791",
@@ -16929,7 +16900,7 @@
    "shabbat": "2030-12-14",
    "dafim": "Gittin 52–58",
    "due_open": 358,
-   "cumulative": 95602
+   "cumulative": 95400
   },
   {
    "band": "Vayeshev 5791",
@@ -16937,7 +16908,7 @@
    "shabbat": "2030-12-21",
    "dafim": "Gittin 59–65",
    "due_open": 719,
-   "cumulative": 96321
+   "cumulative": 96119
   },
   {
    "band": "Miketz 5791",
@@ -16945,7 +16916,7 @@
    "shabbat": "2030-12-28",
    "dafim": "Gittin 66–72",
    "due_open": 1018,
-   "cumulative": 97339
+   "cumulative": 97137
   },
   {
    "band": "Vayigash 5791",
@@ -16953,7 +16924,7 @@
    "shabbat": "2031-01-04",
    "dafim": "Gittin 73–79",
    "due_open": 687,
-   "cumulative": 98026
+   "cumulative": 97824
   },
   {
    "band": "Vayechi 5791",
@@ -16961,7 +16932,7 @@
    "shabbat": "2031-01-11",
    "dafim": "Gittin 80–86",
    "due_open": 843,
-   "cumulative": 98869
+   "cumulative": 98667
   },
   {
    "band": "Shemot 5791",
@@ -16969,7 +16940,7 @@
    "shabbat": "2031-01-18",
    "dafim": "Gittin 87–90 · Kiddushin 2–4",
    "due_open": 2045,
-   "cumulative": 100914
+   "cumulative": 100712
   },
   {
    "band": "Vaera 5791",
@@ -16977,7 +16948,7 @@
    "shabbat": "2031-01-25",
    "dafim": "Kiddushin 5–11",
    "due_open": 223,
-   "cumulative": 101137
+   "cumulative": 100935
   },
   {
    "band": "Bo 5791",
@@ -16985,7 +16956,7 @@
    "shabbat": "2031-02-01",
    "dafim": "Kiddushin 12–18",
    "due_open": 344,
-   "cumulative": 101481
+   "cumulative": 101279
   },
   {
    "band": "Beshalach 5791",
@@ -16993,7 +16964,7 @@
    "shabbat": "2031-02-08",
    "dafim": "Kiddushin 19–25",
    "due_open": 281,
-   "cumulative": 101762
+   "cumulative": 101560
   },
   {
    "band": "Yitro 5791",
@@ -17001,7 +16972,7 @@
    "shabbat": "2031-02-15",
    "dafim": "Kiddushin 26–32",
    "due_open": 254,
-   "cumulative": 102016
+   "cumulative": 101814
   },
   {
    "band": "Mishpatim 5791",
@@ -17009,7 +16980,7 @@
    "shabbat": "2031-02-22",
    "dafim": "Kiddushin 33–39",
    "due_open": 237,
-   "cumulative": 102253
+   "cumulative": 102051
   },
   {
    "band": "Terumah 5791",
@@ -17017,7 +16988,7 @@
    "shabbat": "2031-03-01",
    "dafim": "Kiddushin 40–46",
    "due_open": 968,
-   "cumulative": 103221
+   "cumulative": 103019
   },
   {
    "band": "Tetzaveh 5791",
@@ -17025,7 +16996,7 @@
    "shabbat": "2031-03-08",
    "dafim": "Kiddushin 47–53",
    "due_open": 318,
-   "cumulative": 103539
+   "cumulative": 103337
   },
   {
    "band": "Ki Tisa 5791",
@@ -17033,7 +17004,7 @@
    "shabbat": "2031-03-15",
    "dafim": "Kiddushin 54–60",
    "due_open": 1124,
-   "cumulative": 104663
+   "cumulative": 104461
   },
   {
    "band": "Vayakhel-Pekudei 5791",
@@ -17041,7 +17012,7 @@
    "shabbat": "2031-03-22",
    "dafim": "Kiddushin 61–67",
    "due_open": 301,
-   "cumulative": 104964
+   "cumulative": 104762
   },
   {
    "band": "Vayikra 5791",
@@ -17049,7 +17020,7 @@
    "shabbat": "2031-03-29",
    "dafim": "Kiddushin 68–74",
    "due_open": 1090,
-   "cumulative": 106054
+   "cumulative": 105852
   },
   {
    "band": "Tzav 5791",
@@ -17057,7 +17028,7 @@
    "shabbat": "2031-04-05",
    "dafim": "Kiddushin 75–81",
    "due_open": 427,
-   "cumulative": 106481
+   "cumulative": 106279
   },
   {
    "band": "Shabbat Pesach 5791",
@@ -17065,7 +17036,7 @@
    "shabbat": "2031-04-12",
    "dafim": "Kiddushin 82 · Bava Kamma 2–7",
    "due_open": 1773,
-   "cumulative": 108254
+   "cumulative": 108052
   },
   {
    "band": "Shemini 5791",
@@ -17073,7 +17044,7 @@
    "shabbat": "2031-04-19",
    "dafim": "Bava Kamma 8–14",
    "due_open": 370,
-   "cumulative": 108624
+   "cumulative": 108422
   },
   {
    "band": "Tazria-Metzora 5791",
@@ -17081,7 +17052,7 @@
    "shabbat": "2031-04-26",
    "dafim": "Bava Kamma 15–21",
    "due_open": 312,
-   "cumulative": 108936
+   "cumulative": 108734
   },
   {
    "band": "Acharei Mot-Kedoshim 5791",
@@ -17089,7 +17060,7 @@
    "shabbat": "2031-05-03",
    "dafim": "Bava Kamma 22–28",
    "due_open": 316,
-   "cumulative": 109252
+   "cumulative": 109050
   },
   {
    "band": "Emor 5791",
@@ -17097,7 +17068,7 @@
    "shabbat": "2031-05-10",
    "dafim": "Bava Kamma 29–35",
    "due_open": 214,
-   "cumulative": 109466
+   "cumulative": 109264
   },
   {
    "band": "Behar-Bechukotai 5791",
@@ -17105,7 +17076,7 @@
    "shabbat": "2031-05-17",
    "dafim": "Bava Kamma 36–42",
    "due_open": 259,
-   "cumulative": 109725
+   "cumulative": 109523
   },
   {
    "band": "Bamidbar 5791",
@@ -17113,7 +17084,7 @@
    "shabbat": "2031-05-24",
    "dafim": "Bava Kamma 43–49",
    "due_open": 196,
-   "cumulative": 109921
+   "cumulative": 109719
   },
   {
    "band": "Nasso 5791",
@@ -17121,7 +17092,7 @@
    "shabbat": "2031-05-31",
    "dafim": "Bava Kamma 50–56",
    "due_open": 286,
-   "cumulative": 110207
+   "cumulative": 110005
   },
   {
    "band": "Behaalotcha 5791",
@@ -17129,7 +17100,7 @@
    "shabbat": "2031-06-07",
    "dafim": "Bava Kamma 57–63",
    "due_open": 171,
-   "cumulative": 110378
+   "cumulative": 110176
   },
   {
    "band": "Shelach 5791",
@@ -17137,7 +17108,7 @@
    "shabbat": "2031-06-14",
    "dafim": "Bava Kamma 64–70",
    "due_open": 224,
-   "cumulative": 110602
+   "cumulative": 110400
   },
   {
    "band": "Korach 5791",
@@ -17145,7 +17116,7 @@
    "shabbat": "2031-06-21",
    "dafim": "Bava Kamma 71–77",
    "due_open": 149,
-   "cumulative": 110751
+   "cumulative": 110549
   },
   {
    "band": "Chukat 5791",
@@ -17153,7 +17124,7 @@
    "shabbat": "2031-06-28",
    "dafim": "Bava Kamma 78–84",
    "due_open": 326,
-   "cumulative": 111077
+   "cumulative": 110875
   },
   {
    "band": "Balak 5791",
@@ -17161,7 +17132,7 @@
    "shabbat": "2031-07-05",
    "dafim": "Bava Kamma 85–91",
    "due_open": 188,
-   "cumulative": 111265
+   "cumulative": 111063
   },
   {
    "band": "Pinchas 5791",
@@ -17169,7 +17140,7 @@
    "shabbat": "2031-07-12",
    "dafim": "Bava Kamma 92–98",
    "due_open": 317,
-   "cumulative": 111582
+   "cumulative": 111380
   },
   {
    "band": "Matot-Masei 5791",
@@ -17177,7 +17148,7 @@
    "shabbat": "2031-07-19",
    "dafim": "Bava Kamma 99–105",
    "due_open": 196,
-   "cumulative": 111778
+   "cumulative": 111576
   },
   {
    "band": "Devarim 5791",
@@ -17185,7 +17156,7 @@
    "shabbat": "2031-07-26",
    "dafim": "Bava Kamma 106–112",
    "due_open": 364,
-   "cumulative": 112142
+   "cumulative": 111940
   },
   {
    "band": "Vaetchanan 5791",
@@ -17193,7 +17164,7 @@
    "shabbat": "2031-08-02",
    "dafim": "Bava Kamma 113–119",
    "due_open": 338,
-   "cumulative": 112480
+   "cumulative": 112278
   },
   {
    "band": "Eikev 5791",
@@ -17201,7 +17172,7 @@
    "shabbat": "2031-08-09",
    "dafim": "Bava Metzia 2–8",
    "due_open": 1719,
-   "cumulative": 114199
+   "cumulative": 113997
   },
   {
    "band": "Reeh 5791",
@@ -17209,7 +17180,7 @@
    "shabbat": "2031-08-16",
    "dafim": "Bava Metzia 9–15",
    "due_open": 259,
-   "cumulative": 114458
+   "cumulative": 114256
   },
   {
    "band": "Shoftim 5791",
@@ -17217,7 +17188,7 @@
    "shabbat": "2031-08-23",
    "dafim": "Bava Metzia 16–22",
    "due_open": 315,
-   "cumulative": 114773
+   "cumulative": 114571
   },
   {
    "band": "Ki Tetzei 5791",
@@ -17225,7 +17196,7 @@
    "shabbat": "2031-08-30",
    "dafim": "Bava Metzia 23–29",
    "due_open": 294,
-   "cumulative": 115067
+   "cumulative": 114865
   },
   {
    "band": "Ki Tavo 5791",
@@ -17233,7 +17204,7 @@
    "shabbat": "2031-09-06",
    "dafim": "Bava Metzia 30–36",
    "due_open": 373,
-   "cumulative": 115440
+   "cumulative": 115238
   },
   {
    "band": "Nitzavim-Vayelech 5791",
@@ -17241,7 +17212,7 @@
    "shabbat": "2031-09-13",
    "dafim": "Bava Metzia 37–43",
    "due_open": 340,
-   "cumulative": 115780
+   "cumulative": 115578
   },
   {
    "band": "Haazinu 5792",
@@ -17249,7 +17220,7 @@
    "shabbat": "2031-09-20",
    "dafim": "Bava Metzia 44–50",
    "due_open": 394,
-   "cumulative": 116174
+   "cumulative": 115972
   },
   {
    "band": "Shabbat Yom Kippur 5792",
@@ -17257,7 +17228,7 @@
    "shabbat": "2031-09-27",
    "dafim": "Bava Metzia 51–57",
    "due_open": 334,
-   "cumulative": 116508
+   "cumulative": 116306
   },
   {
    "band": "Shabbat Succos 5792",
@@ -17265,7 +17236,7 @@
    "shabbat": "2031-10-04",
    "dafim": "Bava Metzia 58–64",
    "due_open": 386,
-   "cumulative": 116894
+   "cumulative": 116692
   },
   {
    "band": "Bereshit 5792",
@@ -17273,7 +17244,7 @@
    "shabbat": "2031-10-11",
    "dafim": "Bava Metzia 65–71",
    "due_open": 284,
-   "cumulative": 117178
+   "cumulative": 116976
   },
   {
    "band": "Noach 5792",
@@ -17281,7 +17252,7 @@
    "shabbat": "2031-10-18",
    "dafim": "Bava Metzia 72–78",
    "due_open": 412,
-   "cumulative": 117590
+   "cumulative": 117388
   },
   {
    "band": "Lech Lecha 5792",
@@ -17289,7 +17260,7 @@
    "shabbat": "2031-10-25",
    "dafim": "Bava Metzia 79–85",
    "due_open": 340,
-   "cumulative": 117930
+   "cumulative": 117728
   },
   {
    "band": "Vayera 5792",
@@ -17297,7 +17268,7 @@
    "shabbat": "2031-11-01",
    "dafim": "Bava Metzia 86–92",
    "due_open": 402,
-   "cumulative": 118332
+   "cumulative": 118130
   },
   {
    "band": "Chayei Sara 5792",
@@ -17305,7 +17276,7 @@
    "shabbat": "2031-11-08",
    "dafim": "Bava Metzia 93–99",
    "due_open": 214,
-   "cumulative": 118546
+   "cumulative": 118344
   },
   {
    "band": "Toldot 5792",
@@ -17313,7 +17284,7 @@
    "shabbat": "2031-11-15",
    "dafim": "Bava Metzia 100–106",
    "due_open": 431,
-   "cumulative": 118977
+   "cumulative": 118775
   },
   {
    "band": "Vayetzei 5792",
@@ -17321,7 +17292,7 @@
    "shabbat": "2031-11-22",
    "dafim": "Bava Metzia 107–113",
    "due_open": 288,
-   "cumulative": 119265
+   "cumulative": 119063
   },
   {
    "band": "Vayishlach 5792",
@@ -17329,7 +17300,7 @@
    "shabbat": "2031-11-29",
    "dafim": "Bava Metzia 114–119 · Bava Batra 2",
    "due_open": 1790,
-   "cumulative": 121055
+   "cumulative": 120853
   },
   {
    "band": "Vayeshev 5792",
@@ -17337,7 +17308,7 @@
    "shabbat": "2031-12-06",
    "dafim": "Bava Batra 3–9",
    "due_open": 277,
-   "cumulative": 121332
+   "cumulative": 121130
   },
   {
    "band": "Miketz 5792",
@@ -17345,7 +17316,7 @@
    "shabbat": "2031-12-13",
    "dafim": "Bava Batra 10–16",
    "due_open": 324,
-   "cumulative": 121656
+   "cumulative": 121454
   },
   {
    "band": "Vayigash 5792",
@@ -17353,7 +17324,7 @@
    "shabbat": "2031-12-20",
    "dafim": "Bava Batra 17–23",
    "due_open": 257,
-   "cumulative": 121913
+   "cumulative": 121711
   },
   {
    "band": "Vayechi 5792",
@@ -17361,7 +17332,7 @@
    "shabbat": "2031-12-27",
    "dafim": "Bava Batra 24–30",
    "due_open": 201,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Shemot 5792",
@@ -17369,7 +17340,7 @@
    "shabbat": "2032-01-03",
    "dafim": "Bava Batra 31–37",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Vaera 5792",
@@ -17377,7 +17348,7 @@
    "shabbat": "2032-01-10",
    "dafim": "Bava Batra 38–44",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Bo 5792",
@@ -17385,7 +17356,7 @@
    "shabbat": "2032-01-17",
    "dafim": "Bava Batra 45–51",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Beshalach 5792",
@@ -17393,7 +17364,7 @@
    "shabbat": "2032-01-24",
    "dafim": "Bava Batra 52–58",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Yitro 5792",
@@ -17401,7 +17372,7 @@
    "shabbat": "2032-01-31",
    "dafim": "Bava Batra 59–65",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Mishpatim 5792",
@@ -17409,7 +17380,7 @@
    "shabbat": "2032-02-07",
    "dafim": "Bava Batra 66–72",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Terumah 5792",
@@ -17417,7 +17388,7 @@
    "shabbat": "2032-02-14",
    "dafim": "Bava Batra 73–79",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Tetzaveh 5792",
@@ -17425,7 +17396,7 @@
    "shabbat": "2032-02-21",
    "dafim": "Bava Batra 80–86",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Ki Tisa 5792",
@@ -17433,7 +17404,7 @@
    "shabbat": "2032-02-28",
    "dafim": "Bava Batra 87–93",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Vayakhel-Pekudei 5792",
@@ -17441,7 +17412,7 @@
    "shabbat": "2032-03-06",
    "dafim": "Bava Batra 94–100",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Vayikra 5792",
@@ -17449,7 +17420,7 @@
    "shabbat": "2032-03-13",
    "dafim": "Bava Batra 101–107",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Tzav 5792",
@@ -17457,7 +17428,7 @@
    "shabbat": "2032-03-20",
    "dafim": "Bava Batra 108–114",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Shabbat Pesach 5792",
@@ -17465,7 +17436,7 @@
    "shabbat": "2032-03-27",
    "dafim": "Bava Batra 115–121",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Shabbat Pesach 5792",
@@ -17473,7 +17444,7 @@
    "shabbat": "2032-04-03",
    "dafim": "Bava Batra 122–128",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Shemini 5792",
@@ -17481,7 +17452,7 @@
    "shabbat": "2032-04-10",
    "dafim": "Bava Batra 129–135",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Tazria-Metzora 5792",
@@ -17489,7 +17460,7 @@
    "shabbat": "2032-04-17",
    "dafim": "Bava Batra 136–142",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Acharei Mot-Kedoshim 5792",
@@ -17497,7 +17468,7 @@
    "shabbat": "2032-04-24",
    "dafim": "Bava Batra 143–149",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Emor 5792",
@@ -17505,7 +17476,7 @@
    "shabbat": "2032-05-01",
    "dafim": "Bava Batra 150–156",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Behar-Bechukotai 5792",
@@ -17513,7 +17484,7 @@
    "shabbat": "2032-05-08",
    "dafim": "Bava Batra 157–163",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Bamidbar 5792",
@@ -17521,7 +17492,7 @@
    "shabbat": "2032-05-15",
    "dafim": "Bava Batra 164–170",
    "due_open": 0,
-   "cumulative": 122114
+   "cumulative": 121912
   },
   {
    "band": "Nasso 5792",
@@ -17529,7 +17500,7 @@
    "shabbat": "2032-05-22",
    "dafim": "Bava Batra 171–176 · Sanhedrin 2",
    "due_open": 996,
-   "cumulative": 123110
+   "cumulative": 122908
   },
   {
    "band": "Behaalotcha 5792",
@@ -17537,7 +17508,7 @@
    "shabbat": "2032-05-29",
    "dafim": "Sanhedrin 3–9",
    "due_open": 287,
-   "cumulative": 123397
+   "cumulative": 123195
   },
   {
    "band": "Shelach 5792",
@@ -17545,7 +17516,7 @@
    "shabbat": "2032-06-05",
    "dafim": "Sanhedrin 10–16",
    "due_open": 349,
-   "cumulative": 123746
+   "cumulative": 123544
   },
   {
    "band": "Korach 5792",
@@ -17553,7 +17524,7 @@
    "shabbat": "2032-06-12",
    "dafim": "Sanhedrin 17–23",
    "due_open": 1335,
-   "cumulative": 125081
+   "cumulative": 124879
   },
   {
    "band": "Chukat 5792",
@@ -17561,7 +17532,7 @@
    "shabbat": "2032-06-19",
    "dafim": "Sanhedrin 24–30",
    "due_open": 443,
-   "cumulative": 125524
+   "cumulative": 125322
   },
   {
    "band": "Balak 5792",
@@ -17569,7 +17540,7 @@
    "shabbat": "2032-06-26",
    "dafim": "Sanhedrin 31–37",
    "due_open": 595,
-   "cumulative": 126119
+   "cumulative": 125917
   },
   {
    "band": "Pinchas 5792",
@@ -17577,7 +17548,7 @@
    "shabbat": "2032-07-03",
    "dafim": "Sanhedrin 38–44",
    "due_open": 1104,
-   "cumulative": 127223
+   "cumulative": 127021
   },
   {
    "band": "Matot-Masei 5792",
@@ -17585,7 +17556,7 @@
    "shabbat": "2032-07-10",
    "dafim": "Sanhedrin 45–51",
    "due_open": 1279,
-   "cumulative": 128502
+   "cumulative": 128300
   },
   {
    "band": "Devarim 5792",
@@ -17593,7 +17564,7 @@
    "shabbat": "2032-07-17",
    "dafim": "Sanhedrin 52–58",
    "due_open": 437,
-   "cumulative": 128939
+   "cumulative": 128737
   },
   {
    "band": "Vaetchanan 5792",
@@ -17601,7 +17572,7 @@
    "shabbat": "2032-07-24",
    "dafim": "Sanhedrin 59–65",
    "due_open": 329,
-   "cumulative": 129268
+   "cumulative": 129066
   },
   {
    "band": "Eikev 5792",
@@ -17609,7 +17580,7 @@
    "shabbat": "2032-07-31",
    "dafim": "Sanhedrin 66–72",
    "due_open": 785,
-   "cumulative": 130053
+   "cumulative": 129851
   },
   {
    "band": "Reeh 5792",
@@ -17617,7 +17588,7 @@
    "shabbat": "2032-08-07",
    "dafim": "Sanhedrin 73–79",
    "due_open": 683,
-   "cumulative": 130736
+   "cumulative": 130534
   },
   {
    "band": "Shoftim 5792",
@@ -17625,7 +17596,7 @@
    "shabbat": "2032-08-14",
    "dafim": "Sanhedrin 80–86",
    "due_open": 682,
-   "cumulative": 131418
+   "cumulative": 131216
   },
   {
    "band": "Ki Tetzei 5792",
@@ -17633,7 +17604,7 @@
    "shabbat": "2032-08-21",
    "dafim": "Sanhedrin 87–93",
    "due_open": 1082,
-   "cumulative": 132500
+   "cumulative": 132298
   },
   {
    "band": "Ki Tavo 5792",
@@ -17641,7 +17612,7 @@
    "shabbat": "2032-08-28",
    "dafim": "Sanhedrin 94–100",
    "due_open": 556,
-   "cumulative": 133056
+   "cumulative": 132854
   },
   {
    "band": "Nitzavim 5792",
@@ -17649,7 +17620,7 @@
    "shabbat": "2032-09-04",
    "dafim": "Sanhedrin 101–107",
    "due_open": 409,
-   "cumulative": 133465
+   "cumulative": 133263
   },
   {
    "band": "Vayelech 5793",
@@ -17657,7 +17628,7 @@
    "shabbat": "2032-09-11",
    "dafim": "Sanhedrin 108–113 · Makkot 2",
    "due_open": 682,
-   "cumulative": 134147
+   "cumulative": 133945
   },
   {
    "band": "Haazinu 5793",
@@ -17665,7 +17636,7 @@
    "shabbat": "2032-09-18",
    "dafim": "Makkot 3–9",
    "due_open": 586,
-   "cumulative": 134733
+   "cumulative": 134531
   },
   {
    "band": "Shabbat Succos 5793",
@@ -17673,7 +17644,7 @@
    "shabbat": "2032-09-25",
    "dafim": "Makkot 10–16",
    "due_open": 323,
-   "cumulative": 135056
+   "cumulative": 134854
   },
   {
    "band": "Bereshit 5793",
@@ -17681,7 +17652,7 @@
    "shabbat": "2032-10-02",
    "dafim": "Makkot 17–23",
    "due_open": 236,
-   "cumulative": 135292
+   "cumulative": 135090
   },
   {
    "band": "Noach 5793",
@@ -17689,7 +17660,7 @@
    "shabbat": "2032-10-09",
    "dafim": "Makkot 24 · Shevuot 2–7",
    "due_open": 744,
-   "cumulative": 136036
+   "cumulative": 135834
   },
   {
    "band": "Lech Lecha 5793",
@@ -17697,7 +17668,7 @@
    "shabbat": "2032-10-16",
    "dafim": "Shevuot 8–14",
    "due_open": 597,
-   "cumulative": 136633
+   "cumulative": 136431
   },
   {
    "band": "Vayera 5793",
@@ -17705,7 +17676,7 @@
    "shabbat": "2032-10-23",
    "dafim": "Shevuot 15–21",
    "due_open": 759,
-   "cumulative": 137392
+   "cumulative": 137190
   },
   {
    "band": "Chayei Sara 5793",
@@ -17713,7 +17684,7 @@
    "shabbat": "2032-10-30",
    "dafim": "Shevuot 22–28",
    "due_open": 241,
-   "cumulative": 137633
+   "cumulative": 137431
   },
   {
    "band": "Toldot 5793",
@@ -17721,7 +17692,7 @@
    "shabbat": "2032-11-06",
    "dafim": "Shevuot 29–35",
    "due_open": 619,
-   "cumulative": 138252
+   "cumulative": 138050
   },
   {
    "band": "Vayetzei 5793",
@@ -17729,7 +17700,7 @@
    "shabbat": "2032-11-13",
    "dafim": "Shevuot 36–42",
    "due_open": 790,
-   "cumulative": 139042
+   "cumulative": 138840
   },
   {
    "band": "Vayishlach 5793",
@@ -17737,7 +17708,7 @@
    "shabbat": "2032-11-20",
    "dafim": "Shevuot 43–49",
    "due_open": 561,
-   "cumulative": 139603
+   "cumulative": 139401
   },
   {
    "band": "Vayeshev 5793",
@@ -17745,7 +17716,7 @@
    "shabbat": "2032-11-27",
    "dafim": "Avodah Zarah 2–8",
    "due_open": 2039,
-   "cumulative": 141642
+   "cumulative": 141440
   },
   {
    "band": "Miketz 5793",
@@ -17753,7 +17724,7 @@
    "shabbat": "2032-12-04",
    "dafim": "Avodah Zarah 9–15",
    "due_open": 267,
-   "cumulative": 141909
+   "cumulative": 141707
   },
   {
    "band": "Vayigash 5793",
@@ -17761,7 +17732,7 @@
    "shabbat": "2032-12-11",
    "dafim": "Avodah Zarah 16–22",
    "due_open": 358,
-   "cumulative": 142267
+   "cumulative": 142065
   },
   {
    "band": "Vayechi 5793",
@@ -17769,7 +17740,7 @@
    "shabbat": "2032-12-18",
    "dafim": "Avodah Zarah 23–29",
    "due_open": 392,
-   "cumulative": 142659
+   "cumulative": 142457
   },
   {
    "band": "Shemot 5793",
@@ -17777,7 +17748,7 @@
    "shabbat": "2032-12-25",
    "dafim": "Avodah Zarah 30–36",
    "due_open": 335,
-   "cumulative": 142994
+   "cumulative": 142792
   },
   {
    "band": "Vaera 5793",
@@ -17785,7 +17756,7 @@
    "shabbat": "2033-01-01",
    "dafim": "Avodah Zarah 37–43",
    "due_open": 298,
-   "cumulative": 143292
+   "cumulative": 143090
   },
   {
    "band": "Bo 5793",
@@ -17793,7 +17764,7 @@
    "shabbat": "2033-01-08",
    "dafim": "Avodah Zarah 44–50",
    "due_open": 409,
-   "cumulative": 143701
+   "cumulative": 143499
   },
   {
    "band": "Beshalach 5793",
@@ -17801,7 +17772,7 @@
    "shabbat": "2033-01-15",
    "dafim": "Avodah Zarah 51–57",
    "due_open": 220,
-   "cumulative": 143921
+   "cumulative": 143719
   },
   {
    "band": "Yitro 5793",
@@ -17809,7 +17780,7 @@
    "shabbat": "2033-01-22",
    "dafim": "Avodah Zarah 58–64",
    "due_open": 192,
-   "cumulative": 144113
+   "cumulative": 143911
   },
   {
    "band": "Mishpatim 5793",
@@ -17817,7 +17788,7 @@
    "shabbat": "2033-01-29",
    "dafim": "Avodah Zarah 65–71",
    "due_open": 156,
-   "cumulative": 144269
+   "cumulative": 144067
   },
   {
    "band": "Terumah 5793",
@@ -17825,7 +17796,7 @@
    "shabbat": "2033-02-05",
    "dafim": "Avodah Zarah 72–76 · Horayot 2–3",
    "due_open": 1011,
-   "cumulative": 145280
+   "cumulative": 145078
   },
   {
    "band": "Tetzaveh 5793",
@@ -17833,7 +17804,7 @@
    "shabbat": "2033-02-12",
    "dafim": "Horayot 4–10",
    "due_open": 430,
-   "cumulative": 145710
+   "cumulative": 145508
   },
   {
    "band": "Ki Tisa 5793",
@@ -17841,7 +17812,7 @@
    "shabbat": "2033-02-19",
    "dafim": "Horayot 11–14 · Zevachim 2–4",
    "due_open": 312,
-   "cumulative": 146022
+   "cumulative": 145820
   },
   {
    "band": "Vayakhel 5793",
@@ -17849,7 +17820,7 @@
    "shabbat": "2033-02-26",
    "dafim": "Zevachim 5–11",
    "due_open": 288,
-   "cumulative": 146310
+   "cumulative": 146108
   },
   {
    "band": "Pekudei 5793",
@@ -17857,7 +17828,7 @@
    "shabbat": "2033-03-05",
    "dafim": "Zevachim 12–18",
    "due_open": 383,
-   "cumulative": 146693
+   "cumulative": 146491
   },
   {
    "band": "Vayikra 5793",
@@ -17865,7 +17836,7 @@
    "shabbat": "2033-03-12",
    "dafim": "Zevachim 19–25",
    "due_open": 289,
-   "cumulative": 146982
+   "cumulative": 146780
   },
   {
    "band": "Tzav 5793",
@@ -17873,7 +17844,7 @@
    "shabbat": "2033-03-19",
    "dafim": "Zevachim 26–32",
    "due_open": 376,
-   "cumulative": 147358
+   "cumulative": 147156
   },
   {
    "band": "Shemini 5793",
@@ -17881,7 +17852,7 @@
    "shabbat": "2033-03-26",
    "dafim": "Zevachim 33–39",
    "due_open": 296,
-   "cumulative": 147654
+   "cumulative": 147452
   },
   {
    "band": "Tazria 5793",
@@ -17889,7 +17860,7 @@
    "shabbat": "2033-04-02",
    "dafim": "Zevachim 40–46",
    "due_open": 377,
-   "cumulative": 148031
+   "cumulative": 147829
   },
   {
    "band": "Metzora 5793",
@@ -17897,7 +17868,7 @@
    "shabbat": "2033-04-09",
    "dafim": "Zevachim 47–53",
    "due_open": 275,
-   "cumulative": 148306
+   "cumulative": 148104
   },
   {
    "band": "Shabbat Pesach 5793",
@@ -17905,7 +17876,7 @@
    "shabbat": "2033-04-16",
    "dafim": "Zevachim 54–60",
    "due_open": 349,
-   "cumulative": 148655
+   "cumulative": 148453
   },
   {
    "band": "Acharei Mot 5793",
@@ -17913,7 +17884,7 @@
    "shabbat": "2033-04-23",
    "dafim": "Zevachim 61–67",
    "due_open": 281,
-   "cumulative": 148936
+   "cumulative": 148734
   },
   {
    "band": "Kedoshim 5793",
@@ -17921,7 +17892,7 @@
    "shabbat": "2033-04-30",
    "dafim": "Zevachim 68–74",
    "due_open": 275,
-   "cumulative": 149211
+   "cumulative": 149009
   },
   {
    "band": "Emor 5793",
@@ -17929,7 +17900,7 @@
    "shabbat": "2033-05-07",
    "dafim": "Zevachim 75–81",
    "due_open": 212,
-   "cumulative": 149423
+   "cumulative": 149221
   },
   {
    "band": "Behar 5793",
@@ -17937,7 +17908,7 @@
    "shabbat": "2033-05-14",
    "dafim": "Zevachim 82–88",
    "due_open": 376,
-   "cumulative": 149799
+   "cumulative": 149597
   },
   {
    "band": "Bechukotai 5793",
@@ -17945,7 +17916,7 @@
    "shabbat": "2033-05-21",
    "dafim": "Zevachim 89–95",
    "due_open": 295,
-   "cumulative": 150094
+   "cumulative": 149892
   },
   {
    "band": "Bamidbar 5793",
@@ -17953,7 +17924,7 @@
    "shabbat": "2033-05-28",
    "dafim": "Zevachim 96–102",
    "due_open": 362,
-   "cumulative": 150456
+   "cumulative": 150254
   },
   {
    "band": "Shabbat Shavuos 5793",
@@ -17961,7 +17932,7 @@
    "shabbat": "2033-06-04",
    "dafim": "Zevachim 103–109",
    "due_open": 279,
-   "cumulative": 150735
+   "cumulative": 150533
   },
   {
    "band": "Nasso 5793",
@@ -17969,7 +17940,7 @@
    "shabbat": "2033-06-11",
    "dafim": "Zevachim 110–116",
    "due_open": 392,
-   "cumulative": 151127
+   "cumulative": 150925
   },
   {
    "band": "Behaalotcha 5793",
@@ -17977,7 +17948,7 @@
    "shabbat": "2033-06-18",
    "dafim": "Zevachim 117–120 · Menachot 2–4",
    "due_open": 269,
-   "cumulative": 151396
+   "cumulative": 151194
   },
   {
    "band": "Shelach 5793",
@@ -17985,7 +17956,7 @@
    "shabbat": "2033-06-25",
    "dafim": "Menachot 5–11",
    "due_open": 312,
-   "cumulative": 151708
+   "cumulative": 151506
   },
   {
    "band": "Korach 5793",
@@ -17993,7 +17964,7 @@
    "shabbat": "2033-07-02",
    "dafim": "Menachot 12–18",
    "due_open": 358,
-   "cumulative": 152066
+   "cumulative": 151864
   },
   {
    "band": "Chukat-Balak 5793",
@@ -18001,7 +17972,7 @@
    "shabbat": "2033-07-09",
    "dafim": "Menachot 19–25",
    "due_open": 236,
-   "cumulative": 152302
+   "cumulative": 152100
   },
   {
    "band": "Pinchas 5793",
@@ -18009,7 +17980,7 @@
    "shabbat": "2033-07-16",
    "dafim": "Menachot 26–32",
    "due_open": 404,
-   "cumulative": 152706
+   "cumulative": 152504
   },
   {
    "band": "Matot-Masei 5793",
@@ -18017,7 +17988,7 @@
    "shabbat": "2033-07-23",
    "dafim": "Menachot 33–39",
    "due_open": 249,
-   "cumulative": 152955
+   "cumulative": 152753
   },
   {
    "band": "Devarim 5793",
@@ -18025,7 +17996,7 @@
    "shabbat": "2033-07-30",
    "dafim": "Menachot 40–46",
    "due_open": 383,
-   "cumulative": 153338
+   "cumulative": 153136
   },
   {
    "band": "Vaetchanan 5793",
@@ -18033,7 +18004,7 @@
    "shabbat": "2033-08-06",
    "dafim": "Menachot 47–53",
    "due_open": 278,
-   "cumulative": 153616
+   "cumulative": 153414
   },
   {
    "band": "Eikev 5793",
@@ -18041,7 +18012,7 @@
    "shabbat": "2033-08-13",
    "dafim": "Menachot 54–60",
    "due_open": 323,
-   "cumulative": 153939
+   "cumulative": 153737
   },
   {
    "band": "Reeh 5793",
@@ -18049,7 +18020,7 @@
    "shabbat": "2033-08-20",
    "dafim": "Menachot 61–67",
    "due_open": 267,
-   "cumulative": 154206
+   "cumulative": 154004
   },
   {
    "band": "Shoftim 5793",
@@ -18057,7 +18028,7 @@
    "shabbat": "2033-08-27",
    "dafim": "Menachot 68–74",
    "due_open": 401,
-   "cumulative": 154607
+   "cumulative": 154405
   },
   {
    "band": "Ki Tetzei 5793",
@@ -18065,7 +18036,7 @@
    "shabbat": "2033-09-03",
    "dafim": "Menachot 75–81",
    "due_open": 324,
-   "cumulative": 154931
+   "cumulative": 154729
   },
   {
    "band": "Ki Tavo 5793",
@@ -18073,7 +18044,7 @@
    "shabbat": "2033-09-10",
    "dafim": "Menachot 82–88",
    "due_open": 363,
-   "cumulative": 155294
+   "cumulative": 155092
   },
   {
    "band": "Nitzavim-Vayelech 5793",
@@ -18081,7 +18052,7 @@
    "shabbat": "2033-09-17",
    "dafim": "Menachot 89–95",
    "due_open": 261,
-   "cumulative": 155555
+   "cumulative": 155353
   },
   {
    "band": "Shabbat Rosh Hashana 5794",
@@ -18089,7 +18060,7 @@
    "shabbat": "2033-09-24",
    "dafim": "Menachot 96–102",
    "due_open": 367,
-   "cumulative": 155922
+   "cumulative": 155720
   },
   {
    "band": "Haazinu 5794",
@@ -18097,7 +18068,7 @@
    "shabbat": "2033-10-01",
    "dafim": "Menachot 103–109",
    "due_open": 302,
-   "cumulative": 156224
+   "cumulative": 156022
   },
   {
    "band": "Shabbat Succos 5794",
@@ -18105,7 +18076,7 @@
    "shabbat": "2033-10-08",
    "dafim": "Menachot 110 · Chullin 2–7",
    "due_open": 222,
-   "cumulative": 156446
+   "cumulative": 156244
   },
   {
    "band": "Shabbat Shmini Atzeres 5794",
@@ -18113,7 +18084,7 @@
    "shabbat": "2033-10-15",
    "dafim": "Chullin 8–14",
    "due_open": 400,
-   "cumulative": 156846
+   "cumulative": 156644
   },
   {
    "band": "Bereshit 5794",
@@ -18121,7 +18092,7 @@
    "shabbat": "2033-10-22",
    "dafim": "Chullin 15–21",
    "due_open": 323,
-   "cumulative": 157169
+   "cumulative": 156967
   },
   {
    "band": "Noach 5794",
@@ -18129,7 +18100,7 @@
    "shabbat": "2033-10-29",
    "dafim": "Chullin 22–28",
    "due_open": 409,
-   "cumulative": 157578
+   "cumulative": 157376
   },
   {
    "band": "Lech Lecha 5794",
@@ -18137,7 +18108,7 @@
    "shabbat": "2033-11-05",
    "dafim": "Chullin 29–35",
    "due_open": 271,
-   "cumulative": 157849
+   "cumulative": 157647
   },
   {
    "band": "Vayera 5794",
@@ -18145,7 +18116,7 @@
    "shabbat": "2033-11-12",
    "dafim": "Chullin 36–42",
    "due_open": 419,
-   "cumulative": 158268
+   "cumulative": 158066
   },
   {
    "band": "Chayei Sara 5794",
@@ -18153,7 +18124,7 @@
    "shabbat": "2033-11-19",
    "dafim": "Chullin 43–49",
    "due_open": 377,
-   "cumulative": 158645
+   "cumulative": 158443
   },
   {
    "band": "Toldot 5794",
@@ -18161,7 +18132,7 @@
    "shabbat": "2033-11-26",
    "dafim": "Chullin 50–56",
    "due_open": 544,
-   "cumulative": 159189
+   "cumulative": 158987
   },
   {
    "band": "Vayetzei 5794",
@@ -18169,7 +18140,7 @@
    "shabbat": "2033-12-03",
    "dafim": "Chullin 57–63",
    "due_open": 314,
-   "cumulative": 159503
+   "cumulative": 159301
   },
   {
    "band": "Vayishlach 5794",
@@ -18177,7 +18148,7 @@
    "shabbat": "2033-12-10",
    "dafim": "Chullin 64–70",
    "due_open": 372,
-   "cumulative": 159875
+   "cumulative": 159673
   },
   {
    "band": "Vayeshev 5794",
@@ -18185,7 +18156,7 @@
    "shabbat": "2033-12-17",
    "dafim": "Chullin 71–77",
    "due_open": 365,
-   "cumulative": 160240
+   "cumulative": 160038
   },
   {
    "band": "Miketz 5794",
@@ -18193,7 +18164,7 @@
    "shabbat": "2033-12-24",
    "dafim": "Chullin 78–84",
    "due_open": 378,
-   "cumulative": 160618
+   "cumulative": 160416
   },
   {
    "band": "Vayigash 5794",
@@ -18201,7 +18172,7 @@
    "shabbat": "2033-12-31",
    "dafim": "Chullin 85–91",
    "due_open": 299,
-   "cumulative": 160917
+   "cumulative": 160715
   },
   {
    "band": "Vayechi 5794",
@@ -18209,7 +18180,7 @@
    "shabbat": "2034-01-07",
    "dafim": "Chullin 92–98",
    "due_open": 392,
-   "cumulative": 161309
+   "cumulative": 161107
   },
   {
    "band": "Shemot 5794",
@@ -18217,7 +18188,7 @@
    "shabbat": "2034-01-14",
    "dafim": "Chullin 99–105",
    "due_open": 268,
-   "cumulative": 161577
+   "cumulative": 161375
   },
   {
    "band": "Vaera 5794",
@@ -18225,7 +18196,7 @@
    "shabbat": "2034-01-21",
    "dafim": "Chullin 106–112",
    "due_open": 351,
-   "cumulative": 161928
+   "cumulative": 161726
   },
   {
    "band": "Bo 5794",
@@ -18233,7 +18204,7 @@
    "shabbat": "2034-01-28",
    "dafim": "Chullin 113–119",
    "due_open": 282,
-   "cumulative": 162210
+   "cumulative": 162008
   },
   {
    "band": "Beshalach 5794",
@@ -18241,7 +18212,7 @@
    "shabbat": "2034-02-04",
    "dafim": "Chullin 120–126",
    "due_open": 474,
-   "cumulative": 162684
+   "cumulative": 162482
   },
   {
    "band": "Yitro 5794",
@@ -18249,7 +18220,7 @@
    "shabbat": "2034-02-11",
    "dafim": "Chullin 127–133",
    "due_open": 378,
-   "cumulative": 163062
+   "cumulative": 162860
   },
   {
    "band": "Mishpatim 5794",
@@ -18257,7 +18228,7 @@
    "shabbat": "2034-02-18",
    "dafim": "Chullin 134–140",
    "due_open": 540,
-   "cumulative": 163602
+   "cumulative": 163400
   },
   {
    "band": "Terumah 5794",
@@ -18265,7 +18236,7 @@
    "shabbat": "2034-02-25",
    "dafim": "Chullin 141–142 · Bekhorot 2–6",
    "due_open": 0,
-   "cumulative": 163602
+   "cumulative": 163400
   }
  ]
 }

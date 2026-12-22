@@ -22,6 +22,7 @@ from lehrhaus import bartenura
 from lehrhaus import korban_haedah
 from lehrhaus import penei_moshe as penei_moshe_translations
 from lehrhaus import rashi as rashi_translations
+from lehrhaus import tamid_bartenura
 from portraits import Document
 
 HERE = Path(__file__).resolve().parent
@@ -68,6 +69,9 @@ def daf_record(cache, daf):
         # English Rashi from the Beit Midrash translation (reader/lehrhaus/translations/rashi), only where
         # Sefaria has none and the Hebrew is unchanged; without a translation the record stays as it was.
         rashi_translations.apply(record, cache["tractate"], daf, cache)
+    if cache["tractate"] == tamid_bartenura.TID:
+        # Tamid has no Rashi: Bartenura on the Mishnah (reader/talmud/bartenura/tamid.json.gz) on its passages.
+        tamid_bartenura.apply(record, daf)
     return record
 
 

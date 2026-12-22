@@ -197,11 +197,13 @@
       const count = Math.max(en.length, ...Object.keys(lines[amud]).map(Number), 0);
       for (let n = 1; n <= count; n++) {
         const seg = { amud, n, he: lines[amud][n] || '', en: en[n - 1] || '', voices: {}, yerushalmi: [] };
-        for (const key of ['rashi', 'rashbam', 'tosafot']) {
+        for (const key of ['rashi', 'rashbam', 'tosafot', 'bartenura']) {   // bartenura: only Tamid (no Rashi there)
           const comments = data[key]?.[amud]?.[n - 1] || [];
           const english = data[key + '_en']?.[amud]?.[n - 1] || [];
           const by = data[key + '_en_by']?.[amud]?.[n - 1] || [];   // 's' Sefaria, 'b' Beit Midrash translation
           if (comments.length) seg.voices[key] = { segs: comments.map((c, k) => ({ he: [c], en: english[k] ? [english[k]] : [], by: by[k] || '' })) };
+          const ref = data[key + '_ref']?.[amud]?.[n - 1];
+          if (ref && comments.length) (seg.voiceRefs ||= {})[key] = ref;
         }
         seg.yerushalmi = (data.yerushalmi?.[amud] || []).filter(y => y.segment === n);
         if (seg.he || seg.en) segs.push(seg);
@@ -615,8 +617,8 @@
     const items = s.voices[key].segs;
     const per = key === 'tosafot' ? 1 : 3;
     const work = S.L.credits[key]?.source;
-    const title = s.ref && work ? `${decodeURIComponent(new URL(work).pathname.slice(1))}.${s.ref.replace(/:/g, '.')}`
-      : `${nameOf(key).en} on ${sefaria}`;
+    const title = s.voiceRefs?.[key] || (s.ref && work ? `${decodeURIComponent(new URL(work).pathname.slice(1))}.${s.ref.replace(/:/g, '.')}`
+      : `${nameOf(key).en} on ${sefaria}`);
     // Hebrew always; English beside it where the free translation covers this comment.
     const pieces = items.map(x => x.en.length
       ? bilingualComment(x.he[0], x.en[0])
@@ -738,6 +740,10 @@
         shown.push(key);
         beats.push(() => sayVoice(i, key, key === 'rashbam' ? say('rashbam') : lemma ? say('rashi', { lemma }) : say('rashiPlain')));
       }
+    }
+    if (s.voices.bartenura && !s.ref) {   // Tamid: Bartenura explains the Mishnah in place of Rashi
+      shown.push('bartenura');
+      beats.push(() => sayVoice(i, 'bartenura', say('voicePlain', { name: nameOf('bartenura') })));
     }
     if (s.voices.tosafot && S.rng() < chance(0.25, 'tosafot')) {
       const dialog = shown.includes('rashi') && mentionsRashi(i);

@@ -52,6 +52,14 @@ BARTENURA = {"kinnim": "done", "middot": "done", "tamid": (210, 209)}
 NO_RASHI = {"shekalim", "kinnim", "tamid", "middot"}
 
 
+def bartenura_done(tid: str) -> bool:
+    """Tamid: done once reader/talmud/bartenura/tamid.json.gz exists and every comment has English."""
+    if tid != "tamid":
+        return False
+    from lehrhaus import tamid_bartenura
+    return bool(tamid_bartenura.load()) and not tamid_bartenura.check()
+
+
 def tractates() -> list[dict]:
     return json.loads((READER / "data" / "tractates.json").read_text(encoding="utf-8"))["tractates"]
 
@@ -123,7 +131,7 @@ def units_for(tid: str, t: dict) -> list[dict]:
                 perek = max((p for p, d in starts.items() if d <= s), default=0)
                 units.append({"work": "rashi", "masechet": tid, "label": f"Teil {n} (Daf {s}–{e})", "daf": s,
                               "perek": perek, "total": len(own), "open": len(own) - done})
-    if tid in BARTENURA and BARTENURA[tid] != "done":
+    if tid in BARTENURA and BARTENURA[tid] != "done" and not bartenura_done(tid):
         total, english = BARTENURA[tid]
         units.append({"work": "bartenura", "masechet": tid, "label": "Einbau ins Lehrhaus (Hebräisch + Englisch Alpert, CC-BY)",
                       "daf": t["first_daf"], "perek": None, "total": total, "open": total - english, "integration": True})
@@ -267,7 +275,7 @@ def write(masechtot, deliveries, rows, today: str):
                 return "–"
             if work in ("penei-moshe", "korban-haedah") and m["masechet"] == "shekalim":
                 return "✓ fertig"
-            if work == "bartenura" and BARTENURA.get(m["masechet"]) == "done":
+            if work == "bartenura" and (BARTENURA.get(m["masechet"]) == "done" or bartenura_done(m["masechet"])):
                 return "✓ fertig"
             return "–"
         total = sum(u["total"] for u in us)
