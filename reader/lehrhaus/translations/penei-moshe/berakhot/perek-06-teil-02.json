@@ -1,0 +1,968 @@
+{
+ "work": "penei-moshe",
+ "masechet": "berakhot",
+ "perek": 6,
+ "teil": 2,
+ "template": {
+  "stand": "611eacff",
+  "created": "2026-12-22",
+  "halakhot": [
+   "6:2",
+   "6:3",
+   "6:4",
+   "6:5",
+   "6:6",
+   "6:7"
+  ],
+  "comments": 117,
+  "temple_notes": 2,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Berakhot",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "6:2:1:1": {
+   "he": "מתני' <b>בירך על פירות האילן וכו' יצא.</b> מפני שפירות האילן בכלל פרי האדמה הן שהכל גדל מן הארץ:",
+   "h": "b56a3b80",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>If he blessed over fruits of the tree, etc., he has fulfilled [his obligation].</b> – Because fruits of the tree are included in \"fruit of the ground,\" for everything grows from the earth.",
+   "note": ""
+  },
+  "6:2:1:2": {
+   "he": "<b>ועל פירות הארץ וכו'.</b> שאין פירות האדמה בכלל פרי העץ כדאמר בגמרא. ואילן נקרא כל היכא דכי שקלי לפירא ואיתא לענף ואותו הענף עצמו חוזר ומוציא פירות לשנה האחרת באילן כזה מברכין על פירותיו בורא פרי העץ אבל היכא דכי שקלי לפירא לא ישאר ענף שיחזיר ויוציא פירות לשנה האחרת אין מברכין על פירותיו אלא בפה\"א:",
+   "h": "1fb0a678",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And over fruits of the ground, etc.</b> – For fruits of the ground are not included in \"fruit of the tree,\" as is said in the Gemara. And a \"tree\" is anything where, when one picks the fruit, the branch remains, and that same branch again brings forth fruit the next year: over the fruits of such a tree one blesses \"who creates the fruit of the tree.\" But where, when one picks the fruit, no branch remains to bring forth fruit again the next year, one blesses over its fruits only \"who creates the fruit of the ground.\"",
+   "note": ""
+  },
+  "6:2:1:3": {
+   "he": "<b>על כולם אם אמר שהכל יצא.</b> ואפי' על הפת ועל היין ומיהו לכתחילה אין לאכול שום פרי אם אינו יודע לברך ברכה הראויה לו:",
+   "h": "cc584494",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Over all of them, if he said <i>she-ha-kol</i>, he has fulfilled [his obligation].</b> – Even over bread and over wine. However, in the first place one should not eat any fruit if he does not know how to bless the blessing proper to it.",
+   "note": ""
+  },
+  "6:2:2:1": {
+   "he": "גמ' <b>דר' יודא היא.</b> מתני' דקתני בירך על פירות האילן בורא פרי האדמה יצא אלמא דעיקרו של אילן כארעא הוא כר' יהודה דפ\"ק דבכורים הוא דאתיא:",
+   "h": "c40a0c60",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>It is Rabbi Yehuda's.</b> – The Mishnah, which teaches \"if he blessed over fruits of the tree 'who creates the fruit of the ground,' he has fulfilled [his obligation],\" implying that the trunk of a tree is like the ground, follows Rabbi Yehuda of chapter one of Bikkurim.",
+   "note": ""
+  },
+  "6:2:2:2": {
+   "he": "<b>דר' יודא עביד את האילנות כקשים.</b> כלומר אף להאילנות שנקצצו ונעשו קשים ששוב אינן יונקין מן הקרקע אפ\"ה משוי להו ר' יהודה כאילנות גמורים היונקים מן הקרקע והוו כקרקע כדתנן שם יבש המעיין ונקצץ האילן מביא הבכורים מהן ואינו קורא לפי שאינו יכול לומר מן האדמה אשר נתת לי דכיון דיבש המעיין ונקצץ האילן אין כאן אדמה ור' יהודה אומר מביא וקורא דכארעא חשיבי:",
+   "h": "405ea3d9",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>For Rabbi Yehuda makes the trees like straws.</b> – That is, even trees that were cut down and became [like] straws, which no longer draw from the ground – nevertheless Rabbi Yehuda treats them as full trees drawing from the ground, and they are like the ground. As we learned there: \"If the spring dried up or the tree was cut down, he brings the first fruits from them but does not recite,\" because he cannot say \"from the ground that You have given me\" (Deuteronomy 26:10), for once the spring has dried up and the tree has been cut down there is no ground here. \"And Rabbi Yehuda says: he brings and recites,\" for they are considered like the ground.",
+   "note": "The Mishnah cited is Bikkurim 1:6. First fruits (<i>bikkurim</i>) of the seven species were brought in a basket to the Temple; the owner set the basket down beside the altar and recited the declaration of Deuteronomy 26:5–10, ending \"and now, behold, I have brought the first of the fruit of the ground which You, Lord, have given me\" (Deuteronomy 26:10; compare Mishnah Bikkurim 3:6). Only one who owns the land on which the fruit grew can truthfully make that declaration. If the spring that watered the field dried up or the tree was cut down after the fruit was picked, the anonymous Mishnah holds that his tie to \"the ground\" is gone, so he brings the fruit but does not recite; Rabbi Yehuda counts the tree itself as \"ground,\" so he recites as well. The Yerushalmi uses this Temple rule to explain why fruit of a tree can count as \"fruit of the ground\" for the blessing."
+  },
+  "6:2:2:3": {
+   "he": "<b>א\"ר יוסי.</b> לא היא דדברי הכל היא מתני' והיינו טעמא דפירות האילן בכלל וכו' כדפרישית במתני':",
+   "h": "e4092fdb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose said.</b> – It is not so; the Mishnah is the opinion of all, and this is the reason: fruits of the tree are included, etc., as I explained in the Mishnah.",
+   "note": ""
+  },
+  "6:2:2:4": {
+   "he": "<b>חוץ מן היין ומן הפת.</b> הא דקתני על כולם אם אמר שהכל יצא חוץ משנים אלו דקבעו להן חכמים ברכה לעצמן ואפי' בדיעבד לא יצא בברכת שהכל:",
+   "h": "abbf2cf2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Except for wine and bread.</b> – What it teaches, \"over all of them, if he said <i>she-ha-kol</i>, he has fulfilled [his obligation],\" excludes these two, for which the Sages established a blessing of their own; and even after the fact he does not fulfill [his obligation] with the blessing <i>she-ha-kol</i>.",
+   "note": ""
+  },
+  "6:2:2:5": {
+   "he": "<b>מתניתא אמרה כן וכו'.</b> אלמא דהן אינן בכלל פירות האילן ופירות הארץ וכי קתני על כולם אם אמר שהכל יצא אפירות האילן ופירות הארץ דרישא קאי:",
+   "h": "39ad56dc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Mishnah says so, etc.</b> – Hence these are not included in fruits of the tree and fruits of the ground; and when it teaches \"over all of them, if he said <i>she-ha-kol</i>, he has fulfilled [his obligation],\" it refers to the fruits of the tree and fruits of the ground of the first clause.",
+   "note": ""
+  },
+  "6:2:3:1": {
+   "he": "<b>תני.</b> בתוספתא פ\"ד:",
+   "h": "ff97e2dc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – In the Tosefta, chapter four.",
+   "note": ""
+  },
+  "6:2:3:2": {
+   "he": "<b>כל שנשתנה מברייתו ושינה ברכתו לא יצא.</b> כצ\"ל וכך הוא בתוספתא וכלומר דוקא באלו שנשתנו מברייתן ועל ידי כך בא להם ברכתן כגון הפת והיין אם שינה ברכתן לא יצא:",
+   "h": "4483662a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whatever has changed from its natural form and he changed its blessing – he has not fulfilled [his obligation].</b> – So one should read, and so it is in the Tosefta. That is: specifically with those that changed from their natural form and by this their blessing came to them, such as bread and wine – if he changed their blessing, he has not fulfilled [his obligation].",
+   "note": ""
+  },
+  "6:2:3:3": {
+   "he": "<b>מילתיה דרב אמרה כן.</b> שמעינן ממילתיה דרב דלקמיה דאמר נמי הלכה כר\"מ:",
+   "h": "2e08c34c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rav's statement says so.</b> – We learn from Rav's statement, which follows, that he too said the halakha follows Rabbi Meir.",
+   "note": ""
+  },
+  "6:2:3:4": {
+   "he": "<b>חד פרסוי.</b> מארץ פרס:",
+   "h": "218cbd5e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A certain Persian.</b> – From the land of Persia.",
+   "note": ""
+  },
+  "6:2:3:5": {
+   "he": "<b>אתא לגבי רב.</b> ושאל לו בשביל שאני אוכל פיסתי. חתיכה פת שלי ואיני יכול לברך המוציא ואומר אני ברוך וכו' אם אני יוצא ידי חובתי וא\"ל אין וכר\"מ:",
+   "h": "5bc5a0b8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He came to Rav.</b> – And asked him: because I eat my <i>pista</i> – my piece of bread – and cannot bless <i>ha-motzi</i>, and I say \"Blessed, etc.\" – do I fulfill my obligation? And he said to him \"Yes,\" according to Rabbi Meir.",
+   "note": ""
+  },
+  "6:2:4:1": {
+   "he": "<b>דברכתא.</b> שם העיר:",
+   "h": "c1f766f0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Of blessings.</b> – The name of the town.",
+   "note": ""
+  },
+  "6:2:4:2": {
+   "he": "<b>אפיק.</b> הוציא הבעל הבית והביא לפניהם פרגיות ואחונייא הם דורמסקין פרונ\"ש בלע\"ז פלו\"מין בל\"א וקפלוטין כרוב:",
+   "h": "c4643c66",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He brought out.</b> – The householder brought out and set before them partridges, and <i>aḥuniya</i>, which are damsons – <i>prunes</i> in the vernacular, <i>Pflaumen</i> in German – and <i>kaflotin</i>, cabbage.",
+   "note": ""
+  },
+  "6:2:4:3": {
+   "he": "<b>אמרו.</b> התחילו לפלפל היאך לברך ולפטור בברכה אחת לכולן ואמרו אם נברך על קפלוטה בורא פרי האדמה דהוא פטר אחוניתא לפי שברכתו בורא פרי העץ ותנן על פירות האילן אם בירך בפה\"א יצא וא\"כ פוטרת גם לאחוניתא אבל ולא פוטר פרגיתא ואין ברכת בורא פרי האדמה פוטרת לברכת שהכל:",
+   "h": "268e17f4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They said.</b> – They began to debate how to bless so as to exempt all of them with one blessing. And they said: if we bless over the cabbage \"who creates the fruit of the ground,\" it exempts the damsons, for their blessing is \"who creates the fruit of the tree,\" and we learned: over fruits of the tree, if he blessed \"fruit of the ground,\" he has fulfilled [his obligation]; if so, it also exempts the damsons. But it does not exempt the partridge, for the blessing \"who creates the fruit of the ground\" does not exempt the blessing <i>she-ha-kol</i>.",
+   "note": ""
+  },
+  "6:2:4:4": {
+   "he": "<b>נברך על אחונייתא.</b> ואם נאמר לברך על הפרוני\"ש וברכתו בורא פרי העץ א\"כ לא פטר לא זה ולא זה דאין בפה\"ע פוטרת לפירות האדמה ולא לברכת שהכל:",
+   "h": "041a8b63",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Shall we bless over the damsons?</b> – And if we say to bless over the damsons, whose blessing is \"who creates the fruit of the tree,\" then it exempts neither this nor that; for \"fruit of the tree\" exempts neither fruits of the ground nor the blessing <i>she-ha-kol</i>.",
+   "note": ""
+  },
+  "6:2:4:5": {
+   "he": "<b>קפץ חד.</b> בתוך שהיו רוצים לברר הדין קפץ אחד מן התלמידים ובירך על הפרגיות שהכל וא\"כ פוטר את כולן:",
+   "h": "b0d98d6d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One jumped.</b> – While they wanted to clarify the law, one of the students jumped and blessed over the partridges <i>she-ha-kol</i>, and if so it exempts all of them.",
+   "note": ""
+  },
+  "6:2:4:6": {
+   "he": "<b>גחיך ליה חבריה.</b> התחיל חבירו לשחוק עליו לפי שיש כאן ברכה יותר מבוררת והיא בורא פרי האדמה על הכרוב דמיהת פוטרת גם להדורמסקין:",
+   "h": "09ff301e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His companion laughed at him.</b> – His companion began to laugh at him, because there is a more precise blessing here, namely \"who creates the fruit of the ground\" over the cabbage, which at any rate exempts the damsons as well.",
+   "note": ""
+  },
+  "6:2:4:7": {
+   "he": "<b>א\"ל בר קפרא לא לזה גורגרן.</b> רע בעיני ואיני כועס עליו אלא עלך לוגלן אני כועס אם זה עשה כגרגרונותו שאוהב את הבשר אתה למה לגלגתה הלא שהכל היא פוטרת את כולן:",
+   "h": "3d6fb992",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Bar Kappara said to him: not at this glutton.</b> – [This one] is bad in my eyes, but I am not angry at him; rather at you, the mocker, I am angry. If this one acted out of his gluttony, because he loves meat – why did you mock him? Does not <i>she-ha-kol</i> exempt all of them?",
+   "note": ""
+  },
+  "6:2:4:8": {
+   "he": "<b>ולזה אמר.</b> חזר ואמר לזה הקופץ ובירך אם חכם אין כאן זקנה אין כאן בתמיה והיה לך להמתין עד שאברר הדין:",
+   "h": "39ffdbc5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And to this one he said.</b> – He turned again and said to the one who had jumped and blessed: if there is no wise man here, is there no elder here? In astonishment: you should have waited until I clarified the law.",
+   "note": ""
+  },
+  "6:2:4:9": {
+   "he": "<b>הא אזלין תרין.</b> הרי הלכו אלו השנים לעולמם ואנן לא שמעינן מינה כלום היאך הוא הדין:",
+   "h": "ca19ae6a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Behold, two are gone.</b> – These two have gone to their world, and we have heard nothing from it about what the law is.",
+   "note": ""
+  },
+  "6:2:4:10": {
+   "he": "<b>מאי כדון.</b> ומאי הוי עלה וקאמר מסתברא מברך על הקפלוט בורא פרי האדמה שהיא ברכה חשובה ומבוררת וברכת שהכל טפילה לו כלומר משום שאינה חשובה כברכת בפה\"א הלכך לא יברך בתחלה שהכל על הפרגיות ולפטור גם הקפלוט ואע\"ג שהיה כאן בורא פרי העץ והוא יותר מבוררת וחשיבה מבורא פרי האדמה מכל מקום הואיל והיא פוטרת בדיעבד גם לפרי העץ מברכין על הקפלוט והדר מברך על הפרגיות שהכל:",
+   "h": "8209fe88",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What then?</b> – And what is the outcome? And he says: it is reasonable that he blesses over the cabbage \"who creates the fruit of the ground,\" which is an important and precise blessing, and the blessing <i>she-ha-kol</i> is secondary to it. That is, because it is not as important as the blessing \"who creates the fruit of the ground,\" therefore he should not bless first <i>she-ha-kol</i> over the partridges so as to exempt the cabbage too. And even though there was here \"who creates the fruit of the tree,\" which is more precise and important than \"who creates the fruit of the ground\" – nevertheless, since [the latter] exempts after the fact the fruit of the tree too, one blesses over the cabbage, and then blesses <i>she-ha-kol</i> over the partridges.",
+   "note": ""
+  },
+  "6:3:1:1": {
+   "he": "מתני' <b>על דבר שאין גידולו מן הארץ.</b> כגון בשר וגבינה וביצים:",
+   "h": "03a45a19",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Over something whose growth is not from the earth.</b> – Such as meat, cheese and eggs.",
+   "note": ""
+  },
+  "6:3:1:2": {
+   "he": "<b>נובלות.</b> פירות שנפלו מן האילן קודם שנתבשלו כל צרכן:",
+   "h": "68a965d6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Novelot</i>.</b> – Fruits that fell from the tree before they fully ripened.",
+   "note": ""
+  },
+  "6:3:1:3": {
+   "he": "<b>גוביי.</b> חגבים טהורים:",
+   "h": "8e209807",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Govai</i>.</b> – Pure locusts.",
+   "note": ""
+  },
+  "6:3:1:4": {
+   "he": "<b>מין קללה.</b> חומץ נובלות וגובאי על ידי קללה הן באים ואי הלכה כר' יהודה:",
+   "h": "854aaf6d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A kind [that comes from] a curse.</b> – Vinegar, unripe fallen fruit and locusts come through a curse. And the halakha does not follow Rabbi Yehuda.",
+   "note": ""
+  },
+  "6:3:2:1": {
+   "he": "גמ' <b>החמיץ יינו וכו'.</b> כלומר דקמ\"ל דלא כר' יהודה דאע\"פ שע\"י קללה הן וא\"כ מתחילה מברך עליה דיין האמת מיהת לבסוף כשנהנה מהן מברך עליהן שהכל:",
+   "h": "c15c504b",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>If his wine turned sour, etc.</b> – That is, it teaches us that it is not like Rabbi Yehuda: even though they are through a curse, and so at first he blesses over it \"the true Judge,\" nevertheless in the end, when he benefits from them, he blesses over them <i>she-ha-kol</i>.",
+   "note": ""
+  },
+  "6:4:1:1": {
+   "he": "מתני' <b>ממין שבעה.</b> חטה ושעורה גפן ותאנה רמון זית תמרים ומשום דהני עדיפי שנשתבחה בהן ארץ ישראל:",
+   "h": "305a0cc1",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Of the seven species.</b> – Wheat and barley, vine and fig, pomegranate, olive, dates (Deuteronomy 8:8); and because these are preferred, for with them the Land of Israel was praised.",
+   "note": ""
+  },
+  "6:4:1:2": {
+   "he": "<b>על איזה מהן שירצה.</b> מה שהוא חביב עליו והלכה כחכמים:",
+   "h": "5756f828",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Over whichever of them he wants.</b> – Whatever is dearest to him. And the halakha follows the Sages.",
+   "note": ""
+  },
+  "6:4:2:1": {
+   "he": "גמ' <b>מה פליגי.</b> הא דפליגי ר' יודה ורבנן דוקא כשהיה בדעתו לאכול פת אח\"כ וכלומר שהביאו לפניו מינין אלו קודם הסעודה שכך היה דרכן לאכול מיני פירות המעוררין תאות האכילה לפני הסעודה ובהא הוא דפליגי רבנן וסבירא להו דמברך על איזה מהן שירצה וטעמא דמכיון שהן באין בשביל הסעודה הוו כדברים הבאין בתוך הסעודה ולא ללפת בהן את הפת אלא לקנוח סעודה שדינן שהן טעונין ברכה לפניהם ולא לאחריהם דלאחריהם ברכת המזון פוטרתן וה\"נ בדברים אלו שהן באים כדי להמשיך תאוה לאכילת הפת אינם טעונין ברכה לאחריהם דברכת המזון שעל הפת פוטרתן ולפניהם הוא דטעונין ברכה שהרי אסור ליהנות עד שיברך ועדיין לא בירך על הפת שתהא ברכת המוציא פוטרת לברכה שלפניה' והכי אמרינן לקמן בסוף הלכה זו דרבנן סלקין לריש ירחא ואכלין ענבין ולא מברכין בסופה לפי שדעתן לאכול פת אח\"כ וריב\"ל ס\"ל כהני רבנן והלכך קאמר דבכהאי גוונא הוא דפליגי רבנן עלי' דר' יודה וטעמא להך פלוגתא בכה\"ג דוקא משום דס\"ל לרבנן דהואיל שאין מברך עליהן בסוף לא איכפת לן אם אוכל ממין ז' או ממין אחר שברכותיהן שוות לפניהן ומברך על איזה מהן שירצה. אבל אין בדעתו לאכול פת. אח\"כ וא\"כ טעונין ברכה לפניהם ולאחריהם בהא כל עמא מודו שאם יש ביניהם ממין שבעה שעליו הוא מברך דכיון שצריך לברך לאחריהם ומין שבעה עדיף דטעון ברכה מעין ג' מברך ג\"כ לפניו עליו ולא על מין אחר:",
+   "h": "51c918b7",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Where do they disagree?</b> – That Rabbi Yehuda and the Rabbis disagree is specifically when he intended to eat bread afterwards. That is, they brought these kinds before him before the meal, for so was their custom: to eat kinds of fruit that arouse the appetite before the meal. And in this the Rabbis disagree and hold that he blesses over whichever of them he wants. And the reason: since they come for the sake of the meal, they are like things that come during the meal not to accompany the bread but as dessert, whose law is that they require a blessing before them and not after them, for after them the Grace after Meals exempts them. So too these things, which come to draw out the appetite for eating bread, do not require a blessing after them, for the Grace after Meals over the bread exempts them; and before them they do require a blessing, for it is forbidden to benefit until one blesses, and he has not yet blessed over the bread so that the blessing <i>ha-motzi</i> would exempt the blessing before them. And so we say below at the end of this halakha that the Rabbis go up for the New Moon and eat grapes and do not bless after them, because they intend to eat bread afterwards. And Rabbi Yehoshua ben Levi holds like these Rabbis, and therefore says that in such a case the Rabbis disagree with Rabbi Yehuda. And the reason for this dispute specifically in such a case is that the Rabbis hold: since he does not bless over them at the end, we do not care whether he eats of the seven species or of another kind, for their blessings before them are equal, and he blesses over whichever of them he wants. \"But if he does not intend to eat bread\" afterwards, and if so they require a blessing before them and after them – in this all agree that if among them there is one of the seven species, he blesses over it. For since he must bless after them, and the seven species are preferred, requiring the blessing that is an abstract of three, he blesses also before over it and not over another kind.",
+   "note": ""
+  },
+  "6:4:2:2": {
+   "he": "<b>א\"ר אבא צריך לברך בסוף.</b> לעולם וכדמפרש ר' יוסי למילתיה ואקשי עליה:",
+   "h": "564e57fd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Abba said: he must bless at the end.</b> – Always; as Rabbi Yose explains his statement and objects to it.",
+   "note": ""
+  },
+  "6:4:2:3": {
+   "he": "<b>הדא דר' אבא פליגא על דריב\"ל.</b> כלומר דלא תימא דר' אבא לא קאמר צריך לברך בסוף אלא בשאין דעתו לאכול פת אח\"כ והלכך מפרש ר' יוסי דלא היא דאם כן היינו דריב\"ל דהא שמעינן מדאמר ריב\"ל דלא פליגי ר\"י ורבנן אלא בשהיה דעתו לאכול פת וכו' א\"כ סבירא ליה דכשאין דעתו לאכול פת צריך לברך בסוף ומאי קמ\"ל ר' אבא אלא ודאי דר' אבא פליג עליה דר' יהושע בן לוי:",
+   "h": "186ff9ba",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This [statement] of Rabbi Abba disagrees with that of Rabbi Yehoshua ben Levi.</b> – That is, do not say that Rabbi Abba said \"he must bless at the end\" only when he does not intend to eat bread afterwards; therefore Rabbi Yose explains that it is not so, for if so it would be the same as Rabbi Yehoshua ben Levi. For we heard from what Rabbi Yehoshua ben Levi said – that Rabbi Yehuda and the Rabbis disagree only when he intended to eat bread, etc. – that he holds that when he does not intend to eat bread he must bless at the end. And what would Rabbi Abba be teaching us? Rather certainly Rabbi Abba disagrees with Rabbi Yehoshua ben Levi.",
+   "note": ""
+  },
+  "6:4:2:4": {
+   "he": "<b>ואמר ר' אבא וצריך לברך בסוף.</b> כלומר מדקאמר ר' אבא על מילתי' דריב\"ל דקאמר לענין אוקמתא דפלוגתא דמתני' כדאמרן א\"כ ע\"כ דר' אבא פליג וסבירא ליה דלעולם צריך לברך עליהן בסוף ואפילו כשדעתו לאכול פת אח\"כ ולא מפרש לאוקמתא דמתני' כריב\"ל:",
+   "h": "f9f98a8a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi Abba said \"and he must bless at the end.\"</b> – That is, since Rabbi Abba said this about Rabbi Yehoshua ben Levi's statement, which he said regarding the setting of the Mishnah's dispute as we said, perforce Rabbi Abba disagrees and holds that one must always bless over them at the end, even when he intends to eat bread afterwards, and he does not explain the setting of the Mishnah like Rabbi Yehoshua ben Levi.",
+   "note": ""
+  },
+  "6:4:2:5": {
+   "he": "<b>לא בירך נעשה טפילה.</b> בתמיה מסקנת דברי ר' יוסי היא וכמקשה על דברי ר' אבא וכלומר דאמאי צריך לברך בסוף בשדעתו לאכול פת וכי לאו הכי הוא שאם בירך אח\"כ על הפת נעשה זה המין שאכל טפילה וברכת המזון של פת פוטרת אותן וכדתנינן תמן במתני' לקמן כל שהוא עיקר וכו'. א\"נ יש לפרש דהאי לא בירך נעשה טפילה לאו קושיא היא אלא אדרבה טעמא למילתיה דר' אבא מסיק הוא ר' יוסי כלומר דלהכי קאמר שצריך לברך עליהן בסוף ואפי' כשדעתו לאכול פת משום דכי לא כך הוא שאם בירך על זה המין נעשה הפת טפילה לו ושוב אינו צריך לברך על הפת וכיון דלא מברך כלל על הפת אין כאן ברכת המזון שתהא פוטרת והלכך לעולם צריך לברך עליהן בסוף והויא ממש כהאי דתנינן לקמן כל שהוא עיקר וכו' דפוטר את הפת שהפת טפילה לו:",
+   "h": "909810f0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He did not bless; it becomes secondary.</b> – In astonishment; it is the conclusion of Rabbi Yose's words, as one objecting to Rabbi Abba's words. That is: why must he bless at the end when he intends to eat bread? Is it not so that if he blessed afterwards over the bread, this kind that he ate becomes secondary, and the Grace after Meals of the bread exempts them, as we learned there in the Mishnah below, \"whatever is the main thing, etc.\"? Alternatively, one may explain that this \"he did not bless; it becomes secondary\" is not an objection, but on the contrary, Rabbi Yose concludes the reason for Rabbi Abba's statement. That is: for this reason he says that one must bless over them at the end even when he intends to eat bread, because is it not so that if he blessed over this kind, the bread becomes secondary to it, and he need not bless again over the bread? And since he does not bless over the bread at all, there is no Grace after Meals here to exempt; therefore he must always bless over them at the end. And it is exactly like what we learned below, \"whatever is the main thing, etc.,\" that it exempts the bread, for the bread is secondary to it.",
+   "note": ""
+  },
+  "6:4:3:1": {
+   "he": "<b>הדא גריזמתא.</b> מאכל הבא באחרונה ויש בה תורמוסין ומינין הרבה ובלעז לופינ\"י הערוך ובויקרא רבה ריש פ' צו הדא גריזמתא באה באחרונ' למה שיש בה מינין הרבה:",
+   "h": "728cbe66",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This <i>grizmata</i>.</b> – A food that comes last, in which there are lupines and many kinds; in the vernacular <i>lupini</i> (Arukh). And in Vayikra Rabbah, beginning of parashat Tzav: \"This <i>grizmata</i> comes last – why? Because there are many kinds in it.\"",
+   "note": ""
+  },
+  "6:4:3:2": {
+   "he": "<b>מברך על תורמוסה.</b> וכדאמר ר' לוי על שם אל תגזול דל וכלומר אע\"פ שיש בה מינין אחרים חשובין יותר מהתורמוס אפ\"ה מברך על התורמוס שהוא העיקר והברכה ראויה עליו ואין לגוזלו מהברכה:",
+   "h": "0ee47f42",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He blesses over its lupine.</b> – And as Rabbi Levi said, because of \"Do not rob the poor, for he is poor\" (Proverbs 22:22). That is, although there are other kinds in it more important than the lupine, nevertheless he blesses over the lupine, which is the main thing, and the blessing befits it, and one should not rob it of the blessing.",
+   "note": ""
+  },
+  "6:4:4:1": {
+   "he": "<b>עד כדון כשיש בדעתו לאכול פת.</b> שאוכל הגריזמתא לפני הסעודה ודעתו לאכול פת אח\"כ ואז אינו מברך עליה ברכה אחרונה בהא הוא דאמרינן מברך על התורמוס ואע\"פ שיש בה מינין ממין שבעה וכחכמים דמתני' דמברך על איזה מהן שירצה והואיל וכאן התורמוס הוא החביב דאגביה מערבין מינין אחרים הלכך מברך עליו:",
+   "h": "6871262f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So far when he intends to eat bread.</b> – That he eats the <i>grizmata</i> before the meal and intends to eat bread afterwards, and then he does not bless the final blessing over it. In this we say that he blesses over the lupine, even though there are in it kinds of the seven species, according to the Sages of the Mishnah, who say he blesses over whichever of them he wants. And since here the lupine is the dearest – for on its account other kinds are mixed in – he blesses over it.",
+   "note": ""
+  },
+  "6:4:4:2": {
+   "he": "<b>לא היה בדעתו.</b> אבל אם אין בדעתו לאכול פת אחריה לא בדא אמרו לברך על התורמוס דכיון דאינו אוכל פת אח\"כ צריך הוא לברך ברכה אחרונה על הגריזמתא ואם יש בה ממין שבעה דברכתו מעין ג' ועדיף מברך נמי לפניו עליו וכריב\"ל לעיל וכדפרישית:",
+   "h": "f39a7d88",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If he did not intend.</b> – But if he does not intend to eat bread after it, it was not in this case that they said to bless over the lupine. For since he does not eat bread afterwards, he must bless the final blessing over the <i>grizmata</i>; and if there is in it [something] of the seven species, whose blessing is an abstract of three and is preferred, he blesses also before over it, according to Rabbi Yehoshua ben Levi above and as I explained.",
+   "note": ""
+  },
+  "6:4:4:3": {
+   "he": "<b>רבן גמליאל זוגה.</b> כך שמו ונזכר כמה פעמים בש\"ס הזה ובמקומות אחרים גריס גמליאל זוגה:",
+   "h": "67ddca62",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabban Gamliel Zuga.</b> – So is his name, and he is mentioned several times in this Talmud; and in other places the reading is \"Gamliel Zuga.\"",
+   "note": ""
+  },
+  "6:4:4:4": {
+   "he": "<b>חמתהון.</b> ראה אותם לוקחים הזית ומברכין לפניו ולאחריו ואף אם הי' דעתן לאכול פת אח\"כ והילכך היה מתמה ואמר לון ועבדין כדין הלא ברכת המזון שעל הפת פוטרתו מברכה של אחריו:",
+   "h": "825cb005",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He saw them.</b> – He saw them take the olive and bless before it and after it, even if they intended to eat bread afterwards. Therefore he was astonished and said to them: \"And does one do so?\" Does not the Grace after Meals over the bread exempt it from the blessing after it?",
+   "note": ""
+  },
+  "6:4:4:5": {
+   "he": "<b>ר' זעירא שלח שאל לר\"ש בר נחמן.</b> מהו הדין אם אין דעתו לאכול פת אח\"כ והיו לפניו מינין הרבה על איזה מהן מברך והשיב לו בשם ר' כהנא ר' אבינא דהכל מודים בזה שאם יש ביניהם ממין שבעה שעליו הוא מברך כדלעיל וכטעמא דפרישית:",
+   "h": "0910c8d2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ze'ira sent to ask Rabbi Shmuel bar Naḥman.</b> – What is the law if he does not intend to eat bread afterwards and there were many kinds before him: over which of them does he bless? And he answered him in the name of Rabbi Kahana, Rabbi Avina, that all agree in this that if among them there is one of the seven species, he blesses over it, as above and for the reason I explained.",
+   "note": ""
+  },
+  "6:4:4:6": {
+   "he": "<b>א\"ר זעירא ויאות.</b> אחר שהשיב לו כן נזכר ר' זעירא מה שראה בעצמו ואמר שפיר קאמר ר' אבינא וזהו ממה שאנו רואין לרבנן דסלקין לריש ירחא לקדש החדש ולוקחין ענבים ומברכין עליהן ולא מברכין עליהו בסוף ומאי טעמא לאו משום דשיש בדעתן לאכול פת אלמא דברכת המזון פוטרת אף לדברים הבאין לפני הסעודה מברכה שלאחריהם:",
+   "h": "0d5bce63",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ze'ira said: and rightly so.</b> – After he answered him so, Rabbi Ze'ira remembered what he had seen himself and said: Rabbi Avina speaks well. And this is from what we see of the Rabbis who go up for the New Moon, to sanctify the month, and take grapes and bless over them and do not bless over them at the end. And what is the reason? Is it not because they intend to eat bread? Hence the Grace after Meals exempts from the blessing after them even things that come before the meal.",
+   "note": "\"Going up for the New Moon\" refers to the gathering of the court that sanctified the month. In the time of the Temple and afterwards, as long as the calendar was fixed by testimony, the court in Jerusalem (and later at the seat of the Patriarch) received the witnesses who had seen the new moon, examined them and declared \"It is sanctified,\" and the day was marked with a festive meal (compare Mishnah Rosh Hashanah 2:5–7). In the Temple the New Moon had its own additional offerings (Numbers 28:11–15), and witnesses were allowed to profane the Sabbath to reach the court, in the days of the Temple for every month, because of the New Moon offering (Mishnah Rosh Hashanah 1:4). The meal of the scholars \"going up\" for this purpose is the occasion on which Rabbi Ze'ira observed their practice with the blessing."
+  },
+  "6:4:5:1": {
+   "he": "<b>היו לפניו מינין שבעה.</b> הרבה מינין וכולן מין שבעה:",
+   "h": "eaa009b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If there were before him of the seven species.</b> – Many kinds, and all of them of the seven species.",
+   "note": ""
+  },
+  "6:4:5:2": {
+   "he": "<b>תמן.</b> בבבל אמרין:",
+   "h": "df378505",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There.</b> – In Babylonia they say.",
+   "note": ""
+  },
+  "6:4:5:3": {
+   "he": "<b>כל הקודם למקרא.</b> במקרא ארץ חטה ושעורה וגפן ותאנה וגו' הוא קודם לברכה:",
+   "h": "5523171d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whatever comes first in the verse.</b> – In the verse \"a land of wheat and barley and vine and fig,\" etc. (Deuteronomy 8:8), it comes first for the blessing.",
+   "note": ""
+  },
+  "6:4:5:4": {
+   "he": "<b>וכל הסמוך לארץ קודם לכל.</b> וזית שהוא סמוך לארץ שני הוא קודם לשעורה שזה ראשון הוא לארץ וזה שני לארץ:",
+   "h": "277690db",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And whatever is close to \"land\" comes before everything.</b> – And the olive, which is close to the second [mention of] \"land\" (Deuteronomy 8:8), comes before barley; for this is first to \"land\" and that is second to \"land.\"",
+   "note": "The seven species of Deuteronomy 8:8 are the same seven from which first fruits were brought to the Temple (Mishnah Bikkurim 1:3), and wheat and olives also supplied the Temple's meal offerings and oil. The verse says \"a land of wheat and barley, vine, fig and pomegranate, a land of olive oil and honey,\" so \"land\" appears twice: wheat stands first after the first \"land\" and the olive first after the second. On this reading the olive, second only to wheat, takes precedence even over barley, which comes second after the first \"land.\""
+  },
+  "6:5:1:1": {
+   "he": "מתני' <b>פטר את היין שלאחר המזון.</b> והני מילי בשבתות ויו\"ט שרגילין לקבוע על היין לאחר המזון והלכך כשבירך על היין שלפני המזון אדעתא דהכי בירך אבל בשאר הימים שאין רגילין לקבוע עצמן על היין לאחר המזון אין היין שלפני המזון פוטר את היין שלאחר המזון וכל לאחר המזון דתנן במתני' היינו כמו שהיו רגילין שלאחר המזון היו מסלקין ידיהן מן הפת קודם שיברכו ברכת המזון:",
+   "h": "8219793e",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>It exempts the wine after the meal.</b> – This applies on Sabbaths and festivals, when one usually settles down to wine after the meal; therefore, when he blessed over the wine before the meal, he blessed with this in mind. But on other days, when one does not usually settle down to wine after the meal, the wine before the meal does not exempt the wine after the meal. And every \"after the meal\" that we learned in the Mishnah is according to their custom: after the meal they would withdraw their hands from the bread before saying the Grace after Meals.",
+   "note": ""
+  },
+  "6:5:1:2": {
+   "he": "<b>פרפרת.</b> כל דבר שמלפפים בו את הפת כגון בשר ודגים וביצים קרוין פרפרת ופעמים שהיו מביאין פרפראות קודם הסעודה להמשיך האכילה וחוזרים ומביאים פרפראות אחרות לאחר הסעודה אחר שמשכו ידיהם מן הפת ואית דמפרשי פרפרת דמתני' פת הצנומה בקערה שאין בה מראה לחם דמברכין עליה בורא מיני מזונות והשתא ניחא דאצטריך לאשמועינן בירך על הפרפרת לא פטר את הפת אע\"ג דהיא נמי מין פת אבל מעשה קדרה כגון הריפות וגרש כרמל וקמח שנתבשל במים כגון הלביבות וכיוצא בהן פטר הפרפרת אותן:",
+   "h": "b6fafdd3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Parperet</i>.</b> – Anything with which one accompanies the bread, such as meat, fish and eggs, is called <i>parperet</i>. And sometimes they would bring <i>parperaot</i> before the meal to draw out the eating, and again bring other <i>parperaot</i> after the meal, after they had withdrawn their hands from the bread. And some explain the <i>parperet</i> of the Mishnah as bread soaked in a bowl that has no appearance of bread, over which one blesses \"who creates kinds of food.\" And now it works well that it needed to teach us \"if he blessed over the <i>parperet</i>, he did not exempt the bread,\" even though it too is a kind of bread. But cooked dishes, such as groats, crushed fresh grain, and flour cooked in water, such as pancakes and the like – the <i>parperet</i> exempts them.",
+   "note": ""
+  },
+  "6:5:1:3": {
+   "he": "<b>ב\"ש.</b> סברי כשם שהפרפרת לא פטר את הפת כך לא פטר מעשה קדרה ואין הלכה כב\"ש:",
+   "h": "49230a01",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Beit Shammai.</b> – Hold that just as the <i>parperet</i> does not exempt the bread, so it does not exempt the cooked dish. And the halakha does not follow Beit Shammai.",
+   "note": ""
+  },
+  "6:5:2:1": {
+   "he": "גמ' <b>לא תנינן אלא בירך על היין שלפני המזון.</b> דוקא היין שלפני המזון הוא דפוטר את שלאחר המזון דתרוייהו לשתות הן:",
+   "h": "2e6a43ab",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>We learned only \"if he blessed over the wine before the meal.\"</b> – Specifically the wine before the meal exempts that after the meal, for both are for drinking.",
+   "note": ""
+  },
+  "6:5:2:2": {
+   "he": "<b>אבל אם בירך וכו'.</b> אם לא בא להם יין לפני המזון אלא בתוך מזון ובירך עליו אינו פוטר את היין שלאחר המזון מפני שאין דרך לשתות בתוך הסעודה אלא מעט כדי לשרות האכילה בתוך מעיו ואין ברכת היין שהוא לשרות פוטר את היין שהוא לשתות:",
+   "h": "28cafe7d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But if he blessed, etc.</b> – If wine did not come to them before the meal but during the meal and he blessed over it, it does not exempt the wine after the meal; for one does not usually drink during the meal except a little, to soften the food in one's stomach, and the blessing over wine that is for softening does not exempt wine that is for drinking.",
+   "note": ""
+  },
+  "6:5:2:3": {
+   "he": "<b>תמן.</b> בבבל אמרין אפי' יין שלפני המזון אינו פוטר יין שלאחר המזון:",
+   "h": "72e572d9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There.</b> – In Babylonia they say: even wine before the meal does not exempt wine after the meal.",
+   "note": ""
+  },
+  "6:5:2:4": {
+   "he": "<b>והא תנינן.</b> דפוטר:",
+   "h": "c10c7f82",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But we learned.</b> – That it exempts.",
+   "note": ""
+  },
+  "6:5:2:5": {
+   "he": "<b>כהדין דשתי קונדיטין.</b> מתני' איירי בשותה יין קונדיטין והוא יין ודבש ופלפלין ושותין אותו לרפואה כגון אחר הקזת הדם שאז הוא דרך לקבוע על היין והלכך הוא דפוטר:",
+   "h": "537e8fe2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like one who drinks <i>konditon</i>.</b> – The Mishnah speaks of one who drinks <i>konditon</i> wine, which is wine, honey and pepper, and they drink it as a remedy, for example after bloodletting, when one customarily settles down to wine; therefore it exempts.",
+   "note": ""
+  },
+  "6:5:2:6": {
+   "he": "<b>וחרנה.</b> ואידך אמר דמתני' איירי בהדין דשתי חמר בתר בילני אחר המרחץ שג\"כ מדרך לקבוע על היין אבל בלאו הכי אינו פוטר את היין שלאחר המזון:",
+   "h": "b205528c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the other.</b> – And the other said that the Mishnah speaks of one who drinks wine after the bath, when too one customarily settles down to wine; but otherwise it does not exempt the wine after the meal.",
+   "note": ""
+  },
+  "6:5:3:1": {
+   "he": "<b>פת הבאה כיסנין.</b> שבאה עם הכיסני והן קליות שהיו רגילין לאכלן אחר הסעודה שיפים ללב ואוכלין עמהן פת הנעשית מקמח ושקדים ותבלין:",
+   "h": "9fafce5f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Bread that comes as <i>kisnin</i>.</b> – That comes with the <i>kisni</i>, which are parched grains that they usually ate after the meal, which are good for the heart; and with them they eat bread made of flour, almonds and spices.",
+   "note": ""
+  },
+  "6:5:3:2": {
+   "he": "<b>טעונה ברכה לפניה ולאחריה.</b> ואע\"ג שלא בירך ברכת המזון מפני שהיא כדברים הבאים אחר הסעודה שלא מחמת הסעודה ולא ברכת המוציא ולא ברכת המזון פוטרת אותה:",
+   "h": "334b1e8f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Requires a blessing before it and after it.</b> – Even though he has not blessed the Grace after Meals, because it is like things that come after the meal not on account of the meal, and neither the blessing <i>ha-motzi</i> nor the Grace after Meals exempts it.",
+   "note": ""
+  },
+  "6:5:3:3": {
+   "he": "<b>ר' יוחנן פליג.</b> וס\"ל דאינה טעונה ברכה לפניה. במה הוא פליג. באיזה ענין הוא פליג אם דוקא בשאכל מאותו המין כצ\"ל שנעשית הפת הבאה בכיסנין באמצע המזון ולהכי אין צריך ברכה לפניה דהוי כמו אותו המזון שבאמצע הסעודה דברכת הפת אותו או אפי' לא אכל בתחילה באותו המין פליג ר' יוחנן:",
+   "h": "65b40f1f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yoḥanan disagrees.</b> – And holds that it does not require a blessing before it. \"In what does he disagree?\" In which case does he disagree: specifically when he ate of that same kind – so one should read – that the bread that comes as <i>kisnin</i> was made during the meal, and therefore it needs no blessing before it, for it is like that same food during the meal, which the blessing over the bread [exempts]; or does Rabbi Yoḥanan disagree even if he did not eat of that kind at the start?",
+   "note": ""
+  },
+  "6:5:3:4": {
+   "he": "<b>א\"ל אפי' לא אכל וכו'.</b> וכן כי אתא ר' חגי אמר בשם ר' זעירא הכי אליבא דר' יוחנן:",
+   "h": "80635406",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: even if he did not eat, etc.</b> – And likewise when Rabbi Ḥaggai came, he said so in the name of Rabbi Ze'ira according to Rabbi Yoḥanan.",
+   "note": ""
+  },
+  "6:5:4:1": {
+   "he": "<b>ר' חנינא בר סיסיי הוון אילין דנשייא משלחין ליה ניקלווסין.</b> כך ראיתי בערוך ול\"ג אמר. ניקלווסין הוא דבר חשיבות כעין דאמרי' בפ\"ק דע\"ז דקל טב וחצב ונקליבס וכששלחו לו מבית הנשיא אלו הדברים שהן כפת הבאה בכיסנין והביאו לו בתוך הסעודה הניח אותן לאחר סעודתו כדי לברך לפניהן ולאחריהן:",
+   "h": "f3755c68",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥanina bar Sisai: those of the Patriarch would send him <i>nikolavsin</i>.</b> – So I saw in the Arukh, and one does not read \"said.\" <i>Nikolavsin</i> is something important, like what we say in chapter one of Avodah Zarah: \"a good palm, and <i>ḥatzav</i>, and <i>nikolavs</i>.\" And when they sent him these things from the Patriarch's house, which are like bread that comes as <i>kisnin</i>, and they brought them to him during the meal, he left them until after his meal in order to bless before them and after them.",
+   "note": ""
+  },
+  "6:5:4:2": {
+   "he": "<b>אכל תמרין עם פיסתיה.</b> עם חתיכה לחם שלו שלא יצטרך לברך על התמרים:",
+   "h": "aaa9db68",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He ate dates with his bread.</b> – With his piece of bread, so that he would not need to bless over the dates.",
+   "note": ""
+  },
+  "6:5:4:3": {
+   "he": "<b>פליג אתה על רבך.</b> רב דקאמרת לעיל משמיה בשם ר' חייה רבא דדברים כאלו טעונין ברכה לפניהם ולאחריהם והיה לך להניח אותן אחר סעודתך כדי לקיים דברי רבך:",
+   "h": "5ce20f67",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Do you disagree with your teacher?</b> – Rav, in whose name you said above, in the name of Rabbi Ḥiyya the Great, that such things require a blessing before them and after them; and you should have left them until after your meal so as to fulfill your teacher's words.",
+   "note": ""
+  },
+  "6:5:4:4": {
+   "he": "<b>אינון אינון עיקר נגיסתי.</b> הן הן עיקר סעודתי שאני אוכל אותם עם הפת. נגיסה מלשון נשיכה ואכילה ובפ\"ג דטבול יום טהור שנגס מן האוכל:",
+   "h": "e72db994",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They are the main part of my bite.</b> – They are the main part of my meal, for I eat them with the bread. <i>Negisah</i> is from the expression of biting and eating, as in chapter three of Tevul Yom: \"pure, that he bit from the food.\"",
+   "note": ""
+  },
+  "6:5:4:5": {
+   "he": "<b>למישתיתיה.</b> לסעודת המשתה של ר\"ח ענתנייה:",
+   "h": "2bfd9e31",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To his banquet.</b> – To the banquet feast of Rabbi Ḥanina of Anatnaya.",
+   "note": ""
+  },
+  "6:5:4:6": {
+   "he": "<b>אמרין נישבוק אולפנא.</b> נניח סברת אמוראין שהן בעלי התלמוד ונבוא לפסוק לן למתניתה דתני בתוספתא פ\"ה ר' מונא אמר משום ר' יודה פת הבאה בכיסנין וכו':",
+   "h": "42153764",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They said: let us leave the teaching.</b> – Let us leave the reasoning of the Amoraim, who are the masters of the Talmud, and come to decide for ourselves according to the baraita, as taught in the Tosefta, chapter five: \"Rabbi Mona said in the name of Rabbi Yehuda: bread that comes as <i>kisnin</i>,\" etc.",
+   "note": ""
+  },
+  "6:5:4:7": {
+   "he": "<b>אמרי.</b> שאר החברים דלא היא מכיון דהאי ברייתא יחידאה היא ורבנן דלעיל פליגי כדר' אמי אמר ר' יוחנן נעביד אנן כאלו רבנן:",
+   "h": "ca11c9cc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They said.</b> – The other colleagues [said] that it is not so: since this baraita is an individual opinion, and the Rabbis above disagree, as Rabbi Ammi said in the name of Rabbi Yoḥanan, let us act like those Rabbis.",
+   "note": ""
+  },
+  "6:5:5:1": {
+   "he": "<b>אהן.</b> מי שאכל גריזמי היא גריזמתא שהוזכר בהלכה דלעיל. והיא עשויה מהרבה מיני תבשיל:",
+   "h": "5ba566d2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one.</b> – One who ate <i>grizmi</i>, which is the <i>grizmata</i> mentioned in the halakha above; and it is made of many kinds of dishes.",
+   "note": ""
+  },
+  "6:5:5:2": {
+   "he": "<b>וסלית.</b> ומיני מאכלים שנעשים מסולת. ונקרא מעשה קדרה אע\"ג דהוא מברך על גריזמתא בסופה. והוא הדין בברכה שלפניה לא פטרה סולתא כדמסיק דאם בירך על הפרפרת לא פטר למעשה קדרה והא דקאמר בסופה לאשמועינן דטעונה ברכה אחרונה משום דהיא באה לאחר הסעודה לאחר שמשכו ידיהם מן הפת והלכך טעונה ברכה אף לאחריה וכדאמרינן לעיל דאם לא היה בדעתו לאכול פת לא בדא אמרו דמברך על התורמוסא שבגריזומתה אלא על המין ז' שבתוכה משום דבכה\"ג צריך גם ברכה אחרונה וכדפירישית שם:",
+   "h": "eece8c56",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And semolina.</b> – And kinds of food made of semolina, which is called a cooked dish. \"Even though he blesses over the <i>grizmata</i> at the end\" – and the same applies to the blessing before it – it does not exempt the semolina, as he concludes that if he blessed over the <i>parperet</i>, he did not exempt the cooked dish. And that he says \"at the end\" is to teach us that it requires a final blessing, because it comes after the meal, after they have withdrawn their hands from the bread; therefore it requires a blessing also after it. And as we said above: if he did not intend to eat bread, it was not in this case that they said he blesses over the lupine in the <i>grizmata</i>, but over the [kind of the] seven species in it, because in such a case he also needs a final blessing, as I explained there.",
+   "note": ""
+  },
+  "6:5:5:3": {
+   "he": "<b>מה כב\"ש.</b> בתמיה דקאמר אף לא מעשה קדירה וקס\"ד דב\"ש אסיפא הוא דפליגי דקתני בירך על הפרפרת לא פטר את הפת אבל מעשה קדירה פוטרה הפרפרת ועלה פליגי ב\"ש ואמרי דפרפרת לא פטר מעשה קדירה ולת\"ק דהן בית הלל בר פלוגתייהו פוטר הפרפרת למעשה קדירה וא\"כ היאך פסק הוא כב\"ש דגריזמי פרפרת היא שהיא עשויה ממינין הרבה כדלעיל ולא פטרה. סולתא דהוי מעשה קדירה:",
+   "h": "477b2f6c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Is it like Beit Shammai?</b> – In astonishment, for they say \"not even the cooked dish.\" And he assumed that Beit Shammai disagree about the last clause, which teaches \"if he blessed over the <i>parperet</i>, he did not exempt the bread,\" but the <i>parperet</i> exempts the cooked dish; and about this Beit Shammai disagree and say that the <i>parperet</i> does not exempt the cooked dish. And according to the first Tanna, who is Beit Hillel, their opponent, the <i>parperet</i> exempts the cooked dish. If so, how did he rule like Beit Shammai? For <i>grizmi</i> is <i>parperet</i>, being made of many kinds as above, and it did not exempt the semolina, which is a cooked dish.",
+   "note": ""
+  },
+  "6:5:5:4": {
+   "he": "<b>א\"ר יוסי דברי הכל היא.</b> ולא כדקס\"ד דב\"ש אסיפא קאי אלא ארישא קאי והכי קתני בירך על הפת פטר את הפרפרת ואת מעשה קדירה כדברי ב\"ה דהן ת\"ק דב\"ש ועלה קאמרי ב\"ש דהפת לא פטרה את מעשה הקדירה אבל בפרפרת לא נחלקו ודכ\"ע סברי דאם בירך על הפרפרת תחילה דלא פטר לא את הפת ולא מעשה קדירה:",
+   "h": "57c62cc5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose said: it is the opinion of all.</b> – And not as he assumed that Beit Shammai refer to the last clause; rather they refer to the first clause, and so it teaches: \"if he blessed over the bread, he exempted the <i>parperet</i> and the cooked dish,\" according to Beit Hillel, who are the first Tanna as opposed to Beit Shammai. And about this Beit Shammai say that the bread did not exempt the cooked dish. But about the <i>parperet</i> they did not disagree, and all hold that if he blessed over the <i>parperet</i> first, he exempted neither the bread nor the cooked dish.",
+   "note": ""
+  },
+  "6:5:5:5": {
+   "he": "<b>רבי אבא בריה דרב פפי בעי.</b> מי שאכל סולת והוא מעשה קדירה או סולת מקליות מז' המינין שטעונין ברכה לאחריה אבל בדעתו לאכול אחריו פת מיד מהו שצריך לברך ברכה אחרונה על הסולתא דבהלכה דלעיל פליגי בה ריב\"ל ור' אבא בדברים הטעונין ברכה לאחריהן ואכלן לפני הסעודה אם הם כדברי' הבאים בתוך הסעודה ושלא מחמת הסעודה דאין טעונין ברכה אלא לפניהם אבל לאחריהם ברכת המזון פוטרתן כדפרישית שם ובעי הלכה כדברי מי:",
+   "h": "d88e3226",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Abba son of Rav Pappi asked.</b> – One who ate semolina, which is a cooked dish, or semolina of parched grain of the seven species, which require a blessing after them, but he intends to eat bread immediately after it: must he bless the final blessing over the semolina? For in the halakha above, Rabbi Yehoshua ben Levi and Rabbi Abba disagree about things that require a blessing after them and were eaten before the meal: whether they are like things that come during the meal and not on account of the meal, which require a blessing only before them, while after them the Grace after Meals exempts them, as I explained there. And he asks: according to whose words is the halakha?",
+   "note": ""
+  },
+  "6:5:5:6": {
+   "he": "<b>רבנן דקיסרין פשטין לה.</b> דהלכה דצריך לברך בסוף וכר' אבא דלעיל דלא אמרו אלא בבאין בתוך הסעודה אבל בבאין לפני הסעודה לא מהני מה שדעתו לאכול אחריהן פת מיד:",
+   "h": "e64a44b9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Rabbis of Caesarea resolve it.</b> – That the halakha is that he must bless at the end, like Rabbi Abba above: they said [that Grace exempts] only those that come during the meal; but with those that come before the meal, it does not help that he intends to eat bread immediately after them.",
+   "note": ""
+  },
+  "6:6:1:1": {
+   "he": "מתני' <b>היו יושבין.</b> לאכול בלא הסיבה ואין זה קביעות לפי שהיו רגילין כשמתועדין חבורת אנשים לאכול היו מסובין על המטות ואוכלין ושותין בהסיבת שמאל:",
+   "h": "0a0bc474",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>If they were sitting.</b> – To eat without reclining, and this is not a fixed [meal], for their custom was that when a company of people gathered to eat, they would recline on couches and eat and drink reclining on the left side.",
+   "note": ""
+  },
+  "6:6:1:2": {
+   "he": "<b>כל אחד ואחד מברך לעצמו.</b> דאין קביעות סעודה בלא הסיבה:",
+   "h": "424851c8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Each one blesses for himself.</b> – For there is no fixed meal without reclining.",
+   "note": ""
+  },
+  "6:6:1:3": {
+   "he": "<b>הסיבו אחד מברך לכולן.</b> וה\"ה אם אמרו ניזיל וניכל נהמא בדוכתא פלן אפי' לא הסיבו כהסיבו דמי ואחד מברך לכולן ומצטרפין נמי לזימון:",
+   "h": "46570a98",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If they reclined, one blesses for all of them.</b> – And the same applies if they said \"Let us go and eat bread in such-and-such a place\": even if they did not recline, it is as if they reclined, and one blesses for all of them; and they also join for the <i>zimmun</i>.",
+   "note": ""
+  },
+  "6:6:1:4": {
+   "he": "<b>בתוך המזון כל א' ואחד מברך לעצמו.</b> לפי שאין בית הבליעה פנוי ואין לב המסובין פונה אל המברך אלא לבלוע מה שבפיהם וחיישינן שמא יחנק כשבא לענות אמן:",
+   "h": "aeb897b8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>During the meal, each one blesses for himself.</b> – Because the throat is not free, and the diners' hearts are not turned to the one who blesses but to swallowing what is in their mouths; and we are concerned lest he choke when he comes to answer Amen.",
+   "note": ""
+  },
+  "6:6:1:5": {
+   "he": "<b>לאחר המזון.</b> אחר שסיימו מלאכול וזה מיירי בימיהם שהיו נוהגין לסלק השלחן והיו צריכין לחזור ולברך על היין:",
+   "h": "6bfd33c7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>After the meal.</b> – After they finished eating. And this speaks of their days, when they used to clear the table and needed to bless again over the wine.",
+   "note": ""
+  },
+  "6:6:1:6": {
+   "he": "<b>אחד מברך לכולם.</b> דמכיון שסיימו מלאכול ליכא סכנה ויכולין לענות אמן לפיכך אחד הוא שמברך בשביל כולם והן עונין אמן:",
+   "h": "de51f1ca",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One blesses for all of them.</b> – For since they have finished eating there is no danger and they can answer Amen; therefore one blesses on behalf of all of them and they answer Amen.",
+   "note": ""
+  },
+  "6:6:1:7": {
+   "he": "<b>והוא.</b> המברך על היין הוא מברך על המוגמר שהיו רגילין להביא לפניהם אחר האכילה אבקת רוכלין במחתה על האש לריח טוב ואע\"ג דאיכא דעדיף מיניה אפ\"ה כיון דאתחיל בחדא עביד לאידך:",
+   "h": "4cd5b99a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he.</b> – The one who blesses over the wine blesses over the incense (<i>mugmar</i>), which they used to bring before them after eating – perfumer's powder in a pan on the fire for a pleasant smell. And although there may be someone more important than he, nevertheless, since he began with one, he does the other.",
+   "note": ""
+  },
+  "6:6:1:8": {
+   "he": "<b>אע\"פ שאין מביאין את המוגמר אלא לאחר סעודה.</b> לאחר ברכת המזון ולאו מצרכי הסעודה הוא אפ\"ה עכשיו שהביאו אותו מיד אחר סיום האכילה קודם ברכת המזון אותו שבירך על היין שלאחר המזון מברך על זה דכיון שהתחיל בברכות אחרונות גומרן:",
+   "h": "5b992152",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Although the incense is brought only after the meal.</b> – After the Grace after Meals, and it is not among the needs of the meal; nevertheless, now that they brought it immediately after the end of eating, before the Grace after Meals, the one who blessed over the wine after the meal blesses over this, for since he began the final blessings, he completes them.",
+   "note": ""
+  },
+  "6:6:2:1": {
+   "he": "גמ' <b>בשבוע הבן היא מתניתא.</b> בסעודת מילה שנקראת שבוע הבן בהא הוא דקתני דכל שלא הסיבו כל א' וא' מברך לעצמו ומפני שבסעודה זו וכיוצא בה אין דרך שבעל הבית יושב עמהן אלא עומד עליהן ומשמשן ואחד מהן מברך לכולן ועד שלא הסיבו לא הוי קביעות אבל בעל הבית בתוך ביתו וכלומ' בשאר הימי' שמזמין אורחי' והבעל הבית יושב עמהן בסעודה אין חילוק ואפי' בישבו בלא הסיבה הבעל הבית הוא המברך לכולן:",
+   "h": "e824da5f",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>The Mishnah is about the \"week of the son.\"</b> – At the circumcision feast, which is called \"the week of the son\": in this it teaches that as long as they did not recline, each one blesses for himself. For at this meal and the like it is not customary for the householder to sit with them; rather he stands over them and serves them, and one of them blesses for all of them, and until they reclined it is not fixed. \"But a householder within his house\" – that is, on other days, when he invites guests and the householder sits with them at the meal – there is no distinction, and even if they sat without reclining, the householder is the one who blesses for all of them.",
+   "note": ""
+  },
+  "6:6:2:2": {
+   "he": "<b>תני ר' חייא.</b> בתוספתא דאפי' בעל הבית בתוך ביתו אין אחד מברך לכולן אלא בהסיבו כדמייתי בברייתא דלקמיה:",
+   "h": "f9562def",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥiyya taught.</b> – In the Tosefta, that even a householder within his house – one blesses for all of them only when they have reclined, as is brought in the following baraita.",
+   "note": ""
+  },
+  "6:6:3:1": {
+   "he": "<b>תני.</b> שם בפ\"ד סדר סעודה וכו' וזהו בכל סעודה וסעודה שבעל הבית מזמין לאורחים וגם הוא יושב עמהן וקתני דכל זמן שלא הסיבו כל א' וא' מברך לעצמו:",
+   "h": "7c8bd64d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – There, in chapter four: \"The order of a meal,\" etc. And this is at every meal at which the householder invites guests and also sits with them; and it teaches that as long as they did not recline, each one blesses for himself.",
+   "note": ""
+  },
+  "6:6:3:2": {
+   "he": "<b>לידים.</b> ליטול מים לידים כל א' נוטל ידו אחת לקבל בו את הכוס ששותה לפני המזון:",
+   "h": "2f1fef84",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For the hands.</b> – To take water for the hands; each one washes one hand, with which to receive the cup that he drinks before the meal.",
+   "note": ""
+  },
+  "6:6:3:3": {
+   "he": "<b>על הראשון.</b> על היין הראשון:",
+   "h": "f65db3c8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Over the first.</b> – Over the first wine.",
+   "note": ""
+  },
+  "6:6:3:4": {
+   "he": "צריך לברך על זה שהביאו בשנית מפני שהראשון אינו קרוי יין שלפני המזון שאינו במקום סעודה ואינו פוטר להשני והיין השני הוא יין שלפני המזון:",
+   "h": "6ae0d100",
+   "temple": "",
+   "note_required": false,
+   "en": "He must bless over this, which they brought the second time, because the first is not called \"wine before the meal,\" for it is not in the place of the meal and does not exempt the second; and the second wine is the wine before the meal.",
+   "note": ""
+  },
+  "6:6:3:5": {
+   "he": "<b>ואחד מברך ע\"י כולם.</b> לפי שעכשיו הסיבו והוי קביעות:",
+   "h": "a48016a6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one blesses on behalf of all of them.</b> – Because now they have reclined, and it is fixed.",
+   "note": ""
+  },
+  "6:6:3:6": {
+   "he": "<b>צריך ליטול שתי ידיו.</b> לאכילה:",
+   "h": "d4151754",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He must wash both hands.</b> – For eating.",
+   "note": ""
+  },
+  "6:6:3:7": {
+   "he": "ואין רשות לאורח ליכנס אחר שלש פרפראות כלומר זה הסימן הוא שלאחר שהיו מחלקין שלש פעמים פרפראות לכל אחד כבר נשלם מנין האורחין של הסעודה ושוב אין רשות לאורחין אחרים ליכנס לסעודה. ובתוספתא שם הביאי לאחד שלש פרפריות אין לו רשות ליכנס. והלשון קצת דחוק הוא. ובתוספתא כ\"י אשר לפני הגי' כמו כאן. הבא אחר שלש פרפראות אין לו רשות ליכנס:",
+   "h": "1a0998ad",
+   "temple": "",
+   "note_required": false,
+   "en": "\"And a guest has no right to enter after three <i>parperaot</i>\": that is, this is the sign: after they had distributed <i>parperaot</i> to each one three times, the number of guests of the meal was already complete, and other guests no longer have the right to enter the meal. And in the Tosefta there [it reads]: \"If they brought one three <i>parperaot</i>, he has no right to enter\"; and the language is somewhat forced. And in the manuscript Tosefta before me the reading is like here: \"One who comes after three <i>parperaot</i> has no right to enter.\"",
+   "note": ""
+  },
+  "6:6:4:1": {
+   "he": "<b>תמן תנינן.</b> פ' לולב וערבה:",
+   "h": "6e7c47e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – In the chapter \"Lulav and willow\" (Sukkah chapter four).",
+   "note": ""
+  },
+  "6:6:4:2": {
+   "he": "<b>לא יתיר את סוכתו.</b> לסותרה ושהרי כל היום חובתה:",
+   "h": "d4cfdb2b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He should not take apart his sukkah.</b> – To dismantle it, for its obligation is all day.",
+   "note": ""
+  },
+  "6:6:4:3": {
+   "he": "<b>אבל מוריד הוא את הכלים.</b> הנאים והמצעות נאות שהעלה לתוכה מפני כבוד י\"ט האחרון שיראה כמכין לקראתו למקום שיסעוד בו בלילה:",
+   "h": "67fbf462",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But he takes down the vessels.</b> – The fine ones, and the fine coverings that he brought up into it, out of honor for the last festival day, so that he appears to be preparing for it in the place where he will dine at night.",
+   "note": ""
+  },
+  "6:6:4:4": {
+   "he": "<b>צריך אדם לפסול סוכתו מבעוד יום.</b> אם הוא רוצה לסעוד בסוכה גם בלילי י\"ט האחרון אז צריך לפסול הסוכה מבעוד יום באיזה דבר הפוסלה שלא יהא נראה כמוסיף ויושב בסוכה בי\"ט האחרון:",
+   "h": "ddd268c3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A person must invalidate his sukkah while it is still day.</b> – If he wants to dine in the sukkah also on the night of the last festival day, then he must invalidate the sukkah while it is still day with something that invalidates it, so that he does not appear as one who adds [to the commandment] and sits in the sukkah on the last festival day.",
+   "note": ""
+  },
+  "6:6:4:5": {
+   "he": "<b>צריך לקדש בתוך ביתו.</b> אפילו הוא רוצה לאכול בלילי י\"ט האחרון בסוכה מכל מקום לקדש צריך דוקא תוך ביתו מפני שהוא מזכיר בקידוש את יום שמיני עצרת הזה ואינו שייך לסוכה:",
+   "h": "17c54291",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He must make Kiddush in his house.</b> – Even if he wants to eat in the sukkah on the night of the last festival day, nevertheless he must make Kiddush specifically in his house, because in the Kiddush he mentions this day of Shemini Atzeret, and it does not belong to the sukkah.",
+   "note": ""
+  },
+  "6:6:4:6": {
+   "he": "<b>קידש בבית זה וכו'.</b> צריך לקדש פעם אחרת בבית שהוא אוכל דאין קידוש אלא במקום סעודה:",
+   "h": "6b06321f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He made Kiddush in this house, etc.</b> – He must make Kiddush another time in the house where he eats, for Kiddush is only in the place of the meal.",
+   "note": ""
+  },
+  "6:6:4:7": {
+   "he": "<b>ר' אחא ור' חיננא בשם ר' יהושעיא בשם רב.</b> כצ\"ל וכן בסוכה שם גריס בהא בשם רב אלא דגם התם חסר ר' יהושעיא בהאי מילתא ומוכרח מדלקמן דגרסי' להו לתרוייהו מי שסוכתו עריבה עליו ורוצה לאכול גם בלילה בתוכה מקדש וכו' ופליגי ר' אבין ור' מנא בפירושא דמילתייהו דרב ושמואל ר' אבין קאמ' דלא פליגין רב ושמואל דמה דאמר רב מי שסוכתו עריבה עליו מקדש בתוך ביתו וכו' אלמא דיכול לקדש בבית זה ולאכול בבית אחר. כשלא היה בדעתו לאכול בבית אחר. כלומר בשעה שקידש לא היה בדעתו לאכול בבית זה שקידש והוא בית אחר מהבית שהוא אוכל אח\"כ אלא דעתו היה על אותו הבית בעצמו שהוא אוכל עכשיו והלכך קאמר דיכול לכתחילה לקדש בתוך ביתו על מנת לאכול בסוכה דאין כאן שינוי דעת משעת הקידוש לשעת הסעודה:",
+   "h": "0807a654",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Aḥa and Rabbi Ḥinena in the name of Rabbi Yehoshaya in the name of Rav.</b> – So one should read; and so too in Sukkah there the reading is \"in the name of Rav,\" except that there too \"Rabbi Yehoshaya\" is missing in this matter. And it is compelled from what follows that both are to be read: \"One whose sukkah is pleasant to him,\" and he wants to eat in it also at night, \"makes Kiddush,\" etc. And Rabbi Avin and Rabbi Mana disagree about the explanation of the words of Rav and Shmuel. Rabbi Avin says that Rav and Shmuel do not disagree: what Rav said, \"one whose sukkah is pleasant to him makes Kiddush in his house,\" etc. – implying that he may make Kiddush in this house and eat in another house – is \"when he did not intend to eat in another house.\" That is, when he made Kiddush he did not intend to eat in this house in which he made Kiddush, which is another house than the one in which he eats afterwards; rather his intention was on that very house where he now eats. Therefore he says that in the first place he may make Kiddush in his house in order to eat in the sukkah, for there is no change of intention from the time of Kiddush to the time of the meal.",
+   "note": ""
+  },
+  "6:6:4:8": {
+   "he": "<b>ומה דאמר שמואל.</b> אם קידש בבית זה וכו' בשהיה בדעתו לאכול בבית אחר כלומר לא בבית שהוא אוכל עכשיו אלא שהיה בדעתו לאכול באותו הבית שקידש והוא בית אחר מזה שהוא אוכל ואח\"כ נמלך הוא לאכול בבית שהוא אוכל הלכך צריך לקדש פעם אחרת הואיל ובשעת קידוש לא היה בדעתו על אותו הבית:",
+   "h": "cb0ee276",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And what Shmuel said.</b> – \"If he made Kiddush in this house,\" etc. – is \"when he intended to eat in another house.\" That is, not in the house in which he now eats; rather he intended to eat in that house where he made Kiddush, which is another house than this one in which he eats, and afterwards he changed his mind to eat in the house where he eats. Therefore he must make Kiddush another time, since at the time of Kiddush his mind was not on that house.",
+   "note": ""
+  },
+  "6:6:4:9": {
+   "he": "<b>א\"ר מנא.</b> לא היא דהא ע\"כ הני תרתי לישני דרב פליגי אהדדי הא דלעיל ר' חייא בר אשי בשם רב דצריך אדם לפסול סוכתו מבעוד יום אלמא דאין לו תקנה אחרת לאכול בה בלילי י\"ט האחרון אלא צריך שיפסול אותה ואז יקדש ויאכל שם ואלו להאי לישנא דר' יהושעיא בשם רב דקאמר מי שסוכתו עריבה עליו וכו' א\"כ ע\"כ דס\"ל דא\"צ לפסול הסוכה דהא איכא תקנתא לקדש בתוך ביתו ולאכול בסוכה והגע עצמך דאם פוסל הוא סוכתו אמאי לא יקדש ויאכל במקום אחד אלא ודאי דפליגי דמר אמר הכי אמר רב ומר אמר הכי אמר רב והשתא דאתינן להכי לא תימא דרב ושמואל לא פליגי בדינא דקידוש למאי דאמר ר' יהושעיא בשמיה דרב וכדבעי ר' אבין לפרושי למילתייהו אלא דהכי הוא דאתייא דשמואל דס\"ל שצריך שיקדש בבית שהוא אוכל כר' חייא דאמר משמיה דרב דאין לו תקנה אחרת לאכול בלילה בסוכה אם לא שפוסלה מבטוד יום ואז יקדש ויאכל שם:",
+   "h": "fa52c417",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Mana said.</b> – It is not so; for perforce these two versions of Rav disagree with each other. That above, Rabbi Ḥiyya bar Ashi in the name of Rav, that a person must invalidate his sukkah while it is still day – implying that he has no other remedy for eating in it on the night of the last festival day except that he must invalidate it, and then make Kiddush and eat there. Whereas according to this version of Rabbi Yehoshaya in the name of Rav, who says \"one whose sukkah is pleasant to him,\" etc. – perforce he holds that one need not invalidate the sukkah, for there is the remedy of making Kiddush in his house and eating in the sukkah. And consider: if he invalidates his sukkah, why should he not make Kiddush and eat in one place? Rather certainly they disagree: one says Rav said so, and the other says Rav said so. And now that we have come to this, do not say that Rav and Shmuel do not disagree about the law of Kiddush according to what Rabbi Yehoshaya said in Rav's name, as Rabbi Avin wanted to explain their words; rather this is how it comes out: Shmuel, who holds that he must make Kiddush in the house where he eats, is like Rabbi Ḥiyya, who said in Rav's name that there is no other remedy for eating at night in the sukkah unless he invalidates it while it is still day, and then makes Kiddush and eats there.",
+   "note": ""
+  },
+  "6:6:4:10": {
+   "he": "<b>ודר' יהושעיא.</b> משמיה דרב דקאמר מי שסוכתו עריבה עליו וכו' אלמא דאיכא תקנתא וא\"צ לפוסלה אתיא כר' יהושע בן לוי דאיהו נמי קאמר צריך לקדש בתוך ביתו אם רוצה לאכול בסוכה וש\"מ דמותר לעשות כן והשתא הא דרב בלישנא דר' יהושעיא משמיה ודשמואל פליגי לדינא בקידוש ודלא כר' אבין כך היה נראה לפרש להא דרב מנא דודאי לדידיה לא ס\"ל הא דרבי אבין דקאמ' ולא פליגין דהא קאמר אתיא דשמואל וכו' וא\"כ פליגי אלא דקשה מאי שייכות האי סוגי' דסוכה להכא ולא אית בה שום איידי דלנקוט לה וכן הא דר' אמי דבתרי' אינו מובן כלל לפי פי' זה הלכך נראה דר' מנא אדר' חייא ודריב\"ל דריש הלכה קאמר והכי פירושא דלמאי דתני רב חייא לעיל דאפי' בעל הבית בתוך ביתו אינו מברך לכולם אלא בהסיבו דוקא ואתיא דשמואל כוותיה דקאמר קידש בבית זה ונמלך לאכול בבית אחר צריך לקדש פעם אחרת וטעמא משום דבעל הבית הוא המקדש ובודאי בקידוש עצמו אין כאן ספק שמוציא כולם אלא דבברכת יין דקידוש דפוטר את היין שבתוך המזון ג\"כ הוא מברך לכולם והשתא לר' חייא דבעי הסיבו דוקא אפי' לבעל הבית א\"כ על כרחך דצריך לקדש בבית שאוכלין בו דשם הוא שייך ההסיבה והקביעות וא' מברך לכולם אבל לריב\"ל דקאמר לעיל דדווקא באורחין היא מתני' אבל בעה\"ב לעולם הוא מברך לכולם ואפי' בלא הסיבו א\"כ יכול הוא לקדש בביתו ושם מוציא את כולם בין בקידוש בין בברכת יין ויכול הוא לאכול עם ב\"ב בסוכה ושוב א\"צ ברכה אחרת על היין והיינו כר' יהושעי' משמי' דרב וזה הפירוש הוא הנכון בהא דרב מנא והשתא שפיר נמי שייכא הא דר' אמי דלקמיה:",
+   "h": "863e9462",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>And that of Rabbi Yehoshaya.</b> – In Rav's name, who says \"one whose sukkah is pleasant to him,\" etc. – implying that there is a remedy and one need not invalidate it – is like Rabbi Yehoshua ben Levi, who also says that he must make Kiddush in his house if he wants to eat in the sukkah, and we learn that it is permitted to do so. And now Rav in the version of Rabbi Yehoshaya in his name and Shmuel disagree in law about Kiddush, and not like Rabbi Avin. So it would seem to explain this [statement] of Rabbi Mana, for certainly he does not hold that [statement] of Rabbi Avin, who says \"and they do not disagree,\" since he says \"Shmuel's comes,\" etc.; hence they disagree. But it is difficult: what relevance does this passage of Sukkah have here? There is no association by which to bring it. And likewise that [statement] of Rabbi Ammi after it is not understood at all according to this explanation. Therefore it seems that Rabbi Mana refers to [the statements of] Rabbi Ḥiyya and Rabbi Yehoshua ben Levi at the beginning of the halakha, and this is the explanation: according to what Rabbi Ḥiyya taught above, that even a householder within his house blesses for all of them only when they reclined specifically – Shmuel's [statement] comes like him, for he says \"he made Kiddush in this house and changed his mind to eat in another house, he must make Kiddush another time.\" And the reason is that the householder is the one who makes Kiddush; and certainly regarding the Kiddush itself there is no doubt that he fulfills the obligation of all of them, but regarding the blessing over the wine of Kiddush, which exempts the wine during the meal, he also blesses for all of them. And now, according to Rabbi Ḥiyya, who requires reclining specifically even for the householder, perforce he must make Kiddush in the house where they eat, for there the reclining and fixing applies, and one blesses for all of them. But according to Rabbi Yehoshua ben Levi, who said above that the Mishnah is specifically about guests, but the householder always blesses for all of them even without reclining – if so, he may make Kiddush in his house and there fulfill the obligation of all of them, both in Kiddush and in the blessing over wine; and he may eat with his household in the sukkah, and no other blessing over the wine is needed. And this is like Rabbi Yehoshaya in Rav's name. And this explanation is the correct one for this [statement] of Rabbi Mana; and now the [statement] of Rabbi Ammi that follows also fits well.",
+   "note": "The passage turns on the transition from Sukkot to Shemini Atzeret, the eighth day of assembly (Leviticus 23:36; Numbers 29:35). In the Temple this was a festival in its own right: after the seven days of Sukkot, with their seventy bulls in diminishing daily numbers (Numbers 29:12–34), the eighth day had a separate, small set of additional offerings – one bull, one ram and seven lambs (Numbers 29:36). That is why the eighth day \"does not belong to the sukkah\": its Kiddush names its own festival, and sitting in a valid sukkah on it could look like adding to the commandment, hence the advice to invalidate the sukkah while it is still day. The Mishnah quoted is from Sukkah chapter four, the chapter that also describes the willow and water-libation ceremonies at the altar."
+  },
+  "6:6:4:11": {
+   "he": "<b>זאת אומרת שנחלקין בפירות.</b> שמעינן השתא ממילתיה דרבי מנא דמוקי פלוגתייהו דשמואל ודרב יהושעי' בהך פלוגתא דר' חייא ודריב\"ל בדינא דמתני' דהכא בענין אי בעל הבית בעי הסיבה שיברך הוא לכולם א\"כ זאת אומרת שנחלקין הן גם בפירות וכלומר דלא תימא דוקא פת בעי הסיבה אבל פירות ויין בכלל וכן שאר דברים לא בעו הסיבה ולעולם אחד מברך לכולן אלא דאינהו נמי בעו הסיבה דהא מדקאמר רבי מנא דטעמא דשמואל משום דס\"ל כר' חייא ור' יהושעי' כריב\"ל וכדפרישית ש\"מ דאף יין בעי היסיבה ולאו דוקא יין אלא ה\"ה פירות ושארי דברי' ונחלקין ר' חייא וריב\"ל בבעל הבית בתוך ביתו ביין ופירות כמו דנחלקין הן בפת דסתמא דמתני' בפת איירי ועלה קאמרי דדין יין ופירות כמו פת הוא ובבעל הבית חלוקין הן:",
+   "h": "f4619650",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This says that they disagree about fruits.</b> – We learn now from Rabbi Mana's statement, which sets the dispute of Shmuel and Rabbi Yehoshaya in this dispute of Rabbi Ḥiyya and Rabbi Yehoshua ben Levi concerning the law of the Mishnah here – whether the householder needs reclining in order to bless for all of them – if so, this says that they disagree also about fruits. That is, do not say that specifically bread requires reclining, but fruits and wine in general, and likewise other things, do not require reclining and one always blesses for all of them; rather these too require reclining. For since Rabbi Mana says that Shmuel's reason is that he holds like Rabbi Ḥiyya, and Rabbi Yehoshaya like Rabbi Yehoshua ben Levi, as I explained, we learn that wine too requires reclining; and not only wine, but the same applies to fruits and other things. And Rabbi Ḥiyya and Rabbi Yehoshua ben Levi disagree about the householder within his house regarding wine and fruits just as they disagree about bread; for the unspecified Mishnah speaks of bread, and about this they say that the law of wine and fruits is like that of bread, and regarding the householder they disagree.",
+   "note": ""
+  },
+  "6:6:5:1": {
+   "he": "<b>שאלו את בן זומא וכו'.</b> תוספתא שם:",
+   "h": "f96c7d8d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They asked Ben Zoma, etc.</b> – Tosefta there.",
+   "note": ""
+  },
+  "6:6:5:2": {
+   "he": "<b>אהן דעטיש גו מיכלא.</b> מי שנתעטש בתוך הסעודה אין לומר לו יום יהי לו לאסו ורפואה בשביל סכנת נפש שלא יחנק מתוך שאין בית הבליעה פנוי שהרי אפי' לאמן אמרו שלא יענה בתוך הסעודה מפני הסכנה:",
+   "h": "1b068f6e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who sneezes during the meal.</b> – One who sneezes during the meal – one should not say to him <i>yom</i>, \"may he have healing and cure,\" because of mortal danger, lest he choke, since the throat is not free; for even regarding Amen they said that one should not answer during the meal because of the danger.",
+   "note": ""
+  },
+  "6:6:6:1": {
+   "he": "<b>מה בין מוגמר ובין יין.</b> כלומר דמדייק מדלא מחלק במוגמר כמו דמחלק ביין דעל היין שבתוך המזון כל א' וא' מברך לעצמו ועל המוגמר סתמא קאמר והוא אומר וכו' דמשמע דלעולם אחד מברך לכולם ואע\"פ שהביאו להמוגמר בתוך הסעודה ממש:",
+   "h": "c35b8a41",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is the difference between incense and wine?</b> – That is, he infers from the fact that it does not distinguish regarding incense as it distinguishes regarding wine. For about wine during the meal [it says] each one blesses for himself, and about incense it says without qualification \"and he says,\" etc., implying that one always blesses for all of them, even if they brought the incense actually during the meal.",
+   "note": ""
+  },
+  "6:6:6:2": {
+   "he": "<b>מוגמר כולן מריחין.</b> כלומר כולם מריחין כאחד ושייך ברכה אחת לכול' אבל יין אחד הוא טועם כל א' וא' לעצמו ולפעמים זה טועם אחר זה וצרי' לכל א' וא' ברכה מיהו יין שלאחר המזון הואיל ויכולין לכוין לברכת א' מהן ולענות אמן א' מברך לכולן:",
+   "h": "5cd24c71",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Incense – all of them smell it.</b> – That is, they all smell it together, and one blessing for all applies. But wine – each one tastes it for himself, and sometimes this one tastes after that one, and each one needs a blessing. However, wine after the meal, since they can direct themselves to the blessing of one of them and answer Amen, one blesses for all of them.",
+   "note": ""
+  },
+  "6:6:6:3": {
+   "he": "<b>כיון שהעלה עשן.</b> אע\"פ שעדיין לא הגיע הריח אצלו צריך לברך:",
+   "h": "fb09b585",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Once it has sent up smoke.</b> – Even though the smell has not yet reached him, he must bless.",
+   "note": ""
+  },
+  "6:6:6:4": {
+   "he": "<b>בעא מיבדוק.</b> רצה לנסות אותו בשאלה זו:",
+   "h": "3279043e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He wanted to test.</b> – He wanted to test him with this question.",
+   "note": ""
+  },
+  "6:6:6:5": {
+   "he": "<b>והכתיב ותטמנם בפשתי העץ וכי עצים הן.</b> אלא משום דהן בגבעולין ונראין כעצים וה\"נ כן:",
+   "h": "386e3c77",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But it is written \"and she hid them under the stalks of flax (<i>pishtei ha-etz</i>)\" (Joshua 2:6) – are they trees?</b> – Rather because they are on stalks and look like wood; so too here.",
+   "note": ""
+  },
+  "6:6:6:6": {
+   "he": "<b>שמן לזוהמא.</b> נתן שמן לידו להעביר הזוהמא אינו צריך לברך דלאו הנאה מיקריא:",
+   "h": "a78f41c7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Oil for dirt.</b> – He put oil on his hand to remove the dirt: he need not bless, for it is not called enjoyment.",
+   "note": ""
+  },
+  "6:6:6:7": {
+   "he": "<b>ואפי' קווי לתוך ידו.</b> שנתן שמן הרבה ונקוה בידו. א\"נ אפי' הזוהמא נקוית ונדבקת לתוך ידו אפ\"ה אינו אלא להעביר בעלמא:",
+   "h": "ae774974",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And even if it pooled in his hand.</b> – That he put much oil, and it pooled in his hand. Alternatively, even if the dirt is gathered and stuck in his hand; nevertheless it is only for removal.",
+   "note": ""
+  },
+  "6:6:6:8": {
+   "he": "<b>המרבץ אלינתית.</b> ויש בו שמן אפרסמון ומעלה ריח טוב אפ\"ה אינו צריך לברך דאין בריבוץ הבית ממשות הריח:",
+   "h": "b883b081",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who sprinkles <i>alintit</i>.</b> – And there is in it balsam oil, and it gives off a pleasant smell; nevertheless he need not bless, for in sprinkling the house there is no substance of smell.",
+   "note": ""
+  },
+  "6:6:6:9": {
+   "he": "<b>בר מן אהן מוסכין.</b> והוא המוסק שהוא מזיעת חיה ידוע פיזם בל\"א שאומר עליו אשר נתן ריח טוב במיני בשמים דלאו עץ ולא עשב הוא אלא מין הבושם:",
+   "h": "a549fad1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Except for this musk.</b> – This is musk, which is known to come from the sweat of an animal, <i>Bisam</i> in German, over which one says \"who gives a pleasant smell to kinds of spices,\" for it is neither wood nor grass but a kind of perfume.",
+   "note": ""
+  },
+  "6:7:1:1": {
+   "he": "מתני' <b>מליח.</b> כל דבר מליח:",
+   "h": "c18961e3",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Salted.</b> – Anything salted.",
+   "note": ""
+  },
+  "6:7:1:2": {
+   "he": "<b>שהפת טפילה לו.</b> מוקמינן התם להמתני' באוכל פירות גינוסר שנו שהן פירות מתוקין ביותר ואוכל אחריו דבר מליח לחתך הליחות הנדבקות בגופו מחמת רוב מתיקות הפירות ומפני שאינו יכול לאכול המליח לבדו אוכל עמו הפת והמליח לבדו הוא העיקר והפת טפילה לו:",
+   "h": "9040ce0e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For the bread is secondary to it.</b> – There (in the Bavli) the Mishnah is set as referring to one who ate fruits of Ginnosar, which are very sweet fruits, and eats after them something salted to cut the phlegm that sticks in his body because of the great sweetness of the fruits; and because he cannot eat the salted thing alone, he eats bread with it. The salted thing alone is the main thing, and the bread is secondary to it.",
+   "note": ""
+  },
+  "6:7:2:1": {
+   "he": "גמ' <b>עד שלא למדו סעודת מלכים.</b> שלא היו רגילין לאכול למעדנים ועיקר סעודתן היה דבר מליח. כגון דגים מלוחים וכיוצא בהן ולהן אמרו שהמליח הוא העיקר שלא היו אוכלין הפת כ\"א מעט לתקן בפיהם המליח אבל במקום שאין עושין עיקר מדברים מלוחים לא בדא אמרו דינא דמתני':",
+   "h": "a0303c80",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Before they learned the meals of kings.</b> – When they were not accustomed to eat delicacies, and the main part of their meal was something salted, such as salted fish and the like. And for them they said that the salted thing is the main thing, for they ate bread only a little, to make the salted thing palatable in their mouths. But in a place where they do not make salted things the main thing, it was not in this case that they said the law of the Mishnah.",
+   "note": ""
+  },
+  "6:7:2:2": {
+   "he": "<b>פיתא ופרור.</b> היו לפניו פת ומין מאכל שעושין מפרורי הפת כגון בשמן וכיוצא בו ובטל מהן תואר לחם מברך על הפירור במקום וכו':",
+   "h": "876cbcbf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Bread and crumbs.</b> – There were before him bread and a kind of food made of bread crumbs, for example with oil and the like, in which the form of bread has disappeared: he blesses over the crumbs in a place, etc.",
+   "note": ""
+  },
+  "6:7:2:3": {
+   "he": "<b>שקיזמי.</b> הוא מאכל העשוי משקדי' ומעט קמח ותבלין:",
+   "h": "cbd5ec41",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Shekizmi</i>.</b> – It is a food made of almonds, a little flour and spices.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

@@ -1,0 +1,819 @@
+{
+ "work": "penei-moshe",
+ "masechet": "berakhot",
+ "perek": 6,
+ "teil": 1,
+ "template": {
+  "stand": "3ce6ea8b",
+  "created": "2026-12-22",
+  "halakhot": [
+   "6:1"
+  ],
+  "comments": 99,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Berakhot",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "6:1:1:1": {
+   "he": "מתני' <b>כיצד מברכין.</b> דסברא הוא שמברכין על הנהנין כדי שלא יהנה מעולם הזה בלא ברכה:",
+   "h": "f8a7c3dc",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>How does one bless.</b> – For it is reasonable that one blesses over enjoyments, so that one not benefit from this world without a blessing.",
+   "note": ""
+  },
+  "6:1:1:2": {
+   "he": "<b>חוץ מן היין.</b> שמתוך חשיבותו קבעו לו ברכה לעצמו וכן הפת:",
+   "h": "9a190c7b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Except for wine.</b> – Because of its importance they established a blessing for it by itself; and likewise bread.",
+   "note": ""
+  },
+  "6:1:1:3": {
+   "he": "<b>בורא מיני דשאים.</b> לפי שיש בכלל פרי האדמה דשא שהן ירקות וזרעים שהן מיני קטניות ורבי יהודה בעי היכר ברכה לכל מין ומין ואין הלכה כר' יהודה והא דתנן על הירקות אומר בורא פרי האדמה הני מילי ירקות שדרכן לאוכלן חיין ואכלן חיין או שדרכן לאוכלן מבושלין ואכלן מבושלין אבל אותן שדרכן לאכול חיין ואכלן מבושלין או שדרכן לאכול מבושלין ואכלן חיין אינו מברך עליהן אלא שהכל וירקות שאוכלין אותן בין חיין בין מבושלין מברכין עליהן בורא פרי האדמה בין חיין בין מבושלין:",
+   "h": "7f2c6933",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Who creates kinds of herbs.\"</b> – Because \"fruit of the ground\" includes grass, which is vegetables, and seeds, which are kinds of legumes; and Rabbi Yehuda wants a distinguishing blessing for each kind. The halakha does not follow Rabbi Yehuda. And what we learned, \"over vegetables he says 'who creates the fruit of the ground'\": this applies to vegetables that are usually eaten raw and he ate them raw, or that are usually eaten cooked and he ate them cooked. But those that are usually eaten raw and he ate them cooked, or usually eaten cooked and he ate them raw – he blesses over them only <i>she-ha-kol</i>. And vegetables that are eaten both raw and cooked – one blesses over them \"who creates the fruit of the ground,\" whether raw or cooked.",
+   "note": ""
+  },
+  "6:1:2:1": {
+   "he": "גמ' <b>כתיב לה' הארץ ומלואה.</b> מכאן למדנו הנהנה כלום מן העולם מעל שהרי לה' הוא הכל:",
+   "h": "738741b6",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>It is written \"The earth is the Lord's and its fullness\" (Psalms 24:1).</b> – From here we learned that whoever benefits from anything of the world commits <i>me'ilah</i>, for everything is the Lord's.",
+   "note": "<i>Me'ilah</i> is the technical term for trespass against Temple property: whoever unwittingly benefits from something consecrated to the Sanctuary – an offering, Temple funds, the Temple's vessels – must repay its value plus a fifth and bring a guilt offering (Leviticus 5:14–16; Mishnah Me'ilah 5–6). By applying this term to all food, the baraita treats the whole world as God's sacred property: eating without a blessing is like using consecrated things, and the blessing is what \"redeems\" them for ordinary use. The parallel image of the vineyard (6:1:2:3 below) makes the same point with the law of fourth-year fruit."
+  },
+  "6:1:2:2": {
+   "he": "<b>עד שיתירו לו המצות.</b> כלומר עד שיברך ואז הותרו לו ליהנות מן המצות שהן הארץ ומלואה שנחשבין כמו מצות השם וקדש קודם ברכה:",
+   "h": "2d40e204",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Until the commandments permit it to him.</b> – That is, until he blesses; and then he is permitted to benefit from the \"commandments,\" which are the earth and its fullness, which are considered like the Lord's commandments and holy before the blessing.",
+   "note": ""
+  },
+  "6:1:2:3": {
+   "he": "<b>העולם ומלואו עשוי ככרם.</b> תיבת הכרם קדריש דתבואת כרם מיבעי ליה אלא לרבות העולם ומלואו שעשוי עליו ככרם לאסרו עליו כמו כרם רבעי שצריך פדיון ומהו פדיונו של העולם ומלואו ברכה:",
+   "h": "a7325914",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The whole world and its fullness is made like a vineyard.</b> – He expounds the word \"vineyard,\" for \"the produce of a vineyard\" would have sufficed; rather it is to include the world and its fullness, which is made for him like a vineyard, to forbid it to him like a fourth-year vineyard, which requires redemption. And what is the redemption of the world and its fullness? A blessing.",
+   "note": "The verse Rabbi Abbahu cites, \"lest the fullness of the seed you sow and the produce of the vineyard become sanctified (<i>tikdash</i>)\" (Deuteronomy 22:9), speaks of <i>kil'ei ha-kerem</i>, mixed seeds in a vineyard; but the comparison he draws is to <i>neta reva'i</i>, the fruit of a vineyard in its fourth year, which is \"holy for praising the Lord\" (Leviticus 19:24). That fruit had to be eaten in Jerusalem in purity, like the second tithe, or else redeemed for money which was then spent there (Mishnah Ma'aser Sheni 5:1–5). Just as that holy fruit becomes permitted for ordinary use through redemption, all food becomes permitted through the blessing – and the word <i>hillulim</i>, \"praising,\" is read below (6:1:2:8) as requiring a blessing before and after."
+  },
+  "6:1:2:4": {
+   "he": "<b>כאלו משלך אכלת.</b> ודריש בל מלשון בלי ששוב אין טובתי עליך להחזיק לי טובה:",
+   "h": "86de0929",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>As though you had eaten from your own.</b> – And he expounds <i>bal</i> in the sense of \"without\": that My goodness is no longer upon you, so that you should owe Me thanks.",
+   "note": ""
+  },
+  "6:1:2:5": {
+   "he": "<b>מבלה אני טובתי בגופך.</b> וזהו מלשון בלה כלומר שיתקיימו זמן הרבה בגופך:",
+   "h": "f971c77b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I wear out My goodness in your body.</b> – This is from the expression \"wearing out\" (<i>balah</i>); that is, that they endure a long time in your body.",
+   "note": ""
+  },
+  "6:1:2:6": {
+   "he": "<b>יבללו כל הטובות.</b> מלשון בלול הוא:",
+   "h": "b1a69ef2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All good things will be mingled.</b> – From the expression \"mixed\" (<i>balul</i>).",
+   "note": ""
+  },
+  "6:1:2:7": {
+   "he": "<b>א\"ר אחא מהו בל עליך.</b> כלומר דר' אחא לא בעי למידרש כהני דרשות דלכולהו קשיא ליכתוב קרא הכי בלי עליך או בלה עליך או בלול עליך ומהו בל עליך והלכך דריש אלו שני תיבות בל עליך הם נרמזים לתיבה אחת כמו בלעדיך שאם אני מביא טובה על העולם לא יהיה מבלעדיך כהאי ובלעדיך דיוסף דהוי כמו ומבלעדיך:",
+   "h": "7c187851",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Aḥa said: what is \"<i>bal alekha</i>\"?</b> – That is, Rabbi Aḥa does not want to expound these expositions, for against all of them there is a difficulty: let the verse write <i>beli alekha</i>, or <i>balah alekha</i>, or <i>balul alekha</i>; what is \"<i>bal alekha</i>\"? Therefore he expounds that these two words, <i>bal alekha</i>, hint at one word, like <i>bil'adekha</i> (without you): that if I bring good upon the world, it will not be without you – like that \"and without you\" (Genesis 41:44) of Joseph, which is like \"and apart from you.\"",
+   "note": ""
+  },
+  "6:1:2:8": {
+   "he": "<b>הלולים.</b> תרתי משמע לפניו ולאחריו:",
+   "h": "96e71d2b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Praises\" (<i>hillulim</i>, Leviticus 19:24).</b> – Implies two: before it and after it.",
+   "note": ""
+  },
+  "6:1:3:1": {
+   "he": "<b>סלקין לבי חנותא.</b> שמוכרין שם מיני פירות ומיני מגדים:",
+   "h": "46a4b7cf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They went up to the shops.</b> – Where kinds of fruit and kinds of delicacies are sold.",
+   "note": ""
+  },
+  "6:1:3:2": {
+   "he": "<b>קפץ ר' חגי ובירך עליהן.</b> ולא המתין עד שיביאם לביתו:",
+   "h": "8a3291fd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥaggai hurried and blessed over them.</b> – And did not wait until he brought them to his house.",
+   "note": ""
+  },
+  "6:1:3:3": {
+   "he": "<b>יאות עבדת.</b> בזה שברכת כאן עליהם ללמד לאחרים שכל המצות טעונות ברכה כלומר כל דבר שבעולם ומלואו והן כמצות קודם ברכה כדלעיל:",
+   "h": "34fc719f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>You did well.</b> – In this, that you blessed over them here, to teach others that all the \"commandments\" require a blessing; that is, everything in the world and its fullness – and they are like commandments before the blessing, as above.",
+   "note": ""
+  },
+  "6:1:4:1": {
+   "he": "<b>מסתכל ביה.</b> לפי שהיה מתמיה על זה כדלקמן:",
+   "h": "e0d9597d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He was looking at him.</b> – Because he was astonished at this, as below.",
+   "note": ""
+  },
+  "6:1:4:2": {
+   "he": "<b>בבלייא למה את מסתכל בי.</b> אם על שברכתי לאחריו וכי לית לך כל שהוא ממין ז' וכו' וקאמר דאית ליה נמי להאי אלא מה דהוה צריכה ומספקא ליה מפני שגלעינתו ממעטו מכשיעור ואפשר דאינו טעון ברכה לאחריו:",
+   "h": "119f8dc1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Babylonian, why are you looking at me?</b> – If it is because I blessed after it – do you not hold that whatever is of the seven species, etc.? And he says that he holds this too; but what he needed and was in doubt about was: because its pit diminishes it below the measure, perhaps it does not require a blessing after it.",
+   "note": ""
+  },
+  "6:1:4:3": {
+   "he": "ופריך הש\"ס ולית ליה לר' יוחנן וכו' ומה עבד ליה ומ\"ט בירך לאחריו הא כי שקלית להגרעין אין כאן זית:",
+   "h": "ba109a2e",
+   "temple": "",
+   "note_required": false,
+   "en": "And the Talmud objects: and does Rabbi Yoḥanan not hold, etc.? And what does he do with it, and why did he bless after it? For when you remove the pit, there is not an olive's [measure] here.",
+   "note": ""
+  },
+  "6:1:4:4": {
+   "he": "<b>משום ברייה.</b> כלומר בריה שאני ולא אמרו שיעור כזית אלא בדבר שאינו בריה כגון חתיכה אחת מדבר שלם:",
+   "h": "539120fb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of a whole creature.</b> – That is, a whole creature is different; they said the measure of an olive only for something that is not a whole creature, such as a piece of a whole thing.",
+   "note": ""
+  },
+  "6:1:4:5": {
+   "he": "<b>מילתיה דר' יוחנן אמרה.</b> ש\"מ מדר' יוחנן שכן כל דבר השלם אפי' אכל פרידה אחת וכו' פרי שלם טעון ברכה לפניו ולאחריו:",
+   "h": "b630dc3f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yoḥanan's statement says.</b> – We learn from Rabbi Yoḥanan that indeed any whole thing, even if he ate one grape-berry, etc. – a whole fruit requires a blessing before it and after it.",
+   "note": ""
+  },
+  "6:1:5:1": {
+   "he": "<b>יין בזמן שהוא כמות שהוא חי.</b> ותוספ' היא בפ\"ד ונתחלפו התיבות בכאן בש\"ס והכי איתא התם ברישא בורא פרי העץ ונוטלין ממנו לידים דאכתי לא אשתני למעליותא ובמזוג בורא פרי הגפן ואין נוטלין ממנו לידים דברי ר\"א:",
+   "h": "b2a27fe5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Wine when it is as it is, undiluted.</b> – It is a Tosefta in chapter four, and the words have been interchanged here in the Talmud. And so it is there: in the first clause, \"'who creates the fruit of the tree,' and one may wash the hands with it,\" for it has not yet changed for the better; \"and when diluted, 'who creates the fruit of the vine,' and one may not wash the hands with it – the words of Rabbi Eliezer.\"",
+   "note": ""
+  },
+  "6:1:5:2": {
+   "he": "<b>אין בו משום אובדן אוכלין.</b> לפי הגי' הכתוב בספרים אדברי חכמים קאי דאין בו משום איבוד אוכלין כשנוטלין ממנו לידים אבל נראה דגם זה ט\"ס הוא ובתוספתא גריס וחכ\"א אחד זה ואחד זה מברכין עליו בורא פרי הגפן ואין נוטלין הימנו לידים וא\"כ דברי ר' אבא לפרושי טעמיה דר\"א בריש דבריו הם דכל זמן שלא נשתנה לחשיבות אין בו משום איבוד אוכלין:",
+   "h": "fe3cab9b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There is no [problem of] destroying food.</b> – According to the reading written in the books, it refers to the words of the Sages, that there is no [problem of] destroying food when one washes the hands with it. But it seems that this too is a scribal error; and in the Tosefta the reading is: \"And the Sages say: both this and that – one blesses over it 'who creates the fruit of the vine,' and one may not wash the hands with it.\" If so, Rabbi Abba's words explain the reason of Rabbi Eliezer at the beginning of his words: as long as it has not changed to importance, there is no [problem of] destroying food.",
+   "note": ""
+  },
+  "6:1:6:1": {
+   "he": "<b>שמן זית.</b> אע\"פ ששחוק ונסחט הוא מן הזית לא נשתנה ברכתו ואומר בורא פרי העץ:",
+   "h": "c4b4f9e4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Olive oil.</b> – Although it is crushed and pressed from the olive, its blessing has not changed, and he says \"who creates the fruit of the tree.\"",
+   "note": ""
+  },
+  "6:1:6:2": {
+   "he": "<b>ומתני' אמר' כן.</b> בתמיה וכי כך שמענו ממתני' דקתני חוץ מן היין וכו' וכי יין לאו שחוק מן הענבים הוא והרי נשתנה ברכתו ומשני לא אמר וכו' כלומר דיין בלבד הוציאו אותו מברכת ענבים מפני חשיבותו הא שאר כל הדברים אף ע\"פ ששחוקין הן כמו פירות בעינן הן לענין הברכה וכמו הפרי בעצמו:",
+   "h": "0ff74af0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Mishnah says so?</b> – In astonishment: did we hear so from the Mishnah, which teaches \"except for wine,\" etc.? Is wine not crushed from grapes, and yet its blessing has changed? And he answers: it said only, etc. That is, wine alone they removed from the blessing of grapes because of its importance; but all other things, even though they are crushed, are as fruits in their natural state regarding the blessing, and like the fruit itself.",
+   "note": ""
+  },
+  "6:1:7:1": {
+   "he": "<b>אם בעיינן הן.</b> שניכר עדיין ממשן בעין אומר עליהן בורא פרי האדמה ופליג על ר' אבא דקאמר דשמואל נמי ס\"ל דעל ירק השלם לעולם שהכל נהי' בדברו ואינו מחלק בין אם הם בעין או ששחקן ונימוחו:",
+   "h": "95d247b4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If they are in their natural state.</b> – That their substance is still recognizable in its form, he says over them \"who creates the fruit of the ground.\" He disagrees with Rabbi Abba, who said that Shmuel too holds that over a whole cooked vegetable one always [says] <i>she-ha-kol</i>, and does not distinguish between whether they are in their natural state or he crushed them and they dissolved.",
+   "note": ""
+  },
+  "6:1:7:2": {
+   "he": "<b>ומתני' אמרה כן.</b> בתמיה הא ממתני' לא שמענו לחלק כן דהרי קתני חוץ מן הפת וכו' וכי פת לאו שחוקה היא שאין התבואה בעין ואפ\"ה קבעו לה ברכה בפני עצמה ומשני נמי לא אמרינן אלא פת מפני חשיבותה הא שאר כל הדברים אע\"פ ששחוקין הן כבעינן נחשבין לענין הברכה שבתחילה:",
+   "h": "0fbf0df4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Mishnah says so?</b> – In astonishment: from the Mishnah we did not hear to distinguish so; for it teaches \"except for bread,\" etc. Is bread not crushed, so that the grain is not in its natural state? And nevertheless they established a blessing for it by itself. And he answers too: we say this only of bread, because of its importance; but all other things, even though they are crushed, are considered as in their natural state regarding the blessing at the beginning.",
+   "note": ""
+  },
+  "6:1:8:1": {
+   "he": "<b>זית כבוש.</b> כמו שכובשין זתים במלח למתקן. וגרסי' להא לקמן בפ' כל שעה על מתני' ואלו ירקות שאדם יוצא בהן ידי חובתו בפסח:",
+   "h": "4c63e5ad",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A pickled olive.</b> – As one pickles olives in salt to sweeten them. We read this below in the chapter \"All the time\" (Pesaḥim chapter two), on the Mishnah \"And these are the vegetables with which a person fulfills his obligation on Passover.\"",
+   "note": ""
+  },
+  "6:1:8:2": {
+   "he": "<b>ירק שלוק.</b> רבי בנימין פליג על דר' חייא בשם ר' יוחנן אלא דכך קיבל מר' יוחנן דשלוק נשתנה ברכתו ואומר עליו שהכל וה\"ה לכבוש:",
+   "h": "b818d143",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A cooked vegetable.</b> – Rabbi Binyamin disagrees with what Rabbi Ḥiyya [said] in the name of Rabbi Yoḥanan; rather, so he received from Rabbi Yoḥanan: a cooked [vegetable], its blessing has changed, and he says over it <i>she-ha-kol</i>; and the same applies to a pickled one.",
+   "note": ""
+  },
+  "6:1:8:3": {
+   "he": "<b>מתני'.</b> דפסחים מסייע לר' בנימין בר יפת דקאמר משמיה דר' יוחנן דשלוק לאו כבעינו נחשב הוא ולא כר' חייא בר ווא דקאמר דכבוש כבעינו הוא דקתני התם דאין יוצאין בהן כבושין ולא שלוקין אלמא כבושין ושלוקין חד דינא אית להו ואם כבעינן היו נחשבין היה אדם יוצא בהן בפסח:",
+   "h": "5598041c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Mishnah.</b> – Of Pesaḥim supports Rabbi Binyamin bar Yefet, who says in the name of Rabbi Yoḥanan that a cooked [vegetable] is not considered in its natural state, and not like Rabbi Ḥiyya bar Va, who says that a pickled one is as in its natural state. For it teaches there that one does not fulfill [the obligation] with them pickled or cooked; hence pickled and cooked have one law. And if they were considered in their natural state, a person would fulfill [his obligation] with them on Passover.",
+   "note": ""
+  },
+  "6:1:8:4": {
+   "he": "<b>מאן ידע משמע מן ר' יוחנן יאות.</b> מי הוא שיודע יותר בטוב לשמעתתא דר' יוחנן. ר' חייא בר ווא או ר' בנימן בר יפת לא ר' חייא בר ווא. כצ\"ל וכן הוא בפסחים. כלומר דר\"ז מתמיה על ר' שמואל דמחזק דברי ר' בנימין בר יפת משמיה דר' יוחנן וכי מאן ידע שפיר טפי לומר משמיה דר' יוחנן ודאי ר' חייא בר ווא דהוא היה תלמידו מובהק ודייק וגמר שמעתתי' מפומי' ולא כך ר' בנימין בר יפת. ועוד מן הדא. ראייה לדברי ר' חייא בר ווא משמיה דר' יוחנן ממה שאנו רואים לחכמים גדולים כשנכנסין להבראה א\"נ להברות עצמן כדרך שלוקחין דבר מיעוט קודם הליכתן לבית מדרש והן לוקחין תורמסין ומברכין בפה\"א:",
+   "h": "6f7e439d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Who knows how to hear from Rabbi Yoḥanan properly?</b> – Who knows better the teachings of Rabbi Yoḥanan: Rabbi Ḥiyya bar Va or Rabbi Binyamin bar Yefet? Is it not Rabbi Ḥiyya bar Va? So one should read, and so it is in Pesaḥim. That is, Rabbi Ze'ira is astonished at Rabbi Shmuel, who strengthens the words of Rabbi Binyamin bar Yefet in the name of Rabbi Yoḥanan: who knows better to say in the name of Rabbi Yoḥanan? Certainly Rabbi Ḥiyya bar Va, who was his distinguished student, precise, and learned his teachings from his mouth; and not so Rabbi Binyamin bar Yefet. \"And further from this\": a proof for the words of Rabbi Ḥiyya bar Va in the name of Rabbi Yoḥanan, from what we see of great Sages: when they enter for refreshment – alternatively, to refresh themselves, as one takes a small something before going to the study house – they take lupines and bless \"who creates the fruit of the ground.\"",
+   "note": ""
+  },
+  "6:1:8:5": {
+   "he": "<b>ותורמסין לאו שלוקין הן.</b> וכי לא שלוקין הן ואפ\"ה בפה\"א אלמא שלוק כבעינו הוא וא\"כ אין ראיה מהך מתני' דפסחים דהא חזינן דהני רבנן רברביא לא עבדי כהאי מתני'. אין תימר שנייא היא שאמרה תורה מרורין. כלומר וכי תימא לעולם בעלמא שלוקין לאו כבעינן נחשבין כדמשמע מהאי מתני' והא דהני רבנן מברכי אתורמסין כמו שהיו בעינן שנייא היא הך מתני' מהאי דתורמסין דהתם היינו טעמא שהרי אמרה תורה מרורים וכיון שכבשן או שלקן בטלה מרירותא מינייהו והלכך אין אדם יוצא י\"ח בהן אבל תורמס הוה כיון שהוא מר מאד וצריך לשלקו הרבה עד ז' פעמים ולפיכך נשאר ברכתו כמו שהיה בעינו שהרי על הרוב נשאר מר כמו שהיה מקודם:",
+   "h": "75ec49f8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And are lupines not cooked?</b> – Are they not cooked, and nevertheless \"fruit of the ground\"? Hence a cooked [vegetable] is as in its natural state, and if so there is no proof from this Mishnah of Pesaḥim; for we see that these great Rabbis did not act according to this Mishnah. \"If you say it is different, for the Torah said bitter herbs\": that is, and if you should say that in general cooked [vegetables] are indeed not considered in their natural state, as implied by this Mishnah, and that these Rabbis bless over lupines as though they were in their natural state – this Mishnah is different from that of lupines, for there this is the reason: the Torah said \"bitter herbs,\" and once he pickled or cooked them, their bitterness is nullified; therefore a person does not fulfill his obligation with them. But a lupine, since it is very bitter and must be cooked a great deal, up to seven times – therefore its blessing remains as it was in its natural state, for in most cases it remains bitter as it was before.",
+   "note": ""
+  },
+  "6:1:8:6": {
+   "he": "<b>תורמסין כיון ששלקן בטלה מרירתן.</b> כלומר הא ליתא דתורמסין נמי כששלקין אותו הרבה נתבטל מרירותן ואפ\"ה חזינן להני רבנן דלעולם היו מברכין עליהן בפה\"א ואפי' כי נשלקו הרבה ע\"כ ש\"מ דטעמא דשלוקין לעולם כבעינן נחשבין הן לענין ברכה ודלא כר' בנימין בר יפת:",
+   "h": "fbff2798",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Lupines, once he has cooked them, their bitterness is nullified.</b> – That is, this is not so, for lupines too, when one cooks them a great deal, their bitterness is nullified; and nevertheless we see that these Rabbis always blessed over them \"who creates the fruit of the ground,\" even when they had been cooked a great deal. Perforce we learn that the reason is that cooked [vegetables] are always considered in their natural state regarding the blessing, and not like Rabbi Binyamin bar Yefet.",
+   "note": ""
+  },
+  "6:1:8:7": {
+   "he": "<b>אמר ר' יוסי בר' אבון.</b> מעיקרא לא קשיא על הני תרתי שמעתתא דר' יוחנן דלא פליגין ר' חייא בר ווא עם ר' בנימין בר יפת דהא דקאמר ר' חייא על זית כבוש הוא דקאמר שכן דרכו לאכול אותו כשהוא חי ולא מבושל והלכך אע\"פ שכבוש הוא לא נשתנה מכמות שהוא בעינו ונשאר ברכתו עליו אבל הא דר' בנימין בר יפת בירק שכן דרכו להיות נשתנה ע\"י שליקה והלכה ברכתו ממנו מכמו שהיה:",
+   "h": "88aa8e79",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose son of Rabbi Avun said.</b> – From the start there is no difficulty about these two teachings of Rabbi Yoḥanan, for Rabbi Ḥiyya bar Va and Rabbi Binyamin bar Yefet do not disagree. For what Rabbi Ḥiyya said, he said about a pickled olive, which is usually eaten raw and not cooked; therefore, although it is pickled, it has not changed from its natural state, and its blessing remains upon it. But this [statement] of Rabbi Binyamin bar Yefet is about a vegetable, which is usually changed by cooking, and its blessing has gone from it as it was.",
+   "note": ""
+  },
+  "6:1:9:1": {
+   "he": "<b>המוציא.</b> כלומר לשעבר כדכתיב המוציא לך מים מצור החלמיש וה\"נ הברכה על שעבר היא והיינו על זמן בריאת עולם שקודם שחטא אדם היתה הארץ מוציאה לחם ממש וכשחטא נגזר עליו בזעת אפך תאכל לחם ונהפכה לתבואה וכדאמר בב\"ר פ' ט\"ו ואיתא נמי להא שם וזהו דקאמר אתיין אילין פלוגוותא וכו' כדלקמן:",
+   "h": "cda9e3f4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Ha-motzi</i>.</b> – That is, in the past, as it is written \"who brought forth (<i>ha-motzi</i>) water for you out of the flinty rock\" (Deuteronomy 8:15); so too the blessing is about the past – that is, about the time of the creation of the world, for before Adam sinned the earth brought forth actual bread, and when he sinned it was decreed on him \"by the sweat of your brow you shall eat bread\" (Genesis 3:19), and it was turned into grain; as said in Bereshit Rabbah, parashah fifteen, and this is also there. And this is what he says: \"these disputes come, etc.,\" as below.",
+   "note": ""
+  },
+  "6:1:9:2": {
+   "he": "<b>ורבנן אמרי מוציא.</b> דמוציא הוא דמשמע לשעבר כדכתיב אל מוציאם ממצרים וכבר הוציאם אבל המוציא להבא משמע כדכתיב המוציא אתכם מתחת סבלות מצרים ובאותה שעה עדיין לא הוציאם וה\"נ הרמז שעתיד להיות מוציא לחם ממש מן הארץ כדדריש לקמיה מיהי פסת בר בארץ שעתידה ארץ שתוציא גלוסקאות:",
+   "h": "6d2a1b76",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Rabbis say <i>motzi</i>.</b> – For <i>motzi</i> implies the past, as it is written \"God brought them forth (<i>motzi'am</i>) from Egypt\" (Numbers 23:22), and He had already brought them forth; but <i>ha-motzi</i> implies the future, as it is written \"who brings you forth (<i>ha-motzi</i>) from under the burdens of Egypt\" (Exodus 6:7), and at that time He had not yet brought them forth. So too the hint is that He will in the future bring forth actual bread from the earth, as he expounds next from \"May there be an abundance (<i>pissat</i>) of grain in the land\" (Psalms 72:16), that the earth will in the future bring forth loaves.",
+   "note": ""
+  },
+  "6:1:9:3": {
+   "he": "<b>ואתיין.</b> אילין פלוגתייהו כאילין פלוגתא בפירושא דלפת:",
+   "h": "ef450e0a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they come.</b> – These disputes of theirs, like these disputes about the explanation of <i>lefet</i>.",
+   "note": ""
+  },
+  "6:1:9:4": {
+   "he": "<b>לפת.</b> כלומר כל מיני ירקות נקראין לפת ודריש להתיבה דעל שם זה נקראו לפת לא פת היתה כלומר וכי לא פת היתה ג\"כ יוצאת מן הארץ כמות שהיא כדרך הירק הזה שיוציא מן הארץ כמו שהוא וזה כמ\"ד דעל שעבר היא ברכת הפת שכך היתה יוצאת מן הארץ קודם החטא:",
+   "h": "6acd00e7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Lefet</i>.</b> – That is, all kinds of vegetables are called <i>lefet</i>; and he expounds the word: for this reason they are called <i>lefet</i> – \"was it not bread (<i>la-pat</i>)?\" That is: was not bread too brought forth from the earth as it is, in the manner of this vegetable, which comes forth from the earth as it is? And this is according to the one who says that the blessing over bread is about the past, for so it came forth from the earth before the sin.",
+   "note": ""
+  },
+  "6:1:9:5": {
+   "he": "<b>וחרנא אמר לפת לא פת היא עתידה להיות.</b> שתצא כמות שהיא כמו הירק הזה וכמ\"ד שהברכה היא על העתיד וכמו שנא' יהי פסת בר בארץ:",
+   "h": "20ad392c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the other says: <i>lefet</i> – it is not bread, it will be in the future.</b> – That it will come forth as it is, like this vegetable; and according to the one who says that the blessing is about the future, as it is said \"May there be an abundance of grain in the land.\"",
+   "note": ""
+  },
+  "6:1:9:6": {
+   "he": "<b>וקלסיה.</b> על שאמר המוציא ומתמה הש\"ס ומה זה דעביד כר' נחמן ולא כרבנן וקאמר דהיינו טעמי' שלא לערב ראשי אותיות מ\"ם דמוציא עם המ\"ם דהעולם:",
+   "h": "1fbe4c69",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he praised him.</b> – For having said <i>ha-motzi</i>. And the Talmud wonders: why did he act like Rabbi Neḥemya and not like the Rabbis? And it says that this is his reason: not to merge the beginnings of letters, the <i>mem</i> of <i>motzi</i> with the <i>mem</i> of <i>ha-olam</i>.",
+   "note": ""
+  },
+  "6:1:9:7": {
+   "he": "<b>מעתה.</b> ופריך וא\"כ יאמר ג\"כ המן הארץ שלא לערב מ\"ם דמן עם מ\"ם דלחם ולא משני מידי:",
+   "h": "4a2d8ab5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If so.</b> – And he objects: if so, let him also say <i>ha-min ha-aretz</i>, so as not to merge the <i>mem</i> of <i>min</i> with the <i>mem</i> of <i>leḥem</i>. And he does not answer anything.",
+   "note": ""
+  },
+  "6:1:10:1": {
+   "he": "<b>מהו מברכה.</b> אם צריך לברך על האחר פעם שנית מי אמרינן דכיון דנפל מיני' הראשון אסח דעתיה או לא:",
+   "h": "1117ba1a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Does he bless it.</b> – Whether he must bless over the other a second time: do we say that since the first fell from him he diverted his mind, or not?",
+   "note": ""
+  },
+  "6:1:10:2": {
+   "he": "<b>מה בינו לבין אמת המים.</b> ומאי תיבעי לך לא יהא אלא כזה שעומד לשתות מאמת המים ומברך עליה ואע\"ג דהני מיא אזלו והני אתו:",
+   "h": "98cd06dd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is the difference between it and a water channel?</b> – And why do you ask? Let it be no different from this one who stands to drink from a water channel and blesses over it, even though these waters go and those come.",
+   "note": ""
+  },
+  "6:1:10:3": {
+   "he": "<b>אמרין.</b> שאני היא התם דלכך כוין דעתו מתחילה כשבירך והיה יודע דמיא אזלי ואתו ונתכוין על הכל שיבאו לפניו אבל הכא וכי היה יודע שיפול התורמוס ממנו שיתכוין לכך:",
+   "h": "980dd9fb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They said.</b> – It is different there, for he directed his mind to this from the start when he blessed, and knew that the waters go and come, and intended for all that would come before him. But here – did he know that the lupine would fall from him, that he should intend for this?",
+   "note": ""
+  },
+  "6:1:10:4": {
+   "he": "<b>אלא בשעה שהוא פורס.</b> לאכול הימנו אבל קודם שפורס לא שמא לא יזדמן לו אח\"כ אותו הפת:",
+   "h": "adaf66f7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Only at the time he breaks it.</b> – To eat from it; but not before he breaks it, lest that bread not be available to him afterwards.",
+   "note": ""
+  },
+  "6:1:10:5": {
+   "he": "<b>אהן דנסב עיגולא.</b> מי שלקח עיגול לחם א' ובירך עליו:",
+   "h": "f4e12d12",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who took a loaf.</b> – One who took one round loaf of bread and blessed over it.",
+   "note": ""
+  },
+  "6:1:10:6": {
+   "he": "<b>והכא לא אתי בידיה.</b> כלומר שכאן מיד לא נזדמן בידו לאכול כגון שנלקח ממנו וחזר ובא לידו אח\"כ צריך לברך שנית:",
+   "h": "4d2a58b6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And here it did not come into his hand.</b> – That is, where here, immediately, it was not available in his hand to eat – for example, it was taken from him and afterwards came back to his hand – he must bless a second time.",
+   "note": ""
+  },
+  "6:1:10:7": {
+   "he": "<b>צריך לומר בשכמל\"ו.</b> על ברכה ראשונה שבירך שלא וכו':",
+   "h": "785e5ba2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He must say \"Blessed be the name of the glory of His kingdom forever and ever.\"</b> – Over the first blessing that he said, so as not, etc.",
+   "note": ""
+  },
+  "6:1:11:1": {
+   "he": "<b>עד כמה יפרוס.</b> מן הפת ויברך ברכת המוציא:",
+   "h": "f00ff796",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How [small] may he break?</b> – From the bread, and bless the blessing <i>ha-motzi</i>.",
+   "note": ""
+  },
+  "6:1:11:2": {
+   "he": "<b>עד פחות מכזית.</b> אפי' על פרוסה פחות מכזית מברך המוציא:",
+   "h": "5e576805",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Down to less than an olive's [measure].</b> – Even over a piece less than an olive's [measure] he blesses <i>ha-motzi</i>.",
+   "note": ""
+  },
+  "6:1:11:3": {
+   "he": "<b>מ\"ד כזית.</b> דוקא טעמיה כהאי דתנינן בפ\"ו דמנחות כל המנחות הנעשית בכלי טעונות פתיתה שהיה פותתן ונותן עליהן שמן ולבונה וכל הפתיתין כזיתים אלמא. דמשום שהכהן אוכל את השיריים עושין הפתיתין כזיתים כדי שיברך עליהן המוציא:",
+   "h": "4b785f1b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The one who says an olive's [measure].</b> – Specifically; his reason is like what we learned in chapter six of Menaḥot: \"All meal offerings made in a vessel require breaking into pieces,\" for he would break them and put oil and frankincense on them; \"and all the pieces are [the size of] olives.\" Hence, because the priest eats the remainder, they make the pieces the size of olives, so that he blesses over them <i>ha-motzi</i>.",
+   "note": "Mishnah Menaḥot 6:4 describes the meal offerings that were baked or fried in a vessel before being offered – the griddle and pan offerings (<i>maḥavat</i>, <i>marḥeshet</i>) and others (Leviticus 2:4–7). After baking, the priest broke each cake into pieces \"the size of olives\" (<i>petitin ke-zeitim</i>), as the Torah says \"break it into pieces\" (Leviticus 2:6), then took a handful (<i>kemitzah</i>) to burn on the altar; the remainder was eaten by the priests in the Courtyard. Penei Moshe reads the olive-sized pieces as reflecting the minimum for the bread blessing; the opposing view, citing Rabbi Yishmael, holds that the breaking could go even down to flour, so that the blessing does not depend on an olive's size."
+  },
+  "6:1:11:4": {
+   "he": "<b>מ\"ד עד פחות מכזית.</b> ס\"ל כתני ר' ישמעאל דפליג על מתני' דהתם וקאמר אפי' מחזיר את המנחה לסולתה נמי מקיים פתות אותה פיתים:",
+   "h": "1533baed",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The one who says down to less than an olive's [measure].</b> – Holds like what Rabbi Yishmael taught, who disagrees with the Mishnah there and says that even if he returns the meal offering to its flour, he still fulfills \"break it into pieces.\"",
+   "note": ""
+  },
+  "6:1:11:5": {
+   "he": "<b>תני.</b> בתוספתא פ\"ד תנינן זה הכלל כל שתחלתו המוציא מברך אחריו ג' ברכות והיינו הך דמייתי הכא ומשום דבעי לדייק עלה כדלקמיה תני לה בהאי לישנא:",
+   "h": "982811fa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – In the Tosefta, chapter four, we learned: \"This is the rule: whatever begins with <i>ha-motzi</i>, he blesses after it three blessings.\" And this is what he brings here; and because he wants to infer from it, as follows, he teaches it in this wording.",
+   "note": ""
+  },
+  "6:1:11:6": {
+   "he": "<b>וכל שאין אחריו וכו'.</b> דיוקא דהש\"ס היא כלומר דמשמע מינה הא כל שאין אחריו ג' ברכות אינו מברך לפניו המוציא והתיבון עלה דהרי פחות מכזית שאין אומר לאחריו ג' ברכו' דלית ביה כשיעור ומעתה לא יברכו עליו לפניו המוציא וקשיא להאי מ\"ד דקאמר אפי' פחות מכזית מברך עליו המוציא:",
+   "h": "f5139419",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And whatever does not have after it, etc.</b> – It is the Talmud's inference. That is, it implies that whatever does not have three blessings after it, he does not bless before it <i>ha-motzi</i>. And they objected: but less than an olive's [measure] – one does not say three blessings after it, for it does not have the measure; if so, let them not bless before it <i>ha-motzi</i>! And this is difficult for the one who says that even over less than an olive's [measure] he blesses <i>ha-motzi</i>.",
+   "note": ""
+  },
+  "6:1:11:7": {
+   "he": "<b>ומשני ר' יעקב בר אחאי.</b> דלשאר מינין נצרכה כלומר הא דקתני בתוספתא זה הכלל וכו' לאו למעוטי פחות מכזית הוא אלא למעוטי שאר מינין שאינם מחמשת המינין דאינו מברך אחריהן ג' ברכות ולא לפניהם המוציא:",
+   "h": "bf3df369",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi Yaakov bar Aḥai answers.</b> – That it was needed for other kinds. That is, what the Tosefta teaches, \"this is the rule, etc.,\" is not to exclude less than an olive's [measure], but to exclude other kinds that are not of the five species, after which one does not bless three blessings, nor before them <i>ha-motzi</i>.",
+   "note": ""
+  },
+  "6:1:12:1": {
+   "he": "<b>מה פליג.</b> אם ריב\"ל פליג על רב או לא וקאמר דלא פליגי דמה דאמר רב כשהיו כולם זקוקים לאכול מככר אחד הלכך אין טועמין עד שיטעום המברך על הככר בתחלה ומה דאמר ריב\"ל כשהיה כל א' וא' כוסו בידו משום הכי אינן צריכין להמתין עד שישתה המברך ומפני שכן דרך הוא שאוכלין כל המסובין מככר אחד ושותין כל אחד ואחד מכוסו נקטי למילתייהו כל חד וחד כאורחיה:",
+   "h": "8cd2459e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Do they disagree?</b> – Whether Rabbi Yehoshua ben Levi disagrees with Rav or not. And it says that they do not disagree: what Rav said is when all of them need to eat from one loaf; therefore they do not taste until the one who blesses tastes from the loaf first. And what Rabbi Yehoshua ben Levi said is when each one had his cup in his hand; therefore they need not wait until the one who blesses drinks. And because the custom is that all the diners eat from one loaf and each one drinks from his own cup, each one stated his teaching according to its way.",
+   "note": ""
+  },
+  "6:1:13:1": {
+   "he": "<b>תני.</b> בתוספתא פ\"ה:",
+   "h": "78345dba",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – In the Tosefta, chapter five.",
+   "note": ""
+  },
+  "6:1:13:2": {
+   "he": "<b>פושט ידו תחילה.</b> לקערה:",
+   "h": "dd9e5d66",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He stretches out his hand first.</b> – To the dish.",
+   "note": ""
+  },
+  "6:1:13:3": {
+   "he": "<b>רב.</b> היה נוהג כד הוה קצי. כשהי' פורס הלחם היה טועם בידו השמאלית ובתוך כך היה מחלק להמסובין בהימנית וקמ\"ל שהמברך צריך שיטעום בתחילה ומפני שהיה רוצה למהר ושלא ימתינו עליו נהג כן:",
+   "h": "90d04759",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rav.</b> – Was accustomed, when he would cut – when he broke the bread, he would taste with his left hand and meanwhile distribute to the diners with the right. And it teaches us that the one who blesses must taste first; and because he wanted to hurry, so that they would not wait for him, he acted so.",
+   "note": ""
+  },
+  "6:1:13:4": {
+   "he": "<b>אהן דאמר.</b> מי שאומר אחר שבירך המוציא טול ובריך טול ובריך אין בו משום הפסק בין ברכה לטעימה מן הבציעה אבל האומר תן תבן ומספוא לשורים יש בו משום הפסק אחר הברכה:",
+   "h": "6bda436f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who says.</b> – One who says, after he has blessed <i>ha-motzi</i>, \"Take, bless; take, bless\" – there is no [problem of] interruption between the blessing and tasting from the broken bread. But one who says \"Give straw and fodder to the oxen\" – there is [a problem of] interruption after the blessing.",
+   "note": ""
+  },
+  "6:1:14:1": {
+   "he": "<b>הדא שתיתא.</b> מאכל העשוי מקמח קליות שנתייבשו בתנור:",
+   "h": "e93b08bf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This <i>shetita</i>.</b> – A food made of flour of parched grain dried in the oven.",
+   "note": ""
+  },
+  "6:1:14:2": {
+   "he": "<b>מורתא שחיקתא.</b> כמו תמורתא והיינו ששוחקים התמרים ועושין מהן איזה מאכל:",
+   "h": "b2075b38",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Ground <i>morta</i>.</b> – Like <i>tamarta</i> (dates); that is, they crush the dates and make some food from them.",
+   "note": ""
+  },
+  "6:1:15:1": {
+   "he": "<b>אפי' אוכלין פולטן.</b> ולא יסלקן לצדדין מפני שצריך לברך בפה מלא כדכתיב ימלא פי תהלתך:",
+   "h": "b01b000b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even food he spits out.</b> – And does not move it to the sides, because one must bless with a full mouth, as it is written \"My mouth shall be filled with Your praise\" (Psalms 71:8).",
+   "note": ""
+  },
+  "6:1:16:1": {
+   "he": "<b>הכוסס את החטים.</b> תוספתא היא בפ\"ד. שאכלן חיין וזה נקרא כוסס:",
+   "h": "56089741",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who chews wheat.</b> – It is a Tosefta in chapter four: that he ate them raw, and this is called \"chewing.\"",
+   "note": ""
+  },
+  "6:1:16:2": {
+   "he": "<b>עד כמה יהו פרוסות.</b> ושיקראו קיימות:",
+   "h": "0a01bc35",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How big must the pieces be?</b> – So that they be called intact.",
+   "note": ""
+  },
+  "6:1:17:1": {
+   "he": "<b>ר' ירמיה אומר בורא פרי האדמה.</b> על האורז שאפאו או בישלו:",
+   "h": "47b6b835",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yirmeya says \"who creates the fruit of the ground.\"</b> – Over rice that he baked or cooked.",
+   "note": ""
+  },
+  "6:1:17:2": {
+   "he": "<b>בההיא דעביד בול.</b> בזה שעשה בלול ומעורב עם חמשת המינים וקמ\"ל דברכת ה' מינין לא בטלה אע\"פ שמעורב בהן אורז:",
+   "h": "e1adefd1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In that which makes a <i>bul</i>.</b> – In this, that he made it mixed and combined with the five species. And it teaches us that the blessing of the five species is not nullified even though rice is mixed in them.",
+   "note": ""
+  },
+  "6:1:17:3": {
+   "he": "<b>בההוא דבריר.</b> אם הוא ברור לבדו אינו מברך אלא בפה\"א:",
+   "h": "963765dd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In that which is pure.</b> – If it is pure by itself, he blesses only \"who creates the fruit of the ground.\"",
+   "note": ""
+  },
+  "6:1:17:4": {
+   "he": "<b>בההוא דשלוק.</b> אם נתבשל ונתמעך מברך שהכל:",
+   "h": "53e34daf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In that which is boiled.</b> – If it was cooked and mashed, he blesses <i>she-ha-kol</i>.",
+   "note": ""
+  },
+  "6:1:17:5": {
+   "he": "<b>בההוא דטרוף.</b> כשהוא מטורף בקערה כמו שעושין עם ביצים ועם מיני בשמים ולפי שהרבה מינין מעורבין בו מברך בורא מיני מעדנים:",
+   "h": "35caf74b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In that which is beaten.</b> – When it is beaten in a bowl, as one does with eggs and with kinds of spices; and because many kinds are mixed in it, he blesses \"who creates kinds of delicacies.\"",
+   "note": ""
+  },
+  "6:1:18:1": {
+   "he": "<b>עד כאן בתחלה.</b> ובסוף מאי מברך:",
+   "h": "0ffde0b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So far at the beginning.</b> – And at the end, what does he bless?",
+   "note": ""
+  },
+  "6:1:20:1": {
+   "he": "<b>עד כדון בסוף בתחילה מאי מברך.</b> על בשר וביצים:",
+   "h": "9429154e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So far at the end; at the beginning, what does he bless?</b> – Over meat and eggs.",
+   "note": ""
+  },
+  "6:1:20:2": {
+   "he": "<b>בורא מיני נפשות.</b> מברך ג\"כ בתחלה אלא שאינו חותם ומשום שהן באין ממיני נפש:",
+   "h": "bb422a55",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Who creates kinds of living things.\"</b> – He blesses so also at the beginning, only he does not close [with a blessing], because they come from kinds of living things.",
+   "note": ""
+  },
+  "6:1:20:3": {
+   "he": "<b>והא מתני' פליגא.</b> דקתני על הגוביי שהכל וכי הגוביי הזה לאו מין נפש הוא וקשיא על דברי ר' חגיי:",
+   "h": "acacf168",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But the Mishnah disagrees.</b> – For it teaches \"over locusts, <i>she-ha-kol</i>.\" Is this locust not a kind of living thing? And it is difficult for the words of Rabbi Ḥaggai.",
+   "note": ""
+  },
+  "6:1:21:1": {
+   "he": "<b>אתיא דר' שמעון חסידא.</b> שאומר על האורז מברכין עליו בסוף ואע\"פ שאינו לא ממין שבעה ולא ממין דגן:",
+   "h": "06a2a18f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Shimon the Pious comes.</b> – Who says about rice that one blesses over it at the end, even though it is neither of the seven species nor of the kind of grain.",
+   "note": ""
+  },
+  "6:1:21:2": {
+   "he": "<b>כרבי.</b> כדאמר ר' אבא משמיה כשהי' אוכל בשר או ביצה היה מברך אחריהן:",
+   "h": "e8a47813",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to Rabbi.</b> – As Rabbi Abba said in his name: when he ate meat or an egg, he would bless after them.",
+   "note": ""
+  },
+  "6:1:21:3": {
+   "he": "<b>ודברי שניהן כר\"ג.</b> דסיפא דברייתא דלקמן דאלו לחכמים אינו מברך לאחריהן כלום:",
+   "h": "ff2507f1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the words of both of them are according to Rabban Gamliel.</b> – Of the last clause of the following baraita; for according to the Sages he blesses nothing after them.",
+   "note": ""
+  },
+  "6:1:21:4": {
+   "he": "<b>דתני.</b> תוספתא שם:",
+   "h": "4e6966a6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For it is taught.</b> – Tosefta there.",
+   "note": ""
+  },
+  "6:1:21:5": {
+   "he": "<b>ממין שבעה.</b> אלא שאינו מין דגן או שהוא מין דגן ולא אפאו פת כלומר אלא שלא עשאו פת בהו פליגי:",
+   "h": "9eade3e6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Of the seven species.</b> – But it is not of the kind of grain, or it is of the kind of grain but he did not bake it into bread; that is, but he did not make it into bread – in these they disagree.",
+   "note": ""
+  },
+  "6:1:22:1": {
+   "he": "<b>כעין סולת.</b> קליות שלוקין:",
+   "h": "fcb0c2ff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like semolina.</b> – Cooked parched grain.",
+   "note": ""
+  },
+  "6:1:22:2": {
+   "he": "<b>וכעין חליטה.</b> שעושין מקמח עם מים רותחין:",
+   "h": "d6e6dbe3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And like <i>ḥalitah</i>.</b> – Which is made of flour with boiling water.",
+   "note": ""
+  },
+  "6:1:22:3": {
+   "he": "וכל שהוא כעין סלת וכו' ואינו מחמשת המינין מאי מברך עליהן וקאמר ר' יונה דשלח ר\"ז גבי אלו דבית ר' ינאי לשאול מהן ואמרו לי איזה דבר אבל שכחתי ואיני יודע מה אמרו לי:",
+   "h": "6d4ba096",
+   "temple": "",
+   "note_required": false,
+   "en": "And whatever is like semolina, etc., and not of the five species – what does one bless over them? And Rabbi Yona says that Rabbi Ze'ira sent to those of the house of Rabbi Yannai to ask them, and they told me something, but I have forgotten and do not know what they told me.",
+   "note": ""
+  },
+  "6:1:22:4": {
+   "he": "<b>מאי כדון.</b> ומאי הוי עלה:",
+   "h": "0532d24b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What then?</b> – And what is the outcome?",
+   "note": ""
+  },
+  "6:1:22:5": {
+   "he": "<b>מסתברא.</b> הואיל ואינן מחמשת המינין והן עשוין כעין סולת וחליטה מברך עליהן שהכל:",
+   "h": "15fabe1f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is reasonable.</b> – Since they are not of the five species and they are made like semolina and <i>ḥalitah</i>, he blesses over them <i>she-ha-kol</i>.",
+   "note": ""
+  },
+  "6:1:22:6": {
+   "he": "<b>הדין דאכל סולת.</b> העשויה מקליות שדרך לאכלה כך מהו שיהא מברך לאחריה כדמפרש הבעיא לקמן:",
+   "h": "cf081acc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who ate semolina.</b> – Made of parched grain, which is usually eaten so: may he bless after it? As he explains the question below.",
+   "note": ""
+  },
+  "6:1:22:7": {
+   "he": "<b>והכן לא אכל ר' ירמיה סולת מן יומוי.</b> כלומר להכי לא היה רוצה לאכול הסולת כ\"א דוקא בתוך הסעודה מפני שהיה מסופק בברכה לאחריה וכדמפרש ואזיל מה הוא הספק שלו:",
+   "h": "50ba2b0d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And so Rabbi Yirmeya never ate semolina in his days.</b> – That is, for this reason he did not want to eat semolina except within the meal, because he was in doubt about the blessing after it, as he goes on to explain what his doubt was.",
+   "note": ""
+  },
+  "6:1:22:8": {
+   "he": "<b>לית צורכה דאי לא.</b> כלומר משום דקא מספקא ליה דאי לא צריך לברך אחריה מעין ג' אלא שיברך אחריה בורא נפשות והלכך היה מונע עצמו מלאכול סולת אלא בתוך הסעודה:",
+   "h": "c9339889",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is not needed, for if not.</b> – That is, because he was in doubt whether perhaps he need not bless after it the abstract of three, but should bless after it <i>borei nefashot</i>; therefore he held himself back from eating semolina except within the meal.",
+   "note": ""
+  },
+  "6:1:23:1": {
+   "he": "<b>למה הוא חותם בה בארץ.</b> אברכה אחת מעין שלש דבעלמא קאי דהואיל וכולל בה גם ירושלים מפני מה הוא חותם בארץ דוקא על הארץ ועל המחיה:",
+   "h": "c438fee5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Why does he close in it with \"the Land\"?</b> – This refers to the general one blessing that is an abstract of three: since he includes in it Jerusalem as well, why does he close specifically with \"the Land\" – \"for the land and for the sustenance\"?",
+   "note": ""
+  },
+  "6:1:23:2": {
+   "he": "<b>נעשית כברכת פועלים דתני.</b> בתוספתא פ\"ה והובאה גם לעיל בפ\"ב בהלכה ה' הפועלים וכו' מפני שהן צריכין למהר למלאכתן תקנו להם שאינם מברכין כל ברכות המזון אלא ברכה הראשונה כתקנה ובשנייה כוללין לירושלים בברכת הארץ וחותמין בשל הארץ על הארץ ועל המזון וה\"נ בברכה מעין ג' כן:",
+   "h": "b376c4e9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was made like the blessing of laborers, for it is taught.</b> – In the Tosefta, chapter five, and it was also brought above in chapter two, halakha five: \"Laborers, etc.\" Because they must hurry to their work, they instituted for them that they do not bless all the blessings of the food, but only the first blessing properly, and in the second they include Jerusalem in the blessing of the Land and close with that of the Land, \"for the land and for the food.\" So too in the abstract of three.",
+   "note": ""
+  },
+  "6:1:23:3": {
+   "he": "<b>עבדין לה כמטבע ברכה.</b> בהא דלחתום על הארץ במעין ג' היו עושין כן לכל ברכות מעין ג' בין דחמשת המינין ובין דיין ופירות דז' מינין היו חותמין בכולן על הארץ:",
+   "h": "c11d5f2a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They made it like the formula of a blessing.</b> – In this, closing with \"the Land\" in the abstract of three, they did so for all the blessings that are an abstract of three – whether of the five species or of wine and fruits of the seven species – they closed all of them with \"the Land.\"",
+   "note": ""
+  },
+  "6:1:24:1": {
+   "he": "<b>מהו להזכיר בה מעין המאורע.</b> בשבת ויו\"ט ור\"ח:",
+   "h": "5de180fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>May one mention in it the matter of the occasion?</b> – On Shabbat, festivals and the New Moon.",
+   "note": ""
+  },
+  "6:1:25:1": {
+   "he": "<b>תני.</b> בתוספתא פ\"ד:",
+   "h": "ff97e2dc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – In the Tosefta, chapter four.",
+   "note": ""
+  },
+  "6:1:25:2": {
+   "he": "<b>כשהוא מן המובחר.</b> כלומר מברך על המובחר שלפניו כדמפרש ואזיל:",
+   "h": "464bcc73",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When it is of the choicest.</b> – That is, he blesses over the choicest that is before him, as he goes on to explain.",
+   "note": ""
+  },
+  "6:1:25:3": {
+   "he": "<b>קלוסקין ושלימה של בע\"ה.</b> היו לפניו פת גלוסקא יפה ושניה של קיבר ושל בע\"ה כמו שעושה הבעל הבית בביתו ושתיהן שלימות מברך על השלימה של גלוסקא:",
+   "h": "eaecc58c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Fine loaves and a whole householder's loaf.</b> – There were before him a fine loaf of bread and a second one of coarse bread, a householder's, as the householder makes in his house, and both are whole: he blesses over the whole one of the fine loaf.",
+   "note": ""
+  },
+  "6:1:25:4": {
+   "he": "<b>על השלימה של בעל הבית.</b> אף על פי שהגלוסקא יותר יפה מברך על של בעל הבית והיא של קיבר הואיל ושלימה היא הוי מן המובחר:",
+   "h": "7275a10a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Over the whole one of the householder.</b> – Although the fine loaf is nicer, he blesses over that of the householder, which is coarse; since it is whole, it is the choicest.",
+   "note": ""
+  },
+  "6:1:25:5": {
+   "he": "<b>אומר על הפרוסה של חטין.</b> אע\"ג דשל שעורין שלימה היא אפ\"ה הואיל ושני מינין הן מברך על הפרוסה של חטין דמין המובחר הוא:",
+   "h": "07ed9c92",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He says [the blessing] over the piece of wheat.</b> – Although that of barley is whole, nevertheless, since they are two kinds, he blesses over the piece of wheat, which is the choicest kind.",
+   "note": ""
+  },
+  "6:1:25:6": {
+   "he": "<b>דר' יודה היא.</b> דקפיד על מין שבעה כדתנן במתני' דלקמן:",
+   "h": "f433af37",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is Rabbi Yehuda's.</b> – Who is particular about the seven species, as we learned in the Mishnah below.",
+   "note": ""
+  },
+  "6:1:25:7": {
+   "he": "<b>פת טמאה.</b> שלא נזהר לעשותה בטהרה:",
+   "h": "f5c1b6b2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Impure bread.</b> – That he was not careful to make in purity.",
+   "note": ""
+  },
+  "6:1:25:8": {
+   "he": "<b>על איזה מהן שירצה יברך.</b> דהואיל והטהורה פת קיבר היא מברך על הטמאה אם ירצה דנקיה היא:",
+   "h": "9d8c443d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He may bless over whichever of them he wants.</b> – Since the pure one is coarse bread, he may bless over the impure one if he wants, for it is fine.",
+   "note": ""
+  },
+  "6:1:26:1": {
+   "he": "<b>קורא.</b> הוא רך של דקל של הענפים הנוספים בכל שנה ובשנה זו הוא רך ובשניה מתקשה ונעשה עץ ואפליגי מה מברכין עליו:",
+   "h": "1a86be18",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Kora</i>.</b> – It is the soft [part] of the palm, of the branches that are added each year; in that year it is soft, and in the second it hardens and becomes wood. And they disagree about what one blesses over it.",
+   "note": ""
+  },
+  "6:1:26:2": {
+   "he": "<b>מתניתא דר' אושעיא פליגא עילוי.</b> ברייתא דר' אושעיא חולק על הא דר' יהושע דקתני דאינו בכלל דשאים אלא הקונרס וכו' שהן מיני ירקות כדתנינן בכלאים והאטד הוא ג\"כ בכלל דשאים אבל לא קורא של דקל:",
+   "h": "bc330edb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The baraita of Rabbi Oshaya disagrees with him.</b> – The baraita of Rabbi Oshaya disagrees with this [statement] of Rabbi Yehoshua, for it teaches that included in \"herbs\" are only the artichoke, etc., which are kinds of vegetables, as we learned in Kil'ayim; and the <i>atad</i> too is included in herbs; but not the <i>kora</i> of the palm.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

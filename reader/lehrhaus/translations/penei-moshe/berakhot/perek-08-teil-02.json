@@ -1,0 +1,574 @@
+{
+ "work": "penei-moshe",
+ "masechet": "berakhot",
+ "perek": 8,
+ "teil": 2,
+ "template": {
+  "stand": "6984f658",
+  "created": "2026-12-22",
+  "halakhot": [
+   "8:5",
+   "8:6",
+   "8:7",
+   "8:8"
+  ],
+  "comments": 68,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Berakhot",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "8:5:1:1": {
+   "he": "מתני' <b>ב\"ש אומרי' נר ומזון.</b> מי שאכל בשבת במנחה וחשכה לו ועדיין לא גמר סעודתו ואין לו יין אלא כשיעור אחד ב\"ש אומר' כך הוא יסדר נר ומזון וכו' ומסקינן בגמר' זו דברי ר\"מ אבל ר' יהודה אומר לא נחלקו ב\"ש וב\"ה על המזון שהוא בתחלה ועל הבדלה שהיא בסוף על מה נחלקו על המאור ועל הבשמים שב\"ש אומרים מאור ואח\"כ בשמים וב\"ה אומרים בשמים ואח\"כ מאור:",
+   "h": "1df2f71e",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Beit Shammai say: light and food.</b> – One who ate on Shabbat at Minḥah, and it grew dark on him while he had not yet finished his meal, and he has wine only enough for one [cup]: Beit Shammai say he arranges it so: light and food, etc. And we conclude in the Gemara that these are the words of Rabbi Meir; but Rabbi Yehuda says: Beit Shammai and Beit Hillel did not disagree about the food, that it comes first, and about Havdalah, that it comes last. About what did they disagree? About the light and the spices: Beit Shammai say light and then spices, and Beit Hillel say spices and then light.",
+   "note": ""
+  },
+  "8:5:1:2": {
+   "he": "<b>בש\"א שברא מאור האש.</b> שברא משמע שעבר ולא בורא דמשמע להבא וכן מאור ולא מאורי דחדא נהורא איכא בנורא:",
+   "h": "af68cb7a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Beit Shammai say \"who created (<i>she-bara</i>) the light of fire.\"</b> – <i>Bara</i> implies the past, and not <i>borei</i>, which implies the future; and likewise \"light\" and not \"lights,\" for there is one light in fire.",
+   "note": ""
+  },
+  "8:5:1:3": {
+   "he": "<b>וב\"ה אומרים בורא.</b> דנמי משמע לשעבר ומאורי האש לפי שהרבה גוונים יש בשלהבת אדומה ולבנה וירקרוקת:",
+   "h": "4b994f2e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Beit Hillel say <i>borei</i>.</b> – Which also implies the past; and \"lights of fire,\" because there are many colors in the flame – red, white and greenish.",
+   "note": ""
+  },
+  "8:5:2:1": {
+   "he": "גמ' <b>תני.</b> בתוספתא פ\"ה א\"ר יהודה וכו' מפורש לעיל בהלכה א':",
+   "h": "964c1f01",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>It is taught.</b> – In the Tosefta, chapter five: \"Rabbi Yehuda said,\" etc.; explained above in halakha one.",
+   "note": ""
+  },
+  "8:5:3:1": {
+   "he": "<b>ב\"ש אומרי' כוס בימינו.</b> ה\"ג בתוספתא שם הביאו לפניו שמן ויין ב\"ש אומרים כוס יין בשמאלו ושמן ערב בימינו מברך על השמן ואח\"כ מברך על היין וב\"ה אומרים אוחז היין בימינו ושמן בשמאלו מברך על היין ושותהו וחוזר ומברך על השמן:",
+   "h": "669e99c7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Beit Shammai say: the cup in his right hand.</b> – So we read in the Tosefta there: \"They brought before him oil and wine. Beit Shammai say: the cup of wine in his left hand and the fragrant oil in his right hand; he blesses over the oil and afterwards blesses over the wine. And Beit Hillel say: he holds the wine in his right hand and the oil in his left; he blesses over the wine and drinks it, and then blesses over the oil.\"",
+   "note": ""
+  },
+  "8:5:3:2": {
+   "he": "<b>וטחו בראש השמש.</b> מפני שגנאי הוא לת\"ח שיצא לשוק וידיו מבושמות:",
+   "h": "4f6c284c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And wipes it on the head of the attendant.</b> – Because it is a disgrace for a Torah scholar to go out to the market with his hands perfumed.",
+   "note": ""
+  },
+  "8:5:4:1": {
+   "he": "<b>עלה וטעין תרויהון בחד ידיה.</b> נכנס כשהוא טעון לשתיהם להיין והשמן בידו אחת וא\"ל אבא בר בר חנה מה זה האם ידך האחרת קטועה היא שלא לקחת זה בימינך וזה בשמאלך:",
+   "h": "bf5d5078",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He came in carrying both in one hand.</b> – He came in loaded with both, the wine and the oil, in one hand. And Abba bar bar Ḥana said to him: what is this – is your other hand cut off, that you did not take this in your right and that in your left?",
+   "note": ""
+  },
+  "8:5:4:2": {
+   "he": "<b>וכעס עלוי אביו.</b> בר חנה אביו של אבא כעס עליו על שאמר לר' זעירא כן וא\"ל לא דייך שאתה יושב והוא עומד ומשמש לפניך ועוד שהוא כהן כדאמרי' בפרק דלעיל בהלכה ג' ר\"ז קם מקרי כהן במקום לוי וכו' ואסור להשתמש בכהן כדשמואל ועודך מבזה אתה לו:",
+   "h": "944d84cb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And his father was angry with him.</b> – Bar Ḥana, Abba's father, was angry with him for saying so to Rabbi Ze'ira, and said to him: is it not enough for you that you sit and he stands and serves before you? And moreover he is a priest – as we say in the chapter above, in halakha three: \"Rabbi Ze'ira rose to read as priest in place of the Levite,\" etc. – and it is forbidden to make use of a priest, according to Shmuel; and still you insult him!",
+   "note": "Shmuel's proof text is Ezra's charge to the priests who carried the silver, gold and vessels donated for the House of God from Babylonia to Jerusalem: \"You are holy to the Lord, and the vessels are holy\" (Ezra 8:28). Using the Temple's vessels for private purposes is <i>me'ilah</i>, trespass against sacred property (Leviticus 5:15); by placing the priests and the vessels in one sentence, the verse lets Shmuel apply the same term to making a priest serve a layman. The holiness of the priesthood that this expresses is the holiness of those set apart for the service of the altar (compare Leviticus 21:6–8)."
+  },
+  "8:5:4:3": {
+   "he": "<b>גזירה.</b> גוזר אני שהוא ישב ואתה תעמוד ומשמש תחתיו:",
+   "h": "7dc6da7a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A decree.</b> – I decree that he shall sit, and you shall stand and serve in his place.",
+   "note": ""
+  },
+  "8:5:5:1": {
+   "he": "פיסקא ב\"ש אומרים שברא וכו' ופריך א\"כ על דעתיה דב\"ש יאמרו אשר ברא פרי הגפן וכו' דלדידהו ברא הוא דוקא לשעבר ומשני שאני יין שהוא מתחדש וכו' ושייך בו ג\"כ לשון בורא שהוא בורא תמיד אבל האש אינו מתחדש אלא כך היה בתחלת הבריאה כדלקמן:",
+   "h": "5b438037",
+   "temple": "",
+   "note_required": false,
+   "en": "Heading: \"Beit Shammai say <i>she-bara</i>,\" etc. And he objects: if so, according to Beit Shammai, let them say \"who created (<i>asher bara</i>) the fruit of the vine,\" etc.; for according to them <i>bara</i> is specifically past. And he answers: wine is different, for it is renewed, etc., and the expression <i>borei</i> also applies to it, for He creates it continually; but fire is not renewed, but was so from the beginning of creation, as follows.",
+   "note": ""
+  },
+  "8:5:6:1": {
+   "he": "<b>האש והכלאים.</b> תוספתא שם:",
+   "h": "68d8fb97",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Fire and mixed breeds.</b> – Tosefta there.",
+   "note": ""
+  },
+  "8:5:6:2": {
+   "he": "<b>כלאים.</b> הן הפרד שהוא מן הסוס ומן החמור:",
+   "h": "16185d4b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Mixed breeds (<i>kil'ayim</i>).</b> – This is the mule, which is from the horse and from the donkey.",
+   "note": ""
+  },
+  "8:5:6:3": {
+   "he": "<b>הכלאים.</b> באיזה שעה נבראו וקאמר כתיב ובני צבעון וכו':",
+   "h": "47d04fe5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Mixed breeds.</b> – At what time were they created? And he says: it is written \"And these are the sons of Tziv'on,\" etc. (Genesis 36:24).",
+   "note": ""
+  },
+  "8:5:6:4": {
+   "he": "<b>המיונס.</b> מיני בני אדם המשונים בצורתן כך מצאתי במדרש דברי הימים. ובאיכה רבתי בפסוק הביא בכליותי וגו' ומכניסין את המיומס לתיאטרון שלהם וראשו מגולת וכו' והוא בן אדם שמשנין אותו בלבושו ובצורתו:",
+   "h": "35320093",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Ha-miyunas</i>.</b> – Kinds of people strange in their form; so I found in the Midrash of Chronicles. And in Eikhah Rabbah, on the verse \"He has caused the arrows of His quiver to enter into my reins\" (Lamentations 3:13): \"and they bring the <i>miyumas</i> into their theater with his head shaven,\" etc.; and he is a man whom they change in his dress and his form.",
+   "note": ""
+  },
+  "8:5:6:5": {
+   "he": "<b>חציו סוס וחציו חמור.</b> והוא מצא אותו שזימן חמורה וכו' כדאמר לקמן:",
+   "h": "3b00b96a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Half horse and half donkey.</b> – And he found it, in that he brought together a female donkey, etc., as is said below.",
+   "note": ""
+  },
+  "8:5:6:6": {
+   "he": "<b>ואלו הן הסימנין.</b> להכיר אם אמו חמורה ואביו סוס או בהפך:",
+   "h": "2cc0d798",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And these are the signs.</b> – To recognize whether its mother is a donkey and its father a horse, or the reverse.",
+   "note": ""
+  },
+  "8:5:6:7": {
+   "he": "<b>אין בעיתון מזבנון מוליון.</b> כשאתם רוצים ליקח הפרדות תראו אותן שאזניהן קטנות שהן כולן מאם סוסיא ומפני הכלאים אמר להם כן:",
+   "h": "ca8c24ba",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If you want to buy mules.</b> – When you want to buy mules, see that their ears are small, for they are all from a mother horse. And because of the mixed breeding he told them so.",
+   "note": ""
+  },
+  "8:5:7:1": {
+   "he": "<b>זימן חכינה.</b> נחש:",
+   "h": "ae68c945",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He brought together a <i>ḥakhinah</i>.</b> – A snake.",
+   "note": ""
+  },
+  "8:5:7:2": {
+   "he": "<b>חרדון.</b> הוא מין הצב:",
+   "h": "1fe309db",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Ḥardon</i>.</b> – It is a kind of lizard.",
+   "note": ""
+  },
+  "8:5:7:3": {
+   "he": "<b>חברבר.</b> מין נחש צפעוני והוא הערוד:",
+   "h": "b37bf7ff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Ḥavarbar</i>.</b> – A kind of viper snake, and it is the <i>arod</i>.",
+   "note": ""
+  },
+  "8:5:7:4": {
+   "he": "<b>שבעטתו פרדה.</b> בו וחיתה המכה:",
+   "h": "5d7cd7f3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That a mule kicked.</b> – Him, and the wound healed.",
+   "note": ""
+  },
+  "8:5:7:5": {
+   "he": "<b>לבנה.</b> דחיוורן ריש כרעה:",
+   "h": "7ff09d7b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>White.</b> – Whose lower legs are white.",
+   "note": ""
+  },
+  "8:5:8:1": {
+   "he": "<b>תחת כל השמים ישרהו ואורו על כנפות הארץ.</b> פסוק הוא באיוב במענה אליהו ודריש שוררו למי שאורו על כנפות הארץ:",
+   "h": "ed3d0307",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"He sends it forth under the whole heaven, and its light to the ends of the earth\" (Job 37:3).</b> – It is a verse in Job, in the answer of Elihu; and he expounds: they sang to Him whose light is to the ends of the earth.",
+   "note": ""
+  },
+  "8:5:9:1": {
+   "he": "<b>שכבר שבת האור כל אותו היום.</b> והויא כתחלת ברייתא:",
+   "h": "5638f645",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For the fire has already rested all that day.</b> – And it is like the beginning of its creation.",
+   "note": ""
+  },
+  "8:6:1:1": {
+   "he": "מתני' <b>אין מברכין לא על הנר ולא על הבשמים של גוים.</b> נר משום דלא שבת שהעכו\"ם עשה מלאכה לאורו וקי\"ל אור שלא שבת אין מברכין עליו הואיל ונעבד בו עבירה:",
+   "h": "6974b8e9",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One does not bless either over the light or over the spices of gentiles.</b> – Light, because it did not rest, for the gentile did work by its light; and we hold that light that did not rest – one does not bless over it, since a transgression was done with it.",
+   "note": ""
+  },
+  "8:6:1:2": {
+   "he": "<b>ולא על הבשמיס.</b> בבשמים שהם במסיבה של עכו\"ם שהם מסובין בה לסעודה מיירי והא דתנן בסיפא ולא על הנר ולא על הבשמים שלפני ע\"ז מה טעם קאמר מה טעם אין מברכין על של עכו\"ם לפי שסתם מסיבת עכו\"ם לע\"ז ואין מברכין על הבשמים שלפני ע\"ז:",
+   "h": "a5a0bfeb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Nor over the spices.</b> – It speaks of spices at a gathering of gentiles at which they recline for a meal. And what we learned in the last clause, \"nor over the light nor over the spices that are before an idol,\" is stating the reason: why does one not bless over those of gentiles? Because an ordinary gathering of gentiles is for idolatry, and one does not bless over spices that are before an idol.",
+   "note": ""
+  },
+  "8:6:1:3": {
+   "he": "<b>ולא על הנר של מתים.</b> דלאו לאורה הוא אלא לכבוד בעלמא ולא על בשמים של מתים דלעבורי ריחא עבידה:",
+   "h": "571d6593",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Nor over the light of the dead.</b> – For it is not for its light but merely for honor; nor over the spices of the dead, for they are made to remove the smell.",
+   "note": ""
+  },
+  "8:6:1:4": {
+   "he": "<b>שלפני ע\"ז.</b> לפי שאסורין בהנאה:",
+   "h": "3e8b851b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That are before an idol.</b> – Because benefit from them is forbidden.",
+   "note": ""
+  },
+  "8:6:1:5": {
+   "he": "<b>עד שיאותו לאורו.</b> שיהנו מאורו ולא שיהנו ממש אלא שיהא קרוב לו כל כך שיכול ליהנות אם ירצה:",
+   "h": "e0869bb7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Until they benefit from its light.</b> – That they benefit from its light – not that they actually benefit, but that he be so near it that he could benefit if he wanted.",
+   "note": ""
+  },
+  "8:6:2:1": {
+   "he": "גמ' <b>מהו פליג.</b> אם האי ברייתא דר' ירמי' פליג על מתני':",
+   "h": "43d1a7c1",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Does it disagree?</b> – Whether this baraita of Rabbi Yirmeya disagrees with the Mishnah.",
+   "note": ""
+  },
+  "8:6:2:2": {
+   "he": "<b>קיימונה.</b> תרגמה במעשיו לפני חנותו. שהעכו\"ם עשה לעצמו לפני חנותו דלא אמרו אין מברכין אלא דוקא במסיבה שלהם כדפרישית במתני':",
+   "h": "46b81ea5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They upheld it.</b> – They interpreted it as referring to one who burns [spices] before his shop: that the gentile did it for himself before his shop. For they said \"one does not bless\" only specifically at their gathering, as I explained in the Mishnah.",
+   "note": ""
+  },
+  "8:6:3:1": {
+   "he": "<b>עששית.</b> שהיתה דולקת מע\"ש אע\"פ שלא כבתה כל יום השבת מברכין עלי' שלא נעבדה בה עבירה שלא הודלקה בשבת בתוספתא פ\"ה:",
+   "h": "e96b4200",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A lantern.</b> – That was burning from Sabbath eve: even though it did not go out all of Shabbat, one blesses over it, for no transgression was done with it, since it was not lit on Shabbat. In the Tosefta, chapter five.",
+   "note": ""
+  },
+  "8:6:3:2": {
+   "he": "<b>ואינו משתמש.</b> שאינו יכול להשתמש לאורה שרחוקה היא:",
+   "h": "758d715c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And does not use it.</b> – That he cannot use its light, for it is far.",
+   "note": ""
+  },
+  "8:6:3:3": {
+   "he": "<b>משתמש לאורה.</b> דרך הפנס או כיוצא בו דקיימא בקרן זוית ואינו רואה את השלהבת:",
+   "h": "e8339eac",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He uses its light.</b> – Through the lantern or the like, which stands in a corner, and he does not see the flame.",
+   "note": ""
+  },
+  "8:6:4:1": {
+   "he": "<b>גחלת של הקדש מועלין בו.</b> דאית בה ממשא כדתנן בפ' משילין וגריס נמי התם להא:",
+   "h": "1f5df448",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A coal of consecrated property – one commits <i>me'ilah</i> with it.</b> – For it has substance, as we learned in the chapter \"One may lower\" (Beitzah chapter five), and this is also read there.",
+   "note": "A coal belonging to the Temple – for example, from the altar fire or from wood consecrated to the Sanctuary – is sacred property, and one who benefits from it unwittingly commits <i>me'ilah</i> and must repay its value plus a fifth with a guilt offering (Leviticus 5:15–16). The flame, by contrast, has no substance that can be \"taken\"; therefore the Torah law of <i>me'ilah</i> does not apply to it, though the Sages forbade benefiting from it. The same contrast between coal and flame runs through all five laws listed here – idolatry, vows, carrying on Shabbat and the blessing over fire."
+  },
+  "8:6:4:2": {
+   "he": "<b>ובלבד הנקטפת.</b> דהאש מגחלים לוחשות נקטפת מעט למעלה ושיעורו אם מכניס הקיסם ביניהן דולק הוא מאליו:",
+   "h": "fa95802f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided that it is detaching.</b> – That the fire from glowing coals detaches a little upward; and its measure is: if one puts a splinter between them, it lights by itself.",
+   "note": ""
+  },
+  "8:6:5:1": {
+   "he": "<b>תני.</b> בתוספתא שם גוי שהדליק מישראל וישראל שהדליק מגוי מברך עליו:",
+   "h": "d7c73439",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – In the Tosefta there: \"A gentile who lit from an Israelite, and an Israelite who lit from a gentile – one blesses over it.\"",
+   "note": ""
+  },
+  "8:6:5:2": {
+   "he": "<b>ניחא גוי שהדליק מישראל.</b> דלא נעבד' בו עבירה דודאי ישראל משתחשך הוא שהדליק אלא ישראל מגוי קשיא הא לא שבת אצל הגוי ומעת' אפי' גוי מגוי יברך כלו' דאי אמרת דהיינו טעמא דישראל שהדליק מגוי מברך עליו דהך שלהב' קמא דאיסורא אזל ליה אי הכי אפי' גוי מגוי נמי יהא מותר ואנן אשכחן ברייתא דתני גוי מגוי אין מברכין ולא משני מידי. של אור ע\"ש. של ליל ע\"ש:",
+   "h": "f2c39a10",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A gentile who lit from an Israelite is understandable.</b> – For no transgression was done with it, for certainly the Israelite lit it after dark. But an Israelite from a gentile is difficult, for it did not rest with the gentile. And if so, even a gentile from a gentile should be blessed over. That is: if you say this is the reason that over an Israelite who lit from a gentile one blesses – that the first, forbidden flame has gone away – if so, even a gentile from a gentile should also be permitted; and we found a baraita that teaches \"a gentile from a gentile – one does not bless.\" And he does not answer anything. \"Of the light of Sabbath eve\": of the night of Sabbath eve.",
+   "note": ""
+  },
+  "8:6:6:1": {
+   "he": "<b>שאינן עשוין אלא לדבר אחר.</b> לגמר בהן את הכלים ולא להריח ובטבריא היו נוהגין לעשות קודם ליל שבת ובציפורי במ\"ש וגם בלילה של ע\"ש:",
+   "h": "73577429",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For they are made only for something else.</b> – To perfume the vessels with them, and not to smell; and in Tiberias they were accustomed to do so before Sabbath night, and in Tzippori at the end of Shabbat and also on the night of Sabbath eve.",
+   "note": ""
+  },
+  "8:6:8:1": {
+   "he": "<b>ולא היא של גוים היא של ע\"ז.</b> והא תנא ליה רישא והך סיפא למה לי:",
+   "h": "92d0f9f4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Is not that of gentiles the same as that of idolatry?</b> – For he has already taught it in the first clause; why do I need this last clause?",
+   "note": ""
+  },
+  "8:6:8:2": {
+   "he": "<b>תיפתר.</b> להך סיפא דבע\"ז של ישראל קאמר:",
+   "h": "cd8b8534",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Explain it.</b> – This last clause, that it speaks of the idol of an Israelite.",
+   "note": ""
+  },
+  "8:6:9:1": {
+   "he": "<b>וירא אלהים את האור כי טוב ויבדל וגו'.</b> מכאן שאינו ניכר הבדלה בין חשך לאור עד שיראה את האור ויכול ליהנות ממנו כדכתיב כי טוב. ובב\"ר פ' ג' גריס הא דר' יהודה בר' סימון אחר זה מיד וניחא האי גירסא טפי דעלה קאמר הבדילו לו כלומר דויבדל דקרא אאור לחודיה קאי והיינו שהבדיל מן החושך את האור לומר שכשנהנין ממנו להאיר מתוך החשך אז הוא דמברכין עליו. ומה שפירש המ\"כ שם אל תשגיח שכתב זה בשם פירש\"י ואל תאמין:",
+   "h": "f9933009",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And God saw the light that it was good,\" and \"God separated,\" etc. (Genesis 1:4).</b> – From here [we learn] that the separation between darkness and light is not recognizable until one sees the light and can benefit from it, as it is written \"that it was good.\" And in Bereshit Rabbah, parashah three, the reading of this [statement] of Rabbi Yehuda son of Rabbi Simon comes immediately after this, and this reading is better; for about it he says \"He separated it for Himself,\" that is, \"and He separated\" in the verse refers to the light alone: that He separated the light from the darkness, to say that when one benefits from it to give light out of the darkness, then one blesses over it. And what the commentator wrote there – do not pay attention to his having written this in the name of Rashi's commentary, and do not believe it.",
+   "note": ""
+  },
+  "8:6:9:2": {
+   "he": "<b>אבדלה ודאי.</b> כלומר ממש ועלה דשייך המשל דלקמן וכן הוא בב\"ר שם דכך הוא הנמשל שההבדלה הוא בין שניהם לפלוני זה בתחומו ולפלוני זה בתחומו:",
+   "h": "aeb252c0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Havdalah, certainly.</b> – That is, actual [separation]; and to this the following parable applies. And so it is in Bereshit Rabbah there, for this is the moral: the separation is between the two of them – to this one in his domain and to that one in his domain.",
+   "note": ""
+  },
+  "8:6:9:3": {
+   "he": "<b>איסטרטיגין.</b> ממונים לאיזה ממשלה:",
+   "h": "62c5f62c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Istratigin</i>.</b> – Officials appointed over some government.",
+   "note": ""
+  },
+  "8:6:9:4": {
+   "he": "הוא שאמר הקב\"ה לאיוב המימיך צוית בקר ידעתה שחר מקומו כך הוא הכתיב במקרא ודריש כפל הלשון בקר ושחר וכן ה\"א יתירה של ידעתה אלא דה\"ק אם צוית להבקר וידעת להשחר שהוא האור להיות מקומו לבקר והוא היום וה\"א של ידעת גורע ומוסיף לתיבת שחר שלאחריו והוא מלשון ואת הנערים יודעתי אל מקום פלוני אלמני:",
+   "h": "ae0675f8",
+   "temple": "",
+   "note_required": false,
+   "en": "\"This is what the Holy One, blessed be He, said to Job: 'Have you ever in your days commanded the morning, have you made the dawn know its place?'\" (Job 38:12). So is the written text in Scripture; and he expounds the doubled expression \"morning\" and \"dawn,\" and likewise the superfluous <i>heh</i> of <i>yidda'tah</i>. Rather this is what it means: whether you commanded the morning and made the dawn – which is the light – know that its place is the morning, which is the day. And the <i>heh</i> of <i>yidda'tah</i> is removed and added to the following word \"dawn\"; and it is from the expression \"and I have directed (<i>yoda'ti</i>) the young men to such-and-such a place\" (1 Samuel 21:3).",
+   "note": ""
+  },
+  "8:6:9:5": {
+   "he": "<b>ידעת איזה מקומו וכו'.</b> זהו כעין דרשה אחרת וכלומר ויש לדרוש ג\"כ מלשון ידיעה אם ידעת היכן מקומו של האור הנגנז:",
+   "h": "460fa751",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Do you know where its place is, etc.?</b> – This is like another exposition: that is, one may also expound it from the expression of knowing – whether you know where the place of the hidden light is.",
+   "note": ""
+  },
+  "8:6:9:6": {
+   "he": "<b>אנא אמרית טעמא.</b> לדרשת ר\"י ור\"ל דלעיל דקבע לכל אחד ואחד תחומו שלא יהו מדיינין זע\"ז דלאו מפסוק דכתובים אנו צריכין ללמוד זה אלא מקרא הקודם בנביאים דכתיב יוצר אור וגו' משעה שיצאו ונבראו עשה שלום ביניהן וקבע לכל אחד ואחד תחומו:",
+   "h": "10e3cdfc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I said a reason.</b> – For the exposition of Rabbi Yoḥanan and Resh Lakish above, that He fixed for each one its domain so that they would not quarrel with each other: we do not need to learn this from a verse in the Writings, but from an earlier verse in the Prophets, for it is written \"who forms light,\" etc. (Isaiah 45:7): from the time they came forth and were created, He made peace between them and fixed for each one its domain.",
+   "note": ""
+  },
+  "8:6:10:1": {
+   "he": "<b>לדעת לעות וגו'.</b> ויעותו לשון עת היא:",
+   "h": "ebe2a690",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"To know how to sustain (<i>la'ut</i>),\" etc. (Isaiah 50:4).</b> – And <i>ye'utu</i> is an expression of \"time\" (<i>et</i>).",
+   "note": ""
+  },
+  "8:6:12:1": {
+   "he": "מקריב קמיה בוצינא היה מקרב עצמו להנר ומברך עליו:",
+   "h": "63c01492",
+   "temple": "",
+   "note_required": false,
+   "en": "He brought the lamp near before him: he would bring himself near to the lamp and bless over it.",
+   "note": ""
+  },
+  "8:6:12:2": {
+   "he": "<b>והתני ר' אושעיא וכו'.</b> דאפי' רואה מרחוק מברכין עליו:",
+   "h": "0f810de6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But Rabbi Oshaya taught, etc.</b> – That even if he sees from afar, one blesses over it.",
+   "note": ""
+  },
+  "8:7:1:1": {
+   "he": "מתני' <b>מי שאכל ושכח ולא בירך וכו'.</b> בשכח דוקא הוא דפליגי אבל במזיד דברי הכל יחזור למקומו ויברך:",
+   "h": "dc910d3b",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One who ate and forgot and did not bless, etc.</b> – They disagree specifically when he forgot; but deliberately, according to all, he must return to his place and bless.",
+   "note": ""
+  },
+  "8:7:1:2": {
+   "he": "<b>עד שיתעכל המזון שבמעיו.</b> כל זמן שאינו רעב מחמת אותה האכילה הוא סימן שלא נתעכל המזון:",
+   "h": "78b4bce1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Until the food in his bowels is digested.</b> – As long as he is not hungry because of that eating, it is a sign that the food has not been digested.",
+   "note": ""
+  },
+  "8:7:2:1": {
+   "he": "גמ' <b>אילו פועל עושה בראש הדקל.</b> כלומר אלו פועל שאכל ושכח ולא בירך ועלה לראש הדקל או לתוך הבור לעשות מלאכתו שמא מטריחין אותו וה\"נ אין מטריחין אותו:",
+   "h": "4511fa11",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>If a laborer was working at the top of a palm.</b> – That is, if a laborer who ate and forgot and did not bless went up to the top of the palm or into the pit to do his work – would one trouble him? So too here, one does not trouble him.",
+   "note": ""
+  },
+  "8:8:1:1": {
+   "he": "מתני' <b>לאחר המזון.</b> בכל ימות השנה קאמר:",
+   "h": "9d05c38c",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>After the meal.</b> – It speaks of all the days of the year.",
+   "note": ""
+  },
+  "8:8:1:2": {
+   "he": "<b>עונין אמן אחר ישראל המברך.</b> ואע\"פ שלא שמע הזכרת השם אלא סוף הברכה דמסתמא לשמים בירך אבל לא אחר הכותי דשמא בירך להר גריזים. עד שישמע ממנו כל הברכה:",
+   "h": "4f375454",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One answers Amen after an Israelite who blesses.</b> – Even though he heard not the mention of the Name but only the end of the blessing, for presumably he blessed to Heaven. But not after a Samaritan, for perhaps he blessed to Mount Gerizim – until he hears from him the whole blessing.",
+   "note": ""
+  },
+  "8:8:2:1": {
+   "he": "גמ' <b>א\"ר בא על ידי שהיא ברכה קטנה וכו'.</b> טעמיה דב\"ש מפרש דחיישינן שמא ישכח לברכת הגפן שהיא קטנה וישתה בלא ברכה וכדאמר ר' בא לעיל בריש הפרק על הא דמקשו מכוס של קידוש אמתני' דהכא לב\"ש ומחלק דשאני הכא שהיא ברכה קטנה ברם הכא גבי קידוש וכו' כדלעיל ואגב מייתי ליה נמי כאן כדרך הש\"ס הזה:",
+   "h": "18fd2d39",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Rabbi Ba said: because it is a short blessing, etc.</b> – He explains the reason of Beit Shammai: we are concerned lest he forget the blessing of the vine, which is short, and drink without a blessing. And as Rabbi Ba said above at the beginning of the chapter regarding what they objected from the cup of Kiddush to the Mishnah here according to Beit Shammai, and distinguished: it is different here, for it is a short blessing; \"but here,\" regarding Kiddush, etc., as above. And incidentally he brings it here too, as is the way of this Talmud.",
+   "note": ""
+  },
+  "8:8:3:1": {
+   "he": "<b>לא כן תני.</b> בברייתא. והובאה גם לקמן בפ\"ק דמגילה שמע הברכה כולה ולא ענה אמן יצא ענה אמן ולא שמע הברכה כולה לא יצא וקס\"ד דבמתני' דהכא על מי שמחויב בברכה זו שענה אמן קתני והאיך יצא אם לא שמע הברכה כולה:",
+   "h": "5c5ecfaa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Is it not taught.</b> – In a baraita, which is also brought below in chapter one of Megillah: \"If he heard the whole blessing and did not answer Amen, he has fulfilled [his obligation]; if he answered Amen and did not hear the whole blessing, he has not fulfilled [it].\" And he assumed that the Mishnah here teaches about one obligated in this blessing who answered Amen; and how has he fulfilled [his obligation] if he did not hear the whole blessing?",
+   "note": ""
+  },
+  "8:8:3:2": {
+   "he": "<b>בשלא אכל עמהן כזית הכא מתניתא.</b> מתני' דהכא מיירי בשלא נתחייב בברכה שלא אכל עמהן כשיעור חיוב ברכה ואמן יכול הוא לענות אף שלא שמע אלא סוף הברכה:",
+   "h": "76171b85",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he did not eat an olive's [measure] with them – here is the Mishnah.</b> – The Mishnah here speaks of where he was not obligated in the blessing, for he did not eat with them the measure that obligates a blessing; and he can answer Amen even though he heard only the end of the blessing.",
+   "note": ""
+  },
+  "8:8:4:1": {
+   "he": "<b>תני שמע וכו'.</b> כמו גופא הוא גופא קתני בהאי ברייתא שמע וכו'. והוא הא דקאמרת שמע ולא ענה יצא דוקא שענה מיהת ראשי פרקים כדמפרש ר\"ז ששאל הי אינון ראשי פרקים וקאמר כגון הללויה וגו' זה צריך לענות אחר המברך ודקתני לא ענה יצא היינו שא\"צ לענות אחריו הכל כ\"א ראשי פרקים:",
+   "h": "6370d0ed",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught: he heard, etc.</b> – Like \"the matter itself\": the matter itself this baraita teaches, \"he heard,\" etc. And that is what you said, \"he heard and did not answer, he has fulfilled [his obligation]\" – specifically that he at any rate answered the beginnings of sections, as Rabbi Ze'ira explains, who asked what the beginnings of sections are, and says: for example, \"Hallelujah,\" etc. – this one must answer after the one who blesses. And what it teaches, \"he did not answer, he has fulfilled,\" is that he need not answer after him everything, only the beginnings of sections.",
+   "note": ""
+  },
+  "8:8:4:2": {
+   "he": "<b>מן מה.</b> דאנן רואין לגדולי החכמים שעושין כן כשעומדין בציבור בשעת ההלל אלו אומרין זה ראש הפסוק ברוך הבא ואלו אומרים אחריהן בשם ה' ואלו ואלו יוצאין י\"ח אע\"פ שלא אמרו הפסוק כולו הואיל ושמעו אלו מאלו:",
+   "h": "72b33c97",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From what.</b> – We see of the greatest Sages that they do so when they stand in the congregation at the time of Hallel: these say this, the beginning of the verse, \"Blessed is he who comes,\" and those say after them \"in the name of the Lord\" (Psalms 118:26); and both fulfill their obligation even though they did not say the whole verse, since they heard each other.",
+   "note": ""
+  },
+  "8:8:5:1": {
+   "he": "<b>ואינו אומר נברך שאכלנו.</b> דלא תימא הואיל ובר חיובא הוא אם אכל יכול הוא לברך עליהם ולומר נברך שאכלנו קמ\"ל דלא כדאמרי' לעיל בפ\"ג בהלכה ג' כל מצוה אף שאדם פטור ממנה עכשיו מוציא את הרבים י\"ח הואיל ובר חיובא הוא חוץ מברכת המזון:",
+   "h": "ef16cf53",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he does not say \"Let us bless, for we have eaten.\"</b> – Do not say: since he is one who is obligated, if he ate, he can bless over them and say \"Let us bless, for we have eaten.\" It teaches us that it is not so, as we said above in chapter three, halakha three: \"Every commandment, even if a person is exempt from it now, he fulfills the obligation of the many, since he is one who is obligated – except for the Grace after Meals.\"",
+   "note": ""
+  },
+  "8:8:6:1": {
+   "he": "<b>אמן יתומה.</b> לקמן מפרש לה:",
+   "h": "061e2c5d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>An orphaned Amen.</b> – Explained below.",
+   "note": ""
+  },
+  "8:8:6:2": {
+   "he": "<b>ולא אמן קטופה.</b> שמחסר קריאת הנו\"ן שאינו מוציאה בפה שתהא ניכרת:",
+   "h": "28e88ead",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Nor a truncated Amen.</b> – That he omits the pronunciation of the <i>nun</i> and does not bring it out with his mouth so that it is recognizable.",
+   "note": ""
+  },
+  "8:8:6:3": {
+   "he": "<b>ולא אמן חטופה.</b> שחוטף המלה ואומר במהירות:",
+   "h": "09c70cb7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Nor a snatched Amen.</b> – That he snatches the word and says it quickly.",
+   "note": ""
+  },
+  "8:8:6:4": {
+   "he": "<b>דין דחייב למיברכה והוא ענה ולא ידע וכו'.</b> כצ\"ל וכן הוא בסוכה ובמגילה:",
+   "h": "45c6176c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who is obligated to bless, and he answered and did not know, etc.</b> – So one should read, and so it is in Sukkah and in Megillah.",
+   "note": ""
+  },
+  "8:8:6:5": {
+   "he": "זה שהוא חייב איזה ברכה והוא עונה אמן ואינו יודע על מה הוא עונה שלא שמע הברכה אלא שמע שעונים אמן ועונה עמהם זו היא אמן יתומה. תנא. בתוספתא בפ\"ה. גוי שבירך את השם. כן צ\"ל גוי המברך בשם עונין אחריו אמן כותי המברך בשם אין עונין אחריו אמן וכן הוא בסוכה פ\"ג ובמגילה פ\"ב ויש שם חסרון בספרי הדפוס והכי איתא התם:",
+   "h": "21cfada1",
+   "temple": "",
+   "note_required": false,
+   "en": "This one who is obligated in some blessing and answers Amen and does not know to what he is answering, for he did not hear the blessing but heard that they are answering Amen and answers with them – this is an orphaned Amen. \"It is taught\": in the Tosefta, chapter five. \"A gentile who blessed the Name\" – so one should read: \"a gentile who blesses with the Name, one answers Amen after him; a Samaritan who blesses with the Name, one does not answer Amen after him.\" And so it is in Sukkah, chapter three, and in Megillah, chapter two; and there is something missing there in the printed books, and so it is there.",
+   "note": ""
+  },
+  "8:8:7:1": {
+   "he": "<b>דכתיב ברוך תהיה מכל העמים.</b> אפי' אם העמים יברכו אותך תחול עליך הברכה:",
+   "h": "ac7e943d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For it is written \"You shall be blessed above all peoples\" (Deuteronomy 7:14).</b> – Even if the peoples bless you, the blessing will rest upon you.",
+   "note": ""
+  },
+  "8:8:7:2": {
+   "he": "הדרן עלך אלו דברים",
+   "h": "a204e5dd",
+   "temple": "",
+   "note_required": false,
+   "en": "We return to you, chapter \"These are the matters.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}

@@ -1,0 +1,852 @@
+{
+ "work": "penei-moshe",
+ "masechet": "berakhot",
+ "perek": 7,
+ "teil": 1,
+ "template": {
+  "stand": "46ea107a",
+  "created": "2026-12-22",
+  "halakhot": [
+   "7:1",
+   "7:2"
+  ],
+  "comments": 103,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Berakhot",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "7:1:1:1": {
+   "he": "מתני' <b>שלשה שאכלו כאחת.</b> שישבו לאכול כאחת:",
+   "h": "cdc0f6bf",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Three who ate together.</b> – Who sat down to eat together.",
+   "note": ""
+  },
+  "7:1:1:2": {
+   "he": "<b>חייבין לזמן.</b> להזדמן יחד ולברך בלשון רבים נברך שאכלנו משלו:",
+   "h": "b01004fc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Are obligated to make a <i>zimmun</i>.</b> – To join together and bless in the plural: \"Let us bless Him of whose [food] we have eaten.\"",
+   "note": ""
+  },
+  "7:1:1:3": {
+   "he": "<b>דמאי.</b> פירות עמי הארץ קרוים דמאי כלומר דא מאי מעושרין הן אי לא לפי שהן חשודין על המעשרות ואסרו חכמים לאכול מפיריתיהן עד שיעשר ואם אכל ולא עישר מברך עליו ולא הוי מצוה הבאה בעבירה משום דרוב עמי הארץ מעשרין הם:",
+   "h": "5911c4c2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Demai</i>.</b> – The produce of the unlearned (<i>amei ha-aretz</i>) is called <i>demai</i>, that is, <i>da mai</i> – \"is it tithed or not?\" – because they are suspected regarding tithes; and the Sages forbade eating of their produce until one tithes it. And if one ate and did not tithe, one blesses over it, and it is not a commandment fulfilled through a transgression, since most of the unlearned do tithe.",
+   "note": ""
+  },
+  "7:1:1:4": {
+   "he": "<b>ומעשר ראשון שניטלה תרומתו.</b> כלומר שלא ניטלה אלא תרומתו והיא תרומת מעשר ואע\"פ שלא ניטלה ממנו תרומה גדולה וכגון בן לוי שהקדים את הכהן ולקח המעשר בשבלים קודם שחלה עליו רשות הכהן ליקח תרומה גדולה אחד מחמשים ונמצא תרומה גדולה של כהן בתוך המעשר הזה אחד מחמשים שבו מלבד תרומת מעשר שעל הלוי להפריש אחד מעשרה ואשמועינן מתני' דהכא דפטור הלוי בכה\"ג מלהפריש תרומה גדולה דכתיב והרמותם ממנו תרומת ה' מעשר מן המעשר. מעשר מן המעשר אמרתי לך ולא תרומה גדולה ותרומת מעשר מן המעשר ודרשינן האי מיעוטא להיכא שהקדימו בשבלים שעדיין לא הוקבע לתרומה:",
+   "h": "ce8563ef",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And first tithe whose <i>terumah</i> was taken.</b> – That is, only its <i>terumah</i> was taken – the <i>terumat ma'aser</i> – even though the great <i>terumah</i> (<i>terumah gedolah</i>) was not taken from it. For example, a Levite who preceded the priest and took the tithe while still in the ears, before the priest's right to take the great <i>terumah</i>, one in fifty, applied to it; so that within this tithe there is the priest's great <i>terumah</i>, one fiftieth of it, besides the <i>terumat ma'aser</i> which the Levite must separate, one in ten. And our Mishnah teaches us that in such a case the Levite is exempt from separating the great <i>terumah</i>, for it is written \"and you shall set apart from it a gift for the Lord, a tithe of the tithe\" (Numbers 18:26): \"a tithe of the tithe\" I told you, and not the great <i>terumah</i> and the <i>terumat ma'aser</i> from the tithe. And we expound this limitation for where they preceded while in the ears, when it had not yet become liable to <i>terumah</i>.",
+   "note": ""
+  },
+  "7:1:1:5": {
+   "he": "<b>ומעשר שני והקדש שנפדו.</b> וכגון שנתן את הקרן ולא נתן את החומש שהבעלים הפודין מוסיפין חומש וקמ\"ל דאין החומש מעכב ובכל הני אשמועינן דאע\"ג דדמו לאיסור אין כאן ברכה בעבירה כיון דבדיעבד מהני:",
+   "h": "f526b901",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And second tithe and consecrated property (<i>hekdesh</i>) that were redeemed.</b> – For example, he gave the principal but did not give the fifth; for owners who redeem add a fifth, and it teaches us that the fifth is not indispensable. And in all these it teaches us that although they resemble something forbidden, there is no blessing through transgression here, since after the fact it is effective.",
+   "note": ""
+  },
+  "7:1:1:6": {
+   "he": "<b>והשמש שאכל כזית.</b> מהו דתימא כיון שהשמש אין לו קביעות קמ\"ל דאפ\"ה מזמנין עליו. והכותי. הן מן האומות שהביא מלך אשור מכותא ומשאר ארצות והושיב' בערי שומרון ונתגיירו מאימת אריות שהיו אוכלים בהם כמפורש במלכים והיו שומרים תורה שבכתב וכל מצוה שהחזיקו בה היו יותר מדקדקים מישראל לפיכך היו מאמינים אותם בקצת המצות עד שבדקו אחריהם ומצאו להם דמות יונה בראש הר גריזים שהיו עובדים אותה ומאז עשאום כנכרים גמורים לכל דבריהם והלכך האידנא אין מזמנין על הכותי:",
+   "h": "779bdc5c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the attendant who ate an olive's [measure].</b> – You might have said that since the attendant has no fixed [place], [he is not counted]; it teaches us that nevertheless one makes a <i>zimmun</i> with him. \"And the Samaritan\" (<i>Kuti</i>): they are from the nations that the king of Assyria brought from Kutha and other lands and settled in the cities of Samaria, and they converted out of fear of the lions that were devouring them, as explained in Kings (2 Kings 17:24–28). They kept the Written Torah, and every commandment they held to they observed more scrupulously than Israel; therefore they trusted them regarding some commandments, until they investigated them and found that they had the image of a dove on the top of Mount Gerizim which they worshipped. From then on they made them like full gentiles in all their matters; therefore nowadays one does not make a <i>zimmun</i> with a Samaritan.",
+   "note": ""
+  },
+  "7:1:1:7": {
+   "he": "<b>אבל אכל טבל.</b> דגן שלא ניטלה תרומה ומעשרות קרוי טבל ופירושו טבל טב לא ובטבל דאורייתא לא איצטריך לאשמועינן אלא הב\"ע בטבל דרבנן וכגון שזרעו בעציץ שאינו נקוב דמן התורה אינו חייב אלא דומיא דהיוצא השדה וקמ\"ל דאע\"ג שאינו טבל אלא מדרבנן אין מזמנין עליו:",
+   "h": "a1bc1a97",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But if one ate <i>tevel</i>.</b> – Grain from which <i>terumah</i> and tithes have not been taken is called <i>tevel</i>, and its explanation is <i>tevel</i> – <i>tov lo</i>, \"not good.\" It did not need to teach us about <i>tevel</i> by Torah law; rather we are dealing here with <i>tevel</i> by rabbinic law, for example where one sowed in an unperforated pot, which by the Torah is not obligated, only [produce] like that which comes out of the field (compare Deuteronomy 14:22). And it teaches us that although it is <i>tevel</i> only by rabbinic law, one does not make a <i>zimmun</i> over it.",
+   "note": ""
+  },
+  "7:1:1:8": {
+   "he": "<b>ומעשר ראשון שלא ניטלה תרומתו.</b> כלומר שלא ניטלה ממנו תרומה גדולה ואע\"פ שניטלה ממנו תרומת מעשר וברישא קרי ליה ניטלה תרומתו התם שהקדימו בשבלים כדפרישית ומשום דלא חלה עליו חיוב תרומה גדולה קרי ניטלה תרומתו והכא בסיפא מיירי כגון שהקדימו הלוי לכהן לאחר שנתמרח בכרי שכבר הוקבע לתרומה מן התורה והוא נטל המעשר ראשון בתחילה קודם שהופרש ממנו תרומה גדולה והלכך קרי ליה הכא שלא ניטלה תרומתו לפי שיש בו אחד מחמשים הראוי לתרומה גדולה לכהן ואע\"פ שהפריש ממנו תרומת מעשר אין מזמנין עליו:",
+   "h": "9d88b0b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And first tithe whose <i>terumah</i> was not taken.</b> – That is, the great <i>terumah</i> was not taken from it, even though the <i>terumat ma'aser</i> was taken from it. And in the first clause it calls it \"whose <i>terumah</i> was taken\": there it is where they preceded while in the ears, as I explained, and because the obligation of great <i>terumah</i> did not apply to it, it calls it \"whose <i>terumah</i> was taken.\" But here in the last clause it speaks of where the Levite preceded the priest after [the grain] was smoothed in the heap, when it had already become liable to <i>terumah</i> by Torah law, and he took the first tithe at the start before the great <i>terumah</i> was separated from it. Therefore it calls it here \"whose <i>terumah</i> was not taken,\" because there is in it one fiftieth fit for the priest's great <i>terumah</i>; and although he separated <i>terumat ma'aser</i> from it, one does not make a <i>zimmun</i> over it.",
+   "note": ""
+  },
+  "7:1:1:9": {
+   "he": "<b>ומעשר שני והקדש שלא נפדו.</b> אם לא נפדה כלל מילתא דפשיטא היא ולא איצטריך למיתני אלא הב\"ע שנפדו ולא נפדו כהלכתן ומעשר שני כגון שפדאו בגרוטות של כסף או במטבע אסימון שאין עליו צורה ורחמנא אמר וצרת הכסף בדבר שיש בו צורה:",
+   "h": "2a08e158",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And second tithe and <i>hekdesh</i> that were not redeemed.</b> – If it was not redeemed at all, it is obvious and need not be taught; rather we are dealing here with where they were redeemed but not redeemed properly. Second tithe, for example, where he redeemed it with pieces of silver or with an unstamped coin that has no image; and the Merciful One said \"and bind up (<i>ve-tzarta</i>) the money\" (Deuteronomy 14:25) – with something that has an image (<i>tzurah</i>).",
+   "note": ""
+  },
+  "7:1:1:10": {
+   "he": "<b>והקדש.</b> כגון שחללו על גבי קרקע וכתיב את הכסף:",
+   "h": "01fd1c04",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And <i>hekdesh</i>.</b> – For example, where he transferred its sanctity onto land, and it is written \"the money\" (Leviticus 27:19).",
+   "note": "<i>Hekdesh</i> is property consecrated to the Temple treasury (<i>bedek ha-bayit</i>, the upkeep of the House). It may be redeemed for ordinary use: the redeemer pays its value into the Temple treasury, and an owner who redeems his own consecration adds a fifth (Leviticus 27:15, 19). Because the verse speaks of \"money\" – \"he shall add a fifth of the money of its valuation\" – redemption must be with money or movable property and not by transferring the sanctity onto land. Food that was consecrated and not properly redeemed is still Temple property, and eating it is <i>me'ilah</i>; therefore one cannot join a <i>zimmun</i> over it, whereas one who redeemed it but did not yet pay the fifth has validly redeemed it, the fifth being only an additional debt."
+  },
+  "7:1:1:11": {
+   "he": "<b>והשמש שאכל פחות מכזית.</b> משנה שאינה צריכה היא אלא איידי דהדר לרוב השנוים לצורך הדר נמי להא:",
+   "h": "e8f6f417",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the attendant who ate less than an olive's [measure].</b> – It is an unnecessary Mishnah, but since it returned to most of the cases for the sake of [contrast], it returned to this as well.",
+   "note": ""
+  },
+  "7:1:1:12": {
+   "he": "<b>והנכרי.</b> בגר שמל ולא טבל מיירי ואשמועינן דכל כמה דלא טביל נכרי גמור הוא דלעולם אינו גר עד שימול ויטבול:",
+   "h": "81872353",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the gentile.</b> – It speaks of a convert who was circumcised but did not immerse, and it teaches us that as long as he has not immersed he is a full gentile, for he is never a convert until he is circumcised and immerses.",
+   "note": ""
+  },
+  "7:1:2:1": {
+   "he": "גמ' <b>הכא איתמר אין רשאין ליחלק.</b> במתני' לקמן בפרקין קתני שלשה שאכלו כאחת אינן רשאין ליחלק דמשמע שאין רשאין ליחלק אחר שכבר גמרו אכילתן כאחת ובאים לברך אז אינם יכולים לחלק אבל אם לא גמרו כאחת אלא אחד מהן גמר מקודם לחביריו יכול הוא לברך בפני עצמו:",
+   "h": "2b930480",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Here it was said \"they are not permitted to separate.\"</b> – In the Mishnah below in our chapter it teaches \"three who ate together are not permitted to separate,\" implying that they are not permitted to separate after they have already finished their eating together and come to bless; then they cannot separate. But if they did not finish together, but one of them finished before his companions, he may bless by himself.",
+   "note": ""
+  },
+  "7:1:2:2": {
+   "he": "<b>והכא איתמר חייבין לזמן.</b> דמשמע משישבו לאכול כאחת חל עליהם חובת זימון ולעולם חייבין הן לזמן ואף אם גמר אחד מהן מקודם אינו יכול לברך בפני עצמו וקשיין אהדדי:",
+   "h": "6cf385a8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And here it was said \"they are obligated to make a <i>zimmun</i>.\"</b> – Implying that once they sat down to eat together, the obligation of <i>zimmun</i> applies to them, and they are always obligated to make a <i>zimmun</i>; and even if one of them finished before, he cannot bless by himself. And they contradict each other.",
+   "note": ""
+  },
+  "7:1:2:3": {
+   "he": "<b>כאן בתחילה כאן בסוף.</b> מתני' דהכא בתחלה מיירי ומתני' דלקמן בסוף הוא דמיירי ופליגי תרין אמוראין בפירושא דמילתיה דשמואל:",
+   "h": "80342803",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here at the beginning, here at the end.</b> – The Mishnah here speaks of the beginning, and the Mishnah below speaks of the end. And two Amoraim disagree in the explanation of Shmuel's statement.",
+   "note": ""
+  },
+  "7:1:2:4": {
+   "he": "<b>חד אמר נתנו דעת לאכול זהו בתחלה.</b> וה\"ק מתני' דהכא בשנתנו דעתם בתחלת אכילה לאכול ביחד בכה\"ג חל עליהם חובת זימון לעולם אע\"פ שלא גמרו אכילתן ביחד:",
+   "h": "84eb91fa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One said: they set their minds to eat – this is \"at the beginning.\"</b> – And this is what the Mishnah here means: when they set their minds at the beginning of eating to eat together, in such a case the obligation of <i>zimmun</i> always applies to them, even though they did not finish their eating together.",
+   "note": ""
+  },
+  "7:1:2:5": {
+   "he": "<b>אכלו כזית זהו בסוף.</b> כלומר מתני' דלקמן איירי בשהתחילו לאכול כאחת אלא אחר שאכל א' או שנים מהן כזית בא השלישי לאכול עמהן ובהא בעינן דוקא אם גמרו אכילתן כאחת דאז אינן רשאין ליחלק:",
+   "h": "e05f8406",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They ate an olive's [measure] – this is \"at the end.\"</b> – That is, the Mishnah below speaks of where they began to eat [not] together, but after one or two of them ate an olive's [measure], the third came to eat with them. And in this we require specifically that they finished their eating together, for then they are not permitted to separate.",
+   "note": ""
+  },
+  "7:1:2:6": {
+   "he": "<b>וחרנא.</b> ואידך אמר דאף אם אכל אחד או שנים מהן כזית ואח\"כ בא השלישי זהו ג\"כ נקרא בתחלה כיון שעיקר הסעודה אוכלין כאחת וחל עליהם חובת זימון ואינן רשאין לגמור סעודתן זה בלא זה:",
+   "h": "0b3f5b95",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the other.</b> – And the other said: even if one or two of them ate an olive's [measure] and afterwards the third came, this too is called \"at the beginning,\" since they eat the main part of the meal together; the obligation of <i>zimmun</i> applies to them, and they are not permitted to finish their meal one without the other.",
+   "note": ""
+  },
+  "7:1:2:7": {
+   "he": "<b>גמרו אכילתן זהו בסוף.</b> כלומר לא נקרא בסוף לענין שאין אחד מהן יכול לברך בפני עצמו אלא אחר שכבר גמרו דוקא אבל לא מקודם שגמרו היינו דוקא אם לא אכלו כל הסעודה כאחת כי אם גמר אכילתן היתה כאחת ובהא הוא דתנינן לקמן דשוב אינן רשאין ליחלק והיינו אחר שגמרו דוקא אבל מקודם יכולין ליחלק זה מזה דכיון שלא אכלו בתחלה כאחת לא חל עליהן חובת זימון ולומר שאינן יכולין ליחלק אף על פי שעדיין לא גמרו:",
+   "h": "75e45ab5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They finished their eating – this is \"at the end.\"</b> – That is, it is called \"at the end,\" regarding [the rule] that none of them can bless by himself only after they have already finished, specifically; but not before they finished – that is, specifically if they did not eat the whole meal together, but the end of their eating was together. And in this we learned below that they are no longer permitted to separate, that is, specifically after they finished; but before that they may separate from one another, for since they did not eat together at the beginning, the obligation of <i>zimmun</i> did not apply to them so as to say that they cannot separate even though they have not yet finished.",
+   "note": ""
+  },
+  "7:1:3:1": {
+   "he": "<b>שלשה חובה.</b> מילתא באנפי נפשה היא ודינא קמ\"ל דזימון בשלשה חובה הוא ובשנים רשות הוא ואם רצו לזמן מזמנין:",
+   "h": "666cb911",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Three is an obligation.</b> – It is a matter by itself, and it teaches us a law: <i>zimmun</i> with three is an obligation, and with two it is optional; if they want to make a <i>zimmun</i>, they may.",
+   "note": ""
+  },
+  "7:1:3:2": {
+   "he": "<b>אני אין לי אלא משנה.</b> כלומר מן המשנה שמענו דלא היא כדקאמרת דשנים רשות דהא דקתני שלשה שאכלו וכו' ומשמע דוקא שלשה הא שנים לא:",
+   "h": "e9509f3c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I have only the Mishnah.</b> – That is, from the Mishnah we heard that it is not as you say, that two is optional; for it teaches \"three who ate,\" etc., implying specifically three, but not two.",
+   "note": ""
+  },
+  "7:1:3:3": {
+   "he": "<b>רבנן דהכא כדעתון ורבנן דהתם כדעתון.</b> ומפרש הש\"ס דכלהו לשיטתייהו אזלי רבנן דהכא והיינו ר' ייסא דהשיב לר' זעירא דדייקינן מן המשנה שלשה דייקא אבל שנים אין מזמנין לשיטת רבנן דהכא הוא והיינו ר' יוחנן וריש לקיש דהם רבנן דא\"י וסבירא להו לקמן דכל היכא דתני במתני' שלשה בדוקא הוא ורבנן דהתם והיינו ר' אבא ור\"ז שעלו מבבל לשיטתייהו דרבנן דהתם אזלי והיינו שמואל דלקמיה:",
+   "h": "fdba006b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Rabbis here according to their view, and the Rabbis there according to their view.</b> – And the Talmud explains that all of them follow their own positions. The Rabbis here – that is, Rabbi Yasa, who answered Rabbi Ze'ira that we infer from the Mishnah \"three\" specifically, but two do not make a <i>zimmun</i> – follow the position of the Rabbis here, that is, Rabbi Yoḥanan and Resh Lakish, who are the Rabbis of the Land of Israel and hold below that wherever the Mishnah teaches \"three,\" it is specific. And the Rabbis there – that is, Rabbi Abba and Rabbi Ze'ira, who came up from Babylonia – follow the position of the Rabbis there, that is, Shmuel, below.",
+   "note": ""
+  },
+  "7:1:3:4": {
+   "he": "<b>שמואל אמר.</b> דאמר שמואל בפ\"ק דסנהדרין בהלכה א' שנים שדנו דיניהן דין והא דקתני במתני' התם דיני ממונות בשלשה היינו לכתחילה אבל בדיעבד אפי'. שנים שדנו דיניהם דין וה\"ה הכא דלכתחילה קתני במתני' דשלשה בעינן לזימון ואז חובה עליהן אבל בדיעבד אפי' שנים אם רוצין לזמן מזמנין:",
+   "h": "2314b2dd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Shmuel said.</b> – For Shmuel said in chapter one of Sanhedrin, halakha one: \"two who judged, their judgment is a judgment\"; and what the Mishnah teaches there, \"monetary cases by three,\" is in the first place, but after the fact, even two who judged, their judgment is a judgment. And the same applies here: the Mishnah teaches in the first place that we require three for <i>zimmun</i>, and then it is an obligation for them; but after the fact, even two, if they want to make a <i>zimmun</i>, may.",
+   "note": ""
+  },
+  "7:1:3:5": {
+   "he": "<b>ר' יוחנן ור\"ל תרויהון אמרי.</b> התם אפי' שנים שדנו כלו' אפי' בדיעבד שכבר דני אין דיניהן דין דשלשה דקתני במתני' התם בדוקא וה\"נ שלשה דוקא אבל שנים אפי' אם רצו לזמן אין מזמנין:",
+   "h": "7b899157",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yoḥanan and Resh Lakish both say.</b> – There: even two who judged – that is, even after the fact, when they have already judged – their judgment is not a judgment, for the \"three\" that the Mishnah there teaches is specific. And so too here, three specifically; but two, even if they want to make a <i>zimmun</i>, do not.",
+   "note": ""
+  },
+  "7:1:4:1": {
+   "he": "<b>שלשה שאכלו זה בפני עצמו וכו' ונתערבו.</b> כלומר שכל אחד מהשלשה אכלו בחבורה אחת וכדמפרש רב חסדא והן שבאו משלשה חבורות ועכשיו נתערבו יחד אלו השלשה שבאו מן החבורות ונעשו חבורה אחרת משלשה חייבין הן לזמן:",
+   "h": "8deb238a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Three who ate, this one by himself, etc., and then mixed.</b> – That is, each of the three ate in a group, as Rav Ḥisda explains, \"provided that they came from three groups\"; and now these three who came from the groups mixed together and became another group of three: they are obligated to make a <i>zimmun</i>.",
+   "note": ""
+  },
+  "7:1:4:2": {
+   "he": "<b>על דעתיה דרבי זעירא וחבורתיה והן שאכלו שלשה כאחת.</b> כלומר משום דרב חסדא סתמא קאמר הלכך מסיים הש\"ס דעל דעתיה דר' זעירא וחברותיה דלעיל והיינו ר' ייסא דהשיב לו דשלשה דמתני' דוקא הוא וא\"כ חבורות דקאמר רב חסדא נמי הכי הוו דדוקא שבאו מחבורות של שלשה שלשה שאכלו כאחת דהואיל ונתחייבו בזימון בשעה שאכלו ג' כאחת הלכך כשעמד אחד מכל חבורה ונצטרפו לחבורה אחת חייבין הן לזמן לפי שכבר הוקבעו בחובת זימון בתחלה:",
+   "h": "a474aa8b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to the view of Rabbi Ze'ira and his group: provided that three ate together.</b> – That is, because Rav Ḥisda spoke without qualification, the Talmud concludes that according to the view of Rabbi Ze'ira and his group above – that is, Rabbi Yasa, who answered him that the \"three\" of the Mishnah is specific – the \"groups\" Rav Ḥisda speaks of are likewise so: specifically that they came from groups of three, three who ate together. For since they became obligated in <i>zimmun</i> when three ate together, therefore when one rose from each group and they joined into one group, they are obligated to make a <i>zimmun</i>, for they were already fixed in the obligation of <i>zimmun</i> at the start.",
+   "note": ""
+  },
+  "7:1:4:3": {
+   "he": "<b>ר' יונה על הדא דר' הונא.</b> כלומר ר' יונה אמר על הדא דקאמר רב הונא בדין הזימון למדין אנו מזה גם למקום אחר לדין הזייה דמי חטאת:",
+   "h": "74ebd165",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yona on this [statement] of Rav Huna.</b> – That is, Rabbi Yona said about this, which Rav Huna said concerning the law of <i>zimmun</i>: we learn from it also for another place, for the law of sprinkling the water of purification (<i>mei ḥattat</i>).",
+   "note": ""
+  },
+  "7:1:4:4": {
+   "he": "<b>הטביל שלשה איזובות.</b> בפ' י\"א דפרה תנן מצות אזוב שלשה קלחים ובהם שלשה גבעולים. כלומר שלשה שרשים ובהן ג' גבעולים גבעול לכל קלח דילפינן לקיחה לקיחה מאגודת אזוב דפסח מצרים מה להלן שלשה דאין אגודה פחות משלשה אף כאן שלשה. והשתא קאמר דאם הטביל שלשה אגודות של אזוב לכל אחד בפני עצמו כדי להזות בהן:",
+   "h": "9cf99f60",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He dipped three [stalks of] hyssop.</b> – In chapter eleven of Parah we learned: \"The commandment of hyssop is three stems with three stalks on them\"; that is, three roots with three stalks, a stalk for each stem. For we learn \"taking\" [in Numbers 19:18] from \"taking\" [in Exodus 12:22] from the bunch of hyssop of the Passover in Egypt: just as there, three, for a bunch is not less than three, so too here, three. And now he says: if he dipped three bunches of hyssop, each one by itself, in order to sprinkle with them –",
+   "note": "The hyssop is the instrument for sprinkling the water of the red heifer: \"a pure person shall take hyssop and dip it in the water and sprinkle it on the tent and on all the vessels and on the persons\" (Numbers 19:18). That water, mixed with the ashes of the heifer burned on the Mount of Olives opposite the Sanctuary, was the only means of removing corpse impurity, without which no one could enter the Temple Courtyard or eat sacred food. Mishnah Parah 11:9 requires three stems for the bunch, learned from the \"bunch of hyssop\" used to put the blood of the first Passover offering on the doorposts (Exodus 12:22). Rabbi Yona asks whether stems that were each dipped in separate bunches and then gathered into a new bunch may be used without dipping again – the same question as three people from separate meals joining for a <i>zimmun</i>."
+  },
+  "7:1:4:5": {
+   "he": "<b>ונתערבו.</b> מאלו הג' אגודות נלקחו מכל אגודה ואגודה אחת מהן ונצטרפו לאגודה אחת מזה בהן ואינו צריך להטביל במי חטאת פעם שניה לפי שכבר ראוין להזייה הן מטבילה הראשונה:",
+   "h": "e156eaf2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they were mixed.</b> – From these three bunches one was taken from each bunch, and they were joined into one bunch: he may sprinkle with them, and he need not dip in the water of purification a second time, for they are already fit for sprinkling from the first dipping.",
+   "note": ""
+  },
+  "7:1:4:6": {
+   "he": "<b>רב חסדא וכו'.</b> וכלומר ולרב חסדא בעינן שיהו באין מג' אגודות ולדעתיה דר\"ז וחבורתי' שיהא בכל אגודה ואגודה שלשה גבעולין והוא שהטבילן בראשונה כאחת דאז נראו כבר להזייה וכמו דאמרינן לענין חובת זימון וה\"ה דילפינן למצות הזייה באזוב:",
+   "h": "2bf0acb2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rav Ḥisda, etc.</b> – That is, according to Rav Ḥisda we require that they come from three bunches; and according to the view of Rabbi Ze'ira and his group, that in each bunch there be three stalks, and that he dipped them at first together, for then they were already fit for sprinkling – as we say regarding the obligation of <i>zimmun</i>. And the same applies: we learn it for the commandment of sprinkling with hyssop.",
+   "note": ""
+  },
+  "7:1:4:7": {
+   "he": "<b>אין תימר אין למדין אזוב מברכה.</b> כלומר וכי תימא דמה ענין דין מצות אזוב ללמוד מברכות הזימון:",
+   "h": "f6cb81cf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If you say: one does not learn hyssop from blessing.</b> – That is, and if you should say: what has the law of the commandment of hyssop to do with learning from the blessings of <i>zimmun</i>?",
+   "note": ""
+  },
+  "7:1:4:8": {
+   "he": "<b>ואנן חזינן.</b> כלומר הא לאיי דילפינן אזוב מברכה דהא אנן חזינן דרבנן קיימין בדין דסוכה וילפין מדין טיט הנרוק בדין המקוה כדלקמיה:",
+   "h": "342125cf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And we see.</b> – That is, this is not a [difficulty], that we learn hyssop from blessing; for we see that the Rabbis deal with a law of sukkah and learn it from the law of soft mud in the law of the <i>mikveh</i>, as follows.",
+   "note": ""
+  },
+  "7:1:4:9": {
+   "he": "<b>כהאי דתנינן תמן.</b> בפ' קמא דסוכה הרחיק את הסיכוך מן הדפנות ג' טפחם פסולה דאויר פוסל בשלשה הא פחות מכאן כשירה דאמרינן לבוד ומצטרף האויר ג\"כ לשיעור הסוכה:",
+   "h": "ca030ae3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like what we learned there.</b> – In chapter one of Sukkah: \"If he distanced the roofing from the walls by three handbreadths, it is invalid,\" for air invalidates at three; hence less than this it is valid, for we say <i>lavud</i> (it is considered joined), and the air also joins for the measure of the sukkah.",
+   "note": ""
+  },
+  "7:1:4:10": {
+   "he": "<b>מהו לישן תחתיו.</b> ומיבעיא לן התם מהו לישן תחתיו מי אמרינן מכיון דמצטרף לשיעור סוכה מותר לישן תחתיו או לא:",
+   "h": "7776dfc8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>May one sleep under it?</b> – And we ask there: may one sleep under it? Do we say that since it joins for the measure of the sukkah one may sleep under it, or not?",
+   "note": ""
+  },
+  "7:1:4:11": {
+   "he": "<b>התיב.</b> והשיב ר' יצחק בן אלישב הרי טיט הנרוק שהוא רך וראוי להריקו מכלי אל כלי דמשלים במקוה לארבעים סאה ואפ\"ה אין מטבילין בו כדתנן בפ\"ז דמקואות אלו מעלין את המקוה שמשלימין לשיעור המקוה השלג והברד והגליד והכפור והמלח וטיט הנרוק וקתני דמשלימין הן אבל הטובל בהן לא עלתה לו טבילה:",
+   "h": "d412addb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He answered.</b> – And Rabbi Yitzḥak ben Elyashiv answered: behold, soft mud, which is soft and can be poured from vessel to vessel, completes a <i>mikveh</i> to forty <i>se'ah</i>, and nevertheless one does not immerse in it, as we learned in chapter seven of Mikva'ot: \"These raise the <i>mikveh</i>,\" that they complete the measure of the <i>mikveh</i>: \"snow, hail, frost, ice, salt and soft mud.\" And it teaches that they complete, but one who immerses in them – his immersion is not valid.",
+   "note": ""
+  },
+  "7:1:4:12": {
+   "he": "<b>אף הכא.</b> באויר פחות מג' משלים הוא לשיעור הסוכה אבל אין ישינים תחתיו אלמא דילפינן מצות סוכה מדין טבילת מקוה וה\"ה דילפינן מצות טבילה באזוב מדין דהכא בברכה. וביקש אחד מהן לילך לו. והרי הוא נתחייב בזימון:",
+   "h": "e8f1cd22",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So too here.</b> – Air less than three [handbreadths] completes the measure of the sukkah, but one does not sleep under it. Hence we learn the commandment of sukkah from the law of immersion in a <i>mikveh</i>; and likewise we learn the commandment of dipping hyssop from the law here regarding blessing. \"And one of them wished to go away\": but he has become obligated in <i>zimmun</i>.",
+   "note": ""
+  },
+  "7:1:5:1": {
+   "he": "<b>יברך ברכה ראשונה.</b> ואח\"כ ילך לו ופליגי מה היא הברכה ראשונה. דבית רב אמרי זו ברכת הזימון. נברך שאכלנו משלו ואחר שיאמרו לזה יכול הוא לילך לדרכו:",
+   "h": "854d0122",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He blesses the first blessing.</b> – And afterwards he goes away. And they disagree about what the first blessing is. The school of Rav say: this is the blessing of <i>zimmun</i>, \"Let us bless Him of whose [food] we have eaten\"; and after they say it to him, he may go on his way.",
+   "note": ""
+  },
+  "7:1:5:2": {
+   "he": "<b>זו הזן את הכל.</b> וצריך שישב עד שיאמר כל ברכת הזן ואח\"כ ילך לו וכן רבי חלבו בשם רב קאמר כר' זעירא:",
+   "h": "c53f53d9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This is \"who feeds all.\"</b> – And he must sit until he says the whole blessing \"who feeds,\" and afterwards go away. And likewise Rabbi Ḥelbo in the name of Rav says like Rabbi Ze'ira.",
+   "note": ""
+  },
+  "7:1:5:3": {
+   "he": "<b>התיב רב ששת.</b> על דבית רב דקאמרי ברכה ראשונה ברכת הזימון והא האי מתניתא פליגי כדמסיים ואזיל:",
+   "h": "45335fde",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rav Sheshet objected.</b> – To the school of Rav, who said that the first blessing is the blessing of <i>zimmun</i>: but this baraita disagrees, as he goes on to conclude.",
+   "note": ""
+  },
+  "7:1:5:4": {
+   "he": "<b>שנים ושלשה חייבין בברכת הזימון.</b> א\"נ המזון גרסינן. כלומר שנים ושלשה בני אדם שאכלו ואין אחד מהן יודע לברך ברכת המזון כולה אלא אחד יודע ברכה ראשונה והשני יודע ברכה שנייה ושלישית ואינו יודע ברכה ראשונה או שאחד יודע לברך ברכה ראשונה ואחד יודע לברך ברכה שנייה ואחד יודע לברך ברכה שלישית חייבין לברך ברכת המזון לפי שאפשר לברך כל אחד ואחד מהן ברכה אחת שהוא יודע ונמצאת ברכת המזון כולה משנים מהם או משלשתן:",
+   "h": "d3327b48",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Two or three are obligated in the blessing of <i>zimmun</i>.</b> – Alternatively we read \"of food.\" That is: two or three people who ate, and none of them knows how to bless the whole Grace after Meals, but one knows the first blessing and the second knows the second and third blessings and does not know the first; or one knows how to bless the first blessing, one the second and one the third – they are obligated to bless the Grace after Meals, for each of them can bless the one blessing he knows, and the whole Grace after Meals turns out [to be said] by two or three of them.",
+   "note": ""
+  },
+  "7:1:5:5": {
+   "he": "<b>הא ארבעה לא.</b> כלומר אלמא דשמעינן מינה דברכת המזון עם ברכת הזימון אינה אלא שלש ברכות בלבד ולפיכך אינה נחלקת אלא לשלשה אנשים בלבד ומשום הכי קתני שנים ושלשה ולא קתני ארבעה ואי איתא דברכת הזימון עד נברך הוא הוה אמר ארבעה וקשיא לדבית רב:",
+   "h": "f8cbdabc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But not four.</b> – That is, we hear from this that the Grace after Meals with the blessing of <i>zimmun</i> is only three blessings, and therefore it is divided only among three people; and for this reason it teaches \"two or three\" and does not teach \"four.\" And if it were so that the blessing of <i>zimmun</i> up to \"Let us bless\" were [a blessing], it would have said \"four\"; and it is difficult for the school of Rav.",
+   "note": ""
+  },
+  "7:1:5:6": {
+   "he": "<b>אשכח תני ארבעה.</b> ומשני דבאמת אשכחן חדא ברייתא דקתני ארבעה ודבית רב אמרי כוותה:",
+   "h": "df1bbf40",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One found [a baraita] teaching four.</b> – And he answers that indeed we found one baraita that teaches \"four,\" and the school of Rav speak according to it.",
+   "note": ""
+  },
+  "7:1:5:7": {
+   "he": "<b>אין תימר זו שם הזן את הכל קשיא.</b> כלומר השתא דאשכחן ברייתא דתני ארבעה א\"כ קשיא לאידך דקאמר ברכה ראשונה עד הזן את הכל היא דלדידיה לא הויא אלא ג' ברכות לשלשה בני אדם:",
+   "h": "b400e8f9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If you say this is \"who feeds all,\" it is difficult.</b> – That is, now that we found a baraita that teaches \"four,\" it is difficult for the other, who says the first blessing is up to \"who feeds all,\" for according to him there are only three blessings for three people.",
+   "note": ""
+  },
+  "7:1:5:8": {
+   "he": "<b>אין תימר זו הטוב והמטיב לית את יכיל שנייא היא וכו'.</b> כלומר וכי תימא דאף למ\"ד ברכה ראשונה מברכת הזימון עד ברכת הזן היא נמי ניחא דהאי ברייתא דקתני ארבעה עם ברכת הטוב ומטיב הוא דקחשיב וא\"כ אשכחן ד' ברכות לארבעה בני אדם הא ליתא דאי אתה יכול לומר כן דהא שנייא היא ברכת הטוב דמדרבנן היא וכדרב הונא דאמר משניתנו הרוגי ביתר לקבורה הוא דתקנו אותה וא\"כ לא מצי התנא למיחשבה עם הני ברכות דאורייתא:",
+   "h": "f19e32b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If you say this is \"who is good and does good\" – you cannot; it is different, etc.</b> – That is, and if you should say that even according to the one who says the first blessing is from the blessing of <i>zimmun</i> up to the blessing \"who feeds,\" it also works well, for this baraita that teaches \"four\" counts the blessing \"who is good and does good,\" and so we find four blessings for four people – this is not so; for you cannot say so, since the blessing \"who is good\" is different, being rabbinic, as Rav Huna said: once the slain of Beitar were given over for burial, they instituted it. If so, the Tanna could not count it with these blessings that are from the Torah.",
+   "note": ""
+  },
+  "7:1:5:9": {
+   "he": "<b>אמר רב חונה תיפתר כר' ישמעאל.</b> כלומר אי משום הא לא קשיא דלעולם נימא ברכה ראשונה עד ברכת הזן היא וזימון לא נחשב לברכה בפני עצמה והא דקתני ארבעה עם ברכת הטוב והמטיב הוא דקחשיב ותיפתר כר' ישמעאל דס\"ל מדאורייתא היא כדדריש לה מן הכתוב בתורה ואכלת ושבעת וכו' אשר נתן לך זה הטוב והמטיב:",
+   "h": "b0fed859",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rav Ḥuna said: explain it according to Rabbi Yishmael.</b> – That is, on account of this it is not difficult; for indeed let us say that the first blessing is up to the blessing \"who feeds,\" and <i>zimmun</i> is not counted as a blessing by itself, and what it teaches \"four\" counts with the blessing \"who is good and does good.\" And explain it according to Rabbi Yishmael, who holds it is from the Torah, as he expounds it from what is written in the Torah, \"And you shall eat and be satisfied,\" etc. – \"which He has given you\" – this is \"who is good and does good.\"",
+   "note": ""
+  },
+  "7:1:6:1": {
+   "he": "<b>כתוב בתורה ברכה לפניה וכו'.</b> כלומר למדנו מן הכתוב לברך על התורה לפניה כדדריש מקרא כי שם ה' אקרא כשאני בא לקרא בתורה ואקרא בשם ה' הבו גודל לאלהינו ואתם תענו אמן אבל לא למדנו מן הכתוב לברך על התורה לאחריה ובמזון מצינו דלאחריו הוא דכתיב אבל אינו כתוב לברכה לפניו:",
+   "h": "50cee6a6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is written in the Torah: a blessing before it, etc.</b> – That is, we learned from Scripture to bless over the Torah before it, as he expounds the verse \"For I will proclaim the name of the Lord\" (Deuteronomy 32:3): when I come to read in the Torah and call on the name of the Lord, \"ascribe greatness to our God,\" and you answer Amen. But we did not learn from Scripture to bless over the Torah after it. And regarding food we find that it is written \"after it,\" but it is not written to bless before it.",
+   "note": ""
+  },
+  "7:1:6:2": {
+   "he": "<b>ומנין וכו' אתיא שם שם לג\"ש.</b> כתיב הכא כי שם ה' אקרא וכתיב התם וברכת את ה':",
+   "h": "6cb07eb7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And from where, etc. – it comes [by analogy] \"name\"–\"name\" (<i>gezerah shavah</i>).</b> – It is written here \"For I will proclaim the name of the Lord,\" and it is written there \"and you shall bless the Lord [your God]\" (Deuteronomy 8:10).",
+   "note": ""
+  },
+  "7:1:6:3": {
+   "he": "<b>עד כדון כר' עקיבא.</b> זו דברי ר\"ע דדריש מג\"ש:",
+   "h": "9ef81cfb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So far according to Rabbi Akiva.</b> – These are the words of Rabbi Akiva, who expounds from a <i>gezerah shavah</i>.",
+   "note": ""
+  },
+  "7:1:6:4": {
+   "he": "<b>כר' ישמעאל.</b> אבל ר' ישמעאל לא דריש לה מג\"ש אלא מקל וחומר כדקאמר ר' יוחנן בשם ר' ישמעאל וכו':",
+   "h": "906e35c4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to Rabbi Yishmael.</b> – But Rabbi Yishmael does not expound it from a <i>gezerah shavah</i>, but from a <i>kal va-ḥomer</i>, as Rabbi Yoḥanan said in the name of Rabbi Yishmael, etc.",
+   "note": ""
+  },
+  "7:1:6:5": {
+   "he": "<b>עד כדון.</b> לא שמענו מק\"ו אלא תורה וברכה לאחריה מק\"ו ממזון:",
+   "h": "ea8bd4b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So far.</b> – We have heard from the <i>kal va-ḥomer</i> only Torah, and the blessing after it, by <i>kal va-ḥomer</i> from food.",
+   "note": ""
+  },
+  "7:1:6:6": {
+   "he": "<b>מזון מה.</b> מה למדנו למזון לברכה שלפניו וקאמר דנמי ילפינן איפכא ק\"ו מתורה וכו':",
+   "h": "6582b8b4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What about food?</b> – How have we learned for food the blessing before it? And he says that we also learn the reverse, by <i>kal va-ḥomer</i> from Torah, etc.",
+   "note": ""
+  },
+  "7:1:6:7": {
+   "he": "<b>שאינה טעונה ברכה לאחריה.</b> מן הכתוב בפירוש:",
+   "h": "f2acd529",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Which does not require a blessing after it.</b> – From explicit Scripture.",
+   "note": ""
+  },
+  "7:1:6:8": {
+   "he": "<b>ר' יצחק ור' נתן פליגי ר' יצחק אמר.</b> מהכא למדנו לברכה לפניו למזון דכתיב כי הוא יברך הזבח ואח\"כ וכו':",
+   "h": "b140cfd2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yitzḥak and Rabbi Natan disagree; Rabbi Yitzḥak said.</b> – From here we learned the blessing before it for food, for it is written \"for he blesses the sacrifice, and afterwards [those who are invited] eat\" (1 Samuel 9:13).",
+   "note": ""
+  },
+  "7:1:6:9": {
+   "he": "<b>ר' נתן אומר.</b> מהכא דכתיב ועבדתם וכו':",
+   "h": "e0fac011",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Natan says.</b> – From here, for it is written \"And you shall serve [the Lord your God], and He will bless your bread and your water\" (Exodus 23:25).",
+   "note": ""
+  },
+  "7:1:6:10": {
+   "he": "<b>אימתי הוא קרוי לחמך וכו'.</b> כלומר לאימתי ניכר שהוא לחם או מים עד שלא אכלת וכתיב ועבדתם וגו' מכאן שהוא טעון ברכה לפניו:",
+   "h": "f33a9b3f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When is it called \"your bread and your water,\" etc.?</b> – That is, when is it recognizable that it is bread or water? Before you have eaten. And it is written \"And you shall serve,\" etc. – from here [we learn] that it requires a blessing before it.",
+   "note": ""
+  },
+  "7:1:6:11": {
+   "he": "<b>רבי אומר.</b> אינו צריך ללמוד מזון מק\"ו מתורה אלא מגופי' למדנו מה אם בשעה שאכל ושבע וכו':",
+   "h": "de6d0b86",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi says.</b> – One need not learn food by <i>kal va-ḥomer</i> from Torah; rather we learned from itself: if when he has eaten and is satisfied, etc.",
+   "note": ""
+  },
+  "7:1:6:12": {
+   "he": "<b>עד כדון.</b> לא שמענו אלא למזון:",
+   "h": "361c9c1a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So far.</b> – We have heard only for food.",
+   "note": ""
+  },
+  "7:1:6:13": {
+   "he": "<b>תורה.</b> מנין למדנו דהשתא לרבי דילפינן למזון מק\"ו מלאחריו שיהא טעון גם לפניו וא\"כ תו לא מצינן למילף תורה מק\"ו ממזון מה אם מזון שאינו טעון ברכה לפניו מן הכתוב וכו' כדלעיל שהרי נלמד מק\"ו וא\"צ קרא לרמז וברכה לתורה מנין וקאמר דאכתי ילפינן מהאי ק\"ו ממזון מה אם מזון שאינו אלא חיי שעה וכו' וילפינן מהאי ק\"ו לברכה שלפניה ולברכה שלאחריה:",
+   "h": "d6b75db7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Torah.</b> – From where have we learned it? For now, according to Rabbi, who learns for food by <i>kal va-ḥomer</i> from \"after it\" that it also requires [a blessing] before it, we can no longer learn Torah by <i>kal va-ḥomer</i> from food – \"if food, which does not require a blessing before it from Scripture,\" etc., as above – for [that] was learned by <i>kal va-ḥomer</i>, and there is no need for a verse as a hint. And for the Torah, a blessing from where? And he says that we still learn from this <i>kal va-ḥomer</i> from food: \"if food, which is only temporary life,\" etc.; and we learn from this <i>kal va-ḥomer</i> both the blessing before it and the blessing after it.",
+   "note": ""
+  },
+  "7:1:7:1": {
+   "he": "<b>אילין שלשה קרויות.</b> מה שתיקן עזרא שיהו קורין שלשה בני אדם בתורה במנחה בשבת וכן בשני וחמישי ובעי ר\"י השתא דלמדנו לברכה בתורה ממזון מה את עביד לון כלומר לאיזה דין ממזון את מדמי להון אם כשלשה שאכלו כאחת או דמדמינן להו כשלשה שאכלו זה בפני עצמו וכו' וכלומר לא כשלשה כאחת שמזמנין ואחד מברך לכולן אלא כמו אלו שאוכלין בפני עצמן וכל א' וא' מברך בפני עצמו וכדמפרש ואזיל להנ\"מ מן הבעיא:",
+   "h": "8dd3ae11",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>These three readings.</b> – What Ezra instituted, that three people should read in the Torah at Minḥah on Shabbat, and likewise on Mondays and Thursdays. And Rabbi Ze'ira asks: now that we have learned the blessing over the Torah from food, how do you treat them? That is, to which law of food do you compare them: to three who ate together, or do we compare them to three who ate each by himself, etc.? That is, not like three together, who make a <i>zimmun</i> and one blesses for all of them, but like those who eat by themselves, where each one blesses by himself – as he goes on to explain the practical difference of the question.",
+   "note": ""
+  },
+  "7:1:7:2": {
+   "he": "<b>אין תעבדינון כשלשה שאכלו כאחת.</b> דאם מדמינן להו לשלשה שאכלו ביחד וא\"כ הואיל וכאן וכאן לשלשה הוא דתקינו מן הסברא היה לנו לומר דמדמינן להו לגמרי לשלשה שאכלו כאחת וכמו דהתם אחד מברך לכולן ה\"נ בדין היה שיהא אחד מברך בשביל כולן אלא דמכיון שלמדנו בין לברכה שלפניה בתורה ובין לברכה שלאחריה ממזון וכדרבי וא\"כ הואיל דאי אפשר כאן שיהא הראשון מברך לפניה ולאחריה דהא אכתי שנים בעו למיקרי ובימי חכמי המשנה לא היו נוהגין כל א' וא' לברך לפניה ולאחריה כדתנן בריש פ\"ד דמגילה הפותח והחותם וכו' ועל כרחך דכך הוא דנימא דהראשון מברך ברכה ראשונה שלפניה והאחרון הוא דמברך ברכה אחרונה דלא סגי בלאו הכי כדאמרן אלא שהאמצעי אינו מברך כל עיקר דיוצא הוא בברכה שלפניה מן הראשון ובברכה שלאחריה מן האחרון וכעין דין ברכת הזימון:",
+   "h": "a8988b96",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If you treat them like three who ate together.</b> – For if we compare them to three who ate together – and so, since here and there it was instituted for three, by reasoning we should say that we compare them entirely to three who ate together; and just as there one blesses for all of them, so too by law one should bless on behalf of all of them. But since we learned both the blessing before it for Torah and the blessing after it from food, and according to Rabbi – if so, since it is impossible here that the first bless before it and after it, for two still need to be called up, and in the days of the Sages of the Mishnah they did not practice that each one bless before it and after it, as we learned at the beginning of chapter four of Megillah, \"the one who opens and the one who closes,\" etc. – perforce it is so that we say the first blesses the first blessing before it, and the last blesses the final blessing, for it cannot be otherwise, as we said; but the middle one does not bless at all, for he fulfills [his obligation] with the blessing before it from the first and with the blessing after it from the last, like the law of the blessing of <i>zimmun</i>.",
+   "note": ""
+  },
+  "7:1:7:3": {
+   "he": "<b>אין תעבדינון כג' שאכלו זה בפני עצמו וכו'.</b> או דנימא דמדמינן להו לאוכלין בפני עצמן וכל א' וא' צריך לברך בפני עצמו וה\"נ אף האמצעי מברך לפניו ולאחריו דהשתא הוו אינהו כל אחד ואחד בפני עצמו כמו דהתם ואינן בכלל דאמרו שם הפותח והחותם וכו' ומהו:",
+   "h": "0ee42bff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If you treat them like three who ate each by himself, etc.</b> – Or let us say that we compare them to those who eat by themselves, where each one must bless by himself; and so here, even the middle one blesses before it and after it. For now they are each by himself, as there, and they are not included in what was said there, \"the one who opens and the one who closes,\" etc. What is [the law]?",
+   "note": ""
+  },
+  "7:1:7:4": {
+   "he": "<b>לא למדו ברכת התורה מברכת הזימון אלא לרבים.</b> בתמיה דלדידך דאת בעי אם מדמינן להו לשלשה שאכלו כאחת דחייבין בזימון הן ולענין אם אחד מברך בשביל כולן והשתא וכי נימא נמי ואם לרבים הוא דלמדו לברכת התורה מזימון אפילו בינו לבין עצמו לא יברך כלומר אפי' ברכה כלל לא יברך כשקורא בתורה בפני עצמו בתמיה דהא דוקא בקריאת התורה ברבים אתה רוצה ללמוד מברכת הזימון וא\"כ ברכת התורה ליחיד מניין:",
+   "h": "a10ebed4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They learned the blessing over the Torah from the blessing of <i>zimmun</i> only for the public.</b> – In astonishment: for according to you, who ask whether we compare them to three who ate together, who are obligated in <i>zimmun</i>, regarding whether one blesses for all of them – now, should we also say: if it was for the public that they learned the blessing over the Torah from <i>zimmun</i>, then even by himself he should not bless? That is, he should not bless any blessing at all when he reads in the Torah by himself – in astonishment. For you want to learn from the blessing of <i>zimmun</i> specifically for the public reading of the Torah; if so, the blessing over the Torah for an individual, from where?",
+   "note": ""
+  },
+  "7:1:7:5": {
+   "he": "<b>אמר ר' אבא מרי.</b> אי משום הא לא קשיא דעשאוה כשאר כל מצות של תורה דלא יהא קורא בתורה אלא כשאר כל המצות שטעונין ברכה אף זו טעונה ברכה כי קא מיבעיא ליה לר' זעירא לאותן שלשה שתקנו לקרות בתורה מהו לענין ברכה אם אחד מוציא את כולן ולא איפשיטא הבעיא:",
+   "h": "c755fcc3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Abba Mari said.</b> – On this account it is not difficult, for they made it like all the other commandments of the Torah: one reading in the Torah is not other than all the other commandments, which require a blessing, so this too requires a blessing. What Rabbi Ze'ira asks is about those three whom they instituted to read in the Torah: what is [the law] regarding the blessing – does one fulfill the obligation for all of them? And the question was not resolved.",
+   "note": ""
+  },
+  "7:1:8:1": {
+   "he": "<b>אכל דמאי.</b> דקתני במתני' דמזמנין עליו אע\"ג דהוא ספק מעושר ספק טבל א\"כ הדא אמרה דאף באכל פירות שלו וספק אם נתקנו אם לא נתקנו מזמנין עליו:",
+   "h": "cab04f30",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If one ate <i>demai</i>.</b> – Which the Mishnah teaches that one makes a <i>zimmun</i> over it, even though it is doubtfully tithed, doubtfully <i>tevel</i>. If so, this says that even if he ate his own produce and it is doubtful whether it was rectified or not, one makes a <i>zimmun</i> over it.",
+   "note": ""
+  },
+  "7:1:8:2": {
+   "he": "<b>אמר רבי שמעון.</b> לא היא דמהכא לא שמעינן מידי דשאני דמאי דבשעה שגזרו על דמאי רוב עמי הארץ היו מכניסין לבתיהן כלומר שהיו מכניסין לבית שהבית קובע למעשר ורוב עמי הארץ היו נזהרין להכניס לבתיהן כדי שיהו נקבעין למעשר והיו מעשרין וכיון דרוב עמי הארץ מעשרין היו לפיכך הקלו בדמאי אבל ספק נתקן ספק לא נתקן בפירות של בעל הבית בעצמו לא מצינן למילף מדמאי:",
+   "h": "65b5d74c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Shimon said.</b> – It is not so, for from here we hear nothing; <i>demai</i> is different, for at the time they decreed about <i>demai</i>, most of the unlearned would bring [their produce] into their houses. That is, they would bring it into the house, for the house makes it liable to tithes, and most of the unlearned took care to bring it into their houses so that it would become liable to tithes, and they would tithe. And since most of the unlearned tithed, therefore they were lenient regarding <i>demai</i>. But \"doubtfully rectified, doubtfully not rectified\" with the householder's own produce – we cannot learn from <i>demai</i>.",
+   "note": ""
+  },
+  "7:1:8:3": {
+   "he": "<b>ויי דא אמרה.</b> ומהיכן שמענו האי דינא דספק דקאמרת:",
+   "h": "0102453e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And which says this?</b> – And from where did we hear this law of doubt that you say?",
+   "note": ""
+  },
+  "7:1:8:4": {
+   "he": "<b>דא.</b> מזה למדנו דקתני כותי מזמנין עליו ואהן כותי לאו ספק הוא בתמיה דודאי כותי ספק מעשר ספק אינו מעשר א\"נ ספק כגוי הוא או ספק ישראל ואפ\"ה מזמנין עליו וה\"ה בספק פירותיו של בעל הבית:",
+   "h": "3bffa6df",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This.</b> – From this we learned, for it teaches \"a Samaritan – one makes a <i>zimmun</i> over him\"; and is this Samaritan not a doubt? In astonishment; for certainly a Samaritan is doubtfully tithed, doubtfully not tithed; alternatively, doubtfully like a gentile or doubtfully an Israelite – and nevertheless one makes a <i>zimmun</i> over him. And the same applies to the doubtful produce of the householder.",
+   "note": ""
+  },
+  "7:1:8:5": {
+   "he": "<b>תיפתר כמאן דמר כותי כישראל כצ\"ל.</b> מתני' כהאי מ\"ד אתיא דס\"ל כותי כישראל הוא דפלוגתא דתנאי היא. דתניא כותי כגוי דברי ר' רשב\"ג אומר כותי כישראל לכל דבר:",
+   "h": "814bf900",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Explain it according to the one who says a Samaritan is like an Israelite.</b> – So one should read. Our Mishnah comes according to this one, who holds that a Samaritan is like an Israelite, for it is a dispute of Tannaim, as it is taught: \"A Samaritan is like a gentile – the words of Rabbi. Rabban Shimon ben Gamliel says: a Samaritan is like an Israelite in every matter.\"",
+   "note": ""
+  },
+  "7:2:1:1": {
+   "he": "מתני' <b>נשים.</b> אפי' עם בעליהן אין מזמנין עליהן שאין חברתן נאה ועבדיס משוס פריצותא דשטופי זימה הן:",
+   "h": "c0bdacf7",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Women.</b> – Even with their husbands one does not make a <i>zimmun</i> with them, for their company is not fitting; \"and slaves,\" because of licentiousness, for they are steeped in lewdness.",
+   "note": ""
+  },
+  "7:2:1:2": {
+   "he": "<b>וקטנים.</b> בהו איכא פלוגתא דרבוותא דאיכא דסברי דדוקא קטנים שאין יודעים למי מברכין אבל קטן היודע למי מברכין מזמנין עליו ואיכא דסברי דלא אמרו קטן היודע למי מברכין מזמנין עליו אלא בבן י\"ג שנה ויום אחד שלא הביא ב' שערות וזהו נקרא קטן פורח אבל בבציר מהכי אין מזמנין עליו ואפי' יודע למי מברכין ובגמרא מפרשינן לה. ובנשים יש סוברין שמזמנות לעצמן וכן עבדים מזמנין לעצמן אבל נשים עם עבדים לא משום פריצותא:",
+   "h": "b8ce845c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And minors.</b> – About these there is a dispute among the authorities. Some hold: specifically minors who do not know to Whom one blesses; but a minor who knows to Whom one blesses – one makes a <i>zimmun</i> with him. And some hold that they said \"a minor who knows to Whom one blesses – one makes a <i>zimmun</i> with him\" only of one thirteen years and one day old who has not yet brought two hairs, and he is called a \"budding minor\" (<i>katan poraḥ</i>); but younger than this one does not make a <i>zimmun</i> with him, even if he knows to Whom one blesses. And in the Gemara we explain it. And regarding women, some hold that they make a <i>zimmun</i> by themselves, and likewise slaves make a <i>zimmun</i> by themselves; but women with slaves not, because of licentiousness.",
+   "note": ""
+  },
+  "7:2:1:3": {
+   "he": "<b>עד כזית.</b> וכן הלכה ולא כר' יהודה דאמר עד כביצה:",
+   "h": "b9315f53",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Down to an olive's [measure].</b> – And so is the halakha, and not like Rabbi Yehuda, who says down to an egg's [measure].",
+   "note": ""
+  },
+  "7:2:2:1": {
+   "he": "גמ' <b>קטן עושין אותו סניף לעשרה.</b> אעפ\"י שאמרו קטן אין מזמנין עליו אבל לזימון עשרה עושין אותו סניף ומצטרף עמהן:",
+   "h": "557b899c",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>A minor – one makes him an appendage for ten.</b> – Even though they said \"a minor – one does not make a <i>zimmun</i> with him,\" for a <i>zimmun</i> of ten one makes him an appendage, and he joins with them.",
+   "note": ""
+  },
+  "7:2:2:2": {
+   "he": "<b>והתני אין מדקדקין בקטן.</b> בתוספתא פ\"ה תני קטן שיכול לאכול כזית מזמנין עליו ושאין יכול לאכול כזית אין מזמנין עליו ואין מדקדקין בקטן קס\"ד דארישא קאי ואפי' קטן ממש אין מדקדקין בו לידע אם בוודאי יכול הוא לאכול כזית או לא דבסתם קטן קאמר דאין מדקדקין ומזמנין עליו אלמא דאפי' לשלשה מצטרף דבהכי איירי התם דקתני מזמנין וקשיא לריב\"ל דקאמר דוקא לעשרה עושין אותו סניף אבל לא לשלשה:",
+   "h": "a03245c7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But it is taught: one is not exacting with a minor.</b> – In the Tosefta, chapter five, it is taught: \"A minor who can eat an olive's [measure] – one makes a <i>zimmun</i> with him; and one who cannot eat an olive's [measure] – one does not make a <i>zimmun</i> with him; and one is not exacting with a minor.\" He assumed it refers to the first clause, and even an actual minor – one is not exacting with him to know whether he can certainly eat an olive's [measure] or not, for it speaks of an ordinary minor, that one is not exacting and makes a <i>zimmun</i> with him. Hence he joins even for three, for that is what it speaks of there, teaching \"one makes a <i>zimmun</i>.\" And it is difficult for Rabbi Yehoshua ben Levi, who says that specifically for ten one makes him an appendage, but not for three.",
+   "note": ""
+  },
+  "7:2:2:3": {
+   "he": "<b>קיימה ר' סימון.</b> בשם ריב\"ל להך ברייתא:",
+   "h": "2c7d65ef",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Simon upheld it.</b> – In the name of Rabbi Yehoshua ben Levi, this baraita.",
+   "note": ""
+  },
+  "7:2:2:4": {
+   "he": "<b>לשני קטנים נצרכה.</b> לשני קטנות הוא דקאמר התם כלומר לאו אקטן ממש דרישא קאי אלא בקטן שלא הגיע לכלל גדלות ועדיין בשני קטנות הוא כדמפרש ואזיל שאם היה קטן עושין אותו ספק ספק עושין אותו ודאי כלו' שאם היה זה הקטן שעושין אותו ספק אם הגיע לכלל גדלות או לא וכגון שצמחו בו ב' שערות אבל עדיין אינו ניכר בהן סימני גדלות שיהא בהן כדי לכוף ראשן לעיקרן שזהו שיעורן ובכל הדינים מחשבינן ליה כספק אבל כאן לענין להצטרף לזימון אמרינן:",
+   "h": "9b23a50a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was needed for the two [stages of] minority.</b> – It speaks there of the \"two minorities,\" that is, not of an actual minor of the first clause, but of a minor who has not reached adulthood and is still in the \"two minorities,\" as he goes on to explain: \"for if he was a minor, one makes him a doubt; a doubt – one makes him certain.\" That is, if this minor was one whom we make a doubt whether he reached adulthood or not – for example, two hairs grew on him, but the signs of adulthood are not yet recognizable in them, that they be long enough to bend the tip to the root, which is their measure – in all laws we consider him a doubt; but here, regarding joining for <i>zimmun</i>, we say:",
+   "note": ""
+  },
+  "7:2:2:5": {
+   "he": "<b>ספק עושין אותו ודאי.</b> כלומר אע\"פ שספק הוא עושין אותו כודאי גדול ומצטרף לזימון והיינו דקתני אין מדקדקין בקטן. תשעה נראין כעשרה מה מזמנין. אם היו תשעה תכופין יחד ומתוך כך אין להבחין בהן ונראין הן כעשרה מה מזמנין אם דינן כעשרה ומזמנין בשם או לו:",
+   "h": "85637692",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A doubt – one makes him certain.</b> – That is, even though he is a doubt, one makes him as certainly an adult, and he joins for <i>zimmun</i>; and this is what it teaches, \"one is not exacting with a minor.\" \"Nine who look like ten – how does one make a <i>zimmun</i>?\" If nine were packed together, and because of this one cannot distinguish them and they look like ten: how does one make a <i>zimmun</i>? Is their law like ten, and one makes a <i>zimmun</i> with the Name, or not?",
+   "note": ""
+  },
+  "7:2:2:6": {
+   "he": "<b>מסוימין.</b> אסוקי מילתא היא כלומר דינן כמו שהיו כאן עשרה מסוימין הואיל ונראין כעשרה ומזמנין בשם:",
+   "h": "67d82022",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Distinct.</b> – It is the conclusion of the matter. That is, their law is as if there were ten distinct ones here, since they look like ten; and one makes a <i>zimmun</i> with the Name.",
+   "note": ""
+  },
+  "7:2:2:7": {
+   "he": "<b>אלא אפי' קטן ביניהן.</b> כלו' ולא עוד אלא אפי' קטן ביניהן כיון שנראין כעשרה מצרפין אפי' להקטן כמו דאמרינן דקטן עושין אותו סניף לעשרה:",
+   "h": "e4f240de",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rather even a minor among them.</b> – That is, and not only that, but even if there is a minor among them, since they look like ten one joins even the minor, as we say that one makes a minor an appendage for ten.",
+   "note": ""
+  },
+  "7:2:3:1": {
+   "he": "<b>בעא קומי ר' יוסי.</b> על הא דלעיל דמחלקינן בקטן ממש בין עשרה דעושין אותו סניף ובין שלשה דאין מצרפין אותו והקשה ר' יעקב על זה:",
+   "h": "7e894104",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He asked before Rabbi Yose.</b> – About the above, where we distinguish with an actual minor between ten, where one makes him an appendage, and three, where one does not join him; and Rabbi Yaakov objected to this.",
+   "note": ""
+  },
+  "7:2:3:2": {
+   "he": "<b>כמה דברים אמורים תמן וכו'.</b> כלומר כמו דאת אמר התם גבי עשרה דעושין אותו סניף ואומר אף הכא גבי שלשה דעושין [אותו] סניף דהא ק\"ו הוא דמה תמן בעשרה שמזכירין את השם בזימון ואפ\"ה עושין את הקטן לסניף כאן בשלשה שאין מזכירין את השם לא כל שכן:",
+   "h": "09faf2ab",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Just as it is said there, etc.</b> – That is, just as you say there regarding ten that one makes him an appendage, say also here regarding three that one makes him an appendage; for it is a <i>kal va-ḥomer</i>: if there, with ten, where one mentions the Name in the <i>zimmun</i>, one nevertheless makes the minor an appendage – here, with three, where one does not mention the Name, all the more so.",
+   "note": ""
+  },
+  "7:2:3:3": {
+   "he": "<b>והא אינו כל שכן.</b> כלומר דמהדר ליה ר' יוסי דהא לא הוי כ\"ש דאדרבה איפכא מסתברא דהתם על ידי שהן רוצין להזכיר את השם התירו להן ע\"י הדחק לצרף להקטן כדי שיזכירו את השם אבל בשלשה שאין כאן הזכרת השם לא התירו לצרף להקטן:",
+   "h": "696b7e8e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But it is not \"all the more so.\"</b> – That is, Rabbi Yose answers him that it is not \"all the more so\"; on the contrary, the reverse is reasonable. For there, because they want to mention the Name, they permitted them under pressure to join the minor so that they may mention the Name; but with three, where there is no mention of the Name, they did not permit joining the minor.",
+   "note": ""
+  },
+  "7:2:4:1": {
+   "he": "<b>תני.</b> חדא ברייתא קטן וספר תורה עושין אותו סניף ומפרש ר' יודן כיני מתניתא כך צריך לשנות בברייתא קטן לס\"ת לקריאת התורה עושין אותו סניף שעולה למנין שבעה:",
+   "h": "5adb3143",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – A baraita: \"A minor and a Torah scroll – one makes it an appendage.\" And Rabbi Yudan explains: so is the baraita – so one must teach in the baraita: \"a minor for the Torah scroll\" – for the reading of the Torah – \"one makes him an appendage,\" that he counts toward the number seven.",
+   "note": ""
+  },
+  "7:2:5:1": {
+   "he": "<b>שיהא יודע טיב ברכה.</b> אע\"פ שאינו יודע למי מברך ואחרינא אמר עד שיהא יודע למי הוא מברך:",
+   "h": "4b85b784",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That he know the nature of the blessing.</b> – Even though he does not know to Whom he blesses. And the other said: until he knows to Whom he blesses.",
+   "note": ""
+  },
+  "7:2:5:2": {
+   "he": "<b>ולא זמנין עלי עד שהבאתי שתי שערות.</b> עד שהי' ידוע להם שיש בי סימני גדלות ולא רצו לסמוך על הא דלעיל דאין מדקדקין בקטן:",
+   "h": "01fcd96c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they did not make a <i>zimmun</i> with me until I brought two hairs.</b> – Until it was known to them that I had signs of adulthood; and they did not want to rely on what was said above, \"one is not exacting with a minor.\"",
+   "note": ""
+  },
+  "7:2:6:1": {
+   "he": "<b>עד דאנא תמן אצרכת לי.</b> בעוד שהייתי בבבל קודם שעליתי לכאן הוה קמיבעיא לי ג\"כ כמו דמספקא לך:",
+   "h": "f0ba54f3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>While I was there, I needed it.</b> – While I was in Babylonia, before I came up here, I too had this question, as you are in doubt.",
+   "note": ""
+  },
+  "7:2:6:2": {
+   "he": "<b>מיצרי לי מינך לא שאלתיה.</b> ועכשיו מצר לי הדבר יותר ממך על אשר לא שאלתיו לר' שמואל בר שילת או לרב גם משאלה זו מחצה על מחצה אם מצטרפין:",
+   "h": "07477366",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It grieves me more than you that I did not ask him.</b> – And now the matter grieves me more than you, that I did not ask Rabbi Shmuel bar Shilat or Rav this question too, half and half, whether they join.",
+   "note": ""
+  },
+  "7:2:7:1": {
+   "he": "<b>מחלפה שיטתיה דר' ירמיה.</b> כדמסיק לקמן הקושיא דהכא מספקא ליה אם אותו שאכל ירק יכול לברך להוציא את אלו שאכלו פת ומההיא דקאמר על האי עובדא דלקמן משמע דפשיטא ליה שיכול הוא לברך וכהאי עובדא דתני ג' מאות נזירין וכו'. וגרסי' להא בנזיר פ\"ה הלכה ג':",
+   "h": "4267883e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yirmeya's position is reversed.</b> – As the objection is concluded below: here he is in doubt whether the one who ate vegetables can bless to fulfill the obligation of those who ate bread, and from what he says about the following incident it is implied that it is obvious to him that he can bless – as in this incident that is taught: \"Three hundred nazirites,\" etc. And we read this in Nazir, chapter five, halakha three.",
+   "note": ""
+  },
+  "7:2:7:2": {
+   "he": "<b>עלו.</b> לירושלים בימי שמעון בן שטח ולמאה וחמשים מהן מצא להן פתח והתיר את נזריהן:",
+   "h": "f0547ad2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Came up.</b> – To Jerusalem, in the days of Shimon ben Shetaḥ; and for one hundred and fifty of them he found an opening and released their naziriteship.",
+   "note": ""
+  },
+  "7:2:7:3": {
+   "he": "<b>בעיין.</b> צריכין ט' מאות קרבנות שלכל אחד צריך ג' קרבנות חטאת עולה ושלמים איני מבקש אלא שתתן אתה החצי ואף אני אתן החצי:",
+   "h": "2bfec554",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They need.</b> – They need nine hundred offerings, for each one needs three offerings: a sin offering, a burnt offering and a peace offering. I ask only that you give half, and I too will give half.",
+   "note": "A nazirite who completed his term in purity brought three animal offerings to the Temple: a male lamb as a burnt offering, a ewe lamb as a sin offering and a ram as a peace offering, together with a basket of unleavened loaves and wafers; he shaved his hair at the entrance of the Tent of Meeting and put it on the fire under the pot of the peace offering (Numbers 6:13–18; compare Mishnah Nazir 6:7–8). Three hundred nazirites therefore meant nine hundred animals – a very costly gift. Shimon ben Shetaḥ's \"share\" was his Torah: by finding an \"opening\" (<i>petaḥ</i>), a ground on which a Sage may release a vow, he annulled the naziriteship of half of them, so that they needed no offerings at all, while the king unknowingly paid for the other half. The same story is told in Nazir 5:3 and in Bereshit Rabbah (Miketz)."
+  },
+  "7:2:7:4": {
+   "he": "<b>אזל לישנא בישא.</b> הלך המלשין לפני המלך ואמר ליה לא נתן שמעון בן שטח משלו כלום נהירין. זכורין אנחנו כשהיינו פעם אחד אצלך שהיה בכאן זקן אחד והיה אומר לפנינו דברי חכמה והיכן הוא עכשיו:",
+   "h": "e4176a0a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The slanderer went.</b> – The informer went before the king and said to him: Shimon ben Shetaḥ gave nothing of his own. \"We remember\": we remember that once, when we were with you, there was an old man here who spoke words of wisdom before us – and where is he now?",
+   "note": ""
+  },
+  "7:2:7:5": {
+   "he": "<b>תני לון עובדא.</b> וסיפר להן המלך המעשה בשביל מה ברח ואמרו לו רצוננו שתשלח אחריו להביאו:",
+   "h": "c14a0241",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He told them the incident.</b> – And the king told them the incident, why he had fled; and they said to him: our wish is that you send for him to bring him.",
+   "note": ""
+  },
+  "7:2:7:6": {
+   "he": "<b>שלח ויהב ליה מילא.</b> נתן לו איזה דבר לסימן להבטיחו שלא יעשה עמו רעה. ובב\"ר פ' מקץ גריס אמר לאחתיה שלח בתריה ואייתיתיה לאחותו של שמעון בן שטח אמר שתשלח אחריו ואשתו של ינאי היתה. אמרה ליה הב לי מילא ושלחה ואייתיתיה:",
+   "h": "8ae2140e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He sent and gave him a word.</b> – He gave him something as a sign, to assure him that he would not do him harm. And in Bereshit Rabbah, parashat Miketz, the reading is: \"He said to his sister: send for him and bring him\" – to the sister of Shimon ben Shetaḥ, who was Yannai's wife, he said that she should send for him. \"She said to him: give me a word\"; and she sent and brought him.",
+   "note": ""
+  },
+  "7:2:7:7": {
+   "he": "<b>למה אפליית בי.</b> מפני מה היית מהתל בי לומר שאתה תתן החצי:",
+   "h": "fc3f5428",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Why did you mock me?</b> – Why did you deceive me, saying that you would give half?",
+   "note": ""
+  },
+  "7:2:7:8": {
+   "he": "<b>ואנא מן אורייתי.</b> מחכמת התורה אשר לי שמצאתי להן פתח להתירם ולא היו צריכין לקרבן והרי נתתי להם כמותך:",
+   "h": "753cccae",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And I from my Torah.</b> – From the wisdom of the Torah that I have, for I found for them an opening to release them, and they did not need an offering; and so I gave them as much as you.",
+   "note": ""
+  },
+  "7:2:7:9": {
+   "he": "<b>שמעית.</b> שמעתי שאדוני כעס עלי והייתי רוצה לקיים המקרא הזה חבי כמעט רגע עד יעבור זעם:",
+   "h": "8b42c377",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I heard.</b> – I heard that my lord was angry with me, and I wanted to fulfill this verse: \"Hide yourself for a little moment, until the wrath has passed\" (Isaiah 26:20).",
+   "note": ""
+  },
+  "7:2:7:10": {
+   "he": "<b>עד כדון את בקשיותך.</b> עודך מחזיק בקשיות ערפך לחזור ולהתל בי שאתה אומר כן וכי כך הוא נוסחת הברכה:",
+   "h": "95bdf70a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Are you still in your stubbornness?</b> – You still hold to your stiff neck, to mock me again in that you say so; is this the formula of the blessing?",
+   "note": ""
+  },
+  "7:2:7:11": {
+   "he": "<b>ומה נאמר.</b> וכי היאך אומר אם לומר נברך על המזון שלא אכלנו שהרי לא אכלתי כלום ואמר המלך יתנו לו איזה דבר לאכול ונתנו לו ואכל ולא פת היה אלא איזה ירק וכיוצא בו שהרי לא נטל ידיו וכן מוכח מדלקמן ומשאכל אמר נברך על המזון שאכלנו:",
+   "h": "9b2f6096",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And what shall we say?</b> – How shall I say it – shall I say \"Let us bless for the food we have not eaten\"? For I have eaten nothing. And the king said: let them give him something to eat. And they gave him and he ate – and it was not bread but some vegetable or the like, for he did not wash his hands, and so it is proven from what follows. And when he had eaten, he said: \"Let us bless for the food we have eaten.\"",
+   "note": ""
+  },
+  "7:2:7:12": {
+   "he": "<b>חלוקין הן חבריו על שמעון בן שטח.</b> ופליגי אמוראי בהא דר' יוחנן:",
+   "h": "f6836474",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His colleagues disagree with Shimon ben Shetaḥ.</b> – And the Amoraim disagree about this [statement] of Rabbi Yoḥanan.",
+   "note": ""
+  },
+  "7:2:7:13": {
+   "he": "<b>ר' ירמיה אמר על הראשונה הן חלוקין.</b> שאמר ברוך שאכל ינאי ואע\"פ שלא אכל עמהן כלל והא קי\"ל שאינו מוציא את אחרים אא\"כ נתחייב ג\"כ בברכה:",
+   "h": "b0e41a4d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yirmeya said: they disagree about the first.</b> – That he said \"Blessed be He of whose [food] Yannai has eaten,\" even though he had not eaten with them at all; and we hold that one does not fulfill the obligation of others unless he too is obligated in the blessing.",
+   "note": ""
+  },
+  "7:2:7:14": {
+   "he": "<b>על השנייה.</b> אף על השניה חולקין הן שאינו יכול להוציא אחרים עד שיאכל כזית דגן:",
+   "h": "08c7eb48",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>About the second.</b> – They disagree also about the second, for he cannot fulfill the obligation of others until he eats an olive's [measure] of grain.",
+   "note": ""
+  },
+  "7:2:7:15": {
+   "he": "<b>מחלפה שיטתיה דר' ירמיה.</b> השתא מסיק הקושיא התם צריכה ליה לעיל קא מיבעי ליה אם אותו שאכל ירק יכול לברך להוציא אחרים והכא פשיטא ליה דיכול הוא לברך דהא קאמר על הראשונה הוא שחלוקין חביריו ומשמע אבל על השנייה אינם חולקין שכדין עשה:",
+   "h": "f2dbce37",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yirmeya's position is reversed.</b> – Now he concludes the objection: there he needs it – above he asks whether one who ate vegetables can bless to fulfill the obligation of others; and here it is obvious to him that he can bless, for he says that it is about the first that his colleagues disagree, implying that about the second they do not disagree, for he acted properly.",
+   "note": ""
+  },
+  "7:2:7:16": {
+   "he": "<b>ומשני הן דצריכה ליה כרבנן.</b> מאי דקמיבעיא ליה אליבא דרבנן דלקמן הוא ומאי דפשיטא ליה כרשב\"ג הוא דתני בתוספתא פ\"ה רשב\"ג אומר עלה והסיב וטבל עמהן אע\"פ שלא אכל כזית דגן מזמנין ומפרש ר' ירמיה דהאי מזמנין לא לאצטרופי בלבד הוא אלא אפי' הוא יכול לברך ולזמן עליהן:",
+   "h": "29dfbec8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: where he needs it, according to the Rabbis.</b> – What he asks is according to the Rabbis below; and what is obvious to him is according to Rabban Shimon ben Gamliel, as is taught in the Tosefta, chapter five: \"Rabban Shimon ben Gamliel says: if he went up, reclined and dipped with them, even though he did not eat an olive's [measure] of grain, one makes a <i>zimmun</i>.\" And Rabbi Yirmeya explains that this \"one makes a <i>zimmun</i>\" is not only for joining, but he himself can even bless and make the <i>zimmun</i> over them.",
+   "note": ""
+  },
+  "7:2:7:17": {
+   "he": "<b>דברי חכמים.</b> כלומר אבל לדברי חכמים דפליגי עליה דרשב\"ג קאמר ר' יעקב בר אחא בשם ר' יוחנן דסבירא להו לעולם אין מזמנין עליו עד שיאכל כזית דגן והשתא ספוקי מספקא ליה לר' ירמיה אם לברך בלחוד הוא דקאמרי רבנן שאינו יכול הוא לברך ולהוציא אחרים עד שיאכל כזית דגן ובהא הוא דפליגי עליה דרשב\"ג אבל לענין אצטרופי מצטרף הוא ואע\"פ שלא אכל כזית דגן או דילמא אפי' להצטרף אינו מצטרף עמהן עד שיאכל כזית דגן ובתרתי פליגי רשב\"ג וחכמים:",
+   "h": "a3bb3345",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The words of the Sages.</b> – That is, but according to the words of the Sages, who disagree with Rabban Shimon ben Gamliel, Rabbi Yaakov bar Aḥa says in the name of Rabbi Yoḥanan that they hold one never makes a <i>zimmun</i> over him until he eats an olive's [measure] of grain. And now Rabbi Yirmeya is in doubt: whether the Rabbis say only regarding blessing that he cannot bless and fulfill the obligation of others until he eats an olive's [measure] of grain, and in this they disagree with Rabban Shimon ben Gamliel, but regarding joining he joins even though he did not eat an olive's [measure] of grain; or perhaps he does not even join with them until he eats an olive's [measure] of grain, and Rabban Shimon ben Gamliel and the Sages disagree on both.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

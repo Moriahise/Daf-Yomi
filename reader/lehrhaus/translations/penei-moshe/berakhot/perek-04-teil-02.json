@@ -1,0 +1,862 @@
+{
+ "work": "penei-moshe",
+ "masechet": "berakhot",
+ "perek": 4,
+ "teil": 2,
+ "template": {
+  "stand": "61ebbcba",
+  "created": "2026-12-22",
+  "halakhot": [
+   "4:3",
+   "4:4",
+   "4:5",
+   "4:6"
+  ],
+  "comments": 104,
+  "temple_notes": 9,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Berakhot",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "4:3:1:1": {
+   "he": "מתני' <b>מעין שמנה עשרה.</b> פליגי בה בגמרא מאי היא:",
+   "h": "4e589d46",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>An abstract of the eighteen.</b> – They disagree in the Gemara what it is.",
+   "note": ""
+  },
+  "4:3:1:2": {
+   "he": "<b>אם שגורה תפלתו בפיו.</b> שהוא למוד ורגיל בה. והלכה כר\"ע שמי שאין תפלתו שגורה בפיו או בשעת הדחק מתפלל שלש ראשונות ושלש אחרונות והביננו באמצע שהוא מעין כל הברכות האמצעות חוץ מימות הגשמים שאינו מתפלל הביננו מפני שצריך לומר שאלה בברכת השנים וחוץ ממוצאי שבת וי\"ט שצריך לומר הבדלה בחונן הדעת:",
+   "h": "5284bcc2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If his prayer is fluent in his mouth.</b> – That he is practiced and accustomed in it. The halakha follows Rabbi Akiva: one whose prayer is not fluent in his mouth, or in a time of pressure, prays the first three and the last three [blessings] and <i>Havinenu</i> in the middle, which is an abstract of all the middle blessings – except in the rainy season, when he does not pray <i>Havinenu</i>, because he must say the request [for rain] in the blessing of the years; and except at the end of Shabbat and festivals, when he must say Havdalah in <i>Ḥonen ha-Da'at</i>.",
+   "note": ""
+  },
+  "4:3:2:1": {
+   "he": "גמ' <b>ולמה.</b> תקנו שמינה עשרה ברכות וכנגד מי הן:",
+   "h": "50bee683",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>And why.</b> – Did they institute eighteen blessings, and to what do they correspond?",
+   "note": ""
+  },
+  "4:3:2:2": {
+   "he": "<b>עד יענך ה' וגו'.</b> וסוף המזמור יהיו לרצון אמרי פי שזה רמז על סיום ברכות התפלה ומהאי טעמא נמי אומרים פסוק זה אחר תפלת י\"ח:",
+   "h": "72a7cfa5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Until \"May the Lord answer you,\" etc. (Psalms 20:2).</b> – And the end of the [preceding] psalm is \"May the words of my mouth be acceptable\" (Psalms 19:15), which hints at the conclusion of the blessings of prayer; and for this reason too we say this verse after the prayer of eighteen.",
+   "note": ""
+  },
+  "4:3:2:3": {
+   "he": "<b>תשע עשרה הן.</b> המזמורים:",
+   "h": "7b2199cf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They are nineteen.</b> – The psalms.",
+   "note": ""
+  },
+  "4:3:2:4": {
+   "he": "<b>למה רגשו גוים לית היא מינון.</b> אינו מן המנין בשני עצמו דאשרי ולמה רגשו חדא פרשתא היא:",
+   "h": "73a0a740",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Why do the nations rage\" is not of their number.</b> – It is not of the count by itself, for \"Happy is the man\" (Psalms 1) and \"Why do the nations rage\" (Psalms 2) are one section.",
+   "note": ""
+  },
+  "4:3:2:5": {
+   "he": "<b>מיכאן אמרו.</b> מרמז הפסוק יענך וגו' שהוא אחר י\"ח מזמורים למדו גם כן שהמתפלל ולא נענה צריך תענית וזהו יענך ה' ביום צרה:",
+   "h": "6c7cbfc0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From here they said.</b> – From the hint of the verse \"May [the Lord] answer you,\" etc., which comes after eighteen psalms, they also learned that one who prays and is not answered needs a fast; and this is \"May the Lord answer you in the day of trouble.\"",
+   "note": ""
+  },
+  "4:3:2:6": {
+   "he": "<b>רמז לת\"ח וכו'.</b> שלפי שאחר י\"ח כתוב יענך לשון נוכח וזהו רמז שצריך לומר לרבו אחר שהתפלל י\"ח תקובל ותשמע תפלתך ולפיכך כתוב לנוכח ולא כתיב ענני ה' וגו' ומדרך ארץ להתלמיד שיאמר לרבו כך:",
+   "h": "501546ce",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A hint for a Torah scholar, etc.</b> – For after eighteen it is written \"May He answer you,\" in the second person; and this is a hint that one must say to his teacher, after he has prayed the eighteen, \"May your prayer be accepted and heard.\" Therefore it is written in the second person, and not \"Answer me, Lord,\" etc.; and it is proper conduct for the student to say so to his teacher.",
+   "note": ""
+  },
+  "4:3:4:1": {
+   "he": "<b>אם יאמר לך אדם שבע עשרה אינון.</b> ברכות התפילה אינם אלא י\"ז וזהו כדתני בתוספתא ומייתי לה למאי דמסיק לקמן דתנינן כולל של דוד בבונה ירושלים וא\"כ לא הוו אלא י\"ז קודם שתקנו ברכת המינין:",
+   "h": "fbe24705",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If a person tells you there are seventeen.</b> – The blessings of the prayer are only seventeen; and this is as taught in the Tosefta, and he brings it for what he concludes below, that we learned \"he includes that of David in 'Builder of Jerusalem.'\" If so, there were only seventeen before they instituted the blessing against the sectarians.",
+   "note": ""
+  },
+  "4:3:4:2": {
+   "he": "<b>אמור לו של מינין כבר קבעוהו חכמים ביבנה.</b> ומשלים לי\"ח ברכות:",
+   "h": "a30d2bbd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Tell him: the Sages already established that of the sectarians at Yavne.</b> – And it completes eighteen blessings.",
+   "note": ""
+  },
+  "4:3:4:3": {
+   "he": "<b>והכתיב אל הכבוד הרעים.</b> והרי זה ג\"כ הזכרה הוא ולמה לא תקנו עוד ברכה אחת נגד שם הזה:",
+   "h": "2820d1cf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But it is written \"The God of glory thunders\" (Psalms 29:3).</b> – And this too is a mention [of God's Name]; why did they not institute one more blessing corresponding to this Name?",
+   "note": ""
+  },
+  "4:3:4:4": {
+   "he": "<b>א\"ל והתני כולל וכו'.</b> בתוספתא סוף פ\"ג ומייתי לה נמי לעיל בפ\"ב בהלכה ד' וכלומר וליטעמיך תקשי לך דהשתא הוו להו טפי דהא למאי דהיו כוללין מעיקרא גם של דוד בבונה ירושלים בחדא ברכה ולא הוו אלא י\"ז ולפיכך תקנו ברכת המינין להשלים י\"ח והשתא שחזרו ונהגו לחלק לשל דוד ושל בונה ירושלים לשתי ברכות והוו להו י\"ט אלא היינו טעמא מהאי קרא גופיה דפרכת מיניה כדמסיק ואזיל:",
+   "h": "b4199dbd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: but it is taught \"he includes,\" etc.</b> – In the Tosefta at the end of chapter three, and he also brought it above in chapter two, halakha four. That is: according to your reasoning, you should have a difficulty that now there are more; for according to what they included at first – that of David in \"Builder of Jerusalem\" in one blessing – there were only seventeen, and therefore they instituted the blessing against the sectarians to complete eighteen. But now that they went back and customarily divided that of David and \"Builder of Jerusalem\" into two blessings, they are nineteen. Rather, this is the reason, from this very verse from which you objected, as he goes on to conclude.",
+   "note": ""
+  },
+  "4:3:4:5": {
+   "he": "<b>אית לך מספקא לכל חדא וחדא מינהון אדכרה.</b> כלומר מפני שזה השם אל הכבוד יש לך בו ספק אם לקבוע נגדו ברכה או לא לפי שאינו מהשמות שאינן נהגין ולפיכך מעיקרא לא הוו מהדרי אלא אחר י\"ח כנגד י\"ח אזכרות הבלתי נהגין ומחמת דהוה מספקא להו אחר כך שמא יש לקבוע ברכה גם כנגד שם הזה אל הכבוד וגו' הלכך מספקא אמרו לכל חדא וחדא מינהון משל דוד ומשל בונה ירושלים אדכרה בפני עצמה והשתא הכל ניחא וכן למאי דנהגי נמי האידנא לומר י\"ט ברכות:",
+   "h": "6dedadf7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>You have a doubt; for each one of them, a mention.</b> – That is: because about this Name, \"the God of glory,\" you have a doubt whether to establish a blessing corresponding to it or not, since it is not one of the Names that are not erased. Therefore at first they looked only for eighteen, corresponding to the eighteen mentions of the Names that are not erased; and because afterwards they were in doubt whether perhaps one should establish a blessing also corresponding to this Name, \"the God of glory,\" etc., therefore, out of doubt, they said for each one of them – that of David and that of \"Builder of Jerusalem\" – a mention by itself. Now everything fits, and likewise according to what is customary nowadays to say nineteen blessings.",
+   "note": ""
+  },
+  "4:3:5:1": {
+   "he": "<b>אם יאמר לך אדם תשע עשרה הן.</b> עם הפסוק והנה ה' נצב עליו שמזכירין בו ג\"כ אבות אלהי אברהם אביך ואלהי יצחק:",
+   "h": "5e437a91",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If a person tells you there are nineteen.</b> – With the verse \"And behold, the Lord stood beside him\" (Genesis 28:13), in which the patriarchs are also mentioned: \"the God of Abraham your father and the God of Isaac.\"",
+   "note": ""
+  },
+  "4:3:5:2": {
+   "he": "<b>אמור לו.</b> זה הפסוק והנה ה' וגו' לית הואי מינהון מפני שלא כתוב בו יעקב:",
+   "h": "b1d4be81",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Tell him.</b> – This verse, \"And behold, the Lord,\" etc., is not of their number, because Jacob is not written in it.",
+   "note": ""
+  },
+  "4:3:5:3": {
+   "he": "<b>אם יאמר לך אדם.</b> א\"כ מעתה שבע עשרה הן לפי שפסוק ויקרא בהם וגו' ג\"כ לא הוזכר בו בפירוש יעקב:",
+   "h": "fa6fc95e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If a person tells you.</b> – If so, then from now on there are seventeen, for in the verse \"and let my name be named in them,\" etc. (Genesis 48:16), Jacob is likewise not mentioned explicitly.",
+   "note": ""
+  },
+  "4:3:5:4": {
+   "he": "<b>אמור לו.</b> דשאני הפסוק הזה ויקרא וגו' דהוא ודאי נחשב מינהון הואיל וכתיב בו ויקרא בהם שמי הוה ליה כמו שם יעקב ג\"כ מפורש בו:",
+   "h": "552a9486",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Tell him.</b> – This verse, \"and let … be named,\" etc., is different: it is certainly counted among them, since it is written \"and let my name be named in them\"; it is as though the name of Jacob too were explicit in it.",
+   "note": ""
+  },
+  "4:3:6:1": {
+   "he": "<b>בפרשת משכן שני.</b> כלומר בפ' פקודי והאי שני כמו שני דברים הכפולין על שם שכתוב בו שני פעמים משכן זא\"ז ויש בפרשה זו י\"ח פעמים צוה ה' עד סוף הספר והיינו דקאמר ובלבד מן ואתו אהליאב כלומר דלא מחשבינן הציווי שנאמר שם בפסוק ובצלאל בן אורי וגו' כי אם מכאשר צוה ה' וכו' הכתובים אחר הקרא דואתו ואילך עד סוף הפרשה:",
+   "h": "21c98cb8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the second section of the Tabernacle.</b> – That is, in parashat Pekudei; and this \"second\" is like \"second, a doubled matter,\" because \"the Tabernacle\" is written twice in it one after another. In this section there are eighteen times \"as the Lord commanded\" until the end of the book; and that is what he says, \"provided from 'and with him Oholiav,'\" that is, we do not count the command said there in the verse \"and Betzalel son of Uri,\" etc., but only from \"as the Lord commanded,\" etc., written after the verse \"and with him\" onward until the end of the section.",
+   "note": "Parashat Pekudei (Exodus 38:21–40:38) is the account of the completion of the Tabernacle (<i>mishkan</i>), the portable sanctuary that preceded the Temple: the reckoning of the materials, the making of the priestly garments, and the setting up of the Tabernacle and its vessels on the first of Nisan. Its refrain, \"as the Lord commanded Moses,\" marks each item as carried out exactly according to the divine plan, and the section ends with the cloud filling the Tabernacle (Exodus 40:34–35). Rabbi Yoḥanan's link between these eighteen commands and the eighteen blessings presents prayer as built, like the Sanctuary, piece by piece according to God's word."
+  },
+  "4:3:11:1": {
+   "he": "<b>כלילי של שבת וכיומו.</b> לסימנא בעלמא נקט כלומר כולל ענינו בברכה רביעית כמו שמזכירין מעין המאורע בשבת בברכה רביעית:",
+   "h": "93e1118d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like the night of Shabbat and like its day.</b> – He mentions it merely as a sign: that is, he includes its matter in the fourth blessing, as one mentions the special occasion on Shabbat in the fourth blessing.",
+   "note": ""
+  },
+  "4:3:11:2": {
+   "he": "<b>אנא דלא בדקתה.</b> אני שלא היה הדבר בדוק וברור לי אם נוהגין כהדא דר' ירמיה לעיל דאומרה בין גואל לרופא ואם כהדא דר' ינאי בשם ר' ישמעאל דאומרה בשומע תפלה עד דסלקית לסדרה [לבית] המדרש ששם סדר הישיבה ושמעית דאמר רב הונה בשם רב וכו':",
+   "h": "68ea8ae0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I, who did not examine it.</b> – I, for whom the matter was not examined and clear, whether one acts like this [view] of Rabbi Yirmeya above, that he says it between <i>Go'el</i> and <i>Rofe</i>, or like this [view] of Rabbi Yannai in the name of Rabbi Yishmael, that he says it in <i>Shome'a Tefillah</i> – until I went up to the <i>sidra</i>, the study house, where the order of the academy is, and heard Rav Huna say in the name of Rav, etc.",
+   "note": ""
+  },
+  "4:3:11:3": {
+   "he": "<b>התיב ר' יוסי.</b> והשיב ר' יוסי על זה הא מתני' הך ברייתא שהובאה לעיל בהלכה א' בכל יום וכו' ומדקתני נמי במוצאי ת\"צ מתפלל י\"ח אלמא דאין יחיד מתפלל אפי' בתענית ציבור כ\"א י\"ח ברכות בלבד:",
+   "h": "69d72694",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose objected.</b> – And Rabbi Yose answered against this: but [there is] the Mishnah – this baraita brought above in halakha one, \"every day, etc.\" Since it also teaches \"at the end of a public fast he prays eighteen,\" it follows that an individual prays only eighteen blessings even on a public fast.",
+   "note": ""
+  },
+  "4:3:11:4": {
+   "he": "<b>מן מה דאמר ר' יוסי מתני' פליגא הוי איתותבת בין גואל וכו'.</b> וכן הוא בפ\"ב דתענית כלומר מדשמעית דר' יוסי הוה מקשה על הא דאמר רב הונא בשם רב אפי' יחיד וכו' מהאי ברייתא ומאי קושיא אלא לאו ש\"מ דקבעוהו ליחיד לומר בין גואל לרופא לברכה בפני עצמה ולא דכוללה בשומע תפלה או בברכה רביעית והלכך הוה מקשה ר' יוסי והא שמעינן דלעולם יחיד אינו מתפלל כ\"א י\"ח ברכות בלבד וש\"מ דשמיעא ליה דקאמר הכי בשם רב וכר' ירמיה:",
+   "h": "5e5acf93",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From what Rabbi Yose said, the Mishnah disagrees; so it was established between <i>Go'el</i>, etc.</b> – And so it is in chapter two of Ta'anit. That is: since I heard that Rabbi Yose objected to what Rav Huna said in the name of Rav, \"even an individual, etc.,\" from this baraita – what is the objection? Rather, we learn from it that they established for the individual to say [it] between <i>Go'el</i> and <i>Rofe</i> as a blessing by itself, and not to include it in <i>Shome'a Tefillah</i> or in the fourth blessing. Therefore Rabbi Yose objected: but we have heard that an individual always prays only eighteen blessings! And we learn that he had heard that he said so in the name of Rav, and like Rabbi Yirmeya.",
+   "note": ""
+  },
+  "4:3:13:1": {
+   "he": "<b>ואדיין אין את לזו.</b> וכי מסתפקא לך עדיין להאי מילתא הא כללא הוא כל דבר שהוא להבא אומרים אותו בעבודה שהיא ברכה דרך בקשה להבא וכל דבר שהוא דרך הודאה על שעבר אומרים אותו בברכת הודאה וכיון שזו דרך בקשה היא רחם ה' אלהינו אומרים אותה בעבודה:",
+   "h": "759902b9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And are you still not [clear] about this?</b> – Are you still in doubt about this matter? It is a rule: anything that is for the future one says in <i>Avodah</i>, which is a blessing in the manner of a request for the future; and anything in the manner of thanksgiving for the past one says in the blessing of thanksgiving. Since this is in the manner of a request, \"Have mercy, Lord our God,\" one says it in <i>Avodah</i>.",
+   "note": ""
+  },
+  "4:3:13:2": {
+   "he": "<b>ומתני' אמרה.</b> נמי הכי בפ' הרואה ונותן הודאה וכו' אלמא כל דבר שהוא דרך תחנה ובקשה כוללו בברכה של להבא:",
+   "h": "b7c70604",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Mishnah says.</b> – So too, in the chapter \"One who sees\": \"and he gives thanks, etc.\" Hence anything in the manner of supplication and request is included in a blessing for the future.",
+   "note": ""
+  },
+  "4:3:14:1": {
+   "he": "<b>איזו היא שבע.</b> במתני' קתני סתם מעין שמנה עשרה וברייתות מחולקות הן כדלקמיה אית תניי תני וכו' ומפרש הש\"ס דפליגי בפלוגתא דרב ושמואל:",
+   "h": "b9ccc019",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is \"seven.\"</b> – In the Mishnah it teaches simply \"an abstract of the eighteen,\" and the baraitot are divided, as follows: some Tannaim teach, etc. And the Talmud explains that they disagree in the dispute of Rav and Shmuel.",
+   "note": ""
+  },
+  "4:3:14:2": {
+   "he": "<b>מאן דאמר שבע מעין י\"ח מסייע לשמואל.</b> כדקאמר לקמן דמתחיל באמצעיות הביננו וכו' שהן ששה מראש כל ברכה ומסיים ואומר כי מפוזרים אתה מקבץ וכו' עד בא\"י שומע תפלה ובזו כולל מסוף שאר האמצעיות הרי אחת וג' ברכות ראשונות וג' אחרונות הרי שבע מעין שמונה עשרה לשמואל ולרב דאמר אומר כל סוף ברכה מהאמצעיות בא\"י חונן הדעת וכן כולם הרי י\"ח מעין י\"ח:",
+   "h": "e6a09b7a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The one who says \"seven, an abstract of eighteen\" supports Shmuel.</b> – As he says below: he begins with the middle ones, \"<i>Havinenu</i>,\" etc., which are six from the beginning of each blessing, and concludes and says \"for You gather the scattered,\" etc., until \"Blessed are You, Lord, who hears prayer\"; and in this he includes from the end of the other middle ones – that is one. And three first blessings and three last – that makes seven, an abstract of eighteen, according to Shmuel. And according to Rav, who says that he says every end of a blessing of the middle ones – \"Blessed are You, Lord, who graciously grants knowledge,\" and likewise all of them – that makes eighteen, an abstract of eighteen.",
+   "note": ""
+  },
+  "4:3:15:1": {
+   "he": "<b>אם היו גשמים.</b> בזמן גשמים אומר ברך שנותינו בגשמי ברכה. וכן הוא בתענית וכאן ט\"ס הוא. ובזמן הקיץ שהוא זמן טללים וכו':",
+   "h": "88c06f7e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If there were rains.</b> – In the time of rains he says \"Bless our years with rains of blessing\"; and so it is in Ta'anit, and here it is a scribal error. And in summer, which is the time of dews, etc.",
+   "note": ""
+  },
+  "4:3:15:2": {
+   "he": "(כאן הוא מקום המתני' שכתוב בספרי הדפוס לקמן בטעות):",
+   "h": "872d278c",
+   "temple": "",
+   "note_required": false,
+   "en": "(Here is the place of the Mishnah that is written erroneously below in the printed books.)",
+   "note": ""
+  },
+  "4:4:1:1": {
+   "he": "מתני' <b>ר\"א אומר העושה תפלתו קבע.</b> שדומה עליו כמשאוי ולשון קבע אומר חוק קבוע עני להתפלל וצריך אני לפטור ממנה ובגמרא פליגי בפירושה:",
+   "h": "5d130123",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Rabbi Eliezer says: one who makes his prayer fixed.</b> – That it seems to him like a burden; and the expression <i>keva</i> means: a fixed statute is upon me to pray, and I must get it off me. In the Gemara they disagree about its explanation.",
+   "note": ""
+  },
+  "4:4:1:2": {
+   "he": "<b>מתפלל תפלה קצרה.</b> ומהו אומר הושע השם וכו':",
+   "h": "673c7b5f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He prays a short prayer.</b> – And what does he say? \"Save, O Lord,\" etc.",
+   "note": ""
+  },
+  "4:4:1:3": {
+   "he": "<b>בכל פרשת העיבור.</b> אפי' בשעה שהן פורשין לעבירה יהיו צרכיהם גלוים לפניך לרחם עליהם ואין הלכה כר' יהושע אלא התפלה שמתפללים במקום הסכנה היא צרכי עמך מרובים וכו' כדאמר בגמרא ומתפלל אדם אותה כשהוא מהלך ואינו מתפלל לא ג' ראשונות ולא ג' אחרונות וכשיעבור מקום הסכנה ותתישב דעתו צריך לחזור ולהתפלל תפלה כתקנה אם לא עברה עונתה:",
+   "h": "8d0029c9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In every <i>parashat ha-ibbur</i>.</b> – Even at the time when they separate (<i>porshin</i>) toward transgression (<i>aveirah</i>), may their needs be revealed before You, to have mercy on them. The halakha does not follow Rabbi Yehoshua; rather, the prayer one prays in a place of danger is \"The needs of Your people are many,\" etc., as said in the Gemara. A person prays it while walking, and prays neither the first three nor the last three; and when he has passed the place of danger and his mind is settled, he must go back and pray the prayer properly, if its time has not passed.",
+   "note": ""
+  },
+  "4:4:2:1": {
+   "he": "גמ' <b>ובלבד שלא יהא קורא כאגרת.</b> זהו קבע דקאמר ר\"א שלא יאמרה כקורא אגרת בעלמא ולא בלשון תחנונים:",
+   "h": "8cbfc3f9",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Provided it is not like one reading a letter.</b> – This is the \"fixed\" that Rabbi Eliezer said: that he not say it as one merely reading a letter, and not in the language of supplication.",
+   "note": ""
+  },
+  "4:4:2:2": {
+   "he": "<b>כל זמן דהוינא עביד כן.</b> לחדש בה דבר הייתי טועה בתפלה עצמה הלכך לית לך אלא כהאי דאמר ר' אבהו וכו':",
+   "h": "9ce96c42",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whenever I did so.</b> – To say something new in it, I would err in the prayer itself. Therefore you have only what Rabbi Abbahu said, etc.",
+   "note": ""
+  },
+  "4:4:4:1": {
+   "he": "<b>חותך.</b> פוסק ואפי' באמצע ברכה:",
+   "h": "4083a58c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He cuts.</b> – He stops, even in the middle of a blessing.",
+   "note": ""
+  },
+  "4:4:4:2": {
+   "he": "<b>לית מילתיה דר' יוחנן אמרה.</b> וכי לא כך אמר ר' יוחנן ספק נתפלל וכו' והיאך אמר שמעון בר ווא בשמיה ולואי שיתפלל אדם כל היום:",
+   "h": "d42be36f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Does Rabbi Yoḥanan's statement not say?</b> – Did not Rabbi Yoḥanan say so: \"If in doubt whether he prayed, etc.\"? How then did Shimon bar Va say in his name, \"would that a person pray all day\"?",
+   "note": ""
+  },
+  "4:4:4:3": {
+   "he": "<b>ולא אגיבה.</b> ולא השיב ר' יוסי לקושיא זו משום דלאו הכי הוא אתא ר' אבהו וכו' כלו' ר' אבהו הוא דאמר כן בשמיה אבל ר' חנינא לא אמר כן אלא ששאלו זה לפני ר' יוחנן ספק וכו' והשיב להן ולואי וכו' ויחזור ויתפלל:",
+   "h": "b5622363",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he did not answer him.</b> – And Rabbi Yose did not answer this difficulty, because it is not so. \"Rabbi Abbahu came, etc.\": that is, it is Rabbi Abbahu who said so in his name; but Rabbi Ḥanina did not say so, but that they asked this before Rabbi Yoḥanan – \"if in doubt, etc.\" – and he answered them \"would that, etc.,\" and he should go back and pray.",
+   "note": ""
+  },
+  "4:4:5:1": {
+   "he": "<b>הכל מודים.</b> אם פתח בחונן הדעת ונזכר שהוא שבת גומרה ולא פליגי אלא אם לא נזכר עד שאמר ברכה שלאחריה או בשאר הברכות:",
+   "h": "4200e51f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All agree.</b> – If he began <i>Ḥonen ha-Da'at</i> and remembered that it is Shabbat, he completes it; they disagree only if he did not remember until he said the blessing after it, or in the other blessings.",
+   "note": ""
+  },
+  "4:4:5:2": {
+   "he": "<b>ואתיא כרבי דאמר תמיה אני וכו'.</b> הלכך בחונן הדעת לכ\"ע גומרה:",
+   "h": "781f565a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it comes according to Rabbi, who said: I wonder, etc.</b> – Therefore in <i>Ḥonen ha-Da'at</i> all agree that he completes it.",
+   "note": ""
+  },
+  "4:4:6:1": {
+   "he": "<b>כל הדרך בחזקת סכנה.</b> ומתפלל תפלה קצרה כשהולך באיזה דרך שיהיה וכר' ינאי כשהיה יוצא לאכסניא כלומר מעירו לעיר אחרת דרך אכסנאי היה עושה צוואה בתוך ביתו מפני שהדרך בחזקת סכנה:",
+   "h": "1aa75484",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Every road is presumed dangerous.</b> – And he prays a short prayer when he goes on any road whatsoever; and like Rabbi Yannai when he went out to an inn – that is, from his city to another city by way of a lodging – he would make a will in his house, because the road is presumed dangerous.",
+   "note": ""
+  },
+  "4:4:6:2": {
+   "he": "<b>במרחץ שהיא ניסוקת.</b> מפני שיש מרחץ בלא הסקת אש שמה אלא מביאין מים חמין ורוחצין בהן ומרחץ שהיא ניסוקת ותחתיה אש היא בחזקת סכנה:",
+   "h": "841593b7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In a bathhouse that is heated.</b> – For there is a bathhouse without heating by fire, but they bring hot water and wash with it; and a bathhouse that is heated, with fire beneath it, is presumed dangerous.",
+   "note": ""
+  },
+  "4:4:6:3": {
+   "he": "<b>כל החולי בחזקת סכנה.</b> כשנפל למטה ומתפלל תפלה קצרה:",
+   "h": "6cf92cd6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Every illness is presumed dangerous.</b> – When he fell into bed, and he prays a short prayer.",
+   "note": ""
+  },
+  "4:4:7:1": {
+   "he": "<b>כל מה שש\"צ.</b> לתפלה קצרה הוא דמפרש ולא כר' יהושע דמתני' אלא יאמר כפי מה שש\"צ עובר וכו' בזה הלשון יאמר ג\"כ הוא:",
+   "h": "9e88817e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whatever the prayer leader.</b> – He explains the short prayer, not according to Rabbi Yehoshua of the Mishnah; rather he says: \"Whatever the prayer leader passes [before the ark], etc.\" – in this wording he too should say it.",
+   "note": ""
+  },
+  "4:4:7:2": {
+   "he": "<b>זה שעובר לפני התיבה וכו' בא וקרב.</b> על שם עשה קרבינו ללחום נגד המקטרג כדמפרש ואזיל הלכך די זה המתפלל תפלה קצרה כשאומר כל מה שש\"צ וכו' שהוא תובע הכל:",
+   "h": "2098049a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The one who passes before the ark, etc.: come and draw near.</b> – Because of \"make our battle\" (<i>kerav</i>), to fight against the accuser, as he goes on to explain. Therefore it suffices for this one who prays a short prayer to say \"whatever the prayer leader, etc.,\" for he asks for everything.",
+   "note": ""
+  },
+  "4:4:8:1": {
+   "he": "<b>אחרים אומרים.</b> זו היא תפלה קצרה צרכי עמך וכו':",
+   "h": "0b2eec2e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Others say.</b> – This is the short prayer: \"The needs of Your people,\" etc.",
+   "note": ""
+  },
+  "4:4:8:2": {
+   "he": "<b>רב חסדא אמר.</b> צריך שיאמר עמה ג' ברכות וכו':",
+   "h": "48fa00e2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rav Ḥisda said.</b> – He must say with it the three blessings, etc.",
+   "note": ""
+  },
+  "4:4:9:1": {
+   "he": "<b>מתפלל.</b> אדם תפלת י\"ח ואח\"כ יבקש צרכיו הפרטיות:",
+   "h": "a1077d3c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He prays.</b> – A person [prays] the prayer of eighteen, and afterwards asks for his private needs.",
+   "note": ""
+  },
+  "4:4:9:2": {
+   "he": "<b>ישפוך שיחו.</b> שהוא צריך בפרטות:",
+   "h": "3cb61e78",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"He pours out his complaint\" (Psalms 102:1).</b> – Which is what he needs in particular.",
+   "note": ""
+  },
+  "4:4:9:3": {
+   "he": "<b>לשמוע אל הרנה.</b> משמע מה שכל אחד ואחד מרנן ומבקש צרכיו ואל התפלה היא סתם תפלה השוה לכל:",
+   "h": "a9f8a894",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"To hear the song\" (1 Kings 8:28).</b> – Implies what each and every one sings out and asks for his needs; \"and the prayer\" is the general prayer, common to all.",
+   "note": ""
+  },
+  "4:4:9:4": {
+   "he": "<b>דברי חכמים.</b> אבל דברי חכמים לאו הכי הן אלא כהא דאמר ר\"ז דיחיד תובע צרכיו בשומע תפלה:",
+   "h": "33867e8f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The words of the Sages.</b> – But the words of the Sages are not so; rather as Rabbi Ze'ira said, that an individual asks for his needs in <i>Shome'a Tefillah</i>.",
+   "note": ""
+  },
+  "4:4:10:1": {
+   "he": "במקום שהוא מיוחד לתפלה בבית הכנסת:",
+   "h": "0cfea98f",
+   "temple": "",
+   "note_required": false,
+   "en": "In a place designated for prayer, in the synagogue.",
+   "note": ""
+  },
+  "4:4:10:2": {
+   "he": "<b>מקום בית הכנסת.</b> צריך לייחד לו מקום מיוחד שלא יתפלל פעם במקום הזה ופעם במקום אחר ואפילו באותו בית הכנסת:",
+   "h": "f0a6fbd7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A place in the synagogue.</b> – He must designate for himself a particular place, so that he not pray at one time in this place and at another time in another place, even in the same synagogue.",
+   "note": ""
+  },
+  "4:4:10:3": {
+   "he": "<b>אשר ישתחוה.</b> משמע שהכין לו מקום מיוחד שישתחוה שם:",
+   "h": "f591fa5a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Where he would bow down\" (2 Samuel 15:32).</b> – Implies that he had prepared for himself a particular place where he would bow down.",
+   "note": ""
+  },
+  "4:4:11:1": {
+   "he": "<b>באיזה קיר נשא עיניו.</b> משום דכתיב הקיר בה\"א הידיעה וגרסי' להא לקמן בסנהדרין פ\"י בהלכה ב':",
+   "h": "1db6a2c8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>At which wall did he lift his eyes?</b> – Because \"the wall\" (Isaiah 38:2) is written with the definite article. We read this below in Sanhedrin chapter ten, halakha two.",
+   "note": ""
+  },
+  "4:4:11:2": {
+   "he": "<b>אבותי שקירבו לך וכו'.</b> כדכתיב ויהי לשלמה שבעים אלף נושא סבל וגו' וכלם גרים היו כדאמרי' בפ' הערל באותה שעה נתוספו וכו':",
+   "h": "020bfb64",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>My fathers, who brought near to You, etc.</b> – As it is written \"And Solomon had seventy thousand who bore burdens,\" etc. (1 Kings 5:29), and all of them were converts, as we say in the chapter \"The uncircumcised\": \"at that hour there were added, etc.\"",
+   "note": ""
+  },
+  "4:4:11:3": {
+   "he": "<b>בתתם ספם את ספי וגו'.</b> פסוק הוא ביחזקאל ודריש ליה לשבח שבני אדם גדולים היו וכו' והיו מקרבין ביתם לבית המקדש כדי שיהו יכולין לשמוע הכל והנביא אמר להם זה בתוכחה ואפי' כן היה הקב\"ה מעלה עליהם וכו' וזהו מיתורא דקרא והקיר וגו' אלא כלומר ועם כל זה הקיר שביני וביניהם מקרבן אצלי:",
+   "h": "cfbad39e",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>\"In their setting their threshold by My threshold,\" etc. (Ezekiel 43:8).</b> – It is a verse in Ezekiel, and he expounds it as praise: that they were great people, etc., and brought their houses near to the Temple so that they could hear everything. The prophet said this to them in rebuke, and nevertheless the Holy One, blessed be He, regarded them, etc. And this is from the superfluous [wording] of the verse, \"and the wall,\" etc.; rather that is: and with all this, the wall between Me and them brings them near to Me.",
+   "note": "In Ezekiel's vision of the new Temple (Ezekiel 43:7–9), God rebukes the kings of Judah for having built their palaces right up against His House – \"their threshold by My threshold and their doorpost beside My doorpost, with only the wall between Me and them.\" The First Temple and the royal palace indeed stood on adjoining terraces of the same hill, the palace to the south of the Temple court (1 Kings 7:1–12). Rabbi Ḥinena bar Pappa turns the rebuke into praise: Hezekiah's forefathers lived next to the Temple because they could not always go up to pray there, and God counted their prayers at home as prayers in the Sanctuary; Hezekiah, turning to \"the wall,\" prays toward that same wall."
+  },
+  "4:4:11:4": {
+   "he": "<b>כל השבח הזה.</b> של בית המקדש:",
+   "h": "8277da6d",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>All this praise.</b> – Of the Temple.",
+   "note": "\"All this praise\" refers to the building of the First Temple by Hezekiah's ancestors of the house of David: David prepared the site and materials, and Solomon built and dedicated the House (1 Kings 6–8; 1 Chronicles 22–29). Hezekiah himself restored the Temple service after the closing of the Temple by his father Ahaz – he reopened its doors, purified it, and brought great offerings (2 Chronicles 29–31). His argument is a <i>kal va-ḥomer</i>: if the Shunammite's one small upper room earned her son's life, how much more should the builders of the whole Temple earn his."
+  },
+  "4:5:1:1": {
+   "he": "מתני' <b>היה רוכב על החמור ירד.</b> ואין הלכה כסתם משנה זו וכדאמרו בגמרא הלכה כרבי דתוספתא ובין שיש לו מי שיאחוז חמורו בין אין לו לא ירד מפני שאין דעתו מיושבת עליו כשירד:",
+   "h": "dac49758",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Mishnah: <b>If he was riding on a donkey, he should dismount.</b> – The halakha does not follow this anonymous Mishnah; rather, as they said in the Gemara, the halakha follows Rabbi in the Tosefta: whether he has someone to hold his donkey or not, he should not dismount, because his mind is not settled when he dismounts.",
+   "note": ""
+  },
+  "4:5:1:2": {
+   "he": "<b>יחזיר את פניו.</b> כדאמר בגמרא:",
+   "h": "a11731f3",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He should turn his face.</b> – As said in the Gemara.",
+   "note": ""
+  },
+  "4:5:1:3": {
+   "he": "<b>באסדא.</b> עצים הרבה קשורים ומהודקים יחד ומשיטים אותן בנהר ובני אדם הולכין עליהם ובלשון מקרא הוא רפסודות כדאמר בגמרא:",
+   "h": "07d90936",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>On an <i>asda</i>.</b> – Many logs tied and bound together and floated on the river, and people go on them; in the language of Scripture it is <i>rafsodot</i> (rafts), as said in the Gemara.",
+   "note": "The Mishnah's rule that whoever cannot face Jerusalem should direct his heart \"toward the Holy of Holies\" (<i>beit kodshei ha-kodashim</i>) points to the innermost chamber of the Temple, at its western end, where the Ark of the Covenant stood in the First Temple and the Foundation Stone (<i>even shetiyah</i>) in the Second (Mishnah Yoma 5:2). Only the High Priest entered it, and only on Yom Kippur. The Gemara below (4:5:4) sets out the full order of directions: from abroad toward the Land of Israel, in the Land toward Jerusalem, in Jerusalem toward the Temple Mount, and on the Temple Mount toward the Holy of Holies, so that all Israel prays toward one place."
+  },
+  "4:5:2:1": {
+   "he": "גמ' <b>תני.</b> בתוספתא פ\"ג:",
+   "h": "19174d64",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Gemara: <b>It is taught.</b> – In the Tosefta, chapter three.",
+   "note": ""
+  },
+  "4:5:3:1": {
+   "he": "<b>תניי תמן.</b> ברייתא זו חפשתי אחריה ולא מצאתיה ונראה דעל מתני' דפ' החליל קאי דקתני התם הגיעו לשער היוצא מזרח הפכו פניהם ממזרח למערב ואומרים אבותינו שהיו במקום הזה אחוריהם אל ההיכל וכו' כדמייתי האי קרא אבתרה וה\"ג לכל הרוחות הן מחזירין חוץ מרוח מזרחית כלומר כשהיו מחזירין פניהם לא היו מקפידין אלא שלא יחזירו כנגד רוח מזרחית מפני שכך אומרים אבותיהם היו פניהם קדמה וכו' ואנו ליה עינינו ואיידי דאיירי כאן בהחזרת פנים מייתי נמי להא:",
+   "h": "5c8562a3",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>It is taught there.</b> – This baraita I searched for and did not find. It seems that it refers to the Mishnah of the chapter \"The flute\" (Sukkah chapter five), which teaches there: \"When they reached the gate that goes out to the east, they turned their faces from east to west and said: Our fathers who were in this place – their backs to the Sanctuary, etc.,\" as he brings this verse after it. And this is how we should read: \"To all directions they turn, except the eastern direction.\" That is, when they turned their faces, they took care only not to turn toward the eastern direction, because so they said: \"Their fathers – their faces eastward, etc., and we – our eyes are to the Lord.\" And since it deals here with turning the face, he brings this too.",
+   "note": "Mishnah Sukkah 5:4 describes the climax of the Water-Drawing Celebration (<i>simḥat beit ha-sho'evah</i>) in the Temple during Sukkot. At cockcrow two priests with trumpets went down from the upper gate of the Courtyard to the eastern gate; on reaching it they turned their faces westward, toward the Sanctuary, and proclaimed: \"Our fathers who were in this place had their backs to the Sanctuary of the Lord and their faces eastward, and they bowed eastward to the sun (Ezekiel 8:16); but as for us, our eyes are to the Lord.\" Since the Sanctuary faced east with the Holy of Holies at the west, worshipping eastward meant turning one's back on it; the ritual reversal at the eastern gate renewed every year the rejection of sun-worship in the Temple."
+  },
+  "4:5:3:2": {
+   "he": "<b>אמר ר' יוסי בר אבון וכו'.</b> כלומר דאגב מפרש הכתוב משום דהוה קשיא ליה כפל המקרא אם אחוריהם אל ההיכל איני יודע שפניהם קדמה שהרי ההיכל היה במערב הלכך דריש דה\"ק בתחלה לא היה אלא אחוריהם אל ההיכל כלומר שהפכו עצמן מהיכל ה' ומלעבוד את ה' ועדיין לא היו עובדין ע\"ז ממש ולבסוף ופניהם לעבוד קדמה והמה משתחוים קדמה לשמש:",
+   "h": "699dbb21",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>Rabbi Yose bar Avun said, etc.</b> – That is, incidentally he explains the verse, because the doubling of the verse was difficult for him: if their backs were to the Sanctuary, do I not know that their faces were eastward, since the Sanctuary was in the west? Therefore he expounds that this is what it means: at first it was only \"their backs to the Sanctuary\" – that is, they turned themselves away from the Sanctuary of the Lord and from serving the Lord, and did not yet actually serve idols; and in the end \"their faces eastward,\" to serve, \"and they bowed eastward to the sun.\"",
+   "note": "Ezekiel 8:16 is the last of the four abominations shown to the prophet in the First Temple: \"at the entrance of the Sanctuary of the Lord, between the porch (<i>ulam</i>) and the altar, about twenty-five men, their backs to the Sanctuary of the Lord and their faces eastward, and they were bowing eastward to the sun.\" The place is the holiest part of the Courtyard, reserved for priests, between the outer altar and the steps of the porch. Rabbi Yose bar Avun reads the double phrase as two stages of the decline in the Temple itself: first turning away from the service of God, then the open worship of the sun."
+  },
+  "4:5:4:1": {
+   "he": "<b>תני.</b> בתוספתא שם:",
+   "h": "0c370320",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – In the Tosefta there.",
+   "note": ""
+  },
+  "4:5:4:2": {
+   "he": "<b>הדא הוא דכתיב כי ביתי וגו'.</b> ודריש לכל העמים לכל מקום של העמים כדאמר בריש הברייתא העומדים ומתפללין בחוצה לארץ הופכין פניהן כלפי א\"י ומתכונין אל בית קדשי הקדשים:",
+   "h": "ea9358c1",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>This is what is written: \"For My house shall be called a house of prayer for all peoples\" (Isaiah 56:7).</b> – And he expounds \"for all peoples\" as \"for every place of the peoples,\" as said at the beginning of the baraita: those who stand and pray outside the Land turn their faces toward the Land of Israel and direct themselves to the Holy of Holies.",
+   "note": "The baraita builds its order of directions on Solomon's prayer at the dedication of the Temple, which asks God to hear the prayers of Israel \"toward the land which You gave to their fathers, the city which You have chosen, and the House which I have built for Your name\" (1 Kings 8:44–48), and \"toward this place\" (8:30, 35). Every prayer, wherever it is said, thus converges on the Holy of Holies: the worshippers in the north face south, those in the south face north, those in the east face west and those in the west face east. Isaiah 56:7 sums up that the Temple is the house of prayer of the whole world."
+  },
+  "4:5:5:1": {
+   "he": "<b>אמר ריב\"ל.</b> כתיב הוא ההיכל לפני ודריש לפנים היכל וכו':",
+   "h": "f15d09d7",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>Rabbi Yehoshua ben Levi said.</b> – It is written \"that is the Sanctuary, in front (<i>lifnai</i>)\" (1 Kings 6:17), and he expounds it as \"a Sanctuary toward which all faces (<i>panim</i>) turn,\" etc.",
+   "note": "1 Kings 6:17 gives the length of the main hall of Solomon's Temple: \"And the House, that is the Sanctuary (<i>heikhal</i>) in front, was forty cubits.\" The <i>heikhal</i> stood before the Holy of Holies (<i>devir</i>), which was a twenty-cubit cube at the western end (6:20). Rabbi Yehoshua ben Levi reads the rare word <i>lifnai</i> as <i>li-fnim</i>, \"to which faces turn,\" making the verse itself a statement that the Temple is the point toward which all prayer is directed. Rabbi Avun then extends this to the time of destruction with \"built as <i>talpiyot</i>\" (Song of Songs 4:4): a mound (<i>tel</i>) on which all mouths (<i>piyot</i>) pray – in Grace after Meals, in the Shema and in the Amidah, wherever the rebuilding of Jerusalem is asked."
+  },
+  "4:5:5:2": {
+   "he": "<b>תל שכל הפיות מתפללין עליו.</b> שיחזור לנו ובכל הברכה והתפלה וכו':",
+   "h": "70b7b079",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>A mound on which all mouths pray.</b> – That it return to us; and in every blessing and prayer, etc.",
+   "note": ""
+  },
+  "4:5:5:3": {
+   "he": "<b>בברכה.</b> בברכת המזון ובברכת מעין ג':",
+   "h": "62ead8ee",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>In blessing.</b> – In Grace after Meals and in the blessing that is an abstract of three.",
+   "note": ""
+  },
+  "4:5:5:4": {
+   "he": "<b>בק\"ש.</b> בברכת ק\"ש:",
+   "h": "0926ae0c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>In the Shema.</b> – In the blessing of the Shema.",
+   "note": ""
+  },
+  "4:5:6:1": {
+   "he": "<b>הא כיצד פניו.</b> כביכול למעלה ועם כל זה עיניו ולבו למטה להחזירה לבנינה:",
+   "h": "38b4a284",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>How so? His face.</b> – As it were, above; and with all this, His eyes and heart are below, to restore it to its building.",
+   "note": ""
+  },
+  "4:5:7:1": {
+   "he": "פיסקא ואם לאו וכו':",
+   "h": "d19f3b00",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Section: \"And if not, etc.\"",
+   "note": "The dispute between Rabbi Ḥiyya and Rabbi Shimon ben Ḥalafta – whether one directs one's heart to the heavenly or the earthly Holy of Holies – is resolved by Rabbi Pinḥas through Exodus 15:17, \"the place (<i>makhon</i>) for Your dwelling which You have made, O Lord, the Sanctuary which Your hands have established\": read as <i>mekhuvan</i>, \"aligned,\" the earthly Sanctuary stands exactly beneath the heavenly one. This idea of a celestial Temple corresponding to the one in Jerusalem appears widely in rabbinic literature (Mekhilta Shirata 10; Bavli Ta'anit 5a); for the worshipper it means that turning toward Jerusalem and turning toward heaven are the same act."
+  },
+  "4:5:8:1": {
+   "he": "<b>שמשם הוריה יוצאה לעולם.</b> מב\"ד שבלשכת הגזית:",
+   "h": "4ce58eb3",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>That from there instruction goes out to the world.</b> – From the court in the Chamber of Hewn Stone.",
+   "note": "The Great Sanhedrin of seventy-one sat in the Chamber of Hewn Stone (<i>lishkat ha-gazit</i>), built half inside and half outside the Temple Courtyard on its north side, and from there \"Torah goes out to all Israel\" (Mishnah Sanhedrin 11:2; Middot 5:4). The Torah commands that unresolved questions be brought \"to the place which the Lord shall choose\" (Deuteronomy 17:8–10), and the elder who defied a ruling given there was liable as a <i>zaken mamre</i>. The wordplay Moriah – <i>hora'ah</i> (instruction) thus makes the Temple Mount the seat of authoritative teaching as well as of the service."
+  },
+  "4:5:8:2": {
+   "he": "<b>ארון.</b> תיבת ארון קדריש:",
+   "h": "7f3a785b",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Ark.</b> – He expounds the word \"ark\" (<i>aron</i>).",
+   "note": ""
+  },
+  "4:5:8:3": {
+   "he": "<b>שמשם ארירה יוצא לעולם.</b> לעכו\"ם:",
+   "h": "4bbb6526",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>That from there a curse goes out to the world.</b> – To the idolaters.",
+   "note": ""
+  },
+  "4:5:8:4": {
+   "he": "<b>דביר.</b> במלת דביר דקרא על בית קדשי הקדשים קא דריש:",
+   "h": "4b0d17aa",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Devir.</b> – He expounds the word <i>devir</i> in the verse, said of the Holy of Holies.",
+   "note": ""
+  },
+  "4:5:8:5": {
+   "he": "<b>שמשם דבר יוצא.</b> לעכו\"ם:",
+   "h": "dc6039e5",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>That from there a word goes out.</b> – To the idolaters; [<i>dever</i>, pestilence].",
+   "note": ""
+  },
+  "4:5:8:6": {
+   "he": "<b>וחרנה אמר שמשם יוצאין הדיברות.</b> שהיו כתובין בשני לוחות הברית ומונחין שם:",
+   "h": "14e6d9d7",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And the other said: that from there the Commandments go out.</b> – Which were written on the two Tablets of the Covenant and placed there.",
+   "note": "The <i>devir</i> is the innermost chamber of Solomon's Temple (1 Kings 6:16–23; 8:6), where the Ark of the Covenant was placed beneath the wings of the cherubim; \"there was nothing in the Ark except the two tablets of stone which Moses put there at Horeb\" (1 Kings 8:9). The word <i>devir</i> is read as from <i>dibber</i>, \"to speak,\" and both interpretations play on it: \"the word\" (<i>davar</i>) or \"the Commandments\" (<i>dibberot</i>) that went out from there. From the Ark-cover God spoke to Moses (Exodus 25:22; Numbers 7:89), so the place itself is the source of revelation."
+  },
+  "4:5:9:1": {
+   "he": "<b>היא אסדא.</b> דתני הכא היא אסכרא דתנינן בפ' הספינה היא רפסודות בלשון המקרא:",
+   "h": "99bf6929",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>It is an <i>asda</i>.</b> – Which is taught here; it is the <i>askedia</i> that we learned in the chapter \"The ship\" (Bava Batra chapter five); it is <i>rafsodot</i> in the language of Scripture.",
+   "note": ""
+  },
+  "4:6:1:1": {
+   "he": "מתני'<b>.</b> אין תפלת מוספין אלא בחבר עיר. בחבורות העיר כלומר בציבור ולא ביחיד:",
+   "h": "711acacc",
+   "temple": "",
+   "note_required": true,
+   "en": "Mishnah: <b>The additional prayer is only in a town congregation (<i>ḥever ir</i>).</b> – In the congregations of the town, that is, in public and not for an individual.",
+   "note": "The additional offerings (<i>musafim</i>) of Sabbaths, New Moons and festivals were public offerings (<i>korbenot tzibbur</i>): they were bought from the half-shekel contributions of all Israel kept in the Temple treasury (<i>terumat ha-lishkah</i>, Mishnah Shekalim 4:1) and brought on behalf of the whole people, never by an individual. Rabbi Elazar ben Azaryah's view that the Musaf prayer is said only in a town congregation follows this: the prayer corresponding to a communal offering belongs to the community. The Sages, who require it of individuals too, treat it like the other prayers, which every person says."
+  },
+  "4:6:1:2": {
+   "he": "<b>בחבר עיר וכו'.</b> בין בציבור בין ביחיד:",
+   "h": "a205e3d8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In a town congregation, etc.</b> – Both in public and for an individual.",
+   "note": ""
+  },
+  "4:6:1:3": {
+   "he": "<b>רבי יהודה אומר משמו.</b> של ר\"א בן עזריה וכו' ואיכא בין ת\"ק לר' יהודה ביחיד הדר בעיר שאין שם עשרה דלת\"ק אליבא דר\"א בן עזריה דאמר לא תקנוה אלא בחבר עיר יחיד זה פטור ולר' יהודה משמו אין היחיד פטור אלא כשהוא במקום עשרה שהש\"צ פיטרו והלכה כחכמים:",
+   "h": "69ee2132",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yehuda says in his name.</b> – Of Rabbi Elazar ben Azaryah, etc. The difference between the first Tanna and Rabbi Yehuda is with an individual living in a town where there are not ten: for the first Tanna, according to Rabbi Elazar ben Azaryah, who said they instituted it only in a town congregation, this individual is exempt; and for Rabbi Yehuda in his name, the individual is exempt only when he is in a place of ten, where the prayer leader exempts him. The halakha follows the Sages.",
+   "note": ""
+  },
+  "4:6:2:1": {
+   "he": "גמ' <b>הלכה כר' יודה וכו'.</b> דאין היחיד פטור מתפלת מוספין אלא במקום שיש חבר העיר:",
+   "h": "6e49d7fd",
+   "temple": "",
+   "note_required": true,
+   "en": "Gemara: <b>The halakha follows Rabbi Yehuda, etc.</b> – That the individual is exempt from the additional prayer only in a place where there is a town congregation.",
+   "note": "Behind Rabbi Yehuda's version stands the role of the prayer leader as the community's representative, like the priests and the delegation of the <i>ma'amad</i> who stood over the public offerings in the Temple on behalf of all Israel (Mishnah Ta'anit 4:2). Where a congregation prays Musaf, the representative's prayer covers each individual, just as the public offering was brought for everyone without each person bringing his own. Shmuel's report that he prayed Musaf alone only once, when the public prayer did not take place, shows this principle in practice."
+  },
+  "4:6:2:2": {
+   "he": "<b>מילתיה דשמואל אמר כן.</b> ואף שמואל שמענו ממילתיה דס\"ל כן דאמר מן יומי לא התפללתי מוסף משום שסמכתי על הש\"צ שמוציא ידי חובתי אלא פעם אחת שמת בנו של ריש גלותא והיו כל העם טרודין ולא היו יכולין להתפלל בצבור ואז התפללתי תפלת מוסף ביחיד אלמא דהיכא דמצלו צבור היחיד פטור הוא ממוסף אבל בלאו הכי לא וכר' יודה:",
+   "h": "56a1fd7b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Shmuel's statement says so.</b> – And we have also heard from Shmuel's statement that he holds so, for he said: \"In all my days I never prayed the additional prayer,\" because I relied on the prayer leader, who fulfills my obligation, \"except once, when the son of the Exilarch died\" and all the people were preoccupied and could not pray in public; and then I prayed the additional prayer as an individual. Hence where the congregation prays, the individual is exempt from Musaf, but otherwise not – according to Rabbi Yehuda.",
+   "note": ""
+  },
+  "4:6:3:1": {
+   "he": "<b>מיליהון דרבנן.</b> הני דלקמן פליגין עליה דשמואל דאמר ר' יעקב בר אידי דברועים ובקייצים שומרי מוקצת התאנים האי מתניתא. כלומר דלאינהו הוא שאמרו שהש\"צ מוציא ידי חובתן לפי שאלו הן בשדה תמיד ואינם בקיאים בתפלה וא\"כ לא אמרו אלא ברועים ובקייצים בלבד הא שאר כל האדם חייבין להתפלל מוסף ואפילו במקום שיש חבר עיר דלא כשמואל:",
+   "h": "73177b62",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The words of the Rabbis.</b> – These that follow disagree with Shmuel; for Rabbi Yaakov bar Idi said that this Mishnah [speaks of] shepherds and <i>kayatzim</i> – guards of drying figs. That is, it is for them that they said the prayer leader fulfills their obligation, because they are always in the field and are not proficient in prayer. If so, they said it only of shepherds and <i>kayatzim</i>; but all other people are obligated to pray Musaf even in a place where there is a town congregation – not like Shmuel.",
+   "note": ""
+  },
+  "4:6:3:2": {
+   "he": "<b>מילתיה דר' יוחנן.</b> וכן שמענו מדר' יוחנן שאמר שראה לרבו ר' ינאי שהיה עומד ומתפלל שחרית בשוק של ציפורי והלך ד' אמות וחזר ומתפלל שם מוסף ומשום שצריך להפסיק מעט בין תפלה לתפלה כדלקמן ומיהת שמעינן דלא כשמואל דכי אין חבר עיר בציפורין ודאי דאיכא ואפ\"ה התפלל מוסף ביחיד:",
+   "h": "2515b80a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yoḥanan's statement.</b> – And so we have heard from Rabbi Yoḥanan, who said that he saw his teacher Rabbi Yannai standing and praying Shacharit in the market of Tzippori, and he walked four cubits and again prayed Musaf there – because one must make a slight break between prayer and prayer, as below. At any rate we learn that it is not like Shmuel; for is there no town congregation in Tzippori? Certainly there is, and nevertheless he prayed Musaf as an individual.",
+   "note": ""
+  },
+  "4:6:3:3": {
+   "he": "<b>את שמע מינה תלת.</b> וקאמר הש\"ס דמהאי דאמר ר' יוחנן ש\"מ תלת מילי לדינא:",
+   "h": "c2b505bc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>You learn three things from it.</b> – And the Talmud says that from what Rabbi Yoḥanan said we learn three matters of law.",
+   "note": ""
+  },
+  "4:6:3:4": {
+   "he": "<b>את שמע מינה של ציפורין בציפורין.</b> כלומר חדא דשמעינן מינה דשוק של ציפורי הוי כמו שאם היה בציפורי גופה ולמאי נ\"מ להא דאמרינן בסוף פ\"ק דכתובות על מתני' א\"ר יוסי מעשה בתינוקת שירדה למלאות מים מן העין ונאנסה והכשירה ר' יוחנן בן נורי לכהונה ע\"פ רוב העיר כשירין כדמפרשינן התם טעמא דבקרונה של ציפורי הוה עובדא והוה תרי רובי רוב הסיעה ורוב העיר ופליגי אמוראי התם כשפירש ובעל דחד אמר אם פירש מן העיר אז הוי כפירש מן הקבוע וכמחצה על מחצה היא ולא אזלינן בתר רובא אבל אם פירש מן הפלטיא והוא שוק של צפורי הואיל ורה\"ר היא לא הוי כקבוע ואזלינן בתר רובא וחד אמר דאף אם פירש מן השוק הוה ליה כפירש מצפורי גופה ולא אזלינן בתר רובא והשתא קאמר הכא דהואיל והעיד ר' יוחנן דר' ינאי לא ס\"ל כהא דשמואל משום דראה אותו מתפלל מוסף בשוק של צפורי ואף שיש שם חבר העיר והרי בשוק היה המעשה ולא בתוך העיר אלא ש\"מ דשוק של ציפורי כציפורי גופה הויא וה\"ה לדינא דהתם דשדינן שוק של ציפורי בתר ציפורי גופה לחומרא ואם פירש משם לא אזלינן בתר רובא:",
+   "h": "66699b3e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>You learn from it that [the market] of Tzippori is like Tzippori.</b> – That is, one thing we learn from it is that the market of Tzippori is as if one were in Tzippori itself. For what practical difference? For what we say at the end of chapter one of Ketubot on the Mishnah \"Rabbi Yose said: It happened with a girl who went down to draw water from the spring and was violated, and Rabbi Yoḥanan ben Nuri declared her fit for the priesthood on the basis of the majority of the town [being] fit.\" As they explain the reason there: the incident was at the caravan of Tzippori, and there were two majorities, the majority of the caravan and the majority of the town. The Amoraim disagree there when [the man] separated and had relations: one says if he separated from the town, it is like separating from a fixed [group] and like half and half, and we do not follow the majority; but if he separated from the <i>platia</i>, which is the market of Tzippori, since it is a public domain, it is not like a fixed [group] and we follow the majority. And one says that even if he separated from the market, it is like separating from Tzippori itself, and we do not follow the majority. And now he says here: since Rabbi Yoḥanan testified that Rabbi Yannai does not hold like this [view] of Shmuel, because he saw him praying Musaf in the market of Tzippori even though there is a town congregation there – and the incident was in the market and not inside the town – we learn that the market of Tzippori is like Tzippori itself. And the same applies to the law there: we put the market of Tzippori after Tzippori itself stringently, and if he separated from there, we do not follow the majority.",
+   "note": ""
+  },
+  "4:6:3:5": {
+   "he": "<b>ולא סוף דבר וכו'.</b> הא דאמר ומהלך ד' אמות לאו דוקא הוא אלא אם שהא כדי הילוך ד' אמות בין תפלה לתפלה סגי:",
+   "h": "b68e4cd1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And not only, etc.</b> – What he said, \"and he walks four cubits,\" is not precise; rather, if he waited as long as walking four cubits between prayer and prayer, it suffices.",
+   "note": ""
+  },
+  "4:6:4:1": {
+   "he": "<b>צריך לחדש בה דבר.</b> בתפלת מוסף שמתפלל מיד אחר של שחרית דוקא אם יחדש בה דבר ואם לאו הוי כמתפלל וחוזר ומתפלל תפלה אחת:",
+   "h": "c0882d00",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He must say something new in it.</b> – In the additional prayer, which he prays immediately after Shacharit: specifically if he says something new in it; and if not, it is like one who prays and prays the same prayer again.",
+   "note": ""
+  },
+  "4:6:4:2": {
+   "he": "<b>ושמואל אמר.</b> א\"צ דתפלה אחרת היא לחובת היום בפני עצמה:",
+   "h": "b592ccb2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Shmuel said.</b> – It is not necessary, for it is another prayer, for the obligation of the day by itself.",
+   "note": ""
+  },
+  "4:6:4:3": {
+   "he": "<b>אפילו אמר ונעשה.</b> אם לא חדש בה דבר בנוסח ברכה האמצעית אלא זה בלבד שאמר יהי רצון שנעשה לפניך וכו' וסיים במקדש השבת יצא:",
+   "h": "bde97555",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Even if he said \"and we will perform.\"</b> – If he said nothing new in the text of the middle blessing, but only this, \"May it be Your will that we perform before You, etc.,\" and concluded \"who sanctifies the Sabbath,\" he has fulfilled [his obligation].",
+   "note": "The minimal formula – \"and we will perform before You our obligations, the daily <i>tamid</i> offerings and the additional offering\" – shows what makes Musaf a prayer of its own: the mention of the specific Temple offerings of the day. In the full liturgy this becomes the recital of the verses of the <i>musaf</i> from Numbers 28–29, together with the request to return to Zion and offer them there \"as is written in Your Torah.\" Rabbi Yose's ruling that even this single sentence suffices underlines that the core of the Musaf blessing is the memory of the sacrifices that the Temple no longer offers."
+  },
+  "4:6:5:1": {
+   "he": "<b>נתפלל.</b> חוזר ומתפלל עמהן כדי להתפלל עם הציבור:",
+   "h": "293c1f63",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He prayed.</b> – He goes back and prays with them, in order to pray with the congregation.",
+   "note": ""
+  },
+  "4:6:5:2": {
+   "he": "<b>אתת צלותא.</b> דצבורא:",
+   "h": "2ff255cf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The prayer came.</b> – Of the congregation.",
+   "note": ""
+  },
+  "4:6:6:1": {
+   "he": "<b>נתפלל של.</b> שחרית ובא ומצאן מתפללין של מוסף. והצבור הוא שמתפללין בזה אין חילוק אם יכול לגמור עד שלא יתחיל הש\"צ או לא משום דחובת מוסף ג\"כ עליו כמו עליהם ומתפלל עמהן:",
+   "h": "bc7eebc7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He prayed Shacharit.</b> – And came and found them praying Musaf, and the congregation is praying: here there is no distinction whether he can finish before the prayer leader begins or not, because the obligation of Musaf is on him as it is on them, and he prays with them.",
+   "note": ""
+  },
+  "4:6:6:2": {
+   "he": "<b>לא נתפלל של שחרית ובא ומצאן מתפללין מוסף.</b> והוא רוצה להתפלל של שחרית בזה יש חילוק דאם הוא יודע שהוא מתחיל וגומר וכו' דהואיל ואינו מתפלל תפלה שמתפללין הצבור אל יתחיל להתפלל עמהן אם לא יכול לגמור קודם שיתחיל הש\"צ ויגיע למקום שצריך לענות אמן אחריו:",
+   "h": "11740325",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He had not prayed Shacharit and came and found them praying Musaf.</b> – And he wants to pray Shacharit: here there is a distinction. If he knows that he can begin and finish, etc. – since he is not praying the prayer the congregation is praying, he should not begin to pray with them unless he can finish before the prayer leader begins and reaches the place where he must answer Amen after him.",
+   "note": ""
+  },
+  "4:6:6:3": {
+   "he": "<b>באיזה אמן וכו'.</b> לאו אהכא קאי אלא משום דגרסי' להא לעיל פ\"ג בהלכה ב' בזה שנכנס לבהכ\"נ ומצאן עומדים ומתפללין אם יכול להתחיל ולגמור כדי שיענה אמן ובאיזה אמן וכו' מייתי לה הכא כדרך הש\"ס הזה וכלומר דהכא דבמוסף איירי ואין מוסף אלא בשבת וי\"ט אם כן באמן דהאל הקדוש הוא הכא דהא מסיק לעיל דלא פליגי:",
+   "h": "310f7f9b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Which Amen, etc.</b> – This does not refer to here; rather, because we read this above in chapter three, halakha two, about one who enters the synagogue and finds them standing and praying – if he can begin and finish so as to answer Amen, and which Amen, etc. – he brings it here in the manner of this Talmud. That is: here, since it deals with Musaf, and there is Musaf only on Shabbat and festivals, it is the Amen of \"the holy God,\" for he concludes above that they do not disagree.",
+   "note": ""
+  },
+  "4:6:7:1": {
+   "he": "<b>תמן תנינן.</b> בשלהי ראש השנה וגרסי' שם נמי להא:",
+   "h": "4c05e96d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – At the end of Rosh Hashanah, and we read this there too.",
+   "note": ""
+  },
+  "4:6:7:2": {
+   "he": "<b>הלכה כר\"ג באלין תקיעתא.</b> באלו הברכות של ר\"ה יום תקיעתא דהש\"צ מוציא את הרבים ואף למי שהוא בקי משום דאוושי ברכות טובא:",
+   "h": "ba5a8801",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The halakha follows Rabban Gamliel in these [days of] blasts.</b> – In these blessings of Rosh Hashanah, the day of blasts: the prayer leader fulfills the obligation of the many, even of one who is proficient, because the blessings are very many.",
+   "note": ""
+  },
+  "4:6:7:3": {
+   "he": "<b>הוו יתבין תמן.</b> בבבל היו יושבין בעת תפלת הברכות דר\"ה ולאחר שהתפללו כבר בפני עצמן הגיע שעת תפלת הצבור וקם רב חסדא וחזר והתפלל עם הצבור:",
+   "h": "69789a77",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They were sitting there.</b> – In Babylonia they were sitting at the time of the prayer of the blessings of Rosh Hashanah; and after they had already prayed by themselves, the time of the congregation's prayer arrived, and Rav Ḥisda rose and prayed again with the congregation.",
+   "note": ""
+  },
+  "4:6:7:4": {
+   "he": "<b>דנחתין מערבאי ואמרין תמן בשם ר' יוחנן וכו'.</b> כן הוא בר\"ה בני א\"י שירדו לכאן אמרו ששם שמעו מר' יוחנן דפסק הלכה כר\"ג בברכות דר\"ה והואיל ואנא לא כוונית בתחלה בתפלה לפיכך אני חוזר ומתפלל:",
+   "h": "919a67b1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For the westerners went down and said there in the name of Rabbi Yoḥanan, etc.</b> – So it is in Rosh Hashanah: the people of the Land of Israel who went down here said that there they heard from Rabbi Yoḥanan, who ruled the halakha follows Rabban Gamliel in the blessings of Rosh Hashanah; and since I did not concentrate at first in the prayer, therefore I go back and pray.",
+   "note": ""
+  },
+  "4:6:7:5": {
+   "he": "<b>הא אילו כוונית הוינא נפק ידי חובתי.</b> כלומר דקמ\"ל דאפי' במי שהוא בקי אמרו כן והלכך קאמר ואני שבקי אני ואלו כוונתי בתפלתי בתחלה הייתי יוצא ידי חובתי ועכשיו שלא כוונתי הש\"צ הוא שמוציאני:",
+   "h": "97affd38",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But had I concentrated, I would have fulfilled my obligation.</b> – That is, it teaches us that even for one who is proficient they said so. Therefore he says: and I, who am proficient – had I concentrated in my prayer at first, I would have fulfilled my obligation; and now that I did not concentrate, the prayer leader is the one who fulfills it for me.",
+   "note": ""
+  },
+  "4:6:7:6": {
+   "he": "<b>ויאות.</b> האי פיסקא דפסקו כר\"ג שפיר הוא ואע\"פ דרבים פליגי עליה משום דכל תנאי הוא דתני להא בשם ר\"ג אבל ר' הושעיא בברייתא תני לדר\"ג בשם חכמים דאמרי הכי והלכה כרבים:",
+   "h": "73f1d0b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is fitting.</b> – This ruling, that they decided like Rabban Gamliel, is right, even though many disagree with him; for it is every Tanna who teaches this in the name of Rabban Gamliel, but Rabbi Hoshaya in a baraita teaches Rabban Gamliel's [view] in the name of the Sages, who say so; and the halakha follows the many.",
+   "note": ""
+  },
+  "4:6:7:7": {
+   "he": "<b>והוא שיהיה שם.</b> מי שהוא רוצה לצאת ידי חובתו בזה שהוא שומע מהש\"צ צריך שיהיה שם מראש התפלה וישמע הברכות על הסדר:",
+   "h": "f33e612d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided he is there.</b> – One who wants to fulfill his obligation by hearing from the prayer leader must be there from the beginning of the prayer and hear the blessings in order.",
+   "note": ""
+  },
+  "4:6:7:8": {
+   "he": "<b>ומתני' אמרה כן.</b> וממתני' נמי שמעינן כן דקתני סדר ברכות וכו' אלמא דצריך שיהו נאמרין כסדרן אבות וגבורות וקדושת השם וכולל מלכיות עם קדושת היום וזכרונות ושופרות:",
+   "h": "d746ed74",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Mishnah says so.</b> – And from the Mishnah too we learn so, for it teaches \"the order of blessings, etc.\" Hence they must be said in their order: <i>Avot</i>, <i>Gevurot</i> and the holiness of the Name, and he includes <i>Malkhuyot</i> with the holiness of the day, and <i>Zikhronot</i> and <i>Shofarot</i>.",
+   "note": ""
+  },
+  "4:6:7:9": {
+   "he": "הדרן עלך תפלת השחר",
+   "h": "47b1823d",
+   "temple": "",
+   "note_required": false,
+   "en": "We return to you, chapter \"The morning prayer.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}

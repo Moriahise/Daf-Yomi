@@ -1,0 +1,806 @@
+{
+ "work": "penei-moshe",
+ "masechet": "berakhot",
+ "perek": 8,
+ "teil": 1,
+ "template": {
+  "stand": "33d7c3cb",
+  "created": "2026-12-22",
+  "halakhot": [
+   "8:1",
+   "8:2",
+   "8:3",
+   "8:4"
+  ],
+  "comments": 97,
+  "temple_notes": 2,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Berakhot",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "8:1:1:1": {
+   "he": "מתני' <b>אלו דברים מברך על היום.</b> בתחל' לפי שהיו' גורם לקידוש שלא בא כוס זה אלא בשביל קידוש לשבת ועוד שכבר קדש היום משקיבל עליו ועדיין יין לא בא על השלחן וכשם שקדם לכניסה כך קודם לברכה:",
+   "h": "56ad1763",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>These are the matters … he blesses over the day.</b> – First, because the day causes the Kiddush, for this cup came only for the sake of the Kiddush of Shabbat; and further, the day has already been sanctified since he accepted it, while the wine has not yet come to the table; and just as it came first in entering, so it comes first in blessing.",
+   "note": ""
+  },
+  "8:1:1:2": {
+   "he": "<b>וב\"ה אומרי' מברך על היין תחלה.</b> לפי שהיין גורם לקידוש וה\"ה המקדש על הפת ואם אין לו יין או פת לא יקדש ועוד תדיר ושאינו תדיר תדיר קודם:",
+   "h": "e3fa1e68",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>And Beit Hillel say: he blesses over the wine first.</b> – Because the wine causes the Kiddush; and the same applies to one who makes Kiddush over bread; and if he has no wine or bread, he does not make Kiddush. And further: [of] the frequent and the infrequent, the frequent comes first.",
+   "note": "The principle \"the frequent and the infrequent – the frequent comes first\" (<i>tadir ve-she-eino tadir, tadir kodem</i>) is a rule of the Temple service. Mishnah Zevaḥim 10:1 states that whatever is more frequent than another precedes it: the daily <i>tamid</i> offerings come before the additional (<i>musaf</i>) offerings, and the additional offerings of Shabbat before those of the New Moon. The source is the wording of the festival offerings, \"besides the burnt offering of the morning, which is for a continual burnt offering (<i>olat ha-tamid</i>)\" (Numbers 28:23): the continual offering is offered first. Beit Hillel apply the same order of the altar to the table: the blessing over wine, said on every day, precedes the Kiddush, which is said only on Sabbaths and festivals."
+  },
+  "8:1:2:1": {
+   "he": "גמ' <b>מה טעמהון דב\"ש וכו'.</b> כדפרישית במתני':",
+   "h": "18a83e5a",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>What is the reason of Beit Shammai, etc.?</b> – As I explained in the Mishnah.",
+   "note": ""
+  },
+  "8:1:3:1": {
+   "he": "<b>מדברי שניהן נלמד.</b> דסבירא להו דבהבדלה לעולם ברכת היין קודם ואח\"כ ברכת הבדלה דלא דמיא לקידוש כדמפרש ואזיל:",
+   "h": "18155bb1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From the words of both of them we learn.</b> – That they hold that in Havdalah the blessing over the wine always comes first, and afterwards the blessing of Havdalah; for it is not like Kiddush, as he goes on to explain.",
+   "note": ""
+  },
+  "8:1:3:2": {
+   "he": "<b>כלום טעמהון דב\"ש.</b> שהרי טעמייהו דב\"ש גבי קידוש לא הויא אלא מפני שקדושת היום גרמה ליין שיבא לפיכך סברי דקדושת היום קודמת אבל כאן הואיל ולאו הבדלה גרמה ליין שיבא דהא עיקר הבדלה בתפלה היא ולא אמרו שיחזור ויבדיל על הכוס אלא מפני התינוקות כדאמרי' לעיל פ' תפלת השחר הלכך אף ב\"ש מודים בהבדלה שברכת היין קודם:",
+   "h": "9eb30c32",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Is not the whole reason of Beit Shammai.</b> – For the reason of Beit Shammai regarding Kiddush is only that the sanctity of the day caused the wine to come; therefore they hold that the sanctity of the day comes first. But here, since Havdalah did not cause the wine to come – for the main [place] of Havdalah is in prayer, and they said to repeat Havdalah over the cup only because of the children, as we said above in the chapter \"The morning prayer\" – therefore even Beit Shammai agree regarding Havdalah that the blessing over the wine comes first.",
+   "note": ""
+  },
+  "8:1:3:3": {
+   "he": "<b>כלום טעמהון דב\"ה.</b> כלומר ולב\"ה ודאי שייכא נמי האי טעמא דאמרי גבי קידוש דתדיר ושאינו תדיר תדיר קודם וכמו כן בהבדלה:",
+   "h": "cf925fe9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Is not the whole reason of Beit Hillel.</b> – That is, for Beit Hillel certainly the reason they gave regarding Kiddush also applies: of the frequent and the infrequent, the frequent comes first; and likewise in Havdalah.",
+   "note": ""
+  },
+  "8:1:3:4": {
+   "he": "<b>אמר ר' מנא.</b> דלא היא דמאי חזית דנקטת להני טעמי דידהו דב\"ש ודב\"ה גבי קידוש למילף מינייהו דמה גבי הבדלה דברכת יין קודמת נקיט אידך טעמייהו דידהו דגבי קידוש ואשכחן איפכא דגבי הבדלה איכא למימר דלכ\"ע ברכת הבדל קודמת כדמפרש ואזיל:",
+   "h": "005b0f17",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Mana said.</b> – That it is not so; for why do you take these reasons of Beit Shammai and Beit Hillel regarding Kiddush to learn from them that regarding Havdalah the blessing of wine comes first? Take their other reasons regarding Kiddush, and we find the reverse: regarding Havdalah one may say that according to all the blessing of Havdalah comes first, as he goes on to explain.",
+   "note": ""
+  },
+  "8:1:3:5": {
+   "he": "<b>כלום טעמהון דב\"ש וכו'.</b> וא\"כ וכאן נמי הואיל ונתחייב בהבדלה מיד שחשכה למ\"ש קודם שבא היין לפניו בדין הוא שהבדלה ג\"כ קודמת ליין כמו קידוש לב\"ש:",
+   "h": "7df939d8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Is not the whole reason of Beit Shammai, etc.</b> – If so, here too, since he became obligated in Havdalah as soon as it grew dark at the end of Shabbat, before the wine came before him, by right Havdalah too should come before the wine, like Kiddush for Beit Shammai.",
+   "note": ""
+  },
+  "8:1:3:6": {
+   "he": "<b>כלום טעמהון דב\"ה.</b> ולב\"ה דטעמייהו גבי קידוש אינו אלא לפי שהיין או הפת קודם לקידוש היום שתאמר אבל כאן הואיל ואין היין גורם להבדלה דלא תליא הבדלה ביין אף ב\"ה מודו דהבדלה קודמת לברכת היין והלכך מהא ליכא למישמע מינה:",
+   "h": "455c99c2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Is not the whole reason of Beit Hillel.</b> – And for Beit Hillel, whose reason regarding Kiddush is only that the wine or the bread causes the Kiddush of the day to be said; but here, since the wine does not cause the Havdalah, for Havdalah does not depend on wine, even Beit Hillel agree that Havdalah comes before the blessing over the wine. Therefore nothing can be learned from this.",
+   "note": ""
+  },
+  "8:1:4:1": {
+   "he": "<b>מדברי שניהן.</b> מדר' יוסה ומדר' מנא דמר מדייק הכי ומר מדייק איפכא אליבא דב\"ש וב\"ה מיהת מדברי שניהן נלמד דמבדילין בלא יין אבל אין מקדשין אלא ביין כדקאמרי תרווייהו בפשיטות דאין היין מעכב בהבדלה כמו דמעכב בקידוש:",
+   "h": "4a10f204",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From the words of both of them.</b> – From [the words of] Rabbi Yose and Rabbi Mana – for one infers this way and the other infers the reverse according to Beit Shammai and Beit Hillel – at any rate from the words of both of them we learn that one may make Havdalah without wine, but one makes Kiddush only with wine. For both of them say plainly that wine is not indispensable for Havdalah as it is indispensable for Kiddush.",
+   "note": ""
+  },
+  "8:1:4:2": {
+   "he": "<b>היא דעתיה דר' זעירא.</b> וכן נמי היא דעתי' דר\"ז גופיה דאמר מבדילין על השכר במקום שאין יין מצוי דהיין אינו מעכב להבדלה והולכין ממקום למקום משום קידושא למישמע קידוש על היין דעיקר מצות קידוש על היין:",
+   "h": "176f4310",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This is the view of Rabbi Ze'ira.</b> – And this is also the view of Rabbi Ze'ira himself, who said that one makes Havdalah over beer where wine is not available, for wine is not indispensable for Havdalah; and one goes from place to place for Kiddush, to hear Kiddush over wine, for the main commandment of Kiddush is over wine.",
+   "note": ""
+  },
+  "8:1:5:1": {
+   "he": "<b>נהיגין תמן.</b> בבבל במקום שאין יין לקדש עליו הש\"צ עובר לפני התיבה ואומר ברכת מעין שבע וחותם וכו' ובזה יצאו ידי קידוש:",
+   "h": "864bd87e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They practice there.</b> – In Babylonia, where there is no wine to make Kiddush over, the prayer leader passes before the ark and says the blessing that is an abstract of seven, and closes, etc.; and by this they fulfill [the obligation of] Kiddush.",
+   "note": ""
+  },
+  "8:1:6:1": {
+   "he": "<b>וקשיא על דב\"ש בלילי שבת.</b> כלומר דהא לפעמים משכחת לה בלילי שבת דאי אפשר למיעבד כסברא דב\"ש גבי קידוש ולמאי דס\"ל לב\"ש נמי גבי יין ומזון במתני' דסוף פירקין היכא דאין שם אלא אותו כוס והשתא אי מקלעי הני גוונא בלילי שבת היאך ינהוג אליבא דב\"ש דממ\"נ קשיא כדמסיק ואזיל להקושיא:",
+   "h": "efcbcdde",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is difficult for Beit Shammai on Sabbath night.</b> – That is, for sometimes you find on Sabbath night that it is impossible to act according to the reasoning of Beit Shammai regarding Kiddush and according to what Beit Shammai hold regarding wine and food in the Mishnah at the end of our chapter, where there is only that one cup. And now, if such a case happens on Sabbath night, how should he act according to Beit Shammai? For whichever way you take it, it is difficult, as he goes on to conclude the objection.",
+   "note": ""
+  },
+  "8:1:6:2": {
+   "he": "<b>היך עבידה.</b> בהי גוונא מקשינן לה ומפרש וקאמר בכגון שהיה יושב ואוכל בע\"ש וחשכה לילי שבת וצריך הוא לקדש קדושת היום על היין ואין שם אלא אותו הכוס יין בלבד ואם יקדש עליו לא יהיה לו יין לברך על המזון:",
+   "h": "6852c15a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How is it done?</b> – In what case do we raise the objection? And he explains: for example, where he was sitting and eating on Sabbath eve, and it grew dark on Sabbath night, and he must make Kiddush for the sanctity of the day over wine, and there is only that one cup of wine; and if he makes Kiddush over it, he will have no wine to bless the Grace after Meals.",
+   "note": ""
+  },
+  "8:1:6:3": {
+   "he": "<b>את אמר מניחו לאחר המזון ומשלשל כולם עליו.</b> כלומר דודאי את אומר בזה דהדין הוא שיניח עד לאחר המזון ויאמר הכל קידוש וברכת המזון על אותו כוס וכדתנינן בתוספתא פ\"ה גבי מ\"ש וכדלקמן וה\"ה נמי בהאי גוונא בלילי שבת והשתא קשיא מה נפשך לב\"ש היאך יעשה:",
+   "h": "11f98a64",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>You say: he leaves it until after the meal and attaches all of them to it.</b> – That is, certainly you say in this case that the law is that he leaves it until after the meal and says everything – Kiddush and the Grace after Meals – over that cup, as we learned in the Tosefta, chapter five, regarding the end of Shabbat, and as below; and the same applies in this case on Sabbath night. And now it is difficult: whichever way you take it, for Beit Shammai how shall he act?",
+   "note": ""
+  },
+  "8:1:6:4": {
+   "he": "<b>יברך על היום.</b> קודם כדאמרינן במתני' דקדושת היום קודם ליין הא הכא איכא נמי מזון ובודאי ברכת המזון קודם לקידוש היום שהרי נתחייב בברכת המזון קודם שקידש עליו היום:",
+   "h": "b5740627",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Shall he bless over the day?</b> – First, as we say in the Mishnah that the sanctity of the day comes before the wine? But here there is also food, and certainly the Grace after Meals comes before the Kiddush of the day, for he became obligated in the Grace after Meals before the day was sanctified upon him.",
+   "note": ""
+  },
+  "8:1:6:5": {
+   "he": "<b>יברך על המזון.</b> ואי תימא דאין ה\"נ דיברך על המזון מקודם הא ליתא דהרי הכא היין קודם לב\"ש כדאמרי במתני' דסוף פרקין גבי בא להם יין בתוך המזון ומייתי לה לקמיה:",
+   "h": "7f0b6978",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Shall he bless over the food?</b> – And if you say that indeed he should bless over the food first – this is not so, for here the wine comes first for Beit Shammai, as they say in the Mishnah at the end of our chapter regarding \"wine came to them during the meal\"; and he brings it next.",
+   "note": ""
+  },
+  "8:1:6:6": {
+   "he": "<b>יברך על היין.</b> ואם תאמר דיברך על היין קודם להמזון הא נמי אי אפשר דכשבא לברך על היין קידוש היום קודם לו כדאמרי ב\"ש במתני':",
+   "h": "3827646b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Shall he bless over the wine?</b> – And if you say that he should bless over the wine before the food – this too is impossible, for when he comes to bless over the wine, the sanctity of the day comes before it, as Beit Shammai say in the Mishnah.",
+   "note": ""
+  },
+  "8:1:6:7": {
+   "he": "<b>נשמעינה מן הדא.</b> זה הכל מן הקושיא וכלומר והיכא שמעינן להא דאמרת לב\"ש היין קודם להמזון מן הדא דתנינן בסוף פרקין בא להם יין בתוך המזון ואין שם אלא אותו הכוס ב\"ש אומרי' מברך על היין ואח\"כ מברך על המזון וא\"כ היאך יתנהג עצמו בכה\"ג אליבא דב\"ש:",
+   "h": "31adbd8d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us learn it from this.</b> – This is all part of the objection. That is: and from where do we hear what you said, that for Beit Shammai the wine comes before the food? From what we learned at the end of our chapter: \"Wine came to them during the meal and there is only that one cup – Beit Shammai say: he blesses over the wine and afterwards blesses over the food.\" If so, how should he conduct himself in such a case according to Beit Shammai?",
+   "note": ""
+  },
+  "8:1:6:8": {
+   "he": "<b>אמר ר' בא.</b> דלא קשיא מידי מהאי מתני' דסוף פרקין דמייתית ראיה לגוונא דהכא דלב\"ש מברך על היין מקודם להמזון דשאני הוא התם דע\"י שהיא ברכה קטנה בורא פרי הגפן בלבד הלכך הוא דקסברי ב\"ש התם דמברך על היין מקודם שאם אתה אומר שימתין עד לאחר ברכת המזון חיישינן שמא ישכח וישתה מיד בלא ברכה אבל הכא שצריך הוא לקדש קדושת היום ומכיון שהוא ממתין לשלשה על ידי הכוס אינו שכח מקודשת היום ולא חיישינן שמא ישתה עד שלא יקדש:",
+   "h": "413cb11e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ba said.</b> – That there is no difficulty at all from this Mishnah at the end of our chapter, which you bring as proof for the case here that for Beit Shammai he blesses over the wine before the food. For it is different there: because it is a short blessing – only \"who creates the fruit of the vine\" – Beit Shammai hold there that he blesses over the wine first; for if you say he should wait until after the Grace after Meals, we are concerned lest he forget and drink immediately without a blessing. But here, where he must make Kiddush for the sanctity of the day, since he waits to attach three [blessings] to the cup, he does not forget the sanctity of the day, and we are not concerned lest he drink before he makes Kiddush.",
+   "note": ""
+  },
+  "8:1:6:9": {
+   "he": "<b>וכיצד יעשו על דברי ב\"ש.</b> והשתא מסיק לה דלר' בא דקאמר דהכא איכא תקנתא לב\"ש נמי וכיצד יעשה יברך על המזון תחלה דבהאי גוונא מודו ב\"ש דליכא למיחש למידי כדאמרן ואח\"כ מברך קדושת היום ואח\"כ על היין כסבר' דידהו במתני':",
+   "h": "8e690886",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And how shall they act according to Beit Shammai?</b> – And now he concludes: according to Rabbi Ba, who says that here there is a remedy for Beit Shammai too – how shall he act? He blesses over the food first, for in such a case Beit Shammai agree that there is nothing to be concerned about, as we said; and afterwards he blesses the sanctity of the day, and afterwards over the wine, according to their reasoning in the Mishnah.",
+   "note": ""
+  },
+  "8:1:7:1": {
+   "he": "<b>וקשי' על דברי ב\"ה.</b> השתא מהדר הש\"ס לדייק גם אליבא דב\"ה דודאי בלילי שבת ובגוונא דהוה מדייק לי' אליבא דב\"ש ליכא למידק כלל אליבא דב\"ה דפשוט הוא דבגוונא דתאמר היה יושב ואוכל בע\"ש וכו' ואין שם אלא אותך הכוס דלב\"ה מברך על המזון ואח\"כ על היין ואח\"כ על היום כי קשיא לן אליבא דב\"ה במוצאי שבת הוא דקשיא לן וכעין גוונא דהוה מדייקינן אליבא דב\"ש בע\"ש ה\"נ מדייקינן השתא אליבא דב\"ה במ\"ש וכדמפרש ואזיל:",
+   "h": "a1ebf931",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is difficult according to Beit Hillel.</b> – Now the Talmud goes back to raise a difficulty also according to Beit Hillel. For certainly on Sabbath night, in the case where it raised the difficulty according to Beit Shammai, there is no difficulty at all according to Beit Hillel; for it is simple that in the case you mention – he was sitting and eating on Sabbath eve, etc., and there is only that one cup – for Beit Hillel he blesses over the food, then over the wine, then over the day. Where it is difficult for us according to Beit Hillel is at the end of Shabbat; and like the case in which we raised the difficulty according to Beit Shammai on Sabbath eve, we now raise it according to Beit Hillel at the end of Shabbat, as he goes on to explain.",
+   "note": ""
+  },
+  "8:1:7:2": {
+   "he": "<b>היך עבידא.</b> בהי גוונא קא מיבעיא לן וקאמר בכגון שהיה יושב ואוכל בשבת וחשכה מוצאי שבת וצריך הוא להבדיל ואין שם אלא אותו הכוס ואם יבדיל לא יהי' לו יין לברך על המזון:",
+   "h": "d0e5f115",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How is it done?</b> – In what case do we ask? And he says: for example, where he was sitting and eating on Shabbat and it grew dark at the end of Shabbat, and he must make Havdalah, and there is only that one cup; and if he makes Havdalah he will have no wine to bless the Grace after Meals.",
+   "note": ""
+  },
+  "8:1:7:3": {
+   "he": "<b>את אמר מניחו לאחר המזון ומשלשל כולן עליו.</b> הבדלה וברכת המזון דודאי כך הוא הדין והכי תנינן בתוספתא פ\"ה הנכנס לביתו במ\"ש מברך על היין ועל המאור. ועל הבשמי' ואח\"כ אומר הבדלה ואם אין לו אלא כוס אחד מניחו אחר המזון ומשלשלן כולן לאחריו והשתא מדייק הש\"ס דלר' יהודה דתוספתא אליבא דב\"ה כדמייתי נמי לקמיה קשיא לן דמה נפשך כיצד יעשה בהאי גוונא דאמרן:",
+   "h": "7a71b491",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>You say: he leaves it until after the meal and attaches all of them to it.</b> – Havdalah and the Grace after Meals; for certainly so is the law, and so we learned in the Tosefta, chapter five: \"One who enters his house at the end of Shabbat blesses over the wine and over the light and over the spices, and afterwards says Havdalah; and if he has only one cup, he leaves it until after the meal and attaches all of them after it.\" And now the Talmud raises a difficulty: according to Rabbi Yehuda of the Tosefta according to Beit Hillel – as he also brings next – it is difficult for us, for whichever way you take it, how shall he act in the case we mentioned?",
+   "note": ""
+  },
+  "8:1:7:4": {
+   "he": "<b>יברך על היין.</b> בתחלה הרי המזון קודם כדסבירא להו לב\"ה במתני' דסוף פרקין:",
+   "h": "9c463096",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Shall he bless over the wine?</b> – First? But the food comes first, as Beit Hillel hold in the Mishnah at the end of our chapter.",
+   "note": ""
+  },
+  "8:1:7:5": {
+   "he": "<b>יברך על המזון בתחלה.</b> הרי הנר קודם כדתנן במתני' גבי פלוגתייהו בהא ב\"ש אומרים נר ומזון וכו' ובית הלל אומרים נר ובשמים ומזון והבדלה א\"כ לכ\"ע נר קודם למזון:",
+   "h": "04747da9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Shall he bless over the food first?</b> – But the light comes first, as we learned in the Mishnah regarding their dispute: \"Beit Shammai say: light, food,\" etc., \"and Beit Hillel say: light, spices, food and Havdalah.\" If so, according to all the light comes before the food.",
+   "note": ""
+  },
+  "8:1:7:6": {
+   "he": "<b>יברך על הנר.</b> בתחלה:",
+   "h": "1b4712fd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Shall he bless over the light?</b> – First.",
+   "note": ""
+  },
+  "8:1:7:7": {
+   "he": "<b>הבדלה קודמת.</b> כלומר ואם יעשה כך תהיה הבדלה קודמת למזון ואנן לא תנן הכי דאע\"ג דבמתני' תני כן ההיא דלאו כהלכתא היא אלא כדתני ר' יהודה בתוספתא שם וכדלקמיה:",
+   "h": "180ed731",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Havdalah comes first.</b> – That is, if he does so, Havdalah will come before the food; and we did not learn so. For although the Mishnah teaches so, that is not according to the halakha; rather [the halakha is] as Rabbi Yehuda taught in the Tosefta there, and as follows.",
+   "note": ""
+  },
+  "8:1:7:8": {
+   "he": "<b>נשמעינה מן הדא.</b> מסקנת הקושיא היא וכלומר והיכא תניא הכי מן הדא דא\"ר יהודה לא נחלקו ב\"ש וב\"ה על המזון שהוא בתחלה ועל הבדלה שהיא בסוף על מה נחלקו וכו' וגי' התוספתא כך היא שב\"ש אומרים מאור ואח\"כ בשמים וב\"ה אומרים בשמים ואח\"כ מאור וגי' הש\"ס בתוספתא היה כך בהפך ככתוב לפנינו והיינו דקאמר עלה רבא ורב יהודה הלכה כמי שהוא אומר בשמים ואח\"כ מאור ולא כהאי גי' דלעיל לב\"ה. שמעינן מיהת דלכ\"ע מזון בתחילה והבדלה בסוף כי פליגי בסדר הברכות השייכי' להבדלה הוא דפליגי ושמעינן נמי דלכ\"ע אלו הברכות השייכי' להבדלה סמוכות זו לזו מיהת בעינן והשתא אם יברך על הנר בתחילה למזון ואח\"כ ברכת הנר תכופות זו לזו כל הברכות א\"כ תהי' הבדלה קודמת למזון והא לר' יהודה לכ\"ע מזון בתחילה והבדלה לבסוף היא וכיצד יעשה על דברי ב\"ה. מסקנא דמילתא היא. וכלומר והשתא כיצד יעשה אליבא דב\"ה אם כהאי דתנינן במתני' נר ובשמים ומזון והבדלה או כהאי דר' יהודה בתוספתא וקאמר הש\"ס דדברי ר' יהודה הם עיקר שיברך על המזון בתחלה וכו':",
+   "h": "2ca1aa68",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us learn it from this.</b> – It is the conclusion of the objection. That is: and where is this taught? From what Rabbi Yehuda said: \"Beit Shammai and Beit Hillel did not disagree about the food, that it comes first, and about Havdalah, that it comes last. About what did they disagree?\" etc. And the reading of the Tosefta is: \"that Beit Shammai say light and then spices, and Beit Hillel say spices and then light.\" And the Talmud's reading of the Tosefta was reversed, as written before us; and this is what is said about it: \"Rava and Rav Yehuda: the halakha follows the one who says spices and then light,\" and not like the reading above for Beit Hillel. At any rate we learn that according to all, food comes first and Havdalah last; they disagree about the order of the blessings that belong to Havdalah. And we also learn that according to all, these blessings that belong to Havdalah must at any rate be adjacent to one another. And now, if he blesses over the light first – before the food – and [then] the blessings following the light, all adjacent to one another, Havdalah will come before the food; but according to Rabbi Yehuda, according to all, food is first and Havdalah last. \"How shall he act according to Beit Hillel?\" It is the conclusion of the matter. That is: now how shall he act according to Beit Hillel – according to what we learned in the Mishnah, \"light, spices, food and Havdalah,\" or according to this [statement] of Rabbi Yehuda in the Tosefta? And the Talmud says that the words of Rabbi Yehuda are the main [opinion]: he blesses over the food first, etc.",
+   "note": ""
+  },
+  "8:1:8:1": {
+   "he": "<b>י\"ט שחל להיות במ\"ש.</b> ויש כאן קידוש והבדלה איזה מהן קודם:",
+   "h": "a7f5bcbf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A festival that falls at the end of Shabbat.</b> – And there is here Kiddush and Havdalah: which of them comes first?",
+   "note": ""
+  },
+  "8:1:8:2": {
+   "he": "<b>יקנ\"ה.</b> היין סמוך לקידוש וקודם לו ואח\"כ נ\"ה וכן אמר חנן בר בא בשם רב יין וכו' ובסוכות אחר הבדלה סוכה וזמן:",
+   "h": "0a0ac5f1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>YaKNeH</i>.</b> – The wine is adjacent to the Kiddush and comes before it, and afterwards light and Havdalah. And likewise said Ḥanan bar Ba in the name of Rav: wine, etc.; and on Sukkot, after Havdalah, sukkah and <i>zeman</i>.",
+   "note": ""
+  },
+  "8:1:8:3": {
+   "he": "ר' חנינא אמר ינה\"ק גרסינן וכן שמואל אמר כהדא דר' חנינא גרסינן כדמפרש טעמא משל למלך יוצא וכו' הלכך הבדלה קודמת שמלוין את השבת בתחלה ואח\"כ קידוש של י\"ט:",
+   "h": "4a777f93",
+   "temple": "",
+   "note_required": false,
+   "en": "Rabbi Ḥanina said: we read <i>YaNHaK</i>; and likewise Shmuel – we read \"like this [statement] of Rabbi Ḥanina,\" as he explains the reason with the parable of a king leaving, etc. Therefore Havdalah comes first, for one escorts the Shabbat first and afterwards the Kiddush of the festival.",
+   "note": ""
+  },
+  "8:1:8:4": {
+   "he": "<b>לוי אמר יהנ\"ק גרסינן.</b> דכמו שהוא לפנינו היינו דר\"א ממש. והיינו דקאמר מסתברא דלוי דאמר מעין שניהן הבדלה קודם לקידוש כר' חנינא ונר והבדלה סמוכין כר' יוחנן:",
+   "h": "1fb2553b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Levi said: we read <i>YHaNaK</i>.</b> – For as it is before us, it is exactly [the view] of Rabbi Ḥanina. And this is what it says: \"It is reasonable that Levi said [something] of both\": Havdalah before Kiddush, like Rabbi Ḥanina, and light and Havdalah adjacent, like Rabbi Yoḥanan.",
+   "note": ""
+  },
+  "8:1:9:1": {
+   "he": "<b>דלא מפלג על בר נש באתריה.</b> טבריה אתריה דרבי יוחנן הוה ואין חולקין על אדם באתריה ולפיכך נהג שם כוותיה:",
+   "h": "c59a89d4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For he would not disagree with a person in his place.</b> – Tiberias was the place of Rabbi Yoḥanan, and one does not disagree with a person in his place; therefore he acted there according to him.",
+   "note": ""
+  },
+  "8:1:10:1": {
+   "he": "<b>על דעתיה דרבי חנינא ניחא.</b> דלדידיה אחר היין מברך על הנר מיד ולפי שכשרואה את הנר צריך לברך עליו אלא שברכת היין היא קודם לכל לעולם:",
+   "h": "ea30513c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to the view of Rabbi Ḥanina it works well.</b> – For according to him, after the wine he blesses over the light immediately; for when he sees the light he must bless over it, except that the blessing over the wine always comes before everything.",
+   "note": ""
+  },
+  "8:1:10:2": {
+   "he": "<b>וקשיא על דר' יוחנן.</b> כצ\"ל אלא דלר' יוחנן קשיא מפני מה אינו מקדים לברך על הנר הא אלו בשאר ימות השנה אינו מברך על הנר שלא יכבה בתמיה וכי אינו מברך על הנר מיד כדי שלא יכבה ויפסיד הברכ' והכא נמי היה לו לומר מברך על הנר שלא יכבה ולא לאחרו אחר קידוש:",
+   "h": "a4ec4e76",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is difficult for that of Rabbi Yoḥanan.</b> – So one should read. But for Rabbi Yoḥanan it is difficult: why does he not bless over the light first? For on all other days of the year, does he not bless over the light lest it go out? In astonishment: does he not bless over the light immediately, lest it go out and he lose the blessing? And here too he should have said: he blesses over the light lest it go out, and not postpone it after Kiddush.",
+   "note": ""
+  },
+  "8:1:10:3": {
+   "he": "<b>מה עבד ליה ר' יוחנן.</b> ומה טעמיה וקאמר דמכיון שיש לו יין אין נרו כובה כלומר דכיון שהוא תופס כוס של יין בידו שבירך עליו ואינו שותהו ושומרו עד שיגמור כל סדר הברכות שומר ג\"כ את הנר שלא יכבה עד שיברך עליו:",
+   "h": "2eff7d4e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What does Rabbi Yoḥanan do with it?</b> – And what is his reason? And he says: since he has wine, his light does not go out. That is, since he holds the cup of wine in his hand over which he blessed, and does not drink it but guards it until he finishes the whole order of blessings, he also guards the light that it not go out until he blesses over it.",
+   "note": ""
+  },
+  "8:1:10:4": {
+   "he": "<b>ויברך על הנר בסוף.</b> א\"כ יברך עליו בסוף דכל זמן שאינו שותה היין שומר הוא את הנר שלא יכבה קודם שישתה ומשני שלא לעקר זמן שבתות הבאות כלו' הואיל ובכל מוצאי שבתות מברך על הנר קודם הבדלה הלכך אין לו לעקור הסדר של כל שבתות הבאות בשנה:",
+   "h": "eb864dfc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Then let him bless over the light at the end.</b> – If so, let him bless over it at the end, for as long as he does not drink the wine he guards the light that it not go out before he drinks. And he answers: so as not to uproot the time of the coming Sabbaths. That is, since at the end of every Shabbat he blesses over the light before Havdalah, he should not uproot the order of all the coming Sabbaths of the year.",
+   "note": ""
+  },
+  "8:2:1:1": {
+   "he": "מתני' <b>ב\"ש אומרים נוטלין לידים ואח\"כ מוזגין את הכוס.</b> טעמייהו דב\"ש דסברי אסור להשתמש בכוס שאחוריו טמאין אע\"פ שלא נטמאו תוכו וכגון שנטמא במשקין דטומאת משקין בכלים מדרבנן היא והקלו בטומאה זו ואמרו כלי שנטמא אחוריו במשקין טמאין לא נטמא תוכו ולא ידיו ולא אוגנו ואפ\"ה אסור להשתמש בו גזרה שמא ינתזו ניצוצות מתוכו על אחוריו ויקבלו המשקין טומאה מחמת אחוריו ויטמא את הידים וכיון דאסור להשתמש בכלי שאחוריו טמאים הלכך נוטלים לידים תחלה ואח\"כ מוזגין את הכוס שאם אתה אומר מוזגין את הכוס תחלה חיישינן שמא יטמאו משקין שנפלו באחורי הכוס מחמת הידים שהידים קודם נטילה תורת שני לטומאה יש להן ומטמאין את המשקין להיות תחלה ויחזרו המשקין ויטמאו את אחורי הכוס ונמצא משתמש בו באיסור אלא נוטלים לידים תחלה ואח\"כ מוזגין את הכוס כדי שלא יקבלו המשקין שבאחורי הכוס טומאה מחמת ידים:",
+   "h": "afe61d03",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Beit Shammai say: one washes the hands and afterwards mixes the cup.</b> – The reason of Beit Shammai is that they hold it is forbidden to use a cup whose outside is impure, even though its inside has not become impure – for example, where it became impure through liquids. For impurity of liquids in vessels is rabbinic, and they were lenient in this impurity and said: a vessel whose outside became impure through impure liquids – its inside has not become impure, nor its handle, nor its rim. And nevertheless it is forbidden to use it, as a decree lest drops splash from its inside onto its outside, and the liquids become impure on account of its outside and make the hands impure. And since it is forbidden to use a vessel whose outside is impure, therefore one washes the hands first and afterwards mixes the cup. For if you say one mixes the cup first, we are concerned lest liquids that fell on the outside of the cup become impure from the hands – for hands before washing have the status of second-degree impurity and make liquids first-degree – and the liquids in turn make the outside of the cup impure, and he turns out to be using it in a forbidden way. Rather one washes the hands first and afterwards mixes the cup, so that the liquids on the outside of the cup will not receive impurity from the hands.",
+   "note": ""
+  },
+  "8:2:1:2": {
+   "he": "<b>ובית הלל אומרים וכו'.</b> דב\"ה קסברי מותר להשתמש בכוס שאחוריו טמאין ולא גזרינן משום ניצוצות דניצוצות לא שכיחי הלכך מוזגין את הכוס תחלה ושותים אותו דביין הבא לפני המזון מיירי הכא כדאמרינן בפ' כיצד הסיבו וכו' הביאו להם יין וכו'. ואח\"כ נוטלין לידים לסעודה שאם אתה אומר נוטלין לידים תחלה ואח\"כ מוזגין את הכוס גזרה שמא יהיו אחורי הכוס טמאין דהא מותר להשתמש בכלי שאחוריו טמאין וידיו לא יהיו נגובות יפה דבשתייה אין אדם מדקדק לנגב ידיו כל כך ויטמאו אחורי הכוס אותן המים טופחין שעל ידיו והן חוזרין להיות תחלה כדין המשקין. שהן לעולם נעשין תחלה ויחזרו ויטמאו את הידים ונמצא אוכל בידים מסואבות:",
+   "h": "b04a6cdc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Beit Hillel say, etc.</b> – Beit Hillel hold that it is permitted to use a cup whose outside is impure, and we do not decree because of drops, for drops are not common. Therefore one mixes the cup first and drinks it – for it speaks here of the wine that comes before the meal, as we say in the chapter \"How did they recline,\" etc., \"they brought them wine,\" etc. – and afterwards one washes the hands for the meal. For if you say one washes the hands first and afterwards mixes the cup, [we] decree lest the outside of the cup be impure – since it is permitted to use a vessel whose outside is impure – and his hands not be well dried, for in drinking a person is not so careful to dry his hands; and the outside of the cup would make impure the moist water on his hands, which in turn becomes first-degree, according to the law of liquids, which always become first-degree; and it would in turn make the hands impure, and he would turn out to eat with defiled hands.",
+   "note": ""
+  },
+  "8:2:2:1": {
+   "he": "גמ' <b>מה טעמהון דב\"ש שלא יטמאו משקין שבאחורי הכוס.</b> שנפלו לשם מחמת המזיגה ויטמאו מידיו אם לא יטול מתחלה ויחזרו אלו המשקין ויטמאו את אחורי הכוס ונמצא משתמש בו באיסור וכדפרישית במתני':",
+   "h": "f1956eb7",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>What is the reason of Beit Shammai? So that the liquids on the outside of the cup do not become impure.</b> – Which fell there through the mixing, and they become impure from his hands if he does not wash first; and these liquids in turn make the outside of the cup impure, and he turns out to use it in a forbidden way, as I explained in the Mishnah.",
+   "note": ""
+  },
+  "8:2:3:1": {
+   "he": "<b>לעולם אחורי הכוס טמאין.</b> כלומר דלא איכפת לן אם אחורי הכוס טמאין דאפ\"ה מותר להשתמש בו הלכך להא לא חיישינן אלא דלטומאת ידים הוא דחיישינן שמא יהיו אחורי הכוס טמאין ויחזרו ויטמאו את הידים מחמת משקה טופח שעליהן וכדפרישית במתניתין הלכך מוזגין את הכוס ואח\"כ נוטלין לידים:",
+   "h": "a97d2eaa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The outside of the cup is always impure.</b> – That is, we do not care if the outside of the cup is impure, for nevertheless it is permitted to use it; therefore we are not concerned about this. Rather we are concerned about the impurity of the hands, lest the outside of the cup be impure and in turn make the hands impure through the moist liquid on them, as I explained in the Mishnah. Therefore one mixes the cup and afterwards washes the hands.",
+   "note": ""
+  },
+  "8:2:3:2": {
+   "he": "<b>דבר אחר.</b> לטעמייהו דב\"ה לפי שאין נטילת ידים אלא סמוך לברכת המוציא והלכך אפי' אי הוה לן למיחש משום ניצוצות כדקאמרי ב\"ש כמבואר בפירושא דמתני' אפ\"ה הא עדיפא שלא להפסיק במזיגת הכוס בין נטילת ידים לברכה:",
+   "h": "9c463615",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Another explanation.</b> – For the reason of Beit Hillel: because the washing of hands is only adjacent to the blessing <i>ha-motzi</i>. Therefore, even if we had to be concerned about drops as Beit Shammai say, as explained in the explanation of the Mishnah, nevertheless it is better not to interrupt with mixing the cup between the washing of hands and the blessing.",
+   "note": ""
+  },
+  "8:2:4:1": {
+   "he": "<b>אתיא דבית שמאי כר' יוסי וכו' דתנינן תמן.</b> בפ' כ\"ה דכלים תנן כל הכלים יש להם אחוריים ותוך ויש להם בית צביטה. אחוריים ותוך שאם נטמאו אחוריו במשקין תוכו טהורין כדתנן התם לעיל. ובית הצביטה מקום שאוחזין בו את הכלי א\"נ בית הצביעה גרסי' מקום שאוחז בו באצבעו שאם נטמאו אחוריו בית הצביטה טהור ואם נטמא בית הצביטה אחוריו טהורין. ר' טרפון אומר לעריבה גדולה של עץ. יש לה בית צביטה לפי שהיא גדולה ויש הפרש בין בית הצביטה לאחוריים ואם יש משקין באחורי העריבה וידיו טמאות אוחז בבית הצביטה ואינו חושש שמא יגע במשקין שבאחוריים ויחזרו ויטמאו את העריבה. ר' עקיבא אומר לכוסות. אף לכוסות יש להם בית הצביטה. ר' מאיר אומר לידים הטמאות והטהורות יש להם בית הצביטה לידים טמאות כדאמרן ולידים הטהורות כדמפרש התם כיצד היו ידיו טהורות ועליהן משקה טופח ואחורי הכוס טמאים אחזו בבית צביטתו אינו חושש שמא נטמאו ידיו באחורי הכוס כלומר שמא נטמאו משקין שעל ידיו באחורי הכוס ויחזרו ויטמאו את הידים. אמר ר' יוסי לא אמרו אלא לידים הטהורות בלבד דבידיו הטהורות ואחורי הכוס טמאים הוא דלא חיישינן אבל בידיו טמאות חיישינן שמא יגע במשקין שבאחורי הכוס ויחזרו ויטמאו את הכוס ע\"כ. והשתא קאמר הש\"ס הכא דאתיא הא דב\"ש דמתני' דחיישי בידים טמאות שמא יגעו במשקין שבאחורי הכוס ויחזרו ויטמאו את הכוס וזהו כר' יוסי דחייש נמי להכי ודב\"ה דלא חיישי לכך כר' מאיר דאף לידים טמאות לא חיישינן שמא יגעו במשקין שבאחוריים ויחזרו ויטמאו את הכוס:",
+   "h": "e0913386",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Beit Shammai's [view] comes like Rabbi Yose, etc., for we learned there.</b> – In chapter twenty-five of Kelim we learned: \"All vessels have an outside and an inside, and they have a place for holding (<i>beit tzevitah</i>).\" Outside and inside: that if its outside became impure through liquids, its inside is pure, as we learned there above. And the <i>beit tzevitah</i> is the place by which one holds the vessel; alternatively we read <i>beit ha-tzevi'ah</i>, the place one holds with one's finger: if its outside became impure, the <i>beit tzevitah</i> is pure, and if the <i>beit tzevitah</i> became impure, its outside is pure. \"Rabbi Tarfon says: for a large wooden trough\" – it has a <i>beit tzevitah</i> because it is large, and there is a distinction between the <i>beit tzevitah</i> and the outside; and if there are liquids on the outside of the trough and his hands are impure, he holds it by the <i>beit tzevitah</i> and need not be concerned lest he touch the liquids on the outside and they in turn make the trough impure. \"Rabbi Akiva says: for cups\" – cups too have a <i>beit tzevitah</i>. \"Rabbi Meir says: for impure hands and pure hands\" they have a <i>beit tzevitah</i>: for impure hands as we said; and for pure hands as explained there: \"How? His hands were pure and there was moist liquid on them, and the outside of the cup was impure: if he held it by its <i>beit tzevitah</i>, he need not be concerned lest his hands became impure from the outside of the cup\" – that is, lest the liquids on his hands became impure from the outside of the cup and in turn make the hands impure. \"Rabbi Yose said: they said it only for pure hands\" – with pure hands and an impure outside of the cup we are not concerned, but with impure hands we are concerned lest he touch the liquids on the outside of the cup and they in turn make the cup impure. End [of quotation]. And now the Talmud says here: that [view] of Beit Shammai in the Mishnah, who are concerned with impure hands lest they touch the liquids on the outside of the cup and these in turn make the cup impure, is like Rabbi Yose, who is also concerned about this; and that of Beit Hillel, who are not concerned about this, is like Rabbi Meir, for even with impure hands we are not concerned lest they touch the liquids on the outside and these in turn make the cup impure.",
+   "note": ""
+  },
+  "8:2:5:1": {
+   "he": "<b>לחלה.</b> לעשות עיסה בטהרה כדי שיפריש חלה טהורה ולנטילת ידים לאכילה אם אין לו מים:",
+   "h": "e2637c1f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For <i>ḥallah</i>.</b> – To make the dough in purity, so that he separates pure <i>ḥallah</i>; \"and for washing the hands\" for eating, if he has no water.",
+   "note": ""
+  },
+  "8:2:5:2": {
+   "he": "<b>אדם מהלך ארבע מיל.</b> אם לא ימצא מים להטביל כליו לעשות עיסתו בטהרה וכן ליטול ידיו עד ד' מילין צריך להטריח עצמו ולחזר אחריהן:",
+   "h": "4bccea53",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A person goes four <i>mil</i>.</b> – If he does not find water to immerse his vessels so as to make his dough in purity, and likewise to wash his hands: up to four <i>mil</i> he must trouble himself and search for them.",
+   "note": ""
+  },
+  "8:2:5:3": {
+   "he": "<b>הדא דאמר לפניו.</b> דוקא אם המים לפניו אבל אם צריך לחזור לאחריו אין מטריחין עליו:",
+   "h": "efd9f560",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This is what he said: before him.</b> – Specifically if the water is ahead of him; but if he must go back behind him, one does not trouble him.",
+   "note": ""
+  },
+  "8:2:6:1": {
+   "he": "<b>שומרי גנות ופרדיסין.</b> מפני הגנבים וא\"א להן לזוז ממקומן:",
+   "h": "7af9ae75",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Guards of gardens and orchards.</b> – Because of thieves, and it is impossible for them to move from their place.",
+   "note": ""
+  },
+  "8:2:6:2": {
+   "he": "<b>מה את עביד להון.</b> היאך דינם אם כלפניהן כלומר כדין דאמרינן בלפניהן דצריכין להטריח ולחזר אחר מים או כלאחריהן כמו דאמרינן בלאחריהן שאינן צריכין להטריח עצמן כלל והואיל והן יושבין במקומן הלכך מיבעיא ליה הכי:",
+   "h": "bda9f472",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How do you treat them?</b> – How is their law: as \"before them\" – that is, like the law we say for \"before them,\" that they must trouble themselves and search for water – or as \"behind them,\" as we say for \"behind them,\" that they need not trouble themselves at all? And since they sit in their place, therefore he asks so.",
+   "note": ""
+  },
+  "8:2:6:3": {
+   "he": "<b>נשמעינה מן הדא.</b> מתני' בפ\"ב דחלה האשה יושבת וקוצה חלתה ערומה. מפרשת החלה ומברכת על הפרשה מפני שהיא יכולה לכסות עצמה שתהא פניה של מטה טוחות בקרקע וכל ערותה מכוסה והעגבות אין בהן משום ערוה לענין ברכה:",
+   "h": "f4d8a17b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us learn it from this.</b> – The Mishnah in chapter two of Ḥallah: \"A woman may sit and separate her <i>ḥallah</i> naked\" – she separates the <i>ḥallah</i> and blesses over the separation – \"because she can cover herself,\" so that her lower face is pressed to the ground and all her nakedness is covered; and the buttocks do not count as nakedness regarding blessing.",
+   "note": ""
+  },
+  "8:2:6:4": {
+   "he": "<b>והדא אשה לא בתוך הבית היא יושבת.</b> בתמיה וכי לא תוכל ליקח בגדיה ולכסות עצמה שלא תהא ערומה ואפ\"ה את אמר אין מטריחין עליה אפי' בתוך הבית וה\"ה כאן אין מטריחין עליו לעמוד ממקומו ולחזר אחר מים:",
+   "h": "c26ecac6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And this woman – is she not sitting inside the house?</b> – In astonishment: could she not take her clothes and cover herself so as not to be naked? And nevertheless you say \"one does not trouble her,\" even within the house. And the same applies here: one does not trouble him to rise from his place and search for water.",
+   "note": ""
+  },
+  "8:2:7:1": {
+   "he": "<b>אלא שבראשונים נוטל ומפסיק.</b> כדמפרש לקמיה:",
+   "h": "8a257ffd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Except that with the first [water] he washes and interrupts.</b> – As he explains next.",
+   "note": ""
+  },
+  "8:2:7:2": {
+   "he": "<b>מה הוא.</b> דקאמרת נוטל ומפסיק:",
+   "h": "fbeb354f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is it?</b> – What you said, \"he washes and interrupts.\"",
+   "note": ""
+  },
+  "8:2:7:3": {
+   "he": "<b>נוטל ושונה.</b> כלומר לא ישפוך על ידיו כולן בבת אחת אלא נוטל פעם אחת ומפסיק וחוזר ושונה ליטול עליהן שנייה:",
+   "h": "7309ec7a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He washes and repeats.</b> – That is, he should not pour over his hands all at once, but wash once and interrupt, and then wash over them again a second time.",
+   "note": ""
+  },
+  "8:2:8:1": {
+   "he": "<b>ר' שמואל בר יצחק בעי.</b> ולא גרסי' אמר וכן הוא בפ\"ב דחלה כלומר דהוה קשיא ליה אם צריך להיות נוטל ושונה והיכי אמרת שהן רשות וכי בדבר שהוא רשות היו מקפידין להטריחו כל כך:",
+   "h": "589bafee",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Shmuel bar Yitzḥak asked.</b> – And we do not read \"said,\" and so it is in chapter two of Ḥallah. That is, it was difficult for him: if he must wash and repeat, how do you say that they are optional? Would they be so particular as to trouble him so much in something optional?",
+   "note": ""
+  },
+  "8:2:8:2": {
+   "he": "<b>על הראשונים נאכל בשר חזיר.</b> כדאמר במדרש בנכרי אחד שהיה מוכר בשר שחוטה ובשר נבלה וחזיר ולכל מי שנטל ידיו נתן לו בשר שחוטה ופעם א' בא יהודי אחד ולא נטל ידיו וכסבור שנכרי הוא והאכילו בשר חזיר:",
+   "h": "e9aaa637",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of the first, pork was eaten.</b> – As is said in the Midrash about a certain gentile who sold slaughtered meat and carcass meat and pork; and to everyone who washed his hands he gave slaughtered meat. Once a certain Jew came and did not wash his hands; and he thought he was a gentile and fed him pork.",
+   "note": ""
+  },
+  "8:2:8:3": {
+   "he": "<b>על השניים יצא אשה מביתה.</b> כדאמרי' בפ' יום הכפורים במעשה דכידור:",
+   "h": "d7ef063d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of the second, a woman left her house.</b> – As we say in the chapter \"Yom ha-Kippurim\" (Yoma chapter eight) in the incident of Kidor.",
+   "note": ""
+  },
+  "8:2:9:1": {
+   "he": "<b>חמא יתיה אכל בהתם.</b> מכוסה במפה לידיו. מלשון אגלאי בהתייהו מה שהיו מכוסין בחרפתן נגלה:",
+   "h": "53d5e0cc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He saw him eating <i>be-hatam</i>.</b> – With his hands covered by a cloth. From the expression \"their shame was uncovered\": what was covered in their disgrace was revealed.",
+   "note": ""
+  },
+  "8:2:9:2": {
+   "he": "<b>מהו כן.</b> למה אתה עוש' כן:",
+   "h": "3ebcac89",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is this?</b> – Why do you do so?",
+   "note": ""
+  },
+  "8:2:9:3": {
+   "he": "<b>איסתניס אני.</b> ואע\"פ שנטלתי ידי אי אפשר לי לאכול כך בלא מפה:",
+   "h": "9028014a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I am fastidious.</b> – And although I have washed my hands, I cannot eat so without a cloth.",
+   "note": ""
+  },
+  "8:2:9:4": {
+   "he": "<b>חמא כהניא אכלין בהתם.</b> ראה כהנים אוכלין בתרומה במפה בלי נטילת ידים. בהתם כמו בחתם ומלה מסורסת היא ומלשון חמת הוא כמו בבלאי חמתות ואמר להון וכי אזילא הא דרב ושמואל לקמיה דהכל מודים דלתרומה מיהת בעי נטילת ידים:",
+   "h": "3e85926e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He saw priests eating <i>be-hatam</i>.</b> – He saw priests eating <i>terumah</i> with a cloth, without washing hands. <i>Be-hatam</i> is like <i>be-ḥatam</i>, and it is a transposed word, from the expression <i>ḥemet</i> (a skin bottle), as in \"worn-out skins.\" And he said to them: has this [statement] of Rav and Shmuel that follows gone away? For all agree that at any rate for <i>terumah</i> one needs to wash the hands.",
+   "note": ""
+  },
+  "8:2:9:5": {
+   "he": "<b>נטילת ידים לתרומה אין נטילת ידים לחולין.</b> כצ\"ל:",
+   "h": "5292259b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Washing of hands for <i>terumah</i>; there is no washing of hands for ordinary food.</b> – So one should read.",
+   "note": ""
+  },
+  "8:2:9:6": {
+   "he": "<b>לתרומה ולחולין.</b> משום סרך תרומה:",
+   "h": "d2a004f0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For <i>terumah</i> and for ordinary food.</b> – Because of the habit [connected with] <i>terumah</i>.",
+   "note": ""
+  },
+  "8:2:10:1": {
+   "he": "<b>עד הפרק.</b> של גב היד:",
+   "h": "daa15027",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Up to the joint.</b> – Of the back of the hand.",
+   "note": ""
+  },
+  "8:2:10:2": {
+   "he": "<b>עד קשרי אצבעותיו.</b> דהואיל בחולין אינו אלא משום סרך תרומה סגי בהכי:",
+   "h": "82c01c83",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Up to the joints of his fingers.</b> – For since with ordinary food it is only because of the habit [connected with] <i>terumah</i>, this is enough.",
+   "note": ""
+  },
+  "8:2:10:3": {
+   "he": "<b>מן דהוא אכל עם סבי.</b> מי שהיה אוכל עם זקני ריב\"ל ולא היה נוטל ידיו עד הפרק לא היה רוצה לאכול עם זה דקסבר אף לחולין עד הפרק:",
+   "h": "14bb4383",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whoever ate with my grandfather.</b> – Whoever ate with my grandfather, Rabbi Yehoshua ben Levi, and did not wash his hands up to the joint – he did not want to eat with him, for he held that even for ordinary food [one washes] up to the joint.",
+   "note": ""
+  },
+  "8:2:11:1": {
+   "he": "<b>כל דבר שיש בו ליכלוך משקה.</b> שטיבולו במשקה צריך ג\"כ נטילת ידים:",
+   "h": "c378ba64",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Anything that has the soiling of a liquid.</b> – That its dipping is in a liquid also requires washing of the hands.",
+   "note": ""
+  },
+  "8:2:11:2": {
+   "he": "<b>ר' זעירא אפי' מקצץ תורמוסין הוה נטל ידיה.</b> מחמיר על עצמו היה משום נקיות:",
+   "h": "26445cdd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ze'ira, even when cutting lupines, would wash his hands.</b> – He was strict with himself, for the sake of cleanliness.",
+   "note": ""
+  },
+  "8:2:12:1": {
+   "he": "<b>מפקיד לחמריה.</b> היה מצוה להחמרים שלו הן דאתון משכחין במקום שאתם מוצאין מים לנטילה תטלו ידיכם אף בשחרית ותהיו מתנין על כל היום לסמוך על כך:",
+   "h": "e1b51fe8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He instructed his donkey drivers.</b> – He would command his donkey drivers: in the place where you find water for washing, wash your hands even in the morning, and make a stipulation for the whole day, to rely on this.",
+   "note": ""
+  },
+  "8:2:13:1": {
+   "he": "<b>אשכחיה.</b> ר' אבהו ואמר לו שילך לאכול ולסעוד עמו ונתן לפניו ככר לחם לבצוע וא\"ל סב ובריך המוציא:",
+   "h": "7b585149",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He found him.</b> – Rabbi Abbahu, and said to him that he should go to eat and dine with him; and he put before him a loaf of bread to break, and said to him: take and bless <i>ha-motzi</i>.",
+   "note": ""
+  },
+  "8:2:13:2": {
+   "he": "<b>אמר ליה.</b> רבי זעירא. בעל הבית יודע כחו של ככרו כלומר אתה הוא הבעה\"ב ועליך לבצוע מן ככר שלך ולברך:",
+   "h": "7b3c4062",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – Rabbi Ze'ira: \"The householder knows the strength of his loaf.\" That is, you are the householder, and it is for you to break from your loaf and to bless.",
+   "note": ""
+  },
+  "8:2:13:3": {
+   "he": "<b>מן דאכלון.</b> לאחר שגמרו לאכול א\"ל ר' אבהו לר\"ז סב ובריך ברכת המזון:",
+   "h": "303c0746",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When they had eaten.</b> – After they finished eating, Rabbi Abbahu said to Rabbi Ze'ira: take and bless the Grace after Meals.",
+   "note": ""
+  },
+  "8:2:13:4": {
+   "he": "<b>א\"ל חכים רבי.</b> אם רבי מכיר לרב הונא שהוא אדם גדול בתורה והיה אומר שהפותח והוא הבוצע הוא חותם ומברך ג\"כ ברכת המזון:",
+   "h": "64f62df3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: does the master know?</b> – Does the master know Rav Huna, that he is a man great in Torah? And he would say that the one who opens – that is, the one who breaks the bread – is the one who closes and also blesses the Grace after Meals.",
+   "note": ""
+  },
+  "8:2:13:5": {
+   "he": "<b>מתניתא.</b> ברייתא פליגי על רב הונא דתני בתוספתא פ\"ה סדר נטילת ידים ממים אחרונים עד חמשה שאוכלין ביחד מתחילין מן הגדול יותר מכאן מתחילין מן הקטן עד שמגיע לחמשה וחוזר ומתחיל מן הגדול:",
+   "h": "9c05c5db",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A baraita.</b> – A baraita disagrees with Rav Huna, for it is taught in the Tosefta, chapter five: \"The order of washing hands\" with the last water: \"up to five\" who eat together, \"one begins with the greatest; more than this, one begins with the least,\" until one reaches five, and then begins again with the greatest.",
+   "note": ""
+  },
+  "8:2:13:6": {
+   "he": "<b>באמצע המזון.</b> סיפא דהאי תוספתא ואמזיגת הכוס קאי דקתני התם סדר למזיגת הכוס בתוך המזון מתחיל מן הגדול לאחר המזון מתחילין מן המברך:",
+   "h": "555cfe7e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>During the meal.</b> – The last clause of this Tosefta refers to mixing the cup, for it teaches there: \"The order for mixing the cup: during the meal one begins with the greatest; after the meal one begins with the one who blesses.\"",
+   "note": ""
+  },
+  "8:2:13:7": {
+   "he": "<b>לא שיתקין עצמו לברכה.</b> לאו הא דמתחילין מן המברך אלא כדי שידע שהוא יברך ויתקין עצמו לכך ואין תימר כרב הונא דהבוצע הוא מברך כבר מתוקן הוא לברכה זה שהיה בוצע ולמה עושין עוד סימן אחר:",
+   "h": "8c4bfc07",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Is it not so that he should prepare himself for the blessing?</b> – Is not [the reason] one begins with the one who blesses only so that he should know that he will bless and prepare himself for it? And if you say like Rav Huna, that the one who breaks the bread is the one who blesses – this one who broke the bread is already prepared for the blessing; and why make yet another sign?",
+   "note": ""
+  },
+  "8:2:13:8": {
+   "he": "<b>תיפתר.</b> הך ברייתא באלו דהוו עלין קיטעין דהוו עיילי פיסקי פיסקי לסעודה ולא הסיבו כולם ביחד בתחלה והלכך לא ידעין מה מברכה מי הוא המברך להם שלא היו שם בשעת ברכת המוציא ועושין עכשיו סימן לידע מי הוא המברך:",
+   "h": "84df3c64",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Explain it.</b> – This baraita, regarding those who came in in pieces – who came into the meal in groups, and did not all recline together at the start; and therefore they do not know who the one blessing them is, for they were not there at the time of the blessing <i>ha-motzi</i>; and now they make a sign so as to know who the one blessing is.",
+   "note": ""
+  },
+  "8:3:1:1": {
+   "he": "מתני' <b>ב\"ש אומרים מקנח ידיו במפה.</b> מנטילת מים ראשונים ומניחה על השלחן ומקנח בה ידיו תמיד מזוהמת התבשיל ולא יניחנה על הכסת שהוא יושב בה גזירה שמא יהיה הכסת טמא ויהיה משקה טופח במפה מחמת ניגוב ידים ואותו משקה כשנוגע בכסת נעשה ראשון דלעולם משקין נעשין תחלה ויחזור ויטמא את הידים כשמקנח בה תמיד תוך הסעודה אבל בשלחן ליכא למיגזר הכי דקסברי ב\"ש אסור להשתמש בשלחן שהוא שני לטומאה גזרה משום אוכלי תרומה וב\"ה סברי מותר להשתמש בשלחן שהוא שני לטומאה הלכך לא יניח המפה על השלחן שמא יטמאו המשקין שבמפה מחמת השלחן ויחזרו ויטמאו את האוכלין ואם יניחנה על הכסת אין לחוש כ\"א שמא יטמא לידיו ומוטב שיטמאו ידים שאין להם עיקר מן התורה ולא יטמאו לאוכלין שיש להם עיקר מן התורה דראשון עושה שני בחולין מן התורה:",
+   "h": "d566f98d",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Beit Shammai say: he wipes his hands with a napkin.</b> – From the first washing, and puts it on the table; and he wipes his hands with it continually from the grease of the dish. And he should not put it on the cushion on which he sits, as a decree lest the cushion be impure and there be moist liquid on the napkin from drying the hands; and that liquid, when it touches the cushion, becomes first-degree – for liquids always become first-degree – and in turn makes the hands impure when he wipes with it continually during the meal. But regarding the table there is no [reason] to decree so; for Beit Shammai hold that it is forbidden to use a table that is second-degree impure, as a decree because of those who eat <i>terumah</i>. And Beit Hillel hold that it is permitted to use a table that is second-degree impure; therefore he should not put the napkin on the table, lest the liquids on the napkin become impure from the table and in turn make the food impure. And if he puts it on the cushion, there is concern only lest it make his hands impure; and better that the hands become impure, which have no basis in the Torah, than that the food become impure, which has a basis in the Torah, for a first-degree makes a second-degree in ordinary food by Torah law.",
+   "note": ""
+  },
+  "8:3:2:1": {
+   "he": "גמ' <b>מתניתא בשלחן של שיש.</b> בספרי הדפוס מסורסת העתקת הגמרא והעמדתי כאן לפי סדר המשניות שלא נשתנו כאן מסדר דהתם. מתניתא. לטעמא דב\"ש מפרש דקאמרי מניחה על השלחן ולא חיישי שמא יטמאו המשקין שבמפה מחמת השלחן משום דהכא במאי עסקינן בשלחן של שיש ושל פרקים כלומר אפי' הוא של פרקים מכיון שהוא של שיש אינו מקבל טומאה כדתנן בריש פ' כ\"ב דכלים דהוי ככלי אבנים שאין מקבלין טומאה הלכך אין כאן חשש שיקבלו טומאה מן השלחן ומניח המפה על השלחן:",
+   "h": "b4ad5f22",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>The Mishnah is about a marble table.</b> – In the printed books the copying of the Gemara is disordered, and I have arranged it here according to the order of the Mishnayot, which were not changed here from the order there. \"The Mishnah\": he explains the reason of Beit Shammai, who say \"he puts it on the table\" and are not concerned lest the liquids on the napkin become impure from the table, because here we are dealing with a marble table made of parts. That is, even if it is of parts, since it is of marble it does not receive impurity, as we learned at the beginning of chapter twenty-two of Kelim, for it is like stone vessels, which do not receive impurity. Therefore there is no concern here that they receive impurity from the table, and he puts the napkin on the table.",
+   "note": ""
+  },
+  "8:3:2:2": {
+   "he": "<b>מה טעמון דב\"ש.</b> השתא מפרש טעמייהו דב\"ש מפני מה אמרי דאין מניחה על הכסת גזרה שלא יטמאו משקין שבמפה מן הכסת ויחזרו ויטמאו את ידיו בתוך הסעודה כדפרישית במתני':",
+   "h": "b496fa65",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is the reason of Beit Shammai?</b> – Now he explains the reason of Beit Shammai, why they say he should not put it on the cushion: a decree lest the liquids on the napkin become impure from the cushion and in turn make his hands impure during the meal, as I explained in the Mishnah.",
+   "note": ""
+  },
+  "8:3:3:1": {
+   "he": "<b>ומה טעמון דב\"ה.</b> דקאמרי מניחה על הכסת ולא חיישי להא דב\"ש:",
+   "h": "d970ab11",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And what is the reason of Beit Hillel?</b> – Who say he puts it on the cushion and are not concerned about this [concern] of Beit Shammai.",
+   "note": ""
+  },
+  "8:3:3:2": {
+   "he": "<b>לעולם ספק משקין לידים טהור.</b> כלומר דהואיל ואין כאן אלא חשש ספק שמא יהיה הכסת טמא ושמא יהיה משקה טופח במפה ויטמאו את הידים ואנן קי\"ל דספק ידים טהור כדתנן בפ\"ד דטהרות ובפ\"ב דידים דהידים ספקן ליטמא ולטמא וליטהר טהור וה\"ה כל ספקן אם נגעו בטומאה או לא אחר שנטל ידיו משום סתם ידים לא גזרו עליהן והא דנקט ספק משקין משום דאיירי הכא במשקין:",
+   "h": "41b02035",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A doubt of liquids regarding hands is always pure.</b> – That is, since there is here only a concern of doubt – perhaps the cushion is impure and perhaps there is moist liquid on the napkin, and they would make the hands impure – and we hold that a doubt concerning hands is pure, as we learned in chapter four of Tohorot and chapter two of Yadayim: \"Hands – their doubt, whether to become impure, to make impure or to become pure, is pure.\" And the same applies to every doubt whether they touched impurity or not after he washed his hands: because of [their status as] unspecified hands they did not decree on them. And that it mentions \"a doubt of liquids\" is because it speaks here of liquids.",
+   "note": ""
+  },
+  "8:3:3:3": {
+   "he": "<b>דבר אחר.</b> היינו טעמייהו דב\"ה משום דאין ידים לחולין דלא גזרו על הידים בחולין אלא משום סרך תרומה אבל מן התורה אין לנטילת ידים עיקר כלל כיון דהכא דבחולין לא חיישינן בספקן:",
+   "h": "ba919721",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Another explanation.</b> – This is the reason of Beit Hillel: because there are no [laws of] hands for ordinary food; for they did not decree on the hands regarding ordinary food except because of the habit [connected with] <i>terumah</i>, but by Torah law there is no basis at all for washing hands. Since here it is ordinary food, we are not concerned with its doubt.",
+   "note": ""
+  },
+  "8:3:4:1": {
+   "he": "<b>וכב\"ש יש ידים לחולין.</b> בתמיה. וחסר כאן. וכך היא הגי' בפ\"ב דבכורים ובסוף פ\"ב דחגיגה אלא משום נטילת סרך. כלומר דמשני דגם לב\"ש אין ידים לחולין אלא משום דתקנו אף לחולין משום סרך תרומה מחמירין אף בחולין משום האי חששא דאמרן:",
+   "h": "b9d65d9e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And according to Beit Shammai, are there [laws of] hands for ordinary food?</b> – In astonishment. And something is missing here; and so is the reading in chapter two of Bikkurim and at the end of chapter two of Ḥagigah: \"Rather, because of the habit of washing.\" That is, he answers that even for Beit Shammai there are no [laws of] hands for ordinary food; only because they instituted [washing] even for ordinary food because of the habit [connected with] <i>terumah</i>, they are strict even with ordinary food because of the concern we mentioned.",
+   "note": ""
+  },
+  "8:3:4:2": {
+   "he": "<b>תיפתר או כרשב\"א וכו'.</b> לא שייך הכא אלא במס' בכורים הוא דשייכא וכן בחגיגה ואיידי דמסיים התם הכי אליבא דב\"ש גריס לה נמי הכא כדרך הש\"ס הזה. והתם פריך על הא דקתני בחגיגה נוטלין ידים לחולין ולמעשר ולתרומה מהא דתנן בריש פ\"ד דבכורים התרומה והבכורים טעונין רחיצת ידים מה שאין כן במעשר ומשני אלא משום נטילת סרך והדר פריך והתנינן תרומה. במתני' דחגיגה. וכי יש תרומה משום נטילת סרך. כלומר הא מדנקט לחולין ולמעשר בחד בבא עם התרומה ש\"מ דבחדא מחתא הוו וכמו דתרומה מגזרת י\"ח דבר הוא ה\"נ בחולין ומעשר ולא משום סרך דתרומה והדרא קושיא לדוכתה הא דקתני בבכורים משא\"כ במעשר. ומשני אלא בחולין שנעשו על גב הקודש. במתני' דחגיגה מיירי בחולין שנעשו על טהרת קודש ופריך שם וחולין שנעשו על גב הקודש לא כחולין הן. בתמיה. ועלה הוא דקא משני תיפתר או כרשב\"א או כר\"א בר' צדוק דלקמיה:",
+   "h": "de4f47f5",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Explain it either according to Rabbi Shimon ben Elazar, etc.</b> – It does not belong here, but in tractate Bikkurim, and likewise in Ḥagigah; and since it concludes there so according to Beit Shammai, he reads it here too, as is the way of this Talmud. And there he objects to what is taught in Ḥagigah, \"One washes the hands for ordinary food, for tithe and for <i>terumah</i>,\" from what we learned at the beginning of chapter four of Bikkurim: \"<i>Terumah</i> and first fruits require washing of the hands, which is not so with tithe.\" And he answers: \"Rather, because of the habit of washing.\" And he objects again: \"But we learned <i>terumah</i>\" – in the Mishnah of Ḥagigah – \"is there <i>terumah</i> because of the habit of washing?\" That is, since it mentions ordinary food and tithe in one clause with <i>terumah</i>, we learn that they are of one category; and just as <i>terumah</i> is from the decree of the eighteen matters, so too ordinary food and tithe, and not because of the habit [connected with] <i>terumah</i>. And the difficulty returns to its place: what is taught in Bikkurim, \"which is not so with tithe.\" And he answers: \"Rather [it speaks of] ordinary food prepared on [the standard of] sacred things.\" The Mishnah of Ḥagigah speaks of ordinary food prepared in the purity of sacred things. And he objects there: \"And is ordinary food prepared on [the standard of] sacred things not like ordinary food?\" In astonishment. And to this he answers: \"Explain it either according to Rabbi Shimon ben Elazar or according to Rabbi Elazar son of Rabbi Tzadok,\" as follows.",
+   "note": "Behind this passage stands the ladder of purity that governed the Temple and its holy food. Ordinary food (<i>ḥullin</i>) is disqualified only by first- and second-degree impurity, <i>terumah</i> also by third-degree, and sacrificial food (<i>kodesh</i>) even by fourth-degree (Mishnah Tohorot 2:2–7). Accordingly, Mishnah Ḥagigah 2:5 rules that for <i>ḥullin</i>, tithe and <i>terumah</i> one washes the hands, but for sacrificial meat one immerses them; and <i>terumah</i> and first fruits (<i>bikkurim</i>), which were brought to the Temple and given to the priests, require washing of the hands (Mishnah Bikkurim 2:1). Some pious people ate even their ordinary food \"in the purity of sacred things\" (<i>al taharat ha-kodesh</i>); Rabbi Elazar son of Rabbi Tzadok holds that such food has the status of <i>terumah</i>, so that it is affected two degrees on and disqualified at the third (Mishnah Tohorot 2:8). The Yerushalmi uses these Temple-related rules to explain why, according to Beit Shammai, hands matter even for food that is not holy."
+  },
+  "8:3:4:3": {
+   "he": "<b>הידים תחלה לחולין ושניות לתרומה.</b> כלומר אם תחלות הן כגון שהכניס ידו לבית המנוגע וכר\"ע בריש פ\"ג דידים דס\"ל דהמכניס ידו לבית המנוגע דלא נטמא כולו כ\"א ידו וקסבר ר\"ע דכדין ראשון לטומאה להן:",
+   "h": "60a02d6b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Hands are first-degree for ordinary food and second-degree for <i>terumah</i>.</b> – That is, if they are first-degree – for example, where he put his hand into a house afflicted with <i>tzara'at</i>, and according to Rabbi Akiva at the beginning of chapter three of Yadayim, who holds that one who puts his hand into a house afflicted with <i>tzara'at</i>, where he did not become wholly impure but only his hand, Rabbi Akiva holds that they have the law of first-degree impurity.",
+   "note": ""
+  },
+  "8:3:4:4": {
+   "he": "<b>ושניות לתרומה.</b> כלומר לתרומה אף במקום שהן שניות בלבד פוסלות את התרומה ולהאי תנא מוקמינן מתני' דחגיגה בחולין גרידי וכגון שהן תחלות וטעונין נטילת ידים אף לחולין:",
+   "h": "46115e73",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And second-degree for <i>terumah</i>.</b> – That is, for <i>terumah</i>, even where they are only second-degree, they disqualify the <i>terumah</i>. And according to this Tanna we set the Mishnah of Ḥagigah as speaking of plain ordinary food, for example where they are first-degree, and they require washing of the hands even for ordinary food.",
+   "note": ""
+  },
+  "8:3:4:5": {
+   "he": "<b>או כר\"א בר' צדוק.</b> כלומר או לעולם כדאמרי' מעיקרא דבחולין שנעשו על טהרות קדש מיירי התם וכר\"א בר' צדוק דתנינן תמן בסוף פ\"ב דטהרות דס\"ל דדין תרומה להן לטמא שנים ולפסול אחד והלכך בעו נטילת ידים כתרומה:",
+   "h": "9934a8ad",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Or according to Rabbi Elazar son of Rabbi Tzadok.</b> – That is, or indeed as we said at first, that it speaks there of ordinary food prepared in the purity of sacred things, and according to Rabbi Elazar son of Rabbi Tzadok, as we learned there at the end of chapter two of Tohorot, who holds that they have the law of <i>terumah</i>, to make two impure and disqualify one. Therefore they require washing of the hands like <i>terumah</i>.",
+   "note": ""
+  },
+  "8:3:5:1": {
+   "he": "<b>תמן תנינן.</b> בפ\"ד דעדיות:",
+   "h": "b16e994a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – In chapter four of Eduyot.",
+   "note": ""
+  },
+  "8:3:5:2": {
+   "he": "<b>ב\"ש אומרים אע\"פ.</b> שהשמן מנטף מבשרו לאחר שטבל טהור דהרי השמן טהור היה. וב\"ה אומרים כדי סיכת אבר קטן גרסי' כמו ששנוי שם. כלומר אם לא נשאר מן השמן על בשרו אלא כדי סיכת אבר קטן טהור ויותר מכשיעור זה טמא בשביל השמן שנטמא כשנטמא הוא ונשאר על בשרו וטמאוהו מפני שהשמן לא נטהר במקוה שאין לך משקה שמקבל טהרה במקוה אלא המים בלבד ע\"י השקה:",
+   "h": "73ee2fbe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Beit Shammai say: even though.</b> – The oil drips from his flesh after he immersed, he is pure, for the oil was pure. \"And Beit Hillel say: as much as for anointing a small limb\" – so we read, as it is taught there. That is, if there remained of the oil on his flesh only as much as for anointing a small limb, he is pure; and more than this measure, he is impure because of the oil, which became impure when he became impure, and remained on his flesh and made him impure; for the oil was not purified in the <i>mikveh</i>, for there is no liquid that receives purity in a <i>mikveh</i> except water alone, through contact.",
+   "note": ""
+  },
+  "8:3:5:3": {
+   "he": "<b>ב\"ש אומרים כדי סיכת אבר קטן.</b> טהור טפי מהכא טמא:",
+   "h": "0ef0e5f5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Beit Shammai say: as much as for anointing a small limb.</b> – Pure; more than this, impure.",
+   "note": ""
+  },
+  "8:3:5:4": {
+   "he": "<b>וב\"ה אומרים משקה טופח.</b> אע\"פ שאין בו אלא כדי משקה טופח טמא:",
+   "h": "1f18488e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Beit Hillel say: moist liquid.</b> – Even though there is in it only as much as moist liquid, he is impure.",
+   "note": ""
+  },
+  "8:3:5:5": {
+   "he": "<b>טופח ומטפיח.</b> צריך שיהא טופח עד שיטפח עוד לכף אחרת שתיגע בכף שנגעה בזה הטופח קתני מיהת ב\"ה מחמירין במשקה טופח וא\"כ מחלפה שיטתייהו דתמן אמרין טמא והכא לא חששו במשקה טופח שיטמאו מחמת הכסת:",
+   "h": "a23b1982",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Moistening and able to moisten.</b> – It must be moist enough that it will moisten yet another hand that touches the hand that touched this moist [one]. It teaches at any rate that Beit Hillel are strict with moist liquid; if so, their position is reversed: there they say impure, and here they were not concerned about moist liquid becoming impure from the cushion.",
+   "note": ""
+  },
+  "8:3:5:6": {
+   "he": "<b>ומשני תמן בעינו הוא.</b> השמן על בשרו אבל הכא בלוע במפה הוא מחמת ניגוב הידים והלכך לא חיישינן הכא מידי:",
+   "h": "26d58c85",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: there it is in its substance.</b> – The oil is on his flesh; but here it is absorbed in the napkin through drying the hands; therefore here we are not concerned at all.",
+   "note": ""
+  },
+  "8:4:1:1": {
+   "he": "מתני' <b>ב\"ש אומרים מכבדין את הבית.</b> מקום שאכלו שם מכבדים אותו משיורי אוכלים שנתפררו עליו ואחר כך טלים לידים מים אחרונים דפעמים שהשמש עם הארץ ומניח הפרורים שיש בהם כזית ואם נוטלין לידים תחלה נמצא מפסידי' את האוכלי' שהמים אחרונים נתונים עליהם ונמאסים וב\"ה סברי אסור להשתמש בשמש עם הארץ ושמש ת\"ח אינו מניח פרורים שיש בהן כזית אלא מסיר אותם והפרורים שאין בהם כזית אין בכך כלום דמותר לאבדן ביד והלכה כב\"ש בזה דמותר להשתמש בשמש עם הארץ:",
+   "h": "2239430f",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Beit Shammai say: one sweeps the house.</b> – The place where they ate, one sweeps it of the remnants of food that crumbled on it, and afterwards one washes the hands with the last water. For sometimes the attendant is an unlearned person and leaves crumbs the size of an olive; and if one washes the hands first, one turns out to spoil the food, for the last water falls on them and they become repulsive. And Beit Hillel hold that it is forbidden to employ an unlearned attendant, and the attendant of a Torah scholar does not leave crumbs the size of an olive but removes them; and crumbs that are not the size of an olive do not matter, for it is permitted to destroy them by hand. And the halakha follows Beit Shammai in this, that it is permitted to employ an unlearned attendant.",
+   "note": ""
+  },
+  "8:4:2:1": {
+   "he": "גמ' <b>מה טעמהון דב\"ש מפני אובדן אוכלין.</b> כדפרישית במתני':",
+   "h": "3546fbe2",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>What is the reason of Beit Shammai? Because of the destruction of food.</b> – As I explained in the Mishnah.",
+   "note": ""
+  },
+  "8:4:2:2": {
+   "he": "<b>אם השמש פיקח וכו'.</b> כלומר דס\"ל דאין להשתמש בעם הארץ אלא בפיקח והוא יודע שהוא מעביר פירורין פחות מכזית כלומר שמעביר הפירורין גדולים עד פחות מכזית שאינו מניח כ\"א הפחותין מזית ואין בכך כלום והלכך נוטלים לידים אף בתחלה ואח\"כ מכבדין את הבית:",
+   "h": "77cac972",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If the attendant is clever, etc.</b> – That is, they hold that one should employ an unlearned person only if he is clever and knows that he removes crumbs [down to] less than an olive's [size]; that is, he removes the large crumbs down to less than an olive's [size], leaving only those smaller than an olive, and this does not matter. Therefore one washes the hands even first, and afterwards sweeps the house.",
+   "note": ""
+  }
+ },
+ "review": {}
+}
