@@ -1,0 +1,596 @@
+{
+ "work": "penei-moshe",
+ "masechet": "niddah",
+ "perek": 1,
+ "teil": 1,
+ "template": {
+  "stand": "98c2a97f",
+  "created": "2026-12-22",
+  "halakhot": [
+   "1:1",
+   "1:2"
+  ],
+  "comments": 71,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Niddah",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "1:1:1:1": {
+   "he": "מתני' <b>שמאי אומר כל הנשים דיין שעתן.</b> משום דר' אליעזר אמר לקמן ד' נשים דיין שעתן תני נמי שמאי אומר כל הנשים לאפוקי מדר\"א:",
+   "h": "6464b699",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Shammai says: for all women, their time suffices.</b> – Because Rabbi Eliezer says below that for four women their time suffices, [the Mishnah] also teaches \"Shammai says: all women,\" to exclude Rabbi Eliezer's view.",
+   "note": ""
+  },
+  "1:1:1:2": {
+   "he": "<b>דיין שעתן.</b> נשים הרואות דם דיין שעתן לטמא טהרות שנגעו בהן משעת ראייתן ואילך ולא אמרינן מקמי הכי נמי הוה דם וכותלי בית הרחם העמידוהו והיתה טמאה מקודם דכל הנשים מטמאות בבית החיצון ואע\"פ שלא יצא הדם לחוץ דכתיב דם יהיה זובה בבשרה אע\"פ שהוא בבשרה ולא יצא לחוץ טמאה וטעמא דשמאי דלא חייש להכי שאם אתה אומר כן יהא לבו של אדם נוקפו תמיד ופורש מאשתו ונמצא בטל מפריה ורביה:",
+   "h": "3f1e75e2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Their time suffices.</b> – Women who see blood: their time suffices to make impure the pure foods (taharot) they touched only from the moment of their seeing onward. We do not say that the blood was there earlier as well and the walls of the womb held it back, so that she was impure before. For all women become impure [already when the blood is] in the outer chamber, even though the blood has not come outside, as it is written: <i>her discharge in her flesh is blood</i> (Leviticus 15:19) – even though it is in her flesh and has not come outside, she is impure. Shammai's reason for not being concerned about this: if you say so, a man's heart would always trouble him, he would separate from his wife, and would thereby neglect the commandment to be fruitful and multiply.",
+   "note": ""
+  },
+  "1:1:1:3": {
+   "he": "<b>מפקידה לפקידה.</b> בדקה היום ומצאת טהורה ולאחר זמן בדקה ומצאה טמאה חוששין למגעה מבדיקה ראשונה ואילך שמא עם סילוק ידיה ראתה וכותלי בית הרחם העמידוהו ולביטול פריה ורביה לא חיישינן דדוקא לטהרות הוא דמטמינן להו למפרע מפקידה לפקידה ולא לבעלה ושמאי אומר דלטהרות נמי לא מטמינן דא\"כ לבו נוקפו ופורש נמי מתשמיש:",
+   "h": "e42d197b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From examination to examination.</b> – If she examined herself today and found herself pure, and some time later examined herself and found herself impure, we are concerned for what she touched from the first examination onward, lest she saw [blood] as soon as she withdrew her hands and the walls of the womb held it back. We are not concerned about neglecting the commandment to be fruitful and multiply, for we declare only the pure foods impure retroactively from examination to examination, not [her status] toward her husband. Shammai says that even pure foods are not declared impure, for if so his heart would trouble him and he would separate from relations as well.",
+   "note": ""
+  },
+  "1:1:1:4": {
+   "he": "<b>לא כדברי זה.</b> שמאי דמיקל טפי ואינו עושה סייג לדבריו:",
+   "h": "02b50e09",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not according to the words of this one.</b> – Shammai, who is too lenient and makes no protective fence for his words.",
+   "note": ""
+  },
+  "1:1:1:5": {
+   "he": "<b>ולא כדברי זה.</b> הלל שהפריז על מדותיו ומחמיר יותר מדאי דודאי ימים רבים לא מוקמי כותלי בית הרחם לדם:",
+   "h": "c908b4f0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Nor according to the words of that one.</b> – Hillel, who went beyond the measure and is overly strict; for surely the walls of the womb do not hold back blood for many days.",
+   "note": ""
+  },
+  "1:1:1:6": {
+   "he": "<b>אלא מעת לעת ממעטת וכו'.</b> לעולם הלך אחר הזמן המועט שבשניהן אם מפקידה לפקידה יותר על מעת לעת הלך אחר מעת לעת ולא תטמא אלא טהרות שנגעה מאתמול בשעה הזאת ואם מעת לעת יותר על מפקידה לפקידה כגון שבדקה עצמה שחרית ומצאת טהורה וערבית ומצאה טמאה לא מטמינן לטהרות אלא הנך דנגעה מבדיקת שחרית ואילך וטעמייהו דרבנן דאמרי מעת לעת לפי שחכמים תיקנו להן לבנות ישראל שיהו בודקות עצמן שחרית וערבית שחרית להכשיר טהרות של לילה להוציאן מכלל ספק טומאה וערבית להכשיר טהרות של יום וזו שישבה ולא בדקה הפסידה עונה אחת יתיר' משום קנס ואע\"ג דלפעמים יש יותר מעונה אחת כגון שלא בדקה בשחרית ובדקה בצהרים ומצאת טמאה דמטמינן להו לטהרות מעת לעת למפרע ויש כאן שתי עונות יתירות טהרות של הלילה וטהרות של אתמול עד הצהרים השוו חכמים במדותיהן שלא תחלוק במעת לעת ולא פעם להוסיף ופעם לגרוע בו שלא ליתן דבריהם לשיעורין והלכה כחכמים:",
+   "h": "b3dcae47",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But twenty-four hours reduce, etc.</b> – Always follow the shorter of the two periods. If [the time] from examination to examination is longer than twenty-four hours, follow the twenty-four hours, and she makes impure only the pure foods she touched since this same hour yesterday. If the twenty-four hours are longer than [the time] from examination to examination – for example, she examined herself in the morning and found herself pure, and in the evening and found herself impure – we do not declare impure any pure foods except those she touched from the morning examination onward. The reason of the Sages who say twenty-four hours: the Sages instituted for the daughters of Israel to examine themselves morning and evening – in the morning to render fit the pure foods of the night, removing them from doubtful impurity, and in the evening to render fit the pure foods of the day. This one, who sat without examining herself, loses one extra period as a penalty. And although sometimes there is more than one period – for example, she did not examine herself in the morning, examined herself at noon and found herself impure, and we declare the pure foods impure for twenty-four hours retroactively, so that there are two extra periods, the pure foods of the night and the pure foods of yesterday until noon – the Sages made their measure uniform, so that she should not differ within the twenty-four hours, sometimes adding and sometimes subtracting, so as not to turn their words into [varying] measures. The halakha follows the Sages.",
+   "note": ""
+  },
+  "1:1:1:7": {
+   "he": "<b>על יד.</b> על כח מפקידה לפקידה הוא בא וממעטו:",
+   "h": "3df099f3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>By the hand of.</b> – It comes by the force of \"from examination to examination\" and reduces it.",
+   "note": ""
+  },
+  "1:1:1:8": {
+   "he": "<b>ווסת.</b> זמן קבוע ונקבע לה הזמן שלשה פעמים ובדקה בשעת ווסתה ומצאה טמאה:",
+   "h": "190bff14",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A fixed period (veset).</b> – A set time; the time becomes established for her after three occurrences, and she examined herself at the time of her period and found herself impure.",
+   "note": ""
+  },
+  "1:1:1:9": {
+   "he": "<b>דיה שעתה.</b> ולא חיישינן דילמא מקמי הכי הוה דודאי אורח בזמנו בא:",
+   "h": "840befab",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Her time suffices.</b> – We are not concerned that perhaps [the blood] was there before, for surely \"the way of women\" comes at its time.",
+   "note": ""
+  },
+  "1:1:1:10": {
+   "he": "<b>והמשמשת בעדים.</b> בסדין ואמרינן בגמרא דתני ומשמשת בעדים כלומר מצוה על האשה שתשמש בשני עדים אחד שבודקת עצמה בו לפני התשמיש ואחד לאחר התשמיש:",
+   "h": "308a2194",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one who has relations with examination cloths.</b> – With a cloth. We say in the Gemara that it is taught: \"and she has relations with examination cloths,\" meaning it is a commandment for the woman to have relations with two cloths: one with which she examines herself before relations and one after relations.",
+   "note": ""
+  },
+  "1:1:1:11": {
+   "he": "<b>הרי זו כפקידה.</b> אעד שלאחר התשמיש קאי דבדיקה שלפני התשמיש לא חשיבא בדיקה מעלייתא דניסמוך עלה שמתוך שהוא מהומה לביתה אינה מכנסת העד לחורין ולסדקין אבל בדיקה שלאחר התשמיש בדיקה מעלייתא היא וחשיבא כפקידה למעט על יד מעת לעת ועל יד מפקידה לפקידה כגון ששמשה בצהרים ובערבית בדקה ומצאת טמאה לא מטמינן לטהרות דמבדיק' שחרית עד התשמיש שהרי בדקה עצמה אחר התשמיש והיתה טהורה ומהו דתימא דליחוש שמא ראתה טפת דם כחרדל וחיפתה שכבת זרע קמ\"ל דלא חיישינן להא:",
+   "h": "302f5a01",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This is like an examination.</b> – It refers to the cloth after relations, for the examination before relations is not considered a proper examination on which one may rely: since she is in a hurry for her husband, she does not insert the cloth into the creases and crevices. But the examination after relations is a proper examination and counts as an examination to reduce the twenty-four hours and to reduce [the time] from examination to examination. For example, she had relations at noon and in the evening examined herself and found herself impure: we do not declare impure the pure foods from the morning examination until the relations, for she examined herself after the relations and was pure. One might have thought we should be concerned lest she saw a drop of blood the size of a mustard seed and the semen covered it; [the Mishnah] teaches us that we are not concerned for this.",
+   "note": ""
+  },
+  "1:1:2:1": {
+   "he": "גמ' <b>מהו דיין שעתן וכו'.</b> כלומר דאשמעינן דלא פליגי אלא לענין טהרות וכדפרישית במתני':",
+   "h": "114f61e1",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>What is \"their time suffices,\" etc.</b> – That is, it teaches us that they disagree only regarding pure foods, as I explained in the Mishnah.",
+   "note": ""
+  },
+  "1:1:2:2": {
+   "he": "<b>דארבעתא.</b> עד אותו הזמן ביום הרביעי:",
+   "h": "cf45d106",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Of the fourth.</b> – Until that same time on the fourth day.",
+   "note": ""
+  },
+  "1:1:3:1": {
+   "he": "<b>תמן תנינן.</b> לקמן בפ\"ז:",
+   "h": "75a11974",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we have learned.</b> – Below, in chapter seven.",
+   "note": ""
+  },
+  "1:1:3:2": {
+   "he": "<b>מטמא למפרע.</b> כל הטהרות שנמצאו במבוי עד שעת הבדיקה שיאמר בדקתי את המבוי הזה ולא היה בו שרץ:",
+   "h": "c875c6e4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Makes impure retroactively.</b> – All the pure foods that were in the alley up to the time of the check, when he can say: I checked this alley and there was no creeping creature in it.",
+   "note": ""
+  },
+  "1:1:3:3": {
+   "he": "<b>מתניתא דלא כשמאי.</b> אם האי מתני' פליגא אשמאי דקס\"ד דטעמיה דשמאי משום דאמרינן העמד אשה על חזקתה וטהורה היתה משעת בדיקת הראשונה והרי הכא מטמאינן המבוי למפרע ולא אמרינן העמידו על חזקתו:",
+   "h": "98108a51",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Mishnah is not according to Shammai.</b> – Whether this Mishnah disagrees with Shammai, for one assumed that Shammai's reason is that we say: establish the woman on her presumption, and she was pure from the time of the first examination; yet here we declare the alley impure retroactively and do not say: establish it on its presumption.",
+   "note": ""
+  },
+  "1:1:3:4": {
+   "he": "<b>אין לית היא כשמאי אפי' כהלל לית היא.</b> כלומר וליטעמיך דמדמת לה דין אשה ומבוי להדדי א\"כ אם האי מתני' לא אתיא כשמאי אף כהלל נמי לא אתיא דהא מי לא מודה הלל במבוי שהוא מתכבד שדרכו להתכבד בכל יום דלא חיישינן לטמא בו הטהרו' למפרע כדקתני התם או עד שעת הכיבוד לפי שחזקתו שהוא מתכבד אם היה בו שרץ:",
+   "h": "9b7ce1cb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Indeed it is not according to Shammai; it is not according to Hillel either.</b> – That is: according to your reasoning, comparing the law of the woman and the alley to each other, if this Mishnah does not follow Shammai it does not follow Hillel either. For does Hillel not agree regarding an alley that is swept – whose way is to be swept every day – that we are not concerned to declare the pure foods in it impure retroactively, as is taught there, or [only] until the time of the sweeping, since it has the presumption of being swept [and the creature would have been removed] had it been there?",
+   "note": ""
+  },
+  "1:1:3:5": {
+   "he": "<b>ושטף.</b> אי נמי אם שטף של גשמים עובר בו ושכיחי מים שעוברין בו שהוא טהור לפי שאם היה בו שרץ היו המים משטפין אותו והשתא אשה נמי דמיא למבוי שהוא מתכבד או שטף של מים עוברין בו כדמסיים ואזיל:",
+   "h": "b8d9f2ed",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Or rinsed.</b> – Alternatively, if a stream of rainwater passes through it and water commonly passes through it, it is pure, for had there been a creeping creature in it the water would have swept it away. Now a woman too resembles an alley that is swept or through which a stream of water passes, as [the Gemara] goes on to conclude.",
+   "note": ""
+  },
+  "1:1:3:6": {
+   "he": "<b>שמאי אומר הדא אשה וכו'.</b> כלומר לדידך אדרבה לשמאי ניחא טפי דהיינו טעמיה דהאשה זו על ידי שהיא רגילה במי רגלים עשו אותה כדין מבוי שהוא רגיל להתכבד או ששטף מים עובר בו והוא טהור והכא נמי לא חיישינן דהאי דם מעיקרא הוה בה דהרי מי רגלים היו משטפין אותו ולא היו מניחין להעמידו בה:",
+   "h": "95fc8457",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Shammai says: this woman, etc.</b> – That is: on your view, on the contrary, it fits Shammai better. This is his reason: since this woman regularly passes urine, they made her like an alley that is regularly swept or through which a stream of water passes, which is pure. Here too we are not concerned that this blood was in her from the start, for the urine would have washed it away and not let it remain in her.",
+   "note": ""
+  },
+  "1:1:4:1": {
+   "he": "<b>עד כדון שבדקה ומצתה נגוב.</b> אבדיקה דאשה בעלמא קאי וכלומר עד כאן דמטהרינן במתני' בפקידה וסמכינן אשעת בדיקתה לכ\"ע אלא בשבדקה ומצאתה נגוב לגמרי דבהא ודאי ליכא למיחש למידי:",
+   "h": "652cadbb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So far, when she examined herself and found herself dry.</b> – It refers to the examination of a woman in general. That is: so far, where the Mishnah declares pure through an examination and everyone relies on the time of her examination, [it is] only when she examined herself and found herself completely dry; then surely there is nothing to be concerned about.",
+   "note": ""
+  },
+  "1:1:4:2": {
+   "he": "<b>בדקה ומצתה טהור.</b> אלא אם בדקה ומצאת דם טהור שהוא ממראה הטהור בהא פליגי אמוראי דלקמן:",
+   "h": "71d49641",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She examined herself and found it pure.</b> – But if she examined herself and found pure blood, of a pure color – about this the Amoraim below disagree.",
+   "note": ""
+  },
+  "1:1:4:3": {
+   "he": "<b>אסורה לביתה עד שיתנגב מעיינה.</b> דס\"ל להאי מ\"ד דבדיקת אשה לטהרה לבעלה צריכה שתמצא מעיינה נגוב לגמרי דאי לאו הכי חיישינן שמא תתרגל אח\"כ גם בדם טמא וכדלקמן:",
+   "h": "67f5040b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She is forbidden to her husband until her source dries.</b> – This speaker holds that a woman's examination to be permitted to her husband requires that she find her source completely dry; otherwise we are concerned that she may afterwards become accustomed to impure blood as well, as below.",
+   "note": ""
+  },
+  "1:1:4:4": {
+   "he": "<b>חד.</b> מדרבנן ור' טובי שמיה קאמר משמיה דר' אבהו דאפי' עד מעת לעת חיישינן לבעלה שמא מתוך שהיא רגילה למצוא מראה טהור תמשוך לבוא ממנה ג\"כ דם טמא ועד שתמצא נגוב לגמרי אז היא טהורה לבעלה או אחר מעת לעת שמצאת אותו מראה הטהור דתו לא חיישינן:",
+   "h": "84af7c12",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One.</b> – Of the Rabbis, named Rabbi Tobi, says in the name of Rabbi Abbahu that we are concerned for her husband even for twenty-four hours, lest, since she is accustomed to find a pure color, impure blood will also come to be drawn from her. She is pure for her husband once she finds herself completely dry, or after twenty-four hours from when she found that pure color, for then we are no longer concerned.",
+   "note": ""
+  },
+  "1:1:4:5": {
+   "he": "<b>שמעית מן כל רבנן.</b> דלית הלכתא כהני אמוראי אלא מותרת לביתה מיד ולא חיישינן למידי כל זמן שלא מצאת למראה הטמא:",
+   "h": "c81a32d6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I heard from all the Rabbis.</b> – That the halakha does not follow these Amoraim, but she is permitted to her husband at once, and we are not concerned at all as long as she has not found an impure color.",
+   "note": ""
+  },
+  "1:1:4:6": {
+   "he": "<b>הוון.</b> בני הישיבה בעי מימר דלהני אמוראי דפליגי במצאת מראה טהור אם מותרת לביתה פליגי נמי אם הך בדיקה חשובה כפקידה היא לענין למעט מעת לעת אליבא דחכמי' דלמ\"ד מותרת לביתה ודאי מפקידה היא חשובה למעט מעת לעת לענין טהרות ולמ\"ד אסורה לביתה לא חשובה הך בדיקה כפקידה גם לענין טהרות ולמעט מעת לעת:",
+   "h": "f1c70544",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They.</b> – The members of the academy wanted to say: according to these Amoraim, who disagree whether she is permitted to her husband when she found a pure color, they also disagree whether this examination counts as an examination to reduce the twenty-four hours according to the Sages. For the one who says she is permitted to her husband, it surely counts as an examination to reduce the twenty-four hours regarding pure foods; for the one who says she is forbidden to her husband, this examination does not count as an examination regarding pure foods either, nor to reduce the twenty-four hours.",
+   "note": ""
+  },
+  "1:1:4:7": {
+   "he": "<b>ואפי' כמ\"ד.</b> ודחי לה הש\"ס דלא היא דבהא לא פליגי דלכ\"ע כפקידה היא לענין טהרות שהרי דם טהור הוא ולמה הוא אמר אסורה לביתה לחומרא בעלמא הוא דאמר שמתוך שהיא מתרגלת בדמים טהורין חיישינן נמי שהוא מתרגלת בדמים טמאין ושמא תתרגל בשעת תשמיש להיות נמשך ממנה גם מראה טמא הואיל ואין מעיינה נגוב לגמרי הוא:",
+   "h": "4c3c1487",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And even according to the one who says.</b> – The Talmud rejects this: it is not so, for they do not disagree on this. All agree that it counts as an examination regarding pure foods, since it is pure blood. And why does he say she is forbidden to her husband? He says it merely as a stringency: since she is becoming accustomed to pure blood, we are concerned that she may also become accustomed to impure blood, and perhaps during relations an impure color will also come to be drawn from her, since her source is not completely dry.",
+   "note": ""
+  },
+  "1:1:5:1": {
+   "he": "<b>בדקה ומצאת ספק.</b> שהוא ספק אם הוא דם טמא או טהור בהא פשיטא לן שאין בדוקה זו כפקידה למעט מעת לעת וכלומר שאם אח\"כ תבדוק ותמצא טמאה דלא נטמא הטהרות מעת לעת למפרע מבדיקה אחרונה הא ודאי לא אמרינן שהרי בדיקה ראשונה מצאת דם ספק טמא ומהיכי תיתי שתמעט הך בדיקה למעת לעת מיהו הא קא מיבעיא לן:",
+   "h": "f58f494b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She examined herself and found a doubtful [color].</b> – Where it is doubtful whether it is impure or pure blood, it is obvious to us that this examination does not count as an examination to reduce the twenty-four hours. That is: if afterwards she examines herself and finds herself impure, [we cannot say] that the pure foods would not be impure for twenty-four hours retroactively from the last examination – that we surely do not say, for at the first examination she found blood of doubtful impurity, and why should this examination reduce the twenty-four hours? But this is what we ask:",
+   "note": ""
+  },
+  "1:1:5:2": {
+   "he": "<b>הוא עצמו.</b> הדם ספק עצמו מהו שיטמא בספק למפרע כל מעת לעת משעת בדיקה זו שנמצא:",
+   "h": "e9378d1c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It itself.</b> – The doubtful blood itself: does it make impure, out of doubt, retroactively for the full twenty-four hours from the time of this examination at which it was found?",
+   "note": ""
+  },
+  "1:1:5:3": {
+   "he": "<b>נישמעינה מן הדא.</b> דתנינן בתוספתא דנדה פ\"א:",
+   "h": "2edd43e6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us hear it from this.</b> – For we have learned in the Tosefta of Niddah, chapter one:",
+   "note": ""
+  },
+  "1:1:5:4": {
+   "he": "<b>טומטום ואנדרוגינוס.</b> שמטמאין בדם כאשה כדתנן בפ\"ב דזבים ואם ראו דיין שעתן דלא גזרו רבנן בהו לטמא למפרע:",
+   "h": "01e25825",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A tumtum and an androgynos.</b> – Who become impure through blood like a woman, as we have learned in chapter two of Zavim; if they saw, their time suffices, for the Rabbis did not decree retroactive impurity for them.",
+   "note": ""
+  },
+  "1:1:5:5": {
+   "he": "<b>מה את ש\"מ.</b> למיפשט בעיין:",
+   "h": "f3e932a5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What do you learn from it.</b> – To resolve our question.",
+   "note": ""
+  },
+  "1:1:5:6": {
+   "he": "א\"ר יוסי ה\"ק מה טעם אמרו דיין שעתן מפני שטומטום ואנדרוגינוס טומאתן מספק הוא דספק אשה הן וטומאת מעת לעת ג\"כ מספק הוא ואין ספק לספק שלא גזרו חכמים אלא לדם טמא ודאי וה\"נ כן דראייתה ספק טמא הוא ולא גזרו חכמים מעת לעת בכה\"ג דהוי ספק ספיקא ולא חיישינן:",
+   "h": "a637eb85",
+   "temple": "",
+   "note_required": false,
+   "en": "Rabbi Yose said, this is what it means: why did they say that their time suffices? Because the impurity of the tumtum and the androgynos is out of doubt, for it is doubtful whether they are women, and the impurity of twenty-four hours is also out of doubt, and one does not [add] a doubt to a doubt; for the Sages decreed only for blood that is certainly impure. So here as well: her seeing is a doubtful impurity, and the Sages did not decree twenty-four hours in such a case, for it is a double doubt, and we are not concerned.",
+   "note": ""
+  },
+  "1:1:6:1": {
+   "he": "<b>מעת לעת שאמרו לקדשים.</b> דוקא כגון שנגעה באוכלין ומשקין דקדש אבל לא לטהרות של תרומה:",
+   "h": "d66ece92",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The twenty-four hours they spoke of are for sacred food.</b> – Specifically, as when she touched foods and liquids of sacred food (kodashim), but not for the pure foods of teruma.",
+   "note": ""
+  },
+  "1:1:6:2": {
+   "he": "<b>ואמרו דייה שעתה.</b> דכיון שהפסיקה שלש עונות ולא ראתה הוי השתא ראייתה כראייה ראשונה ודייה שעתה:",
+   "h": "e490ef36",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they said: her time suffices.</b> – For since she ceased for three periods and did not see, her seeing now is like a first seeing, and her time suffices.",
+   "note": ""
+  },
+  "1:1:6:3": {
+   "he": "<b>וכי יש קדשים בעייתלו.</b> הא האי עובדא בזמן הזה הוה ולענין מאי אמרו דייה שעתה:",
+   "h": "2f56a273",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But is there sacred food in Aitlo?</b> – That case happened in our time; regarding what, then, did they say that her time suffices?",
+   "note": ""
+  },
+  "1:1:6:4": {
+   "he": "<b>אלא בשנעשו לטהרת קדש.</b> כלומר לקדשים דקאמר הונא בר חייא לחולין שנעשו על טהרת הקדש ולא לחולין שנעשו על טהרת תרומה:",
+   "h": "338e87d9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rather, when they were prepared in the purity of sacred food.</b> – That is: \"sacred food\" of which Huna bar Ḥiyya speaks [means] profane food prepared in the purity of sacred food, and not profane food prepared in the purity of teruma.",
+   "note": ""
+  },
+  "1:1:6:5": {
+   "he": "<b>ולא כחולין הן.</b> בתמיה הא אנן תנן בפ\"ב דטהרות חולין שנעשו על גב קדש הרי אלו כחולין:",
+   "h": "a012d36b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But are they not like profane food?</b> – In astonishment: have we not learned in chapter two of Teharot that profane food prepared on the basis of sacred food is like profane food?",
+   "note": ""
+  },
+  "1:1:6:6": {
+   "he": "<b>תיפתר.</b> להא דהונא בר חייא שנעשו לטהרת מי חטאת שחמורין הן מן הקדש כדתנן בסוף פ\"ב דחגיגה:",
+   "h": "29b0227c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Explain it.</b> – This statement of Huna bar Ḥiyya [as referring to food] prepared in the purity of the water of purification, which is stricter than sacred food, as we have learned at the end of chapter two of Ḥagigah.",
+   "note": ""
+  },
+  "1:1:7:1": {
+   "he": "<b>תולין.</b> לטהרות שנעשו בו אבל לא שורפין דטומא' מעת לעת מספק הוא:",
+   "h": "88502b56",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One suspends.</b> – The pure foods prepared during that time, but one does not burn them, for the impurity of twenty-four hours is out of doubt.",
+   "note": ""
+  },
+  "1:1:7:2": {
+   "he": "<b>והוה ר' זעירה חדי בה.</b> בהאי ברייתא לפי דאשכח תני כה\"ג בתוספתא שם פ\"ט:",
+   "h": "6e883119",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi Ze'ira was glad of it.</b> – Of this baraita, because he found it taught in this way in the Tosefta there, chapter nine.",
+   "note": ""
+  },
+  "1:1:7:3": {
+   "he": "<b>הרואה כתם מטמא למפרע.</b> עד שעת כיבוסה של החלוק לפי שהחכמים החמירו בכתם בזה יותר מבראייה כדתנן התם:",
+   "h": "534b8677",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who finds a stain makes impure retroactively.</b> – Until the time the garment was washed, for the Sages were stricter with a stain in this respect than with seeing [blood], as we have learned there.",
+   "note": ""
+  },
+  "1:1:7:4": {
+   "he": "<b>ומקולקלת למניינה.</b> לפי שאבדה פתח נדותה שאם היתה יודעת ודאי יום ראייתה היתה יודעת לשמור אחר שבעה ימים אם תראה יום אחד להיות שומרת יום כנגד יום ואם תראה ג' רצופין תהא זבה אבל עכשיו טועה היא במניינ' לפי שאינה יודעת מתי היא בתוך י\"א יום שבין נדה לנדה ודינה שלא תטבול עד שתשב ז' נקיים:",
+   "h": "15ff3647",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And her count is spoiled.</b> – Because she has lost the beginning of her niddah period. Had she known for certain the day of her seeing, she would know to keep watch after seven days: if she sees one day, she keeps a day against a day, and if she sees three consecutive days, she is a zava. But now she is mistaken in her count, for she does not know when she is within the eleven days between one niddah period and the next; her law is that she may not immerse until she sits seven clean days.",
+   "note": ""
+  },
+  "1:1:7:5": {
+   "he": "<b>הרואה דם מטמא מעת לעת.</b> כצ\"ל כמו שהוא בתוספתא:",
+   "h": "0d7083a2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who sees blood makes impure for twenty-four hours.</b> – So should [the text] read, as it is in the Tosefta.",
+   "note": ""
+  },
+  "1:1:7:6": {
+   "he": "<b>ואינה מקולקלת למניינה.</b> לפי שאינה מונה אלא משעת ראייתה:",
+   "h": "7e93b24a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And her count is not spoiled.</b> – For she counts only from the time of her seeing.",
+   "note": ""
+  },
+  "1:1:7:7": {
+   "he": "<b>וזה וזה.</b> טומאת כתם למפרע וטומאת דם מעת לעת תולין אבל לא שורפין והיינו דחדי ר' זעירא בברייתא קדמייתא דהכי אשכחן בתוספתא:",
+   "h": "0d862133",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Both this and that.</b> – The retroactive impurity of a stain and the impurity of twenty-four hours for blood: one suspends but does not burn. This is why Rabbi Ze'ira was glad of the first baraita, for so we find it in the Tosefta.",
+   "note": ""
+  },
+  "1:1:7:8": {
+   "he": "<b>תמן.</b> בבבל אמרין מעת לעת שאמרו משכבה כמגעה ומפרש ואזיל:",
+   "h": "90f58c40",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There.</b> – In Babylonia they say: the twenty-four hours they spoke of – her bed is like her touch; and [the Gemara] goes on to explain.",
+   "note": ""
+  },
+  "1:1:7:9": {
+   "he": "<b>מה.</b> האי כמגעה דקאמרי אם דינו כבועל נדה הוא לענין משכב ומושב שלו דקי\"ל דאין משכב ומושב של בועל נדה מטמא אדם לטמא בגדים וזהו אינו מטמא בהיסט ולא כלי חרש ועל משכב ומושב קאי וה\"נ משכבה ומושבה במעת לעת אינו מטמא אדם לטמא בגדים:",
+   "h": "30112e02",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What.</b> – This \"like her touch\" that they say: is its law like one who has relations with a niddah, regarding his bed and seat? For we hold that the bed and seat of one who had relations with a niddah do not make a person impure so as to make his garments impure. This is [the meaning of] \"it does not make impure by moving, nor an earthenware vessel,\" referring to the bed and seat. So too her bed and her seat during the twenty-four hours do not make a person impure so as to make his garments impure.",
+   "note": ""
+  },
+  "1:1:7:10": {
+   "he": "<b>אשכח תני.</b> הדר קאמר דלא היא דהא אשכח תני בתוספתא שם שהיא מטמא במעת לעת כלי חרס בהיסט וכלומר בכלי חרס המוקף צמיד פתיל דלא שייכא ביה טומאת מגע מטמא בהיסט כדין הזב והנדה והשתא האי כמגעה דקאמרי כמגע בעצמה הוא כמה שהנוגע בנדה עצמה מטמא נמי הבגדים שעליו כך משכבה ומושבה במעת לעת נמי מטמא אדם לטמא בגדים:",
+   "h": "597be7f1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He found it taught.</b> – [The Gemara] then says it is not so, for it found taught in the Tosefta there that during the twenty-four hours she makes an earthenware vessel impure by moving it – that is, an earthenware vessel closed with a tight-fitting lid, to which impurity by touch does not apply, becomes impure by moving, like the law of the zav and the niddah. Now this \"like her touch\" that they say means like touching her herself: just as one who touches the niddah herself also makes impure the garments he wears, so her bed and her seat during the twenty-four hours also make a person impure so as to make his garments impure.",
+   "note": ""
+  },
+  "1:1:7:11": {
+   "he": "<b>מעת לעת שאמרו.</b> לטמא מספק ולענין מגעה ברה\"ר מהו אם הוי כספק טומאה בר\"ה דפטור הוא או לא:",
+   "h": "6c0a11ad",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The twenty-four hours they spoke of.</b> – [They decreed] impurity out of doubt. What then of her touch in the public domain: is it like a doubtful impurity in the public domain, which is exempt, or not?",
+   "note": ""
+  },
+  "1:1:7:12": {
+   "he": "<b>נישמעינה מן הדא.</b> דתנינן בתוספתא שם פ\"ג:",
+   "h": "8d8420a6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us hear it from this.</b> – For we have learned in the Tosefta there, chapter three:",
+   "note": ""
+  },
+  "1:1:7:13": {
+   "he": "<b>טהורות לבעליהן.</b> בלא בדיקה לפי שחזקה שדמיהן מסולקין הן וכן אשה שיש לה וסת לא חיישינן שלא בשעת וסתה:",
+   "h": "e11a0c8d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Pure for their husbands.</b> – Without examination, for they have the presumption that their blood has ceased; and likewise a woman who has a fixed period: we are not concerned [about her] outside the time of her period.",
+   "note": ""
+  },
+  "1:1:7:14": {
+   "he": "<b>ושאר כל הנשים.</b> שאין להן וסת קבועה טהורות בביאה דלבעליהן לא גזרו כל זמן שלא ראו ומטמאות במגע לטהרות מעל\"ע של ראייתה:",
+   "h": "f4b70ca1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And all other women.</b> – Who have no fixed period are pure for relations, for regarding their husbands [the Sages] decreed nothing as long as they have not seen; and they make pure foods impure by touch for the twenty-four hours of their seeing.",
+   "note": ""
+  },
+  "1:1:7:15": {
+   "he": "<b>הדא אמרה ודאי מגעה בר\"ה טמא.</b> דהא מטמאות במגע סתמא קתני ואין כאן דין ספק טומאה ברה\"ר דלא אמרו טהור אלא בספק נגע ספק לא נגע אבל הכא כיון דודאי נגעה בכל מקום שנגעה מטמא בטומאת מעת לעת שהיא טומאת ספק דתולין הן:",
+   "h": "ed68fe1f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This says: certainly her touch in the public domain is impure.</b> – For it teaches without qualification that they make impure by touch, and the law of doubtful impurity in the public domain does not apply here. For they declared pure only where it is doubtful whether there was touching or not; but here, since she certainly touched, wherever she touched she makes impure with the impurity of twenty-four hours, which is a doubtful impurity, so that [the foods] are suspended.",
+   "note": ""
+  },
+  "1:1:8:1": {
+   "he": "<b>גופה מהו שיהא טמא מעת לעת.</b> מי אמרינן כיון דהיא עצמה לא בדקה ועכשיו היא טמאה מחמת הכתם דהוי כטומאת עצמה לענין טומאה למפרע:",
+   "h": "3ed408f6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Her body: is it impure for twenty-four hours?</b> – Do we say that since she herself did not examine and is now impure because of the stain, it is like her own impurity with regard to retroactive impurity?",
+   "note": ""
+  },
+  "1:1:8:2": {
+   "he": "<b>כלום.</b> ומתמה הש\"ס דמאי קמיבעיא ליה כלום טמאו את גופה אלא מחמת כתם שבחלוקה חלוקה אינו טמא וכו' וכיון דבהא פשיטא לך דאין חלוקה מטמא אלא למפרע עד שעת בדיקה ה\"ה בגופה ולא יותר:",
+   "h": "14257a53",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>At all.</b> – The Talmud wonders: what is his question? Did they make her body impure for any reason other than the stain on her garment? \"Her garment is impure only until the time of the examination,\" etc. Since it is obvious to you that the garment makes impure retroactively only until the time of the examination, the same holds for her body, and no more.",
+   "note": ""
+  },
+  "1:1:9:1": {
+   "he": "<b>היך עבידא.</b> לענין מאי קאמר המשמשת בעדים ה\"ז כפקידה וקאמר בדקה עצמה וכו':",
+   "h": "5de98aea",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How is this done?</b> – Regarding what does he say that one who has relations with examination cloths is like an examination? And he says: she examined herself, etc.",
+   "note": ""
+  },
+  "1:1:9:2": {
+   "he": "<b>לוי אמר בעד שלאחר תשמיש היא מתני'.</b> בהא אמרו ה\"ז כפקידה:",
+   "h": "8773b1f7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Levi says: the Mishnah speaks of a cloth after relations.</b> – Regarding this they said: this is like an examination.",
+   "note": ""
+  },
+  "1:1:9:3": {
+   "he": "<b>ר' אבון.</b> אמר איפכא דבעד שלפני התשמיש ליכא למיחש למידי אבל בעד שלאחר התשמיש דיהא היא מחמת שכבת זרע וחיישינן שמא תראה טפת דם כחרדל ותחפנו שכבת זרע:",
+   "h": "fcef5c22",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Avun.</b> – Says the reverse: with a cloth before relations there is nothing to be concerned about, but a cloth after relations is faded because of the semen, and we are concerned lest she saw a drop of blood the size of a mustard seed and the semen covered it.",
+   "note": ""
+  },
+  "1:2:1:1": {
+   "he": "מתני' <b>היתה יושבת במטה ועסוקה בטהרות.</b> הא דלא תני היתה עסוקה בטהרות ופירשה וראת וקתני יושבת במטה לאשמועי' דמשום שיש לה וסת ודיה שעתה המטה נמי טהורה כדקתני וכולן טהורות הא אם אין לה וסת דמטמאה מעת לעת טמאה נמי מטה כמשכב נדה עצמה שמטמא טומאה חמורה לטמא אדם והבגדים שעליו:",
+   "h": "08106a3e",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>She was sitting on a bed and occupied with pure foods.</b> – It does not teach \"she was occupied with pure foods, withdrew and saw,\" but teaches \"sitting on a bed,\" to inform us that because she has a fixed period and her time suffices, the bed is also pure, as it teaches: \"and all are pure.\" But if she has no fixed period, so that she makes impure for twenty-four hours, the bed is also impure as the bed of a niddah herself, which imparts severe impurity, making a person and the garments he wears impure.",
+   "note": ""
+  },
+  "1:2:1:2": {
+   "he": "<b>אע\"פ שאמרו.</b> אשה שאין לה וסת מטמאה מעת לעת אינה מונה ימי נדה אלא משעה שראתה:",
+   "h": "5b811db6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Although they said.</b> – A woman who has no fixed period makes impure for twenty-four hours, yet she counts the days of niddah only from the time she saw.",
+   "note": ""
+  },
+  "1:2:1:3": {
+   "he": "<b>ר\"א אומר ד' נשים דיין שעתן.</b> כדמפרש במתני' דלקמן ולפי שאינן רגילות לראות דם:",
+   "h": "6e109806",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Eliezer says: for four women their time suffices.</b> – As the Mishnah below explains, because they are not accustomed to see blood.",
+   "note": ""
+  },
+  "1:2:1:4": {
+   "he": "<b>אבל הלכה כר' אליעזר.</b> והכי מסיק בגמרא דהלכה כר' אליעזר:",
+   "h": "5fe639bd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But the halakha follows Rabbi Eliezer.</b> – And so the Gemara concludes, that the halakha follows Rabbi Eliezer.",
+   "note": ""
+  },
+  "1:2:2:1": {
+   "he": "גמ' <b>אין אומרין מי שלא ראה וכו'.</b> כך היה משיב ר\"א לרבי יהושע:",
+   "h": "5cb3a3b2",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>One does not say: whoever did not see, etc.</b> – This is how Rabbi Eliezer would answer Rabbi Yehoshua.",
+   "note": ""
+  },
+  "1:2:2:2": {
+   "he": "<b>כהדא דתני אחד אומר וכו'.</b> כדאמרינן בפ\"ד דעדיות אני שמעתי מפי המרובין ואתה שמעת מפי היחיד מוטב להניח דברי היחיד ולאחוז דברי המרובין אלמא דאחר השמועה מפי שנים אזלינן ולא אחר זה ששמע מפי היחיד:",
+   "h": "aa8c6d4f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>As it is taught: one says, etc.</b> – As we say in chapter four of Eduyot: \"I heard from the many and you heard from an individual; better to set aside the words of the individual and hold to the words of the many.\" Hence we follow the tradition heard from two, and not the one who heard from an individual.",
+   "note": ""
+  },
+  "1:2:2:3": {
+   "he": "<b>אלא כן אנן קיימין וכו'.</b> דמפי השמועה היו שניהם שוין בה אלא דבסברא הוו פליגי מעיקרא ובחייו לא נראה לו דעתו של רבי אליעזר ולאחר מותו ראה דעתו:",
+   "h": "b52520f7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rather, this is how we hold, etc.</b> – That in the tradition both were equal, but they originally disagreed in reasoning; in his lifetime Rabbi Eliezer's view did not seem right to him, and after his death he saw [the merit of] his view.",
+   "note": ""
+  },
+  "1:2:2:4": {
+   "he": "<b>מה חמית מימר בשראה דעתו.</b> מאי חזי לאחר מותו יותר מבחייו ומהיכן למד לראות דעתו:",
+   "h": "a73bc609",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What did he see to say \"when he saw his view\"?</b> – What did he see after his death more than in his lifetime, and from where did he learn to see his view?",
+   "note": ""
+  },
+  "1:2:2:5": {
+   "he": "<b>כהדא דתני.</b> מהאי ברייתא למד כן:",
+   "h": "0d8e971b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>As it is taught.</b> – From this baraita he learned it.",
+   "note": ""
+  },
+  "1:2:2:6": {
+   "he": "<b>כתמן טמא למפרע.</b> דבכתמים החמירו:",
+   "h": "757d14bc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Their stain is impure retroactively.</b> – For with stains they were strict.",
+   "note": ""
+  },
+  "1:2:2:7": {
+   "he": "<b>מפני שאין לה כתמין.</b> דמכיון דלא הגיע זמנה לראות לא גזרו על כתמין שלה:",
+   "h": "4424d086",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because she has no stains.</b> – Since her time to see has not arrived, they did not decree concerning her stains.",
+   "note": ""
+  },
+  "1:2:2:8": {
+   "he": "<b>וחכ\"א.</b> דוקא באלו ארבע נשים החמירו בכתמיהן אבל תנוקת אפי' הגיעה זמנה לראות כתמה כראייתה ראשונה ודיה שעתה:",
+   "h": "ab7784dd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Sages say.</b> – Specifically with these four women they were strict with their stains; but a young girl, even when her time to see has arrived, her stain is like her first seeing, and her time suffices.",
+   "note": ""
+  },
+  "1:2:2:9": {
+   "he": "<b>אמר ר' ינאי מפני ששירפה מצוי.</b> כלומר להכי אצטריך לאשמועינן דאפי' בתנוקת שהגיעה זמנה לראות וה\"א מפני ששירפה מצוי נחמיר בכתמה דאימר חזיא ולאו אדעתה קמ\"ל והשתא ק\"ו מה אם זו ששירפה מצוי ואת אמר דייה שעתה כראייתה אלו ארבע נשים שאין שירפן מצוי לכ\"ש ומכאן הוא שראה ר' יהושע דעתו של ר\"א וחזר בו ממה דהוה פליג עליה מעיקר' והנהיג הלכה כר\"א:",
+   "h": "72eef092",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yannai said: because her bleeding is common.</b> – That is: it was necessary to teach us that even with a young girl whose time to see has arrived – and one would have said, because her bleeding is common, let us be strict with her stain, for perhaps she saw and did not notice – [the baraita] teaches us [otherwise]. Now it is an a fortiori argument: if for this one, whose bleeding is common, you say her time suffices as with her seeing, then for these four women, whose bleeding is not common, all the more so. From here Rabbi Yehoshua saw Rabbi Eliezer's view, retracted his original disagreement with him, and established the halakha according to Rabbi Eliezer.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

@@ -83,8 +83,22 @@ YERUSHALMI = {
 _MEMO: dict = {}
 
 
+# Tractates whose Yerushalmi has Penei Moshe but no Korban HaEdah (added with the Daf Yomi schedule,
+# reader/lehrhaus/fahrplan.py). Same files and rules; the Korban HaEdah plan of these is simply empty.
+PENEI_MOSHE_ONLY = {
+    "berakhot": ("Berakhot", "zeraim"), "niddah": ("Niddah", "taharot"),
+    "bava-kamma": ("Bava Kamma", "nezikin"), "bava-metzia": ("Bava Metzia", "nezikin"),
+    "bava-batra": ("Bava Batra", "nezikin"), "avodah-zarah": ("Avodah Zarah", "nezikin"), "horayot": ("Horayot", "nezikin"),
+}
+
+
 def tractates() -> list[str]:
     return [t for t in YERUSHALMI if t != "shekalim"]
+
+
+def all_tractates() -> list[str]:
+    """The 21 Korban HaEdah tractates and the Penei-Moshe-only tractates whose text is local."""
+    return tractates() + [t for t in PENEI_MOSHE_ONLY if (CACHE / f"{t}.json.gz").exists()]
 
 
 def load_cache(tid: str, folder: Path | None = None):
@@ -306,7 +320,7 @@ def templates(out: Path, works: list[str] | None = None, tids: list[str] | None 
     """ZIP with, per portion: the JSON template, the TSV worksheet and the context file."""
     entries, summary = [], {}
     for work in works or list(WORKS):
-        for tid in tids or tractates():
+        for tid in tids or all_tractates():
             cache = load_cache(tid)
             if not cache:
                 continue
@@ -573,7 +587,7 @@ def _renamed(sheet: Path, perek: int, teil: int) -> Path:
 def check(store: Path | None = None, works: list[str] | None = None) -> dict:
     report = {}
     for work in works or list(WORKS):
-        for tid in tractates():
+        for tid in all_tractates():
             if not ((store or STORE) / work / tid).is_dir() and not ((store or STORE) / work / f"{tid}.en.json").exists():
                 continue
             cache = load_cache(tid)
@@ -585,7 +599,7 @@ def check(store: Path | None = None, works: list[str] | None = None) -> dict:
 def status(store: Path | None = None, works: list[str] | None = None):
     rows = []
     for work in works or list(WORKS):
-        for tid in tractates():
+        for tid in all_tractates():
             cache = load_cache(tid)
             if not cache:
                 continue
@@ -629,7 +643,7 @@ def export(output: Path, store: Path | None = None, caches: dict | None = None) 
     the website has a size limit (reader/build.py READER_BYTE_LIMIT)."""
     count = 0
     for work in WORKS:
-        for tid in tractates():
+        for tid in all_tractates():
             cache = (caches or {}).get(tid) or load_cache(tid)
             data = downloads(tid, cache, work, store) if cache else None
             if not data:
@@ -645,7 +659,7 @@ def export(output: Path, store: Path | None = None, caches: dict | None = None) 
 def remove(output: Path) -> None:
     """Take the downloads written by export() out again (used when the site would exceed its size limit)."""
     for work in WORKS:
-        for tid in tractates():
+        for tid in all_tractates():
             (output / "downloads" / work / f"{tid}.zip").unlink(missing_ok=True)
 
 

@@ -135,7 +135,7 @@ def units_for(tid: str, t: dict) -> list[dict]:
         total, english = BARTENURA[tid]
         units.append({"work": "bartenura", "masechet": tid, "label": "Einbau ins Lehrhaus (Hebräisch + Englisch Alpert, CC-BY)",
                       "daf": t["first_daf"], "perek": None, "total": total, "open": total - english, "integration": True})
-    if tid in y.YERUSHALMI:
+    if tid in y.YERUSHALMI or (tid in y.PENEI_MOSHE_ONLY and y.load_cache(tid)):
         cache = y.load_cache(tid)
         for work in ("penei-moshe", "korban-haedah"):
             if tid == "shekalim":

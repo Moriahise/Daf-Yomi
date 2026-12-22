@@ -26,7 +26,9 @@ from talmud_special import edition, lookup, segments
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "talmud" / "yerushalmi"
-from lehrhaus.yerushalmi import YERUSHALMI as TRACTATES, load_cache  # noqa: E402
+from lehrhaus.yerushalmi import PENEI_MOSHE_ONLY, YERUSHALMI, load_cache  # noqa: E402
+
+TRACTATES = {**YERUSHALMI, **PENEI_MOSHE_ONLY}
 WORKS = {"penei-moshe": "Penei Moshe on Jerusalem Talmud {}", "korban-haedah": "Korban HaEdah on Jerusalem Talmud {}"}
 
 
@@ -40,10 +42,11 @@ def fetch(tid: str):
     with ThreadPoolExecutor(max_workers=4) as pool:
         he = pool.submit(edition, title, "hebrew", YERUSHALMI_HE)
         en = pool.submit(edition, title, "english", YERUSHALMI_EN)
-        works = {key: pool.submit(edition, pattern.format(name), "hebrew", PENEI_MOSHE) for key, pattern in WORKS.items()}
+        wanted = {k: v for k, v in WORKS.items() if not (tid in PENEI_MOSHE_ONLY and k == "korban-haedah")}
+        works = {key: pool.submit(edition, pattern.format(name), "hebrew", PENEI_MOSHE) for key, pattern in wanted.items()}
         (hebrew, he_credit), (english, en_credit) = he.result(), en.result()
         commentaries = {key: job.result() for key, job in works.items()}
-    rows, counts = {}, dict.fromkeys(WORKS, 0)
+    rows, counts = {}, dict.fromkeys(commentaries, 0)
     for path, text in segments(hebrew, 3):
         comments = {}
         for key, (tree, _) in commentaries.items():
@@ -66,7 +69,7 @@ def fetch(tid: str):
                 if items:
                     rows[ref]["comments"][key] = items
                     counts[key] += len(items)
-    if not rows or not counts["korban-haedah"]:
+    if not rows or not counts["korban-haedah" if "korban-haedah" in counts else "penei-moshe"]:
         raise ValueError(f"Incomplete Yerushalmi cache for {tid}: {len(rows)} segments, {counts}")
     ordered = dict(sorted(rows.items(), key=lambda kv: tuple(int(x) for x in kv[0].split(":"))))
     payload = {"tractate": tid, "source": title, "order": seder,

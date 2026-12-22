@@ -5,7 +5,7 @@ It reads only committed files: reader/talmud/yerushalmi/*.json.gz (Hebrew, Gugge
 commentaries in Hebrew) and the translations in reader/lehrhaus/translations (see lehrhaus/yerushalmi.py).
 A translation placed in its folder appears here with the next build; nothing else has to be done.
 
-  yerushalmi/                      overview of the 22 tractates
+  yerushalmi/                      overview of the 22 tractates (and the Penei-Moshe-only tractates made local)
   yerushalmi/mikdash/              Beit HaMikdash index: every halakhah where the Temple is the subject
   yerushalmi/check/                which translation files were shown, held back or skipped, and why
   yerushalmi/<masechet>/           chapters of a tractate
@@ -29,7 +29,8 @@ from lehrhaus import yerushalmi as y
 HERE = Path(__file__).resolve().parent
 ASSET_DIR = HERE / "yerushalmi_assets"
 ASSETS = ("yerushalmi.css", "yerushalmi.js")
-ORDERS = {"moed": ("Seder Moed", "סדר מועד"), "nashim": ("Seder Nashim", "סדר נשים"), "nezikin": ("Seder Nezikin", "סדר נזיקין")}
+ORDERS = {"zeraim": ("Seder Zeraim", "סדר זרעים"), "moed": ("Seder Moed", "סדר מועד"), "nashim": ("Seder Nashim", "סדר נשים"),
+          "nezikin": ("Seder Nezikin", "סדר נזיקין"), "taharot": ("Seder Taharot", "סדר טהרות")}
 WORK_ORDER = ("korban-haedah", "penei-moshe")
 HEBREW_NUMBERS = "א ב ג ד ה ו ז ח ט י יא יב יג יד טו טז יז יח יט כ כא כב כג כד".split()
 _SAFE = re.compile(r"&lt;(/?)(b|i|strong|em|sup|sub)&gt;|&lt;br\s*/?&gt;|&lt;span lang=&quot;he&quot; dir=&quot;rtl&quot;&gt;|&lt;/span&gt;")
@@ -113,7 +114,9 @@ def names():
 def gather(store: Path | None = None, caches: dict | None = None) -> dict:
     """tid -> {"cache", "classes", "works": {work: {"shown": {id: {en, note}}, "intros", "credit"}}}."""
     result = {}
-    for tid in y.YERUSHALMI:
+    # The 22 Korban HaEdah tractates, then the Penei-Moshe-only tractates whose text is local (fahrplan.py).
+    extra = [t for t in y.PENEI_MOSHE_ONLY if (caches is None and (y.CACHE / f"{t}.json.gz").exists()) or (caches and t in caches)]
+    for tid in [*y.YERUSHALMI, *extra]:
         cache = (caches or {}).get(tid) or y.load_cache(tid)
         if not cache:
             continue
@@ -173,7 +176,7 @@ def work_label(work):
 def index_page(data, tnames, output) -> str:
     groups = {}
     for tid, entry in data.items():
-        groups.setdefault(entry["cache"].get("order", y.YERUSHALMI[tid][1]), []).append(tid)
+        groups.setdefault(entry["cache"].get("order") or {**y.YERUSHALMI, **y.PENEI_MOSHE_ONLY}[tid][1], []).append(tid)
     cards = []
     for order, (en, he) in ORDERS.items():
         items = []
@@ -181,17 +184,18 @@ def index_page(data, tnames, output) -> str:
             entry = data[tid]
             ten, the = tnames.get(tid, (tid, tid))
             kern = sum(1 for v in entry["classes"].values() if v["tier"] == "kern")
-            rows = "".join(f'<div class="yer-row">{work_label(w)} {progress(*counts(entry, w))}</div>' for w in WORK_ORDER)
+            rows = "".join(f'<div class="yer-row">{work_label(w)} {progress(*counts(entry, w))}</div>' for w in WORK_ORDER if counts(entry, w)[1])
             items.append(f'<a class="yer-card" href="{tid}/"><h3>{bi(ten, the)}</h3>'
                          f'<div class="yer-small">{len(perakim(entry["cache"]))} {bi("chapters", "פרקים")}'
                          + (f' · <span class="yer-temple">{kern} {bi("Temple halakhot", "הלכות המקדש")}</span>' if kern else "")
                          + f"</div>{rows}</a>")
-        cards.append(f'<section class="yer-order"><h2>{bi(en, he)}</h2><div class="yer-grid">{"".join(items)}</div></section>')
+        if items:  # an order appears only once one of its tractates is on hand
+            cards.append(f'<section class="yer-order"><h2>{bi(en, he)}</h2><div class="yer-grid">{"".join(items)}</div></section>')
     kh = sum(counts(e, "korban-haedah")[0] for e in data.values()), sum(counts(e, "korban-haedah")[1] for e in data.values())
     pm = sum(counts(e, "penei-moshe")[0] for e in data.values()), sum(counts(e, "penei-moshe")[1] for e in data.values())
     return (f'<div class="eyebrow">{bi("Talmud Yerushalmi · Beit Midrash", "תלמוד ירושלמי · בית המדרש")}</div>'
             f'<h1>{bi("The Jerusalem Talmud with Korban HaEdah and Penei Moshe", "תלמוד ירושלמי עם קרבן העדה ופני משה")}</h1>'
-            f'<p class="yer-lead">{bi("The 22 tractates that Korban HaEdah explains: all of Moed and Nashim, Sanhedrin, Shevuot and Makkot. Hebrew text, the English of Guggenheimer, both commentaries in Hebrew, and the Beit Midrash English as it is completed.", "עשרים ושתיים המסכתות שקרבן העדה מפרש עליהן: כל סדר מועד וסדר נשים, סנהדרין, שבועות ומכות. הטקסט העברי, התרגום האנגלי של גוגנהיימר, שני המפרשים בעברית, ותרגום בית המדרש לאנגלית כפי שהוא מושלם.", "span")}</p>'
+            f'<p class="yer-lead">{bi("The 22 tractates that Korban HaEdah explains (all of Moed and Nashim, Sanhedrin, Shevuot and Makkot) and, in step with the Daf Yomi, tractates with Penei Moshe alone. Hebrew text, the English of Guggenheimer, both commentaries in Hebrew, and the Beit Midrash English as it is completed.", "עשרים ושתיים המסכתות שקרבן העדה מפרש עליהן (כל סדר מועד וסדר נשים, סנהדרין, שבועות ומכות), ובקצב הדף היומי גם מסכתות עם פני משה בלבד. הטקסט העברי, התרגום האנגלי של גוגנהיימר, שני המפרשים בעברית, ותרגום בית המדרש לאנגלית כפי שהוא מושלם.", "span")}</p>'
             f'<div class="yer-summary"><div>{work_label("korban-haedah")} {progress(*kh)}</div><div>{work_label("penei-moshe")} {progress(*pm)}</div>'
             f'<a class="yer-link" href="mikdash/">{bi("Beit HaMikdash index →", "מפתח בית המקדש ←")}</a>'
             f'<a class="yer-link" href="check/">{bi("Translation check report", "דוח בדיקת התרגומים")}</a></div>'
@@ -205,14 +209,14 @@ def tractate_page(tid, entry, tnames, output) -> str:
     for p in perakim(cache):
         hals = sorted({":".join(k.split(":")[:2]) for k in cache["sections"] if int(k.split(":")[0]) == p}, key=y.key_of)
         kern = [h for h in hals if entry["classes"].get(h, {}).get("tier") == "kern"]
-        works = "".join(f'<div class="yer-row">{work_label(w)} {progress(*counts(entry, w, p))}</div>' for w in WORK_ORDER)
+        works = "".join(f'<div class="yer-row">{work_label(w)} {progress(*counts(entry, w, p))}</div>' for w in WORK_ORDER if counts(entry, w)[1])
         rows.append(f'<a class="yer-card" href="{p}/"><h3>{bi(f"Chapter {p}", f"פרק {letters_he(p)}")}</h3>'
                     f'<div class="yer-small">{len(hals)} {bi("halakhot", "הלכות")}'
                     + (f' · <span class="yer-temple">{len(kern)} {bi("Temple halakhot", "הלכות המקדש")}</span>' if kern else "")
                     + f"</div>{works}</a>")
     return (f'<div class="eyebrow"><a href="../">{bi("Yerushalmi", "ירושלמי")}</a></div>'
             f'<h1>{bi(ten, the)}</h1>'
-            f'<div class="yer-summary">' + "".join(f'<div>{work_label(w)} {progress(*counts(entry, w))}</div>' for w in WORK_ORDER)
+            f'<div class="yer-summary">' + "".join(f'<div>{work_label(w)} {progress(*counts(entry, w))}</div>' for w in WORK_ORDER if counts(entry, w)[1])
             + downloads_links(tid, output, 2) + '</div>'
             f'<div class="yer-grid">{"".join(rows)}</div>' + credits(entry, output, 2, tid))
 
@@ -292,7 +296,7 @@ def chapter_page(tid, perek, entry, tnames, output, nav) -> str:
              + f'<a href="../">{bi(ten, the)}</a>'
              + (f'<a href="../{next_link}/">{bi("Chapter " + str(next_link) + " →", "פרק " + letters_he(next_link) + " ←")}</a>' if next_link else "<span></span>")
              + "</nav>")
-    meta = " · ".join(f'{work_label(w)} {progress(*counts(entry, w, perek))}' for w in WORK_ORDER)
+    meta = " · ".join(f'{work_label(w)} {progress(*counts(entry, w, perek))}' for w in WORK_ORDER if counts(entry, w)[1])
     return (f'<div class="eyebrow"><a href="../../">{bi("Yerushalmi", "ירושלמי")}</a> · <a href="../">{bi(ten, the)}</a></div>'
             f'<h1>{bi(f"{ten} · Chapter {perek}", f"{the} · פרק {letters_he(perek)}")}</h1>'
             f'<div class="yer-summary">{meta}</div>{pager}'

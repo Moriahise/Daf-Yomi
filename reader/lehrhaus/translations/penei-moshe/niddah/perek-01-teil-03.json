@@ -1,0 +1,588 @@
+{
+ "work": "penei-moshe",
+ "masechet": "niddah",
+ "perek": 1,
+ "teil": 3,
+ "template": {
+  "stand": "6c5aef36",
+  "created": "2026-12-22",
+  "halakhot": [
+   "1:5",
+   "1:6"
+  ],
+  "comments": 70,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Niddah",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "1:5:1:1": {
+   "he": "מתני' <b>במה אמרו דייה שעתה.</b> באלו ד' נשים שאמרו דיין שעתן:",
+   "h": "9b19f289",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>When did they say \"her time suffices\"?</b> – With these four women of whom they said that their time suffices.",
+   "note": ""
+  },
+  "1:5:1:2": {
+   "he": "<b>בראייה ראשונה.</b> שראתה הבתולה והמעוברת והמניקה וכן הזקנה לאחר שעברו עליה שלש עונות סמוך לזקנתה ולא ראתה:",
+   "h": "52fbe657",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>At the first seeing.</b> – That the virgin, the pregnant woman and the nursing woman saw, and likewise the old woman after three periods passed over her close to her old age without her seeing.",
+   "note": ""
+  },
+  "1:5:1:3": {
+   "he": "<b>אבל בשנייה מטמאה מעת לעת.</b> שהרי עכשיו דמים מצוין בה:",
+   "h": "2aae3581",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But at the second she makes impure for twenty-four hours.</b> – For now blood is found in her.",
+   "note": ""
+  },
+  "1:5:1:4": {
+   "he": "<b>ואם ראתה את הראשונה באונס.</b> כגון שקפצה וראתה או מחמת פחד או שאכלה דבר המגיר דם אף בשנייה דייה שעתה:",
+   "h": "c531b92a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if she saw the first through compulsion.</b> – For example, she jumped and saw, or out of fear, or she ate something that brings on blood; even at the second her time suffices.",
+   "note": ""
+  },
+  "1:5:2:1": {
+   "he": "<b>ר' יוסי אומר וכו' דהוא סבר מעין אחד הוא.</b> והלכך בעי צירוף לג' עונות שתפסיק ולא תראה כמפרש לזה בהלכה דלעיל:",
+   "h": "5f74300f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose says, etc., for he holds it is one source.</b> – Therefore he requires a combination toward three periods, that she stop and not see, as explained in the halakha above.",
+   "note": ""
+  },
+  "1:5:2:2": {
+   "he": "גמ' <b>לא שנו.</b> הא דמחלקינן בין ראייה ראשונה לראייה שניה אלא בתולה וזקנה דבתולה טעמא דכיון דראתה פעם שניה הוחזקה ברואה וכן זקנה אחר שראתה פעם שניה חזרה לקדמותה דנראה דמה שעברו עליה ג' עונות ולא ראתה לאו סילוק דמים הואי אלא דילוג וסת:",
+   "h": "e4dc0452",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>They taught this only.</b> – This distinction between a first seeing and a second seeing [applies] only to a virgin and an old woman. With the virgin, the reason is that once she has seen a second time she is established as one who sees; likewise the old woman, after she has seen a second time, has returned to her former state, for it appears that the three periods that passed over her without seeing were not a cessation of blood but a skipped period.",
+   "note": ""
+  },
+  "1:5:2:3": {
+   "he": "<b>אבל מעוברת ומניקה.</b> דדמיהן מסולקין הן ואפילו לא נסתלקו עכשיו לגמרי מסתלקין והולכין הן נותנין לה כל ימי עיבורה וכל ימי מניקותה להיות דיין שעתן:",
+   "h": "730574c0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But a pregnant and a nursing woman.</b> – Whose blood has ceased – and even if it has not yet ceased entirely, it is in the process of ceasing – are given all the days of their pregnancy and all the days of their nursing, during which their time suffices.",
+   "note": ""
+  },
+  "1:5:2:4": {
+   "he": "<b>רב ור' יוחנן תריהון אמרין.</b> דאכולהו ד' נשים קאי היא בתולה וכו' הכל דין אחד להן:",
+   "h": "e2cec63d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rav and Rabbi Yoḥanan both say.</b> – That it refers to all four women: virgin, etc. – one law for all of them.",
+   "note": ""
+  },
+  "1:5:2:5": {
+   "he": "<b>כרבי חנינא.</b> דלקמן דמוכחא כוותיהו מהא דרבי וכולהו פליגי על שיטתיה דשמואל:",
+   "h": "8e1d370f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like Rabbi Ḥanina.</b> – Below, for it is proven in their favor from that [ruling] of Rabbi, and all of them disagree with Shmuel's approach.",
+   "note": ""
+  },
+  "1:5:2:6": {
+   "he": "<b>היך עבידא.</b> באיזה ענין הוא דקאמר דרבי הורי כקולי שניהן ומפרש לה דבדין מעוברת ומניקה הוה עובדא:",
+   "h": "6e65945d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How is this done?</b> – In what matter does he say that Rabbi ruled according to the leniencies of both? He explains that the case concerned the law of a pregnant and a nursing woman.",
+   "note": ""
+  },
+  "1:5:2:7": {
+   "he": "<b>הוכר עוברה ואח\"כ ראת.</b> דאשכחן דפליגי ר\"מ ור' יוסי בהא כדתנן במתני' דלעיל דלר\"מ משהוכר עוברה דיה שעתה ור' יוסי ס\"ל דבמעוברת ומניקה שעברו עליה שלש עונות ולא ראו בעינן והורה רבי בהא כקולי דר\"מ ומשהוכר עוברה דיה שעתה ובמניקה משתלד:",
+   "h": "3851d327",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Her fetus was recognized and afterwards she saw.</b> – For we find that Rabbi Meir and Rabbi Yose disagree on this, as we learned in the Mishnah above: according to Rabbi Meir, once her fetus is recognized her time suffices, while Rabbi Yose holds that for a pregnant and a nursing woman we require that three periods pass over her without seeing. Rabbi ruled here according to the leniency of Rabbi Meir: once her fetus is recognized her time suffices, and for a nursing woman once she has given birth.",
+   "note": ""
+  },
+  "1:5:2:8": {
+   "he": "<b>ראת ראיות הרבה.</b> כלומר וכן פליגי נמי ר\"מ ור' יוסי בדין ראתה המעוברת והמניקה ראיות הרבה והפסיקה ג' עונות ולא ראתה ואח\"כ ראת ר\"מ אומר מטמא מעת לעת כלומר לדברי ר\"מ כך הוא דשמעינן לר\"מ דהוא ס\"ל כסתם מתני' דדוקא בראייה ראשונה דיה שעתה ומשוי לה ראייה שאחר הפסק ג' עונות כראייה שנייה וכיון דראתה ראיות הרבה הרי היא ככל הנשים ומה שהפסיקה ג' עונות אינו כלום דדילוג וסת הוא וכדין בכל הנשים דאם אח\"כ ראתה מטמא מעת לעת ור' יוסי סבירא ליה דמעוברת ומניקה בעברו עליהן ג' עונות ואפי' אחר שראו מכיון שהפסיקה ג' עונות ולא ראתה דין מעוברת ומניקה כמתחלה להן ודיין שעתן בראייה ראשונה שאחר הפסק ג' עונות ובהא הורה ר' כקולי דר' יוסי:",
+   "h": "0006639e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She saw many seeings.</b> – That is, Rabbi Meir and Rabbi Yose also disagree about the law where the pregnant or nursing woman saw many seeings, stopped for three periods without seeing, and afterwards saw. Rabbi Meir says she makes impure for twenty-four hours – that is, this is so according to Rabbi Meir, for we know that he holds like the anonymous Mishnah, that only at the first seeing does her time suffice, and he treats the seeing after a stop of three periods like a second seeing. Since she has seen many seeings, she is like all women, and her stopping for three periods is nothing, for it is a skipped period; as with all women, if she sees afterwards she makes impure for twenty-four hours. Rabbi Yose holds that for a pregnant and a nursing woman over whom three periods have passed – even after they have seen – since she stopped for three periods without seeing, the law of the pregnant and nursing woman is as at the start, and their time suffices at the first seeing after the stop of three periods. In this Rabbi ruled according to the leniency of Rabbi Yose.",
+   "note": ""
+  },
+  "1:5:2:9": {
+   "he": "<b>ואם אומר את.</b> השתא מסיק למילתי' דאם אומר את כשמואל דהא דתנן במתני' בראייה שניה מטמא מעת לעת דוקא בבתולה וזקנה הוא אבל במעוברת ומניקה דיין כל ימי עיבורן וכל ימי מניקותן למה לי למיתלי דפסק בהא כר' יוסי הא דר\"מ קלילא היא מדר' יוסי דלדידיה לעולם מעוברת ומניקה דיין שעתן משהוכר עוברה ומשתלד ואפי' ראו אח\"כ כמה וכמה ראיות לעולם דיין שעתן הן אלא ודאי דהא דתנן במתני' במה אמרו דייה שעתה וכו' לכ\"ע אכולהו קאי ואפי' במעוברת ומניקה אבל בשניה הרי היא ככל הנשים ובהפסיקה ג' עונות אחר שראתה בתחילה בהא הוא דפליגי דרבי מאיר מחשיב לה כראייה שניה שלה ור' יוסי סבירא ליה מכיון דהפסיקה ג' עונות ואח\"כ ראת' כראיי' ראשונה שבתחילת ראיית' דמיא והשתא שפיר הוא דתלי הורה רבי בהא דלעיל כקולי דר' יוסי כדאמרן:",
+   "h": "d7b3874c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if you say.</b> – Now he concludes his statement: if you say like Shmuel, that what we learned in the Mishnah, \"at the second she makes impure for twenty-four hours,\" applies only to the virgin and the old woman, but for the pregnant and nursing woman [their time] suffices all the days of their pregnancy and nursing – why should one say that he ruled here like Rabbi Yose? Rabbi Meir's view is more lenient than Rabbi Yose's, for according to him a pregnant and a nursing woman's time always suffices once her fetus is recognized and once she has given birth, and even if they saw many seeings afterwards their time always suffices. Rather, surely what we learned in the Mishnah, \"When did they say her time suffices, etc.,\" refers according to all to all [four women], even to the pregnant and nursing woman, but at the second she is like all women. They disagree where she stopped three periods after seeing at first: Rabbi Meir counts it as her second seeing, and Rabbi Yose holds that since she stopped three periods and then saw, it is like the first seeing at the beginning of her seeing. Now it is well that one says Rabbi ruled in this matter above according to the leniency of Rabbi Yose, as we said.",
+   "note": ""
+  },
+  "1:5:2:10": {
+   "he": "<b>או נימר ר\"מ ור' יוסי דחלב.</b> מנא לך לומר דהך הוראה דרבי דאמרן בענין פלוגתא דרבי מאיר ור' יוסי דלעיל הוה דילמא עובדא כי הוה בנתנה בנה למניקה וגמלתו וכו' ובהא דפליגי ר\"מ ור\"י בהלכה דלעיל בטעמא אי בחלב תליא מילתא או לא:",
+   "h": "8eea81ce",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Or shall we say: Rabbi Meir and Rabbi Yose concerning milk?</b> – From where do you know that this ruling of Rabbi that we mentioned was in the matter of the dispute of Rabbi Meir and Rabbi Yose above? Perhaps the case was where she gave her son to a wet nurse and weaned him, etc., in which Rabbi Meir and Rabbi Yose disagree in the halakha above about the reason, whether the matter depends on milk or not.",
+   "note": ""
+  },
+  "1:5:2:11": {
+   "he": "<b>א\"ל בפירוש הכין איתאמרת.</b> דעובדא דרבי בענין הך פלוגתא דר\"מ ור' יוסי הוה ולא בפלוגתא דחלב:",
+   "h": "9f34bb61",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: it was said explicitly so.</b> – That Rabbi's case was in the matter of this dispute of Rabbi Meir and Rabbi Yose, and not in the dispute about milk.",
+   "note": ""
+  },
+  "1:5:3:1": {
+   "he": "<b>עד כדון.</b> עד כאן לא שמענו ממתני' אלא בתינוקת שהגיע זמנה לראות כדקתני במה אמרו דיה שעתא דאבתולה נמי קאי והיינו שהגיע זמנה לראות ועדיין לא ראתה שדינה בראייה ראשונה דיה שעתה ובראייה שניה הרי היא ככל הנשים ומטמאה מעת לעת:",
+   "h": "c5b5c910",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So far.</b> – So far we have heard from the Mishnah only about a girl whose time to see has arrived, as it teaches \"When did they say her time suffices,\" which also refers to the virgin – that is, her time to see has arrived and she has not yet seen. Her law is that at the first seeing her time suffices, and at the second seeing she is like all women and makes impure for twenty-four hours.",
+   "note": ""
+  },
+  "1:5:3:2": {
+   "he": "<b>תינוקת שלא הגיע זמנה לראות וראתה ראיות.</b> מה היא דינה וקאמר דפלוגתא היא דהאי מ\"ד ס\"ל דראייה ראשונה וראייה שניה דיה שעתא וכן שלישית דאכתי לא אתחזקה בדמים עד שתראה שלש ראיות ומיכן והילך הרי היא ככל הנשי' ומטמאה מעת לעת:",
+   "h": "7b7803a1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A girl whose time to see has not arrived and who saw [several] seeings.</b> – What is her law? He says it is a dispute: this speaker holds that at the first and second seeing her time suffices, and likewise the third, for she is not yet established [as one who sees] blood until she sees three seeings; from then on she is like all women and makes impure for twenty-four hours.",
+   "note": ""
+  },
+  "1:5:3:3": {
+   "he": "<b>ר' ירמיה בשם רב.</b> ס\"ל דבתרי זימני איתחזקה וראייה שלישית עצמה מטמאה מעת לעת:",
+   "h": "92f8a866",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yirmeya in the name of Rav.</b> – Holds that she is established after two times, and the third seeing itself makes impure for twenty-four hours.",
+   "note": ""
+  },
+  "1:5:3:4": {
+   "he": "<b>זקנה שהפסיקה ג' עונות.</b> ולא ראתה:",
+   "h": "4ccac88e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>An old woman who stopped three periods.</b> – And did not see.",
+   "note": ""
+  },
+  "1:5:3:5": {
+   "he": "<b>דיה שעתה.</b> ותוספתא היא בפ\"א וה\"ג התם זקנה הפסיקה ג' עונות וראת דיה שעתה הפסיקה ג' עונות וראת הרי היא ככל הנשים ומטמאה מעת לעת ומפקידה לפקידה לא שכוונה שעת וסתה אלא שפיחתה או שהותירה. וכצ\"ל הכא חזרה והפסיקה ג' עונות הרי היא ככל הנשים ומטמאה מעת לעת והשתא שייך שפיר ולא שכיוונה מחמת הוסת שראתה בפעם שניה כמו בראשונה והיינו ממש שלש עונות בינוניות שהן צ' יום אלא בשפיחתה בשלש עונות אחרות כגון שהיו שלש עונות ראשונות צ\"א יום והשניות צ' יום או שהותירה שהיו ראשונות צ' והשניות צ\"א ולפיכך מטמאה בשניות מעל\"ע דאין כאן וסת:",
+   "h": "7262bf68",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Her time suffices.</b> – It is a Tosefta in chapter one, and the reading there is: \"An old woman who stopped three periods and saw – her time suffices. [If] she stopped three periods and saw [again], she is like all women and makes impure for twenty-four hours and from examination to examination – not when she matched the time of her period, but when she shortened or lengthened.\" So should one read here: \"she again stopped three periods – she is like all women and makes impure for twenty-four hours.\" Now it fits well: \"not when she matched it because of the period\" – that she saw the second time as at the first, that is, exactly three average periods, which are ninety days – but when she shortened in the other three periods, for example the first three periods were ninety-one days and the second ninety days, or she lengthened, the first being ninety and the second ninety-one. Therefore in the second she makes impure for twenty-four hours, for there is no fixed period here.",
+   "note": ""
+  },
+  "1:5:3:6": {
+   "he": "<b>שאילו כיונה.</b> בשניות כמו בראשונות בתשעים יום נקבעה וסת ודיה שעתה:",
+   "h": "9e41ec2f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For had she matched.</b> – In the second as in the first, at ninety days, a fixed period would be established and her time would suffice.",
+   "note": ""
+  },
+  "1:5:4:1": {
+   "he": "<b>ר' יודן בעי ראת ראייה ראשונה ושניה וכו'.</b> אתינוקת שלא הגיע זמנה לראות קאי דאמרינן לעיל דבראייה שניה לדברי הכל דיה שעתה ובשלישית הוא דפליגי דרב ס\"ל כיון דאיתחזקה בתרי זימני מטמאה בשלישית מעת לעת ככל הנשים והשתא בעי דאם אחר ראייה השניה הפסיקה שלש עונות ולא ראתה ואח\"כ ראת מאי מי אמרינן כוסת ארוכה היא כלומר הך ראייה שלישית שראתה אחר שלש עונות לאו כהפסק עונה היא לומר שחזרו ונפסקו דמיה אלא כוסת ארוכה שנתארך ונתעכב הוסת עד אותו הזמן ומטמאה מעת לעת כדין ראייה שלישית שלה או דילמא כהפסק עונה היא שנראית שחזרו ונפסקו דמיה ותהא דייה שעתה:",
+   "h": "8e914bc1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yudan asked: she saw a first and a second seeing, etc.</b> – It refers to the girl whose time to see has not arrived, of whom we said above that at the second seeing according to all her time suffices, and they disagree at the third, for Rav holds that since she has been established by two times, at the third she makes impure for twenty-four hours like all women. Now he asks: if after the second seeing she stopped three periods without seeing and afterwards saw, what then? Do we say it is like a long period – that is, this third seeing she saw after three periods is not like a stop of periods, to say that her blood has again ceased, but like a long period, the period having been lengthened and delayed until that time, so that she makes impure for twenty-four hours as the law of her third seeing? Or perhaps it is like a stop of periods, for it appears that her blood has again ceased, and her time suffices.",
+   "note": ""
+  },
+  "1:5:4:2": {
+   "he": "<b>א\"ל ר' יוסי מה אם בשעה שעשיתה ככדמיין.</b> כלומר ככד מלא מים שנופצת וחוזרת ונופצת והיינו בשתי ראיות ראשונות דחזינן דרואה וחוזרת ורואה ואפ\"ה את אמר דייה שעתה גם בראייה שניה:",
+   "h": "5352cc8f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose said to him: if at a time when you made her like a pitcher.</b> – That is, like a pitcher full of water that spills and again spills; that is, in the first two seeings, where we see that she sees and again sees, and nevertheless you say her time suffices even at the second seeing.",
+   "note": ""
+  },
+  "1:5:4:3": {
+   "he": "<b>כאן שלא עשתה ככד מים.</b> שהרי הפסיקה מלראות שלש עונות לכ\"ש שתהא דיה שעתה א\"נ כבדמין כשכיחא בדמים והיינו הך:",
+   "h": "ef3718bf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here, where she did not act like a pitcher of water.</b> – For she stopped seeing three periods – all the more so her time should suffice. Alternatively, \"like blood\" – as one in whom blood is common; it is the same thing.",
+   "note": ""
+  },
+  "1:5:4:4": {
+   "he": "<b>א\"ל ואין כיני.</b> אם כן דאת מחשבת לה כהפסק דמים ודינה כמו בתחילה אפי' ראת ראייה אחת כלומר עוד ראייה אחת ואחרת אח\"כ לא תטמא מעת לעת שהרי כמו בתחילת ראייתה היא ועד שתרא' שלש אחר הפסיקה הוא שתטמ' מעת לעת כדלעיל בראיי' שלישית של התחלת ראייתה:",
+   "h": "f3333482",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: if so.</b> – If you regard her as a cessation of blood, so that her law is as at the beginning, then even if she saw one seeing – that is, another seeing and another after it – she would not make impure for twenty-four hours, for she is as at the beginning of her seeing, until she sees three after the stop; only then would she make impure for twenty-four hours, as above regarding the third seeing at the beginning of her seeing.",
+   "note": ""
+  },
+  "1:5:4:5": {
+   "he": "<b>א\"ל דמיא לוסת ארוכה.</b> כלומר הדר וקאמר דלאו מילתא היא דאמרי אלא דמיא כוסת ארוכה ותטמא מעת לעת:",
+   "h": "1d58138c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: it resembles a long period.</b> – That is, he retracts and says that what I said is nothing; rather it resembles a long period, and she makes impure for twenty-four hours.",
+   "note": ""
+  },
+  "1:5:5:1": {
+   "he": "<b>כמה עונה נותנין לה.</b> הא דתנינן עונה כמה היא:",
+   "h": "4e7d0251",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What period do we give her?</b> – What we have learned, \"a period\": how long is it?",
+   "note": ""
+  },
+  "1:5:5:2": {
+   "he": "<b>עונה בינונית.</b> ולא פירש כמה ופירשה ר\"ל בשם ר' יהודה נשיאה עונה בינונית שלשים יום:",
+   "h": "327a2739",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>An average period.</b> – And he did not specify how long; Resh Lakish explained it in the name of Rabbi Yehuda Nesia: an average period is thirty days.",
+   "note": ""
+  },
+  "1:5:5:3": {
+   "he": "<b>ויתנו לה עונה.</b> השתא פריך על הא דלעיל תנוקת שלא הגיע זמנה לראות וראתה דאמרינן בראשונה ובשניה דיה שעתה ואמאי יתנו לה עונה ואם תראה בשניה לאחר עונה בינונית תהי' ככל הנשים דהא חזינן דראייתה אחר עונה בינונית היא ומשני מאחר שלא נתבררה עדיין בדמים עד אח\"כ אין לה עונה כשאר כל הנשים:",
+   "h": "ddb22352",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Then let them give her a period.</b> – Now he asks on what was said above about the girl whose time to see has not arrived and who saw: we say that at the first and the second her time suffices. Why? Let them give her a period, and if she sees the second [time] after an average period she should be like all women, since we see that her seeing comes after an average period. He answers: since she is not yet clarified with respect to blood until afterwards, she has no period like other women.",
+   "note": ""
+  },
+  "1:5:5:4": {
+   "he": "<b>ומהו שיש לה כתמין.</b> לתנוקת שלא הגיע זמנה לראות וראתה ראשונה ושנייה אם כתמה טמא או לא:",
+   "h": "447ff1f1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And does she have stains?</b> – For a girl whose time to see has not arrived and who saw a first and a second time: is her stain impure or not?",
+   "note": ""
+  },
+  "1:5:5:5": {
+   "he": "<b>מאחר שעשיתה ככד מים.</b> שנופצת וחוזרת נופצת ואם תראה עוד ראייה שלישית מטמאה מעת לעת ככל הנשים יש לה כתמין וכתמה טמא:",
+   "h": "2564cf85",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Since you have made her like a pitcher of water.</b> – That spills and again spills, and if she sees another, third seeing she makes impure for twenty-four hours like all women, she has stains, and her stain is impure.",
+   "note": ""
+  },
+  "1:5:5:6": {
+   "he": "<b>שמואל אמר וכו'.</b> דאכתי לא אתחזקה בדמים ואין לה כתמים וכן אמר ר' יוחנן בשם ר' ינאי:",
+   "h": "c906b2bb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Shmuel said, etc.</b> – For she is not yet established with respect to blood and has no stains; and so Rabbi Yoḥanan said in the name of Rabbi Yannai.",
+   "note": ""
+  },
+  "1:5:5:7": {
+   "he": "<b>אפי' ראת מאה פעם.</b> כלומר שראתה הרבה בפעם אחת כערך מאה פעמים ראיות אין לה כתמין דאכתי לא אתחזקה בדמים עד ראייה שלישית בעונות כדרך שאר הנשים:",
+   "h": "be5501b3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even if she saw a hundred times.</b> – That is, she saw a great deal at one time, as much as a hundred seeings; she has no stains, for she is not yet established with respect to blood until the third seeing at [regular] periods, in the manner of other women.",
+   "note": ""
+  },
+  "1:5:5:8": {
+   "he": "<b>רוקה טהור מדרסה טהור.</b> של תנוקת דלא אתחזקה בדמים ונמצא רוקה ומדרסה בשוק לא מחזקינן לה כספק הרוקין הנמצאין:",
+   "h": "a1dd91f1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Her spittle is pure; her midras is pure.</b> – Of a girl who is not established with respect to blood: if her spittle or [an item she] pressed upon is found in the market, we do not treat it as the doubt of spittle that is found.",
+   "note": ""
+  },
+  "1:5:5:9": {
+   "he": "<b>מגעה ברשות הרבים טהור.</b> כדמפרש ואזיל לענין מאי קאמר:",
+   "h": "0d9c4e2f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Her touch in the public domain is pure.</b> – As [the Gemara] goes on to explain to what this refers.",
+   "note": ""
+  },
+  "1:5:5:10": {
+   "he": "<b>סברין.</b> בני הישיבה לפרש ולומר דה\"ק דטהור מטומאת מעת לעת דאלו הנשים המוחזקות לראות מגעה מטמאה למפרע מעת לעת אפי' ברשות הרבים וזו כיון דלא הוחזקה להיות רוא' אף על גב דראתה השתא שני פעמים זו אחר זו אפילו הכי מגעה במעת לעת ברשות הרבים טהור:",
+   "h": "3bbc72fd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They thought.</b> – The members of the academy [thought] to explain it thus: she is pure of the impurity of twenty-four hours. For with these women who are established as seeing, their touch makes impure retroactively for twenty-four hours even in the public domain; but this one, since she is not established as one who sees, even though she has now seen twice one after the other, nevertheless her touch during the twenty-four hours in the public domain is pure.",
+   "note": ""
+  },
+  "1:6:1:1": {
+   "he": "מתני' <b>אע\"פ שאמרו.</b> אשה שיש לה וסת דיה שעתה:",
+   "h": "d7c45204",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Although they said.</b> – A woman who has a fixed period: her time suffices.",
+   "note": ""
+  },
+  "1:6:1:2": {
+   "he": "<b>צריכה להיות בודקת.</b> בכל יום שחרית וערבית כשאר הנשים:",
+   "h": "06c29dd6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She must examine herself.</b> – Every day, morning and evening, like other women.",
+   "note": ""
+  },
+  "1:6:1:3": {
+   "he": "<b>חוץ מן הנדה.</b> שאם ראתה יום אחד היא טמא' כל שבעה ואינה צריכה בדיק' בכל שבעה דהא בלאו הכי טמאה היא:",
+   "h": "41d916fc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Except for the niddah.</b> – For if she saw one day she is impure all seven, and she needs no examination during all seven, since she is impure in any case.",
+   "note": ""
+  },
+  "1:6:1:4": {
+   "he": "<b>והיושבת על דם טוהר.</b> אין לה בדיק' שהרי אפי' תרא' דם טוהר הוא:",
+   "h": "c1cdbf31",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one who sits on pure blood.</b> – Has no examination, for even if she sees, it is pure blood.",
+   "note": ""
+  },
+  "1:6:1:5": {
+   "he": "<b>והמשמשת.</b> בגמרא קאמר דמשמשת קתני שאעפ\"י שיש לה וסת צריכה לבדוק לפני תשמיש ולאחר תשמיש ודוקא כשהיא עסוקה בטהרות דמגו דבעיא בדיק' לטהרות בעיא נמי בדיק' לבעלה אבל אשה שאינה עסוקה בטהרות לא בעיא בדיק' לבעלה:",
+   "h": "443b4f56",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one who has relations.</b> – The Gemara says that [the Mishnah] teaches \"and she has relations,\" that although she has a fixed period she must examine herself before relations and after relations; and only when she is occupied with pure foods, for since she needs an examination for pure foods she also needs an examination for her husband. But a woman who is not occupied with pure foods needs no examination for her husband.",
+   "note": ""
+  },
+  "1:6:1:6": {
+   "he": "<b>ובתולה שדמיה טהורין.</b> ד' לילות לב\"ש ולב\"ה עד שתחיה המכה של בעילה אינה צריכה לשמש בעדים שהרי דמה טהור ואפי' נשתנו מראית דמים שלה הואיל דשמשה משום התשמיש נשתנה וכיון דלאחר תשמיש לא בעיא בדיקה לפני תשמיש נמי לא אצרכוה רבנן אבל שחרית וערבית צריכה בדיקה היכא דלא שמשה אחר בעילה ראשונה דשמא נשתנו מראה דמים שלה ממרא' דמים של בעילה ראשונה ואם נשתנו טמאה שרגלים לדבר שאין זה דם בתולים:",
+   "h": "b49745ee",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And a virgin whose blood is pure.</b> – Four nights according to Beit Shammai, and according to Beit Hillel until the wound of the first intercourse heals; she need not have relations with examination cloths, for her blood is pure. Even if the appearance of her blood changed, since she had relations, it changed because of the relations. And since after relations she needs no examination, the Rabbis did not require one before relations either. But morning and evening she needs an examination where she did not have relations after the first intercourse, for perhaps the appearance of her blood changed from the appearance of the blood of the first intercourse; and if it changed she is impure, for there is an indication that this is not blood of virginity.",
+   "note": ""
+  },
+  "1:6:1:7": {
+   "he": "<b>ופעמיים צריכה להיות בודקת.</b> האשה שצריכה בדיקה:",
+   "h": "517f9678",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And twice she must examine herself.</b> – The woman who needs an examination.",
+   "note": ""
+  },
+  "1:6:1:8": {
+   "he": "<b>בשחרית.</b> להכשיר טהרות של לילה שאם תמצא טהורה תדע שלא ראת בלילה ולכשתמצא ערבית טמאה יצאו אלו טהרות מספק:",
+   "h": "51101696",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the morning.</b> – To render fit the pure foods of the night: if she finds herself pure she knows that she did not see during the night, and when she finds herself impure in the evening, those pure foods have left the doubt.",
+   "note": ""
+  },
+  "1:6:1:9": {
+   "he": "<b>ובין השמשות.</b> להכשיר טהרות שנתעסקה בהן ביום:",
+   "h": "a6db80bf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And at twilight.</b> – To render fit the pure foods she was occupied with during the day.",
+   "note": ""
+  },
+  "1:6:1:10": {
+   "he": "<b>ובשעה שהיא עוברת לשמש את ביתה.</b> שמכינה עצמה לשמש עם בעלה:",
+   "h": "5b7bc81a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And when she is about to have relations with her husband.</b> – When she prepares herself to have relations with her husband.",
+   "note": ""
+  },
+  "1:6:1:11": {
+   "he": "<b>אף בשעת עברתן.</b> אף לאחר שאכלו בתרומה צריכין לבדוק עצמן לתקן שירי תרומה שבפניה שאם תמצא עכשיו טהורה כשתבדוק ערבית ותמצא טמאה לא יהיו שירי התרומה בכלל טמאה למפרע שהרי בדקה עצמה לאחר העברתה ואין הלכה כר' יהודה:",
+   "h": "68461599",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even at the time they finish.</b> – Even after they have eaten of the teruma they must examine themselves, to secure the leftovers of teruma before her. For if she now finds herself pure, then when she examines herself in the evening and finds herself impure, the leftovers of teruma are not included in the retroactive impurity, since she examined herself after finishing. The halakha does not follow Rabbi Yehuda.",
+   "note": ""
+  },
+  "1:6:2:1": {
+   "he": "גמ' <b>כיני מתניתא חוץ מן הנדה שלא הפסיקה לה טהרה.</b> כלומר דמשום הכי הוא דאמרו אין הנדה צריכה בדיקה דהא ודאי משום טומאה בלאו הכי טמאה היא אלא דמיהת היתה צריכה בדיקה משום קביעות וסת דהא אשה קובעת לה וסת בתוך ימים שראויה להיות נדה הלכך קאמר דבהכי מיירי המתני' בנדה שאין לה הפסק טהרה שמעיינה פתוח הוא ובכה\"ג אינה קובעת לה וסתה בימי נדתה:",
+   "h": "8ed9ef69",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>So is the Mishnah: except for the niddah who has had no interval of purity.</b> – That is, this is why they said that the niddah needs no examination: surely with respect to impurity she is impure in any case. But she would nevertheless need an examination because of establishing a fixed period, for a woman establishes a fixed period within the days in which she is fit to be a niddah. Therefore he says that the Mishnah speaks here of a niddah who has no interval of purity, whose source is open; in such a case she does not establish her fixed period in the days of her niddah.",
+   "note": ""
+  },
+  "1:6:2:2": {
+   "he": "<b>והמשמשת.</b> כיני מתני' כן צריך למיתני ומשמשת בעדים כדפרישית במתני':",
+   "h": "ff43e49c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one who has relations.</b> – So is the Mishnah: thus it must teach, \"and she has relations with examination cloths,\" as I explained in the Mishnah.",
+   "note": ""
+  },
+  "1:6:2:3": {
+   "he": "<b>ובתולה שדמיה טהורין כיני מתני' בתינוקת שלא הגיע זמנה לראות ונשאת.</b> דבה אמרו בפרק בתרא שדמיה טהורין לבית שמאי ד' לילות ולבית הלל עד שתחיה המכה אבל אם הגיע זמנה לראות אין נותנין לה כל כך כדקתני התם ואע\"ג דאמרינן שם לב\"ה נותנין לה עד מוצאי שבת ד' לילות מ\"מ מדנקט בתולה שדמיה טהורין משמע שכל זמן שדמיה מחמת בתולים הן טהורין והיינו עד שתחיה המכה ובלא הגיע זמנה לראות וכב\"ה:",
+   "h": "79b279d3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And a virgin whose blood is pure – so is the Mishnah: a girl whose time to see has not arrived and who married.</b> – Of her they said in the last chapter that her blood is pure, according to Beit Shammai four nights and according to Beit Hillel until the wound heals. But if her time to see has arrived, they do not give her so much, as it teaches there. And although we say there that according to Beit Hillel they give her until the end of Shabbat, four nights, nevertheless from its mentioning \"a virgin whose blood is pure\" it is implied that as long as her blood is on account of virginity it is pure, that is, until the wound heals; [this is] where her time to see has not arrived, and according to Beit Hillel.",
+   "note": ""
+  },
+  "1:6:3:1": {
+   "he": "<b>שמואל אמר לילה ויום עונה.</b> לאו הכא קאי אלא אמתני' דריש פ' תינוקת ואגב דאיירי בה מייתי להא דשמואל דמפרש להסיפא דמתני' דהתם ראתה ועודה בבית אביה דקאמרי ב\"ה נותנין לה כל הלילה שלה וקאמר דנותנין לה לילה ויום שהיא עונה שלימה:",
+   "h": "d3c33511",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Shmuel said: a night and a day are a period.</b> – This does not refer to our passage, but to the Mishnah at the beginning of chapter Tinoket; since it is discussed here, he brings this statement of Shmuel, which explains the end of the Mishnah there: \"she saw while still in her father's house,\" where Beit Hillel say they give her all her night; and he says they give her a night and a day, which is a complete period.",
+   "note": ""
+  },
+  "1:6:3:2": {
+   "he": "<b>ומקצת עונה ככולה.</b> כלומר לאו כל יום ממש אמרינן אלא חצי יום דמקצת עונה שהיא או יום או לילה בעלמא והכא דנותנין לה לילה וחצי יום לעונה שלימה והוי מקצת העונה ככולה:",
+   "h": "3ef4ff41",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And part of a period is like the whole of it.</b> – That is, we do not mean a full day, but half a day; for part of a period, which is either a day or a night alone, and here they give her a night and half a day for a complete period, and part of the period is like the whole of it.",
+   "note": ""
+  },
+  "1:6:3:3": {
+   "he": "<b>הפסיקה.</b> אמתני' קאי דקתני בתולה שדמיה טהורין דוקא אם לא הפסיקה לראות מחמת תשמיש דאז תולין הדם מחמת הבתולים עד שתחיה המכה אבל אם הפסיק' לראות מחמת התשמיש ששמשה פעם אחת ולא ראתה ואחר כך ראתה אפי' מחמת תשמיש טמאה דכיון שפעם אחת לא ראתה מחמת תשמיש שוב אין אנו תולין הדם מחמת בתולין אלא ודאי דם נדה הוא:",
+   "h": "cef066f7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She stopped.</b> – It refers to the Mishnah, which teaches \"a virgin whose blood is pure\": only if she did not stop seeing on account of relations, for then the blood is attributed to virginity until the wound heals. But if she stopped seeing on account of relations – she had relations once and did not see, and afterwards saw – even on account of relations she is impure; for since once she did not see on account of relations, we no longer attribute the blood to virginity, but it is surely niddah blood.",
+   "note": ""
+  },
+  "1:6:3:4": {
+   "he": "<b>שינת מראה דמיה טמאה.</b> דכיון דנשתנו במראה ודאי דם נדה הוא וכדמפרש ואזיל:",
+   "h": "097996d0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The appearance of her blood changed: she is impure.</b> – For since it changed in appearance it is surely niddah blood, as [the Gemara] goes on to explain.",
+   "note": ""
+  },
+  "1:6:3:5": {
+   "he": "<b>בשלא שינת מחמת תשמיש.</b> כלומר שלא שימשה ולא היה השינוי מחמת התשמיש אבל אם שמשה שינת מחמת התשמיש היא וטהורה:",
+   "h": "5859d1ef",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When it did not change on account of relations.</b> – That is, she did not have relations and the change was not on account of relations; but if she had relations, it changed on account of the relations and she is pure.",
+   "note": ""
+  },
+  "1:6:3:6": {
+   "he": "<b>ומתניתא אמרה כן.</b> וממתני' שמעינן להא דהיכא דשימשה תולין השינוי שהוא מחמת תשמיש וטהורה מדקתני ובתולה שדמיה טהורין אינה צריכה לשמש בעדים א\"כ הדא אמרה שינת מחמת התשמיש טהורה כלומר היכא דשימשה תולין השינוי שמחמת התשמיש הוא וטהורה:",
+   "h": "4ef1a682",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Mishnah says so.</b> – From the Mishnah we learn that where she had relations, the change is attributed to the relations and she is pure, from its teaching that \"a virgin whose blood is pure\" need not have relations with examination cloths. If so, this says that if it changed on account of relations she is pure – that is, where she had relations, the change is attributed to the relations and she is pure.",
+   "note": ""
+  },
+  "1:6:3:7": {
+   "he": "<b>ואם אומר את.</b> דאם לא כן אלא אפי' השינוי מחמת התשמיש טמאה א\"כ קשיא ותשמש בעד שמא תשנה ממראה הדם ואפי' מחמת התשמיש היא ותהא טמאה אלא ודאי כל היכא ששימשה אף על פי שנשתנה תולין השינוי מחמת התשמיש וטהורה וכי אמרינן נשתנו מראה דמיה טמאה בלא שמשה:",
+   "h": "da1136fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if you say.</b> – For if not so, but even a change on account of relations makes her impure, then it would be difficult: let her have relations with a cloth, lest she change from the appearance of the blood even on account of the relations and be impure. Rather, surely wherever she had relations, even though it changed, the change is attributed to the relations and she is pure; and when we say \"the appearance of her blood changed, she is impure,\" [it is] where she did not have relations.",
+   "note": ""
+  },
+  "1:6:4:1": {
+   "he": "<b>כנגד שני פעמים שהיום משתנה על הבריות.</b> כלומר הואיל בשחרית משתנה מלילה ליום ובין השמשות משתנה מיום להתחלת הלילה לפיכך תקנו חכמים באותן הזמנים שצריכה להיות בודקת להכשיר הטהרות של הזמן בסוף כל זמן שמשתנה כדפרישית במתני':",
+   "h": "53c5bf96",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Corresponding to the two times the day changes for creatures.</b> – That is, since in the morning it changes from night to day, and at twilight it changes from day to the beginning of the night, therefore the Sages instituted that at those times she must examine herself, to render fit the pure foods of the period at the end of each period of change, as I explained in the Mishnah.",
+   "note": ""
+  },
+  "1:6:5:1": {
+   "he": "<b>כל מקום שאמרו בעלה חייב בקרבן וכו'.</b> ניכר כאן החסרון מתוכו דמקשי לקמן על בר פדייה ולא הוזכר תחילה וכן ליתא להא במקום אחר בהאי תלמודא. ובבבלי מכלתין פ\"ט דף ס' ע\"ב גרס להא דפליגי בה בר פדא ור' אושעיא בר פדא אמר כל שבעלה בחטאת טהרותיה טמאות. והיינו אם היתה עסוקה בטהרות ופירשה וראתה בתוך שיעור וסתה דבכה\"ג בעלה בחטאת אם תמצא על שלה אותיום אחר הבעילה כדתנן בפרק דלקמן. כל שבעלה באשם תלוי. והיינו אם שהתה כדי שתרד מן המטה ותדיח את פניה דבכה\"ג בעלה באשם תלוי דספק הוא אם דם בשעת ביאה הוה ובכי הא בטהרות תלויות. כל שבעלה פטור. כגון ששהתה יותר מכאן דלגבי בעלה פטור טהרותיה טהורות ור' הושעיה קאמר התם דאפי' במקום שבעלה חייב חטאת טהרותיה תלויות. ובגירסא דהאי תלמודא נראה דג\"כ כגירסא דהתם היא אלא שחסר בכאן מילתיה וכן תיבות בר פדייה אמר וכצ\"ל ר' לעזר בשם ר' הושעיה בעלה חייב בקרבן כנגדה בטהרות תלויות בר פדייה אמר כל מקום שאמרו חכמים בעלה חייב בקרבן וכו' והיינו דפריך מתניתא פליגא וכו' כדלקמן:",
+   "h": "bd7e6300",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Wherever they said her husband is liable for an offering, etc.</b> – A lacuna is evident here from the passage itself, for below he raises an objection against Bar Pedaya, who was not mentioned before; nor is this found elsewhere in this Talmud. In the Babylonian Talmud, our tractate, chapter nine, page 60b, the reading is that Bar Pada and Rabbi Oshaya disagree about this. Bar Pada said: wherever her husband [is liable] a sin offering, her pure foods are impure – that is, if she was occupied with pure foods, withdrew and saw within the measure of her period. For in such a case her husband [brings] a sin offering if she finds [blood] on her [cloth] immediately after intercourse, as we have learned in the chapter below. Wherever her husband [brings] a suspended guilt offering – that is, if she waited as long as it takes to get down from the bed and wash her face, for in such a case her husband [brings] a suspended guilt offering, since it is doubtful whether there was blood at the time of intercourse – in such a case her pure foods are suspended. Wherever her husband is exempt – for example, she waited longer than this, so that with respect to her husband he is exempt – her pure foods are pure. And Rabbi Hoshaya says there that even where her husband is liable a sin offering her pure foods are suspended. It appears that the reading of this Talmud was also like the reading there, but here his statement is missing, as are the words \"Bar Pedaya said.\" So should one read: Rabbi Lazar in the name of Rabbi Hoshaya: [where] her husband is liable for an offering, the pure foods corresponding to her are suspended; Bar Pedaya said: wherever the Sages said her husband is liable for an offering, etc. That is why he asks \"the Mishnah disagrees, etc.,\" as below.",
+   "note": ""
+  },
+  "1:6:5:2": {
+   "he": "<b>ר' שמואל בר רב יצחק בעי אילו זקן וילד וכו'.</b> קושיא דר' שמואל קאי להאי מ\"ד דס\"ל דלעולם טהרותיה תלויות ואפי' מקום שבעלה בחטאת דמחזקינן לודאי דם בשעת ביאה ואפ\"ה לענין טהרות שעשתה בתוך שיעור וסת לא מחזקינן לה בודאי טמאה והיינו דפריך ואמאי אילו זקן וילד שהיו מהלכין בטרקלין לא דבר ברי שהזקן משמש תחילה הא אם ילד אתי ומטעי ביה כלומר שאע\"פ שבודאי הזקן ממשמש בפתח הטרקלין בתחילה והולך לפני הילד הרי עכ\"פ אם הילד בא מטעה בזקן ויוצא מיד מן הפתח ומשל הוא לזה ומכנה אבר המשמש לזקן והדם לילד וכשהזקן משמש הוא לפני הילד ומכל מקום תיכף כשהזקן הוא פונה מן הפתח הילד ממהר לבא ונמצא הדם והלכך חיישינן שהיה הדם בבית החיצון בשעת ביאה שהרי מיד אחר פרישתו ממנה נמצא הדם ואם כן ניחוש נמי לענין טהרות שעשתה ומצאה מיד בתוך שיעור הזה שהיה הדם גם כן בשעת היותה עסוקה בטהרות:",
+   "h": "9d2875fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Shmuel bar Rav Yitzḥak asked: if an old man and a child, etc.</b> – Rabbi Shmuel's difficulty is directed at the one who holds that her pure foods are always suspended, even where her husband [is liable] a sin offering. For [there] we treat the blood as certainly present at the time of intercourse, and nevertheless regarding the pure foods she handled within the measure of her period we do not treat her as certainly impure. That is why he asks: why? If an old man and a child were walking in a hall, is it not a clear fact that the old man passes first? Yet if the child comes, he may deceive him. That is, although the old man surely passes through the door of the hall first and walks before the child, nevertheless the child, coming, deceives the old man and goes out at once through the door. It is a parable: he calls the organ that serves \"the old man\" and the blood \"the child.\" When the old man serves, he goes before the child; nevertheless, as soon as the old man turns away from the door, the child hurries to come and the blood is found. Therefore we are concerned that the blood was in the outer chamber at the time of intercourse, since it was found immediately after he withdrew from her. If so, let us also be concerned regarding the pure foods she handled and [the blood] she found immediately within this measure, that the blood was also there while she was occupied with the pure foods.",
+   "note": ""
+  },
+  "1:6:5:3": {
+   "he": "<b>אמר רבי אבון בשם רבי יודן.</b> שאני התם דבשלמא בביאה שפיר הוא דמחזקינן לודאי בשעת מעשה לפי שאני אומר שם היה הדם בשעת ביאה אלא שביאה היא סותמת את הדם ואבר השמש מעכבו מלצאת וכמשל הזקן והילד והלכך מיד אחר שפירש הזקן הילד ממהר לבא וכדאמרן:",
+   "h": "6ae0ab62",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Avun said in the name of Rabbi Yudan.</b> – It is different there: with intercourse it is fitting that we treat [the blood] as certainly present at the time of the act, for I say the blood was there at the time of intercourse, only the intercourse closes off the blood and the serving organ prevents it from going out, as in the parable of the old man and the child; therefore immediately after the old man withdrew, the child hurries to come, as we said.",
+   "note": ""
+  },
+  "1:6:5:4": {
+   "he": "<b>ברם הכא.</b> לענין טהרות אילו היה דם שם בשעת עסוקה ממש בהן מי היה מעכבו שלא לצאת והלכך תלינן שמא אחר כך נעקר הדם ממקומו ומצאתה ולא מחזקינן להטהרות בודאי טומאה אלא בספק:",
+   "h": "4bd8a87a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But here.</b> – Regarding pure foods: had there been blood there at the very time she was occupied with them, who would have prevented it from going out? Therefore we attribute it [to the possibility] that perhaps afterwards the blood was released from its place and she found it, and we do not treat the pure foods as certainly impure, but only as doubtful.",
+   "note": ""
+  },
+  "1:6:5:5": {
+   "he": "<b>מתניתא פליגא על ר' הושעיה.</b> דאמר אפילו במקום שבעלה בחטאת כנגדה בטהרות תלויות ועל כרחך באשה שיש לה וסת עסקינן הכא דאל\"כ קשיא הא דקאמר בר פדייה בעלה פטור מן הקרבן כנגדה בטהרות טהורות ואמאי טהורות לגמרי הא עכ\"פ בתוך מעת לעת למפרע הוא דהא ודאי מילתיה לא אזלא כשמאי דאמר כל הנשים דיין שעתן אלא באשה שיש לה וסת או בד' נשים שאמרו בהן דיין שעתן מיירי ומיהת קשיא עליה מהאי מתני' דתנינן לעיל כיצד דיה שעתה היתה יושבת במטה ועסוקה בטהרות פירשה וראתה היא טמאה וכולן טהורות הרי דאפי' פירשה מיד וראתה הטהרות טהורות ואע\"פ שעסקה בהן בתוך שיעור וסת דבכה\"ג בעלה חייב בקרבן הוא והא דפריך על ר' הושעיה לומר דאפי' לר' הושעיה קשיא מהאי מתניתא ומכ\"ש לבר פדייה אלא משום דאידך פירכא דפריך לקמיה לא קשיא כ\"א על בר פדייה הלכך קאמר הכא דהאי מתניתא פליגא גם על הא דר' הושעיה דקאמר טהרות תלויות ומתני' טהורות לגמרי קתני:",
+   "h": "2d759baf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Mishnah disagrees with Rabbi Hoshaya.</b> – Who said that even where her husband [is liable] a sin offering, the pure foods corresponding to her are suspended. And perforce we are dealing here with a woman who has a fixed period, for otherwise what Bar Pedaya says would be difficult: \"[where] her husband is exempt from an offering, the pure foods corresponding to her are pure\" – why entirely pure? At least they would be [impure] within twenty-four hours retroactively, since surely his statement does not follow Shammai, who says that for all women their time suffices; rather it speaks of a woman who has a fixed period, or of the four women of whom they said that their time suffices. Nevertheless there is a difficulty against him from the Mishnah we learned above: \"How does her time suffice? She was sitting on a bed and occupied with pure foods, withdrew and saw: she is impure and all are pure.\" So even if she withdrew at once and saw, the pure foods are pure, although she handled them within the measure of her period, where in such a case her husband is liable for an offering. That he objects against Rabbi Hoshaya – to say that even for Rabbi Hoshaya there is a difficulty from this Mishnah, and all the more so for Bar Pedaya – is only because the other objection he raises next is difficult only for Bar Pedaya. Therefore he says here that this Mishnah also disagrees with Rabbi Hoshaya, who says the pure foods are suspended, whereas the Mishnah teaches that they are entirely pure.",
+   "note": ""
+  },
+  "1:6:5:6": {
+   "he": "<b>מתניתא פליגא על בר פדייה.</b> והאי מתניתא על בר פדייה לחודיה הוא דקשיא דאיהו קאמר כל שבעלה פטור מקרבן כגון ששהתה יותר מכדי שתרד מן המטה ותדיח פניה דבעלה פטור לגמרי כנגדה גם בטהרות טהורות לגמרי הן הא תנינן ר' יודה אומר אף בשעת עברתן מלאכול בתרומה וקס\"ד דחכמים לא פליגי עליה ובאשה שיש לה וסת עסקינן כדלקמיה:",
+   "h": "b87b13a3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Mishnah disagrees with Bar Pedaya.</b> – This Mishnah is difficult for Bar Pedaya alone, for he says: wherever her husband is exempt from an offering – for example, she waited longer than it takes to get down from the bed and wash her face, so that her husband is entirely exempt – the pure foods corresponding to her are also entirely pure. Yet we have learned: \"Rabbi Yehuda says: even when they finish eating teruma.\" One assumed that the Sages do not disagree with him and that we are dealing with a woman who has a fixed period, as below.",
+   "note": ""
+  },
+  "1:6:5:7": {
+   "he": "<b>ליידא מילה.</b> ולאיזה דבר אמר ר' יהודה דצריכות בדיקה בשעת העברתן מלאכול בתרומה לאו שאם תראה אח\"כ תהא טמאה למפרע והלכך בודקות בשעת העברתן כדי לתקן השיריים של תרומה כדפרישית במתני' אלמא דמטמאות למפרע ובר פדא קאמר טהרותיה טהורות:",
+   "h": "9de2babd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For what matter?</b> – For what matter did Rabbi Yehuda say that they need an examination when they finish eating teruma? Is it not that if she sees afterwards she would be impure retroactively? Therefore they examine themselves when they finish, to secure the leftovers of teruma, as I explained in the Mishnah. Hence they make impure retroactively – yet Bar Pada says her pure foods are pure.",
+   "note": ""
+  },
+  "1:6:5:8": {
+   "he": "<b>תיפתר.</b> להמתני' באשה שאין לה וסת עסקינן והלכך מטמאות למפרע ומילתיה דבר פדא באשה שיש לה וסת הוא כדפרישית לעיל:",
+   "h": "ff175239",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Explain it.</b> – The Mishnah as dealing with a woman who has no fixed period; therefore they make impure retroactively, whereas Bar Pada's statement concerns a woman who has a fixed period, as I explained above.",
+   "note": ""
+  },
+  "1:6:5:9": {
+   "he": "<b>א\"ל כן אמר ר' יוסי רבי.</b> כלומר ר' יוסי ברבי לא פירש להמתניתין כדקאמרת אלא כל מה דאנן קיימין הכא באשה שיש לה וסת אנן קיימין דהא ברישא קתני אע\"פ שאמרו דיה שעתה אלמא ביש לה וסת מיירי וכן הסיפא ביש לה וסת והדרא קושיא לדוכתה על בר פדייה:",
+   "h": "3f64913d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: so said Rabbi Yose, my master.</b> – That is, Rabbi Yose b'Rabbi did not explain the Mishnah as you say; rather, everything we are dealing with here concerns a woman who has a fixed period, for the beginning teaches \"although they said her time suffices,\" hence it speaks of one who has a fixed period, and likewise the end of one who has a fixed period. The difficulty against Bar Pedaya returns to its place.",
+   "note": ""
+  },
+  "1:6:5:10": {
+   "he": "<b>אמר ר' יוסי בר' בון סלקת מתניתא.</b> כלומר אי משום דרישא ביש לה וסת מיירי לא קשיא דתחלק המתני' רישא בשיש לה וסת ומכאן ואילך והיינו הסיפא ובשעה שהיא עוברת לשמש את ביתה וכו' באשה שאין לה וסת מיתוקמא:",
+   "h": "6c4f11a9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose son of Rabbi Bun said: the Mishnah is divided.</b> – That is, if [the objection] is because the beginning speaks of one who has a fixed period, there is no difficulty, for let the Mishnah be divided: the beginning concerns one who has a fixed period, and from there on – that is, the end, \"and when she is about to have relations with her husband, etc.\" – is explained as a woman who has no fixed period.",
+   "note": ""
+  },
+  "1:6:5:11": {
+   "he": "<b>ואפי' תימר.</b> הדר קאמר דלאו מילתא היא דאפי' תימא לא סלקת מתני' ולא תחלקה אלא בין רישא ובין סיפא באשה שיש לה וסת אנן קיימין ואפ\"ה ל\"ק לבר פדייא דמה עביד לה בר פדייא איהו ס\"ל דחלוקין חכמים על ר' יודה וסבירא להו דהואיל שיש לה וסת לא חיישינן לטומאה למפרע ואינה צריכה לתקן אלא בשעת אכילת התרומה:",
+   "h": "0f1d45c3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And even if you say.</b> – He then says that this is nothing: even if you say the Mishnah is not divided, and both the beginning and the end concern a woman who has a fixed period, there is still no difficulty for Bar Pedaya. What does Bar Pedaya do with it? He holds that the Sages disagree with Rabbi Yehuda and hold that since she has a fixed period we are not concerned about retroactive impurity, and she need secure [the teruma] only at the time she eats the teruma.",
+   "note": ""
+  },
+  "1:6:5:12": {
+   "he": "הדרן עלך פרק שמאי אומר",
+   "h": "9f7fb406",
+   "temple": "",
+   "note_required": false,
+   "en": "We return to you, chapter \"Shammai says.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}

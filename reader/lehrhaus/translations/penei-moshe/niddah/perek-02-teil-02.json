@@ -1,0 +1,652 @@
+{
+ "work": "penei-moshe",
+ "masechet": "niddah",
+ "perek": 2,
+ "teil": 2,
+ "template": {
+  "stand": "6b92791a",
+  "created": "2026-12-22",
+  "halakhot": [
+   "2:6",
+   "2:7"
+  ],
+  "comments": 78,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Niddah",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "2:6:1:1": {
+   "he": "מתני' <b>חמשה דמים טמאין באשה.</b> כדמפרש בגמרא דארבעה דמין הן דילפינן מקראי והיא גילתה את מקור דמיה וטהרה ממקור דמיה ומיעוט דמיה שנים הרי ד' דמים אדום וקרן כרכום ומימי אדמה ומזוג והחמישי שהוא שחור בכלל אדום הוא אלא שלקה:",
+   "h": "90065943",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Five kinds of blood are impure in a woman.</b> – As explained in the Gemara: there are four kinds of blood, which we derive from verses – \"and she has uncovered the source of her bloods\" (Leviticus 20:18), \"and she shall be purified from the source of her bloods\" (Leviticus 12:7) – and the minimum of \"bloods\" is two; thus four kinds of blood: red, like saffron, like earth water, and like mixed wine. The fifth, black, is included in red, only it has deteriorated.",
+   "note": ""
+  },
+  "2:6:1:2": {
+   "he": "<b>וכקרן כרכום.</b> כמראה זיו הכרכום מלשון כי קרן עור פניו:",
+   "h": "0df030e2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And like a shoot of saffron.</b> – Like the luster of saffron, from the expression \"for the skin of his face shone (<i>karan</i>)\" (Exodus 34:29).",
+   "note": ""
+  },
+  "2:6:1:3": {
+   "he": "<b>וכמימי אדמה.</b> כדמפרש במתני' דלקמן:",
+   "h": "aeae3f93",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And like earth water.</b> – As explained in the Mishnah below.",
+   "note": ""
+  },
+  "2:6:1:4": {
+   "he": "<b>וכמזוג.</b> כיין אדום המזוג במים:",
+   "h": "eb235389",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And like mixed [wine].</b> – Like red wine mixed with water.",
+   "note": ""
+  },
+  "2:6:1:5": {
+   "he": "<b>אף כמימי תלתן.</b> כמים ששורין בהן התלתן פינצרי\"קי בלע\"ז:",
+   "h": "fa5483b1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Also like fenugreek water.</b> – Like the water in which fenugreek is soaked; <i>fieno greco</i> in the vernacular.",
+   "note": ""
+  },
+  "2:6:1:6": {
+   "he": "<b>וכמימי בשר צלי.</b> מוהל היוצא מבשר צלי:",
+   "h": "01541b88",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And like the water of roast meat.</b> – The juice that comes out of roast meat.",
+   "note": ""
+  },
+  "2:6:1:7": {
+   "he": "<b>בית הלל מטהרין.</b> וג' מחלוקת בדבר ת\"ק דאמר ה' דמים טמאין ותו לא ס\"ל דמימי תלתן ובשר צלי תולין לא אכלין ולא שורפין וב\"ש מטמאין ושורפין עליהן תרומה וקדשים וב\"ה מטהרין לגמרי והלכה כב\"ה:",
+   "h": "4da8dfe5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Beit Hillel declare them pure.</b> – There are three opinions on the matter. The first Tanna, who said five kinds of blood are impure and no more, holds that [blood like] fenugreek water and roast meat [juice] causes suspension: one neither eats nor burns [teruma and sacred food]. Beit Shammai declare it impure and burn teruma and sacred food on its account. Beit Hillel declare it entirely pure. The halakha follows Beit Hillel.",
+   "note": ""
+  },
+  "2:6:1:8": {
+   "he": "<b>עקביה בן מהללאל מטמא.</b> דס\"ל האי ירוק כקרן כרכום הוא אלא שלקה והאי ירוק דקאמר כמראה אתרוג ולא כמראה כרתי שאין זה נוטה למראית אדמומית כלל:",
+   "h": "991701c4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Akavya ben Mahalalel declares it impure.</b> – For he holds that this green is like a shoot of saffron, only it has deteriorated. The green he speaks of is like the appearance of an etrog, not like the appearance of a leek, which does not tend toward a reddish appearance at all.",
+   "note": ""
+  },
+  "2:6:1:9": {
+   "he": "<b>וחכמים מטהרין.</b> וג' מחלוקת נמי בירוק ת\"ק סבר תולין ועקביא מטמא ושורפן וחכמים מטהרין לגמרי והלכה כחכמים והן ר' יוסי דלקמן:",
+   "h": "24957eb6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Sages declare it pure.</b> – There are also three opinions on green: the first Tanna holds it causes suspension; Akavya declares it impure and burns [on its account]; and the Sages declare it entirely pure. The halakha follows the Sages, and they are Rabbi Yose below.",
+   "note": ""
+  },
+  "2:6:1:10": {
+   "he": "<b>אם אינו מטמא משום כתם.</b> להיותו חשוב מן הדמים המטמאין באשה מטמא משום משקה וחשוב הוא דם להכשיר את הזרעים לקבל טומאה ככל שאר הדם שהוא א' מן השבעה משקין שמכשירין את הזרעים:",
+   "h": "a2960c83",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If it does not make impure as a stain.</b> – To count as one of the kinds of blood that are impure in a woman, it makes impure as a liquid: it counts as blood to render seeds susceptible to impurity, like all other blood, which is one of the seven liquids that render seeds susceptible.",
+   "note": ""
+  },
+  "2:6:1:11": {
+   "he": "<b>לא כך ולא כך.</b> לא מטמא משום כתם ולא מכשיר את הזרעי' וכן הלכה:",
+   "h": "46ec0e30",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Neither this nor that.</b> – It neither makes impure as a stain nor renders seeds susceptible. And so is the halakha.",
+   "note": ""
+  },
+  "2:6:2:1": {
+   "he": "גמ' <b>ארבעה דמים הן וכו'.</b> כדפרישית במתני':",
+   "h": "99ff7252",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>There are four kinds of blood, etc.</b> – As I explained in the Mishnah.",
+   "note": ""
+  },
+  "2:6:2:2": {
+   "he": "<b>שחור בא מכולן.</b> כלומר כולן אם לקו נוטין הן למראה שחור:",
+   "h": "e8d6d07d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Black comes from all of them.</b> – That is, all of them, if they deteriorate, tend toward a black appearance.",
+   "note": ""
+  },
+  "2:6:2:3": {
+   "he": "<b>דם יהיה זובה בבשרה והא ואשה כי יזוב זוב דמה מנהון הוא.</b> כלומר הני קראי לא מרבי מידי דמנהון הן מדמיה שהוזכרו ולא בא הכתוב כאן אלא לגופן כדמסיים ואזיל:",
+   "h": "597e860b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Her flow in her flesh shall be blood\" (Leviticus 15:19) – and \"a woman, when the flow of her blood flows\" (Leviticus 15:25) – is one of them.</b> – That is, these verses do not include anything [new], for they are among her \"bloods\" already mentioned; the verse comes here only for its own subject, as he goes on to conclude.",
+   "note": ""
+  },
+  "2:6:2:4": {
+   "he": "<b>אלא שבא עליה.</b> שהכתוב בא כאן ללמד עליה בימי זיבתה ומה שעושה אותה זבה כמפורש בפרשה:",
+   "h": "ae7327da",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rather it came for her.</b> – The verse comes here to teach about her in the days of her zava status, and what makes her a zava, as set out in the passage.",
+   "note": ""
+  },
+  "2:6:2:5": {
+   "he": "<b>ומנין וכו'.</b> דלמא כל דם דאתי מינה טמא הוא:",
+   "h": "7765acae",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And from where, etc.</b> – Perhaps any blood that comes from her is impure.",
+   "note": ""
+  },
+  "2:6:2:6": {
+   "he": "<b>בין דם ודם אין כתיב כאן.</b> דאי הוה כתיב הכי הוה משמע בין דם נדה ודם זיבה וכולן טמאין אבל השתא דכתיב בין דם לדם משמע דבמראה דמים פליגי בין דם טמא לדם טהור:",
+   "h": "56d4ee25",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Between blood and blood\" is not written here.</b> – For had it been written so, it would imply \"between niddah blood and zava blood,\" and all of them impure. But now that it is written \"between blood to blood\" (Deuteronomy 17:8), it implies that they differ in the appearance of the blood, between impure blood and pure blood.",
+   "note": ""
+  },
+  "2:6:3:1": {
+   "he": "<b>הרי שבעה.</b> לב\"ש ולא כתיב אלא תרי ודמיה וכדאמרן ומשני דאלו דומין הן למימי אדמה ובכללו הן:",
+   "h": "be112a81",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That makes seven.</b> – According to Beit Shammai, yet only two are written, \"and her bloods,\" as we said. He answers that these resemble earth water and are included in it.",
+   "note": ""
+  },
+  "2:6:3:2": {
+   "he": "<b>לא טימא ר' מאיר אלא שנגע בו עקביא.</b> כלומר בהאי דם ירוק שנגע בו עקביא והיינו דם ירוק עלה קאמר ר\"מ לחכמים שאם אינו מטמא משום דם טמא באשה יהא כמשקה להכשיר את הזרעים:",
+   "h": "2a2b4359",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Meir declared impure only what Akavya touched on.</b> – That is, this green blood that Akavya touched on. It is about green blood that Rabbi Meir says to the Sages: if it does not make impure as impure blood in a woman, let it be like a liquid to render seeds susceptible.",
+   "note": ""
+  },
+  "2:6:3:3": {
+   "he": "<b>ויטמא כמי תלתן וכמי בשר צלי שנגעו בהן בית שמאי.</b> כלומר מאי חזית דמפרשת להא דר\"מ אדם ירוק ואליבא דעקביא דילמא אהני דמטמאי ב\"ש קאמר דלהוו כמשקה להכשיר הזרעים:",
+   "h": "0d7ca492",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Then let it make impure like fenugreek water and roast meat water, which Beit Shammai touched on.</b> – That is, why do you see fit to explain Rabbi Meir's [statement] as referring to green blood and according to Akavya? Perhaps he refers to those that Beit Shammai declare impure, that they should be like a liquid to render seeds susceptible.",
+   "note": ""
+  },
+  "2:6:3:4": {
+   "he": "<b>אומרין הן דומין למימי אדמה.</b> לא מצית אמרת הכי דהא טעמייהו דב\"ש מפני שבכלל מימי אדמה הן וא\"כ הוו דם טמא מדאורייתא ודם טהור הוא מכשיר דם טמא אינו מכשיר וכלומר דלא שייך ביה הכשר בדם טמא דקי\"ל דכל המטמאין אין צריכין הכשר שהרי טומאתן והכשרן כאחת הן חוץ מדם השרץ דמטמא ואינו מכשיר ואין לנו כיוצא בו כדתנן בפ\"ו דמכשירין ולא שייך לומר דאם אינו דם להוי כמשקה להכשיר דמנא ליה לר\"מ לאיפלוגי בכך אם לשיטת ב\"ש הוא טמא וא\"צ הכשר אבל לשיטת עקביא שפיר הוא דשייך דה\"ק דשמעינן לעקביא דמחמיר הוא בירוק לטמאו מצד חומרא ולא דס\"ל דהוי דם טמא מדאורייתא וא\"כ אמאי מטהריתו לגמרי לכל הפחות ליהוי כמשקה להכשיר הזרעים:",
+   "h": "a9cf0249",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They say: they resemble earth water.</b> – You cannot say so, for Beit Shammai's reason is that they are included in earth water; if so, they are impure blood by Torah law. Pure blood renders susceptible; impure blood does not render susceptible – that is, susceptibility does not apply to impure blood. For we hold that all things that impart impurity need no rendering susceptible, since their impurity and their susceptibility come as one – except the blood of a creeping creature, which imparts impurity but does not render susceptible, and there is nothing else like it, as we learned in Makhshirin chapter six. So it is not fitting to say \"if it is not blood, let it be a liquid that renders susceptible\": why would Rabbi Meir disagree about this, if according to Beit Shammai it is impure and needs no rendering susceptible? But according to Akavya's approach it fits well. This is what he means: we have heard that Akavya is strict with green, declaring it impure as a stringency, not because he holds it is impure blood by Torah law. If so, why do you declare it entirely pure? At the very least let it be like a liquid that renders seeds susceptible.",
+   "note": ""
+  },
+  "2:7:1:1": {
+   "he": "מתני' <b>כדם המכה.</b> כדם תחלת הכאה של סכין בשחיטה א\"נ כדם תחלה של הקזה שהוא אדום הרבה:",
+   "h": "1417f3c7",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Like the blood of a wound.</b> – Like the blood at the beginning of the knife's stroke at slaughter; alternatively, like the first blood of bloodletting, which is very red.",
+   "note": ""
+  },
+  "2:7:1:2": {
+   "he": "<b>שחור כחרת.</b> של דיו היבש והוא כעין שיש בשולי הכלי שהוא שחור הרבה ולא כמראה הדיו שמלמעלה שהוא קלוש ואינו שחור כל כך:",
+   "h": "e7aaa209",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Black like ink sediment.</b> – Of dry ink; that is the kind at the bottom of the vessel, which is very black, not like the appearance of the ink on top, which is thin and not so black.",
+   "note": ""
+  },
+  "2:7:1:3": {
+   "he": "<b>דיהא מכאן.</b> שנדהא מראיתו ואינו שחור כל כך טהור וה\"ה לכל דמים טמאין דבכולהו עמוק מכאן טמא דיהא מכאן טהור חוץ מן המזוג דבין עמוק ובין דיהא טהור:",
+   "h": "67d60386",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Lighter than this.</b> – Whose appearance has faded and is not so black, is pure. The same applies to all the impure kinds of blood: with all of them, deeper than this is impure and lighter than this is pure – except mixed [wine], where both deeper and lighter are pure.",
+   "note": ""
+  },
+  "2:7:1:4": {
+   "he": "<b>כברור שיש בו.</b> העלין הברורין במראה אדמומית יותר מחבריהן ושלש שורות של שלש שלש עלין יש בכרכום ואין בודקין אלא בשורה האמצעית ובעלה האמצעי שבה שהוא המשובח שבכולן:",
+   "h": "bc8b3ff3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like the clearest of it.</b> – The leaves that are clearer in reddish appearance than their fellows. Saffron has three rows of three leaves each, and one examines only by the middle row, and by its middle leaf, which is the finest of all.",
+   "note": ""
+  },
+  "2:7:1:5": {
+   "he": "<b>מבקעת בית כרם.</b> מקום ידוע בארץ ישראל ששמו בית כרם:",
+   "h": "704cd145",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From the valley of Beit Kerem.</b> – A known place in the Land of Israel called Beit Kerem.",
+   "note": ""
+  },
+  "2:7:1:6": {
+   "he": "<b>ומציף עליו מים.</b> נותן מים על העפר עד שיהו המים צפין ע\"ג ומשערין אותן עכורים ואין משערין אותן צלולין:",
+   "h": "b9727c28",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And floods water over it.</b> – He puts water on the earth until the water floats over it, and one judges it when turbid, not when clear.",
+   "note": ""
+  },
+  "2:7:1:7": {
+   "he": "<b>וכמזוג.</b> כיצד ב' חלקי מים ואחד יין מן היין השרוני מקום ידוע בארץ ישראל פ\"א יין העשוי מגפנים הנטועים בבקעה ובעמק לשון חבצלת השרון. ובזמן הזה כל מראה טמא הוא חוץ מן הלבן והירוק ככרתי או כמראה שעוה והזהב כל שאינו נוטה לאדמומית:",
+   "h": "42f0cd5e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And like mixed [wine].</b> – How? Two parts water and one of wine, of Sharon wine – a known place in the Land of Israel. Another explanation: wine made from vines planted in a valley and a plain, from the expression \"the rose of Sharon\" (Song of Songs 2:1). In our time every appearance is impure except white, and green like a leek or like the appearance of wax or gold – anything that does not tend toward red.",
+   "note": ""
+  },
+  "2:7:2:1": {
+   "he": "גמ' <b>שלקת ושנת.</b> שהיתה בו מכה וחזר והוכה עליה:",
+   "h": "1057c006",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>That was struck and struck again.</b> – That he had a wound and was struck on it again.",
+   "note": ""
+  },
+  "2:7:2:2": {
+   "he": "<b>ומתניתא אמרה כן.</b> ומלישנא דמתני' דייקינן הכי דקתני כדם המכה מאי המכה משמע שהיתה בו מכה וכאותו דם היוצא אם חזר ושנה ונגף בה:",
+   "h": "f278072b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Mishnah says so.</b> – From the wording of the Mishnah we infer so, for it teaches \"like the blood of the wound.\" What is \"the wound\"? It implies that he had a wound, and like the blood that comes out if he was struck on it again.",
+   "note": ""
+  },
+  "2:7:2:3": {
+   "he": "<b>אתא חד בר נש.</b> והיתה בו מכה המוציאה דם ואמר ר' יצחק קרוב הוא זה המראה לבוא למראה דם נדה:",
+   "h": "351588d3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A certain man came.</b> – And he had a wound that brought out blood, and Rabbi Yitzḥak said: this appearance is close to the appearance of niddah blood.",
+   "note": ""
+  },
+  "2:7:2:4": {
+   "he": "<b>מה ופליג.</b> אם ר' יצחק פליג על הא דר\"ש בן מנסיא דאמר שלקת ושנת:",
+   "h": "9cf201a7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Does he disagree?</b> – Does Rabbi Yitzḥak disagree with Rabbi Shimon ben Menasya, who said \"struck and struck again\"?",
+   "note": ""
+  },
+  "2:7:2:5": {
+   "he": "<b>שאילו ישנה.</b> לא פליג אלא ה\"ק שאילו ישנה והוכה בה פעם שנית ויצא דם הוה כדם הנדה:",
+   "h": "16af2f6a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For had it been struck again.</b> – He does not disagree; rather this is what he means: had it been struck a second time and blood come out, it would be like niddah blood.",
+   "note": ""
+  },
+  "2:7:3:1": {
+   "he": "<b>על גבי עור לבן.</b> שניכר בו מראה השחור:",
+   "h": "4ce4a267",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>On white leather.</b> – On which the black appearance is recognizable.",
+   "note": ""
+  },
+  "2:7:3:2": {
+   "he": "<b>על גבי עור צבוע.</b> אפי' ע\"ג צבוע:",
+   "h": "e9555b17",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>On dyed leather.</b> – Even on dyed [leather].",
+   "note": ""
+  },
+  "2:7:3:3": {
+   "he": "<b>טהור.</b> דכל הני מראה דיהה של שחור:",
+   "h": "41ef5130",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Pure.</b> – For all these are a faded appearance of black.",
+   "note": ""
+  },
+  "2:7:3:4": {
+   "he": "<b>שחור כדיו.</b> כמראה דיו הלח והקלוש טהור:",
+   "h": "0d33f158",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Black like ink.</b> – Like the appearance of moist, thin ink, is pure.",
+   "note": ""
+  },
+  "2:7:3:5": {
+   "he": "<b>כפליון.</b> כסודר של ראש השחורין הבאין ממדה\"י טמא:",
+   "h": "04f6b349",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like a <i>palyon</i>.</b> – Like the black head scarves that come from overseas: impure.",
+   "note": ""
+  },
+  "2:7:3:6": {
+   "he": "<b>כל הלין מילייא לעבודה.</b> אם כל הדברים הללו למעשה הן וא\"ל אין:",
+   "h": "8b2947e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Are all these matters for practice?</b> – Whether all these things are for practice; and he said to him: yes.",
+   "note": ""
+  },
+  "2:7:3:7": {
+   "he": "<b>דתנינן והשחור כחרת טמא דיהא מכאן טהור.</b> ומשמע הא עמוק מכאן טהור ומדקתני גבי שחור דוקא משמע דלא אמרן אלא בשחור הא כולהון אפי' עמוקין מכאן ממראיהן שנשנו טהורין:",
+   "h": "f085a016",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For we learned: and black like ink sediment is impure; lighter than this is pure.</b> – This implies that deeper than this is impure. And since it teaches this specifically with black, it implies that we said it only of black; but all the others, even deeper than the appearances that were taught, are pure.",
+   "note": ""
+  },
+  "2:7:3:8": {
+   "he": "<b>קרתיה דרב יהודה.</b> באתריה דרב יהודה היו נוהגין כר\"ש בן לקיש ורב יהודה בעצמו כר' יוחנן:",
+   "h": "d61f4df9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rav Yehuda's town.</b> – In Rav Yehuda's place they used to follow Rabbi Shimon ben Lakish, while Rav Yehuda himself [followed] Rabbi Yoḥanan.",
+   "note": ""
+  },
+  "2:7:3:9": {
+   "he": "<b>תני בר קפרא.</b> מהא דבר קפרא נראה דמסייע לרשב\"ל ואפ\"ה לא עבדינן עובדא כוותיה אלא כר' חנינה:",
+   "h": "290ec0bd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Bar Kappara taught.</b> – From this [incident] of Bar Kappara it appears that he supports Resh Lakish; nevertheless we do not act like him but like Rabbi Ḥanina.",
+   "note": ""
+  },
+  "2:7:3:10": {
+   "he": "<b>דר' חנינא מזג לבר קפרא.</b> הראה לפניו מראה מזוג והיה עמוק ממראה ששנינו במתני' וא\"ל כזה מהו א\"ל טמא חזר ואדהיתה וא\"ל טהור וזהו כר\"ל שאמר בכולן עמוק מכאן טמא:",
+   "h": "d96c7824",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For Rabbi Ḥanina mixed [wine] for Bar Kappara.</b> – He showed him the appearance of mixed [wine] that was deeper than the appearance we learned in the Mishnah, and said to him: what about this? He said to him: impure. He then diluted it, and he said to him: pure. This is like Resh Lakish, who said that with all of them, deeper than this is impure.",
+   "note": ""
+  },
+  "2:7:3:11": {
+   "he": "<b>אמר ליה יהא שלמא לגברא דטעי בפומיה ולא טעוי בעיינוי.</b> שלא טעה במראה והכיר בין עמוק לדיהא ומיהו טעי בפומיה דר' חנינא ס\"ל דמזוג בין עמוק מכאן ובין דיהה מכאן טהור:",
+   "h": "a1afda7d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: peace be upon the man who errs with his mouth but does not err with his eyes.</b> – For he did not err in the appearance and recognized the difference between deep and light; but he erred with his mouth, for Rabbi Ḥanina holds that with mixed [wine], whether deeper than this or lighter than this, it is pure.",
+   "note": ""
+  },
+  "2:7:3:12": {
+   "he": "<b>הוון בעיי מימר מ\"ד טהור בשאינו מצחצח ומ\"ד טמא במצחצח.</b> כצ\"ל וכדמוכח מדלקמן. אם הוא מצחצח ואינו מקדיר על הבגד או על המטלת שבודקת בו הוא מראה טמא ואם הוא מקדיר ונבלע בו הוא טהור כך היו רוצין בני הישיבה למימר דלא פליגי כלום דמר אמר במצחצח ומר אמר בשאינו מצחצח:",
+   "h": "78779bad",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They wanted to say: the one who says pure, when it is not glossy; and the one who says impure, when it is glossy.</b> – So should one read, as is proven from what follows. If it is glossy and not dull on the garment or the cloth with which she examines, it is an impure appearance; and if it is dull and absorbed into it, it is pure. So the members of the academy wanted to say, that they do not disagree at all: one master speaks of glossy and the other of not glossy.",
+   "note": ""
+  },
+  "2:7:3:13": {
+   "he": "<b>נישמעינה מן הדא.</b> מן האי מעשה ש\"מ דאין חילוק בשאר מראות כ\"א בשחור אמרו כן:",
+   "h": "a4422a2e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us learn it from this.</b> – From this incident we learn that there is no distinction with the other appearances; only of black did they say so.",
+   "note": ""
+  },
+  "2:7:3:14": {
+   "he": "<b>וביקשו לטמותה.</b> ולא הוי שמיע להו להא דאמר רב לקמיה:",
+   "h": "e6089251",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they sought to declare her impure.</b> – For they had not heard what Rav said, [cited] below.",
+   "note": ""
+  },
+  "2:7:3:15": {
+   "he": "<b>מקדיר.</b> אם נבלע הוא ואין מראיתו נראה כ\"כ טהור ואם הוא מצחצח טמא ולא אמרן אלא בשחור הא שאר כל המראות אם אינן כמו ששנינו במתני' אפי' הן מצחצחין טהורין:",
+   "h": "3e190e18",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Dull.</b> – If it is absorbed and its appearance is not so visible, it is pure; and if it is glossy, it is impure. We said this only of black; but all other appearances, if they are not as we learned in the Mishnah, even if glossy, are pure.",
+   "note": ""
+  },
+  "2:7:4:1": {
+   "he": "<b>ברואה את הצל ולא ברואה את החמה.</b> כלומר בעליון שאמרו לאו בעליון ממש שרואה את החמה אלא ברואה את הצל של עליון והוא האמצעי והוא עליון נגד התחתון:",
+   "h": "64dcbc11",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The one that sees the shade, not the one that sees the sun.</b> – That is, the \"upper\" they spoke of is not literally the upper one that sees the sun, but the one that sees the shade of the upper one; that is the middle one, and it is upper relative to the lower one.",
+   "note": ""
+  },
+  "2:7:4:2": {
+   "he": "<b>באילין קוזקזתהון.</b> הביא לפניו אלו כוסות שמקבלין בהן דם הקזה ולהראו' מראה האדום שאמרו וא\"ל על אלו שהראה לו כבר דיהו מראיו שנשתנו דלא משערין אלא בכוס ראשון:",
+   "h": "2ea9fabc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With these cupping vessels.</b> – He brought before him those cups in which bloodletting blood is received, to show the appearance of red they spoke of. He said to him about those he showed him: their appearance has already faded, for they have changed; for one judges only by the first cup.",
+   "note": ""
+  },
+  "2:7:4:3": {
+   "he": "<b>דם שעיר באדום.</b> דם של שעיר הביא לפניו להראות דוגמת מראה האדום ודם דגים לדוגמת מראה השחור וא\"ל כבר נשתנו ודיהא מראיו:",
+   "h": "ae7514f1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Goat's blood for red.</b> – He brought him the blood of a goat to show an example of the appearance of red, and fish blood as an example of the appearance of black. He said to him: they have already changed and their appearance has faded.",
+   "note": ""
+  },
+  "2:7:5:1": {
+   "he": "<b>מיצף מים על גבי מטלית.</b> כלומר שיהו המים צפין על גבי האדמה כל כך כמו אם היה גבוה כמטלית עליה:",
+   "h": "e059f14b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Floods water over a cloth.</b> – That is, that the water should float over the earth as much as if a cloth's height lay over it.",
+   "note": ""
+  },
+  "2:7:6:1": {
+   "he": "<b>כוס מזוג נראה מבחוץ.</b> הכוס שרואין בו מראה המזוג צריך שיהא דק שיהא נראה בו המראה מבחוץ:",
+   "h": "0eec6b32",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A cup of mixed [wine] seen from outside.</b> – The cup in which one sees the appearance of mixed [wine] must be thin, so that the appearance is visible through it from outside.",
+   "note": ""
+  },
+  "2:7:6:2": {
+   "he": "<b>כגון אילין כסייא טיברייאה.</b> כגון אלו כוסות של זכוכית שעושין בטברייא ואמר ר' אבודמא מציפורי לא היא אלא כגון הדא פייליתא כוס זכוכית שאינה עושה צל לכותליה כלומר שהיא זכה כל כך שנראית מב' צדדיה ואין כותלה הא' נעשית צל להשני ויותר דקה משל טיבריא:",
+   "h": "1d03015d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like these Tiberian cups.</b> – Like those glass cups that are made in Tiberias. Rabbi Avudma of Tzippori said: not so, but like this <i>phiale</i> – a glass cup that does not cast a shadow on its walls, that is, so clear that it is seen from both sides and one wall does not shade the other; it is thinner than those of Tiberias.",
+   "note": ""
+  },
+  "2:7:6:3": {
+   "he": "<b>כל מי שאינו יודע לראות דמים טהורין.</b> שאינו מבחין מה הן המראות הטהורות מתוך מראות הטמאות לא יראה דמים טמאין כלומר שלא יורה בדמים כלום לומר זה טמא וזה טהור:",
+   "h": "66307562",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whoever does not know how to see pure kinds of blood.</b> – Who does not distinguish which are the pure appearances among the impure appearances, should not see impure kinds of blood; that is, he should not rule on blood at all, saying \"this is impure and this is pure.\"",
+   "note": ""
+  },
+  "2:7:6:4": {
+   "he": "<b>רב אמר.</b> וכן מילתי' דרב דאמר עד שיהא בקי בהן בכל המראות ובשמותיהן:",
+   "h": "324adf20",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rav said.</b> – And so is Rav's statement, who said: until he is expert in them – in all the appearances – and in their names.",
+   "note": ""
+  },
+  "2:7:6:5": {
+   "he": "<b>מילתיה דר' יוחנן אמרה כן.</b> שאמר יודע אני להבחין בכל מראות הטהורות ובכל מראות הטמאות:",
+   "h": "e07e0f6e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yoḥanan's statement says so.</b> – For he said: I know how to distinguish all the pure appearances and all the impure appearances.",
+   "note": ""
+  },
+  "2:7:6:6": {
+   "he": "<b>אם טהור שבאדום הוא הוא טמא שבמימי אדמה.</b> כלומר לפי שלפעמים נראית שבשיעור מראה האדום טהור הוא ואם אתה משערו בענין מימי אדמה יהיה טמא לפיכך צריך שיהא בקי בהן ובשמותיהן בכל חילוקי בחינות המראות ומאן דלא ידע הא לא ידע חמי למראות הדמים ואל יהא לו עסק בהן:",
+   "h": "9f63c752",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If it is the pure [shade] of red, it is the impure [shade] of earth water.</b> – That is, sometimes it appears that by the measure of the appearance of red it is pure, yet if you judge it by earth water it would be impure. Therefore one must be expert in them and their names, in all the distinctions of examining the appearances; and whoever does not know, does not know how to see the appearances of blood and should have nothing to do with them.",
+   "note": ""
+  },
+  "2:7:6:7": {
+   "he": "<b>ועוד מן הדא.</b> וכן שמעינן מהא דר' יוחנן דלקמן שהיה נזהר הרבה בענין ראות מראות הדמים:",
+   "h": "1eb2b17b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And further from this.</b> – And so we learn from this [incident] of Rabbi Yoḥanan below, that he was very careful in the matter of seeing the appearances of blood.",
+   "note": ""
+  },
+  "2:7:6:8": {
+   "he": "<b>דתני יצללו ולא יעכרו.</b> כשמשערין מראה מימי האדמה ומציף מים עליהן צריך שישער כשהן צלולין ולא עכורין:",
+   "h": "5c887558",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For it is taught: they should be clear and not turbid.</b> – When one judges the appearance of earth water and floods water over it, one must judge it when clear and not turbid.",
+   "note": ""
+  },
+  "2:7:6:9": {
+   "he": "<b>ר' חנינה עכר.</b> ובדק ואמרו לר' יוחנן מפני מה ר' חנינא עכר ואת לא עכר:",
+   "h": "e3b87da1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥanina made it turbid.</b> – And examined. They said to Rabbi Yoḥanan: why does Rabbi Ḥanina make it turbid and you do not?",
+   "note": ""
+  },
+  "2:7:6:10": {
+   "he": "<b>אמר לון ר\"ח שתי עותיק ר' יוחנן לא שתי עותיק.</b> משל הוא ר' חנינא שתי חמר עתיק וכלומר שהיה רגיל בהוראות ובמעשים שבאו לפניו ואינו רגיל כמוהו:",
+   "h": "55c4f27b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to them: Rabbi Ḥanina drinks old [wine]; Rabbi Yoḥanan does not drink old [wine].</b> – It is a parable: Rabbi Ḥanina drinks old wine; that is, he was accustomed to rulings and cases that came before him, and he [Rabbi Yoḥanan] was not as accustomed as he.",
+   "note": ""
+  },
+  "2:7:6:11": {
+   "he": "<b>ר' חנינא שתי עותיק דעותיק.</b> היה בקי הרבה והרבה כדאמר ר' הושעיה עליה מן בגין דר' חנינא עיניה שביעה בעובדייא שבעה עינו בכל המעשים והוראות שבאו לפניו אפי' כשהוא עכור לא פסליה להמראה לפניו ויכול הוא להבחין ואינו טועה בשינוי המראה:",
+   "h": "a78ec923",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥanina drinks the oldest of old.</b> – He was very, very expert, as Rabbi Hoshaya said of him: because Rabbi Ḥanina's eye is sated with cases – his eye was sated with all the cases and rulings that came before him – even when it is turbid he does not disqualify the appearance before him, and he can distinguish and does not err with the change in appearance.",
+   "note": ""
+  },
+  "2:7:6:12": {
+   "he": "<b>משער בגוש של אדמה.</b> היה נוטל גוש אדמה של בקעת בית כרם בלי מים והיה מבקעו ורואה ובודק בו:",
+   "h": "2216f80a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Judges by a clod of earth.</b> – He would take a clod of earth from the valley of Beit Kerem without water, break it open, look, and examine by it.",
+   "note": ""
+  },
+  "2:7:6:13": {
+   "he": "<b>מן בגין דאנן ידעין דר' חנינה כשר בגין כן אנן סמכין עלוי.</b> בתמיה וכי בשביל שאנו יודעין שר\"ח אדם כשר הוא אנן נסמוך ג\"כ עליו לעשות כן אנו אין לנהוג לזה אלא שהוא סמוך על חכמתו ובקיאותו:",
+   "h": "3fa35629",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because we know that Rabbi Ḥanina is fit, therefore we rely on him?</b> – In astonishment: because we know that Rabbi Ḥanina is a fit man, shall we also rely on him to do so? We should not conduct ourselves so; rather he relied on his wisdom and expertise.",
+   "note": ""
+  },
+  "2:7:6:14": {
+   "he": "<b>ר' חנינה.</b> היה שוכן ודר בציפורי והיו באין לפניו מעשים והוראות:",
+   "h": "0ff08e34",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥanina.</b> – Lived and dwelt in Tzippori, and cases and rulings came before him.",
+   "note": ""
+  },
+  "2:7:6:15": {
+   "he": "<b>ומפק מן תרתין זימנין.</b> כלומר שיצאו מידו פעמיים ויותר ולא היה נוהג לצרף עמו לר' יוחנן ור\"ל שהיו שוכנין עמו שם והיו אומרים חכים הדין סבא וסכינו חריפה וסומך על הוראתו מבלי לצרף עמו חכמים אחרים:",
+   "h": "e7bfd6f8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it would come out from twice.</b> – That is, that [rulings] had gone out from his hand twice and more, and he was not accustomed to join Rabbi Yoḥanan and Resh Lakish with him, who lived there with him. They would say: this old man is wise and his knife is sharp, and he relies on his own ruling without joining other sages with him.",
+   "note": ""
+  },
+  "2:7:6:16": {
+   "he": "חד זמן צרפון עמיה ושאלו מה זה שראית להשגיח עלינו ביום זה ולא כמנהגך וא\"ל יבא עלי אם לא כל מעשה שבא לפני ששמעתי מרבי להלכה כל כך פעמים כשערות ראשי וכן ראיתי הוראה למעשה שלשה פעמים ובשביל כך אני סומך על הוראתי אבל מעשה זה לא בא לפני רבי בהלכה למעשה כ\"א שני פעמים ולפיכך צרפתי אתכם עמי בהוראה זו:",
+   "h": "ac07c8e7",
+   "temple": "",
+   "note_required": false,
+   "en": "Once he joined them with him, and they asked: what did you see to pay attention to us today, not as your custom? He said to them: may it come upon me if not every case that came before me I heard from Rabbi as halakha as many times as the hairs of my head, and likewise I saw the ruling in practice three times; therefore I rely on my ruling. But this case came before Rabbi as halakha for practice only twice; therefore I joined you with me in this ruling.",
+   "note": ""
+  },
+  "2:7:7:1": {
+   "he": "<b>דמים טהורין.</b> להכיר במראות הטהורות ומתמה הש\"ס הא בדמים טמאים לא הוה בקי והא לעיל קאמר ר' יצחק בר נחמן לר' אבודמא. כשראה להאי חד בר נש לדם המכה שלו ואמר קרוב זה לבא לדם הנדה:",
+   "h": "c7f1ec8a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Pure kinds of blood.</b> – To recognize the pure appearances. The Talmud wonders: then he was not expert in impure kinds of blood? Yet above Rabbi Yitzḥak bar Naḥman said to Rabbi Avudma, when he saw that certain man's wound blood, and said: this is close to niddah blood.",
+   "note": ""
+  },
+  "2:7:7:2": {
+   "he": "<b>אלא מאן דיליף הדין מינה יליף הדין.</b> משלמד ממנו להבחין במראות הטהורות למד אח\"כ ממנו גם להכיר במראות הטמאות:",
+   "h": "b55b81c6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rather, whoever learns this from him learns that.</b> – Once he learned from him to distinguish the pure appearances, he afterwards learned from him also to recognize the impure appearances.",
+   "note": ""
+  },
+  "2:7:7:3": {
+   "he": "<b>אתא חדא איתא ושאלתון.</b> באה אשה אחת במראה הדם לשאול אותם ואמר לה יצחק בר' יונתן אם ראית עטיר מינה יותר לח וברור מזה מלשון עטיר ושפי מכל ערעור ואמר ליה רב הונא אין אתה צריך לזה דכן אמר רב מן דאתי קומיך הורי כעין מה שבא מעשה לפניך כן הורי שאין לדיין אלא מה שעיניו רואות:",
+   "h": "a97d825e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A certain woman came and asked them.</b> – A woman came to ask them about the appearance of blood, and Yitzḥak son of Rabbi Yonatan said to her: have you seen one more <i>atir</i> than this – more moist and clear than this, from the expression <i>atir</i>, free of any doubt. Rav Huna said to him: you do not need this, for so said Rav: what comes before you, rule. According to the case that comes before you, so rule; for a judge has only what his eyes see.",
+   "note": ""
+  },
+  "2:7:7:4": {
+   "he": "<b>אמר ר' יעקב וכו'.</b> וכן היה ג\"כ ר\"ח נוהג לכל קופות הרבה מהמעשים אשר באו לפניו כך היה מורה:",
+   "h": "e662f4e8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yaakov said, etc.</b> – And so too Rabbi Ḥanina used to act: for all the many basketfuls of cases that came before him, so he would rule.",
+   "note": ""
+  },
+  "2:7:8:1": {
+   "he": "<b>מהו לראות כתמין בלילה.</b> וקאמר מעשה שראה רבי בלילה וטימא ואח\"כ נמלך להניחו עד הבוקר וראהו וטיהר אמר גדולים הן דברי חכמים וכו' וחזר אמר נניחו עוד עד הלילה וראה והנה הוא טיהר כלומר שחזר ודיהא ביותר ואמר לא אני הוא שטעיתי בתחילה אלא הוא הוא שהולך ודיהא שהרי עכשיו בלילה ג\"כ מראה טהור לו:",
+   "h": "ab0e0974",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>May one see stains at night?</b> – And he relates a case in which Rabbi saw at night and declared impure; afterwards he reconsidered and left it until morning, saw it and declared pure. He said: great are the words of the Sages, etc. Then he said again: let us leave it until night; he saw, and behold, he declared it pure – that is, it had faded further. He said: it was not I who erred at first; rather it is the stain itself that keeps fading, for now at night too it appears pure to me.",
+   "note": ""
+  },
+  "2:7:9:1": {
+   "he": "<b>ראת על הכר.</b> מראה אחת מהו שתהא נאמנת לומר כמראה כזה או כזה ראיתי מגופי ושיהא החכם סומך על זה להורות לה:",
+   "h": "93bcbcd8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She saw on the pillow.</b> – An appearance. Is she trusted to say \"I saw from my body an appearance like this or like this,\" so that the sage may rely on it to rule for her?",
+   "note": ""
+  },
+  "2:7:9:2": {
+   "he": "<b>נאמנת.</b> וכן תני בברייתא כן נאמנת:",
+   "h": "7000d313",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She is trusted.</b> – And so it is taught in a baraita: she is trusted.",
+   "note": ""
+  },
+  "2:7:9:3": {
+   "he": "<b>כן תהא מראה מראות נגעים.</b> שיראה להכהן דוגמת מראה כזה אם הוא טמא או טהור:",
+   "h": "223f1aa6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So she would show the appearances of skin afflictions.</b> – That she would show the kohen an example of such an appearance, [to rule] whether it is impure or pure.",
+   "note": ""
+  },
+  "2:7:9:4": {
+   "he": "<b>ת\"ל והובא וגו'.</b> שצריך שיביא הנגע בעצמה ולהראות לכהן ולא מדוגמת המראה וגזירת הכתוב הוא:",
+   "h": "f2359e68",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Scripture says: \"and he shall be brought, etc.\" (Leviticus 13:2, 13:9).</b> – That she must bring the affliction itself and show it to the kohen, and not by an example of the appearance; it is a decree of Scripture.",
+   "note": ""
+  },
+  "2:7:9:5": {
+   "he": "הדרן עלך כל היד",
+   "h": "6870493f",
+   "temple": "",
+   "note_required": false,
+   "en": "We return to you, chapter \"Every hand.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}

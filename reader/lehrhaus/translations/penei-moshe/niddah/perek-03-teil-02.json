@@ -1,0 +1,724 @@
+{
+ "work": "penei-moshe",
+ "masechet": "niddah",
+ "perek": 3,
+ "teil": 2,
+ "template": {
+  "stand": "e9c5ac19",
+  "created": "2026-12-22",
+  "halakhot": [
+   "3:4",
+   "3:5"
+  ],
+  "comments": 87,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Niddah",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "3:4:1:1": {
+   "he": "מתני' <b>סנדל.</b> הוא חתיכת בשר עשויה כדמות לשון של שור ומפני שיש לה צורת הסנדל קורין לה סנדל ואין סנדל בלא ולד אחר עמו ובשביל הסנדל תשב לזכר ולנקיבה דספק זכר ספק נקבה הוא ואם הולד האחר שעמו נקבה אין הסנדל לא מעלה ולא מוריד ולא תשב אלא לנקיבה בימי טומאה וימי טהרה שאפילו הוא זכר הואיל ונקבה בהדיה לא בצירי ימי טומאה וימי טהרה דנקבה שהרי של זכר מובלעין בתוך של נקבה וכי איצטריך תשב לזכר ולנקבה כגון שהולד השני זכר דיהבינן לה חומרת טומאה דנקבה בשביל הסנדל וימי טוהר לזכר לחומרא דשמא גם הסנדל זכר הוא:",
+   "h": "3bfb49cf",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>A <i>sandal</i>.</b> – It is a piece of flesh shaped like the tongue of an ox; because it has the form of a sandal they call it <i>sandal</i>. There is no <i>sandal</i> without another child with it. Because of the <i>sandal</i> she observes for a male and for a female, since it is possibly male, possibly female. If the other child with it is female, the <i>sandal</i> neither adds nor detracts, and she observes only for a female in the days of impurity and the days of purity; for even if it is male, since there is a female with it, the days of impurity and days of purity of a female are not reduced, as those of a male are swallowed up within those of a female. The ruling \"she observes for a male and for a female\" is needed where the second child is male: we impose on her the stringency of a female's impurity because of the <i>sandal</i>, and the days of purity of a male as a stringency, for perhaps the <i>sandal</i> too is male.",
+   "note": ""
+  },
+  "3:4:1:2": {
+   "he": "<b>או שיליא.</b> כמין חותל וקרום שהולד מונח בתוכה ומתחלתה היא דומה לחוט של ערב והולכת ומרווחת וחלולה כחצוצרות ואין שיליא פחותה מטפח:",
+   "h": "334943da",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Or an afterbirth.</b> – A kind of wrapping and membrane in which the fetus lies. At first it resembles a thread of the woof, and it goes on widening and is hollow like a trumpet. An afterbirth is not less than a handbreadth.",
+   "note": ""
+  },
+  "3:4:1:3": {
+   "he": "<b>הבית טמא.</b> משום אהל המת לפי שאין שליא בלא ולד והוה בה ולד ומת:",
+   "h": "e1377efa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The house is impure.</b> – On account of the tent-impurity of a corpse, since there is no afterbirth without a child; there was a child in it and it died.",
+   "note": ""
+  },
+  "3:4:1:4": {
+   "he": "<b>נימוק הולד.</b> ונעשה דם ונתערב בדם הלידה ובטל ברוב ואין הבית טמא ואין הלכה כרבי שמעון:",
+   "h": "298b64f4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The child dissolved.</b> – And became blood, mixed with the blood of birth, and was nullified in the majority; so the house is not impure. The halakha does not follow Rabbi Shimon.",
+   "note": ""
+  },
+  "3:4:1:5": {
+   "he": "מתני' <b>תשב לזכר ולנקבה.</b> דטומטום ואנדרוגינוס ספק שמא זכר הן שמא נקבה ונותנין לה ימי טומאה דנקבה וימי טוהר דזכר שאין לה דם טוהר אלא משבועיים ועד ארבעים שהן כ\"ו יום:",
+   "h": "4cb65b30",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>She observes for a male and for a female.</b> – For the <i>tumtum</i> and the <i>androginos</i> are doubtful whether they are male or female; we give her the days of impurity of a female and the days of purity of a male, so she has pure blood only from two weeks to forty, which are twenty-six days.",
+   "note": ""
+  },
+  "3:4:2:1": {
+   "he": "גמ' <b>אין סנדל אלא שרצמו חי.</b> אין נעשה סנדל אלא מחמת החי שעברתו אח\"כ ודוחף לזה ורוצפו ועושהו סנדל:",
+   "h": "15d84fb6",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>There is a <i>sandal</i> only when a living [fetus] pressed it.</b> – A <i>sandal</i> is formed only because of the living [fetus] that is conceived afterwards and pushes against it and flattens it, making it a <i>sandal</i>.",
+   "note": ""
+  },
+  "3:4:2:2": {
+   "he": "<b>ואינו יוצא עם החי אלא עם המת.</b> כלומר דרך הולד שהוא יוצא עם הסנדל להיות נפל ואינו מתקיים. לפי שאין הסנדל יוצא עם ולד חי אלא עם המת:",
+   "h": "cbdb5c88",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it does not come out with the living but with the dead.</b> – That is, the child that comes out with the <i>sandal</i> is usually a stillbirth and does not survive, for the <i>sandal</i> does not come out with a living child but with a dead one.",
+   "note": ""
+  },
+  "3:4:2:3": {
+   "he": "<b>התיב ר' בון בר חייה והא תנינן וכו'.</b> לאו אמילתיה דר' בא הא דקאמר שאינו יוצא [אלא] עם המת קאי למיפרך ממתני' עליה שהרי אעפ\"י שאינו יוצא אלא עם המת לק\"מ דהא מפלת ולד גמור ותשב לזכר ולנקיבה וכדפרישית במתני' אלא על הא דמפרש מתני' שאין סנדל בלא ולד מתיב להא דתנינן בעלמא והיינו למה דתנינן בכריתות בפ\"ק המפלת סנדל או שליא וכו' מביאה קרבן ונאכל והיינו דפריך הא ממתני' כדקאמר ר' בא שמענו דולד הוא שיש עמו וא\"כ תיפוק ליה דחייבת בקרבן בשביל ולד האחר:",
+   "h": "378ad6ed",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Bun bar Ḥiyya objected: but we have learned, etc.</b> – This does not refer to Rabbi Ba's statement, to object from the Mishnah to what he says, that it comes out only with the dead; for although it comes out only with the dead, there is no difficulty at all, since she miscarries a complete fetus and observes for a male and for a female, as I explained in the Mishnah. Rather he objects to his explanation of the Mishnah, that there is no <i>sandal</i> without a child, from what we learned elsewhere, namely in Keritot chapter one: \"one who miscarries a <i>sandal</i> or an afterbirth, etc., brings an offering, and it is eaten.\" That is his objection: from the Mishnah, as Rabbi Ba said, we have learned that there is a child with it; if so, it follows anyway that she is liable for an offering on account of the other child.",
+   "note": "The \"offering\" is the sacrifice of a woman after childbirth (<i>korban yoledet</i>): a yearling lamb as a burnt offering and a young pigeon or turtledove as a sin offering, or two birds if she cannot afford the lamb (Leviticus 12:6–8). It is brought at the end of the days of purification – forty days after a boy, eighty after a girl – at the entrance of the Tent of Meeting, that is, in the Temple at the Nikanor Gate, after which she may again eat sacred food and enter the Temple Courtyard. Mishnah Keritot 1:3–4 lists which miscarriages obligate her: among them the <i>sandal</i> and the afterbirth, on which the offering \"is eaten\" – that is, the sin offering is brought as a certain obligation and eaten by the priests, not merely brought out of doubt. The Gemara's question is why the <i>sandal</i> needs to be named at all, if it always comes with a child that already obligates her; the answers below find cases where the offering is owed only because of the <i>sandal</i>."
+  },
+  "3:4:2:4": {
+   "he": "<b>תיפתר שיצא הולד דרך הדופן.</b> דבשביל הוולד אינה חייבת בקרבן דכי תזריע וילדה אמר רחמנא עד שתלד במקום שמזרעת וחייבת בקרבן בשביל הסנדל שיצא דרך רחם:",
+   "h": "2cf745fc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Explain it as when the child came out through the side.</b> – For on account of that child she is not liable for an offering, since the Merciful One said \"if a woman conceives and bears\" (Leviticus 12:2): [only] when she bears through the place from which she conceives. She is liable for an offering on account of the <i>sandal</i>, which came out through the womb.",
+   "note": ""
+  },
+  "3:4:2:5": {
+   "he": "<b>ולד בתוך מלאת.</b> אי נמי שילדה הולד בתוך מלאת שלה שכבר נתחייבה בקרבן על ולד הראשון ועל הולד שבתוך מלאות אינה מביאה קרבן אחר כדאמרינן בפ\"ב דכריתות האשה שילדה ולדות הרבה והשני בתוך ימי מלאת של הראשון מביאה קרבן אחד על הכל והסנדל הוא שיצא לאחר מלאת הימים ומביאה קרבן על הסנדל:",
+   "h": "07bbd2dd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The child within the completion [of her days].</b> – Alternatively, she bore the child within her days of completion, having already become liable for an offering for the first child; for the child within the days of completion she does not bring another offering, as we say in Keritot chapter two: a woman who bore many children, the second within the days of completion of the first, brings one offering for all. The <i>sandal</i> came out after the days of completion, and she brings an offering for the <i>sandal</i>.",
+   "note": ""
+  },
+  "3:4:2:6": {
+   "he": "<b>ולד עד שלא נתגיירה.</b> אי נמי שיצא הולד עד שלא נתגיירה ומשנתגיירה יצא הסנדל ונולד דמביאה קרבן על הסנדל:",
+   "h": "3e3fad52",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The child before she converted.</b> – Alternatively, the child came out before she converted, and after she converted the <i>sandal</i> came out and was born; she brings an offering for the <i>sandal</i>.",
+   "note": ""
+  },
+  "3:4:2:7": {
+   "he": "<b>ואפי' תימר.</b> ודחי לה הש\"ס להא דרב הונא דלא היא דאפי' תימא זה וזה וכו' דתיפתר שיצא הולד תחילה והפרישה בשבילו קרבן ולא הספיקה להביא הקרבן לאחר ימי מלאת עד שיצא הסנדל מקודם בתוך ימי מלאת שנדחה קרבן הראשון שהפרישה על הולד שהרי עכשיו קרבן אחד הוא מביאה על שניהן וצריכה להפריש קרבן אחר שיעלה לה לשניהן ונמצאת שזו מביאה קרבן מחמת הסנדל:",
+   "h": "792511ac",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And even if you say.</b> – The Talmud sets aside this [explanation] of Rav Huna: not so, for even if you say both [came out through the womb], etc. – explain it as when the child came out first and she set aside an offering for it, and before she managed to bring the offering after the days of completion, the <i>sandal</i> came out, within the days of completion. The first offering, which she set aside for the child, is thereby set aside, for now she brings one offering for both, and she must set aside another offering that will count for both. It turns out that she brings an offering on account of the <i>sandal</i>.",
+   "note": ""
+  },
+  "3:4:3:1": {
+   "he": "<b>לסנדל דג שבים.</b> יש דג בים ושמו סנדל:",
+   "h": "a4730d9f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like the <i>sandal</i>, a fish of the sea.</b> – There is a fish in the sea called <i>sandal</i>.",
+   "note": ""
+  },
+  "3:4:3:2": {
+   "he": "<b>נמנו עליו רבותינו.</b> על הסנדל ואמרו והוא שיש בו מצורת אדם:",
+   "h": "4e2450fb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Our masters voted on it.</b> – On the <i>sandal</i>, and said: provided it has something of human form.",
+   "note": ""
+  },
+  "3:4:3:3": {
+   "he": "<b>בגיטין.</b> בהא דתנן בפ' מי שאחזו אם לא באתי מכאן ועד י\"ב חדש ומת בתוך י\"ב חדש אינו גט ותני עלה בתוספתא פ\"ה דגיטין ורבותינו התירו לה להנשא משום דס\"ל כר' יוסי דאמר זמנו של שטר מוכיח עליו ואע\"ג דלא אמר מעכשיו ה\"ז כאומר מעכשיו והוי גט:",
+   "h": "70fad7a8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In divorces.</b> – In what we learned in the chapter \"One who was seized\" (Gittin 7:3): \"If I do not come from now until twelve months,\" and he died within the twelve months, it is not a divorce. And it is taught on it in the Tosefta, Gittin chapter five: \"And our masters permitted her to remarry,\" because they hold like Rabbi Yose, who said that the date of a document proves its intent; although he did not say \"from now,\" it is as if he said \"from now,\" and it is a divorce.",
+   "note": ""
+  },
+  "3:4:3:4": {
+   "he": "<b>בשמן.</b> לעיל בפ' אין מעמידין ר' ובית דינו התירו בשמן של נכרים וגרסינן להא שם בהל' ח':",
+   "h": "84772f8c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In oil.</b> – Above in the chapter \"One may not stand [cattle]\" (Avodah Zarah chapter two), Rabbi and his court permitted the oil of gentiles; and we read this there in halakha eight.",
+   "note": ""
+  },
+  "3:4:3:5": {
+   "he": "<b>ויקראו לו ב\"ד שריא.</b> דהא כל ב\"ד דשרו ג' דברים קורין אותן בי דינא שריא וה\"נ האיכא ג' דברים:",
+   "h": "3976c1ed",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And let them call it a permitting court.</b> – For any court that permitted three things is called \"a permitting court,\" and here too there are three things.",
+   "note": ""
+  },
+  "3:4:3:6": {
+   "he": "<b>בית דינו חלוק עליו בגיטין.</b> ולא הסכימו עמו כדאמרינן בפ' מי שאחזו ולא הוי ג' דברים:",
+   "h": "1b636fa9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His court disagreed with him about divorces.</b> – And did not agree with him, as we say in the chapter \"One who was seized\"; so there are not three things.",
+   "note": ""
+  },
+  "3:4:3:7": {
+   "he": "<b>ר' ינאי צווח.</b> על זה שאמרו והוא שיהא בו מצורת אדם ואמר טיהרתם את הוולדות:",
+   "h": "184fb7e5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yannai cried out.</b> – Against what they said, \"provided it has something of human form,\" and said: you have declared the women who give birth pure!",
+   "note": ""
+  },
+  "3:4:3:8": {
+   "he": "<b>מעדותו של ר' חנניא.</b> מבית חורן נשנית משנה זו שהוא אמר שנמנו ואמרו סנדל צריך שיהא בו מצורת אדם וכלומר דלא חיישינן להא דיחידאה היא:",
+   "h": "ee1d9de7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From the testimony of Rabbi Ḥanina.</b> – Of Beit Ḥoron this teaching was taught, for he said that they voted and said a <i>sandal</i> must have something of human form; that is, we are not concerned about it, for it is an individual's [view].",
+   "note": ""
+  },
+  "3:4:3:9": {
+   "he": "<b>כהדא.</b> וכך שמענו מר' זעירא דאמר אם מעדותו של ר' חוניא היא שפיר הויא דר' חנינא צווח ג\"כ עלה וקאמר טיהרתם את הוולדות:",
+   "h": "e8bc2544",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like this.</b> – And so we have heard from Rabbi Ze'ira, who said: if it is from the testimony of Rabbi Ḥunya, it is well, for Rabbi Ḥanina also cried out against it and said: you have declared the women who give birth pure!",
+   "note": ""
+  },
+  "3:4:4:1": {
+   "he": "<b>וראשה תפוח.</b> נפוח ועב כתורמוס:",
+   "h": "361d4e95",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And its head is swollen.</b> – Puffed up and thick like a lupine.",
+   "note": ""
+  },
+  "3:4:5:1": {
+   "he": "<b>שליא שיצתה מקצתה היום ומקצתה למחר.</b> מאימתי מונין לה ימי טומאה וימי טהרה:",
+   "h": "c33eee07",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>An afterbirth that came out partly today and partly tomorrow.</b> – From when does one count for her the days of impurity and the days of purity?",
+   "note": ""
+  },
+  "3:4:5:2": {
+   "he": "<b>אם לדם טוהר מונין מיום הראשון.</b> ואם ראתה ביום ל\"ד ליום הראשון דם טמא הוא ולדם טמא מיום השני הוא דמונה ועד שבועיים מיום השני דם טמא הוא וכמו דתנן במתני' נותנין עליה חומרי זכר וחומרי נקבה וה\"נ לחומרא אזלינן:",
+   "h": "a4af027e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If for pure blood, one counts from the first day.</b> – If she saw on the thirty-fourth day from the first day, it is impure blood; and for impure blood one counts from the second day, and until two weeks from the second day it is impure blood. As we learned in the Mishnah, we impose on her the stringencies of a male and the stringencies of a female; here too we go by the stringency.",
+   "note": ""
+  },
+  "3:4:5:3": {
+   "he": "<b>הדא דאת אמר.</b> דאזלינן לחומרא מספק בשלא יצא עמה ולד אלא שנמחה הוא ולפיכך מספקא לן שמא רוב מיחוי הולד הוא שיצא עם אותה מקצת ולא ידעינן אימת ולחומרא:",
+   "h": "f1066ab2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What you say.</b> – That we go by the stringency out of doubt, is where no child came out with it, but it dissolved; therefore we are in doubt whether perhaps most of the dissolved child came out with that part, and we do not know when, so [we rule] stringently.",
+   "note": ""
+  },
+  "3:4:5:4": {
+   "he": "<b>אבל אם יצא עמה ולד.</b> לא חיישינן שמא השליא היא מולד אחר ואותו הולד נימוח אלא תלינן השליא בולד שיצא עמה ומאימת שיצא הולד מונין להכל בין לדם טמא ובין לדם טהור:",
+   "h": "b4201170",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But if a child came out with it.</b> – We are not concerned that perhaps the afterbirth is from another child and that child dissolved; rather we attribute the afterbirth to the child that came out with it, and from when the child came out we count everything, both for impure blood and for pure blood.",
+   "note": ""
+  },
+  "3:4:6:1": {
+   "he": "<b>בדבר שאינו ולד.</b> כגון דמות בהמה חיה ועוף אם תולין השליא בהן או חוששין לולד אחר:",
+   "h": "4afa186b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To something that is not a child.</b> – Such as the likeness of a domestic animal, wild animal or bird: whether one attributes the afterbirth to them or is concerned about another child.",
+   "note": ""
+  },
+  "3:4:6:2": {
+   "he": "<b>אין שונין דבר שאי אפשר.</b> שדבר שאינו הוא להיות השליא קשורה לו:",
+   "h": "923acbb1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One does not teach something impossible.</b> – For it is something that does not happen, that the afterbirth be attached to it.",
+   "note": ""
+  },
+  "3:4:6:3": {
+   "he": "<b>תנא ר' חנין.</b> ברייתא דתני שמואל דקשורה לו תולין אותה בו:",
+   "h": "9dd55104",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥanin taught.</b> – A baraita, taught by Shmuel, that when it is attached to it one attributes it to it.",
+   "note": ""
+  },
+  "3:4:6:4": {
+   "he": "<b>מהו לתלות שליא בנפלים.</b> ואין חוששין לולד אחר:",
+   "h": "ae7364c2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>May one attribute an afterbirth to stillbirths?</b> – And not be concerned about another child.",
+   "note": ""
+  },
+  "3:4:6:5": {
+   "he": "<b>אמרין ליה.</b> כשם שתולין שליא בולד קיימת כך תולין שליא בנפלים:",
+   "h": "77c816de",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They said to him.</b> – Just as one attributes an afterbirth to a viable child, so one attributes an afterbirth to stillbirths.",
+   "note": ""
+  },
+  "3:4:6:6": {
+   "he": "<b>וקלסון שמואל דאינון אמרין כשיטתיה דר' בון.</b> דאמר כן:",
+   "h": "6128ca5f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Shmuel praised them, for they spoke according to Rabbi Bun's approach.</b> – Who said so.",
+   "note": ""
+  },
+  "3:4:6:7": {
+   "he": "<b>תנא ר' חנן.</b> ברייתא בשם שמואל דאיהו ס\"ל דאין תולין שליא בנפלים לפי שאין השליא פורשת ממנו עד שיגמר הולד ואם מנפל זה היא היתה נמצאת קשורה בו והלכך חוששין לולד אחר:",
+   "h": "ec3ca1e3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥanan taught.</b> – A baraita in the name of Shmuel, who holds that one does not attribute an afterbirth to stillbirths, because the afterbirth does not separate from it until the child is completed; if it were from this stillbirth, it would be found attached to it. Therefore we are concerned about another child.",
+   "note": ""
+  },
+  "3:4:6:8": {
+   "he": "<b>ר' זעירא בשם דרבנן.</b> מקשה הן דאת אמרת תולין שליא בולד של קיימא ואין חוששין לולד אחר וטעמא לפי שאין אשה מתעברת וחוזרת ומתעברת מעתה ויתלו אותה אף בנפלים שאין האשה מפלת וחוזרת ומפלת שהרי אם אינה חוזרת ומתעברת לא תחזור ותפיל ואמאי חיישת לולד אחר:",
+   "h": "abcac502",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ze'ira in the name of the Rabbis.</b> – Objects: what you say, that one attributes an afterbirth to a viable child and is not concerned about another child – the reason being that a woman does not conceive and conceive again – if so, let one attribute it also to stillbirths, for a woman does not miscarry and miscarry again: if she does not conceive again, she will not miscarry again. So why are you concerned about another child?",
+   "note": ""
+  },
+  "3:4:6:9": {
+   "he": "<b>אני אומר.</b> ומשני היינו טעמא בנפלים לפי שאני אומר עיברה תאומים ונימוקה שלייתו של שפיר משפירה של שלייתה כלומר נימוק שליא אחת משל ולד אחר והלך לו ואין אנו תולין שליא זו בשפיר זה הנפל שלפנינו משום דאמרינן דכן נמי נימוק משפירה של שלייתה זו והשפיר שלפנינו נימוק השליא שלו והשליא שלפנינו נימוק השפיר שלו והרי יש כאן שתי ולדות והדין הוא דנותנין עליה חומר שתי ולדות דאם זה זכר הוא חוששין אנו דילמא האי שפיר דההיא שליא נקבה הוה ותשב לזכר ולנקבה וטעמא דחוששין אנו בנפלים כן משום הא דאמרן לעיל שאין הדרך השליא פורשת ממנו עד שיגמור אבל בולד קיימא תולין בו ואין חוששין לולד אחר:",
+   "h": "44f4c2e9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I say.</b> – He answers: this is the reason with stillbirths, because I say she conceived twins, and the afterbirth of [one] sac dissolved, and the sac of [the other] afterbirth [dissolved]. That is, one afterbirth of another child dissolved and went away; and we do not attribute this afterbirth to this sac, the stillbirth before us, because we say that likewise the sac of this afterbirth dissolved. The sac before us – its afterbirth dissolved; and the afterbirth before us – its sac dissolved. So there are two children here, and the law is that we impose on her the stringency of two children: if this one is male, we are concerned that perhaps the sac of that afterbirth was female, and she observes for a male and for a female. The reason we are concerned so with stillbirths is what we said above, that the afterbirth does not normally separate from it until it is completed; but with a viable child we attribute it to it and are not concerned about another child.",
+   "note": ""
+  },
+  "3:4:6:10": {
+   "he": "<b>מאן דאמר הדא אמר הדא ואינון פליגין הדא על הדא.</b> דהא כיון דאמר תולין שליא בולד עד שלשה ימים משמע אבל לאחר שלשה ימים אין תולין בולד זה וחוששין עוד לולד אחר ואם כן קשיא הא דאמר אין הולד משתהא לאחר חבירו ג' ימים דאם אינו משתהא כל כך אמאי חיישת לולד אחר:",
+   "h": "c33c59af",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The one who said this said that, and they contradict each other.</b> – For since he said that one attributes an afterbirth to a child up to three days, it implies that after three days one does not attribute it to this child and is still concerned about another child. If so, what he said – that a child does not linger after its fellow three days – is difficult: if it does not linger so long, why are you concerned about another child?",
+   "note": ""
+  },
+  "3:4:6:11": {
+   "he": "<b>אוקמה רב יהודה בשם רב.</b> תירצה בשמו דה\"ק דהא דתולין שליא בולד עד ג' ימים בשיצא הולד תחילה וכדמסיק ואזיל לאפוקי אם יצאת השליא תחילה אין תולין בולד שאח\"כ אלא חוששין לולד אחר ונימוח בשליא ודינה כהמפלת שליא ותשב לזכר ולנקבה:",
+   "h": "ede5cbd6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rav Yehuda established it in the name of Rav.</b> – He resolved it in his name, meaning this: one attributes an afterbirth to a child up to three days when the child came out first, as he goes on to conclude; excluding where the afterbirth came out first, then one does not attribute it to the child that came afterwards, but is concerned about another child that dissolved in the afterbirth. Its law is like one who miscarries an afterbirth: she observes for a male and for a female.",
+   "note": ""
+  },
+  "3:4:6:12": {
+   "he": "<b>והן דאת אמר אין הולד משתהא לאחר חבירו שלשה ימים בשיצא השליא תחילה.</b> כצ\"ל וכדאמרן דאם השליא יצאת תחלה אין תולין שליא זו בולד שאח\"כ לפי שאם הוא בן קיימא אין הולד משתהא אחר חבירו ג' ימים והלכך חוששין שמא נימוק הולד של שליא:",
+   "h": "fa68cb6c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And what you say, a child does not linger after its fellow three days, is when the afterbirth came out first.</b> – So should one read, as we said: if the afterbirth came out first, one does not attribute this afterbirth to the child that came afterwards, because if it is viable, a child does not linger after its fellow three days; therefore we are concerned that perhaps the afterbirth's child dissolved.",
+   "note": ""
+  },
+  "3:4:6:13": {
+   "he": "<b>ויאות.</b> שפיר הוא הכי כדקאמרת דכשיצא הולד תחילה הוא דתולין השליא בו:",
+   "h": "be528ea7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And rightly so.</b> – It is well as you say, that when the child came out first one attributes the afterbirth to it.",
+   "note": ""
+  },
+  "3:4:6:14": {
+   "he": "<b>דאילין להטייא נפקין קדמאי.</b> להטייא מל' לוהטים בנ\"א כלו' שכן דרך של הולד שיש בו חיות לוהט וקורע השליא וממהר לצאת והשליא מתעכב:",
+   "h": "0ad81f91",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For these, being lively, come out first.</b> – <i>Lahataya</i>, from the expression \"those that are aflame (<i>lohatim</i>)\"; that is, it is the way of a child with vitality to be vigorous, tear the afterbirth and hurry to come out, while the afterbirth lags behind.",
+   "note": ""
+  },
+  "3:4:6:15": {
+   "he": "<b>א\"ר יוסי בר' בון.</b> מוסיף עוד בטעמ' שכן דרך מה שנפתח לגדול נפתח הוא לקטן אבל נפתח לקטן לא נפתח לגדול והלכך דוקא יצא הולד תחילה תולין השליא בו ולפי שנגררת אחר הולד שגדול ממנה אבל לא כשיצאת השליא בתחילה שהנפתח לקטן לא נפתח לגדול ואין הולד נמשך אחר השליא וחוששין בשליא לולד אחר:",
+   "h": "2d66f810",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose son of Rabbi Bun said.</b> – He adds a further reason: what is opened for the large is opened for the small, but what is opened for the small is not opened for the large. Therefore only when the child came out first does one attribute the afterbirth to it, since it is drawn after the child, which is larger than it; but not when the afterbirth came out first, for what is opened for the small is not opened for the large, and the child is not drawn after the afterbirth, so with the afterbirth we are concerned about another child.",
+   "note": ""
+  },
+  "3:4:7:1": {
+   "he": "<b>דרבי שמעון היא.</b> הא דאמרי' דחיישי' בשליא שמא נימוק הולד שלה כסברת ר\"ש במתני' היא וכלומר דבהא כ\"ע מודים דחיישינן לנימוק ומיהו בטומאת הבית פליגי כדלקמן ובטומאת לידה מודה נמי ר\"ש כדאמר ר' יוחנן לקמיה מודה ר\"ש שהוא מוציא את אמו ימי לידה לטמא אותה:",
+   "h": "57d62497",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is Rabbi Shimon's [view].</b> – What we said, that we are concerned with an afterbirth that perhaps its child dissolved, follows Rabbi Shimon's reasoning in the Mishnah. That is, on this all agree that we are concerned about dissolution; but they disagree about the impurity of the house, as below. Regarding the impurity of birth Rabbi Shimon also agrees, as Rabbi Yoḥanan says next: Rabbi Shimon agrees that it puts its mother into the days of birth, to make her impure.",
+   "note": ""
+  },
+  "3:4:7:2": {
+   "he": "<b>מעתה יהא הבית טמא.</b> לר\"ש ואמאי פליג ר\"ש בהא הא מודה הוא דכולד חשבינן ליה לטומאת לידה:",
+   "h": "af3d91a0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If so, let the house be impure.</b> – According to Rabbi Shimon. Why does Rabbi Shimon disagree about this, when he agrees that we regard it as a child for the impurity of birth?",
+   "note": ""
+  },
+  "3:4:7:3": {
+   "he": "<b>תיפתר שיצא כל שהוא נימוק.</b> שנראה שנימוק כל שהוא והלכך לענין טומאה ס\"ל דאינו מטמא הבית משום דלא הוי שלם ונתבטל כדמסיק לטעמיה לקמן אבל לענין לידה מודה הוא שאפי' נימוק כולו טמאה דכתיב אשה כי תזריע וילדה אפי' לא ילדה אלא כעין שהזריעה טמאה לידה:",
+   "h": "64e98417",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Explain it as when it came out slightly dissolved.</b> – That it appears to have dissolved somewhat. Therefore, regarding impurity he holds that it does not make the house impure, because it is not whole and has been nullified, as he concludes for his reason below. But regarding birth he agrees that even if it dissolved entirely she is impure, for it is written \"if a woman conceives and bears\" (Leviticus 12:2): even if she bore only the like of what she conceived, she is impure with the impurity of birth.",
+   "note": ""
+  },
+  "3:4:7:4": {
+   "he": "<b>במוציא את הספל.</b> שהולד זה מונח בתוכו והוציאו מבית הפנימי לחיצון שהבית החיצון טהור:",
+   "h": "69f48773",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who takes out the bowl.</b> – In which this child lies, and took it out from the inner room to the outer; the outer room is pure.",
+   "note": ""
+  },
+  "3:4:7:5": {
+   "he": "<b>אמרו לו.</b> הן בזה אנו מודים מפני שהוא כטרוף דהואיל וטלטלוהו נימוק ובטל הוא:",
+   "h": "39358c07",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They said to him.</b> – In this we agree, because it is as though shaken up: since they moved it, it dissolved and is nullified.",
+   "note": ""
+  },
+  "3:4:7:6": {
+   "he": "<b>אמר להן אף זה כטרוף הוא.</b> אף אם הוא בבית הפנימי טרוף ובטל הוא:",
+   "h": "a589747e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to them: this too is as though shaken up.</b> – Even if it is in the inner room it is shaken up and nullified.",
+   "note": ""
+  },
+  "3:4:7:7": {
+   "he": "<b>כלים שהיו שם בשעת יציאה מה הן.</b> אליבא דר\"ש קמיבעי לה ובשעת יציאת הולד מאמו הוא דמספקא ליה וכלומר למאי דקאמר ר\"ש דאף בבית הפנימי טרוף הוא אם הוי כמו בבית החצון אליבא דחכמים דטעמייהו דמטהרי מפני שעל ידי הטילטול נימוק והולך לו וה\"נ לר\"ש בבית הפנימי שנימוק והולך ובהא פליגי דלדידיה אף אם לא טילטלוהו להוציאו לבית אחר נימוק מעצמו הוא וא\"כ לא מטהר הכלים של בית הפנימי אלא אותן שהיו שם אחר שיצא הולד ממעי אמו אבל אותן הכלים שהיו שם בשעת יציאתו ממעי אמו איכא למימר דגם לר' שמעון טמאין דאכתי לא נימק כולו או דילמא אפי' אותן הכלים מטהר רבי שמעון:",
+   "h": "5ffc28e9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What of the vessels that were there at the time of emergence?</b> – He asks according to Rabbi Shimon, and his doubt concerns the moment the child emerges from its mother. That is, according to what Rabbi Shimon says, that even in the inner room it is shaken up: is it like the outer room according to the Sages, whose reason for declaring pure is that through the moving it goes on dissolving? So too according to Rabbi Shimon in the inner room it goes on dissolving. They disagree in this: according to him, even if they did not move it to take it out to another room, it dissolves by itself. If so, he declares pure the vessels of the inner room only those that were there after the child emerged from its mother's womb; but those vessels that were there at the moment it emerged from its mother's womb – one may say that even according to Rabbi Shimon they are impure, for it had not yet entirely dissolved. Or perhaps Rabbi Shimon declares even those vessels pure?",
+   "note": ""
+  },
+  "3:4:7:8": {
+   "he": "<b>נישמעינה מן הדא דתנינן תמן.</b> בפ\"ג דבכורות:",
+   "h": "509132ce",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us learn it from what we learned there.</b> – In chapter three of Bekhorot.",
+   "note": ""
+  },
+  "3:4:7:9": {
+   "he": "<b>בהמה גסה ששפעה חררת דם.</b> שלא ילדה מעולם ושפעת כמו חררת דם:",
+   "h": "8a0b2844",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A large animal that discharged a clot of blood.</b> – That had never given birth, and discharged something like a clot of blood.",
+   "note": ""
+  },
+  "3:4:7:10": {
+   "he": "<b>הרי זה תיקבר.</b> דמיחוי של בכור הוא:",
+   "h": "b047d012",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This shall be buried.</b> – For it is the dissolution of a firstborn.",
+   "note": ""
+  },
+  "3:4:7:11": {
+   "he": "<b>ונפטרה מן הבכורה.</b> שאם תלד עוד אין הולד לכהן:",
+   "h": "ea6f9a2b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And she is exempt from the firstborn law.</b> – For if she gives birth again, the offspring does not go to the kohen.",
+   "note": ""
+  },
+  "3:4:7:12": {
+   "he": "<b>ותני עלה.</b> בתוספתא פ\"ב דבכורות אותה החררה אינה מטמאה במשא:",
+   "h": "a99a2d90",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is taught on it.</b> – In the Tosefta, Bekhorot chapter two: that clot does not make impure by carrying.",
+   "note": ""
+  },
+  "3:4:7:13": {
+   "he": "<b>אמר ר' יוחנן.</b> ואמר ר' יוחנן לפרש הטעם דאינה מטמאה במשא אף על גב דמחשבינן לה כולד לפטור להבא אחריה מבכורה משום דר\"ש ור\"א בן יעקב אמרו דבר אחד דסבירא להו דמיחוי הולד נתבטל ברוב בדם הלידה והיינו נמי טעמיה דר\"ש במתני' דמטהר את הבית:",
+   "h": "5ba1fa77",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yoḥanan said.</b> – Rabbi Yoḥanan said, to explain the reason that it does not make impure by carrying even though we regard it as offspring to exempt the one born after it from firstborn status: because Rabbi Shimon and Rabbi Eliezer ben Yaakov said one thing, holding that the dissolved fetus is nullified in the majority of the birth blood. And that is also Rabbi Shimon's reason in the Mishnah for declaring the house pure.",
+   "note": ""
+  },
+  "3:4:7:14": {
+   "he": "<b>הדא אמרה.</b> דאפי' כלים שהיו שם בבית בשעת יציאה של הולד ממעי אמו טהורין הן לר\"ש דכיון דטעמיה משום ביטול ברוב הוא אע\"ג דאכתי לא נימוק כולו בשעת יציאה מכל מקום בטל ברוב הוא לעולם אפי' בשעת הלידה:",
+   "h": "b132800d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This says.</b> – That even the vessels that were in the house at the moment the child emerged from its mother's womb are pure according to Rabbi Shimon. For since his reason is nullification in the majority, although it had not yet entirely dissolved at the moment of emergence, it is in any case always nullified in the majority, even at the time of birth.",
+   "note": ""
+  },
+  "3:5:1:1": {
+   "he": "<b>טומטום וזכר אנדרוגינוס וזכר.</b> כגון שילדה תאומים אחד טומטום או אנדרוגינוס והאחד זכר ודאי:",
+   "h": "de90ea91",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A <i>tumtum</i> and a male, an <i>androginos</i> and a male.</b> – For example, she bore twins: one a <i>tumtum</i> or an <i>androginos</i>, and the other certainly male.",
+   "note": ""
+  },
+  "3:5:1:2": {
+   "he": "<b>תשב לזכר ולנקבה.</b> ולא אמרינן מדהאי זכר ודאי האי נמי זכר:",
+   "h": "98c7fed3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She observes for a male and for a female.</b> – We do not say that since this one is certainly male, that one too is male.",
+   "note": ""
+  },
+  "3:5:1:3": {
+   "he": "<b>תשב לנקבה בלבד.</b> שאפי' הוי טומטום זכר בתר הנקבה אזלינן דכל ימי זכר בין לטומאה בין לטהרה מובלעים הן בתוך של נקבה:",
+   "h": "8d8226b8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She observes for a female only.</b> – For even if the <i>tumtum</i> is male, we follow the female, since all the days of a male, whether of impurity or of purity, are swallowed up within those of a female.",
+   "note": ""
+  },
+  "3:5:1:4": {
+   "he": "<b>מחותך.</b> שנחתך הולד במעיה ויצא אבר אבר:",
+   "h": "7d12b1af",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Cut up.</b> – The fetus was cut up in her womb and came out limb by limb.",
+   "note": ""
+  },
+  "3:5:1:5": {
+   "he": "<b>ומסורס.</b> או שיצא מסורס דרך מרגלותיו ולשון היפוך הוא כמו סרס המקרא ודרשהו:",
+   "h": "bf0e53a9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Or reversed.</b> – Or it came out reversed, by its feet. The word means inversion, as in \"reverse the verse and interpret it.\"",
+   "note": ""
+  },
+  "3:5:1:6": {
+   "he": "<b>משיצא רובו הרי הוא כילוד.</b> וכן ראשו כרובו ומשיצא ראשו כולו כאחת הרי הוא כילוד:",
+   "h": "40277fd3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Once most of it has come out, it is as though born.</b> – And likewise its head is like most of it: once its whole head has come out at once, it is as though born.",
+   "note": ""
+  },
+  "3:5:1:7": {
+   "he": "<b>פדחתו.</b> מצחו:",
+   "h": "2545a25a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Its forehead.</b> – Its brow.",
+   "note": ""
+  },
+  "3:5:1:8": {
+   "he": "<b>ואין ידוע מה הוא.</b> אם זכר אם נקבה וכגון שהיתה בחזקת מעוברת ועברה בנהר והפילה וכיוצא בזה הרי זו בחזקת שהפילה ולד ותשב לזכר ולנקבה:",
+   "h": "ec09cbb9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is not known what it is.</b> – Whether male or female; for example, she was presumed pregnant, crossed a river and miscarried, and the like. She is presumed to have miscarried a child, and she observes for a male and for a female.",
+   "note": ""
+  },
+  "3:5:1:9": {
+   "he": "<b>אין ידוע אם ולד הוא.</b> כגון שלא היתה בחזקת מעוברת והפילה ואין ידוע מה הפילה וספק יולדת היא:",
+   "h": "6eb7716f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is not known whether it was a child.</b> – For example, she was not presumed pregnant, miscarried, and it is not known what she miscarried; she is doubtfully a woman who gave birth.",
+   "note": ""
+  },
+  "3:5:1:10": {
+   "he": "<b>תשב לזכר ולנקבה ולנדה.</b> כלומר נותנין לה ימי טומאה דנקבה ואין לה דם טוהר כלל שהרי ספק נדה היא ואם כן לענין מאי הוזכר כאן זכר לענין קלקול מניינה שאם תראה יום ארבעי' ואחד אף על פי שראתה ביום שלשים וארבעה הרי זה ספק נדה דשמא יולדת היתה וראיית יום ארבעה ושלשים היה בימי טוהר ועכשיו תחילת נדה היא ואסורה לבעלה עד יום ארבעים ושמנה וכן הראייה של יום ארבעה ושלשים מחזקינן לה בספק נדה דהא אין לה ימי טוהר כלל וכן לענין נקבה שאם תראה ביום שמנים ואחד אע\"פ שראתה ביום ארבעה ושבעים ה\"ז ספק נדה דשמא ראיית יום ע\"ד היה בימי טוהר ועכשיו היא תחילת נדה ואסורה לבעלה עד יום פ\"ח וכן ראיית יום ע\"ד ספק נדה היא שאין לה ימי טוהר כלל:",
+   "h": "ee951381",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She observes for a male, for a female, and for a niddah.</b> – That is, we give her the days of impurity of a female, and she has no pure blood at all, for she is doubtfully a niddah. If so, in what respect is \"male\" mentioned here? With respect to the spoiling of her count: if she sees on the forty-first day, even though she saw on the thirty-fourth day, it is a doubtful niddah; for perhaps she gave birth, and the seeing of the thirty-fourth day was within the days of purity, and now is the beginning of niddah, and she is forbidden to her husband until the forty-eighth day. Likewise we treat the seeing of the thirty-fourth day as a doubtful niddah, for she has no days of purity at all. And likewise with respect to a female: if she sees on the eighty-first day, even though she saw on the seventy-fourth day, it is a doubtful niddah; for perhaps the seeing of the seventy-fourth day was within the days of purity, and now is the beginning of niddah, and she is forbidden to her husband until the eighty-eighth day. And likewise the seeing of the seventy-fourth day is a doubtful niddah, for she has no days of purity at all.",
+   "note": ""
+  },
+  "3:5:1:11": {
+   "he": "<b>המפלת ליום ארבעים.</b> לטבילתה אינה חוששת לולד. שאין צורת הולד נגמרת בפחות מארבעים יום שלימים:",
+   "h": "6b54bf40",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who miscarries on the fortieth day.</b> – After her immersion, she need not be concerned about a child, for the form of the fetus is not completed in less than forty full days.",
+   "note": ""
+  },
+  "3:5:1:12": {
+   "he": "<b>ליום ארבעים ואחד.</b> ה\"ז ספק יולדת ותשב לזכר ולנקבה ולנדה דשמא אין כאן ולד וליכא ימי טוהר:",
+   "h": "a4f8cbea",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>On the forty-first day.</b> – She is doubtfully a woman who gave birth, and she observes for a male, for a female and for a niddah, for perhaps there is no child here and there are no days of purity.",
+   "note": ""
+  },
+  "3:5:1:13": {
+   "he": "<b>ר' ישמעאל אומר יום ארבעים ואחד תשב לזכר ולנדה.</b> ימי טומאת לידה דזכר אפי' אינה רואה כגון בלידה יבישתא ואם תראה ספק נדה היא אבל ימי טומאה דנקבה אין לה כדקתני טעמא שיצירת הנקבה לשמנים ואחד ואין הלכה כר' ישמעאל:",
+   "h": "fa937554",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yishmael says: on the forty-first day she observes for a male and for a niddah.</b> – The days of birth impurity of a male, even if she does not see, as in a \"dry birth\"; and if she sees, it is a doubtful niddah. But she does not have the days of impurity of a female, as the reason is taught: the formation of a female is on the eighty-first [day]. The halakha does not follow Rabbi Yishmael.",
+   "note": ""
+  },
+  "3:5:1:14": {
+   "he": "<b>וחכמים אומרים וכו'.</b> חכמים היינו ת\"ק אלא משום דמסתבר טעמיה דר' ישמעאל טפי מדת\"ק הדר רבי ושנאה בלשון חכמים לאשמעינן דהלכה כסתם ראשון ואע\"פ שמחלוקת ר' ישמעאל בצדו:",
+   "h": "0d690eb5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Sages say, etc.</b> – The Sages are the first Tanna; but because Rabbi Yishmael's reason is more plausible than the first Tanna's, Rabbi repeated it and taught it in the language of \"the Sages,\" to teach us that the halakha follows the first anonymous [ruling], even though Rabbi Yishmael's dispute is beside it.",
+   "note": ""
+  },
+  "3:5:2:1": {
+   "he": "גמ' <b>כל הן דתנינן וכו'.</b> כדלעיל בהלכה א':",
+   "h": "a45e2d9c",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Wherever we have learned, etc.</b> – As above in halakha one.",
+   "note": ""
+  },
+  "3:5:2:2": {
+   "he": "<b>וחוששין לזכר.</b> לענין ימי טוהר ולענין טומאה תשב לנקבה דשמא טומטום ואנדרוגינוס נקבה הן:",
+   "h": "fddb0b84",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one is concerned for a male.</b> – With respect to the days of purity; and with respect to impurity she observes for a female, for perhaps the <i>tumtum</i> and the <i>androginos</i> are female.",
+   "note": ""
+  },
+  "3:5:2:3": {
+   "he": "<b>ואין חוששין לזכר.</b> דכיון דאתיליד נקבה בהדייהו אפי' הן זכר הרי מובלעין הן בתוך של נקבה:",
+   "h": "f24f78a1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one is not concerned for a male.</b> – For since a female was born with them, even if they are male, [their days] are swallowed up within those of the female.",
+   "note": ""
+  },
+  "3:5:2:4": {
+   "he": "<b>הדא אמרה ילדה זכר וכו'.</b> כלומר בין שיצא הזכר תחלה ובין שיצאה הנקבה תחלה תשב לנקבה בלבד ולא אמרינן מכיון שיצא הזכר באחרונה הולכין אחריו לימי טוהר אלא מכיון דלידה אחת היא אחר הנקיבה הולכין בין לימי טומאה בין לימי טהרה:",
+   "h": "7d4e0957",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This says: she bore a male, etc.</b> – That is, whether the male came out first or the female came out first, she observes for a female only. We do not say that since the male came out last we follow it for the days of purity; rather, since it is one birth, we follow the female, both for the days of impurity and for the days of purity.",
+   "note": ""
+  },
+  "3:5:3:1": {
+   "he": "<b>מחותך שיצא ראשו מהו.</b> משום דבמתני' קתני משיצא רובו ובעי אם רובו דוקא או לאו דוקא ואפי' ראשו כרובו הוא:",
+   "h": "2c9dff82",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One cut up whose head came out – what [is the law]?</b> – Because the Mishnah teaches \"once most of it has come out,\" and he asks whether \"most of it\" is precise, or not precise and even its head counts as most of it.",
+   "note": ""
+  },
+  "3:5:3:2": {
+   "he": "<b>איתפלגון.</b> פלוגתא היא בזה:",
+   "h": "49b8fab8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They disagree.</b> – It is a dispute.",
+   "note": ""
+  },
+  "3:5:3:3": {
+   "he": "<b>ראשו.</b> מיחשבא כרובו:",
+   "h": "38a0ad9d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Its head.</b> – Is reckoned as most of it.",
+   "note": ""
+  },
+  "3:5:3:4": {
+   "he": "<b>ראשו כאחד מאבריו.</b> ועד שיצא רובו בעינן:",
+   "h": "8111d7cf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Its head is like one of its limbs.</b> – And we require that most of it come out.",
+   "note": ""
+  },
+  "3:5:3:5": {
+   "he": "<b>מתניתא פליגא על ר' יוחנן יצא מחותך וכו' משיצא רובו.</b> אלמא במחותך נמי רובו בעינן. ונראה דנתחלפו השיטות בכאן וצ\"ל פתר לה על מסורס. דהאי תירוצא דכתוב לקמן אליבא דר' יוחנן שייכא. כלומר דמפרש למתני' הכי יצא מחותך או שלם וזה וזה מסורס משיצא רובו ה\"ז כילוד אבל אם יצא הראש תחילה ה\"ז כילוד ולא בעינן רובא:",
+   "h": "8cbaf81e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Mishnah disagrees with Rabbi Yoḥanan: it came out cut up, etc., once most of it.</b> – Hence with one cut up too we require most of it. It appears that the readings have been interchanged here, and one should read \"he explains it as reversed,\" for this answer, written below, belongs to Rabbi Yoḥanan's [view]. That is, he explains the Mishnah thus: it came out cut up or whole, and both reversed – once most of it has come out it is as though born; but if the head came out first, it is as though born, and we do not require most of it.",
+   "note": ""
+  },
+  "3:5:3:6": {
+   "he": "<b>מתניתא פליגא על ר' לעזר.</b> דקתני סיפא יצא כדרכו עד שיצא רוב ראשו. אלמא אם לא יצא מסורס אלא כדרכו ואעפ\"י שמחותך הוא ה\"ז כילוד ביציאת רוב ראשו. וגרסינן הכא האי פתר לה דכתוב לעיל דלתירוצא דרבי לעזר שייכא:",
+   "h": "351317ba",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Mishnah disagrees with Rabbi Lazar.</b> – For the last clause teaches: \"if it came out in its normal way, until most of its head comes out.\" Hence if it did not come out reversed but in its normal way, even though it is cut up, it is as though born when most of its head comes out. And here we read the \"he explains it\" that is written above, for it belongs to Rabbi Lazar's answer.",
+   "note": ""
+  },
+  "3:5:3:7": {
+   "he": "<b>פתר לה בשיצא ראשו הדא קדמייתא אמרה ראשו לאו כלום.</b> ובלשון בתמיה מיתפרשא כלומר ור' אלעזר אמר לך דאם פתר את להסיפא בשיצא ראשו דאמחותך קאי א\"כ קשיא רישא וסיפא אהדדי דהא קדמייתא והיינו רישא אמרה דראשו לאו כלום הוא דהא אתרוייהו קתני מחותך או מסורס משיצא רובו דוקא ה\"ז כילוד אלא ודאי סיפא מיירי שיצא כדרכו וכתקנו שלא נתחתך משיצא רוב ראשו ה\"ז כילוד:",
+   "h": "3f9d35a6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He explains it as when its head came out; this first [clause] says its head is nothing.</b> – This is explained as a question in astonishment. That is, Rabbi Elazar would say to you: if you explain the last clause as when its head came out, referring to one cut up, then the first and last clauses contradict each other; for the first, namely the first clause, says its head is nothing, since it teaches of both, \"cut up or reversed – once most of it has come out,\" specifically, \"it is as though born.\" Rather, surely the last clause speaks of where it came out in its normal and proper way, not cut up: once most of its head has come out, it is as though born.",
+   "note": ""
+  },
+  "3:5:3:8": {
+   "he": "<b>מחוי לחברייא.</b> הראה להם בידו הא דקתני רוב ראשו היינו פדחתו וגולגלתו כלומר לא רוב גולגלתו לחוד אלא עד שיצא גם פדחתו:",
+   "h": "b3ea6c96",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He showed the colleagues.</b> – He showed them with his hand that what [the Mishnah] teaches, \"most of its head,\" is its forehead and its skull; that is, not most of its skull alone, but until its forehead too has come out.",
+   "note": ""
+  },
+  "3:5:3:9": {
+   "he": "<b>הדא דבי גמליאל.</b> חד מדבי גמליאל בר' ליאני בעא קומי ר' מנא מכיון דאת אמר מחותך שיצא ראשו כולד הוא מעתה הבא אחריהן לא ליהוי לא בכור לנחלה ולא בכור לכהן ואנן תנינן בפ\"ח דבכורות היוצא מחותך הבא אחריו בכור לנחלה ואינו בכור לכהן:",
+   "h": "fafc2611",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One of the house of Gamliel.</b> – One of the house of Gamliel son of Rabbi Liani asked before Rabbi Mana: since you say that one cut up whose head came out is as a child, then the one who comes after them should be neither a firstborn for inheritance nor a firstborn for the kohen. Yet we learned in Bekhorot chapter eight: \"the one that comes out cut up – the one after it is a firstborn for inheritance but not a firstborn for the kohen.\"",
+   "note": ""
+  },
+  "3:5:3:10": {
+   "he": "<b>תיפתר שיצאו מתים.</b> והלכך הבא אחריו בכור לנחלה הוי דראשית אונו כתיב מי שלבו דוה עליו וזה הראשון אין לב אביו דוה עליו:",
+   "h": "9a38d5be",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Explain it as when they came out dead.</b> – Therefore the one after it is a firstborn for inheritance, for it is written \"the first of his strength\" (Deuteronomy 21:17): one over whom his heart grieves; and over this first one his father's heart does not grieve.",
+   "note": ""
+  },
+  "3:5:4:1": {
+   "he": "<b>גולגלת העוף ברובו.</b> איידי דאיירי הכא ברוב גלגלתו נקט להא וקמ\"ל דלא תימא בעוף כיון דחיותיה קליש לא בעינן רובו הלכך קאמר דאף בעוף ברובו כדאמרינן בפ' א\"ט גבי בהמה גולגלת שנחבסה ברובה:",
+   "h": "5291bcae",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The skull of a bird – by most of it.</b> – Since [the Gemara] is dealing here with most of the skull, it mentions this, and teaches us that you should not say that with a bird, since its vitality is weak, we do not require most of it. Therefore he says that also with a bird [it is] by most of it, as we say in the chapter \"These are the tereifot\" (Hullin chapter three) about an animal: a skull that was crushed in its greater part.",
+   "note": ""
+  },
+  "3:5:4:2": {
+   "he": "<b>גרגרת העוף ברובו.</b> וכן פסוקת הגרגרת דתנינן התם בטרפות העוף שיעורו ברובו כדאמרינן שם בבהמה:",
+   "h": "cb8a18f5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The windpipe of a bird – by most of it.</b> – Likewise the severed windpipe, which we learned there among the tereifot of a bird: its measure is most of it, as we say there about an animal.",
+   "note": ""
+  },
+  "3:5:4:3": {
+   "he": "<b>באחד שניקב מלא מחט.</b> בגרגרת העוף ושאלו לר' יוסי והשיב וכי אין אנו יודעין איזה הוא רובו דמספק' לכו במלא מחט וכלומר דאין כאן חשש דגם גרגרת העוף שיעורו ברובו:",
+   "h": "6a39ae75",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>About one that was pierced the size of a needle.</b> – In the windpipe of a bird; they asked Rabbi Yose, and he answered: do we not know what \"most of it\" is, that you are in doubt about the size of a needle? That is, there is no concern here, for the windpipe of a bird too is measured by most of it.",
+   "note": ""
+  },
+  "3:5:4:4": {
+   "he": "הדרן עלך המפלת",
+   "h": "8e96f54a",
+   "temple": "",
+   "note_required": false,
+   "en": "We return to you, chapter \"One who miscarries.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}

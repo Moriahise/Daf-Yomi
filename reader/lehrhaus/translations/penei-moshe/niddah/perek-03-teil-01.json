@@ -1,0 +1,733 @@
+{
+ "work": "penei-moshe",
+ "masechet": "niddah",
+ "perek": 3,
+ "teil": 1,
+ "template": {
+  "stand": "61b153f9",
+  "created": "2026-12-22",
+  "halakhot": [
+   "3:1",
+   "3:2",
+   "3:3"
+  ],
+  "comments": 88,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Niddah",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "3:1:1:1": {
+   "he": "מתני' <b>המפלת חתיכה אם יש עמה דם טמאה.</b> משום נדה ואם לאו טהורה דלאו לידה היא וקסבר ת\"ק אפשר לפתיחת הקבר בלא דם ואפי' נמצא הדם בתוך החתיכה טהורה דדם חתיכה הוא לא דם נדה:",
+   "h": "df5b9e0c",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One who miscarries a lump: if there is blood with it, she is impure.</b> – As a niddah; and if not, she is pure, for it is not a birth. The first Tanna holds that the opening of the womb is possible without blood; and even if the blood is found inside the lump she is pure, for it is the lump's blood, not niddah blood.",
+   "note": ""
+  },
+  "3:1:1:2": {
+   "he": "<b>ר' יהודה אומר בין כך ובין כך טמאה.</b> דקסבר אי אפשר לפתיחת הקבר בלא דם וכיון שהפילה חתיכה ודאי דם היה שם אלא שאבד במיעוטו ולא נראה ואין הלכה כר' יהודה:",
+   "h": "71349cc7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yehuda says: either way she is impure.</b> – For he holds that the opening of the womb is impossible without blood. Since she miscarried a lump, there was surely blood there, only it was lost in its small quantity and was not seen. The halakha does not follow Rabbi Yehuda.",
+   "note": ""
+  },
+  "3:1:1:3": {
+   "he": "גמ' רבנן אמרין טעם פלוגתייהו במתני' מפרש דרבנן סברי דמקור הוא שמגדל חתיכה ומשום לידה טהורה היא דלאו לידה הויא והלכך עד שיש עמה דם:",
+   "h": "4dd6395a",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: \"The Rabbis say\" – he explains the reason of their dispute in the Mishnah: the Rabbis hold that it is the source that grows the lump, and as for birth she is pure, for it is not a birth; therefore [she is impure] only if there is blood with it.",
+   "note": ""
+  },
+  "3:1:2:1": {
+   "he": "<b>ר' יהודה אומר דם הוא שקרש ונעשה חתיכה.</b> והלכך אע\"פ שאין עמה דם טמאה משום נדה:",
+   "h": "f651b2d3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yehuda says: it is blood that congealed and became a lump.</b> – Therefore, even though there is no blood with it, she is impure as a niddah.",
+   "note": ""
+  },
+  "3:1:3:1": {
+   "he": "<b>לא טימא ר' יודה.</b> להך טעמא א\"כ לא טימא ר' יהודה אלא בחתיכה שהיא כגון ארבעה מיני דמים:",
+   "h": "c0cabdf0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yehuda declared impure only.</b> – By this reasoning, if so, Rabbi Yehuda declared impure only a lump that is like [one of] the four kinds of blood.",
+   "note": ""
+  },
+  "3:1:3:2": {
+   "he": "<b>איני מקבל עלי את הדבר הזה.</b> שאמרת הלכה כר' יהודה דיחיד ורבים הלכה כרבים:",
+   "h": "1f416205",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I do not accept this matter.</b> – That you said the halakha follows Rabbi Yehuda; for [between] an individual and the many, the halakha follows the many.",
+   "note": ""
+  },
+  "3:1:3:3": {
+   "he": "<b>לא דהוא אמר הלכה כר' יהודה.</b> לא אמר שמואל כן דמורין להלכה כר' יהודה אלא שראה כמה רבנן דנהגין כרבי יהודה ונהגו כר' יהודה קאמר:",
+   "h": "5e748efb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not that he said the halakha follows Rabbi Yehuda.</b> – Shmuel did not say that one rules according to Rabbi Yehuda as halakha; rather he saw several Rabbis who conduct themselves like Rabbi Yehuda, and he says that they conducted themselves like Rabbi Yehuda.",
+   "note": ""
+  },
+  "3:1:3:4": {
+   "he": "<b>קורעה.</b> להחתיכה ואם נמצא בה דם אגור כנוס בתוכה טמאה:",
+   "h": "0bc7b1f4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She tears it.</b> – The lump; and if collected blood is found in it, gathered inside it, she is impure.",
+   "note": ""
+  },
+  "3:2:1:1": {
+   "he": "מתני' <b>כמין שערה.</b> שער:",
+   "h": "e65e478a",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Like a kind of hair.</b> – Hair.",
+   "note": ""
+  },
+  "3:2:1:2": {
+   "he": "<b>יבחושין.</b> יתושין:",
+   "h": "5545be90",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Yavḥushin</i>.</b> – Gnats.",
+   "note": ""
+  },
+  "3:2:1:3": {
+   "he": "<b>תטיל למים.</b> פושרין וישהא אותו במים הפושרין ואם נמוחו טמאה משום נדה דדם נדה הוא:",
+   "h": "5dab2c04",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She should put it into water.</b> – Lukewarm, and leave it in the lukewarm water; if they dissolve she is impure as a niddah, for it is niddah blood.",
+   "note": ""
+  },
+  "3:2:1:4": {
+   "he": "<b>אם יש עמהם דם וכו'.</b> סתמא כחכמים דפליגי על ר' יהודה וס\"ל דאפשר לפתיחת הקבר בלא דם:",
+   "h": "52e84d12",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If there is blood with them, etc.</b> – The anonymous [Mishnah] follows the Sages, who disagree with Rabbi Yehuda and hold that the opening of the womb is possible without blood.",
+   "note": ""
+  },
+  "3:2:1:5": {
+   "he": "<b>וחכמים אומרים כל שאין בו מצורת האדם אינו ולד.</b> הכל מודין בנולד גופו כצורת בהמה ופניו פני אדם דהוי ולד גופו כאדם ופניו כפני בהמה אין זה ולד לא נחלקו אלא במקצת פניו דומין לבהמה ומקצת פניו דומין לאדם ר\"מ ס\"ל כל צורת אדם בעינן וחכ\"א כל שיש בו ממקצת צורת אדם ה\"ז ולד:",
+   "h": "e78a8f8c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Sages say: whatever has nothing of human form is not a child.</b> – All agree that one born with a body in the form of an animal and a human face is a child; [if] its body is like a human and its face like an animal's face, it is not a child. They disagree only where part of its face resembles an animal and part of its face resembles a human: Rabbi Meir holds we require the entire human form, and the Sages say that whatever has part of the human form is a child.",
+   "note": ""
+  },
+  "3:2:2:1": {
+   "he": "גמ' <b>תטיל לפושרין.</b> מים דקתני במים פושרין:",
+   "h": "bda69bae",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>She should put it into lukewarm [water].</b> – The water that [the Mishnah] teaches means lukewarm water.",
+   "note": ""
+  },
+  "3:2:2:2": {
+   "he": "<b>והתנינן המפלת וכו'.</b> ואמאי אם לאו טהורה תטיל לפושרין ואם נמוחו טמאה:",
+   "h": "5c8335c4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But we have learned: one who miscarries, etc.</b> – Why, if not [accompanied by blood], is she pure? Let her put it into lukewarm [water], and if they dissolve she would be impure.",
+   "note": ""
+  },
+  "3:2:2:3": {
+   "he": "<b>הדא ילפה מן ההיא וכו'.</b> כלומר אין ה\"נ ה\"ק דתנא חדא לגלויי על אידך כדמפרש ואזיל:",
+   "h": "0f20eb93",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This learns from that, etc.</b> – That is, indeed so; this is what he means: the Tanna taught one to shed light on the other, as he goes on to explain.",
+   "note": ""
+  },
+  "3:2:2:4": {
+   "he": "<b>הדא ילפא מן ההיא שאם נמוחו טמאה ואם לאו טהורה.</b> רישא דקתני אם נמוחו טמאה ילפא מהסיפא דאם לאו טהורה כדקתני בסיפא דאין עמהן דם טהורה:",
+   "h": "988911b9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This learns from that: if they dissolve she is impure, and if not she is pure.</b> – The first clause, which teaches \"if they dissolve she is impure,\" learns from the last clause [that] if not, she is pure, as the last clause teaches: if there is no blood with them, she is pure.",
+   "note": ""
+  },
+  "3:2:2:5": {
+   "he": "<b>וההיא ילפה מן הדא.</b> וסיפא ילפה מן הרישא דהא דקתני ואם לאו טהורה והיינו אם תטיל לפושרין ולא נמחו אבל נמחו טמאה:",
+   "h": "ceaf9cbd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And that learns from this.</b> – And the last clause learns from the first: what it teaches, \"and if not, she is pure,\" means if she puts them into lukewarm [water] and they did not dissolve; but if they dissolved, she is impure.",
+   "note": ""
+  },
+  "3:2:3:1": {
+   "he": "<b>תמן תנינן.</b> לקמן ריש פ\"ז השרץ והנבילה מטמאין לחין ואין מטמאין יבישין ואם יכולין להשרות ולחזור לכמות שהן מטמאין לחין ומטמאין יבישין וכמה היא שרייתן בפושרין מעת לעת:",
+   "h": "c98b403e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we have learned.</b> – Below at the beginning of chapter seven: \"The creeping creature and the carcass impart impurity when moist and do not impart impurity when dry; and if they can be soaked and return to their former state, they impart impurity when moist and impart impurity when dry. And how long is their soaking? In lukewarm [water] for twenty-four hours.\"",
+   "note": ""
+  },
+  "3:2:3:2": {
+   "he": "<b>צריכין שיהו.</b> המים פושרין כל מעת לעת:",
+   "h": "f11e7c57",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They must be.</b> – The water [must be] lukewarm the entire twenty-four hours.",
+   "note": ""
+  },
+  "3:2:3:3": {
+   "he": "<b>נותן ברמץ.</b> הכלי שבו המים נותנו ברמץ חם או נותן לתוכן כל פעם מעט מים חמין שישארו פושרין מעת לעת:",
+   "h": "297f0978",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He puts it in hot ashes.</b> – The vessel holding the water he puts in hot ashes, or each time he adds a little hot water into them, so that they remain lukewarm for twenty-four hours.",
+   "note": ""
+  },
+  "3:2:4:1": {
+   "he": "<b>פתר לה.</b> להמתני' בשהיו לחין ויבשו וכי קאמר טהורה ביבש מעיקרא:",
+   "h": "23322fd1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He explains it.</b> – The Mishnah as where they were moist and became dry; and when he says \"pure,\" it is with something dry from the start.",
+   "note": ""
+  },
+  "3:2:4:2": {
+   "he": "<b>ואם נמחו טמאה.</b> אבל כי לא נמחו טהורה וקשיא לר' אלעזר דאמר דם יבש נמי טמאה:",
+   "h": "501559dc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if they dissolve she is impure.</b> – But if they did not dissolve she is pure; this is difficult for Rabbi Elazar, who said that [with] dry blood too she is impure.",
+   "note": ""
+  },
+  "3:2:4:3": {
+   "he": "<b>פתר לה משום ברייה.</b> היינו טעמא דכי לא נמחו טהורה דאמרינן ברייה בפני עצמה היא ולא דם וכי קאמר ר' אלעזר בדם ממש יבש:",
+   "h": "007849cf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He explains it as on account of [being a separate] creature.</b> – That is the reason that when they did not dissolve she is pure: for we say it is a creature in its own right and not blood. When Rabbi Elazar speaks, it is of actual dry blood.",
+   "note": ""
+  },
+  "3:2:4:4": {
+   "he": "<b>ואפי' תתיב עפר.</b> הא כמין עפר קתני ומשמע אפי' תותב אחד של עפר וכי עפר משום ברייה הוא:",
+   "h": "f5bf02e6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And even if you answer [concerning] dust.</b> – But [the Mishnah] teaches \"like a kind of dust,\" implying even a single particle of dust; is dust [excluded] on account of [being a] creature?",
+   "note": ""
+  },
+  "3:2:4:5": {
+   "he": "<b>אמר ר' בא.</b> ומאי קשיא לך:",
+   "h": "5138feef",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ba said.</b> – And what is difficult for you?",
+   "note": ""
+  },
+  "3:2:4:6": {
+   "he": "<b>ואפי' תימר עפר עפר.</b> כלומר אפי' עפרורית של עפר ועפר ממש דאיתתא עברת כך וקמת משום ברייה שתקום אח\"כ והוות ברייה. א\"נ וקמת דקמת למתני' כולה משום בריה ואפי' בעפר כדאמרן:",
+   "h": "d5844043",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And even if you say dust, dust.</b> – That is, even a crumb of dust, and actual dust, for the woman's [discharge] passed in this way and remained on account of [being a] creature, that it would later have developed and become a creature. Alternatively, \"and it stands\": the whole Mishnah stands on account of [being a] creature, even with dust, as we said.",
+   "note": ""
+  },
+  "3:2:4:7": {
+   "he": "<b>מתניתא.</b> ברייתא בתוספתא פ\"ד פליגא על רבי יוסי בן חנינא דמטהר בדם יבש:",
+   "h": "f4b2e120",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A Mishnah.</b> – A baraita in the Tosefta, chapter four, disagrees with Rabbi Yose ben Ḥanina, who declares pure with dry blood.",
+   "note": ""
+  },
+  "3:2:4:8": {
+   "he": "<b>מפני שיש בה שומא ומפני שיש בה מכה.</b> תלוי בה וטהרוה הא אין בה שומא ומכה לא בדא היו מטהרין ואע\"ג דיבש הוא:",
+   "h": "c5990a34",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because she has a mole and because she has a wound.</b> – They attributed it to that and declared her pure; but where she has no mole and no wound, they would not declare her pure in this [case], even though it is dry.",
+   "note": ""
+  },
+  "3:2:4:9": {
+   "he": "<b>פליגין עליה.</b> דר' יוסי בן חנינה אלו שתי מעשות ולית לה קיום למילתיה:",
+   "h": "02539cd1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They disagree with him.</b> – These two incidents disagree with Rabbi Yose ben Ḥanina, and his statement does not stand.",
+   "note": ""
+  },
+  "3:2:5:1": {
+   "he": "<b>הלידה הזאת ככל הלידות שבתורה.</b> כלומר הלידה הזאת לענין מה דנשנה במתני' המפלת כמין בהמה חיה ועוף דסבר ר\"מ דהוי ולד ובדאיכא ביה הכרת פנים של אדם כדאמרינן לקמן דהכל מודים דאם פניו פני בהמה אינו ולד והשתא פליגי ר' יוחנן ור\"ל בלידה הזאת דר' יוחנן ס\"ל ככל הלידות שבתורה היא:",
+   "h": "f39eb838",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This birth is like all the births in the Torah.</b> – That is, this birth regarding what is taught in the Mishnah, \"one who miscarries a kind of domestic animal, wild animal or bird,\" which Rabbi Meir holds is a child – and where it has the recognizable features of a human face, as we say below that all agree that if its face is an animal's face it is not a child. Now Rabbi Yoḥanan and Resh Lakish disagree about this birth: Rabbi Yoḥanan holds it is like all the births in the Torah.",
+   "note": ""
+  },
+  "3:2:5:2": {
+   "he": "<b>מה הלידות שבתורה עד שיצא ראשו ורובו.</b> כלומר או ראשו או רובו כדאמר ר' יוחנן לקמן בסוף פרקין וכדמפרש לקמיה פלוגתייהו במאי פליגי:",
+   "h": "317be012",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Just as with the births in the Torah, until its head and most of it come out.</b> – That is, either its head or most of it, as Rabbi Yoḥanan says below at the end of our chapter, and as [the Gemara] goes on to explain what they disagree about.",
+   "note": ""
+  },
+  "3:2:5:3": {
+   "he": "<b>משונה היא הלידה הזאת.</b> דסבירא לי' אף על גב דבשאר לידות בראשו והיינו פדחתו ורוב גולגלתו סגי כדלקמן בסוף הפרק מיהו הכא מכיון דעיקר בפניו תליא עד שתצא הכרת פניו דבעינן שיהא ניכר דפני אדם הוא:",
+   "h": "cdd95394",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This birth is different.</b> – For he holds that although with other births the head suffices – that is, its forehead and most of its skull, as below at the end of the chapter – here, since the essential matter depends on its face, [it is not a birth] until the recognizable features of its face come out, for we require that it be recognizable as a human face.",
+   "note": ""
+  },
+  "3:2:5:4": {
+   "he": "<b>מה נפיק מביניהון.</b> כלומר במאי קמיפלגי דודאי אם יצא כתקנו וכדרכו בהא כ\"ע לא פליגי דכשאר לידות שבתורה הוא ועד שיצא רוב ראשו כי פליגי ביצא ולד זה מחותך או מסורס:",
+   "h": "3e75c4f7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is the difference between them?</b> – That is, about what do they disagree? For surely if it came out properly and in its normal way, all agree that it is like the other births in the Torah, [counted] when most of its head comes out. They disagree where this child came out cut up or reversed.",
+   "note": ""
+  },
+  "3:2:5:5": {
+   "he": "<b>על דעתיה דר' יוחנן.</b> הוי כשאר לידות וסבירא ליה לקמן דמחותך או מסורס עד שיצא ראשו או רובו הוי לידה וה\"נ ברובו או בראשו סגי:",
+   "h": "612c1a62",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to Rabbi Yoḥanan.</b> – It is like other births; and he holds below that when cut up or reversed, it is a birth once its head or most of it has come out; so here too most of it or its head suffices.",
+   "note": ""
+  },
+  "3:2:5:6": {
+   "he": "<b>על דעתיה דרשב\"ל.</b> דאמר משונה הלידה הזאת מכיון דבהכרת פנים תליא מילתא ואפי' למ\"ד לקמן במחותך או מסורס דשאר ולדו' בראשו או ברובו סגי הכא עד שתצא הכרת פניו בעינן וכדאמרן לאפוקי רוב גלגלתו ופדחתו:",
+   "h": "c610f063",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to Rabbi Shimon ben Lakish.</b> – Who said this birth is different, since the matter depends on the recognizable features of the face: even according to the one who says below that with other children, cut up or reversed, its head or most of it suffices, here we require that the recognizable features of its face come out, as we said – excluding most of its skull and its forehead.",
+   "note": ""
+  },
+  "3:2:6:1": {
+   "he": "<b>ואין ידוע וכו'.</b> קתני במתני' ומפרש לה דכל הן דתנינן בפרקין תשב לזכר ולנקיבה לחומרא הוא ונותנין לה ימי טומאה דנקיבה י\"ד יום וימי טוהר אין נותנין לה אלא לזכר ואין לה אלא כ\"ו ימים טהורין דנותנין עליה חומרי זכר וחומרי נקבה:",
+   "h": "c4c76ac8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is not known, etc.</b> – [The Mishnah] teaches it, and he explains that wherever we have learned in our chapter \"she observes [the periods] for a male and for a female,\" it is stringently: we give her the days of impurity of a female, fourteen days, and the days of purity we give her only for a male, so she has only twenty-six pure days; for we impose on her the stringencies of a male and the stringencies of a female.",
+   "note": ""
+  },
+  "3:2:6:2": {
+   "he": "<b>הדא דאת אמר לביתה.</b> לבעלה הוא דאמרו דאין נותנין לה אלא ימי טוהר של זכר שנשתיירו אחר ימי טומאת נקבה:",
+   "h": "839882c3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What you say concerns her husband.</b> – It is for her husband that they said we give her only the days of purity of a male that remain after the days of impurity of a female.",
+   "note": ""
+  },
+  "3:2:6:3": {
+   "he": "<b>אבל לטהרות תשב לנקבה.</b> כל ימי טוהר של נקבה מטהרינן לטהרות שטהורין בימי טוהר:",
+   "h": "e88e3d44",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But for pure foods she observes for a female.</b> – For all the days of purity of a female we deem her pure for pure foods, for they are pure in the days of purity.",
+   "note": ""
+  },
+  "3:2:7:1": {
+   "he": "<b>מפני שכתוב בהן יצירה כאדם.</b> דכתיב ביה וייצר ה' אלהים את האדם וגו' וה\"נ כתיב בהו ויצר ה' אלהים מן האדמה כל חית השדה וגו' ובהמה בכלל חיה:",
+   "h": "096234e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because \"forming\" is written of them as of a human.</b> – For it is written of him, \"And the Lord God formed the man\" (Genesis 2:7), and likewise it is written of them, \"And the Lord God formed out of the ground every beast of the field\" (Genesis 2:19); and the domestic animal is included in the beast.",
+   "note": ""
+  },
+  "3:2:7:2": {
+   "he": "<b>ר' אמי בעי.</b> אם מפני שכתוב בהן יצירה בבהמה כמו באדם כדכתיב וייצר וגו' והא כתיב כי הנה יוצר הרים וגו' מעתה הפילה דמות הר תהא טמאה לידה:",
+   "h": "25feff46",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ammi asked.</b> – If [the reason is] because \"forming\" is written of the animal as of the human, as it is written \"and He formed,\" etc. – but it is written \"For behold, He forms the mountains, etc.\" (Amos 4:13). If so, [if] she miscarried the likeness of a mountain she would be impure with the impurity of birth!",
+   "note": ""
+  },
+  "3:2:7:3": {
+   "he": "<b>שנייא היא.</b> התם שאין כתיב בהן יצירה מתחילת ברייתו של עולם ולאו דומיא דיצירה דאדם היא:",
+   "h": "543090c3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is different.</b> – There, \"forming\" is not written of them from the beginning of the creation of the world, and it is not comparable to the forming of the human.",
+   "note": ""
+  },
+  "3:2:7:4": {
+   "he": "<b>מפני שסוקרין לפניהם כאדם.</b> מביטין הן לפניהן כמו אדם והיינו טעמיה דר\"מ:",
+   "h": "995ba887",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because they look before them like a human.</b> – They gaze ahead of them like a human; and that is Rabbi Meir's reason.",
+   "note": ""
+  },
+  "3:2:7:5": {
+   "he": "<b>מפני שמהלכין.</b> שעיניהם מהלכות לפניהן כאדם וכן בעופות יש שעיניהם מהלכות לפניהן כמו קריא וקיפופא:",
+   "h": "6f5ef97a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because they walk.</b> – That their eyes move ahead of them like a human; and likewise among birds there are those whose eyes move ahead of them, such as the owl and the <i>kippufa</i>.",
+   "note": ""
+  },
+  "3:2:7:6": {
+   "he": "<b>והתנינן.</b> בפ\"ו דבכורות גבי את שגלגל עינו כשל אדם הוי דמום הוא אם דומין לשל אדם:",
+   "h": "1b6733e5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But we have learned.</b> – In chapter six of Bekhorot, concerning \"one whose eyeball is [round] like a human's\": it is a blemish if they resemble a human's.",
+   "note": ""
+  },
+  "3:2:7:7": {
+   "he": "<b>מה תנינן סוקרין מה תנינן מהלכין.</b> ומאי קושיא מהתם אנן סוקרין ומהלכין קאמרינן וכי תנינן דסוקרין ומהלכין באדם הוי מום:",
+   "h": "3905c100",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Did we learn \"gaze\"? Did we learn \"walk\"?</b> – What is the difficulty from there? We speak of gazing and moving; did we learn that gazing and moving like a human is a blemish?",
+   "note": ""
+  },
+  "3:2:7:8": {
+   "he": "<b>מאי כדון.</b> ומאי האי דקתני את שגלגל עינו וכו' לפי שגלגלי עיני אדם עגולין הן וגלגלי בהמה ארוכין ואם נשתנו הוי מום:",
+   "h": "5c1f5a59",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What then?</b> – And what is it that [the Mishnah] teaches, \"one whose eyeball, etc.\"? Because human eyeballs are round and an animal's eyeballs are elongated, and if they have changed it is a blemish.",
+   "note": ""
+  },
+  "3:2:7:9": {
+   "he": "<b>ר' יוסי בר' בון.</b> אמר בהא נמי חלוקין הן שבאדם הלבן הוא רבה על השחור שבעין ובבהמה השחור רבה ואם נשתנו הוי מום:",
+   "h": "13ac8aae",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose son of Rabbi Bun.</b> – Said that they also differ in this: in a human the white of the eye exceeds the black, and in an animal the black exceeds; and if they have changed it is a blemish.",
+   "note": ""
+  },
+  "3:2:8:1": {
+   "he": "<b>חברין דרבנן מקשין לה על דר' מאיר.</b> דאמר כמין בהמה חיה ועוף הוי ולד א\"כ אם הפילה דמות עורב והוא פורח ועומד בראש הדקל ומת אחיו בלא בנים וכי אומרים לו בא וחלוץ או ייבם לאשת אחיך:",
+   "h": "5c6ea149",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Colleagues of the Rabbis object to Rabbi Meir's [view].</b> – Who said that a kind of domestic animal, wild animal or bird is a child. If so, if she miscarried the likeness of a raven, and it flies off and stands on top of a palm tree, and his brother died without children – would one say to him, \"come, perform ḥalitza or levirate marriage with your brother's wife\"?",
+   "note": ""
+  },
+  "3:2:8:2": {
+   "he": "<b>אמר ליה ר' מנא.</b> לדידך דאת סבור דגוונא דתנינן במתני' יכול לחיות ומתקיים הוא א\"כ עד דאת מקשי לה על דר\"מ קשיתה נמי על דרבנן דהא אמר ר' ייסא בשם ר' יוחנן כולו אדם ופניו בהמה אינו ולד כלומר בזה לא נחלקו דכ\"ע סבירא להו דאם פניו דומין לבהמה דכבהמה הוי ואינה טמאה לידה:",
+   "h": "a7d02c9e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Mana said to him.</b> – According to you, who think that the kind [of creature] we learned in the Mishnah can live and survive: if so, instead of objecting to Rabbi Meir's [view], object also to the Rabbis'. For Rabbi Yisa said in the name of Rabbi Yoḥanan: entirely human with an animal's face is not a child. That is, about this they did not disagree; all hold that if its face resembles an animal it is like an animal, and she is not impure with the impurity of birth.",
+   "note": ""
+  },
+  "3:2:8:3": {
+   "he": "<b>כולו בהמה ופניו אדם.</b> הכל מודין דולד הוא וטמאה לידה והשתא דסברת דמתקיים הוא א\"כ תקשה:",
+   "h": "7d2ce295",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Entirely animal with a human face.</b> – All agree that it is a child and she is impure with the impurity of birth. Now that you think that it survives, if so, it is difficult:",
+   "note": ""
+  },
+  "3:2:8:4": {
+   "he": "<b>כולו אדם ופניו בהמה.</b> והרי הוא עומד וקורי בתורה ואומרין לו בא לשחטך דבהמה הוא וכן אם כולו בהמה ופניו אדם והרי הוא עומד וחורש בשדה ואומרין לו בא וחלוץ או ייבם אשת אחיך דאדם הוא אלא ודאי האי לאו מילתא היא כלל דאינו מתקיים הוא לחיות דר\"מ לא קאמר אלא משום דבמינו מתקיים הוא והלכך הוי ולד לענין טומאת לידה:",
+   "h": "6fd719b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Entirely human with an animal's face.</b> – Here he stands reading the Torah, and one says to him \"come, to slaughter you,\" for it is an animal; and likewise if it is entirely animal with a human face, here it stands plowing in the field, and one says to it \"come, perform ḥalitza or levirate marriage with your brother's wife,\" for it is human! Rather, surely this is no question at all, for it does not survive to live. Rabbi Meir spoke only because it survives within its kind; therefore it is a child with respect to the impurity of birth.",
+   "note": ""
+  },
+  "3:2:9:1": {
+   "he": "<b>לא סוף דבר כל הסימנין.</b> של צורת אדם אלא אפי' אחד מן הסימנין ואלו הן הסימנין וכו':",
+   "h": "cf6c30d7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not necessarily all the signs.</b> – Of human form, but even one of the signs. And these are the signs, etc.",
+   "note": ""
+  },
+  "3:2:9:2": {
+   "he": "<b>והגבינין.</b> גבות העין:",
+   "h": "f4db4c8c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the <i>gevinin</i>.</b> – The eyebrows.",
+   "note": ""
+  },
+  "3:2:9:3": {
+   "he": "<b>וגומות הזקן.</b> סנטר שקורין מנטון:",
+   "h": "4bef22ba",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the dimple of the beard.</b> – The chin, which is called <i>mentón</i>.",
+   "note": ""
+  },
+  "3:2:9:4": {
+   "he": "<b>ואמר ר' יסא וכו'.</b> כלומר עלה קאמר ר' יסא בשם ר' יוחנן דאפי' אחד מהן כגון גבן אחד ועין אחד ולסת וגבת הזקן והיינו דחכמים סברי כן וכדר' בא לקמיה:",
+   "h": "f2811e4b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi Yisa said, etc.</b> – That is, on this Rabbi Yisa said in the name of Rabbi Yoḥanan: even one of them, such as one eyebrow, one eye, a jaw or the chin. This is what the Sages hold, as [stated by] Rabbi Ba below.",
+   "note": ""
+  },
+  "3:2:9:5": {
+   "he": "<b>דברי ר' מאיר.</b> צ\"ל עד שיהו כל הפנים דומין לשל אדם ודברי חכמים אפי' א' מן הסימנין:",
+   "h": "486ce153",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The words of Rabbi Meir.</b> – One should read: until the whole face resembles a human's; and the words of the Sages: even one of the signs.",
+   "note": ""
+  },
+  "3:2:9:6": {
+   "he": "<b>אפי' צפרניו.</b> כמו פרצניו וכצ\"ל וכלומר אפי' פרצוף אחד מן הפרצופין כגון עין או מצח שדומה לפרצוף האדם:",
+   "h": "954f5c34",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even its nails (<i>tzipornav</i>).</b> – As [if it read] <i>partzufav</i>, and so should one read; that is, even one feature of the features, such as an eye or forehead, that resembles a human feature.",
+   "note": ""
+  },
+  "3:2:9:7": {
+   "he": "<b>מחלפ' שיטתיה דרשב\"י תמן הוא אומר.</b> בתוספתא פ\"ק דבכורות ר\"ש אומר מה תלמוד לומר גמל גמל ב' פעמים לרבו' את הגמל הנולד מן הפרה כנולד מן הגמלה ואם ראשו ורובו דומה לאמו מותר באכילה ומיהו ראשו ורובו דומין לאמו בעינן והכא הוא אומר הכין דאפי' בפרצוף אחד מן הפנים סגי:",
+   "h": "a40b62f7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Shimon bar Yoḥai's approach is reversed; there he says.</b> – In the Tosefta, chapter one of Bekhorot: \"Rabbi Shimon says: why does Scripture say 'camel, camel' twice? To include the camel born of a cow as one born of a she-camel. And if its head and most of it resemble its mother, it is permitted to be eaten.\" So we require that its head and most of it resemble its mother; and here he says that even one feature of the face suffices.",
+   "note": ""
+  },
+  "3:2:9:8": {
+   "he": "<b>כאן באדום.</b> לענין שתהא טמאה לידה וכאן בבהמה לענין שתתיר באכילה ראשו ורובו בעי:",
+   "h": "28f4eb4c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here with a human.</b> – With respect to her being impure with the impurity of birth; and here with an animal, with respect to permitting it to be eaten, its head and most of it are required.",
+   "note": ""
+  },
+  "3:2:9:9": {
+   "he": "<b>צא וכתוב להן אינו ולד.</b> דפניו דומין לאדם בעינן:",
+   "h": "b3a24871",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Go and write to them: it is not a child.</b> – For we require that its face resemble a human's.",
+   "note": ""
+  },
+  "3:2:9:10": {
+   "he": "<b>נפק זוגא לבר.</b> זוגא שם אמורא. זוגא דמן חדיוב. ויצא לחוץ ושאלון ליה ר\"ח וכו' שתי עיניו טוחות חסרות כלומר פנים שלו אין צורה ניכרת בהן:",
+   "h": "7351ced8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Zuga went outside.</b> – Zuga is the name of an Amora, Zuga of Ḥadyab. He went outside and Rabbi Ḥama, etc., asked him: its two eyes are smeared over – missing; that is, no form is recognizable in its face.",
+   "note": ""
+  },
+  "3:2:9:11": {
+   "he": "<b>אינו וולד.</b> כדמסיק ר' כדעתיה וכו':",
+   "h": "48ea5944",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is not a child.</b> – As he concludes: Rabbi follows his own view, etc.",
+   "note": ""
+  },
+  "3:2:9:12": {
+   "he": "<b>פניו ממוסמסות.</b> וניכרת הצורה מעט מהו:",
+   "h": "df228a70",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Its face is blurred.</b> – And the form is slightly recognizable: what [is the law]?",
+   "note": ""
+  },
+  "3:2:9:13": {
+   "he": "<b>אמר ר' זעירא לא דר\"י אמר אינו ולד כל דכן.</b> כלומר לאו לכל מילי קאמר דאינו ולד דאפי' ולד כל דהו לא הוי אלא דלקולא הוא דלא הוי ולד דאין נותנין לאמו ימי טוהר אבל לחומרא הוי ולד וטמאה לידה:",
+   "h": "d7158df4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ze'ira said: not that Rabbi Yoḥanan said it is not a child at all.</b> – That is, he did not mean in every respect that it is not a child, that it is not a child to any degree at all; rather, as a leniency it is not a child, so that one does not give its mother days of purity; but as a stringency it is a child and she is impure with the impurity of birth.",
+   "note": ""
+  },
+  "3:2:9:14": {
+   "he": "<b>וירכתו אטומה.</b> נברא בירך חסירה אינו ולד ובשם ר' יוסי בר' יהושע קאמר טבורו אטום דאם עד טיבורו הוא סתום וחסר הוא דאינו ולד:",
+   "h": "12fe8267",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And its thigh is sealed.</b> – Created with a missing thigh, it is not a child. And in the name of Rabbi Yose son of Rabbi Yehoshua he says: its navel is sealed – if it is closed and missing up to its navel, it is not a child.",
+   "note": ""
+  },
+  "3:2:9:15": {
+   "he": "<b>ור' זכאי אמר נקביו אטומה.</b> וחסירה אינו ולד:",
+   "h": "e3ed4aa4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi Zakkai said: its orifice is sealed.</b> – And missing, it is not a child.",
+   "note": ""
+  },
+  "3:2:9:16": {
+   "he": "<b>גולגלתו אטימה.</b> חסרה אינו ולד:",
+   "h": "db1fe7cd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Its skull is sealed.</b> – Missing, it is not a child.",
+   "note": ""
+  },
+  "3:3:1:1": {
+   "he": "מתני' <b>שפיר.</b> הוא על שם עור של ולד ואם יש בו צורת אדם נקרא שפיר מרוקם ואם הוא מלא מים או דם או גנינין מגוונין הרבה:",
+   "h": "716a87e3",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>An amniotic sac (<i>shefir</i>).</b> – It is named for the skin of the fetus. If it has human form, it is called a <i>shefir merukam</i> (a formed sac); and [here] it is full of water, or blood, or many-colored shreds.",
+   "note": ""
+  },
+  "3:3:1:2": {
+   "he": "<b>אינה חוששת לולד.</b> ואינה טמאה לידה:",
+   "h": "eeb15eea",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She need not be concerned about a child.</b> – And she is not impure with the impurity of birth.",
+   "note": ""
+  },
+  "3:3:1:3": {
+   "he": "<b>ואם היה מרוקם תשב לזכר ולנקיבה.</b> נותנין לה חומרי זכר לענין ימי טוהר וחומרי נקבה לענין ימי טומאתה:",
+   "h": "64c1829b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if it was formed, she observes for a male and for a female.</b> – We impose on her the stringencies of a male regarding the days of purity and the stringencies of a female regarding her days of impurity.",
+   "note": ""
+  },
+  "3:3:2:1": {
+   "he": "גמ' <b>מתניתא בצלולין.</b> והלכך אינה חוששת לולד ברייתא בעכורין דאיכא למימר ולד היה ונימוח:",
+   "h": "b3e85fb2",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>The Mishnah, with clear [contents].</b> – Therefore she need not be concerned about a child; the baraita, with turbid [contents], for one may say there was a child and it dissolved.",
+   "note": ""
+  },
+  "3:3:2:2": {
+   "he": "<b>ואפי' צלולין.</b> ברייתא אפי' בצלולין מיירי ופליגא על מתני' לפי שאין שפיר אלא באדם בלבד אבל בבהמה אינו סימן ולד לפטור הבא אחריו מבכורה כדיליף רמז מקרא ואי אמרת בעכורין שנו א\"כ מאי שנא בבהמה דלא הא איכא סברא כיון דעכורין הן אימא נימוח הולד בתוכו:",
+   "h": "41e1b893",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And even clear.</b> – The baraita speaks even of clear [contents], and disagrees with the Mishnah, because a sac exists only in humans; but in an animal it is not a sign of a fetus to exempt the next-born from firstborn status, as he derives by allusion from a verse. And if you say it was taught of turbid [contents], then why should an animal be different? There is reason [to treat it so]: since they are turbid, say that the fetus dissolved inside it.",
+   "note": ""
+  },
+  "3:3:3:1": {
+   "he": "<b>מה בינו לבין המת שנסרח ואין שלדו קיימת.</b> שנתפזר האפר ונתבלבלה צורתו דטהור:",
+   "h": "3bfa2562",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is the difference between this and a corpse that has decomposed and whose skeleton is not intact?</b> – Whose ash has scattered and whose form has become confused, which is pure.",
+   "note": ""
+  },
+  "3:3:3:2": {
+   "he": "<b>תמן בדין היה אפי' שלדו קיימת יהא טהור ולמה אמרו חכמים טמא מפני כבודו.</b> של מת דלא מחשבינן ליה כבטל ברם הכא ולד הוא ומפני שנתקלקלה צורתו במקצת עדיין ולד הוא:",
+   "h": "f31cc213",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There, by law even when its skeleton is intact it should be pure; why then did the Sages say it is impure? Because of its honor.</b> – Of the dead, that we do not regard it as negligible. But here it is a child; and because its form has been spoiled in part, it is still a child.",
+   "note": ""
+  },
+  "3:3:4:1": {
+   "he": "<b>דומה לרשון.</b> מין ממיני חגבים בפ' א\"ט סלעם זה הרשון:",
+   "h": "2da3f46e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Resembles a <i>rashon</i>.</b> – A species of locust, in the chapter \"These are the creatures\" (Hullin chapter three): \"<i>sal'am</i> – that is the <i>rashon</i>.\"",
+   "note": ""
+  },
+  "3:3:4:2": {
+   "he": "<b>ועוכרין.</b> וממחין אותו:",
+   "h": "4d6d74c8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And make it turbid.</b> – And dissolve it.",
+   "note": ""
+  },
+  "3:3:4:3": {
+   "he": "<b>מפני שהוא מתון ומזגזג.</b> יורד בנחת ומזכך:",
+   "h": "d37895d5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because it is gentle and clarifies.</b> – It descends gently and clears.",
+   "note": ""
+  },
+  "3:3:5:1": {
+   "he": "<b>פיו פתוח כשעורה.</b> כסדק השעורה א\"נ כשערה גרסינן מתוח כחוט השערה:",
+   "h": "d8258724",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Its mouth open like a barley grain.</b> – Like the slit of a barley grain; alternatively we read \"like a hair\": stretched like a strand of hair.",
+   "note": ""
+  },
+  "3:3:5:2": {
+   "he": "<b>טיפין של זבוב.</b> כעיני זבוב:",
+   "h": "e07b4bc8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Fly droplets.</b> – Like a fly's eyes.",
+   "note": ""
+  },
+  "3:3:5:3": {
+   "he": "<b>גוויתה מתוח כשעורה.</b> כשעורה סדוקה לארכה:",
+   "h": "4d2145a1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Her body stretched like a barley grain.</b> – Like a barley grain split along its length.",
+   "note": ""
+  },
+  "3:3:5:4": {
+   "he": "מצומתים מחוברין:",
+   "h": "baefec55",
+   "temple": "",
+   "note_required": false,
+   "en": "<i>Metzumatim</i> – joined together.",
+   "note": ""
+  },
+  "3:3:5:5": {
+   "he": "<b>ופיתוח ידים ורגלים.</b> חלוקי אצבעות ידים ורגלים אין לו עדיין:",
+   "h": "229bb513",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the opening of hands and feet.</b> – It does not yet have the separation of the fingers and toes.",
+   "note": ""
+  },
+  "3:3:5:6": {
+   "he": "<b>גלמי ראו עיניך.</b> שהייתי כגולם ואינו ניכר בחיתוך ידים ורגלים ועיניך הוא שראו:",
+   "h": "76aafa49",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Your eyes saw my unformed substance\" (Psalms 139:16).</b> – That I was like an unformed mass, not recognizable by the division of hands and feet, and it was Your eyes that saw.",
+   "note": ""
+  },
+  "3:3:6:1": {
+   "he": "<b>בגין דאנא חכים מיחמי סימני שפיר.</b> בשביל שאני מכיר לראות סימני שפיר מהו נקרא מרוקם אם יכול אני לסמוך על בקיאותי:",
+   "h": "afdf8bd9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Since I am learned in seeing the signs of a sac.</b> – Since I recognize how to see the signs of a sac, what is called \"formed\": may I rely on my expertise?",
+   "note": ""
+  },
+  "3:3:6:2": {
+   "he": "<b>רישיה דרישך יכווה ברותחין.</b> על עצמו אמר כן שהיה רבו וכלומר אני שבקי הרבה בזה יכולני לירד לספיקות החמורות שיש בו ולסמוך עלי אבל אתה למה לך זה ולא תיכוה אפי' בפושרין ולא תסמוך על עצמך אפי' בספק הקל:",
+   "h": "5f747563",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The head of your head may be scalded with boiling [water].</b> – He said this of himself, for he was his teacher; that is, I, who am very expert in this, can enter its severe doubts and rely on myself. But you – why do you need this? You should not be scalded even with lukewarm [water]: do not rely on yourself even in a light doubt.",
+   "note": ""
+  },
+  "3:3:6:3": {
+   "he": "<b>שבלוליה דכר שבלולה נוקבה.</b> מלשון כמו שבלול תמס יהלוך והוא שרץ הגדל בנרתיקו ואומרות הנשי' אם השפיר הוא כצורת שבלוליה והוא הזכר שבאותו המין ודאי הולד זכר היה ואם כמו שבלולה היא נקיבת המין נקבה היתה ולית אנן סמכין עליהון לענין ימי טוהר וימי טומאה:",
+   "h": "b8185508",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Shabluleh</i> – male; <i>shablulah</i> – female.</b> – From the expression \"like a snail (<i>shablul</i>) that melts as it goes\" (Psalms 58:9), a creeping creature that grows in its shell. The women say: if the sac is like the form of a <i>shabluleh</i>, which is the male of that species, the child was surely male; and if like a <i>shablulah</i>, the female of the species, it was female. We do not rely on them regarding the days of purity and the days of impurity.",
+   "note": ""
+  },
+  "3:3:6:4": {
+   "he": "<b>נאמנת אשה לומר ילדתי.</b> אם הוא ולד או אינו ולד נאמנת היא לענין טומאת לידה אבל אינו נאמנת לומר זכר הי' או נקבה שאינן בקיאות בזה:",
+   "h": "49f09533",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A woman is trusted to say \"I gave birth.\"</b> – Whether it is a child or not a child, she is trusted with respect to the impurity of birth; but she is not trusted to say it was male or female, for they are not expert in this.",
+   "note": ""
+  }
+ },
+ "review": {}
+}
