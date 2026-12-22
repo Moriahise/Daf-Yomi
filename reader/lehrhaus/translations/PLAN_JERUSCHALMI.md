@@ -1,5 +1,7 @@
 # Plan · Korban HaEdah und Pnei Moshe zum Jeruschalmi
 
+> **Ersetzt am 21.12.2026:** Die Reihenfolge folgt jetzt dem Daf Yomi ab Bekhorot 30 (Buchreihe *Ilan Chai*), siehe `FAHRPLAN.md`. Die Tempel-Regeln (Erläuterungen, Einführungen) gelten unverändert.
+
 **Stand 21.12.2026** · Moriahise/Daf-Yomi · vorbereitet auf Basis von `main` @ `5c90fed`
 
 ## 1 · Auftrag

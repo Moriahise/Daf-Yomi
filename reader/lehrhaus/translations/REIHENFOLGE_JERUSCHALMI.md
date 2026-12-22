@@ -1,5 +1,7 @@
 # Reihenfolge der Lieferungen · Jeruschalmi
 
+> **Ersetzt am 21.12.2026:** Die Reihenfolge folgt jetzt dem Daf Yomi ab Bekhorot 30 (Buchreihe *Ilan Chai*), siehe `FAHRPLAN.md`. Die Tempel-Regeln (Erläuterungen, Einführungen) gelten unverändert.
+
 Stand 21.12.2026. Erzeugt aus `reader/lehrhaus/yerushalmi.py plan` und der Mikdasch-Einstufung (`lehrhaus/mikdash.py`). Jede Lieferung ist eine Zeile; „mach weiter“ = nächste offene Lieferung.
 
 - **Phase 1 · Mikdasch-Kern:** alle Teile mit mindestens einer Kern-Halacha, Traktate nach Gewicht des Tempelthemas: Joma, Pessachim, Schewuot, Sukka, Chagiga, Sota, Taanit, Rosch haSchana, Megilla, Nasir, Eruwin 10, Beiza 2, Kidduschin 2, Jewamot 11. Je Lieferung 4 Teile (Kern-Teile haben höchstens 60 Kommentare, dazu die Erläuterungen).
