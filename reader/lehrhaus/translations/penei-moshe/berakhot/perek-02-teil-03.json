@@ -1,0 +1,941 @@
+{
+ "work": "penei-moshe",
+ "masechet": "berakhot",
+ "perek": 2,
+ "teil": 3,
+ "template": {
+  "stand": "5c1d312b",
+  "created": "2026-12-22",
+  "halakhot": [
+   "2:4",
+   "2:5",
+   "2:6"
+  ],
+  "comments": 114,
+  "temple_notes": 3,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Berakhot",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "2:4:1:1": {
+   "he": "מתני' <b>ר' יוסי אמר לא יצא.</b> משום דכתיב שמע השמע לאזניך מה שאתה מוציא מפיך ות\"ק סבר שמע בכל לשון שאתה שומע והלכה כת\"ק:",
+   "h": "71af097f",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Rabbi Yose says: he has not fulfilled [his obligation].</b> – Because it is written \"Hear\" (Deuteronomy 6:4): let your ears hear what you utter with your mouth. The first Tanna holds: \"Hear\" – in any language that you understand. The halakha follows the first Tanna.",
+   "note": ""
+  },
+  "2:4:1:2": {
+   "he": "<b>קרא ולא דקדק באותיותיה.</b> להוציאן בשפתו יפה בשתי תיבות שהתיבה השניה מתחלת באות שנגמרת הראשונה כגון על לבבך עשב בשדך וכיוצא בהן ואם אינו נותן ריוח ביניהם להפרידן נמצא קורא אותן שתי תיבות באות אחת:",
+   "h": "7990e910",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He recited and was not exact in its letters.</b> – To pronounce them properly with his lips in two words where the second word begins with the letter with which the first ends, such as <i>al levavkha</i>, <i>esev besadkha</i> and the like; if he does not leave a space between them to separate them, he turns out to read those two words with one letter.",
+   "note": ""
+  },
+  "2:4:1:3": {
+   "he": "<b>ר' יוסי אומר יצא.</b> והלכה כר' יוסי מיהו לכתחילה צריך לדקדק באותיותיה וכן יזהר שלא יניח הנד ולא יניד הנח ולא ירפה החזק ולא יחזק הרפה וצריך להתיז הזי\"ן של תזכרו שלא יהא נראה כאומר תשכרו בשי\"ן כלומר כדי שתרבו שכר והרי אין ראוי לשמש את הרב על מנת לקבל פרס:",
+   "h": "711e7699",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose says: he has fulfilled [his obligation].</b> – The halakha follows Rabbi Yose. However, in the first place he must be exact in its letters. Likewise he should take care not to make a quiescent [<i>sheva</i>] vocal, nor a vocal one quiescent, nor soften a hard [letter], nor harden a soft one; and he must sound the <i>zayin</i> of <i>tizkeru</i> clearly, so that it not seem as though he says <i>tiskeru</i> with a <i>shin</i>, as if to say \"so that you may increase reward\" – and one should not serve the master in order to receive a reward.",
+   "note": ""
+  },
+  "2:4:1:4": {
+   "he": "<b>הקורא למפרע.</b> הקדים פסוק שלישי לשני ושני לראשון וכיוצא בזה:",
+   "h": "8ce76698",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who reads out of order.</b> – He put the third verse before the second, and the second before the first, and the like.",
+   "note": ""
+  },
+  "2:4:1:5": {
+   "he": "<b>לא יצא.</b> דכתיב והיו הדברים בהווייתן יהו כלומר כסדר שהן כתובין בתורה ומיהו אם הקדים הפרשיות זו לזו אין זה חשוב למפרע ויצא שהרי אינן סדורות כך זו לאחר זו בתורה:",
+   "h": "2bf15341",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He has not fulfilled [his obligation].</b> – For it is written \"And these words shall be\" (Deuteronomy 6:6): as they are they shall be, that is, in the order in which they are written in the Torah. However, if he put one section before another, this is not considered \"out of order,\" and he has fulfilled [his obligation], for they are not arranged one after another in this way in the Torah.",
+   "note": ""
+  },
+  "2:4:1:6": {
+   "he": "<b>יחזור למקום שטעה.</b> אם בין פרק לפרק טעה שאינו יודע באיזה פרק הפסיק ולראש איזה הפרק יחזור חוזר להפסק הראשון שהוא והיה אם שמוע ולדעת הרמב\"ם חוזר לראש פרק הראשון שהוא ואהבת אבל אם באמצע הפרק פסק שיודע הפרק שפסק בו אבל אינו יודע באיזה מקום מאותו הפרק פסק חוזר לראש אותו הפרק ואם היה קורא וכתבתם ואינו יודע אם הוא בוכתבתם של שמע או בוכתבתם של והיה אם שמוע חוזר לוכתבתם של שמע ואם נסתפק לאחר שהתחיל למען ירבו אינו חוזר שעל הרגל לשונו הוא הולך:",
+   "h": "df36bf3a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He should go back to the place where he erred.</b> – If he erred between section and section, so that he does not know in which section he stopped and to the beginning of which section he should return, he goes back to the first break, which is \"And it shall be, if you diligently obey\"; and in the opinion of the Rambam he goes back to the beginning of the first section, which is \"And you shall love.\" But if he stopped in the middle of a section, so that he knows the section in which he stopped but not at which place in that section, he goes back to the beginning of that section. And if he was reading \"and you shall write them\" and does not know whether he is at the \"and you shall write them\" of the Shema or that of \"And it shall be, if you diligently obey,\" he goes back to the \"and you shall write them\" of the Shema. But if he became doubtful after he had begun \"that your days may be multiplied,\" he does not go back, for his tongue follows its habit.",
+   "note": ""
+  },
+  "2:4:2:1": {
+   "he": "גמ' <b>רב אמר הלכה כדברי שניהם להקל.</b> בשני החלוקות האלו במתני' הלכה כדברי המיקל ברישא כת\"ק ובקרא ולא דקדק כר' יוסי:",
+   "h": "dd604458",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Rav said: the halakha follows both of them, leniently.</b> – In these two parts of the Mishnah the halakha follows the lenient one: in the first clause the first Tanna, and in \"he recited and was not exact\" Rabbi Yose.",
+   "note": ""
+  },
+  "2:4:2:2": {
+   "he": "<b>ופריך דלא כן מה אנן אמרין.</b> הא פשיטא הוא הא ברישא סתמא היא ור' יוסי פליג וא\"כ הלכה כסתמא ובסיפא ר' יוסי ור' יהודה והלכ' כר' יוסי בכל מקום לגביה דר' יהודה וא\"כ מה צריכה למימר רב להאי הלכה:",
+   "h": "9eb5e785",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: for otherwise, what would we say?</b> – This is obvious! In the first clause there is an anonymous [ruling] and Rabbi Yose disagrees, so the halakha follows the anonymous one; and in the last clause it is Rabbi Yose and Rabbi Yehuda, and everywhere the halakha follows Rabbi Yose against Rabbi Yehuda. So why did Rav need to state this halakha?",
+   "note": ""
+  },
+  "2:4:2:3": {
+   "he": "<b>אלא בגין שמע דתני לה ר' חייא בשם ר\"מ.</b> כלומר משום דר' חייא בתוספתא קתני להאי דינא דשמע שיצא אף אם לא השמיע לאזניו בשם ר\"מ דס\"ל הכי והכי איתא התם בפ\"ב בעל קרי שאין לו מים לטבול ה\"ז קורא את שמע ואינו משמיע לאזניו ואינו מברך לא לפניה ולא לאחריה דברי ר\"מ וחכמים אומרים קורא את שמע ומשמיע לאזניו ומברך לפניה ולאחריה אמר ר' מאיר פעם אחת היינו יושבין לפני ר\"ע בבית המדרש והיינו קורין את שמע ולא היינו משמיעים לאזנינו מפני קסדור אחד שהיה עומד על הפתח אמרו לו אין שעת הסכנה ראיה לפי שמלכות הרשעה גזרה על התורה ועל המצות אלמא דר\"מ הוא דס\"ל דלא השמיע לאזניו יצא וחכמים הוא דסברי לא יצא והתירו לבעל קרי בשעת הדחק שאין לו מים לפי שאינו יוצא בלא השמיע לאזניו ות\"ק דמתני' היינו ר\"מ וחכמים דתוספתא ר' יוסי היא וא\"כ הוה אמינא דהדרינן לכללא ר\"מ ור' יוסי הלכה כר' יוסי:",
+   "h": "c5ac55fd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rather, because of \"Hear,\" which Rabbi Ḥiyya taught in the name of Rabbi Meir.</b> – That is, because Rabbi Ḥiyya in the Tosefta teaches this law of \"Hear\" – that he fulfills [his obligation] even if he did not make his ears hear – in the name of Rabbi Meir, who holds so. So it is there in chapter two: \"A <i>ba'al keri</i> who has no water in which to immerse recites the Shema without making his ears hear, and blesses neither before it nor after it – the words of Rabbi Meir. And the Sages say: he recites the Shema, makes his ears hear, and blesses before it and after it. Rabbi Meir said: once we were sitting before Rabbi Akiva in the study house and reciting the Shema without making our ears hear, because of a quaestor who was standing at the door. They said to him: a time of danger is no proof\" – for the wicked kingdom had decreed against the Torah and the commandments. Hence it is Rabbi Meir who holds that if he did not make his ears hear he has fulfilled [his obligation], and it is the Sages who hold that he has not; and they permitted the <i>ba'al keri</i> in a time of need, when he has no water, because he does not fulfill [his obligation] without making his ears hear. So the first Tanna of the Mishnah is Rabbi Meir, and the Sages of the Tosefta are Rabbi Yose; and then I would have said that we return to the rule: [between] Rabbi Meir and Rabbi Yose, the halakha follows Rabbi Yose.",
+   "note": ""
+  },
+  "2:4:2:4": {
+   "he": "<b>לפום כן.</b> צריך רב למימר הלכה כדברי שניהם להקל הואיל ורבי סתים לן להרישא ש\"מ דהלכה כת\"ק:",
+   "h": "f2d2f27f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Therefore.</b> – Rav needs to say \"the halakha follows both of them leniently,\" since Rabbi taught us the first clause anonymously; we learn that the halakha follows the first Tanna.",
+   "note": ""
+  },
+  "2:4:3:1": {
+   "he": "<b>למי נצרכה.</b> האי ברייתא לר' יוסי דמתני' כדמפרש ואזיל:",
+   "h": "d33d4e2b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For whom is it needed?</b> – This baraita, for Rabbi Yose of the Mishnah, as he goes on to explain.",
+   "note": ""
+  },
+  "2:4:3:2": {
+   "he": "<b>היידין ר' יוסי.</b> איזה ר' יוסי וקאמר הדא דתנינן וכו' וכלומר דלר' יוסי דס\"ל במתני' דבק\"ש אף בדיעבד לא יצא קמ\"ל דבתפילה מודה הוא דבדיעבד יצא דלא כתיב בה שמע. וכן י\"ל דהאי למי נצרכה אמתני' דתרומות נמי קאי דקתני התם חרש המדבר ואינו שומע לא יתרום לפי שלכתחילה צריך להשמיט לאזניו כשמברך ובדיעבד תרומתו תרומה דאף ר' יוסי דמתני' מודה בה מיהו הא דלקמן אמתני' דמגילה איתמר כדמשמע מהסוגיא ולא שייכא כולה אמתני' דתרומות כ\"א מקצת ממנה:",
+   "h": "ce957a04",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Which Rabbi Yose?</b> – And he says: this one that we learned, etc. That is, for Rabbi Yose, who holds in the Mishnah that with the Shema even after the fact he has not fulfilled [his obligation], it teaches us that with prayer he agrees that after the fact he has fulfilled it, since \"Hear\" is not written of it. One may also say that this \"for whom is it needed\" refers to the Mishnah in Terumot as well, which teaches there: \"A deaf person who speaks but does not hear should not separate teruma,\" because in the first place one must make one's ears hear when blessing; but after the fact his teruma is teruma, for even Rabbi Yose of the Mishnah agrees with this. However, what follows below was said about the Mishnah in Megillah, as is implied by the discussion, and only part of it, not all of it, pertains to the Mishnah in Terumot.",
+   "note": ""
+  },
+  "2:4:3:3": {
+   "he": "<b>אמר רב מתנה דר' יוסי היא.</b> האי דרב מתנה לאו אמתני' דהכא איתמר אלא אמתני' דפ\"ב דמגילה כדלקמן והכי נמי גרים לדרב מתנה התם ואיידי דמשתעי בדינא דר' יוסי מייתי לה וכן נמי מייתי לה בפ\"ק דתרומות וכדרך הש\"ס הזה דאגב מייתי לכולא מילתא מה דאיתמר בדוכתיה. דתנינן התם הכל כשרין לקרות את המגילה חוץ מחרש שוטה וקטן ועלה קאמר רב מתנה התם דמתני' דפוסל בחרש דר' יוסי היא:",
+   "h": "3606b6a6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rav Matana said: it is Rabbi Yose's.</b> – This [statement] of Rav Matana was not said on our Mishnah here, but on the Mishnah in chapter two of Megillah, as below; and that is also how Rav Matana's [statement] is read there. Since he is discussing the law of Rabbi Yose, he brings it; and he also brings it in chapter one of Terumot, in the manner of this Talmud, which brings incidentally the whole matter that was said in its own place. For we learned there: \"All are fit to read the Megillah except a deaf person, an imbecile and a minor\"; and on it Rav Matana says there that the Mishnah that disqualifies the deaf person is Rabbi Yose's.",
+   "note": ""
+  },
+  "2:4:3:4": {
+   "he": "<b>א\"ר יוסי.</b> הוא ר' יוסי אמורא דהאי ש\"ס ולפעמים קורא אותו רב יוסף כדמשמע בכמה דוכתי:",
+   "h": "dec2fca4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose said.</b> – This is Rabbi Yose, the Amora of this Talmud; sometimes he is called Rav Yosef, as is implied in several places.",
+   "note": ""
+  },
+  "2:4:3:5": {
+   "he": "<b>הוינן סברין מימר.</b> אי לאו דאוקמי רב מתנה למתני' דמגילה כר' יוסי דמתני' היינו סוברין לומר דעד כאן ל\"פ רבנן ור' יוסי במתני' אלא בשמע משום דכתיב בה שמע ומר דריש לה להשמיע לאזניו ומר דריש לבכל לשון כדפרישית במתני':",
+   "h": "28df915e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>We used to think to say.</b> – Had Rav Matana not established the Mishnah in Megillah as following Rabbi Yose of the Mishnah, we would have thought to say that the Rabbis and Rabbi Yose disagree in the Mishnah only about the Shema, because \"Hear\" is written of it: one master expounds it as \"make your ears hear,\" and the other expounds it as \"in any language,\" as I explained in the Mishnah.",
+   "note": ""
+  },
+  "2:4:3:6": {
+   "he": "<b>הא שאר כל המצות.</b> דלא גלי לן קרא לא פליג ר' יוסי ומודה הוא דא\"צ להשמיע לאזניו אבל מן מה דאמר רב מתנה ר' יוסי היא מתני' דמגילה הוי היא שאר כל המצות כק\"ש לר' יוסי ובדיעבד נמי לא יצא חרש במגילה כדמפרש טעמיה דדריש מוהאזנת למצותיו:",
+   "h": "ab5f2bc5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But all other commandments.</b> – Where Scripture has not revealed it to us, Rabbi Yose does not disagree, and agrees that one need not make one's ears hear. But from what Rav Matana said – that the Mishnah in Megillah is Rabbi Yose's – all other commandments are like the Shema according to Rabbi Yose, and even after the fact the deaf person has not fulfilled [his obligation] with the Megillah, as he explains his reason, expounding \"and you shall give ear to His commandments\" (Exodus 15:26).",
+   "note": ""
+  },
+  "2:4:4:1": {
+   "he": "<b>אמר רב חסדא לית כאן חרש.</b> רב חסדא פליג אדרב מתנה דאוקי לההיא מתני' כר' יוסי וקאמר דאפי' תימא כר' יהודא ובחרש בדיעבד יצא וא\"נ אפי' לכתחילה ולא גרסינן במתני' דמגילה חרש אלא אשגרת לישן היא הואיל דבכל מקום שונה התנא חרש עם שוטה וקטן קאמר הכי וחרש דקתני לאו דוקא הוא לדינא:",
+   "h": "a8105ac3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rav Ḥisda said: there is no deaf person here.</b> – Rav Ḥisda disagrees with Rav Matana, who established that Mishnah as Rabbi Yose's, and says that you may even say it follows Rabbi Yehuda, and the deaf person fulfills [his obligation] after the fact, or even in the first place. We do not read \"deaf person\" in the Mishnah of Megillah; rather it is a habit of the tongue: since everywhere the Tanna teaches \"a deaf person\" together with \"an imbecile and a minor,\" he says so here too, and \"deaf person\" that it teaches is not precise for the law.",
+   "note": ""
+  },
+  "2:4:4:2": {
+   "he": "<b>מתני' לר' יהודה.</b> כלומר והשתא מתניתא דהתם לר' יהודה נמי אתייא וכדאמרן:",
+   "h": "fdc9dc16",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Mishnah for Rabbi Yehuda.</b> – That is, now the Mishnah there goes also according to Rabbi Yehuda, as we said.",
+   "note": ""
+  },
+  "2:4:4:3": {
+   "he": "<b>א\"ר יוסי.</b> אע\"ג דפליג רב חסדא עליה דרב מתנה ואוקי למתני' דמגילה כר' יודא מסתברא הוא דמיהת מתני' דתרומות דתנינן התם בפ\"ק חרש המדבר ואינו שומע לא יתרום לפי שאינו שומע הברכה ואם תרם תרומתו תרומה בהאי מתני' מודה רב חסדא דלא אתיא אלא כר' יוסי ואע\"ג דר' יוסי דמתני' דהכא ס\"ל דאף בדיעבד לא יצא שאני' התם דברכות מדרבנן הן והלכך לכתחילה הוא דלא יתרום ובדיעבד תרומתו תרומה דאין הברכות מעכבות וכן א\"ר חנינא בשם רב חסדא דמוקי למתני' דתרומות כר' יוסי דמתני':",
+   "h": "85e2e098",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose said.</b> – Although Rav Ḥisda disagrees with Rav Matana and establishes the Mishnah in Megillah as Rabbi Yehuda's, it is reasonable that at least for the Mishnah in Terumot – which we learned there in chapter one: \"A deaf person who speaks but does not hear should not separate teruma, because he does not hear the blessing; and if he separated, his teruma is teruma\" – Rav Ḥisda agrees that this Mishnah goes only according to Rabbi Yose. Although Rabbi Yose of our Mishnah holds that even after the fact he has not fulfilled [his obligation], there it is different, for the blessings are rabbinic; therefore in the first place he should not separate, but after the fact his teruma is teruma, for the blessings do not invalidate. And so Rabbi Ḥanina said in the name of Rav Ḥisda, establishing the Mishnah in Terumot as Rabbi Yose of our Mishnah.",
+   "note": ""
+  },
+  "2:4:4:4": {
+   "he": "<b>א\"ר יוסי בר בון.</b> על כרחך אית לן למימר דמתני' דתרומות ר' יוסי היא וא\"צ ראיה דמגופא דמתני' שמעינן לה דהא תנינן התם חמשה קדמייתא חמשה לא יתרומו ואם תרמו אין תרומתן תרומה החש\"ו וכו' ולא תניתה להאי חרש המדבר ואינו שומע עמהן ואי משום דהני חמשה אפי' בדיעבד אין תרומתן תרומה ובמדבר ואינו שומע בדיעבד תרומתו תרומה אכתי קשיא והא תנינן התם לקמן חמשה אחרנייתא חמשה לא יתרומו ואם תרמו תרומתן תרומה האלם והשיכור וכו' ולמה לא תניתה למדבר ואינו שומע עמהן:",
+   "h": "d2ca64e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose bar Bun said.</b> – Perforce we must say that the Mishnah in Terumot is Rabbi Yose's, and no proof is needed, for we learn it from the Mishnah itself. For we learned there the first five: \"Five may not separate teruma, and if they separated, their teruma is not teruma: the deaf person, the imbecile, etc.\"; and it did not teach this deaf person who speaks but does not hear together with them. And if it is because with these five even after the fact their teruma is not teruma, whereas with one who speaks but does not hear, after the fact his teruma is teruma – there is still a difficulty: for we learned there below the other five: \"Five may not separate teruma, and if they separated their teruma is teruma: the mute, the drunkard, etc.\" Why did it not teach the one who speaks but does not hear together with them?",
+   "note": ""
+  },
+  "2:4:4:5": {
+   "he": "<b>הוי סופך מימר.</b> אלא על כרחך דהאי דמדבר ואינו שומע דר' יוסי היא ומשום הכי לא קתני לה עם הני חמשה אחרנייתא דהא קמ\"ל התנא דהאי דינא המדבר ואינו שומע כר' יוסי היא דמודה בה דבדיעבד יצא דאלו הוי תני עם הני חמשה האחרונים ה\"א דהאי דינא כר' יהודה אתיא וס\"ל דלכתחיל' לא כמו באינך דאפי' לר' יהודה לכתחילה לא ודמיא להנך חמשה דהתם הלכך הוא דתני באנפי נפשה לאשמעינן דהאי דינא כר' יוסי הוא ומודה בה לענין דיעבד כדאמרן אבל לר' יהודה אפי' לכתחילה הוא תורם:",
+   "h": "fc399d06",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>You will end up saying.</b> – Rather, perforce this [law] of one who speaks but does not hear is Rabbi Yose's, and that is why it is not taught together with those other five. For the Tanna teaches us that this law of one who speaks but does not hear follows Rabbi Yose, who agrees in it that after the fact he has fulfilled [his obligation]. Had it been taught together with those last five, I would have said that this law goes according to Rabbi Yehuda, who holds that in the first place he should not [separate], as with the others, where even according to Rabbi Yehuda in the first place he should not, and it would resemble those five there. Therefore it is taught by itself, to teach us that this law follows Rabbi Yose, who agrees in it regarding after the fact, as we said; but according to Rabbi Yehuda he separates even in the first place.",
+   "note": ""
+  },
+  "2:4:5:1": {
+   "he": "<b>אלו.</b> התיבות שצריכין דיקדוק ליתן ריוח בין הדבקים:",
+   "h": "6015d6ff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>These.</b> – The words that require exactness, to leave a space between the adjoining [letters].",
+   "note": ""
+  },
+  "2:4:5:2": {
+   "he": "<b>אשר נשבע ה'.</b> גם בזה צריך שידקדק להתיז את העי\"ן דלא לישתמע נשבה:",
+   "h": "eed29901",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Which the Lord swore\" (Deuteronomy 11:21).</b> – Here too he must be exact, to sound the <i>ayin</i> clearly, so that it not be heard as <i>nishbah</i>.",
+   "note": ""
+  },
+  "2:4:6:1": {
+   "he": "<b>ובורא חושך.</b> מפני שצריך להזכיר מדת לילה ביום ומדת יום בלילה דלא יאמר ובורא נוגה ואע\"ג דאיכא למ\"ד בריש פסחים דאור לילי הוא וא\"כ מזכיר הוא שניהם אפ\"ה צריך לומר לישנא דלא מסתפקא:",
+   "h": "80eb31f0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And creates darkness.\"</b> – Because one must mention the attribute of night by day and the attribute of day at night, he should not say \"and creates brightness.\" And although there is one opinion at the beginning of Pesaḥim that <i>or</i> means night, so that he would be mentioning both, nevertheless one must use wording that leaves no doubt.",
+   "note": ""
+  },
+  "2:4:6:2": {
+   "he": "<b>שם שרו לך.</b> אם לא אמר פ' ציצית בלילה אמרי' בפ\"ק דאומר מודים אנחנו לך ה' אלהינו שהוצאתנו מארץ מצרים ומבית עבדים ועשית לנו נסים וגבורות על הים ושם שרנו לך ולא יאמר הללו לך מפני שצריך ליזהר דלא לישתמע כתיבה אחת הללוך:",
+   "h": "2d7d03f1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"There we sang to You.\"</b> – If he did not say the section of tzitzit at night, we say in chapter one that he says: \"We give thanks to You, Lord our God, that You brought us out of the land of Egypt and out of the house of bondage, and performed miracles and mighty deeds for us at the Sea, and there we sang to You.\" He should not say \"there they praised You\" (<i>hillelu lekha</i>), because one must take care that it not be heard as one word, <i>hillelukha</i>.",
+   "note": ""
+  },
+  "2:4:6:3": {
+   "he": "<b>צריך להתיז כי לעולם חסדו.</b> בהלל ובפסוקים דלא לישתמע חשדו:",
+   "h": "1f680692",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He must sound clearly \"for His kindness endures forever.\"</b> – In Hallel and in the verses, so that it not be heard as <i>ḥashdo</i> (His suspicion).",
+   "note": ""
+  },
+  "2:4:6:4": {
+   "he": "<b>אם היה לשונו ערוך.</b> כמו ארוך כלומר שהיה מגמגם בלשונו כאלו המגמגמין מחמת שלשונם קצת ארוך וכבד עליהם להוציא המבטא ומאריכין ביותר טרם שמדברין מותר מפני שזה אינו משנה האותיות מהוייתן:",
+   "h": "e9510a2f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If his tongue was <i>arukh</i>.</b> – Like <i>arokh</i> (long); that is, he stammered with his tongue, like those who stammer because their tongue is somewhat long and it is hard for them to articulate, and they draw out a great deal before they speak: it is permitted, because this does not change the letters from their form.",
+   "note": ""
+  },
+  "2:4:7:1": {
+   "he": "<b>והיו כדרך הוייתן יהו.</b> כסדר שהן כתובין בתורה ולא למפרע:",
+   "h": "75c3fd4a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And they shall be\" – as they are they shall be.</b> – In the order in which they are written in the Torah, and not out of order.",
+   "note": ""
+  },
+  "2:4:8:1": {
+   "he": "<b>דכתיב בה ככתבם.</b> משמע כסדר שהיא כתובה ולא למפרע:",
+   "h": "876cde9f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For \"according to their writing\" is written of it.</b> – Implying in the order in which it is written, and not out of order.",
+   "note": ""
+  },
+  "2:4:8:2": {
+   "he": "<b>ברם בהלילא.</b> מ\"ט וקאמר בגין דכתיב ממזרח שמש ועד מבואו מהולל שם ה' מהולל שם ה' ממזרח שמש עד מבואו. הכי גריס לה לקמן בריש פ\"ב דמגילה. כלומר דה\"ק שצריך שיהא מהולל שם ה' כממזרח שמש ועד מבואו כמו שהן כסדר ולא יהפכו כך צריך להלל על הסדר:",
+   "h": "bbcfabb2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But with Hallel.</b> – What is the reason? And he says: because it is written \"From the rising of the sun to its setting, the name of the Lord is praised\" (Psalms 113:3) – \"the name of the Lord is praised from the rising of the sun to its setting.\" So it is read below at the beginning of chapter two of Megillah. That is, this is what it means: the name of the Lord must be praised as from the rising of the sun to its setting, which are in order and are not reversed; so one must praise in order.",
+   "note": ""
+  },
+  "2:4:8:3": {
+   "he": "<b>מה את שמע מינה.</b> כלומר ומה הוא שמקפיד שיאמר על הסדר אם הפסוקים לבד או אף הפרשיות וקאמר ר' אבון עוד היא אמורה על הסדר כלומר גם הפרשיות שלה הן על הסדר ולא יקדים המאוחר למוקדם כדמפרש ואזיל דפרשה הראשונה מדברת לשעבר ולא לנו וכו':",
+   "h": "b0f83769",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What do you learn from it?</b> – That is, what is it that he insists be said in order: the verses alone, or the sections as well? And Rabbi Avun says: \"it is moreover said in order\" – that is, its sections too are in order, and one should not put the later before the earlier, as he goes on to explain: the first section speaks of the past, \"Not to us,\" etc.",
+   "note": ""
+  },
+  "2:4:8:4": {
+   "he": "<b>לימות גוג ומגוג.</b> שיעשה עמנו נפלאות וצריך לכפול החג בהודאה כעבותים הללו:",
+   "h": "7de75f19",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For the days of Gog and Magog.</b> – That He will do wonders for us, and one must multiply the festival with thanksgiving like these cords.",
+   "note": ""
+  },
+  "2:4:8:5": {
+   "he": "<b>לעתיד לבא.</b> לתחיית המתים ואז ג\"כ אודך כמו עתה:",
+   "h": "fa787c9f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For the future to come.</b> – For the resurrection of the dead; and then too \"I will thank You,\" as now.",
+   "note": ""
+  },
+  "2:4:9:1": {
+   "he": "<b>אף מי שהתקין את התפלה וכו'.</b> כלומר ואף התפילה שכל ברכות האמצעיות בקשה להבא הן מ\"מ על הסדר הזה אנחנו מבקשין תעשה עמנו כמו שעשית לשעבר כדמפרש ואזיל לקמיה:",
+   "h": "32c282e6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even the one who instituted the prayer, etc.</b> – That is, even the prayer, all of whose middle blessings are requests for the future, nevertheless in this order we ask that You do with us as You did in the past, as he goes on to explain.",
+   "note": ""
+  },
+  "2:4:9:2": {
+   "he": "<b>חנינו דעה חננתנו דיעה.</b> כלומר חננו דיעה כמו שחננתנו לשעבר וכן כולם:",
+   "h": "0c6c5f9f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Grant us knowledge\" – \"You granted us knowledge.\"</b> – That is, grant us knowledge as You granted us in the past; and likewise all of them.",
+   "note": ""
+  },
+  "2:4:9:3": {
+   "he": "<b>ורצינו בתוכו.</b> וכצ\"ל לית צורכה דשמע עתירתינו ובנה ביתך ורצינו בתוכו. כלומר וכי לא כך היה צריך לומר על הסדר בתחילה שמע עתירתינו ואח\"כ ובנה וכו' אלא כמה דאישתעי קרייא וכו' כמו שהוא כתוב בקרא בתחילה והביאותים אל הר קדשי זה בנין הבית ואח\"כ ושמחתים בבית תפילתי שאשמע תפלתם וישמחו ואח\"כ עולותיהם וזבחיהם לרצון:",
+   "h": "e6d34680",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And be pleased with us within it.\"</b> – So one should read: \"there is no need for 'and hear our plea,' 'build Your house' and 'be pleased with us within it.'\" That is, should one not have said in order first \"hear our plea\" and afterwards \"and build,\" etc.? Rather, \"as Scripture speaks, etc.\": as it is written in the verse, first \"I will bring them to My holy mountain\" – that is the building of the House – and afterwards \"and make them rejoice in My house of prayer\" (Isaiah 56:7), that I will hear their prayer and they will rejoice; and afterwards \"their burnt offerings and their sacrifices shall be accepted.\"",
+   "note": "Isaiah 56:7 gives the order the Gemara follows: first God brings the people \"to My holy mountain\" – the Temple Mount and the rebuilt House – then He makes them rejoice \"in My house of prayer,\" and only then \"their burnt offerings and their sacrifices shall be accepted upon My altar.\" The Amidah mirrors this: \"Build Your house\" (the blessing for Jerusalem and the Temple) comes before \"Hear our voice,\" and the next blessing, <i>Retzeh</i>, asks God to \"restore the service (<i>avodah</i>) to the inner sanctum of Your House\" and accept Israel's offerings (2:4:14:1 below). The verse ends with the words that define the Temple's universal purpose: \"for My house shall be called a house of prayer for all peoples.\""
+  },
+  "2:4:10:1": {
+   "he": "<b>יבין ושב.</b> אחר שיבין ושב:",
+   "h": "95df8ee7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Understand and return\" (Isaiah 6:10).</b> – After he understands, he returns.",
+   "note": ""
+  },
+  "2:4:10:2": {
+   "he": "<b>הסולח וגו' הגואל.</b> וכתיב סליחה וגאולה בחד קרא ופריך ואם כן ויאמר רופא חולים קודם הגאולה כדכתיב הרופא הגואל וקאמר ר' אחא מפני שהגאולה צריכה להיות ברכה שביעית:",
+   "h": "3a62c825",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Who forgives … who redeems\" (Psalms 103:3–4).</b> – Forgiveness and redemption are written in one verse. He objects: if so, let him say \"Healer of the sick\" before redemption, as it is written \"who heals … who redeems.\" And Rabbi Aḥa says: because redemption must be the seventh blessing.",
+   "note": ""
+  },
+  "2:4:10:3": {
+   "he": "<b>כנגד המילה.</b> שצריכה רפואה כדרש הכתוב בריתי היתה אתו ואני נתתי לו החיים:",
+   "h": "deeae60e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Corresponding to circumcision.</b> – Which requires healing, as Scripture expounds: \"My covenant was with him, and I gave him life\" (Malachi 2:5).",
+   "note": ""
+  },
+  "2:4:10:4": {
+   "he": "<b>כנגד קול ה' שובר ארזים.</b> שהוא השם התשיעי שבמזמור ושובר ארזים רמז על בעלי שערים המייקרים את התבואה ומפקיעין את השער:",
+   "h": "8b53908f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Corresponding to \"The voice of the Lord breaks cedars\" (Psalms 29:5).</b> – Which is the ninth Name in the psalm; and \"breaks cedars\" hints at the market speculators who raise the price of produce and inflate the market rate.",
+   "note": ""
+  },
+  "2:4:10:5": {
+   "he": "<b>למה כי קרבו לבא.</b> הגליות אלמא קבוץ גליות בעת שנתברכו השנים:",
+   "h": "42549c1e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Why? For they are drawing near to come\" (Ezekiel 36:8).</b> – The exiles; hence the ingathering of the exiles comes at the time when the years are blessed.",
+   "note": ""
+  },
+  "2:4:10:6": {
+   "he": "<b>והדין נעשה.</b> כדכתיב ואשיבה ידי עליך ואצרוף כבור סגיך וכתיב ואשיבה שפטיך כבראשונה:",
+   "h": "eee8a17d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And judgment is done.</b> – As it is written \"And I will turn My hand against you and purge your dross\" (Isaiah 1:25), and it is written \"And I will restore your judges as at first\" (Isaiah 1:26).",
+   "note": ""
+  },
+  "2:4:10:7": {
+   "he": "<b>והזדים נכנעים.</b> כדכתיב ושבר פושעים וחטאים יחדיו יכלו והצדיקים שמחים דכתיב וכל קרני רשעים אגדע תרוממנה קרנות צדיק ולכך הם תכופים זו אחר זו:",
+   "h": "e684c487",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the wicked are humbled.</b> – As it is written \"And the destruction of the transgressors and the sinners shall be together\" (Isaiah 1:28); \"and the righteous rejoice,\" as it is written \"All the horns of the wicked I will cut off; the horns of the righteous shall be lifted up\" (Psalms 75:11). Therefore they follow closely one after another.",
+   "note": ""
+  },
+  "2:4:10:8": {
+   "he": "<b>אחר ישובו בני ישראל.</b> לירושלים ואז ובקשו וגו':",
+   "h": "0ed1501e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Afterwards the children of Israel shall return\" (Hosea 3:5).</b> – To Jerusalem; and then \"and they shall seek,\" etc.",
+   "note": ""
+  },
+  "2:4:11:1": {
+   "he": "<b>אין מי חייא.</b> אם מן החיים הוא יהיה שמו דוד ואם מן המתים הוא יהיה דוד בעצמו:",
+   "h": "d13396de",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If he is from the living.</b> – If he is from the living, his name will be David; and if he is from the dead, it will be David himself.",
+   "note": ""
+  },
+  "2:4:11:2": {
+   "he": "<b>למשיחו לדוד.</b> לעולם דוד הוא משיחו:",
+   "h": "4499a628",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"To His anointed, to David\" (Psalms 18:51).</b> – His anointed is always David.",
+   "note": ""
+  },
+  "2:4:12:1": {
+   "he": "<b>הוא צמח הוא מנחם.</b> הכל אחד כפי הגימטריא:",
+   "h": "4dd87e9f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is Tzemaḥ, he is Menaḥem.</b> – It is all one, by gematria.",
+   "note": ""
+  },
+  "2:4:12:2": {
+   "he": "<b>ודא מסייעא להו.</b> האי עובדא דלקמן דקאמר מנחם שמיה והובא מעשה הזאת באיכה רבתי:",
+   "h": "ca8dc18f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And this supports them.</b> – The following incident, in which it says his name is Menaḥem. This story is also brought in Eikhah Rabbah.",
+   "note": ""
+  },
+  "2:4:12:3": {
+   "he": "<b>קאים רדי.</b> היה עומד וחורש וצעק השור שלו צעקה אחת וא\"ל ערבי א' שעבר לפניו יהודאי תתיר צמד השורים וקנקן המחרישה שלך ותניח מלחרוש מפני שהיום חרוב בית המקדש שלכם ואחר כך שצעק עוד פעם שנית א\"ל קשור שורך ותחרוש מפני שבו ביום נולד מלך המשיח שלכם:",
+   "h": "91fdaa93",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>He stood plowing.</b> – He was standing and plowing, and his ox lowed once. An Arab who passed before him said to him: \"Jew, untie your yoke of oxen and the plowshare of your plow, and stop plowing, for today your Temple has been destroyed.\" Afterwards, when it lowed a second time, he said to him: \"Tie up your ox and plow, for on this very day your King Messiah has been born.\"",
+   "note": "The story is set on the day the Second Temple was burned by the Romans in 70 CE – by rabbinic tradition the Ninth of Av (Mishnah Ta'anit 4:6); Josephus (<i>Jewish War</i> 6.4.5) dates the fire to the tenth of that month. That the news comes through an ox's lowing and a passing Arab, to a Jew plowing in the valley of Arbel in Galilee, expresses how the destruction was felt even in the fields far from Jerusalem; the story recurs in Eikhah Rabbah. The double message – \"untie your plow, for the Temple is destroyed\" and \"tie it again, for the Messiah is born\" – sets out the rabbinic teaching that the redeemer was born at the very moment of the destruction, so that mourning and hope begin on the same day."
+  },
+  "2:4:12:4": {
+   "he": "<b>מן הן.</b> מאיזה מקום הוא:",
+   "h": "4f06550b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From where?</b> – From what place is he?",
+   "note": ""
+  },
+  "2:4:12:5": {
+   "he": "<b>ואי אעביד זבן לבדים למיינוקא.</b> ועשה עצמו מוכר הלבדין והמטפחות שכורכין בהם התינוקות והיה עולה למקום ויוצא למקום עד שבא לאותו המקום שאמר לו הערבי והיו כל הנשים לוקחין ממנו הלבדין ואמו של מנחם לא באת לקנות ושמע קול הנשים אומרות וקוראות לה אימיה דמנחם תבא הנה ותקנה בשביל בנך והיתה עונה אותן אני הייתי רוצה לחנקו לשונא ישראל וכלפי התינוק היתה מכנה כן לפי שביום שנולד נחרב בית המקדש ואמר לה האיש הזה בטוח אני שכשם שנחרב ביומו כך עתיד להבנות ביומו ובא ותקנה לו ואמרה לו אין לי מעות וא\"ל ומה איכפת לי קח עתה בשבילו ואם אין לך מעות אבוא פעם אחרת לכאן ואקח המעות לאחר ימים בא וחזר להמקום ושאל על אותו התינוק מה הוא עושה ואמרה לו מן השעה שראית אותי ודברנו ממנו בא רוח סערה וחטפה אותו מידי והשיאו ונעלם מעיני:",
+   "h": "c60dd814",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>And he made himself a seller of felt cloths for babies.</b> – He made himself a seller of felt cloths and wraps in which infants are swaddled, and went up to one place and out of another, until he came to the place the Arab had told him. All the women bought felt cloths from him, but Menaḥem's mother did not come to buy. He heard the voice of the women saying and calling to her: \"Menaḥem's mother, come here and buy for your son!\" And she answered them: \"I would like to strangle him – the enemy of Israel\" – she referred to the child by this euphemism – \"for on the day he was born the Temple was destroyed.\" This man said to her: \"I am confident that just as it was destroyed on his day, so it will be rebuilt on his day. Come and buy for him.\" She said to him: \"I have no money.\" He said to her: \"What does it matter to me? Take now for him, and if you have no money, I will come here another time and take the money.\" After some days he came back to the place and asked about that child, what he was doing. She said to him: \"From the hour you saw me and we spoke of him, a stormwind came and snatched him from my hands, carried him off, and he vanished from my eyes.\"",
+   "note": "The mother's bitter words turn on the coincidence of the birth and the destruction of the Temple, and the stranger's reply states the principle behind the whole story: \"just as it was destroyed on his day, so it will be rebuilt on his day.\" The rebuilding of the Temple is here bound to the coming of the Messiah, as in the order of the Amidah, where \"Build Jerusalem\" and \"the sprout of David\" stand next to each other (2:4:10:8 above), and in the prophetic image of the redeemer who \"shall build the Temple of the Lord\" (Zechariah 6:12, of the one \"whose name is Tzemaḥ\"). The child's disappearance in a stormwind marks the redemption as hidden and delayed, not cancelled."
+  },
+  "2:4:12:6": {
+   "he": "<b>מה לנו ללמוד מן הערבי הזה.</b> שאמר שנולד באותו היום והלא מקרא מלא הוא והלבנון באדיר יפול זה בית המקדש ואז מיד ויצא חטר מגזע ישי ויוולד מלך המשיח:",
+   "h": "b3e6df5f",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>What need have we to learn from this Arab?</b> – Who said that he was born on that day? Is there not an explicit verse: \"And the Lebanon shall fall by a mighty one\" (Isaiah 10:34) – this is the Temple – and then immediately \"And a shoot shall come forth from the stock of Jesse\" (Isaiah 11:1), and the King Messiah will be born.",
+   "note": "\"Lebanon\" as a name for the Temple is a fixed rabbinic interpretation: the House was built of cedars of Lebanon (1 Kings 5:20–24), and it \"makes white\" (<i>malbin</i>) the sins of Israel (Sifrei Devarim 28; Bavli Yoma 39b, where Rabban Yoḥanan ben Zakkai applies \"Open your doors, O Lebanon, that fire may devour your cedars,\" Zechariah 11:1, to the Temple's fall). Rabbi Bun reads the juxtaposition of Isaiah 10:34 and 11:1 to mean that the fall of the Temple is followed directly by the shoot from the stock of Jesse, the Davidic redeemer; so the tradition that the Messiah was born on the day of the destruction needs no witness beyond Scripture."
+  },
+  "2:4:13:1": {
+   "he": "<b>כנגד ה' למבול ישב.</b> שבו השם הט\"ו שבמזמור ועל שם שהוא שומע תפלה וכולה ומעכב את הפורענות מלבא לעולם כמו שנשבע מלהביא עוד המבול:",
+   "h": "5dfd4a5f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Corresponding to \"The Lord sat enthroned at the Flood\" (Psalms 29:10).</b> – For in it is the fifteenth Name in the psalm; and because He hears prayer, and withholds and holds back calamity from coming into the world, just as He swore not to bring the Flood again.",
+   "note": ""
+  },
+  "2:4:14:1": {
+   "he": "<b>עבודה להודייה.</b> כלומר ואחר התפלה היא העבודה כמו שמפורש לעיל ושמחתים בבית תפלתי עולותיהם וזבחיהם לרצון ואחר העבודה הודייה כדכתיב זבח תודה אחר זביחה תן הודאה:",
+   "h": "e45b25cb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The service [precedes] the thanksgiving.</b> – That is, after the prayer comes the service, as explained above: \"and make them rejoice in My house of prayer; their burnt offerings and their sacrifices shall be accepted\" (Isaiah 56:7). And after the service, thanksgiving, as it is written \"He who sacrifices a thanksgiving offering honors Me\" (Psalms 50:23): after the sacrifice, give thanks.",
+   "note": "The seventeenth blessing of the Amidah, <i>Avodah</i> (\"Be pleased … and restore the service to the inner sanctum of Your House\"), was originally the blessing said by the priests in the Temple itself: Mishnah Tamid 5:1 lists \"<i>Avodah</i>\" among the blessings recited in the Chamber of Hewn Stone after the morning <i>tamid</i>, and Mishnah Yoma 7:1 has the High Priest say a blessing \"on the service\" on Yom Kippur. In the prayer it asks for the return of the sacrificial service; it is followed by <i>Hoda'ah</i>, the thanksgiving, which Psalms 50:23 links to the thanksgiving offering (<i>zevaḥ todah</i>). The sequence prayer – service – thanksgiving thus reproduces the progression of Isaiah 56:7: the House of prayer, the accepted offerings, and the gratitude that follows."
+  },
+  "2:4:14:2": {
+   "he": "<b>יותר מן השלום שנאמר ה' עוז לעמו יתן.</b> העוז שהוא יתן להם הוא שה' יברך את עמו בשלום והוא הכלי המחזיק ברכה וזהו העוז והתוקף כמחזיק בדבר בכח ואין אדם יכול לחסר ממנו כלום:",
+   "h": "93413ea8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>More than peace, as it is said \"The Lord will give strength to His people\" (Psalms 29:11).</b> – The strength He will give them is that \"the Lord will bless His people with peace\"; and that is the vessel that holds blessing. That is the strength and power, like one who holds a thing with force, and no person can take anything away from it.",
+   "note": ""
+  },
+  "2:4:15:1": {
+   "he": "<b>בין כתיבת הראשונה.</b> בין וכתבתם שבפרשה הראשונה לוכתבתם שבשניה חוזר להראשונה:",
+   "h": "df7cbd41",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Between the first writing.</b> – Between \"and you shall write them\" in the first section and \"and you shall write them\" in the second, he goes back to the first.",
+   "note": ""
+  },
+  "2:4:15:2": {
+   "he": "<b>יחזור כבתחילה למקום הברור לו.</b> אם ברור הוא לו איזה פסוק שאמר בודאי יחזור בתפלה לאותו פסוק וא\"צ לחזור להקודם לו:",
+   "h": "32c735c4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He should go back as at the beginning, to the place that is clear to him.</b> – If it is clear to him which verse he certainly said, he goes back in the prayer to that verse and need not go back to the one before it.",
+   "note": ""
+  },
+  "2:4:15:3": {
+   "he": "<b>דלמא.</b> מעשה בר' חייא וכו' שעלו לתקן חופתו של ר' אלעזר ושמעו קולו של ר' יוחנן יושב בבית המדרש ודורש:",
+   "h": "35b6b9b4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It happened.</b> – An incident with Rabbi Ḥiyya, etc., who went up to set up the wedding canopy of Rabbi Elazar, and heard the voice of Rabbi Yoḥanan sitting in the study house and expounding.",
+   "note": ""
+  },
+  "2:4:15:4": {
+   "he": "<b>אי מחדית מילה אמרין וכו'.</b> אמרו אם יחדש איזה דבר מאן נחית ושמע לה ממנו ויאמר לנו ואמרו וירד ר' אלעזר שהוא זריז הרבה וירד מן המקום שהיו עסוקין לתקן שם והלך וחזר ועלה ואמר להן הכי אמר ר' יוחנן קרא וטעה באיזה מקום ולא ידע אם בראשונה או בשניה ומצא עצמו בלמען ירבו חזקה כיון ואמר שעל הרגל לשונו הוא הולך ואין צריך לחזור לפ' הראשונה:",
+   "h": "583cda11",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If he says something new, they said, etc.</b> – They said: if he says something new, who will go down, hear it from him and tell us? And they said: let Rabbi Elazar go down, for he is very quick. He went down from the place where they were busy setting up, went and came back up, and said to them: so said Rabbi Yoḥanan – if he recited and erred at some place and did not know whether in the first or in the second, and found himself at \"that your days may be multiplied,\" there is a presumption that he intended; and he said that his tongue follows its habit, and he need not go back to the first section.",
+   "note": ""
+  },
+  "2:4:16:1": {
+   "he": "<b>ומצא עצמי בשומע תפלה.</b> וכן הדין בתפלה אם מצא עצמו בשומע תפלה ויודע שאמר לשומע תפלה חזקה כיון ואמר עד הנה וא\"צ לחזור להקודם:",
+   "h": "bd6776f8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And found himself at \"Who hears prayer.\"</b> – Likewise is the law in prayer: if he found himself at \"Who hears prayer\" and knows that he said up to \"Who hears prayer,\" there is a presumption that he intended and said up to here, and he need not go back to the earlier [part].",
+   "note": ""
+  },
+  "2:4:16:2": {
+   "he": "<b>אנא מן יומו לא כיונית.</b> לפי שטרוד בהרהור תורה היה וכן כל אלו דלקמן:",
+   "h": "a3c3547a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In all my days I never concentrated.</b> – Because he was preoccupied with thoughts of Torah; and likewise all these that follow.",
+   "note": ""
+  },
+  "2:4:16:3": {
+   "he": "<b>ארקבסא.</b> אלקפטא שהוא למעלה מריש גלותא וכלו' אם נכנסין להמלך לסדר ממטה למעלה או ממעלה למטה ואלקפטא קודם להריש גלותא:",
+   "h": "ed907514",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Arkabsa</i>.</b> – The <i>alkafta</i>, who is above the Exilarch. That is: when they enter before the king, [is it] in order from lower to higher or from higher to lower? And the <i>alkafta</i> comes before the Exilarch.",
+   "note": ""
+  },
+  "2:4:16:4": {
+   "he": "<b>אנא מניתי אפרוחייא.</b> הפורחים מחמת הרהור התורה:",
+   "h": "07ba5cd6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I counted the birds.</b> – Those that fly off because of thoughts of Torah.",
+   "note": ""
+  },
+  "2:4:16:5": {
+   "he": "<b>דימוסיא.</b> שורות הבנין:",
+   "h": "7092fca5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Dimosya</i>.</b> – The courses of a building.",
+   "note": ""
+  },
+  "2:4:16:6": {
+   "he": "<b>הוא כרע מגרמיה.</b> ואף שאני טרוד בהרהור התורה:",
+   "h": "a28faf5d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It bowed by itself.</b> – Even though I am preoccupied with thoughts of Torah.",
+   "note": ""
+  },
+  "2:5:1:1": {
+   "he": "מתני' <b>נדבך.</b> שורה של בנין אבנים כמו נדבכין דאבן גלל ואע\"ג דמיסתפו דילמא נפלי ולא מצי מכווני לא הצריכו חכמים לרדת דק\"ש לא בעי כוונה אלא פסוק ראשון בלבד וזה יכולין לכוין בקל:",
+   "h": "49e8c44a",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b><i>Nidbakh</i>.</b> – A course of a stone building, as in \"courses of great stones\" (Ezra 6:4). Although they are afraid lest they fall and cannot concentrate, the Sages did not require them to come down, for the Shema requires intention only in the first verse, and this they can intend easily.",
+   "note": ""
+  },
+  "2:5:1:2": {
+   "he": "<b>מה שאין רשאין לעשות כן בתפילה.</b> דצלותא רחמי היא ובעי כונה והלכך יורדין למטה ומתלפללין:",
+   "h": "7bab2315",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Which they may not do in prayer.</b> – For prayer is supplication and requires intention; therefore they come down and pray.",
+   "note": ""
+  },
+  "2:5:2:1": {
+   "he": "גמ' <b>כיני מתני' הפועלין קורין בראש האילן והאומנין בראש הנדבך.</b> לישנא כפילא דמתני' הוא דמפרש דלמה ליה למינקט תרווייהו בראש האילן ובראש הנדבך הא לא בעי לאשמעינן אלא שאינן צריכין לירד למטה ובחדא מינייהו סגי הלכך קאמר כן צריך לפרש המתני' דאורחא דמילתא הוא דנקט התנא דבראש האילן קאי על הפועלין המושכרין לבעל הבית שכן דרכן ללקט הפירות ולתקן האילן ודרך האומנין והן בוני בתי האבנים לעמוד בראש הנדבך ולפיכך נקט תרווייהו:",
+   "h": "7683e197",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>So is the Mishnah: the laborers recite at the top of the tree and the craftsmen at the top of the course.</b> – The Mishnah's language is doubled, and he explains: why does it need to mention both, \"at the top of the tree\" and \"at the top of the course\"? It needs only to teach that they need not come down, and one would suffice. Therefore he says: the Mishnah must be explained so – the Tanna follows the usual course of things: \"at the top of the tree\" refers to laborers hired by a householder, for their way is to pick the fruit and tend the tree; and the way of craftsmen – the builders of stone houses – is to stand at the top of the course. That is why it mentions both.",
+   "note": ""
+  },
+  "2:5:3:1": {
+   "he": "<b>ותני כן.</b> בתוספתא פ\"ב. וחסר כאן בהעתקה והכי תנינן התם פועלין קורין בראש האילן ומתפללין בראש הזית ובראש התאנה ובשאר כל האילנות יורדין וכו':",
+   "h": "2006c0c6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is taught so.</b> – In the Tosefta, chapter two. Something is missing here in the copying, and so we learned there: \"Laborers recite at the top of the tree and pray at the top of an olive tree and at the top of a fig tree; and with all other trees they come down, etc.\"",
+   "note": ""
+  },
+  "2:5:3:2": {
+   "he": "<b>בעל הבית.</b> שאינו משועבד למלאכה הוא לעולם יורד ומתפלל ואפי' מראש הזית והתאנה:",
+   "h": "3a0f8979",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The householder.</b> – Who is not bound to the work, always comes down and prays, even from the top of an olive or fig tree.",
+   "note": ""
+  },
+  "2:5:3:3": {
+   "he": "<b>ולמה.</b> התירו בראש הזית והתאנה יותר משאר אילנות:",
+   "h": "0dd4fb98",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And why.</b> – Did they permit at the top of an olive or fig tree more than other trees?",
+   "note": ""
+  },
+  "2:5:3:4": {
+   "he": "<b>מפני שטרחותן מרובה.</b> שיש להם ענפים הרבה ויש טורח גדול בעלייתם ובירידתם ובין כך יתבטלו ממלאכתן ולפיכך הקילו בהן:",
+   "h": "fd023ba5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because their trouble is great.</b> – For they have many branches, and there is great trouble in climbing them and coming down, and meanwhile they would be idle from their work; therefore they were lenient with them.",
+   "note": ""
+  },
+  "2:5:4:1": {
+   "he": "<b>תני.</b> בתוספתא שם הכתף שנושא המשאוי:",
+   "h": "c0f2f0d7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – In the Tosefta there: the porter who carries the load.",
+   "note": ""
+  },
+  "2:5:4:2": {
+   "he": "<b>מפני שאין לבו מיושב.</b> בשעת פריקה וטעינה ולא יכול לכוין אפי' בפסוק ראשון:",
+   "h": "70f7b3b8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because his mind is not settled.</b> – At the time of unloading and loading, and he cannot concentrate even in the first verse.",
+   "note": ""
+  },
+  "2:5:4:3": {
+   "he": "<b>משאוי של ארבעת קבין.</b> לא טריד כולי האי מותר:",
+   "h": "381d4673",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A load of four <i>kav</i>.</b> – He is not so preoccupied; it is permitted.",
+   "note": ""
+  },
+  "2:5:4:4": {
+   "he": "<b>והוא ששיקל.</b> כדמפרש ואזיל שעשה המשקל כדרך הנושאין משאוי לחלקו וב' חלקי המשאוי מלאחריו על כתיפו וחלק אחד בולט מלפניו:",
+   "h": "8f2f2f5f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided he balanced it.</b> – As he goes on to explain: he made the balance in the manner of those who carry a load, dividing it – two parts of the load behind him on his shoulder and one part projecting in front of him.",
+   "note": ""
+  },
+  "2:5:5:1": {
+   "he": "<b>תני.</b> שם בפ\"ה הפועלין שהיו עושין מלאכה וכו' מפני שהן צריכין למהר למלאכתן לפיכך אינם צריכין לברך כל ברכת המזון אלא ברכה ראשונה ברכת הזן וכוללין וכו' בברכה שניה וחותמין בשל ארץ:",
+   "h": "ab70c358",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – There, in chapter five: \"Laborers who were doing work, etc. – because they must hurry to their work, therefore they need not say the whole Grace after Meals, but only the first blessing, the blessing <i>Ha-Zan</i>, and include, etc., in the second blessing, and close with that of the Land.\"",
+   "note": ""
+  },
+  "2:5:6:1": {
+   "he": "<b>בסעודן.</b> ואין לוקחין ממנו שכר כ\"א בעד סעודתן הן עושין והם אינם ממהרין כ\"כ או שהיה בעל הבית מיסב ואוכל עמהן וכל זמן שהוא אוכל אינם צריכין למהר ואפי' עושין בשכרן מברכין כל ד' ברכות כתיקונה:",
+   "h": "98083d38",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For their meals.</b> – And they take no wages from him but work only for their meals, and are not in such a hurry; or the householder was reclining and eating with them, and as long as he is eating they need not hurry. Even if they work for their wages, they say all four blessings properly.",
+   "note": ""
+  },
+  "2:5:6:2": {
+   "he": "<b>דלכן.</b> דאם לא כן אלא שמותר לעסוק במלאכה בשעת ברכה א\"כ מה אנן אמרין לחלק בין עושין בסעודתן או אם עושין בשכרן הא יכולין לעשות מלאכה ולברך כל הברכות:",
+   "h": "f2a1c239",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For otherwise.</b> – For if not so, but it is permitted to engage in work at the time of blessing, then why do we distinguish between working for their meals or working for their wages? They could do work and say all the blessings!",
+   "note": ""
+  },
+  "2:5:7:1": {
+   "he": "<b>ומין מטבע בידו.</b> לפי שהוא טרוד על המטבע שלא תפול מידו ואינו יכול לכוין:",
+   "h": "ac991082",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With a kind of coin in his hand.</b> – Because he is preoccupied with the coin, lest it fall from his hand, and he cannot concentrate.",
+   "note": ""
+  },
+  "2:5:7:2": {
+   "he": "<b>לפניו.</b> אם היה מתפלל ומטבע לפניו אסור מפני שמסתכל בו ואין לבו מיושב ולאחריו מותר ולא חששו שמא יהפוך פניו:",
+   "h": "d023feec",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In front of him.</b> – If he was praying with a coin in front of him, it is forbidden, because he looks at it and his mind is not settled; behind him it is permitted, and they were not concerned lest he turn his face.",
+   "note": ""
+  },
+  "2:5:7:3": {
+   "he": "<b>היה צוררן ותופסן בידו.</b> דכשהן צרורין נתישבה דעתו ואינו חושש שלא יפלו:",
+   "h": "b256262c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He used to tie them up and hold them in his hand.</b> – For when they are tied up his mind is at ease, and he is not concerned lest they fall.",
+   "note": ""
+  },
+  "2:5:7:4": {
+   "he": "<b>ולמדת הדין.</b> ולענין הדין אם אחד מפקיד מעות ביד חבירו היאך יתנהג:",
+   "h": "a45fdac8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And for the law of judgment.</b> – And regarding the law: if one deposits money with his fellow, how should he conduct himself?",
+   "note": ""
+  },
+  "2:5:7:5": {
+   "he": "<b>א\"ר יצחק וצרת הכסף בידך.</b> כתיב שיהו צרורין דוקא ובלבד בידך שאע\"פ שהן צרורין יהיו בידך ואם לא עשה כן פושע הוא בממון חבירו:",
+   "h": "08f84029",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yitzḥak said: \"and bind up the money in your hand\" (Deuteronomy 14:25).</b> – It is written that they must be tied up specifically, and \"provided in your hand\": even though they are tied up, they must be in your hand; and if he did not do so, he is negligent with his fellow's money.",
+   "note": ""
+  },
+  "2:5:7:6": {
+   "he": "<b>הורי לר' הלל חתניה כן.</b> שיהו צרורין ובידו:",
+   "h": "5f471ee3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He ruled so for Rabbi Hillel his son-in-law.</b> – That they be tied up and in his hand.",
+   "note": ""
+  },
+  "2:5:8:1": {
+   "he": "<b>והוה גבי ר' יעקב בר אחא פריטין.</b> היו מעות אצלו והגיע עת התפלה:",
+   "h": "c776f310",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi Yaakov bar Aḥa had coins.</b> – Money was with him, and the time of prayer arrived.",
+   "note": ""
+  },
+  "2:5:8:2": {
+   "he": "<b>ושרתון.</b> כמו וצרתון והשי\"ן מתחלף בצד\"י שהן ממוצא אחד כלומר שצררן ונתנום לר' חזקיה לפקדון והיה רוצה לידע איך יתנהג:",
+   "h": "a6dd6d42",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he tied them.</b> – Like \"and he bound them\"; the <i>shin</i> interchanges with the <i>tzadi</i>, for they come from one point of articulation. That is, he tied them up and gave them to Rabbi Ḥizkiya as a deposit, and wanted to know how he would conduct himself.",
+   "note": ""
+  },
+  "2:5:8:3": {
+   "he": "<b>קטר פורתיה לפורתיה.</b> ור' חזקיה הוסיף בקשרים וקשר מקצת הכיס או המטפחת שהיו בתוכו קשרו קצתו אל קצתו:",
+   "h": "cf90a437",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He knotted it bit to bit.</b> – Rabbi Ḥizkiya added knots, and tied part of the purse or the cloth in which they were – he tied part of it to another part.",
+   "note": ""
+  },
+  "2:5:8:4": {
+   "he": "<b>ושרתון וערק.</b> כלומר וצררן היטב וברצועה. ערקא רצועה מלישנא ערקתא דמסאנא והניחם כך ולא תפסן בידו:",
+   "h": "b26dead0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he tied them with a strap.</b> – That is, he tied them well, with a strap; <i>arka</i> is a strap, as in \"the strap of a shoe.\" And he left them so, and did not hold them in his hand.",
+   "note": ""
+  },
+  "2:5:8:5": {
+   "he": "<b>א\"ל ר' יעקב ומה בידך.</b> ומה אתה עושה עם הכתוב בידך והיכן קיימתה אותו שהרי למדני שאף על פי שהם צרורין ובלבד שיהו בידך א\"נ ומה בידך שלא הועלת כלום והרבה יש בהש\"ס כעין זה:",
+   "h": "64741dca",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yaakov said to him: and what is in your hand?</b> – What are you doing with the verse \"in your hand,\" and where have you fulfilled it? For it taught us that even though they are tied up, they must be in your hand. Alternatively, \"and what is in your hand\" – you have accomplished nothing; and there is much like this in the Talmud.",
+   "note": ""
+  },
+  "2:5:9:1": {
+   "he": "<b>אף מי שהיו מימיו על כתפיו.</b> במי חטאת קאמר הרי זה קורא את שמע ומתפלל ולא חיישינן להיסח הדעת וקס\"ד מפני שאינן צריכין כוונה וכדמפרש רב הונא ואין מסיח דעתו ממימי החטאת:",
+   "h": "46fa449c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even one whose water was on his shoulder.</b> – He speaks of the water of purification: he recites the Shema and prays, and we are not concerned about diversion of attention. He assumed that this is because they do not require intention, as Rav Huna explains, and he does not divert his attention from the water of purification.",
+   "note": "The \"water of purification\" (<i>mei ḥatat</i>) is spring water drawn into a vessel and mixed with the ashes of the red heifer, used to sprinkle those impure through contact with the dead on the third and seventh days, so that they could again enter the Temple and eat sacred food (Numbers 19:9–21). The heifer was burned on the Mount of Olives facing the entrance of the Sanctuary, and its ashes were kept in part on the rampart (<i>ḥel</i>) of the Temple (Mishnah Parah 3:11). Whoever carried the water had to keep his mind on it without interruption, for any unrelated work done with it – or any lapse of attention – disqualified it (Mishnah Parah 7:1–8). Rabbi Ḥanina's ruling that the carrier may nevertheless recite the Shema and pray is therefore a real question about divided attention."
+  },
+  "2:5:9:2": {
+   "he": "<b>קשייתה.</b> הקשיתי לפני ר' פנחס דאפי' תימר קריאת שמע אינה צריכה כונה. כצ\"ל תפילה אינה צריכה כונה בתמיה הא אנן תנן האומנין קורין קריאת שמע בראש הנדבך אבל לא תפלה מפני שצריכה כונה:",
+   "h": "e7802ce4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I raised a difficulty.</b> – I raised it before Rabbi Pinḥas: even if you say the Shema does not require intention – so one should read – does prayer not require intention? In astonishment. For we learned that craftsmen recite the Shema at the top of the course, but not prayer, because it requires intention!",
+   "note": ""
+  },
+  "2:5:9:3": {
+   "he": "<b>א\"ר יוסי קיימתיה.</b> להא דר' חנינא כהאי דאמר ר' יוחנן:",
+   "h": "b2fc8ebd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose said: I upheld it.</b> – This [ruling] of Rabbi Ḥanina, according to what Rabbi Yoḥanan said.",
+   "note": ""
+  },
+  "2:5:9:4": {
+   "he": "<b>הגיעוך.</b> כלומר על כרחך היינו טעמא שסוף מלאכת המים והיינו שנושאן על כתיפו אחר המילוי כדי לקדשן וזהו סוף מלאכת המים שהמילוי תחילת מלאכה היא א\"נ סוף מלאכת המים סוף הדבר שהמים נפסלין במלאכה אחרת:",
+   "h": "e67d5417",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It has reached you.</b> – That is, perforce this is the reason: it is the end of the work of the water, that is, when he carries it on his shoulder after filling it in order to sanctify it [with the ashes]; that is the end of the work of the water, for filling is the beginning of the work. Alternatively, \"the end of the work of the water\" – the end of the matter, that the water is disqualified by other work.",
+   "note": ""
+  },
+  "2:5:9:5": {
+   "he": "<b>שאינם מחוורים דבר תורה.</b> כלומר אינם מחוורין בדין זה מן התורה שהנושא אותן פוסל אותן במלאכה כזו אלא שחכמים גזרו בהן ופסלו מי חטאת שעשה עמהן מלאכה ולפיכך הקילו להיות קורא ק\"ש ומתפלל:",
+   "h": "8df0f892",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Which are not clear as a Torah matter.</b> – That is, they are not clear in this law from the Torah, that one who carries them disqualifies them by such work; rather the Sages decreed about them and disqualified water of purification with which work was done. Therefore they were lenient to let him recite the Shema and pray.",
+   "note": ""
+  },
+  "2:6:1:1": {
+   "he": "מתני' <b>חתן.</b> שנשא בתולה פטור מק\"ש בלילה הראשון משום דטריד שמא לא ימצאנה בתולה א\"נ שמתיירא שמא יעשה כרות שפכה בבעילתו וטרדה דמצוה היא ורחמנא אמר ובלכתך בדרך בלכת דידך הוא דמחייבת הא דמצוה פטירת:",
+   "h": "2db09671",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>A bridegroom.</b> – Who married a virgin is exempt from the Shema on the first night, because he is anxious lest he not find her a virgin; alternatively, because he is afraid lest his intercourse cause injury. And it is anxiety over a commandment, and the Merciful One said \"and when you walk on the way\" (Deuteronomy 6:7): when you walk on your own [business] you are obligated, but on a commandment you are exempt.",
+   "note": ""
+  },
+  "2:6:1:2": {
+   "he": "<b>אם לא עשה מעשה.</b> אם לא בעל עד מוצאי שבת שהן ד' לילות טריד מכאן ואילך לבו גס בה ותו לא טריד ואע\"פ שלא עשה מעשה חייב בק\"ש:",
+   "h": "794f985c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If he has not done the act.</b> – If he has not consummated until the end of Shabbat, which is four nights, he is anxious; from then on he is at ease with her and is no longer anxious, and even though he has not done the act, he is obligated in the Shema.",
+   "note": ""
+  },
+  "2:6:1:3": {
+   "he": "<b>מעשה בר\"ג וכו'.</b> קמ\"ל אם אדם גדול הוא ובטוח בעצמו שיכול להתכוין והוא ראוי ליטול את השם כבסוף פרקין הרשות בידו:",
+   "h": "2308d599",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It happened with Rabban Gamliel, etc.</b> – It teaches us that if he is a great man and confident in himself that he can concentrate, and he is fit to take the name [of piety], as at the end of our chapter, he has the choice.",
+   "note": ""
+  },
+  "2:6:2:1": {
+   "he": "גמ' <b>זאת אומרת.</b> מדקתני עד מוצ\"ש אם לא עשה מעשה א\"כ לילי שבת ג\"כ בכלל ש\"מ שמותר לבעול להבתולה בתחילה בשבת:",
+   "h": "0c29324f",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>This says.</b> – Since it teaches \"until the end of Shabbat, if he has not done the act,\" then Shabbat nights are also included; we learn that it is permitted to consummate a marriage with a virgin for the first time on Shabbat.",
+   "note": ""
+  },
+  "2:6:2:2": {
+   "he": "<b>תיפתר באלמנה.</b> ממתני' דהכא ליכא למישמע מינה דאיכא למידחי דתיפתר באלמנה דלא שייכא בה חבורה ואימא אפי' כונס את האלמנה פטור מק\"ש דמיהת טריד ועוסק במצוה הוא:",
+   "h": "69ab9303",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Explain it as a widow.</b> – From our Mishnah here nothing can be learned, for one can push it aside and explain it as a widow, where there is no wound; and say that even one who marries a widow is exempt from the Shema, since in any case he is anxious and occupied with a commandment.",
+   "note": ""
+  },
+  "2:6:2:3": {
+   "he": "<b>א\"ל והא תנינן ארבעה לילות.</b> כלומר נהי דממתני' דהכא מדחית לה ואוקימתה באלמנה מתני' דנדה מאי איכא למימר דתנינן התם בר\"פ תינוקת דאם הגיע זמנה לראות קאמרי בית הלל נותנין לה עד מוצאי שבת ארבעה לילות לתלות בדם בתולים וכי אית לך למימר התם נמי ד' לילות באלמנה אלא לאו ש\"מ דשרי למיבעל בתולה בשבת:",
+   "h": "e4ff72c1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: but we learned \"four nights\"!</b> – That is, granted that you can push aside our Mishnah here and establish it as a widow, what can be said of the Mishnah in Niddah? For we learned there at the beginning of the chapter \"A girl\" that if her time to see [blood] has arrived, Beit Hillel say they give her until the end of Shabbat, four nights, to attribute [the blood] to the blood of virginity. Can you say there too \"four nights\" of a widow? Rather, we learn that it is permitted to consummate with a virgin on Shabbat.",
+   "note": ""
+  },
+  "2:6:3:1": {
+   "he": "<b>קשייתה קומי ר' יוסי.</b> הקשיתי לפניו דמאי קמ\"ל פשיטא דמותר וכי מה בינה ובין שובר את החבית לאכול ממנה גרוגרות דתנינן בפ' כ\"ב דשבת דמותר לכתחילה משום דלהנאתו מתכוין וה\"נ כן ואע\"פ שהוא כעושה חבורה:",
+   "h": "617fd3d7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I raised a difficulty before Rabbi Yose.</b> – I raised before him: what does it teach us? It is obvious that it is permitted! What is the difference between it and one who breaks a jar to eat dried figs from it, which we learned in chapter twenty-two of Shabbat is permitted in the first place, because he intends his own benefit? So too here, even though it is like making a wound.",
+   "note": ""
+  },
+  "2:6:3:2": {
+   "he": "<b>א\"ל ואמור דבתרה.</b> אימא סיפא ובלבד שלא יתכוין לעשות כלי בההיא שבירה וה\"נ כאי שמתכוין לעשותה בעולה והוי כמי שמתכוין לעשותה כלי וה\"א דאסור:",
+   "h": "70eff95d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: say what follows it.</b> – Say the last clause: \"provided he does not intend to make a vessel\" by that breaking. And here too, since he intends to make her one with whom intercourse has taken place, it is like one who intends to make a vessel, and I would have said it is forbidden.",
+   "note": ""
+  },
+  "2:6:3:3": {
+   "he": "<b>או מקשי.</b> כמו ואיכא דמקשי לה ממתני' דמפיס מורסא דשרי לכתחילה ושני ליה כדשנינן:",
+   "h": "398eda79",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Or one objects.</b> – Like \"and there are those who object to it\" from the Mishnah of one who opens an abscess, which is permitted in the first place; and he answers him as we answered.",
+   "note": ""
+  },
+  "2:6:4:1": {
+   "he": "<b>טעמון דאתרים.</b> מפני שהוא דבר שאין מתכוין ומאליה נעשה חבורה:",
+   "h": "baa2ac5a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The reason of the Others.</b> – Because it is an unintended matter, and the wound happens by itself.",
+   "note": ""
+  },
+  "2:6:4:2": {
+   "he": "<b>ואיקפד עילוי.</b> דלא אמר רב הכי ומית עילוי על שאמר אבל לא הגיע לעשות מעשה וקרי עלי' ברוך שנגפו ועל רב שלא באת תקלה על ידו קרא לא יאונה וגו':",
+   "h": "13bb8a0e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he was angry at him.</b> – For Rav had not said so; and he died on account of what he said, though he did not come to do the act. And he applied to him \"Blessed is He who struck him,\" and of Rav, through whom no stumbling came, he applied \"No harm shall befall the righteous\" (Proverbs 12:21).",
+   "note": ""
+  },
+  "2:6:5:1": {
+   "he": "<b>כל ההיא הלכתא וכו'.</b> דתנינן שם בתינוקת שלא הגיע זמנה וכן אם הגיע זמנה עד כמה תולין בה בדם בתולים כל זה להלכה אבל לא למעשה וכדר' ינאי דהוה ערק אפי' מתינוקת שלא הגיע זמנה לראות ונישאת לפרוש הימנה אחר בעילה ראשונה ולא תלינן אח\"כ בדם בתולים:",
+   "h": "72b0ce11",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That whole halakha, etc.</b> – What we learned there about a girl whose time has not arrived, and likewise if her time has arrived, for how long we attribute it to the blood of virginity – all this is for study and not for practice, like Rabbi Yannai, who fled even from a girl whose time to see had not arrived and who married, separating from her after the first intercourse; and we do not afterwards attribute [blood] to the blood of virginity.",
+   "note": ""
+  },
+  "2:6:5:2": {
+   "he": "מהו לבעול בעילה שניה בשבת דאכתי פתחה דחוק הוא:",
+   "h": "24d92468",
+   "temple": "",
+   "note_required": false,
+   "en": "What about a second act of intercourse on Shabbat, since the opening is still narrow?",
+   "note": ""
+  },
+  "2:6:5:3": {
+   "he": "<b>אמרין.</b> ומאי קא מבעיא להו הרי לתלות בבעילה שניה בדם המכה לא הורי רבי יוחנן דס\"ל כהא דר' ינאי רביה דהוה ערק אפי' מתינוקת שלא הגיע זמנה ואע\"פ שאנו רואין שבא הדם מחמת תשמיש ועדיין הפתח דחוק לא תלינן ולבעול בעילה שניה בשבת הוא מוריא להיתירא בתמיה הא שמעינן מיהת מההיא דרבי ינאי דלחומרא הורה ואף שנראה שעדיין הפתח דחוק וא\"כ היאך יהא מורה לקולא לענין שבת:",
+   "h": "9c222dd5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They said.</b> – And what is their question? Rabbi Yoḥanan did not rule to attribute [blood] in the second intercourse to the blood of the wound, for he holds like Rabbi Yannai his teacher, who fled even from a girl whose time had not arrived; and although we see that the blood came because of the intercourse and the opening is still narrow, we do not attribute it. Shall he rule permissively about a second intercourse on Shabbat? In astonishment. We have heard at least from that [practice] of Rabbi Yannai that he ruled stringently, even though it appears that the opening is still narrow; if so, how could he rule leniently regarding Shabbat?",
+   "note": ""
+  },
+  "2:6:5:4": {
+   "he": "<b>מה צריכא לה.</b> לא צריכא להא דמיבעיא להו אלא כשבאו לה ימי הפסק ימי טהרה בנתיים מבין הבעילה הראשונה ועכשיו פסקה לראות ואיכא למיתלי שחית' המכה ולפיכך לענין לתלות בדם בתילין לא מצינן לתלות אלא דלענין שבת מספקא להו דילמא כיון שפסקו הבתולים ליכא למיחש מידי דשוב אינו עושה חבור' ואיכא למימר דבעילה שניה מותרת:",
+   "h": "ece221bf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is it needed for?</b> – Their question is needed only where she came to days of interruption, days of purity, in between, since the first intercourse; and now she has stopped seeing, and the wound can be considered healed. Therefore, regarding attributing [blood] to the blood of virginity, we cannot attribute; but regarding Shabbat they were in doubt: perhaps, since the virginity has ended, there is nothing to be concerned about, for he no longer makes a wound, and one may say that a second intercourse is permitted.",
+   "note": ""
+  },
+  "2:6:5:5": {
+   "he": "<b>דהוא סבר כהדא דשמואל וכו'.</b> משום דהוי דבר שאינו מתכוין וה\"נ כן אף שעדיין הפתח הוא דחוק:",
+   "h": "2c3c6732",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For he holds like this [statement] of Shmuel, etc.</b> – Because it is an unintended matter; and so here too, even though the opening is still narrow.",
+   "note": ""
+  },
+  "2:6:5:6": {
+   "he": "<b>ושרע מיניה.</b> ולמט' המיניה הוה יתיב ר' שמואל בר רב יצחק ושאילתי':",
+   "h": "b2abf846",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he sat below him.</b> – Rabbi Shmuel bar Rav Yitzḥak sat below him, and I asked him.",
+   "note": ""
+  },
+  "2:6:5:7": {
+   "he": "<b>וא\"ל מעתה איזה דם נדה ואיזה דם בתולים.</b> כלומר דהוה מתמה אמאן דשרי ומדמי לי' להא דשמואל דאמר פרצה דחוקה מותר לכנס בה בשבת ואפי' משרת צרורות ומשמע דהכי נמי כן בבעילה שניה אע\"פ שהוא משיר מקצת דם בתולים שנשארו וא\"כ מעתה היאך נבחין בה בבעילה שני' ולאיזה דם את משוי לי' דלענין לתלות בדם בתולים הא אמרינן דלא תלינן וכדם נדה מיחשבא ולענין השרת צרורות כדם בתולים משוית לי' והוי כתרתי דסתרן אהדדי:",
+   "h": "c6ea4569",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he said to me: if so, which is niddah blood and which is the blood of virginity?</b> – That is, he wondered at the one who permits and compares it to that [statement] of Shmuel, who said that one may enter a narrow breach on Shabbat even though it dislodges pebbles. This implies that here too it is so with a second intercourse, even though he dislodges some of the remaining blood of virginity. If so, how shall we distinguish in the second intercourse, and to which blood do you assign it? For regarding attributing it to the blood of virginity, we said that we do not attribute it, and it is reckoned as niddah blood; yet regarding dislodging pebbles you treat it as the blood of virginity – these are two things that contradict each other.",
+   "note": ""
+  },
+  "2:6:5:8": {
+   "he": "<b>כלה.</b> אחר בעילה ראשונה אסורה לביתה כל ז' כנדה:",
+   "h": "68f0134a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A bride.</b> – After the first intercourse, is forbidden to her husband all seven [days], like a niddah.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

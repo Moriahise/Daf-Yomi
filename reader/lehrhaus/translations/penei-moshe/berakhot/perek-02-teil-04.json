@@ -1,0 +1,509 @@
+{
+ "work": "penei-moshe",
+ "masechet": "berakhot",
+ "perek": 2,
+ "teil": 4,
+ "template": {
+  "stand": "b56170c4",
+  "created": "2026-12-22",
+  "halakhot": [
+   "2:7",
+   "2:8",
+   "2:9"
+  ],
+  "comments": 60,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Berakhot",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "2:7:1:1": {
+   "he": "מתני' <b>רחץ.</b> במים חמין בלילה הראשון שמתה אשתו ואע\"פ שאבל אסור ברחיצה:",
+   "h": "da6ed1d6",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>He bathed.</b> – In hot water on the first night after his wife died, even though a mourner is forbidden to bathe.",
+   "note": ""
+  },
+  "2:7:1:2": {
+   "he": "<b>איסטנים אני.</b> קר ומצונן לשון צינה ואיכא צערא אם לא היה רוחץ ואין אסור בימי אבלו אלא רחיצה של תענוג:",
+   "h": "a9010d71",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I am delicate (<i>istenis</i>).</b> – Cold and chilled, from the word \"chill\"; and he would suffer if he did not bathe. In the days of mourning only bathing for pleasure is forbidden.",
+   "note": ""
+  },
+  "2:7:2:1": {
+   "he": "גמ' <b>מאן תנא אבל אסור ברחיצה וכו'.</b> לאו אהאי מתני' קאי ובפ\"ג דמועד קטן איתמר האי סוגיא כולה ואיידי דקאמר לקמן דלא אסרו אלא ברחיצה של תענוג מייתי לה וכדאמר ר\"ג במתני' איסטניס אני. והתם גריס לעיל מינה תני אלו דברים שאבל אסור בהן כל שבעה ברחיצה ובסיכה וכו' ועלה קאמר מאן תנא אבל אסור ברחיצה כל שבעה:",
+   "h": "98e8d7a4",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Who taught that a mourner is forbidden to bathe, etc.?</b> – This does not refer to our Mishnah. This whole discussion was said in chapter three of Mo'ed Katan; and since it says below that they forbade only bathing for pleasure, he brings it, as Rabban Gamliel said in the Mishnah, \"I am delicate.\" There, just before it, the reading is: \"It is taught: these are the things forbidden to a mourner all seven [days]: bathing, anointing, etc.\"; and on it he says: who taught that a mourner is forbidden to bathe all seven [days]?",
+   "note": ""
+  },
+  "2:7:2:2": {
+   "he": "<b>לא כן אלפך ר' ר' אמי הוה ליה עובדא וכו'.</b> הכי גריס לה במ\"ק לא כבר למדך רבך דר' אמי היה לי' עובדא וכו':",
+   "h": "5799a5f6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Did Rabbi not teach you so? Rabbi Ammi had a case, etc.</b> – So it is read in Mo'ed Katan: \"Did your teacher not already teach you that Rabbi Ammi had a case, etc.\"",
+   "note": ""
+  },
+  "2:7:2:3": {
+   "he": "<b>א\"ל דילמא תרין עובדין אינון וכו'.</b> על שאמר לו דר' אמי שאל לריש לקיש אמר לו כי והלא אנחנו מקובלין דלר' חייא בר בא הוא דשאל ר' אמי ואתון אמרין ליה דלריש לקיש הוא דשאל אפשר שני מעשים היו לר' אמי ושאל לזה וחזר ושאל לזה:",
+   "h": "deb9eb46",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: perhaps they are two cases, etc.</b> – On what he told him, that Rabbi Ammi asked Resh Lakish, he said to him: but we have a tradition that it was Rabbi Ḥiyya bar Ba whom Rabbi Ammi asked, and you say it was Resh Lakish he asked? Possibly Rabbi Ammi had two cases, and asked this one and then asked that one.",
+   "note": ""
+  },
+  "2:7:2:4": {
+   "he": "<b>ועוד מן הדא וכו'.</b> גם זה מהתשובה שהשיבו לר' יוסי דרבנן אם רק:",
+   "h": "eb75f12e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And further from this, etc.</b> – This too is part of the answer they gave Rabbi Yose, that the Rabbis forbade [it].",
+   "note": ""
+  },
+  "2:7:3:1": {
+   "he": "<b>היידן אלין רבנן.</b> וכן הוא במ\"ק. איזו רבנן אם רבנן דהכא או רבנן דמדרום ועל שהקשה עליהם לקמיה שאל לו זה:",
+   "h": "09b7ee7a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Which Rabbis are these?</b> – And so it is in Mo'ed Katan: which Rabbis – the Rabbis here, or the Rabbis of the South? And because of what he objects to them below, he asked him this.",
+   "note": ""
+  },
+  "2:7:3:2": {
+   "he": "<b>רברבייא קומוי.</b> הגדולים הם לפניו שהן רבנן דהכא והוא שאל להקטנים שהם זקני דרום בתמיה:",
+   "h": "d8a0b078",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The great ones were before him.</b> – The great ones were before him, namely the Rabbis here, and he asked the lesser ones, the elders of the South? In astonishment.",
+   "note": ""
+  },
+  "2:7:3:3": {
+   "he": "<b>אין תימר רבנן דהכא ניחא ואין תימר רבנן דדרומייא וכו'.</b> וכן הוא במ\"ק. כלומר ועוד קשיא דאי רבנן דהכא שפיר אלא אי אמרת זקני דרום הא אינון שריין כדתני בברייתא דלקמיה והשתא קאמרת דאינון אסרין:",
+   "h": "3e281c94",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If you say the Rabbis here, it is well; and if you say the Rabbis of the South, etc.</b> – And so it is in Mo'ed Katan. That is, there is a further difficulty: if it is the Rabbis here, fine; but if you say the elders of the South – they permit it, as is taught in the following baraita, and now you say they forbid it?",
+   "note": ""
+  },
+  "2:7:3:4": {
+   "he": "<b>אחר המטה.</b> אחר שנשאו המת במטה ונקבר נהגו להקל ברחיצה:",
+   "h": "c2b8c9aa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>After the bier.</b> – After they carried the dead on the bier and he was buried, they were accustomed to be lenient about bathing.",
+   "note": ""
+  },
+  "2:7:3:5": {
+   "he": "<b>ובדרום.</b> נהגו כן ומרחיצין עצמן:",
+   "h": "da2ccc2a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And in the South.</b> – They were accustomed so, and bathed.",
+   "note": ""
+  },
+  "2:7:3:6": {
+   "he": "<b>מי שהוא מתיר את הרחיצה הזאת.</b> באבילות שבעה טעמיה מפני שהוא עושה אותה כאכילה ושתיה דא\"א בלא כך וכן היא סובר ברחיצה למי שהורגל בה:",
+   "h": "1b5e804d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The one who permits this bathing.</b> – In the seven days of mourning, his reason is that he treats it like eating and drinking, which are impossible to do without; and so he holds of bathing for one who is accustomed to it.",
+   "note": ""
+  },
+  "2:7:4:1": {
+   "he": "<b>הדא דתימר.</b> הא דפליגי ברחיצה דאיכא דאסר ואיכא דשרי דוקא ברחיצה של תענוג הוא דפליגי:",
+   "h": "a2e1df2e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What you say.</b> – That they disagree about bathing – some forbid and some permit – they disagree specifically about bathing for pleasure.",
+   "note": ""
+  },
+  "2:7:4:2": {
+   "he": "<b>מותר.</b> לדברי הכל:",
+   "h": "ba43462f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is permitted.</b> – According to all.",
+   "note": ""
+  },
+  "2:7:4:3": {
+   "he": "<b>מהו דיסחי.</b> משום רפואה:",
+   "h": "ffe98ef5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>May he bathe?</b> – For healing.",
+   "note": ""
+  },
+  "2:7:4:4": {
+   "he": "<b>דלא יסחי מיית הוא.</b> אם לא ירחוץ ימות וא\"כ אין בעי אפי' בט\"ב וכו'. ובמ\"ק גריס אין כיני אפי' וכו' והיינו הך דכל שהוא משום רפואה מותר אפי' בט\"ב וביה\"כ:",
+   "h": "5b8ea4ec",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If he does not bathe, he will die.</b> – If he does not bathe he will die; if so, if he needs it, even on the Ninth of Av, etc. In Mo'ed Katan the reading is \"if so, even, etc.,\" and it is the same: whatever is for healing is permitted even on the Ninth of Av and on Yom Kippur.",
+   "note": ""
+  },
+  "2:7:5:1": {
+   "he": "<b>ראו אותו טובל.</b> בימי אבלו:",
+   "h": "14e2f884",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They saw him immersing.</b> – In the days of his mourning.",
+   "note": ""
+  },
+  "2:7:5:2": {
+   "he": "<b>אם לקרויו לא ידעין וכו'.</b> ולא ידענו אם בשביל קרי טבל או אם להקר גופו משום דס\"ל שאין רחיצת צונן רחיצה דלא אמרו אלא בחמין:",
+   "h": "7793e62b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whether for his emission they did not know, etc.</b> – And we did not know whether he immersed because of an emission, or to cool his body, since he holds that bathing in cold water is not [considered] bathing, for they spoke only of hot [water].",
+   "note": ""
+  },
+  "2:7:5:3": {
+   "he": "<b>לא ידעין.</b> ונשאר בספק:",
+   "h": "dbc0a7cf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They did not know.</b> – And it remained in doubt.",
+   "note": ""
+  },
+  "2:7:6:1": {
+   "he": "<b>קיהות עליו.</b> מטונפות ומאוסות עליו:",
+   "h": "f9baa3bc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Aching on him.</b> – Soiled and repulsive to him.",
+   "note": ""
+  },
+  "2:7:7:1": {
+   "he": "<b>וכן בתענית ציבור.</b> שגוזרין על הגשמים כדתנן בפ\"ק דתענית שבשלש שניות אסורין בנעילת הסנדל ובמהלכין בדרך התירו:",
+   "h": "c9594b7a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And likewise on a public fast.</b> – Which is decreed for rain, as we learned in chapter one of Ta'anit, that in the third three [fasts] they are forbidden to wear sandals; and for those walking on the road they permitted it.",
+   "note": ""
+  },
+  "2:7:8:1": {
+   "he": "<b>לשאול.</b> בשלום אבלים בשבת:",
+   "h": "bb7dba30",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To greet.</b> – Mourners on Shabbat.",
+   "note": ""
+  },
+  "2:7:8:2": {
+   "he": "<b>אהן דאת מתני שבחיה.</b> זהו אדם גדול שאתה מספר בשבחיה והלא הוא שואל בשלום אבילים בשבת:",
+   "h": "629587ff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one whose praise you recount.</b> – This is the great man whose praise you tell? But he greets mourners on Shabbat!",
+   "note": ""
+  },
+  "2:7:8:3": {
+   "he": "<b>בעיא אתון מידע.</b> אדרבה אם אתם רוצים לידע מרב חכמתו הוא בא להודיעכם בזה שאין אבילות בשבת:",
+   "h": "ec700625",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Do you want to know?</b> – On the contrary, if you want to know the greatness of his wisdom: he came to inform you thereby that there is no mourning on Shabbat.",
+   "note": ""
+  },
+  "2:7:8:4": {
+   "he": "<b>כמה דתימר נעצב המלך.</b> מתאבל היה ולמדנו דהאי לא יוסיף עצב לומר שאין. אבילות בשבת:",
+   "h": "2187ad91",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>As you say \"The king grieved\" (2 Samuel 19:3).</b> – He was mourning; and we learn that this \"and He adds no sorrow with it\" (Proverbs 10:22) says that there is no mourning on Shabbat.",
+   "note": ""
+  },
+  "2:8:1:1": {
+   "he": "מתני' <b>שאין מקבלין תנחומין על העבדים.</b> כמו על שאר קרוביו שמצטער על מיתתן אלא אומרים לו המקום ימלא לך חסרונך כדרך שאומרים על בהמתו שמתה:",
+   "h": "effe0c0e",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>That one does not accept condolences for slaves.</b> – As for his other relatives, over whose death one grieves; rather one says to him \"May the Omnipresent make good your loss,\" as one says about his animal that died.",
+   "note": ""
+  },
+  "2:8:2:1": {
+   "he": "גמ' <b>הא בני חורים וכו'.</b> אלישנא דעל העבדים מדייק הש\"ס דמשמע על העבדים דעלמא וא\"כ משמע הא בני חורין אף אחרים שאינן קרובין מקבלין תנחומין עליהן בתמיה והוו להו למימר על עבדיו:",
+   "h": "9c3a4c1f",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>But for free men, etc.</b> – The Talmud infers from the wording \"for slaves,\" which implies slaves in general; if so, it implies that for free men, even others who are not relatives, one accepts condolences? In astonishment. They should have said \"for his slaves.\"",
+   "note": ""
+  },
+  "2:8:2:2": {
+   "he": "<b>כיני מתנייתה.</b> ומשני כך היא הנסחא השנויה ששנה להם ר\"ג בזה הלשון אין מקבלין תנחומין על העבדים ולפיכך אמרו לו כן מפני שחייב אדם לומר בלשון רבו ולעולם על עבדיו דידיה קאי:",
+   "h": "3ff27a5c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So is the Mishnah.</b> – And he answers: such is the version that Rabban Gamliel taught them, in this wording, \"one does not accept condolences for slaves.\" Therefore they said so to him, because a person must speak in the language of his teacher; and in fact it refers to his own slaves.",
+   "note": ""
+  },
+  "2:8:3:1": {
+   "he": "<b>כמדומה הייתי שאתם נכוין בפושרין.</b> כלומר שתבינו ברמז מועט שיצאתי מפניכם בתחילה:",
+   "h": "47a9e5ff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I thought you would be scalded with lukewarm [water].</b> – That is, that you would understand from the small hint that I first went out from before you.",
+   "note": ""
+  },
+  "2:8:4:1": {
+   "he": "<b>כד דמך.</b> כשנפטר ר\"ח בר אדא קביל ריש לקיש תנחומין עליו משום שהיה רבו והוא היה חביב עליו כבנו כדמסיק:",
+   "h": "5fbb6891",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he died.</b> – When Rabbi Ḥiyya bar Adda died, Resh Lakish accepted condolences for him because he was his teacher, and he was as dear to him as his son, as he concludes.",
+   "note": ""
+  },
+  "2:8:4:2": {
+   "he": "<b>עאל ואיפטר.</b> ודרש עליו הפסוק הזה:",
+   "h": "f0ac96a0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He went in and eulogized him.</b> – And expounded this verse about him.",
+   "note": ""
+  },
+  "2:8:4:3": {
+   "he": "<b>לא צורכה.</b> וכי לא היה צריך לומר אלא כך דודי ירד לגנו לרעות בגנים ומאי לערוגת הבושם דקאמר באמצע והלכך דריש ליה שהכתוב מדבר באומות העולם ובישראל וסיפיה דקרא ארישא קאי:",
+   "h": "5b010246",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It would not be needed.</b> – Should it not have said only \"My beloved went down to his garden, to graze in the gardens\" (Song of Songs 6:2)? What is \"to the beds of spices,\" which he says in the middle? Therefore he expounds it, that the verse speaks of the nations of the world and of Israel, and the end of the verse refers to its beginning.",
+   "note": ""
+  },
+  "2:8:4:4": {
+   "he": "<b>לרעות בגנים אלו א\"ה.</b> אם יש בהן איזה צדיק לוקח מהם ומדבקו לישראל כדמפרש בהמשל וללקוט שושנים על ערוגת הבושם קאי. דלמא. מעשה בר' חייא בר אבא והחבורה שלו וכו' שהיו רגילין לישב ולייגע בתורה תחת אילן תאנה א' והיה בעל התאנה משכים בבוקר ולוקט התאנים בכל יום והיו סבורין שמא הוא חושד אותם שלא ילקטו הן ולפיכך הוא משכים תמיד ואמרו נחלוף את מקומינו והלכו למקום אחר למחר בא בעל התאנה אצלם ואמר להם מוריי ורבותיי וכי אף מצוה אחת שהיתה לי שנהגתם ועשיתם זכות עמי מנעתם עכשיו ממני ואמרו לו הטעם מפני שהיינו סבורין שמא אתה חושד אותנו:",
+   "h": "cbb822be",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"To graze in the gardens\" – these are the nations of the world.</b> – If there is some righteous person among them, He takes him from them and attaches him to Israel, as he explains in the parable; and \"to gather lilies\" refers to \"the beds of spices.\" \"It happened\": an incident with Rabbi Ḥiyya bar Abba and his company, etc., who used to sit and toil in Torah under a fig tree. The owner of the fig tree would rise early in the morning and pick the figs every day, and they thought that perhaps he suspected them lest they pick, and that was why he always rose early. They said: let us change our place; and they went to another place. The next day the owner of the fig tree came to them and said: \"My masters and teachers, even the one commandment I had – that you were accustomed to [sit here] and did a merit with me – you have now withheld from me?\" And they told him the reason: because we thought that perhaps you suspected us.",
+   "note": ""
+  },
+  "2:8:5:1": {
+   "he": "<b>בצפרא.</b> בבוקר האחר אמר בעל התאנה בלבו הננו מודיע אותם שלא מפני החשד עשיתי כך ולא היה לוקטן בהשכמה בפעם הזאת וזרחה עליו החמה וכו':",
+   "h": "71fa3385",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the morning.</b> – The next morning the owner of the fig tree said in his heart: I will let them know that I did not do so out of suspicion. And this time he did not pick them early, and the sun shone upon it, etc.",
+   "note": ""
+  },
+  "2:8:6:1": {
+   "he": "<b>ישן אין כתיב כאן.</b> דלפי פשטיה דקרא דקאי על שינה של העובד ויגע במלאכה א\"כ היה צריך לסיים כן אם מעט ואם הרבה ישן ומאי יאכל לפיכך דריש לי' על ענין השונה ולומד ויגע במשנתו בזריזות ואם מעט ואם הרבה יאכל הוא בשכרו כמו אלו שהיו יגיעים בכל היום וימים הרבה שלפי זריזות והתאמצות שלו הוא משתלם כמו שמסיים במשל שהביא:",
+   "h": "8fe1ec62",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Sleeps\" is not written here.</b> – For according to the plain sense of the verse, which refers to the sleep of the worker who toils at labor, it should have concluded \"whether little or much he sleeps\" (Ecclesiastes 5:11). What is \"he eats\"? Therefore he expounds it of one who learns and studies and toils in his learning diligently; and \"whether little or much he eats\" his reward, like those who toiled all day and many days – he is paid according to his diligence and exertion, as he concludes in the parable he brings.",
+   "note": ""
+  },
+  "2:8:7:1": {
+   "he": "<b>ארבעה דברים.</b> דחשיב בקרא דלקמיה הן עיקר תשמישו של עולם ושאר כל מיני מתכו' כלולין בהן וכולן אם אבדו מאחד יש להן חליפין להביאן ממקום אחר ולמלאות חסרונו אבל ת\"ח שמת מי מביא לנו וכו' דמיהת חסרונו של זה א\"א למלאות:",
+   "h": "d2030c8d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Four things.</b> – That are counted in the following verse (Job 28:1–2) are the main things the world uses, and all other kinds of metal are included in them. And if any of them is lost from one [place], there is a replacement for it, to bring it from another place and fill its lack. But a Torah scholar who died – who will bring us, etc.? For his loss, at least, cannot be filled.",
+   "note": ""
+  },
+  "2:8:9:1": {
+   "he": "<b>כהנא הוה עולם סגין.</b> היה יניק וחכים הרבה כשעלה לכאן ומפני שהיה בחור וחריף והיה כועס מיד כההיא דלקמיה שהיה מעניש לאלו המלעיגים ועל דרך שאמרו האי צורבא מרבנן דרתח אורייתא דקא מרתחא ליה הלכך קאמר עולם סגין:",
+   "h": "3ab453a2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Kahana was very young (<i>olam sagin</i>).</b> – He was young and very wise when he went up here. And because he was a young man and sharp, he would become angry immediately, as in the following, where he punished those who mocked; in the manner of what they said, \"a young scholar who becomes heated – it is the Torah that heats him.\" That is why it says \"very young.\"",
+   "note": ""
+  },
+  "2:8:9:2": {
+   "he": "<b>בר פחין.</b> בליעל אחד והיה מלעיג ואמר ליה מה קלא בשמיא מפני שבביאתו כעס עליו ר' יוחנן והענישו ומת ואח\"כ בקש עליו רחמים וחיה כההיא עובדא דהגוזל בתרא ושאל לו זה מה קול שמעת בשמים וא\"ל גזר דין דההוא גברא מיחתם עליו שימות וכן הוה וחזר ופגע באחר כמותו וא\"ל כן. אמר מה. זה סליקית להכא למיזכי ולהגות בתורה ואנא אחטא להעניש הבריות וכי עליתי להרוג בני א\"י:",
+   "h": "52809249",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A <i>bar paḥin</i>.</b> – A worthless fellow who mocked and said to him: \"What is the voice in heaven?\" For on his arrival Rabbi Yoḥanan became angry with him and punished him and he died, and afterwards he prayed for mercy for him and he revived, as in the incident in [the chapter] \"The one who robs,\" at the end. And this one asked him: \"What voice did you hear in heaven?\" And he said to him: \"The verdict of that man is sealed,\" that he will die; and so it was. And again he met another like him, and he said so to him. He said: \"What? I came up here to gain merit and to meditate on Torah, and I sin by punishing people! Did I come up to kill the people of the Land of Israel?\"",
+   "note": ""
+  },
+  "2:8:9:3": {
+   "he": "<b>ניזול וניחות לי מן הן דסליקית.</b> אני צריך לילך ולירד מן המקום הזה שעליתי לכאן ולחזור לבבל:",
+   "h": "d4a1556b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let me go and descend from where I came up.</b> – I must go and descend from this place to which I came up here, and return to Babylonia.",
+   "note": ""
+  },
+  "2:8:9:4": {
+   "he": "<b>אתא לגבי ר' יוחנן.</b> ולא היה רוצה לגלות לו שדעתו לחזור פן יעכבנו ולפיכך לא נטל ממנו רשות בפירוש כ\"א דרך רמז אמר לו:",
+   "h": "b6433b0c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He came to Rabbi Yoḥanan.</b> – And he did not want to reveal to him that he intended to return, lest he prevent him. Therefore he did not take leave of him explicitly, but told him by way of hint.",
+   "note": ""
+  },
+  "2:8:9:5": {
+   "he": "<b>בר נש דאימיה מבסרא ליה.</b> שאמו מבזה אותו ואשת אביו מכבדו לאיזה מהן ילך והרמז על א\"י שהיא משולה לאמו וח\"ל דומה לאשת אב וכאן יש לו צער ובושה ובח\"ל עושין לו כבוד הרבה ור' יוחנן לא הרגיש בדבריו והשיב לו ילך למקום שמכבדין אותו:",
+   "h": "bab20899",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A man whose mother despises him.</b> – Whose mother disgraces him and whose father's wife honors him – to which of them should he go? The hint is to the Land of Israel, which is compared to his mother, and outside the Land, which is like the father's wife: here he has pain and shame, and outside the Land they honor him greatly. Rabbi Yoḥanan did not perceive [the hint] in his words and answered him: let him go to the place where they honor him.",
+   "note": ""
+  },
+  "2:8:9:6": {
+   "he": "<b>נחת ליה כהנא מן הן דסלק.</b> והלך רב כהנא וירד ממקום שעלה וחזר לבבל ובאו והגידו זה לר' יוחנן והיה מתמיה ואמר מה זה שהלך לו בלא נטילת רשות ממני ואמרו לו זה הדבר שאמר לך הוא הנטילת רשות שלו ואתה שהשבת לו כך לפיכך הלך לו:",
+   "h": "5660d12a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Kahana went down from where he had come up.</b> – Rav Kahana went and descended from the place to which he had come up and returned to Babylonia. They came and told this to Rabbi Yoḥanan, and he was astonished and said: \"What is this, that he went away without taking leave of me?\" And they said to him: \"That thing he told you was his taking leave, and you answered him so; therefore he went away.\"",
+   "note": ""
+  },
+  "2:8:10:1": {
+   "he": "<b>אזל בעי מיזבון.</b> הלך בדעתו לקנות ליטרא בשר מהטבח:",
+   "h": "2b547e24",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He went and wanted to buy.</b> – He had in mind to buy a pound of meat from the butcher.",
+   "note": ""
+  },
+  "2:8:10:2": {
+   "he": "<b>בחמשין מניי.</b> מין מטבעות שהיה להם:",
+   "h": "2e5689ac",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For fifty <i>maneh</i>.</b> – A kind of coin that they had.",
+   "note": ""
+  },
+  "2:8:10:3": {
+   "he": "<b>וחד קורסם.</b> ומכה אחת בברזל נקרא קורסם הערוך וא\"ל תקח לך ששים מטבעות ולא תעשה לי המכה וחזר והוסיף לו ולא קיבל דבריו וא\"ל עשה כמנהגך ולעת ערב כשבא ר' זעירא לבה\"מ ואמר לרבנן מה המנהג הרע הזה כאן שלא יאכל אדם ליטרא בשר עד שיכו אותו מכה אחת ואמרו לו ומה זה הדבר ומי הוא עושה זה והשיב פלוני הטבח ושלחו אחריו להביאו ולייסרו על כך ומצאו שמת וארונו יוצא לקראתם ואמרו לר' זעירא רבי כל כך כעסת והענשת לזה והשיב יבא עלי שלא כעסתי עליו מפני שהייתי סבור שהמנהג כאן הוא כך:",
+   "h": "37717e77",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one <i>kursam</i>.</b> – And one blow with iron is called <i>kursam</i>, per the Arukh. He said to him: \"Take sixty coins, and do not give me the blow.\" He kept adding for him, but he did not accept his words. He said to him: \"Do as is your custom.\" In the evening, when Rabbi Ze'ira came to the study house, he said to the Rabbis: \"What is this bad custom here, that a person cannot eat a pound of meat until they strike him a blow?\" They said to him: \"And what is this, and who does it?\" He answered: \"So-and-so the butcher.\" They sent after him to bring him and chastise him for this, and found that he had died and his coffin was coming out toward them. They said to Rabbi Ze'ira: \"Rabbi, were you so angry that you punished this man?\" He answered: \"May it come upon me if I was angry with him, for I thought that the custom here was so.\"",
+   "note": ""
+  },
+  "2:8:11:1": {
+   "he": "<b>אזל ספר.</b> נסתפר והיה בדעתו לילך לרחוץ בזה המרחץ של טבריא ופגע בו לץ אחד ונתן לו פורקדל חד זהו פרגול ששנינו בפ' כ\"ט דכלים ולשון המדרש בפרשת אמור מה לך לוקה בפרגל וכו' כלומר מכה אחת על צוארו בעץ שקורין פורקדל וא\"ל עדיין צוארו והענק שלו רפה הוא וצריך לחזק אותו ודרך שחוק והיתול אמר לו כמנהג הלץ וכשהלך היה שם ארכונא חד שופט ומושל שהיה דן לליסטים א' וזה הלץ עמד ושחק לנגדו וכשאמר הדיין להליסטים מי היה עמך כשעשית המעשה תלה עיניו והביט בלץ הזה וראה שהוא שוחק ואמר זה השוחק הוא היה עמי ולקחוהו ודנו אותו ביסורין עד שהודה על אדם אחד שהוא הרגו וכשהוציאו לשנים אלו וטעונין שתי קורות עליהן לתלות אותם בתוך כך יצא ר' ייסא מהמרחץ וא\"ל זה הלץ ההולך להתלות כבר הענק הזה שהיה רפוי נשתנם ונתחזק וכלומר שנגמר דינו ליהרג על שנתן לו מכה על צוארו ואמר לו ר' ייסא ארור המזל שלך ולא כתיב ואל תתלוצצו וגו' ואיני מתחייב בנפשך כי אתה בעצמך גרמת לך:",
+   "h": "fd03d355",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He went to have his hair cut.</b> – He had his hair cut and intended to go and bathe in this bathhouse of Tiberias. A scoffer met him and gave him one <i>purkedal</i> – that is the <i>pargol</i> we learned in chapter twenty-nine of Kelim, and the wording of the Midrash in parashat Emor, \"Why are you being beaten with the <i>pargol</i>?\" etc. That is, one blow on his neck with a stick called <i>purkedal</i>; and he said to him: \"His neck and his collar are still loose and need tightening,\" as a joke and mockery, in the manner of a scoffer. When he went on, there was an <i>archon</i> – a judge and governor – who was judging a robber; and this scoffer stood and laughed opposite him. When the judge said to the robber, \"Who was with you when you did the deed?\", he lifted his eyes, looked at this scoffer and saw that he was laughing, and said: \"This one who is laughing – he was with me.\" They took him and tried him with torture until he confessed that he had killed a man. When they brought out these two, carrying two beams on them to hang them, meanwhile Rabbi Yisa came out of the bathhouse. [The scoffer] said to him: \"This collar that was loose has already been tightened\" – that is, his sentence was concluded to be killed for having struck him a blow on his neck. And Rabbi Yisa said to him: \"Cursed is your luck. Is it not written, 'And now, do not scoff, lest your bonds be strengthened' (Isaiah 28:22)? I am not responsible for your life, for you brought it upon yourself.\"",
+   "note": ""
+  },
+  "2:9:1:1": {
+   "he": "מתני' <b>לא כל הרוצה ליטול לו את השם יטול.</b> אם לא מוחזק חכם ופרוש בשאר דברים אין זה אלא יוהרא שמראה בעצמו שיכול לכוין לבו ואין הלכה כרשב\"ג וקצת מרבוותא אמרי דהאידנא כל אדם יקרא ק\"ש בלילה הראשון שכיון שבדורות הללו אין מכוונים כל כך בשאר ימים אם לא יקרא בלילה א' מיחזי יותר כיוהרא שמראה עצמו שהוא מכוין בכל שעה אלא השתא משום דטריד במצוה:",
+   "h": "b662b9fa",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Not everyone who wishes to take the name may take it.</b> – If he is not established as a scholar and an ascetic in other matters, this is only arrogance, in that he shows himself able to direct his heart. The halakha does not follow Rabban Shimon ben Gamliel. And some of our masters say that nowadays everyone should recite the Shema on the first night: since in these generations people do not concentrate so much on other days, if he does not recite on the first night it looks more like arrogance, as if he shows himself to concentrate at every hour, but now does not because he is preoccupied with a commandment.",
+   "note": ""
+  },
+  "2:9:2:1": {
+   "he": "גמ' <b>תני.</b> בתוספתא פ\"ק דתענית על הא דשנינו שם היחידים מתענין בה\"ב:",
+   "h": "7b290e7b",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>It is taught.</b> – In the Tosefta, chapter one of Ta'anit, on what we learned there: \"the individuals fast on Monday and Thursday.\"",
+   "note": ""
+  },
+  "2:9:3:1": {
+   "he": "<b>תני.</b> בתוספתא דב\"ק פ\"ח מסתלקין לצדדין להשדות שבצדי דרכים מותר להסתלק מן הדרך לילך לשם מפני יתידות הדרכים כשהארץ יבישה ועשויה כמין גריד וכיתדות שאינו נוח להלך עליהן באמצע הדרך מסתלקין לצדדין וזה א' מעשרה תנאים שהתנה יהושע בכניסתן לארץ ומייתי לה בהאי תלמודא בפ' המוכר את הספינה:",
+   "h": "203344c2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – In the Tosefta of Bava Kamma, chapter eight: \"One may step aside to the sides\" – to the fields at the sides of roads; it is permitted to step off the road and walk there because of the pegs of the roads, when the ground is dry and made like a scab and like pegs, so that it is not easy to walk on them in the middle of the road; one steps aside to the sides. This is one of the ten conditions that Joshua stipulated when they entered the Land, and this Talmud brings it in the chapter \"One who sells a ship\" (Bava Batra chapter five).",
+   "note": ""
+  },
+  "2:9:3:2": {
+   "he": "<b>ובשעה שהוא משתקע וכו'.</b> כלומר אם השדה שהיא מליאה כרכום היא סמוכה להדרך ומתקלקלת אם הולכין ודורסין עליה ואם יקיף ולא יעבור באותה שדה צריך הוא להשתקע הרבה מן הדרך ולהקיפה אז מותר להסתלק אפי' לאותה שדה מליאה כרכום מפני טורח המרובה:",
+   "h": "d39af780",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And when he sinks, etc.</b> – That is, if the field full of saffron is next to the road and is damaged if one walks and treads on it, and if he goes around and does not pass through that field he must go very far from the road to go around it – then it is permitted to step aside even into that field full of saffron, because of the great trouble.",
+   "note": ""
+  },
+  "2:9:3:3": {
+   "he": "<b>שהיה משתקע.</b> הרבה ונטה מן הדרך ולא רצה להסתלק לצדדין לתוך שדה חבירו א\"נ ובשעה שהוא משתקע שצריך להשתקע עצמו הרבה בהדרך שהיא עשויה כמין גומות ועולה ויורד שכיחי הרבה בה מסתלקין אפי' לשדה כרכום:",
+   "h": "d2c1bfbe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Who was sinking.</b> – Much, and turned aside from the road, and did not want to step aside into his fellow's field. Alternatively: \"and when he sinks\" – that he must sink himself much in the road, which is made like pits, going up and down a great deal; one steps aside even into a saffron field.",
+   "note": ""
+  },
+  "2:9:3:4": {
+   "he": "<b>באצבע.</b> מראה חסידותו לפנינו באצבע ויוהרא הוא:",
+   "h": "1b4a3822",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With a finger.</b> – He shows his piety before us as though pointing with a finger, and it is arrogance.",
+   "note": ""
+  },
+  "2:9:3:5": {
+   "he": "<b>שכל מעשיו לשום שמים.</b> ואין לחושדו משום יוהרא:",
+   "h": "37898cd0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All of whose deeds are for the sake of Heaven.</b> – And one should not suspect him of arrogance.",
+   "note": ""
+  },
+  "2:9:3:6": {
+   "he": "<b>ולא כן תני כל דבר שהוא של שבח וכו'.</b> ור\"ג היה סבור לדמות זה לדבר של שבח שמראה חשיבות לפניהם שהוא מדקדק במעשיו ומחמיר על עצמו לעשות לפנים משורת הדין:",
+   "h": "438f7595",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But is it not taught: anything that is a matter of praise, etc.?</b> – Rabban Gamliel thought to compare this to a matter of praise, in that he displays importance before them, being meticulous in his deeds and strict with himself to go beyond the letter of the law.",
+   "note": ""
+  },
+  "2:9:3:7": {
+   "he": "<b>אמר ליה.</b> ר' יהושע והא תני כל דבר של צער וכו'. והאי נמי דבר של צער הויא שהרי הוא צריך להצטער עצמו בהילוך הדרך כשאינו מסתלק לצדדין:",
+   "h": "5e1416e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – Rabbi Yehoshua: but is it not taught \"anything that is a matter of distress, etc.\"? This too is a matter of distress, for he must cause himself distress in walking the road when he does not step aside to the sides.",
+   "note": ""
+  },
+  "2:9:3:8": {
+   "he": "<b>ובלחוד דלא ובזה חורנין.</b> הא דאמרי' דבדבר של צער אם רצה לעשות אותה דוקא בפני עצמו יכול להחמיר עליו אבל אם הוא בפני אחרים וכהך עובדא לא יעשה כן מפני שהוא כמבזה לאחרים שהם אינם רוצים לעשו' לפנים משורת הדין והוא עושה:",
+   "h": "2dc704d5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided he does not disgrace others.</b> – What we say, that with a matter of distress, if he wants to do it, he may be strict with himself – specifically by himself; but if he is in the presence of others, as in this incident, he should not do so, because it is as though he disgraces the others, who do not want to go beyond the letter of the law while he does.",
+   "note": ""
+  },
+  "2:9:4:1": {
+   "he": "<b>דלמא.</b> מעשה בר' ייסא ור' שמואל שהיו יושבין ואוכלין בא' מבהכ\"נ שבעלייה והגיע עונת התפלה וקם ר' שמואל והפסיק מאכילה להתפלל:",
+   "h": "07121d07",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It happened.</b> – An incident with Rabbi Yisa and Rabbi Shmuel, who were sitting and eating in one of the upper synagogues; the time of prayer arrived, and Rabbi Shmuel rose and interrupted his eating to pray.",
+   "note": ""
+  },
+  "2:9:4:2": {
+   "he": "<b>א\"ל והא תנינן חתן פטור חתן אם רוצה.</b> כלומר דאע\"פ ששנינו שהחתן פטור מק\"ש אפ\"ה שנה רבי כאן אם רוצה לקרות קורא אלמא דלא נקרא הדיוט כשמחמיר על עצמו בדבר שהוא פטור מן הדין:",
+   "h": "7d8b89b1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: but we learned \"a bridegroom is exempt\" – \"a bridegroom, if he wishes.\"</b> – That is, although we learned that the bridegroom is exempt from the Shema, nevertheless Rabbi taught here \"if he wishes to recite, he recites.\" Hence he is not called a commoner when he is strict with himself in a matter from which he is exempt by law.",
+   "note": ""
+  },
+  "2:9:4:3": {
+   "he": "<b>א\"ל יכיל אנא פתר כר\"ג.</b> והכי גריס לה בפ\"ק דשבת ול\"ג ההיא א\"ל קמא. כלומר דמתני' דהכא כר\"ג אתיא דלא רצה לפטור עצמו מק\"ש כמו שהשיב לתלמידיו איני שומע וכו' ושאני ק\"ש דאית ביה קבלת מלכות שמים:",
+   "h": "d5cc7693",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: I can explain it according to Rabban Gamliel.</b> – So it is read in chapter one of Shabbat, and we do not read the first \"he said to him.\" That is, our Mishnah here goes according to Rabban Gamliel, who did not want to exempt himself from the Shema, as he answered his students, \"I do not listen to you, etc.\"; and the Shema is different, for it contains the acceptance of the kingdom of Heaven.",
+   "note": ""
+  },
+  "2:9:4:4": {
+   "he": "הדרן עלך היה קורא",
+   "h": "edad5fac",
+   "temple": "",
+   "note_required": false,
+   "en": "We return to you, chapter \"He was reading.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}

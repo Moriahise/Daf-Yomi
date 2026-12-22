@@ -1,0 +1,956 @@
+{
+ "work": "penei-moshe",
+ "masechet": "berakhot",
+ "perek": 4,
+ "teil": 1,
+ "template": {
+  "stand": "2b4829f5",
+  "created": "2026-12-22",
+  "halakhot": [
+   "4:1",
+   "4:2"
+  ],
+  "comments": 116,
+  "temple_notes": 15,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Berakhot",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "4:1:1:1": {
+   "he": "מתני' <b>תפלת השחר עד חצות.</b> שכן תמיד של שחר קרב עד חצות לרבנן ולר' יהודה אינו קרב אלא עד ד' שעות ביום והיינו עד סוף שעה רביעית שהוא שליש היום בזמן שהיום י\"ב שעות וכן הלילה ואותן שעות נקראו שעות זמניות וכן זמנה לעולם עד סוף שליש היום לפי ערך הימים כדאמרינן לעיל בפ\"ק גבי ק\"ש והלכה כר' יהודה:",
+   "h": "6350264d",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "Mishnah: <b>The morning prayer until midday.</b> – For the morning <i>tamid</i> was offered until midday according to the Rabbis; and according to Rabbi Yehuda it was offered only until four hours into the day, that is, until the end of the fourth hour, which is a third of the day when the day is twelve hours and likewise the night. Those hours are called seasonal hours, and so its time is always until the end of a third of the day according to the length of the days, as we said above in chapter one regarding the Shema. The halakha follows Rabbi Yehuda.",
+   "note": "The Mishnah ties the times of prayer to the two daily burnt offerings of the Temple, the <i>tamid</i>: \"one lamb you shall offer in the morning, and the second lamb you shall offer in the afternoon\" (Numbers 28:4). The morning lamb was slaughtered at first light, once the watchman announced that the east was lit as far as Hebron (Mishnah Tamid 3:2), but it remained valid if brought later; the Rabbis allow it until midday, Rabbi Yehuda only until the fourth hour, and Mishnah Eduyot 6:1 records his testimony that it was once offered at the fourth hour (see 4:1:12 below). Since the morning prayer \"corresponds\" to this offering (4:1:9 below), its latest time follows the latest time of the lamb."
+  },
+  "4:1:1:2": {
+   "he": "<b>תפלת המנחה עד הערב.</b> שכן תמיד של בין הערבים קרב והולך עד הערב ור' יהודה סבר שקרב והולך עד פלג המנחה ופלג המנחה היא שעה ורביע קודם הלילה מפני שזמן מנחה קטנה מתחיל מתשעה שעות ומחצה שהם שתי שעות ומחצה קודם הלילה ופסק הלכה בזה דעביד כמר עביד ודעביד כמר עבידו הרוצה לעשות כדברי חכמים ולהתפלל תפלת המנחה עד הערב יעשה ואם בא לעשות כדברי ר' יהודה שלא להתפלל מנחה אלא עד שעה ורביע קודם הלילה עושה ומשם ואילך יכול להתפלל ערבית ובלבד שלא יעשה פעם כך ופעם כך אלא לעולם יעשה כחד מינייהו שאם עושה כרבנן ומתפלל מנחה עד הלילה שוב אינו יכול להתפלל ערבית מפלג המנחה ולמעלה ואם עושה כדברי ר' יהודה ומתפלל ערבית מפלג המנחה ולמעלה צריך ליזהר ששוב לא יתפלל מנחה באותה שעה:",
+   "h": "47044ebb",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>The afternoon prayer until evening.</b> – For the afternoon <i>tamid</i> continued to be offered until evening; and Rabbi Yehuda holds that it continued to be offered until <i>pelag ha-minḥah</i>. <i>Pelag ha-minḥah</i> is an hour and a quarter before nightfall, because the time of the lesser <i>minḥah</i> begins from nine and a half hours, which is two and a half hours before nightfall. The halakha was decided on this: whoever acts like this master has acted [properly], and whoever acts like that master has acted [properly]. One who wants to act according to the Sages and pray the afternoon prayer until evening may do so; and if he comes to act according to Rabbi Yehuda, not praying the afternoon prayer except until an hour and a quarter before nightfall, he may do so, and from then on he may pray the evening prayer – provided he does not act one time this way and another time that way, but always acts according to one of them. For if he acts according to the Rabbis and prays the afternoon prayer until nightfall, he can no longer pray the evening prayer from <i>pelag ha-minḥah</i> on; and if he acts according to Rabbi Yehuda and prays the evening prayer from <i>pelag ha-minḥah</i> on, he must take care not to pray the afternoon prayer again at that time.",
+   "note": "The afternoon <i>tamid</i> was normally slaughtered at eight and a half hours and offered at nine and a half (Mishnah Pesaḥim 5:1; 4:1:18 below), but its time ran on as long as its blood could still be applied by day. For the Rabbis, that is until sunset; for Rabbi Yehuda, until <i>pelag ha-minḥah</i>, the midpoint of the \"lesser <i>minḥah</i>\" period between nine and a half hours and nightfall. The two ways of ruling that Penei Moshe describes thus both rest on the Temple's afternoon service: one either keeps the prayer within the whole span in which the lamb could be offered, or within Rabbi Yehuda's narrower span."
+  },
+  "4:1:1:3": {
+   "he": "<b>תפלת הערב אין לה קבע.</b> שזמנה כל הלילה והא דנקט בלישניה אין לה קבע ולא קתני זמנה כל הלילה לאשמועינן דתפלת ערבית רשות לפי שהיא כנגד הקרבת איברים ופדרים שקריבין כל הלילה והנך רשות נינהו שכיון שנזרק הדם נרצה הקרבן ואע\"פ שנטמאו האברים ופדרים או שאבדו אינו מעכב ומיהו האידנא קבלוה עליהם לתפילת ערבית בחובה:",
+   "h": "3f88c8b3",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>The evening prayer has no fixed [time].</b> – For its time is all night. The reason it uses the wording \"has no fixed [time]\" and does not teach \"its time is all night\" is to teach us that the evening prayer is optional, because it corresponds to the offering of the limbs and fats, which were offered all night; and these are optional, for once the blood has been sprinkled the offering is accepted, and even if the limbs and fats became impure or were lost, it does not invalidate. However, nowadays they have accepted the evening prayer upon themselves as an obligation.",
+   "note": "In the Temple, the decisive act of a sacrifice was the application of its blood to the altar; once that was done, the offering was \"accepted\" (<i>nirtzah</i>) and the owner's obligation discharged. The burning of the limbs and fats (<i>evarim u-fedarim</i>) on the altar fire, which could continue throughout the night (Leviticus 6:2; Mishnah Megillah 2:6), was a completion of the service but not indispensable: if they became impure or were lost after the blood was applied, the offering remained valid. The evening prayer, modelled on this nightly burning, is therefore in origin \"optional,\" a status the halakhic tradition later raised to an accepted obligation."
+  },
+  "4:1:1:4": {
+   "he": "<b>ושל מוספין כל היום.</b> אם אחרה אחר שבע סעות יצא אבל נקרא פושע וכן הלכה:",
+   "h": "d1908354",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>And the additional [prayer] all day.</b> – If he delayed it after seven hours he has fulfilled [his obligation], but is called negligent; and so is the halakha.",
+   "note": "The Musaf prayer corresponds to the additional offerings (<i>musafim</i>) that the Torah prescribes for Sabbaths, New Moons and festivals (Numbers 28:9–29:39). In the Temple they were brought after the morning <i>tamid</i> and before the afternoon one, and like the <i>tamid</i> they remained valid at any time of the day; hence \"the additional [prayer] all day.\" The ruling that delaying past the seventh hour is \"negligent\" (Bavli Berakhot 28a) reflects the Temple practice of bringing the <i>musafim</i> promptly, early in the day, after the morning service."
+  },
+  "4:1:2:1": {
+   "he": "גמ' <b>כתיב לאהבה וגו'.</b> שינה הכתוב מפ' הראשונה ולעבדו ללמד על התפילה:",
+   "h": "6c4af039",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Gemara: <b>It is written \"to love,\" etc.</b> – Scripture deviated from the first section with \"and to serve Him,\" to teach about prayer.",
+   "note": ""
+  },
+  "4:1:2:2": {
+   "he": "<b>וכי יש עבודה בלב וכו'.</b> ברייתא היא בספרי פ' עקב:",
+   "h": "727abd7d",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And is there service in the heart, etc.?</b> – It is a baraita in the Sifrei, parashat Ekev.",
+   "note": ""
+  },
+  "4:1:3:1": {
+   "he": "<b>יכול יהא מתפלל שלשתן כאחת.</b> תוספתא פ\"ג:",
+   "h": "ba15f09a",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>One might think he prays all three at once.</b> – Tosefta, chapter three.",
+   "note": ""
+  },
+  "4:1:3:2": {
+   "he": "<b>יכול משבאו לגולה.</b> התחיל לנהוג כן ולא מקודם:",
+   "h": "c001c699",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>One might think [only] from when they came into exile.</b> – He began to conduct himself so, and not before.",
+   "note": ""
+  },
+  "4:1:3:3": {
+   "he": "<b>בכל שעה שירצה.</b> דלא למדנו מדניאל אלא שלא יתפלל כל שלשתן רצופות זא\"ז וזמן קבוע לכל אחת מנין כבר פי' דוד וכו':",
+   "h": "3c7a75b5",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>At any time he wishes.</b> – For from Daniel we learned only that he should not pray all three consecutively one after another; and a fixed time for each one, from where? \"David has already explained,\" etc.",
+   "note": ""
+  },
+  "4:1:3:4": {
+   "he": "<b>מרחיש בשפתותיו.</b> ומשמיע לאזניו בלחש:",
+   "h": "de66a96e",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He murmurs with his lips.</b> – And makes his ears hear, in a whisper.",
+   "note": ""
+  },
+  "4:1:4:1": {
+   "he": "<b>על לבה.</b> בכוונת לבה:",
+   "h": "1dafc3e0",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>In her heart.</b> – With the intention of her heart.",
+   "note": ""
+  },
+  "4:1:5:1": {
+   "he": "<b>מילתיה דחנן בר אבא פליגא.</b> האי לאו הכא הוא דאיתמר ולא שייכא אדלעיל ובפ\"ק בהלכה ד' איתמר הכי אהא דדריש התם מכל עצמותי תאמרנה ה' מי כמוך שאף בהזכרת השם צריך שיהא ראשו כפוף ועלה קאמר מילתיה דחנן בר בא פליגא וכו' עד כבר ניחת הוא ואיידי דאיירי הכא בדיני דתפלה מייתי לה כמו דאיתמר התם כדרך הש\"ס הזה:",
+   "h": "75413e2f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Ḥanan bar Abba's statement disagrees.</b> – This was not said here and does not belong to what precedes; it was said in chapter one, halakha four, on what is expounded there, \"All my bones shall say: Lord, who is like You\" (Psalms 35:10), that even when mentioning the Name his head must be bowed; and on it he says \"Ḥanan bar Ba's statement disagrees, etc.,\" until \"he was already dismayed.\" Since this deals with the laws of prayer, he brings it as it was said there, in the manner of this Talmud.",
+   "note": ""
+  },
+  "4:1:6:1": {
+   "he": "<b>מצלי בקלא.</b> כשהיה מתפלל בינו לבין עצמו כדר' יונה:",
+   "h": "115b0dbb",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He prayed aloud.</b> – When he prayed by himself, like Rabbi Yona.",
+   "note": ""
+  },
+  "4:1:6:2": {
+   "he": "<b>ובני ביתיה דאבא.</b> כלומר כך היה נוהג ג\"כ אבא שילמדו בני ביתו התפילה ממנו:",
+   "h": "68be86a2",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And my father's household.</b> – That is, my father too conducted himself so, so that his household would learn prayer from him.",
+   "note": ""
+  },
+  "4:1:7:1": {
+   "he": "<b>מאיכן למדו.</b> דוד ודניאל מהיכן למדו לג' תפלות:",
+   "h": "cdc18805",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>From where did they learn?</b> – From where did David and Daniel learn three prayers?",
+   "note": ""
+  },
+  "4:1:7:2": {
+   "he": "<b>כך תזכינו לראות במערב.</b> כן צריך להיות:",
+   "h": "c24379fc",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>So may You grant us to see it in the west.</b> – So it should read.",
+   "note": ""
+  },
+  "4:1:9:1": {
+   "he": "<b>עוד היא.</b> גם היא יש לך סמך לקבוע כנגד עיכול איברים וכו' ולפיכך זמנה כל הלילה:",
+   "h": "93ccdb09",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>It is also.</b> – For it too you have a basis to establish it corresponding to the consuming of limbs, etc.; and therefore its time is all night.",
+   "note": "The view of the Rabbis that \"the prayers were derived from the daily offerings\" sets the whole rhythm of prayer on the Temple service: Shacharit corresponds to the morning <i>tamid</i>, Minḥah to the afternoon <i>tamid</i> (Numbers 28:4), and Musaf to the additional offerings. For the evening prayer there was no offering, since no sacrifice was slaughtered at night; Rabbi Tanḥuma therefore links it to the limbs and fats that continued to burn on the altar through the night (Leviticus 6:2). The parallel in Bavli Berakhot 26b sets this view beside the tradition that the patriarchs instituted the three prayers, and concludes that the Sages based them on the offerings."
+  },
+  "4:1:10:1": {
+   "he": "<b>מדברי תורה למד ר' יהודה.</b> לומר דתמיד של שחר קרב עד ד' שעות כדתני ר' ישמעאל וכו' ודריש בבקר בבקר ולפיכך תפלת השחר שהוא כנגדו ג\"כ עד ד' שעות:",
+   "h": "3e13b4ff",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Yehuda learned from words of Torah.</b> – To say that the morning <i>tamid</i> is offered until four hours, as Rabbi Yishmael taught, etc.; and he expounds \"in the morning … in the morning\" (Exodus 16:21; Numbers 28:4). Therefore the morning prayer, which corresponds to it, is likewise until four hours.",
+   "note": ""
+  },
+  "4:1:10:2": {
+   "he": "<b>בארבע שעין שמשא חמין וכו'.</b> כלומר דהיינו טעמא דדריש וחם השמש על ארבע שעות שאז השמש הוא בלבדו חם ובמקום הצל קר הוא:",
+   "h": "5b77744a",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>At four hours the sun is hot, etc.</b> – That is, this is the reason he expounds \"and the sun grew hot\" (Exodus 16:21) as four hours: for then the sun alone is hot, and in the place of shade it is cool.",
+   "note": ""
+  },
+  "4:1:10:3": {
+   "he": "<b>בשית שעין וכו'.</b> ומפני ששתיהן חמין הן כלומר שאין הצל ניכר דרשו כחום היום על שש שעות וכדר' תנחומא דאמר מהו כחום היום בשעה שאין צל לכל בריה לפי שהצל הוא תחתיו:",
+   "h": "95b0525e",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>At six hours, etc.</b> – And because both are hot, that is, the shade is not noticeable, they expounded \"in the heat of the day\" (Genesis 18:1) as six hours; and as Rabbi Tanḥuma said: what is \"in the heat of the day\"? At the hour when no creature has shade, for the shade is beneath it.",
+   "note": ""
+  },
+  "4:1:11:1": {
+   "he": "<b>מצלי בתלת שעין.</b> לפי שזמן קריאת שמע הוא וכדי לסמוך גאולה לתפלה:",
+   "h": "411169ad",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He prayed at three hours.</b> – Because it is the time of the Shema, and in order to join redemption to prayer.",
+   "note": ""
+  },
+  "4:1:11:2": {
+   "he": "<b>חמוניה.</b> ראוהו שהיה קורא וכו':",
+   "h": "89da3179",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>They saw him.</b> – They saw him reciting, etc.",
+   "note": ""
+  },
+  "4:1:11:3": {
+   "he": "<b>והא תנינן וכו'.</b> דאין לו שכר קריאת שמע אחר ג' שעות אלא כקורא בתורה ומ\"ט עביד הכי:",
+   "h": "eb916dc6",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>But we learned, etc.</b> – That after three hours he has no reward for the Shema except as one who reads in the Torah; so why did he do so?",
+   "note": ""
+  },
+  "4:1:11:4": {
+   "he": "<b>נימר.</b> שכך היה נוהג כבר קיבל מלכות שמים בעונתה וקורא קריאת שמע בלא ברכותיה והיה ממתין להתפלל עם הציבור וקרא ק\"ש עם הברכות ולסמוך גאולה לתפלה:",
+   "h": "1086e897",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Let us say.</b> – That this was his custom: he had already accepted the kingdom of Heaven at its time, and recited the Shema without its blessings, and waited to pray with the congregation; and he recited the Shema with the blessings in order to join redemption to prayer.",
+   "note": ""
+  },
+  "4:1:12:1": {
+   "he": "<b>אי מעדות למד.</b> ואי בעית אימא דמעדות למד ר' יודה לומר עד ד' שעות כמו ששנינו בפ\"ו דעדיות העיד ר\"י בן בבא על תמיד של שחר וכו' כדמפרש לקמן דעל אותו מעשה נשנית עדות זו:",
+   "h": "01fb34e5",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>Or from testimony he learned.</b> – Or if you prefer, say that Rabbi Yehuda learned from testimony to say \"until four hours,\" as we learned in chapter six of Eduyot: \"Rabbi Yehuda ben Bava testified concerning the morning <i>tamid</i>, etc.\" As he explains below, this testimony was taught about that incident.",
+   "note": "Mishnah Eduyot 6:1 records the testimony that the morning <i>tamid</i> was once offered at the fourth hour; the Yerushalmi explains the occasion. Under siege, the priests inside the walls lowered baskets of gold to those outside and drew up lambs for the daily offering. Once they drew up two kids instead; the <i>tamid</i> must be a yearling male lamb (Numbers 28:3), so the service was delayed until two inspected lambs were found in the Chamber of Lambs (<i>lishkat ha-tela'im</i>), where a reserve of at least six lambs already examined for blemishes was always kept (Mishnah Arakhin 2:5; Tamid 3:3). The delay proved that the morning lamb is still valid at the fourth hour."
+  },
+  "4:1:12:2": {
+   "he": "<b>והיו מעלין להם שני גדיים.</b> והם לא היו רוצין לשנות למה שהיו נוהגין להקריב טלאים לתמידין:",
+   "h": "bd441008",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>And they drew up for them two kids.</b> – And they did not want to change from what they were accustomed to, offering lambs for the <i>tamid</i>.",
+   "note": "The priests' refusal to substitute kids is a matter of law, not habit. The Torah specifies \"yearling male lambs without blemish, two a day, as a continual burnt offering\" (Numbers 28:3; Exodus 29:38), and an animal of another kind is invalid for the <i>tamid</i>. Since the public offering had to be bought with the half-shekel funds of the Temple treasury (Mishnah Shekalim 4:1), and the lambs had to be inspected beforehand, finding the two examined lambs in the Chamber of Lambs was the only way to keep the daily sacrifice from being suspended."
+  },
+  "4:1:13:1": {
+   "he": "<b>וקפץ.</b> החזיר ארבעים פרסה מא\"י:",
+   "h": "f3f580f2",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And it leapt.</b> – The pig, forty <i>parsah</i> from the Land of Israel.",
+   "note": "Rabbi Levi's account sets the cessation of the <i>tamid</i> in the days of Rome, \"this wicked kingdom\": the besieged priests drew up two pigs instead of sheep, and when the pig dug its hoofs into the wall the Land shook for forty <i>parsah</i>. \"At that hour the sins caused it, and the <i>tamid</i> ceased and the House was destroyed.\" The cessation of the <i>tamid</i> is one of the calamities remembered on the Seventeenth of Tammuz (Mishnah Ta'anit 4:6), and Josephus also reports that the daily sacrifice stopped in the summer of 70 CE for lack of men to offer it (<i>Jewish War</i> 6.2.1). The Bavli tells a similar story of the Hasmonean civil war (Sotah 49b; Menaḥot 64b)."
+  },
+  "4:1:14:1": {
+   "he": "<b>חלוק את היום.</b> ויום הוא י\"ב שעות והחלק הראשון לתמיד של שחר:",
+   "h": "bbc2191c",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>Divide the day.</b> – And the day is twelve hours, and the first part is for the morning <i>tamid</i>.",
+   "note": "\"Two a day\" (Numbers 28:3) is read by the Rabbis as \"divide the day in two\": the first half belongs to the morning lamb, which may therefore be brought until midday, and the second to the afternoon lamb, which is valid until evening. In practice the morning lamb was offered at first light and the afternoon lamb in the ninth hour (Mishnah Pesaḥim 5:1), but the halving of the day defines the outer limits within which each remains valid, and so the limits of Shacharit and Minḥah."
+  },
+  "4:1:14:2": {
+   "he": "<b>טעמא דר' יודה.</b> דלא דריש הכי משום דמיבעי ליה לדרשא אחרינא כדדריש בספרי שנים ליום וכו' כנגד היום. נגד השמש:",
+   "h": "bdc7bc1a",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Yehuda's reason.</b> – He does not expound so, because he needs it for another exposition, as he expounds in the Sifrei: \"two for the day,\" etc. – facing the day, facing the sun.",
+   "note": ""
+  },
+  "4:1:15:1": {
+   "he": "<b>הדא הוא דתנינן תמן.</b> בריש פ\"ד דתמיד:",
+   "h": "625d5e76",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>This is what we learned there.</b> – At the beginning of chapter four of Tamid.",
+   "note": ""
+  },
+  "4:1:15:2": {
+   "he": "<b>על קרן מערבית צפונית.</b> שבבקר השמש במזרח וזורחת למערב ושם הוא כנגד השמש ובערבית השמש במערב ומאירה למזרח והיה נשחט על קרן צפונית מזרחית:",
+   "h": "9b038c6b",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>At the northwestern corner.</b> – For in the morning the sun is in the east and shines toward the west, and there it is facing the sun; and in the evening the sun is in the west and shines toward the east, and it was slaughtered at the northeastern corner.",
+   "note": ""
+  },
+  "4:1:15:3": {
+   "he": "<b>והוא שיהא יודע וכו'.</b> כלומר טעמא דהך מילתא הוא כדי שיהא ניכר וידוע איזה מהן כשחט בשחרית וכו' לפי שלפעמים הוו שוהין אחר זריקת הדס ולא הקריבו אברי תמיד. של שחר עד שנשחט של בין הערבים ושלא יתערבו והיה להם מקום שחיטתן לסימן:",
+   "h": "398a7058",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>Provided he knows, etc.</b> – That is, the reason for this matter is so that it be noticeable and known which of them was slaughtered in the morning, etc. For sometimes they delayed after the sprinkling of the blood and did not offer the limbs of the morning <i>tamid</i> until the afternoon one was slaughtered, and so that they not be mixed up, the place of their slaughter served them as a sign.",
+   "note": "The slaughtering place for burnt offerings was the north side of the altar (Leviticus 1:11), where twenty-four rings (<i>taba'ot</i>) were fixed in the floor in rows to hold the animals' heads (Mishnah Middot 3:5). Mishnah Tamid 4:1 places the morning lamb at the northwest corner, at the second ring, and the afternoon lamb at the northeast corner, at the second ring, each \"facing the day,\" that is, on the side lit by the sun at that hour. Penei Moshe explains the practical purpose: if the limbs of the morning lamb were still waiting to be burned when the afternoon lamb was slaughtered, the fixed locations kept the two offerings distinct."
+  },
+  "4:1:16:1": {
+   "he": "<b>תפלת המנחה ותפלת המוסף.</b> לא התפלל של מוסף עד שהגיע זמן תפלת המנחה תפלת המנחה קודמת:",
+   "h": "a24a6c0f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>The afternoon prayer and the additional prayer.</b> – If he did not pray the additional prayer until the time of the afternoon prayer arrived, the afternoon prayer comes first.",
+   "note": ""
+  },
+  "4:1:16:2": {
+   "he": "<b>הוון.</b> בני הישיבה בעון מימר דוקא כשאין שהות ביום כדי להתפלל שניהן שעד שיתפלל מוסף יעבור זמן המנחה אבל אם יש שהות ביום תפלת מוסף שקדמה היא קודמת למנחה וקאמר ר' זעירא דלא היא דכך קיבל בשם ר' יוחנן דלעולם תפלת מנחה קודמת וכן אמר ר' נתן בשם ר' יוחנן:",
+   "h": "116a4af8",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>They.</b> – The members of the academy wanted to say: specifically when there is not enough time in the day to pray both, for by the time he prays Musaf the time of Minḥah will pass; but if there is time in the day, the Musaf prayer, which came first, comes before Minḥah. And Rabbi Ze'ira says it is not so, for so he received in the name of Rabbi Yoḥanan: the afternoon prayer always comes first. And so said Rabbi Natan in the name of Rabbi Yoḥanan.",
+   "note": ""
+  },
+  "4:1:16:3": {
+   "he": "<b>והתני.</b> בברייתא הקדים תפלת המנחה לתפלת המוספין יצא ומשמע דוקא לשעבר אם עבר והקדים יצא בדיעבד הא בתחלה לא בדא אמרו שיקדים לתפילת המנחה וקשיא לר' יוחנן:",
+   "h": "52674ffb",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>But it is taught.</b> – In a baraita: \"If he put the afternoon prayer before the additional prayer, he has fulfilled [his obligation].\" This implies specifically after the fact: if he transgressed and put it first, after the fact he has fulfilled [his obligation]; but in the first place, no – they did not say that he should put the afternoon prayer first. And this is difficult for Rabbi Yoḥanan.",
+   "note": "Behind Rabbi Yoḥanan's ruling that Minḥah precedes Musaf stands a Temple rule: \"whatever is more frequent (<i>tadir</i>) than another comes before it\" (Mishnah Zevachim 10:1). The afternoon <i>tamid</i> was offered every day, the additional offerings only on Sabbaths, New Moons and festivals; so when both were due, the more frequent one took precedence – just as the morning <i>tamid</i> preceded the <i>musafim</i>. Applied to prayer, Minḥah, which corresponds to the daily lamb, comes before Musaf once its time has arrived."
+  },
+  "4:1:16:4": {
+   "he": "<b>פתר לה.</b> ר' יוחנן להברייתא בשלא היה זמן התפלה כלומר שלא הגיע זמן להתפלל לא למנחה ולא למוסף שהיה קודם שש שעות ומחצה הלכך לא יקדים לכתחילה למנחה אבל אם הגיע זמן התפלה אפי' יש שהות ביום אלא שמתירא שמא יעבור השעה אח\"כ כגון שהיה הולך לסעודה גדולה וצריך להתפלל שניהם וכהאי דריב\"ל דלקמיה אז אפילו לכתחילה יקדים לתפלת מנחה כיון שכבר הגיע זמנה ואח\"כ יתפלל מוסף כהדא דר' יהושע בן לוי:",
+   "h": "cc0d7d22",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He explains it.</b> – Rabbi Yoḥanan [explains] the baraita as where it was not the time of prayer; that is, the time had not arrived to pray either Minḥah or Musaf, for it was before six and a half hours. Therefore he should not put Minḥah first in the first place. But if the time of prayer has arrived – even if there is time in the day, but he is afraid lest the hour pass afterwards, for example he was going to a great feast and must pray both, as in this [case] of Rabbi Yehoshua ben Levi below – then even in the first place he puts the afternoon prayer first, since its time has already arrived, and afterwards prays Musaf, as in this [case] of Rabbi Yehoshua ben Levi.",
+   "note": ""
+  },
+  "4:1:16:5": {
+   "he": "<b>מפקד.</b> היה מצוה לתלמידיו אם הוה לכון אריסטון סעודה גדולה ומתייראים אתם שמא מתוך כך ימשוך הזמן ויעבור זמן המנחה ומטא יומא לשית שעין כלומר שהוא אחר ששה שעות שהוא זמן מנחה גדולה אז עד שלא תלכו לעלות לסעודה תתפללו מקודם תפלת מנחה ואח\"כ תלכו להסעודה והשתא שמעינן נמי מהא דאם הוא יום שיש בו מוסף וצריך הוא להתפלל שתיהם מטעם שמא ימשוך אז יקדים הוא לתפלת המנחה כיון שכבר הגיע זמנה היא קודמת ואח\"כ יתפלל מוסף:",
+   "h": "7eea54c1",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He commanded.</b> – He used to command his students: if you have a banquet, a great feast, and you are afraid lest because of it time will stretch and the time of Minḥah pass, and the day has reached six hours – that is, after six hours, which is the time of the greater Minḥah – then before you go up to the feast, pray the afternoon prayer first, and afterwards go to the feast. And now we also learn from this that if it is a day on which there is Musaf and he must pray both, for the reason lest it stretch, then he puts the afternoon prayer first; since its time has already arrived, it comes first, and afterwards he prays Musaf.",
+   "note": ""
+  },
+  "4:1:17:1": {
+   "he": "<b>וכמה הוא פלג המנחה.</b> דקתני במתני':",
+   "h": "ac18876c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And how much is <i>pelag ha-minḥah</i>?</b> – Which the Mishnah teaches.",
+   "note": ""
+  },
+  "4:1:17:2": {
+   "he": "<b>אחת עשרה שעה חסר רביע.</b> כך הוא לשון התוספתא פ\"ג ואיזו היא מנחה גדולה משש שעות ומחצה ולמעלה וכמה הוא פלג המנחה אחד עשר שעות חסר רביע כלומר פלג המנחה דמתני' דבמנחה קטנה מיירי וזמנה מתשעה שעות ומחצה ולמעלה ופלג מנחה זו י\"א חסר רביע שהוא שעה אחת ורביע קודם הלילה:",
+   "h": "c09f1773",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Eleven hours less a quarter.</b> – Such is the wording of the Tosefta, chapter three: \"And what is the greater Minḥah? From six and a half hours on. And how much is <i>pelag ha-minḥah</i>? Eleven hours less a quarter.\" That is, the <i>pelag ha-minḥah</i> of the Mishnah speaks of the lesser Minḥah, whose time is from nine and a half hours on; and the <i>pelag</i> of this Minḥah is eleven [hours] less a quarter, which is an hour and a quarter before nightfall.",
+   "note": ""
+  },
+  "4:1:18:1": {
+   "he": "<b>תמן תנינן.</b> ריש פ\"ה דפסחים תמיד נשחט וכו':",
+   "h": "a73b10c9",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – At the beginning of chapter five of Pesaḥim: \"The <i>tamid</i> is slaughtered, etc.\"",
+   "note": ""
+  },
+  "4:1:18:2": {
+   "he": "<b>הכא את עביד מנחה שתי שעות ומחצה.</b> דקאמרת פלג המנחה י\"א חסר רביע וא\"כ כל זמן המנחה שתי שעות ומחצה קודם הלילה שהוא מט' ומחצה ולמעלה והכא את עביד מנחה ג' שעות ומחצה דקתני תמיד נשחט בשמנה ומתצה ואם כן זמן מנחה שהוא כנגד תמיד של בין הערבים גם כן שלש שעות ומחצה הויא וקשיין אהדדי:",
+   "h": "4f89de31",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>Here you make Minḥah two and a half hours.</b> – For you said <i>pelag ha-minḥah</i> is eleven [hours] less a quarter; if so, the whole time of Minḥah is two and a half hours before nightfall, that is, from nine and a half on. And here you make Minḥah three and a half hours, for it teaches \"the <i>tamid</i> is slaughtered at eight and a half [hours]\"; if so, the time of Minḥah, which corresponds to the afternoon <i>tamid</i>, is likewise three and a half hours. They contradict each other.",
+   "note": "Mishnah Pesaḥim 5:1 gives the daily timetable of the afternoon service: on an ordinary day the <i>tamid</i> was slaughtered at eight and a half hours and offered at nine and a half; on the eve of Passover it was moved an hour earlier, to seven and a half and eight and a half, to leave the afternoon free for the slaughter of the many Passover offerings, and when the eve of Passover fell on a Friday, earlier still. Rabbi Yirmeya's difficulty is that if Minḥah followed the slaughter of the lamb, its time would begin at eight and a half hours, not at nine and a half as the Tosefta's \"lesser <i>minḥah</i>\" implies."
+  },
+  "4:1:18:3": {
+   "he": "<b>לא הוקשה תפלת המנחה.</b> לזמן שחיטת חמיד אלא לקטורת של בין הערבים שהיתה אחר הקרבתו של תמיד וכדכתיב תכון תפלתי קטרת וגו' מנחת ערב יצא שעה אחת לעיסוקו והקרבתו של תמיד והוא עד ט' שעות ומחצה ואז היו מקטירין קטרת ונמצא את עביד מנחה שתי שעות ומחצה כדתנינן בתוספתא הכא:",
+   "h": "02c64ee5",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>The afternoon prayer was not compared.</b> – To the time of the slaughter of the <i>tamid</i>, but to the afternoon incense, which was after the offering of the <i>tamid</i>, as it is written \"Let my prayer be set forth as incense before You, the lifting up of my hands as the afternoon offering\" (Psalms 141:2). Take away one hour for its handling and the offering of the <i>tamid</i>, which is until nine and a half hours, and then they burned the incense; so you make Minḥah two and a half hours, as we learned in the Tosefta here.",
+   "note": "The incense (<i>ketoret</i>) was burned on the golden altar inside the Sanctuary twice daily, \"every morning when he tends the lamps … and at twilight\" (Exodus 30:7–8). In the afternoon it came after the blood of the <i>tamid</i> had been applied and before its limbs were placed on the outer altar (Bavli Yoma 33a–b; compare Mishnah Tamid 6:3 for the morning order). Rabbi Yose's answer models Minḥah not on the slaughter but on this incense, which Psalms 141:2 likens to prayer; allowing an hour for the handling of the lamb brings the incense, and with it the beginning of the \"lesser <i>minḥah</i>,\" to nine and a half hours."
+  },
+  "4:1:19:1": {
+   "he": "עם דמדומי חמה בשחרי:",
+   "h": "0aaeb8ba",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "At sunrise, in the morning.",
+   "note": ""
+  },
+  "4:1:19:2": {
+   "he": "<b>לעת מיצויו של יום.</b> כשהשמש יוצא וזורח ומצוי הוא על הארץ:",
+   "h": "33a7c703",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>At the time of the day's fullness.</b> – When the sun comes out and shines and is present over the earth.",
+   "note": ""
+  },
+  "4:1:20:1": {
+   "he": "<b>הוה מצייר גולתיה דרב.</b> וכן הוא לקמן ובפ' בתרא דתענית היה תופסו ושומרו לגלימיה דרב ביה\"כ וא\"ל כשתראה השמש בראש דקלים שהוא סמוך לשקיעתו תתן לי ואני מתפלל מנחה דמצוה להתפלל עם דמדומי חמה בין בשחרית בין במנחה:",
+   "h": "8f607197",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He was rolling up Rav's cloak.</b> – And so it is below, and in the last chapter of Ta'anit: he would take hold of and keep Rav's cloak on Yom Kippur, and he said to him: \"When you see the sun at the top of the palms, which is close to its setting, give it to me, and I will pray Minḥah,\" for it is a commandment to pray with the reddening of the sun, both in the morning and in the afternoon.",
+   "note": ""
+  },
+  "4:1:20:2": {
+   "he": "<b>ושמשא בריש דיקלי תמן איממא הוא הכא.</b> כצ\"ל וקושיא היא הא כשהשמש בריש דיקלי בבבל הוא יום גדול עדיין כאן בארץ ישראל דאמר ר' יוחנן וכו' שבבל זוטו של עולם שהיא במצולה ותחתיתו ועמקו והיכי עביד רב הכי והוא בבבל היה והלא זה הזמן בבבל אינו עם דמדומי חמה ולקמן משני לה רב כר' יודה ס\"ל דאמר עד פלג המנחה ולפיכך נהג כן דכשהשמש בריש דיקלי בבבל זמן פלג המנחה הוא בא\"י:",
+   "h": "680d6e4c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And when the sun is at the top of the palms there, it is still day here.</b> – So it should read, and it is a difficulty: when the sun is at the top of the palms in Babylonia, it is still broad day here in the Land of Israel, as Rabbi Yoḥanan said, etc., that Babylonia is the depth of the world – it is in the deep, its bottom and its depth. So how could Rav do so, since he was in Babylonia, and that time in Babylonia is not with the reddening of the sun? Below it answers: Rav holds like Rabbi Yehuda, who said until <i>pelag ha-minḥah</i>; and therefore he acted so, for when the sun is at the top of the palms in Babylonia, it is the time of <i>pelag ha-minḥah</i> in the Land of Israel.",
+   "note": ""
+  },
+  "4:1:20:3": {
+   "he": "<b>בתשנוק.</b> בצער מבלי נחת שאין להם לא נר ולא מרחץ:",
+   "h": "b23db2d1",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>In suffocation.</b> – In distress without comfort, for they have neither lamp nor bathhouse.",
+   "note": ""
+  },
+  "4:1:20:4": {
+   "he": "<b>מן המצות.</b> שלא נתתייבו אלא בא\"י:",
+   "h": "5748a562",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>From the commandments.</b> – Which apply only in the Land of Israel.",
+   "note": ""
+  },
+  "4:1:21:1": {
+   "he": "<b>רב כר' יודה.</b> כדפרישית:",
+   "h": "fbed80a9",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rav [acts] like Rabbi Yehuda.</b> – As I explained.",
+   "note": ""
+  },
+  "4:1:21:2": {
+   "he": "<b>אין תעבדיניה כרבנן.</b> וקאמר הש\"ס דהיינו טעמיה אם אתה נוהג בעצמך כדברי חכמים דאמרי תפלת המנחה עד הערב א\"כ זה הוא דלא כר' יהודה דהא ר' יהודה מפלג המנחה ולמעלה כערב משוי ליה אבל אם תעשה כר' יהודה להתפלל מנחה קודם פלג המנחה בזה אף חכמים מודים שהוא זמן מנחה והלכך מוטב לנהוג כר' יהודה דהכל מודים בה:",
+   "h": "84052a86",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>If you act like the Rabbis.</b> – And the Talmud says that this is his reason: if you conduct yourself according to the Sages, who say the afternoon prayer is until evening, this is not according to Rabbi Yehuda, for Rabbi Yehuda treats [the time] from <i>pelag ha-minḥah</i> on as evening. But if you act like Rabbi Yehuda, praying Minḥah before <i>pelag ha-minḥah</i>, in this even the Sages agree that it is the time of Minḥah. Therefore it is better to act like Rabbi Yehuda, with whom all agree.",
+   "note": ""
+  },
+  "4:1:22:1": {
+   "he": "מנין לנעילה היכן הוא הרמז לתפלה זו דשלשה האחרות יש להן רמז אי למ\"ד אבות תיקנום אי למ\"ד כנגד תמידין ואברים ופדרים וכן מוסף כנגד קרבנות מוספין ולנעילה מנין:",
+   "h": "ea6191bc",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "From where is Ne'ilah? Where is the allusion for this prayer? For the three others have an allusion – whether according to the one who says the patriarchs instituted them, or according to the one who says they correspond to the <i>tamid</i> offerings and the limbs and fats; and likewise Musaf corresponds to the additional offerings. And Ne'ilah – from where?",
+   "note": "Each of the regular prayers has a counterpart in the Temple service: Shacharit and Minḥah the two daily lambs, Ma'ariv the nightly burning of limbs and fats, Musaf the additional offerings of Sabbaths and festivals (Numbers 28–29). Ne'ilah, said on Yom Kippur and on public fasts, had no sacrifice of its own; its name, \"the closing,\" recalls the closing of the Temple gates at the end of the day (4:1:23–24 below). That is why Rabbi Levi must find its source not in the Temple order but in Isaiah 1:15, \"even when you multiply prayer,\" as the principle that increased prayer is answered."
+  },
+  "4:1:22:2": {
+   "he": "<b>גם כי תרבו תפלה אינני שומע.</b> מכאן דבדין הוא שכל המרבה בתפלה נענה וכלומר אף תפלת נעילה לריבוי תפלה תקנוה:",
+   "h": "a920fff4",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>\"Even though you multiply prayer, I will not hear\" (Isaiah 1:15).</b> – From here [we learn] that by right whoever multiplies prayer is answered; that is, the Ne'ilah prayer too was instituted for the multiplying of prayer.",
+   "note": ""
+  },
+  "4:1:22:3": {
+   "he": "<b>מחלפה שיטתיה דר' לוי תמן.</b> בריש פ\"ב דבכורים הוא אומר דאין שבח ברבוי תפלה כדדריש בכל עצב וגו' ודבר שפתים שמרבה להתפלל אך למחסור הוא כמו שמצינו בחנה:",
+   "h": "04dd6a04",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Levi's approach is reversed there.</b> – At the beginning of chapter two of Bikkurim he says that there is no praise in multiplying prayer, as he expounds \"In all labor there is profit, but the talk of the lips\" – that one multiplies prayer – \"tends only to want\" (Proverbs 14:23), as we find with Hannah.",
+   "note": ""
+  },
+  "4:1:22:4": {
+   "he": "<b>והלא עולמו של לוי וכו'.</b> כלומר דאגב מפרש להפסוק עד עולם והוא היה חי נ\"ב שנה ומאי עד עולם דקאמר ומשני דשתי שנים שגמלתו אינם מן המנין דוישב שם אמרה:",
+   "h": "2c29ab44",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>But is not the lifetime of a Levite, etc.?</b> – That is, incidentally he explains the verse \"forever\" (1 Samuel 1:22), for he lived fifty-two years; what then is the \"forever\" she said? And he answers that the two years in which she weaned him are not in the count, for she said \"and he shall dwell there.\"",
+   "note": ""
+  },
+  "4:1:22:5": {
+   "he": "<b>וכה אמר הכין.</b> מ\"מ קשיא דהכא אמר דטוב הוא להרבות בתפלה:",
+   "h": "582d80c1",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And here he says so.</b> – In any case there is a difficulty, for here he says that it is good to multiply prayer.",
+   "note": ""
+  },
+  "4:1:22:6": {
+   "he": "<b>אי אמרה.</b> אף דאמרה ר' לוי התם להך לא קשיא כאן ליחיד הוא דקאמר שם:",
+   "h": "9e3c5f61",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>If she said.</b> – Although Rabbi Levi said it there, this is no difficulty: there he speaks of an individual.",
+   "note": ""
+  },
+  "4:1:22:7": {
+   "he": "<b>הן.</b> דאמר הכא לציבור הוא דטוב להם שירבו בתפלה כדדרוש מקרא דגם כי תרבו והתם ברבים משתעי:",
+   "h": "a65d2191",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Here.</b> – What he says here is for the community, for whom it is good to multiply prayer, as he expounds from the verse \"even though you multiply,\" and there it speaks of the many.",
+   "note": ""
+  },
+  "4:1:22:8": {
+   "he": "<b>ר' חייא בשם ר' יוחנן.</b> לא סבר לה להא דר' לוי אלא אפי' יחיד המרבה בתפלה נענה כדדריש מקרא דחנה משום דמיהת נענתה בתפלתה וזה היה ע\"י שהרבתה להתפלל:",
+   "h": "62175948",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥiyya in the name of Rabbi Yoḥanan.</b> – Does not hold like this [statement] of Rabbi Levi; rather, even an individual who multiplies prayer is answered, as he expounds from the verse about Hannah, because at least she was answered in her prayer, and this was because she multiplied her prayer.",
+   "note": ""
+  },
+  "4:1:23:1": {
+   "he": "<b>אימתי היא נעילה.</b> האי נעילה שאמרו:",
+   "h": "14721f59",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>When is Ne'ilah?</b> – This Ne'ilah that they spoke of.",
+   "note": ""
+  },
+  "4:1:24:1": {
+   "he": "<b>בנעילת שערי שמים.</b> שהוא בלילה בתחלתה בנעילת שערי היכל. שהוא ביום סמוך לחשיכה:",
+   "h": "19e4f8ca",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>At the closing of the gates of heaven.</b> – Which is at night, at its beginning; at the closing of the gates of the Sanctuary – which is by day, close to darkness.",
+   "note": "The \"closing of the gates of the Sanctuary\" (<i>ne'ilat she'arei heikhal</i>) refers to the Temple's daily routine: at the end of the day, after the afternoon service, the great doors of the Sanctuary and the gates of the Courtyard were shut, and the priests and Levites took up their night watches (compare the opening of the great gates each morning, Mishnah Tamid 3:7, and the night watches, Middot 1:1). Rabbi Yoḥanan places Ne'ilah at that moment, while it is still day; Rav places it at the \"closing of the gates of heaven,\" at nightfall. The dispute is thus whether the last prayer of a fast takes its time from the Temple's closing or from the end of the day itself."
+  },
+  "4:1:24:2": {
+   "he": "<b>מתניתא.</b> דריש פ\"ד דתענית דקתני בג' פרקים וכו' ביום וכי אית לך למימר נעילת שערי שמים ביום הן אלא נעילת שערי היכל כר' יוחנן:",
+   "h": "df25bc38",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>The Mishnah.</b> – At the beginning of chapter four of Ta'anit, which teaches \"On three occasions, etc.\" – by day. Can you say the closing of the gates of heaven is by day? Rather it is the closing of the gates of the Sanctuary, according to Rabbi Yoḥanan.",
+   "note": "Mishnah Ta'anit 4:1 lists three occasions on which the priests raised their hands four times in one day – at Shacharit, Musaf, Minḥah and \"the closing of the gates\": public fasts, the <i>ma'amadot</i>, and Yom Kippur. On these days the Priestly Blessing, which in the Temple followed the daily offering, was repeated at each service, including Ne'ilah. Since the Mishnah counts all four within \"one day,\" the Ne'ilah it means must fall while it is still day – the closing of the Temple gates, as Rabbi Yoḥanan says – and not after nightfall."
+  },
+  "4:1:24:3": {
+   "he": "<b>מחלפה שיטתיה דרב.</b> דהא לעיל קאמר נעילה בלילה זמן נעילת שערי שמים והכא אמר כד תיחמי שימשי בריש דיקלי וא\"כ זה הוא זמן נעילת שערי היכל:",
+   "h": "bce1c0bc",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>Rav's approach is reversed.</b> – For above he said that Ne'ilah is at night, the time of the closing of the gates of heaven; and here he said \"when you see the sun at the top of the palms\" – if so, this is the time of the closing of the gates of the Sanctuary.",
+   "note": "The incident shows Rav beginning Ne'ilah when the sun stood on the tops of the palm trees – the hour at which, in the Temple, the gates of the Sanctuary were shut – although he himself had said that Ne'ilah is at the closing of the gates of heaven. Rav Matna's answer below reconciles the two: because Rav prayed at great length, he began at the hour of the Temple's closing and was still standing in prayer when night fell, reaching the closing of the gates of heaven."
+  },
+  "4:1:24:4": {
+   "he": "<b>ע\"י דהוה מאריך רב.</b> בתפלתו הרבה וכשהתחיל כשהשמש בריש דיקלי היה מגיע לזמן נעילת שערי שמים ועדיין היה עומד בתפלה:",
+   "h": "d95fff68",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Because Rav would lengthen.</b> – His prayer a great deal; and when he began, when the sun was at the top of the palms, he would reach the time of the closing of the gates of heaven while still standing in prayer.",
+   "note": ""
+  },
+  "4:1:25:1": {
+   "he": "<b>נעילה מהו שתפטר של ערב.</b> למ\"ד דזמנה בתחלת הלילה א\"כ מהו שיוצא בה לתפלת ערבית שא\"צ להתפלל עוד של ערבית:",
+   "h": "ef2bffe1",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Does Ne'ilah exempt the evening [prayer]?</b> – According to the one who says that its time is at the beginning of the night: if so, does he fulfill the evening prayer with it, so that he need not pray the evening prayer again?",
+   "note": ""
+  },
+  "4:1:25:2": {
+   "he": "<b>היאך הוא מזכיר של הבדלה.</b> הרי אין בה ברכת אתה חונן והיכן הוא כולל להבדלה:",
+   "h": "7e2a962c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>How does he mention Havdalah?</b> – For it does not contain the blessing <i>Atah Ḥonen</i>; so where does he include Havdalah?",
+   "note": ""
+  },
+  "4:1:25:3": {
+   "he": "<b>היאך יהו שבע.</b> ברכות שבע של נעילה היך יהו פוטרות י\"ח של ערבית:",
+   "h": "5d2ea98f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>How can seven.</b> – The seven blessings of Ne'ilah – how can they exempt the eighteen of the evening prayer?",
+   "note": ""
+  },
+  "4:1:25:4": {
+   "he": "<b>א\"ל.</b> ר' אבא לר' יונה ולא כבר איתתבת והלא כבר הקשיתי על זה מהבדלה ולמה לך תו לאהדורי בתר פירכי אחריני:",
+   "h": "ae1a68ac",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – Rabbi Abba to Rabbi Yona: \"Have I not already objected? I have already raised a difficulty about this from Havdalah; why do you need to look for other refutations?\"",
+   "note": ""
+  },
+  "4:1:25:5": {
+   "he": "<b>א\"ל בגין דאיתתבת תיבטיל.</b> בתמיה כלומר אם בשביל הקושיא דילך דאותבית עלה מהבדלה תבטל דברי רב דאמר דפוטרת של ערבית דהא לאו קושיא היא שהרי יכול לכלול להבדלה בכלל ברכות דנעילה:",
+   "h": "018f711f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He said to him: because you objected, shall it be void?</b> – In astonishment. That is: because of your difficulty that you raised against it from Havdalah, shall Rav's words, who said that it exempts the evening prayer, be void? It is no difficulty, for he can include Havdalah among the blessings of Ne'ilah.",
+   "note": ""
+  },
+  "4:1:25:6": {
+   "he": "<b>אמר ר' יוסי.</b> לא היא דאדרבה מה דאקשי ר' אבא מהבדלה מקשי שפיר דהואיל וכל השנה אומר הבדלה בחונן הדעת אין לשנות הסדר אבל מה דאקשי ר' יונה היאך יהו שבע פוטרות י\"ח לאו קושיא היא משום דקל הקילו עליו מפני התענית שלא יהא צריך להאריך ויהיו ברכות שבע פוטרות שמונה עשרה:",
+   "h": "bfac219c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Yose said.</b> – It is not so; on the contrary, what Rabbi Abba objected from Havdalah is a good objection, for since all year he says Havdalah in <i>Ḥonen ha-Da'at</i>, one should not change the order. But what Rabbi Yona objected, \"how can seven exempt eighteen,\" is no difficulty, because they were lenient with him on account of the fast, that he not need to lengthen, and the seven blessings would exempt the eighteen.",
+   "note": ""
+  },
+  "4:1:25:7": {
+   "he": "<b>מריי.</b> מוריי מכלכם שמעתי וקבלתי שאין תפלת נעילה פוטרת של ערבית ועכשיו שמעתי ג\"כ מר' סימון בשם ריב\"ל דאמר הכי וכן ר' יוסי בר' בון משום תני ר' חייא וכו' ובמוצאי יה\"כ ובמוצאי ת\"צ שחל להיות בשבת כדקאמר לקמן בר\"ח וכו' וכן היו מתענין בשבת כדתנן על אלו מתריעין בשבת ואיכא מ\"ד מתענין איכא למ\"ד מתריעין בענינו וכלומר שאע\"פ שיש בהן נעילה צריך להתפלל י\"ח של ערבית מפני שצריך לומר הבדלה בחונן הדעת:",
+   "h": "1b130fd8",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>My masters.</b> – My teachers, from all of you I have heard and received that the Ne'ilah prayer does not exempt the evening prayer; and now I have also heard from Rabbi Simon in the name of Rabbi Yehoshua ben Levi, who said so; and likewise Rabbi Yose son of Rabbi Bun, because Rabbi Ḥiyya taught, etc., \"at the end of Yom Kippur and at the end of a public fast\" that fell on Shabbat, as it says below \"the New Moon, etc.\" And likewise they used to fast on Shabbat, as we learned \"for these one sounds the alarm on Shabbat,\" and there is one opinion that they fast and one that they sound the alarm about it. That is, although they have Ne'ilah, one must pray the eighteen of the evening prayer, because one must say Havdalah in <i>Ḥonen ha-Da'at</i>.",
+   "note": ""
+  },
+  "4:1:26:1": {
+   "he": "<b>אע\"פ שאין נעילה בשבת.</b> אי לאו יה\"כ אפ\"ה מזכיר של שבת בתפלת נעילה:",
+   "h": "1f05e77d",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Although there is no Ne'ilah on Shabbat.</b> – Were it not Yom Kippur, nevertheless he mentions Shabbat in the Ne'ilah prayer.",
+   "note": ""
+  },
+  "4:1:26:2": {
+   "he": "<b>אוספון.</b> הוסיפו עלה עוד דאפי' ר\"ח שאינו חמור כשבת אם חל להיות בתענית ציבור שגוזרין על הגשמים ובא ר\"ח בתוכן ותפלת נעילה נוהגת בת\"צ מזכירין של ר\"ח בנעילה:",
+   "h": "321e40b1",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>They added.</b> – They added to it further: even the New Moon, which is not as severe as Shabbat – if it falls on a public fast decreed for rain, and the New Moon comes within them, and the Ne'ilah prayer applies on a public fast – one mentions the New Moon in Ne'ilah.",
+   "note": ""
+  },
+  "4:1:27:1": {
+   "he": "<b>היאך מזכיר הוא של ראש חדש.</b> אתפלת נעילה קאי דקאמרת דגם בנעילה מזכירין של ר\"ח היכן הוא מזכיר:",
+   "h": "53c2ed89",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>How does he mention the New Moon?</b> – This refers to the Ne'ilah prayer: since you say that in Ne'ilah too one mentions the New Moon, where does he mention it?",
+   "note": ""
+  },
+  "4:1:27:2": {
+   "he": "<b>אמר ר' אבא.</b> מסתברא כר' אבינא דמה מצינו בכל מקום בתפילת נעילה מזכיר מעין המאורע בברכה רביעית אף כאן בשל ר\"ח אומרה בברכה רביעית בנעילה וכן נפק עובדא כהדא דר' אבא:",
+   "h": "e438e16d",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Abba said.</b> – It is reasonable like Rabbi Avina: just as we find everywhere that in the Ne'ilah prayer one mentions the matter of the occasion in the fourth blessing, so here with the New Moon he says it in the fourth blessing in Ne'ilah. And so the practice went out according to this [view] of Rabbi Abba.",
+   "note": "The alternatives considered are telling: Rabbi Abba bar Mamal would insert the New Moon into <i>Avodah</i>, the blessing that asks for the restoration of the Temple service, because the New Moon is marked in the Temple by its own additional offering (Numbers 28:11–15) – which is why on ordinary New Moons <i>Ya'aleh ve-Yavo</i> is inserted in that blessing. The decision follows Rabbi Avina: in Ne'ilah the special day is mentioned in the fourth, middle blessing, as for the Sabbath and Yom Kippur."
+  },
+  "4:1:28:1": {
+   "he": "<b>במה קורין.</b> בתורה בר\"ח של תענית:",
+   "h": "63b5dc49",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>What does one read?</b> – In the Torah, on a New Moon that is a fast.",
+   "note": ""
+  },
+  "4:1:28:2": {
+   "he": "<b>קורין ברכות וקללות.</b> כמו בשאר ימים של תענית צבור:",
+   "h": "922807ab",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>One reads blessings and curses.</b> – As on other days of a public fast.",
+   "note": ""
+  },
+  "4:1:28:3": {
+   "he": "<b>א\"ל ר' מנא בגין מודעתין די תעניתא.</b> כך כתובה היא בסוף פ\"ב דתענית. כלומר אם בשביל להודיע להעם שהוא תענית אף שהיום ראש חדש:",
+   "h": "19b2ae42",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Mana said to him: in order to inform them of the fast?</b> – So it is written at the end of chapter two of Ta'anit. That is: is it in order to inform the people that it is a fast, even though today is the New Moon?",
+   "note": ""
+  },
+  "4:1:28:4": {
+   "he": "<b>רביעין על מעיהון ולא ידעין דהוא תעניתא.</b> בתמיה כלומר הן נופלין על פניהם שכך היו נוהגין בר\"ח שהוא ביום התענית וא\"כ יודעין הן מהתענית אף שהוא ר\"ח ומה צריך עוד סימן להודיעם:",
+   "h": "515e7fb3",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>They are lying on their faces and do not know that it is a fast?</b> – In astonishment. That is, they fall on their faces – for so they used to do on a New Moon that was a fast day; if so, they know of the fast, even though it is the New Moon. What further sign is needed to inform them?",
+   "note": ""
+  },
+  "4:1:28:5": {
+   "he": "<b>א\"ל להודיעך שקורין ברכות וקללות.</b> כלומר לא בשביל סימן להודיע להעם אני אומר כן אלא כך הוא הדין ולהודיעך שאין ר\"ח דוחה קריאת התורה ס\"ל תענית וקורין ברכות וקללות:",
+   "h": "01fb65bd",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He said to him: to inform you that one reads blessings and curses.</b> – That is: I do not say so for the sake of a sign to inform the people; rather this is the law, and to inform you that the New Moon does not override the Torah reading of the fast, and one reads blessings and curses.",
+   "note": ""
+  },
+  "4:1:28:6": {
+   "he": "קם ר' יוסי עמד ר' יוסי והלך לשאול מר' יודה בן פזי וא\"ל אם קבלת כך הוא מאביך שאתה אומר שקורין בר\"ח וא\"ל אבא לא היה אומר שקורין בשל ר\"ח אלא בעין טב דוקא ששם היו יודעין בודאי שהוא ר\"ח ולפרסם הדבר שכבר קדשוהו היו קורין בשל ר\"ח לפי ששם בית הועד היה שב\"ד מקדשין החדש כדאמרינן פ' ראוהו ב\"ד א\"ל ר' לר\"ח זיל לעין טב וקדשיה הא שאר כל המקומות קורין ברכות וקללות ואין של ר\"ח דוחה קריאתן:",
+   "h": "7aab5b21",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Rabbi Yose rose and went to ask Rabbi Yehuda ben Pazi, and said to him: \"Did you receive this from your father, that you say one reads [the portion] of the New Moon?\" He said to him: \"My father did not say that one reads that of the New Moon except in Ein Tov specifically, for there they certainly knew that it was the New Moon; and to publicize the matter that they had already sanctified it, they read that of the New Moon.\" For there was the meeting place where the court sanctified the month, as we say in the chapter \"The court saw it\" (Rosh Hashanah chapter two): \"Rabbi said to Rabbi Ḥiyya: go to Ein Tov and sanctify it.\" But in all other places one reads blessings and curses, and that of the New Moon does not override their reading.",
+   "note": ""
+  },
+  "4:1:29:1": {
+   "he": "<b>ר\"ח שחל להיות בשבת במה קורין.</b> להמפטיר:",
+   "h": "589ed0d1",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>A New Moon that falls on Shabbat – what does one read?</b> – For the one who concludes [the Haftarah].",
+   "note": ""
+  },
+  "4:1:29:2": {
+   "he": "<b>ומתני'.</b> דפ\"ד דמגילה אמרה כן לכל מפסיקין לראש חודש וכו' דמפסיקין מהפטרה של פ' השבוע וקורין בשל ראש חודש:",
+   "h": "8159c8b8",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And the Mishnah.</b> – In chapter four of Megillah, says so: \"For all of them one interrupts – for New Moons, etc.\": one interrupts from the Haftarah of the weekly portion and reads that of the New Moon.",
+   "note": ""
+  },
+  "4:1:29:3": {
+   "he": "<b>ראש חודש שחל להיות בחנוכה במה קורין.</b> בתחלה בשל ראש חודש או בשל חנוכה:",
+   "h": "758cafec",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>A New Moon that falls on Ḥanukkah – what does one read?</b> – First that of the New Moon or that of Ḥanukkah?",
+   "note": ""
+  },
+  "4:1:29:4": {
+   "he": "<b>קורין ג' בראש חודש.</b> דתדיר קודם והד' הוא קורא בחנוכה:",
+   "h": "afeb4d94",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Three read [the portion of] the New Moon.</b> – For the more frequent comes first; and the fourth reads [the portion of] Ḥanukkah.",
+   "note": ""
+  },
+  "4:1:30:1": {
+   "he": "<b>ר' פינחס וכו' להודיעך שלא בא הד' אלא מחמת ראש חודש.</b> לפיכך קורא הרביעי בו:",
+   "h": "9501c24f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Pinḥas, etc.: to inform you that the fourth came only because of the New Moon.</b> – Therefore the fourth reads in it.",
+   "note": ""
+  },
+  "4:1:30:2": {
+   "he": "<b>הגע עצמך בר\"ח של חנוכה שחל בשבת.</b> והלא שבעה קורין בשבת וא\"כ מה סימן יש לך כאן לומר שלא בא הד' אלא מחמת ר\"ח:",
+   "h": "17a1c2ae",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Consider: a New Moon of Ḥanukkah that falls on Shabbat.</b> – But seven read on Shabbat; if so, what sign do you have here to say that the fourth came only because of the New Moon?",
+   "note": ""
+  },
+  "4:1:30:3": {
+   "he": "<b>אמר ליה והדא שאלתא דספר.</b> כך היא כתובה בתענית שם ול\"ג הכתוב כאן שאילתינהו לספרא וצריך למחקו. וכלומר דרך בדיחותא השיב לו וא\"ל וזאת השאלה של סופר כמוך היא דמה שאלה היא משבת שלעולם קורין שבעה ואי אפשר לעשות סימן לד' בשל ר\"ח ומה שייכא קריאה של שבת לקריאה של ימות החול:",
+   "h": "401f3513",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He said to him: and this is the question of a scribe.</b> – So it is written in Ta'anit there, and we do not read what is written here, \"I asked the scribe,\" and it should be deleted. That is, he answered him in jest and said to him: \"And this question is that of a scribe like you.\" For what question is this from Shabbat, when one always reads seven, and it is impossible to make a sign for the fourth for the New Moon? What has the reading of Shabbat to do with the reading of weekdays?",
+   "note": ""
+  },
+  "4:1:31:1": {
+   "he": "<b>מאן דמצלי.</b> מי שהוא רוצה להתפלל של ערבית ולהקדים עצמו יתפלל ואף שעדיין עומד השמש ויום גדול הוא במוצאי שבת קאמר כדלקמן:",
+   "h": "7186f70e",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Whoever prays.</b> – Whoever wants to pray the evening prayer and do so early may pray, even though the sun is still standing and it is broad day; he speaks of the end of Shabbat, as below.",
+   "note": ""
+  },
+  "4:1:31:2": {
+   "he": "משכני משך אותי ר' ישמעאל בר' יוסי אצל בית פונדק אחד ואמר לי כאן נתפלל אבא של לילי שבת בע\"ש מבעוד יום:",
+   "h": "4549ff1d",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Rabbi Yishmael son of Rabbi Yose drew me to a certain inn and said to me: \"Here my father prayed [the prayer] of Shabbat eve on Friday while it was still day.\"",
+   "note": ""
+  },
+  "4:1:31:3": {
+   "he": "<b>אמר ר' אמי ר' יוחנן פליג.</b> על זה וקאמר הש\"ס ולא היא דלא הוה צריך לחלוק על זה דלמה לא יעשה כן להקדים של שבת שכן מוסיפין מחול על הקדש:",
+   "h": "ffdb0cb9",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Ammi said: Rabbi Yoḥanan disagrees.</b> – On this. And the Talmud says: not so, for he would not have needed to disagree about this; for why should one not do so, to bring the Shabbat [prayer] early? For one adds from the profane to the holy.",
+   "note": ""
+  },
+  "4:1:31:4": {
+   "he": "<b>ועוד דהא סלקין.</b> החמרים ממקום ערב ששם היה ר' דוסא שרוי והם עולין לציפורי ואומרים כבר שבת ר' דוסא בעירו ומקדים לקבל עליו שבת מבעוד יום גדול:",
+   "h": "7a240ac7",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And moreover, for they go up.</b> – The donkey drivers from the place of Arav, where Rabbi Dosa lived, and they go up to Tzippori and say: \"Rabbi Dosa has already begun Shabbat in his town,\" for he would take Shabbat upon himself early, while it was still broad day.",
+   "note": ""
+  },
+  "4:1:31:5": {
+   "he": "<b>ווידה אמרה דא.</b> ואם באיזה דבר שמעת שחולק ר' יוחנן עליו זה הוא מה דאמר ר' חנינא שאמר ר' ישמעאל בשם אביו ר' יוסי שכאן נתפלל של מוצאי שבת בשבת ועלה אפשר הוא דפליג ר' יוחנן:",
+   "h": "16540c8e",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And which one says this?</b> – And if you heard in some matter that Rabbi Yoḥanan disagrees with him, it is what Rabbi Ḥanina said, that Rabbi Yishmael said in the name of his father Rabbi Yose: \"Here he prayed [the prayer] of the end of Shabbat on Shabbat.\" On this it is possible that Rabbi Yoḥanan disagrees.",
+   "note": ""
+  },
+  "4:1:31:6": {
+   "he": "<b>ואפי' עלה.</b> והדר וקאמר דאפי' עלה לא צריך ר' יוחנן למיפלג דהא רבי היה מצוה לאבדן מתורגמניה להכריז דאף של מ\"ש הרוצה להקדים ולהתפלל יתפלל מבעוד יום וכן ר' חייא בר ווה וכו':",
+   "h": "da6d44d6",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And even about this.</b> – And he goes back and says that even about this Rabbi Yoḥanan would not need to disagree; for Rabbi used to command Avdan his interpreter to proclaim that even at the end of Shabbat, whoever wants to pray early may pray while it is still day; and likewise Rabbi Ḥiyya bar Va, etc.",
+   "note": ""
+  },
+  "4:1:31:7": {
+   "he": "<b>עלה אדם על מטתו.</b> אם התפלל של ערבית מבעוד יום ועלה על מטתו שוב אין מטריחין אותו לירד ולחזור ולהתפלל בזמנו:",
+   "h": "ef160127",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>A man has gone up to his bed.</b> – If he prayed the evening prayer while it was still day and went up to his bed, one no longer troubles him to come down and pray again at its time.",
+   "note": ""
+  },
+  "4:1:31:8": {
+   "he": "<b>כל מן דהוינא עבד כן.</b> כל זמן שהייתי עושה כך והתפללתי מבע\"י והלכתי לישן הייתי מתפחד כל אותו הלילה:",
+   "h": "5ce75511",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Whenever I did so.</b> – Whenever I did so, praying while it was still day and going to sleep, I was afraid that whole night.",
+   "note": ""
+  },
+  "4:1:31:9": {
+   "he": "<b>לית לך.</b> סתמא הש\"ס הוא דקאמר לה אין לך אלא כהאי דאמרי' לעיל שאפי' לכתחילה מותר להקדים ולהתפלל מבעוד יום:",
+   "h": "051214b7",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>You have only.</b> – The anonymous Talmud says it: you have only what we said above, that even in the first place it is permitted to pray early while it is still day.",
+   "note": ""
+  },
+  "4:1:32:1": {
+   "he": "<b>אתיין אילין פלגוותא.</b> אם היא חובה או רשות כאלין פלגוותא דפליגי לעיל אם תפלת נעילה פוטרת לשל ערבית דלמ\"ד רשות פוטרת ולמ\"ד חובה בפני עצמה היא אין תפלה אחרת פוטרת אותה:",
+   "h": "43814bda",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>These disputes come.</b> – Whether it is an obligation or optional, like these disputes above, whether the Ne'ilah prayer exempts that of the evening: according to the one who says optional, it exempts; and according to the one who says obligation, it is by itself, and another prayer does not exempt it.",
+   "note": ""
+  },
+  "4:1:33:1": {
+   "he": "<b>הפטר את העם.</b> ותשתוק מלתרגם:",
+   "h": "2ea1c18a",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Dismiss the people.</b> – And stop interpreting.",
+   "note": ""
+  },
+  "4:1:33:2": {
+   "he": "<b>לר' זינון החזן.</b> חזן הכנסת שהוא ממונה על צרכי הצבור:",
+   "h": "b76564d9",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>To Rabbi Zenon the <i>ḥazan</i>.</b> – The attendant of the synagogue, appointed over the needs of the community.",
+   "note": ""
+  },
+  "4:1:33:3": {
+   "he": "<b>אמרו לו אמור.</b> יתחיל לומר מה דאמרו לקמיה מקרא הזה כי על מי לא עברה רעתך תמיד ועל שם שהיה מצער איתו בכמה וכמה פעמים:",
+   "h": "6744efc8",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>They said to him: say.</b> – Let him begin to say what they said next, this verse, \"For upon whom has your evil not passed continually?\" (Nahum 3:19); because he had distressed him on many occasions.",
+   "note": ""
+  },
+  "4:1:33:4": {
+   "he": "<b>וכמה ספסלין היו שם.</b> שהוסיפו בו ביום לפי שכולם היו באין לבית המדרש לשמוע וללמוד:",
+   "h": "374364c1",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And how many benches were there?</b> – That they added on that day, because all came to the study house to hear and to learn.",
+   "note": ""
+  },
+  "4:1:33:5": {
+   "he": "<b>כהאי דתנינן תמן.</b> בריש זבחים ביום וכו' שכל הלכות הספיקות נשנו בו ביום:",
+   "h": "bc99c185",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>As we learned there.</b> – At the beginning of Zevaḥim: \"on the day, etc.,\" for all the doubtful halakhot were taught on that day.",
+   "note": ""
+  },
+  "4:1:33:6": {
+   "he": "<b>תמן תנינן.</b> בפ\"ה דכתובות:",
+   "h": "4cc4fa81",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – In chapter five of Ketubot.",
+   "note": ""
+  },
+  "4:1:33:7": {
+   "he": "<b>א\"ל אילין את חיי.</b> מאלו אתה מפרנס עצמך א\"ל ועד עכשיו עדיין לא ידעת מצערן של החכמים בפרנסתם:",
+   "h": "29037cc4",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He said to him: from these you live?</b> – From these you support yourself? He said to him: \"And until now you still did not know the distress of the Sages in their livelihood?\"",
+   "note": ""
+  },
+  "4:1:33:8": {
+   "he": "<b>נעניתי לך.</b> בדברים ומחול לי ונתפייס ר' יהושע:",
+   "h": "20658afd",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>I have humbled myself before you.</b> – In words, and forgive me; and Rabbi Yehoshua was appeased.",
+   "note": ""
+  },
+  "4:1:33:9": {
+   "he": "<b>חד קצר.</b> כובס אחד להודיעו שנתפייס ועם ר\"ג ויחזור לנשיאות ואית דאמרין ר\"ע בעצמו הוא שהלך להודיע לבה\"מ:",
+   "h": "a15c58c7",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>A certain laundryman.</b> – A launderer, to inform him that he had been appeased with Rabban Gamliel and that he should return to the office of <i>Nasi</i>. And some say it was Rabbi Akiva himself who went to inform the study house.",
+   "note": ""
+  },
+  "4:1:33:10": {
+   "he": "<b>מי שהוא מזה בן מזה יזה.</b> מי שהוא רגיל להזות אפר פרה וכמו אביו כן [הוא] ודרך משל הוא כלומר מי שרגיל בחשיבות ונשיאות וירשה מאביו הוא ינהג הנשיאות:",
+   "h": "71813e15",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Let one who sprinkles, son of one who sprinkles, sprinkle.</b> – One who is accustomed to sprinkle the ash of the red heifer, and as his father was, so is he. It is a parable: that is, one who is accustomed to importance and the office of <i>Nasi</i>, and inherited it from his father, he shall conduct the office of <i>Nasi</i>.",
+   "note": ""
+  },
+  "4:1:33:11": {
+   "he": "<b>מי שאינו וכו'.</b> כלומר בלשון תמיה וכי אחר שאינו רגיל בכך לא הוא ולא אביו יאמר לזה הרגיל מימך מי מערה ואפרך אפר מקלה ופסולין להזאה הן זה ודאי לא אלא מי שהוא מזה בן מזה הוא יזה:",
+   "h": "d7b9e75a",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>One who is not, etc.</b> – That is, in the language of astonishment: shall another, who is not accustomed to this, neither he nor his father, say to this one who is accustomed, \"Your water is cave water and your ash is the ash of a roasting oven,\" and they are unfit for sprinkling? This is certainly not so; rather, \"one who sprinkles, son of one who sprinkles, shall sprinkle.\"",
+   "note": "The parable is drawn from the rite of the red heifer (Numbers 19). Its ashes were mixed with \"living water\" drawn from a flowing spring, and the mixture was sprinkled with hyssop on those impure through contact with the dead, on the third and seventh days, so that they could again enter the Temple and eat sacred food. Water that was not living – cistern or cave water – and ash that was not from the heifer itself, such as ordinary ash from an oven, were invalid (Mishnah Parah 8–9). Those who prepared and sprinkled it took extreme care over their own purity (Mishnah Parah 3:1–7). Rabbi Akiva's message to Rabbi Elazar ben Azaryah thus says: only the one whose house has always performed this office – Rabban Gamliel, of the house of Hillel – should exercise it; a newcomer cannot tell him his \"water\" and \"ash\" are unfit."
+  },
+  "4:1:33:12": {
+   "he": "אמר לו ר\"א בן עזריה נתרציתם וכו' ואע\"פ כן לא הורידו לר\"א בן עזריה מגדולתו לגמרי אלא לאב\"ד מינו אותו ור\"ג חזר לנשיאתו:",
+   "h": "2c4b584f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Rabbi Elazar ben Azaryah said to him: \"Have you been reconciled,\" etc. And nevertheless they did not entirely remove Rabbi Elazar ben Azaryah from his greatness, but appointed him head of the court (<i>av beit din</i>), and Rabban Gamliel returned to his office of <i>Nasi</i>.",
+   "note": ""
+  },
+  "4:2:1:1": {
+   "he": "מתני' <b>שלא תארע תקלה על ידי.</b> שלא אכשל בדבר הלכה כדמפרש בגמרא:",
+   "h": "728d03cb",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>That no mishap should occur through me.</b> – That I not stumble in a matter of halakha, as the Gemara explains.",
+   "note": ""
+  },
+  "4:2:2:1": {
+   "he": "גמ' <b>ונמצאתי מתבייש לעה\"ז.</b> בפני חביריי:",
+   "h": "feaa5db3",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>And I would be put to shame in this world.</b> – Before my colleagues.",
+   "note": ""
+  },
+  "4:2:2:2": {
+   "he": "<b>בבתי טרטיות וכו'.</b> שעושין בו מיני שחוק ויכלו בהבל ימיהם:",
+   "h": "e503afb5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In theaters, etc.</b> – Where they do kinds of entertainment and spend their days in vanity.",
+   "note": ""
+  },
+  "4:2:3:1": {
+   "he": "<b>היה מתפלל שלש תפלות.</b> של כל יום ויום ואחר כל תפלה מהו אומר וכו':",
+   "h": "9c54b0aa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He would pray three prayers.</b> – Of each day; and after each prayer what does he say? Etc.",
+   "note": ""
+  },
+  "4:2:4:1": {
+   "he": "<b>מחיה המתים.</b> כעין נוסח הברכה שלנו המחזיר נשמות לפגרים מתים:",
+   "h": "25a61b9f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Who revives the dead.</b> – Like the wording of our blessing, \"who restores souls to dead bodies.\"",
+   "note": "The morning prayer of the house of Rabbi Yannai ends with \"Build Your House, Your Sanctuary, Your city and Your Temple speedily in our days.\" Four names stand side by side: <i>beitekha</i> (Your House), <i>heikhalekha</i> (Your Sanctuary, the inner hall), <i>irekha</i> (Your city, Jerusalem) and <i>mikdashekha</i> (Your Temple). The private plea on waking thus closes with the same request as the Amidah's blessing for Jerusalem and <i>Avodah</i>, that the Temple be rebuilt and its service restored."
+  },
+  "4:2:5:1": {
+   "he": "<b>קבע ליה לאמוריה.</b> להמתורגמן שתרגם הפרשה כדרך שהיו נוהגין וקבע לו תפלה זו שיאמר אותה אחר שסיים הפרשה:",
+   "h": "2e47ddd6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He established it for his interpreter.</b> – For the interpreter who translated the portion, as they used to do; and he established this prayer for him, that he say it after he finished the portion.",
+   "note": ""
+  },
+  "4:2:8:1": {
+   "he": "<b>לאל שחלק לי.</b> כלומר דר' אבון מפרש להא דקאמר הודיה על חלקי דא\"צ להאריך כל כך כמו דתני בברייתא לעיל ביציאתו מהו אומר וכו' אלא דבהא לחוד סגי לצאת ידי תפלה זו שאומר מודה אני לאל שחלק לי דיעה ומעשה טוב ועוד שזה ג\"כ מעין הבקשה בכניסתו שעכשיו נותן הודיה על שחלק לו דיעה ולא נכשל בדבר הלכה ומעשה טוב שלא הקפיד כנגד חביריו:",
+   "h": "0b2097c9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To God who allotted me.</b> – That is, Rabbi Avun explains what he says, \"thanks for my portion\": one need not lengthen so much as is taught in the baraita above, \"on leaving what does he say, etc.\"; rather this alone suffices to fulfill this prayer, that he says \"I give thanks to God who allotted me knowledge and good deeds.\" Moreover, this too is akin to the request on entering: now he gives thanks that He allotted him knowledge and he did not stumble in a matter of halakha, and good deeds, that he did not quarrel with his colleagues.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

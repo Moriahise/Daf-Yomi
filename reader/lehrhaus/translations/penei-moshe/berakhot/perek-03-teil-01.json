@@ -1,0 +1,860 @@
+{
+ "work": "penei-moshe",
+ "masechet": "berakhot",
+ "perek": 3,
+ "teil": 1,
+ "template": {
+  "stand": "ba86b392",
+  "created": "2026-12-22",
+  "halakhot": [
+   "3:1",
+   "3:2"
+  ],
+  "comments": 104,
+  "temple_notes": 1,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-22",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Berakhot",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "3:1:1:1": {
+   "he": "מתני <b>מי שמתו מוטל לפניו.</b> אחד מן הקרובים שחייב להתאבל עליהם מוטל עליו לקוברו:",
+   "h": "00ae6240",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One whose dead lies before him.</b> – One of the relatives for whom he is obligated to mourn, whom it is incumbent on him to bury.",
+   "note": ""
+  },
+  "3:1:1:2": {
+   "he": "<b>פטור מק\"ש ומן התפילין.</b> משום דטריד טרדא דמצוה:",
+   "h": "5bc35918",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Is exempt from the Shema and from tefillin.</b> – Because he is preoccupied with the preoccupation of a commandment.",
+   "note": ""
+  },
+  "3:1:1:3": {
+   "he": "<b>וחילופיהן.</b> שכן דרך שמתחלפין לפי שהכל רוצים לזכות במצוה:",
+   "h": "b103a446",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And their replacements.</b> – For it is the way that they take turns, since everyone wants to merit the commandment.",
+   "note": ""
+  },
+  "3:1:1:4": {
+   "he": "<b>את שלפני המטה ואת שלאחר המטה.</b> כלומר בין אלו ובין אלו את שהמטה צורך בהן שצריכין לשאת את המטה פטורין ואת שאין המטה צורך בהם כגון ההולכין ללוות את המת בלבד לכבודו חייבין:",
+   "h": "4ab45832",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Those in front of the bier and those behind the bier.</b> – That is, whether these or those: those whom the bier needs, who are needed to carry the bier, are exempt; and those whom the bier does not need, such as those who go only to accompany the dead in his honor, are obligated.",
+   "note": ""
+  },
+  "3:1:1:5": {
+   "he": "<b>אלו ואלו פטורין מן התפלה.</b> דלאו דאורייתא היא כמו ק\"ש ואיכא דאמרי מפני שהיא צריכה כוונה יתירה:",
+   "h": "af39ee78",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Both these and those are exempt from prayer.</b> – For it is not from the Torah like the Shema; and some say: because it requires greater intention.",
+   "note": ""
+  },
+  "3:1:2:1": {
+   "he": "גמ' <b>תני ומן התפילין.</b> קתני במתני' ומן התפילין וקשיא מאי איצטריך ליה כדמסיק לקמן הקושיא מהאי ברייתא דלקמיה כמו שהיא שנויה בפ' אלו מגלחין ואגב מייתי לה לכולא:",
+   "h": "ba92a134",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>It is taught: \"and from tefillin.\"</b> – The Mishnah teaches \"and from tefillin,\" and there is a difficulty: why was it needed? As he concludes below, the difficulty is from the following baraita, as it is taught in the chapter \"These may shave\" (Mo'ed Katan chapter three); and incidentally he brings all of it.",
+   "note": ""
+  },
+  "3:1:2:2": {
+   "he": "<b>אבל ביום הראשון אינו נותן תפילין.</b> עליו דילפינן מדקאמר ליה הקדוש ב\"ה ליחזקאל פארך חבוש עליך זה תפילין מכלל דלכ\"ע אסור וכתיב ואחריתה כיום מר והלכך אינו נוהג אלא יום אחד:",
+   "h": "4c1bfeef",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A mourner on the first day does not put on tefillin.</b> – On himself; for we derive it from what the Holy One, blessed be He, said to Ezekiel, \"Bind your headdress upon you\" (Ezekiel 24:17) – this is tefillin; by implication, for everyone else it is forbidden. And it is written \"and its end like a bitter day\" (Amos 8:10); therefore it applies only one day.",
+   "note": ""
+  },
+  "3:1:2:3": {
+   "he": "<b>ואם באו פנים חדשות.</b> מן המנחמין:",
+   "h": "a581e8dd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if new faces came.</b> – Of the comforters.",
+   "note": ""
+  },
+  "3:1:2:4": {
+   "he": "<b>הוא חולצן כל שבעה.</b> כלומר מיום השני עד סוף כל שבעה חולץ אותן כשיבאו ומשילכו מניחן:",
+   "h": "1c9ee279",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He takes them off all seven [days].</b> – That is, from the second day until the end of all seven he takes them off when they come, and once they leave he puts them on.",
+   "note": ""
+  },
+  "3:1:2:5": {
+   "he": "<b>ר' יהושע.</b> ס\"ל דשני ימים אסור להניחם והא דכתיב כיום מר עיקר מרירות הוא דהוי חד יומא אבל אבילות שני ימים הוין:",
+   "h": "e1eafc62",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yehoshua.</b> – Holds that for two days it is forbidden to put them on; and as for what is written, \"like a bitter day,\" the essence of the bitterness is one day, but mourning is two days.",
+   "note": ""
+  },
+  "3:1:2:6": {
+   "he": "<b>ואם באו פנים חדשות.</b> משלישי ואילך אינו צריך לחולצן:",
+   "h": "17eacfdc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if new faces came.</b> – From the third [day] on he need not take them off.",
+   "note": ""
+  },
+  "3:1:2:7": {
+   "he": "<b>אם ביום השני.</b> השתא מסיק להקושיא דאם ביום השני של אבילות אסור להניח תפילין אם כן צריכא למימר מי שמתו מוטל לפניו דפטור מן התפילין בתמיה:",
+   "h": "b525b55c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If on the second day.</b> – Now he concludes the difficulty: if on the second day of mourning it is forbidden to put on tefillin, then is it necessary to say that one whose dead lies before him is exempt from tefillin? In astonishment.",
+   "note": ""
+  },
+  "3:1:2:8": {
+   "he": "<b>אלא בגין דתנא דא.</b> בשביל דתני ק\"ש במתני' תני נמי תפילין ואע\"ג דמשנה דלא צריכא היא:",
+   "h": "b720026c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rather, because it taught this.</b> – Because the Mishnah teaches the Shema, it also teaches tefillin, even though it is a Mishnah that is not needed.",
+   "note": ""
+  },
+  "3:1:3:1": {
+   "he": "<b>הלכה כר\"א בנתינה.</b> דביום השני הוא נותן תפילין וכר' יהושע בחליצה דמשלישי ואילך אינו חולצן אף אם באו פנים חדשות:",
+   "h": "dc147319",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The halakha follows Rabbi Eliezer in putting on.</b> – That on the second day he puts on tefillin; and Rabbi Yehoshua in taking off, that from the third [day] on he does not take them off even if new faces came.",
+   "note": ""
+  },
+  "3:1:3:2": {
+   "he": "<b>נתן ביום השני כר\"א.</b> דהלכתא כוותיה בנתינה אלא הא דמספקא לן מהו שיעשה רבי אליעזר כרבי יהושע שלא לחלוץ כלומר מהו שיעשה בדיניה דר\"א כסברת ר' יהושע בחליצה דהיינו ביום השני אם אינו צריך לחולצן אם באו פנים חדשות דאלו ר\"א לדידיה ס\"ל דאפי' כל שבעה הוא חולצן מיהו לדידן דלא קי\"ל כר\"א בחליצה כ\"א כר' יהושע ולדידיה משלישי ואילך הוא דקאמר אינו חולצן דהא ביום השני ס\"ל דאינו נותן כלל והשתא הבעיא היא ביום השני אי נהגינן כסברת ר' יהושע בחליצה שאינו צריך לחולצן:",
+   "h": "8b1dd0d0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He put them on on the second day, according to Rabbi Eliezer.</b> – For the halakha follows him in putting on. But what we are in doubt about is: may Rabbi Eliezer [be applied] like Rabbi Yehoshua, not to take them off? That is, may one, within the law of Rabbi Eliezer, act according to the reasoning of Rabbi Yehoshua on taking off – namely, that on the second day he need not take them off if new faces came? For Rabbi Eliezer himself holds that he takes them off even all seven [days]. But for us, who do not hold like Rabbi Eliezer on taking off but like Rabbi Yehoshua – and he spoke of not taking them off only from the third day on, since on the second day he holds that one does not put them on at all – now the question is whether on the second day we follow Rabbi Yehoshua's reasoning on taking off, that he need not take them off.",
+   "note": ""
+  },
+  "3:1:3:3": {
+   "he": "<b>א\"ר יוסי בר' בון וכיני.</b> וכך הוא הדין באמת דכר\"א בנתינה הוא דקי\"ל אבל לא בחליצה וא\"כ אם נתן בשני כדיניה דר\"א אינו צריך לחולצן דהא בחליצה כר' יהושע הוא דקי\"ל דכל זמן שמותר להניחן אינו חולצן אפי' אם באו פנים חדשות:",
+   "h": "15c02933",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose son of Rabbi Bun said: and so it is.</b> – And so is the law in truth: we hold like Rabbi Eliezer on putting on but not on taking off. If so, if he put them on on the second day according to the law of Rabbi Eliezer, he need not take them off, for on taking off we hold like Rabbi Yehoshua, that whenever it is permitted to put them on he does not take them off, even if new faces came.",
+   "note": ""
+  },
+  "3:1:3:4": {
+   "he": "<b>ואין כיני נימא הלכה כר\"א.</b> כלומר דמתמה הש\"ס דאם כן הוא דאפי' ביום השני אינו חולצן א\"כ לאיזה ענין הוא דאיצטריך ליה למימר הלכה כר' יהושע בחליצה שהרי לר' יהושע גופיה משלישי ואילך הוא דקאמר ואי אנן נהגינן גם בשני דאין לחולצן לא לימא אלא הלכה כר\"א בנתינה לחודיה וממילא שמעינן דדוקא בנתינה הלכתא כוותיה אבל לא בחליצה ואף ביום השני אינו חולצן:",
+   "h": "2c42f307",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if it is not so, let us say the halakha follows Rabbi Eliezer.</b> – That is, the Talmud wonders: if it is so, that even on the second day he does not take them off, then for what matter was it necessary to say \"the halakha follows Rabbi Yehoshua in taking off\"? For Rabbi Yehoshua himself spoke only from the third day on. If we act so also on the second day, that one does not take them off, let him say only \"the halakha follows Rabbi Eliezer in putting on,\" and we would learn by itself that the halakha follows him specifically in putting on but not in taking off, and even on the second day he does not take them off.",
+   "note": ""
+  },
+  "3:1:4:1": {
+   "he": "א\"ר בון כתיב וכו' טעמא דמתני' דפטור מק\"ש הוא דמפרש וכיון שפטור מקבלת מלכות שמים כ\"ש דפטור מן התפילין והא דתני להו משום דשייכין אהדדי כדלעיל:",
+   "h": "b8635cde",
+   "temple": "",
+   "note_required": false,
+   "en": "Rabbi Bun said: it is written, etc. – He explains the reason of the Mishnah, that he is exempt from the Shema; and since he is exempt from accepting the kingdom of Heaven, all the more so he is exempt from tefillin. It teaches them [together] because they belong together, as above.",
+   "note": ""
+  },
+  "3:1:5:1": {
+   "he": "<b>אם רצה להחמיר על עצמו.</b> ולקרות ק\"ש אין שומעין לו וצריך למחות בידו:",
+   "h": "393f9629",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If he wishes to be strict with himself.</b> – And recite the Shema, we do not listen to him, and one must protest against him.",
+   "note": ""
+  },
+  "3:1:5:2": {
+   "he": "<b>למה.</b> אין שומעין לו אם מפני כבודו של מת שמראה עצמו שאינו חשוב בעיניו להתאבל עליו או משום שטרוד הוא שאין לו מי שישא משואו להתעסק בקבורתו ומפרש ואזיל דמאי בינייהו בין הני תרי טעמי אם יש לו אחד מי שיתעסק ויטפל בצרכי קבורת המת דאין תימר מפני כבודו לעולם אסור ואי תימא מפני שאין לו וכו' מותר דהרי יש לו אתר שיתעסק בו:",
+   "h": "d4ea2a7b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Why?</b> – Do we not listen to him: is it because of the honor of the dead, since he shows himself as though [the dead] is not important in his eyes to mourn for; or because he is preoccupied, having no one to carry his burden, to attend to his burial? And he goes on to explain the difference between these two reasons: if he has someone who will attend to and take care of the needs of the burial of the dead – if you say because of his honor, it is always forbidden; and if you say because he has no one, etc., it is permitted, for he has another who will attend to him.",
+   "note": ""
+  },
+  "3:1:5:3": {
+   "he": "<b>והתני פטור מנטילת לולב.</b> וקא סלקא דעתיה בי\"ט מיירי וא\"כ תפשוט דמפני כבודו של מת שהרי בי\"ט אינו טרוד לישא משאו ודחי לה הש\"ס דתיפתר בחול המועד איירי דעושין כל צרכי המת והלכך פטור מנטילת לולב ולעולם טעמא מפני שטרוד הוא וכשאין לו אחר להתעסק בו מיירי:",
+   "h": "479cc757",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But it is taught: he is exempt from taking the lulav.</b> – He assumed that it speaks of a festival day; if so, resolve that it is because of the honor of the dead, for on a festival day he is not preoccupied with carrying his burden. The Talmud rejects this: explain it as speaking of the intermediate days of the festival, when one does all the needs of the dead; therefore he is exempt from taking the lulav, and in fact the reason is that he is preoccupied, and it speaks of where he has no one else to attend to him.",
+   "note": ""
+  },
+  "3:1:5:4": {
+   "he": "<b>והתני פטור מתקיעת שופר וכי אית לך למימר בחול.</b> בתמיה לא בי\"ט על כרחך הוא וא\"כ תפשוט דמפני כבודו הוא:",
+   "h": "cfce6da5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But it is taught: he is exempt from blowing the shofar – can you say on a weekday?</b> – In astonishment. Not on a festival? Perforce it is so; if so, resolve that it is because of his honor.",
+   "note": ""
+  },
+  "3:1:5:5": {
+   "he": "<b>א\"ר חנינא.</b> לעולם לא תפשוט דאכתי איכא למימר דמפני שאין לו לישא משאו ובשאין לו אחר מיירי וטעמא דפטור הוא דמכיון שהוא זקוק לו להביא לו ארון ותכריכין שהרי אין לו אחר להתעסק בזה וזה מותר בי\"ט כהאי דתנינן תמן פ' כ\"ד דשבת מחשיכין וכו' וא\"כ איכא למימר דדעתו להחשיך על התחום להתעסק בצרכי המת וכל היום טרוד הוא וכמי שהוא נושא משאו דמי ולעולם בדאיכא אחר להתעסק בצרכי המת מיבעיא לן אם מותר להחמיר על עצמו ולקרות ק\"ש:",
+   "h": "1a6a93eb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥanina said.</b> – In fact do not resolve it, for one can still say it is because he has no one to carry his burden, and it speaks of where he has no other. The reason he is exempt is that since he must bring him a coffin and shrouds – for he has no other to attend to this – and this is permitted on a festival day, as we learned there in chapter twenty-four of Shabbat, \"one may wait at the Sabbath boundary at nightfall, etc.\" – if so, one can say that he intends to wait at the boundary at nightfall to attend to the needs of the dead, and all day he is preoccupied, like one who carries his burden. And in fact our question is where there is another to attend to the needs of the dead: whether he is permitted to be strict with himself and recite the Shema.",
+   "note": ""
+  },
+  "3:1:7:1": {
+   "he": "<b>קלבינטרין.</b> רצועות שלה:",
+   "h": "1b462c39",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Kelibintarin</i>.</b> – Its straps.",
+   "note": ""
+  },
+  "3:1:7:2": {
+   "he": "<b>עולין ויורדין בה.</b> שיכולין להוציאן ולחזור להכניסן:",
+   "h": "77a2b3bd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One goes up and down in it.</b> – That they can be removed and put back in.",
+   "note": ""
+  },
+  "3:1:8:1": {
+   "he": "<b>על גופה.</b> אם החבלים מסורגין למעלה על העצים כדרך שמסרגין את המטות:",
+   "h": "51144927",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>On its body.</b> – If the ropes are interwoven above, on the wooden frame, the way beds are interwoven.",
+   "note": ""
+  },
+  "3:1:8:2": {
+   "he": "<b>והא תנינן.</b> בפ' ט\"ז דכלים המטה והעריסה מאימתי מקבלין טומאה משישופם בעור הדג להסיר קסמין שבהם וקודם לכן לא חזו למלאכתן שמשרטין את הבשר ואם מסרג את המטה על גופה לאיזה דבר הוא שפה והלא ראויה היא קודם לכן:",
+   "h": "9be85626",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But we learned.</b> – In chapter sixteen of Kelim: \"the bed and the cradle – from when do they become susceptible to impurity? From when he rubs them with fish skin,\" to remove the splinters in them; before that they are not fit for their use, for they scratch the flesh. And if he interweaves the bed on its body, for what purpose does he rub it? It is already fit before that!",
+   "note": ""
+  },
+  "3:1:8:3": {
+   "he": "<b>קיסרייתא.</b> של עיר קיסרי שיש להם נקבים ומכניסין החבלים בתוך הנקבים ומסרגין אותה והלכך עד שלא שפה בעור הדג מלמעלה לא חזיא למלאכתה:",
+   "h": "a9289c96",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Caesarean.</b> – Of the city of Caesarea, which have holes; the ropes are put into the holes and it is interwoven. Therefore, until he has rubbed it with fish skin on top, it is not fit for its use.",
+   "note": ""
+  },
+  "3:1:9:1": {
+   "he": "<b>לארץ.</b> משמע דבר שהוא סמוך לארץ והיא מטה כפויה שפניה סמוכות לארץ:",
+   "h": "d3062492",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"To the ground\" (Job 2:13).</b> – Implies something close to the ground, and that is an overturned bed, whose face is close to the ground.",
+   "note": ""
+  },
+  "3:1:9:2": {
+   "he": "<b>איקונין אחת טובה.</b> על שם כי בצלם אלהים עשה את האדם:",
+   "h": "1ce9ae7e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One fine image.</b> – Because \"in the image of God He made man\" (Genesis 9:6).",
+   "note": ""
+  },
+  "3:1:9:3": {
+   "he": "<b>ואית דמפקין לישנא דכפה כפה הסרסור.</b> כלומר לאו לשון כפיפה הוא כדמשמע מלישנא קמא כשם שגרמו להאיקונין לכופפה כך יכופפו את מטתם אלא לישנא דכפיה הוא כמו שאומרים כפה אותם הסרסור בדברים עד שנתרצו אף כאן לשון כפיה הוא כשם שכפו והכריחו להאיקונין לילך מן העולם כך יוכרחו להטות מטתם ולהפכה אין בין אלו הלשונות אלא משמעות לישנא בעלמא:",
+   "h": "97548900",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And some render the expression \"the agent compelled.\"</b> – That is, it is not an expression of bending, as implied by the first version – just as they caused the image to be bent, so they shall bend their bed – but an expression of compulsion, as one says \"the agent compelled them with words until they agreed.\" Here too it is an expression of compulsion: just as they compelled and forced the image to depart from the world, so shall they be forced to turn their bed over and invert it. There is no difference between these expressions except the meaning of the wording.",
+   "note": ""
+  },
+  "3:1:9:4": {
+   "he": "<b>ונזכר שהוא אבל.</b> כלומר להאי מ\"ד סבירא ליה כדי שאם יהיה נועור בלילה מאיליו מתוך שרואה עצמו על מטה כפויה יזכור ולא יסיח דעתו מאבילות ולאידך מ\"ד ס\"ל דעיקר הטעם כדי שמתוך כך יהא ניעור ולא ישן כל הלילה וישכח האבילות וכשהוא שוכב על מטה כפויה שלא הורגל בה יהיה ניעור מחמת זה ויזכור שהוא אבל:",
+   "h": "ad6dc9fa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And remember that he is a mourner.</b> – That is, this speaker holds: so that if he wakes at night by himself, seeing himself on an overturned bed, he will remember and not divert his mind from the mourning. And the other speaker holds that the main reason is so that thereby he will be awake and not sleep all night and forget the mourning; when he lies on an overturned bed to which he is not accustomed, he will be awake because of it and remember that he is a mourner.",
+   "note": ""
+  },
+  "3:1:10:1": {
+   "he": "<b>הואיל והתרתי לו את כל אלו.</b> בשבת א\"כ חייבוהו גם בשאר כל המצות של תורה שנוהג בהן לקיימן שהרי ק\"ו הוא:",
+   "h": "e9292440",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Since I have permitted him all these.</b> – On Shabbat; if so, obligate him also in all the other commandments of the Torah that apply, to fulfill them, for it is a <i>kal va-ḥomer</i>.",
+   "note": ""
+  },
+  "3:1:11:1": {
+   "he": "<b>נמסר לרבים.</b> שיתעסקו בו בטלה ממנו דין האנינות:",
+   "h": "4a21a3fb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He was handed over to the public.</b> – That they attend to him; the law of <i>aninut</i> is thereby removed from him.",
+   "note": ""
+  },
+  "3:1:11:2": {
+   "he": "<b>נמסר לכתפים.</b> שנושאין אותו על המטה:",
+   "h": "7f64a2a8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He was handed over to the porters.</b> – Who carry him on the bier.",
+   "note": ""
+  },
+  "3:1:12:1": {
+   "he": "<b>קביל.</b> עליו ר' חייא בר ווא אבילותו מפני שהיה רבו ואפי' כן אכל בשר ושתה יין ולא נהג דין אנינות וכן נהג ר' שמואל בר יצחק על רבו ר' חייא בר אבא אבל ר' זעירא לא אכל כ\"א עדשים:",
+   "h": "26ab2e1f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He accepted.</b> – Rabbi Ḥiyya bar Va accepted mourning for him because he was his teacher; and nevertheless he ate meat and drank wine and did not observe the law of <i>aninut</i>. And so Rabbi Shmuel bar Yitzḥak did for his teacher Rabbi Ḥiyya bar Abba. But Rabbi Ze'ira ate only lentils.",
+   "note": ""
+  },
+  "3:1:12:2": {
+   "he": "<b>מימר כמה דהוא מנהגא.</b> מכאן אמרו שהכל לפי המנהג ולא שחייב לנהוג דין אנינות וכן נהג ר' שמואל בר יצחק על רבו:",
+   "h": "f89d7fa1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Saying, according to the custom.</b> – From here they said that everything follows custom, and not that he is obligated to observe the law of <i>aninut</i>; and so Rabbi Shmuel bar Yitzḥak did for his teacher.",
+   "note": ""
+  },
+  "3:1:12:3": {
+   "he": "<b>מי דמך.</b> כשנפטר צוה קודם מותו לתלמידיו ואמר לא תקבלון עלי תנחומין של אבל היום למחר מזרחייא הצידה והבראה כדרך האבלים לקבל תעשו למחרתו ולשנות מדין אבל ממש צוה לעשות כן:",
+   "h": "86019ac7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he was dying.</b> – When he passed away, he commanded his students before his death and said: \"Do not accept condolences of mourning for me today; tomorrow, the <i>mizraḥaya</i>\" – the provisions and the meal of consolation, as is the way of mourners to receive – do it on the next day. And he commanded them to do so to deviate from the actual law of a mourner.",
+   "note": ""
+  },
+  "3:1:12:4": {
+   "he": "<b>מזרחייא.</b> צידה וסעודה מלשון המשנה דפ' כ' דכלים אף הרובצל והמזורה והיא כלי שנותנים בו צידה לדרך ועל שם הצידה נקרא מזורה א\"נ מרזחייא גרסינן אבילות כד\"א אל תבא אל בית מרזח וגו' וצוה להם שלא ינהגו אבילות כ\"א ביום המחרת מפני שאם ינהגו ביום הראשון ויעשו סעודת הבראה יבאו לידי שכרות כמו שהיו נוהגין כהאי עובדא דלקמיה אבל יום המחרת ליכא למיחש לפי שאין הבראה אלא ביום הראשון:",
+   "h": "1d465c19",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Mizraḥaya</i>.</b> – Provisions and a meal, from the expression in the Mishnah of chapter twenty of Kelim, \"also the <i>rovtzal</i> and the <i>mezorah</i>,\" which is a vessel in which provisions for the road are placed; and because of the provisions it is called <i>mezorah</i>. Alternatively, we read <i>marzeḥaya</i> – mourning, as it is said \"Do not enter the house of mourning (<i>marze'aḥ</i>)\" (Jeremiah 16:5). He commanded them not to observe mourning except on the next day, because if they observed it on the first day and made the meal of consolation, they would come to drunkenness, as they used to do, as in the following incident; but on the next day there is no concern, since the meal of consolation is only on the first day.",
+   "note": ""
+  },
+  "3:1:13:1": {
+   "he": "<b>הוה כתובה.</b> או בתונה שם מקום:",
+   "h": "c4ac492c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Was a scribe.</b> – Or Betona, the name of a place.",
+   "note": ""
+  },
+  "3:1:13:2": {
+   "he": "<b>ומטתיה אונס.</b> אירע לו אבילות ונכנסו אצלו ר' מנא ור' יודן והיה להם יין טוב ושתו הרבה ממנו עד שבאו לידי שחוק ע\"י שכרות ולמחרת כשרצו לבא אצלו אמר להם רבנן וכי כך עושה אדם לחבירו שבא לנחמו והלא לא היינו חסרין אתמול כ\"א לקום ולרקוד כדרך שעושין בבית המשתה:",
+   "h": "3040f43d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And misfortune befell him.</b> – Mourning befell him, and Rabbi Mana and Rabbi Yudan went in to him. They had good wine and drank much of it, until they came to laughter through drunkenness. The next day, when they wanted to come to him, he said to them: \"Rabbis, is this what a person does to his fellow whom he comes to comfort? Yesterday we lacked nothing but to rise and dance, as one does at a wedding feast!\"",
+   "note": ""
+  },
+  "3:1:14:1": {
+   "he": "<b>תני.</b> בשמחות פ' י\"ד:",
+   "h": "5e616c56",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – In Semaḥot, chapter fourteen.",
+   "note": ""
+  },
+  "3:1:14:2": {
+   "he": "<b>וא' לגמילות חסדים.</b> בשביל כבוד המנחמין הבאין לגמול חסד:",
+   "h": "0c7e2683",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one for acts of kindness.</b> – For the honor of the comforters who come to do kindness.",
+   "note": ""
+  },
+  "3:1:14:3": {
+   "he": "<b>וא' לתנחומי אבילים.</b> לכבוד אבילים עצמן ולנחם אותם:",
+   "h": "3e824fc9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one for comforting mourners.</b> – For the honor of the mourners themselves, and to comfort them.",
+   "note": ""
+  },
+  "3:1:14:4": {
+   "he": "<b>א' לחזן וכו'.</b> לפי שהם היו מתעסקים במתים ובשאר צרכי ציבור:",
+   "h": "172f929f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One for the synagogue attendant, etc.</b> – Because they attended to the dead and to other communal needs.",
+   "note": ""
+  },
+  "3:1:14:5": {
+   "he": "<b>ואחד לרבן גמליאל.</b> לכבודו לפי שבראשונה היתה הוצאת המת קשה לקרוביו יותר ממיתתו עד שבא ר\"ג ונהג קלות בעצמו והוציאוהו בכלי פשתן ונהגו כל העם אחריו כן:",
+   "h": "4f307e2e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one for Rabban Gamliel.</b> – In his honor; for at first the funeral of the dead was harder on his relatives than his death, until Rabban Gamliel came and conducted himself with simplicity, and they carried him out in linen garments, and all the people followed him in this.",
+   "note": ""
+  },
+  "3:1:15:1": {
+   "he": "<b>כהן מהו שיטמא לכבוד רבו.</b> גרסינן להא בפ\"ז דנזיר בהלכה א':",
+   "h": "2733bfb3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>May a priest become impure for the honor of his teacher?</b> – We read this in chapter seven of Nazir, halakha one.",
+   "note": ""
+  },
+  "3:1:15:2": {
+   "he": "<b>דמך חמוי.</b> נפטר חמיו והוא היה ג\"כ רבו ושאל לר' יוסי אם מותר להטמא לכבוד רבו ואסר ליה שמע ר' אחא והתיר ואמר יטמאו לו תלמידיו:",
+   "h": "d5264cf9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His father-in-law died.</b> – His father-in-law died, and he was also his teacher; and he asked Rabbi Yose whether it is permitted to become impure for the honor of his teacher, and he forbade him. Rabbi Aḥa heard and permitted, saying: \"Let his students become impure for him.\"",
+   "note": ""
+  },
+  "3:1:15:3": {
+   "he": "<b>חדא מן תרתי לא פלטת לכון.</b> אחד משני דברים לא נצלתם ממנו דממ\"נ שלא כדין עשיתם אם אתם מחזיקים עצמיכם כאוננים מפני כבוד רבכם מפני מה אכלתם בשר ושתיתם יין ואם אין אתם כקרובים ממש להיות לכם דין אוננים מפני מה נטמאתם:",
+   "h": "fdfe65f2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>You did not escape one of two.</b> – You were not saved from one of two things, for either way you did not act according to law: if you consider yourselves as <i>onenim</i> because of the honor of your teacher, why did you eat meat and drink wine? And if you are not like actual relatives, so as to have the law of <i>onenim</i>, why did you become impure?",
+   "note": ""
+  },
+  "3:1:16:1": {
+   "he": "<b>לכבוד תורה.</b> ללמוד תורה אם הולך ללמוד תורה וצריך לעבור במקום טומאה ואין שם דרך אחר ובנזיר גריס בהדיא לתלמוד תורה הוה יתיב ומתני. ונכנס טומאת המת לשם ומי שיצא משם מפני הטומאה לא א\"ל כלום וכן מי שישב שם לא מיחה בידו משום דמספקא ליה אם מותר להטמאות בשביל ללמוד תורה:",
+   "h": "6e2af751",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For the honor of Torah.</b> – To study Torah: if he goes to study Torah and must pass through a place of impurity and there is no other way. In Nazir it reads explicitly \"for the study of Torah.\" He was sitting and teaching, and corpse impurity came in there; and whoever left because of the impurity, he said nothing to him, and likewise whoever sat there, he did not protest against him, because he was in doubt whether it is permitted to become impure in order to study Torah.",
+   "note": ""
+  },
+  "3:1:17:1": {
+   "he": "<b>תחות כפתא דקסרין.</b> שהיתה כפה זו אהל על הטומאה ולא עבר דרך שם ואע\"פ שהלך ללמוד תורה:",
+   "h": "91a2fa1d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Under the arch of Caesarea.</b> – For this arch was a tent over impurity, and he did not pass that way, even though he was going to study Torah.",
+   "note": ""
+  },
+  "3:1:17:2": {
+   "he": "<b>פלטיותא.</b> רחבה:",
+   "h": "feb0b294",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Platyuta</i>.</b> – A broad street.",
+   "note": ""
+  },
+  "3:1:17:3": {
+   "he": "<b>ופירש רבי כהן.</b> מפני הטומאה וכשחזר אצלן והם היו עוסקין בדברי תורה שאל להם במאי אתם עוסקין:",
+   "h": "f579ab53",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi Kohen separated.</b> – Because of the impurity; and when he returned to them while they were engaged in words of Torah, he asked them: \"With what are you engaged?\"",
+   "note": ""
+  },
+  "3:1:17:4": {
+   "he": "<b>לא תימא ליה כלום.</b> וקאמר הש\"ס דמספקא לן מפני מה צוה שלא לומר לו אם מפני שהרע בעיני ר' חזקיה על שפירש מהם מפני שמותר להטמאות ללמוד תורה או משום דהוה סייסן. וכך הוא בנזיר. כלומר שהיה סרסן ועקש ולנצח בדברים ושלא יקפחנו בתשובות. ולא ידעין טעמיה דר' חזקיה:",
+   "h": "66f21aef",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Do not tell him anything.</b> – And the Talmud says that we are in doubt why he commanded not to tell him: whether because it was bad in Rabbi Ḥizkiya's eyes that he separated from them, since it is permitted to become impure to study Torah; or because he was a <i>saysan</i>. And so it is in Nazir. That is, he was a quarrelsome and obstinate man, out to win in words, and [he did not want] that he defeat him with answers. And we do not know Rabbi Ḥizkiya's reason.",
+   "note": ""
+  },
+  "3:1:18:1": {
+   "he": "<b>ויוצא חוצה לארץ.</b> דוקא טומאת ארץ העמים שהיא מדבריהם הותרה לו לאלו הדברים:",
+   "h": "729014d0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And goes out of the Land.</b> – Specifically the impurity of the land of the nations, which is by their [rabbinic] words, was permitted to him for these things.",
+   "note": ""
+  },
+  "3:1:18:2": {
+   "he": "<b>ואפי' ליטור יוצא ועורר עליה.</b> ליטור כמו לעיטור כלומר אפי' אינו בודאי שיצילה אותה מידו אלא שיש בידו עיטור שטר ערעור יוצא ועורר עליה ובנזיר ליתא להאי ואפי':",
+   "h": "4e03fd51",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And even to protest, he goes out and contests it.</b> – <i>Litor</i> like <i>le'itur</i>: that is, even if he is not certain that he will rescue it from his hand, but he has in his hand a document of protest, he goes out and contests it. In Nazir this \"and even\" is not present.",
+   "note": ""
+  },
+  "3:1:18:3": {
+   "he": "<b>אלא א\"כ הבטיחו לו אשה.</b> אם הולך בשביל לישא אשה לא הותר לו להטמאות בארץ העמים אא\"כ הבטיחו לו ויודע בודאי שישאנה:",
+   "h": "aadb87a5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Unless they promised him a wife.</b> – If he goes in order to marry a wife, he was not permitted to become impure in the land of the nations unless they promised him and he knows for certain that he will marry her.",
+   "note": ""
+  },
+  "3:1:19:1": {
+   "he": "<b>לנשיאת כפים.</b> אם יש טומאה בבית הכנסת אם מותר לשהות שם בשביל לישא את כפיו:",
+   "h": "253d4e9a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For the lifting of the hands.</b> – If there is impurity in the synagogue, whether it is permitted to remain there in order to lift his hands.",
+   "note": ""
+  },
+  "3:1:19:2": {
+   "he": "<b>מגבילה.</b> שם חכם:",
+   "h": "87c20dc7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Megavila.</b> – The name of a sage.",
+   "note": ""
+  },
+  "3:1:19:3": {
+   "he": "<b>חזר.</b> ר' אחא ואמר או דילמא שזה גרם לו לטעות ולהעיד שקר בשמי שלא שמע ממני אלא כהאי דאמר ר\"י בן פזי שאמרתי בשמו כל כהן שאינו נושא כפיו עובר בעשה דכה תברכו והיה סבור מגבילה מימר שמצות עשה דנשיאת כפים דוחה למצות ל\"ת דטומאה ואנא לא אמרי ליה בהדיא כן וטעות גדולה היא הביאו אותו ואנא מלקי ליה שאמר בשמי דבר שלא אמרתי מעולם:",
+   "h": "7619d4d3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He returned.</b> – Rabbi Aḥa, and said: \"Or perhaps this is what caused him to err and to testify falsely in my name: he heard from me only what Rabbi Yehuda ben Pazi said, which I said in his name – that any priest who does not lift his hands transgresses a positive commandment, 'Thus shall you bless' (Numbers 6:23). And Megavila thought to say that the positive commandment of the lifting of the hands overrides the negative commandment of impurity. But I did not tell him so explicitly, and it is a great error. Bring him, and I will flog him,\" for he said in my name something I never said.",
+   "note": ""
+  },
+  "3:1:20:1": {
+   "he": "<b>מדרתא דקיסרין.</b> בשער העיר:",
+   "h": "54480bdf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Madarta of Caesarea.</b> – At the city gate.",
+   "note": ""
+  },
+  "3:1:20:2": {
+   "he": "<b>והוה תמן מיתא.</b> ולא יצאו התלמידים שהיו לומדין בתורה וסוברים שמותר ליטמאות בשביל תלמוד תורה:",
+   "h": "9a7f6689",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And there was a dead body there.</b> – And the students who were studying Torah did not leave, thinking that it is permitted to become impure for the study of Torah.",
+   "note": ""
+  },
+  "3:1:20:3": {
+   "he": "<b>ולא שאלון ליה.</b> אם מותר להפסיק מלימוד תורה ולשהות שם כדי לישא כפיהם וכשהגיע זמן האכילה אתו ושאלו ליה אם יפסיקו מלימודם ולילך לאכול מפני שכשיפסיקו יהיה חל איסור טומאה עליהם וכעס עליהם ואמר בתחילה בשביל נשיאת כפים לא שאלתם אם להפסיק ועכשיו בשביל האכילה אתם שואלים וכששמעו זה השמיט כל א' וא' את עצמו וברח ויצא מבהכ\"נ כדי לאכול:",
+   "h": "049d6b79",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they did not ask him.</b> – Whether it is permitted to interrupt the study of Torah and remain there in order to lift their hands. When the time of eating came, they came and asked him whether they should interrupt their study and go to eat, because when they interrupt, the prohibition of impurity will take effect on them. He became angry with them and said: \"At first, for the lifting of the hands, you did not ask whether to interrupt, and now for eating you ask!\" When they heard this, each one slipped himself away and fled and left the synagogue in order to eat.",
+   "note": ""
+  },
+  "3:1:21:1": {
+   "he": "<b>מטמא כהן לראות את המלך.</b> אפי' מלכי עכו\"ם כדאמר לקמן שאם יזכה למלכות בית דוד ידע להבחין בין מלכות למלכות:",
+   "h": "e0ab3f69",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A priest may become impure to see the king.</b> – Even kings of idolaters, as he says below: so that if he merits [to see] the kingdom of the house of David, he will know how to distinguish between kingdom and kingdom.",
+   "note": ""
+  },
+  "3:1:21:2": {
+   "he": "<b>לכבוד הנשיא.</b> ופשט ליה דכד דמך ר' יודן נשיאה הוא רבינו הקדוש הכריז ר' ינאי ואמר אין כהונה היום שמותרין הכהנים להתעסק בו:",
+   "h": "fe1c848e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For the honor of the Nasi.</b> – And he resolves it: when Rabbi Yudan the Nasi died – that is Rabbenu ha-Kadosh – Rabbi Yannai proclaimed and said: \"There is no priesthood today,\" for the priests are permitted to attend to him.",
+   "note": ""
+  },
+  "3:1:22:1": {
+   "he": "<b>בכנישתא דגופנא.</b> בבהכ\"נ שהיתה בכרם והיה שם המת ודחפו וטמאוהו בעל כרחו:",
+   "h": "53f2a5b4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the synagogue of the vine.</b> – In the synagogue that was in a vineyard, where the dead was; and he pushed him and made him impure against his will.",
+   "note": ""
+  },
+  "3:1:22:2": {
+   "he": "בתר ר' מנא שהיה כהן ולא רצה לעלות ואמר אם בחייהון אין מטמאין להן בימי נדת טומאתן במיתתן לכ\"ש:",
+   "h": "d25d923c",
+   "temple": "",
+   "note_required": false,
+   "en": "For Rabbi Mana, who was a priest; and he did not want to go up, and said: \"If in their lifetime one does not become impure for them\" – in the days of their niddah impurity – \"all the more so in their death.\"",
+   "note": ""
+  },
+  "3:1:22:3": {
+   "he": "<b>אמר ר' נסא במיתתן.</b> שאני לפי שעשו אותה כמת מצוה מפני כבוד הנשיא:",
+   "h": "f9c89c06",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Nasa said: in their death.</b> – It is different, because they made her like a <i>met mitzvah</i> because of the honor of the Nasi.",
+   "note": ""
+  },
+  "3:1:23:1": {
+   "he": "<b>מהו שיטמא לכבוד אביו ואמו.</b> בחייהן כדי לכבדן אם מותר לילך אפי' במקום טומאה ובטומאת ארץ העמים מיירי דאלו בטומאה דאורייתא בהדיא תנן בפ' אלו מציאות אם אמר לו אביו היטמא אל ישמע לו:",
+   "h": "39cc09af",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>May a priest become impure for the honor of his father and mother?</b> – In their lifetime, in order to honor them: whether it is permitted to go even to a place of impurity. It speaks of the impurity of the land of the nations; for regarding Torah-level impurity we learned explicitly in the chapter \"These are found [objects]\" (Bava Metzia chapter two): if his father told him \"become impure,\" he should not listen to him.",
+   "note": ""
+  },
+  "3:1:23:2": {
+   "he": "<b>מהו לצאת.</b> לח\"ל ולקבל פניה ור' יוחנן היה מסופק בשאלתו וא\"ל אם מפני סכנת דרכים שהיא צריכה לך שתהיה לעזר לה מפני הסכנה צא ואם היא לא צריכה לכך אלא בשביל כבודה לבד איני יודע אם מותר הוא:",
+   "h": "cc6b8820",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>May I go out?</b> – Outside the Land, to greet her. Rabbi Yoḥanan was in doubt about his question and said to him: \"If because of the danger of the roads, that she needs you to be a help for her because of the danger, go out; and if she does not need this, but only for her honor, I do not know whether it is permitted.\"",
+   "note": ""
+  },
+  "3:1:23:3": {
+   "he": "<b>עוד היא צריכה.</b> כלומר אע\"פ ששמענו שאמר לו ר' יוחנן אח\"כ גמרת לצאת תבא בשלום עדיין הדבר בספק ולר' יוחנן גופיה ספוקי מספקא ליה אלא מפני שהטריחו ר' ייסא בדברים הרבה אמר לו כן:",
+   "h": "354e45ef",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is still needed.</b> – That is, although we heard that Rabbi Yoḥanan afterwards told him \"if you have decided to go out, go in peace,\" the matter is still in doubt, and Rabbi Yoḥanan himself was in doubt about it; but because Rabbi Yisa troubled him with many words, he told him so.",
+   "note": ""
+  },
+  "3:1:23:4": {
+   "he": "<b>שמע ר' אלעזר ואמר אין רשות גדולה מזו.</b> מכיון שבירכו אין לך נתינת רשות גדולה מזו ולא מפני שהטריחו בדברים אמר לו כן:",
+   "h": "1b7da50a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Elazar heard and said: there is no greater permission than this.</b> – Since he blessed him, there is no greater granting of permission than this; and it was not because he troubled him with words that he told him so.",
+   "note": ""
+  },
+  "3:1:24:1": {
+   "he": "<b>לכבוד הרבים.</b> שהולכין עמו לנחמו. וכן משמע בשמחות שם:",
+   "h": "23bb3d33",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For the honor of the public.</b> – Who go with him to comfort him. And so it is implied in Semaḥot there.",
+   "note": ""
+  },
+  "3:1:24:2": {
+   "he": "<b>היו שני דרכים מתאימות.</b> כלומר שתיהן מדרך אחד פורשות ואחת רחוקה וכו':",
+   "h": "3d7bfc14",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There were two corresponding roads.</b> – That is, both branch off from one road, and one is far, etc.",
+   "note": ""
+  },
+  "3:1:24:3": {
+   "he": "<b>עד כדון בטומאה של דבריהם.</b> כגון ארץ העמים או בית הפרס:",
+   "h": "918df72c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So far with impurity of their [rabbinic] words.</b> – Such as the land of the nations or a <i>beit ha-peras</i>.",
+   "note": ""
+  },
+  "3:1:24:4": {
+   "he": "<b>אפי'.</b> בעיא היא אם אפי' בטומאה מד\"ת מותר מפני כבוד הרבים:",
+   "h": "5e9b3e76",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even.</b> – It is a question: whether it is permitted even with Torah-level impurity because of the honor of the public.",
+   "note": ""
+  },
+  "3:1:24:5": {
+   "he": "<b>מן מה דאמר ר\"ז גדול כבוד הרבים.</b> והיא קבורת מת מצוה שדוחה ל\"ת שבתורה הדא אמרה דכבוד הבריות דוחה ואפי' בטומאה מדבר תורה:",
+   "h": "4429afc8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From what Rabbi Ze'ira said: great is the honor of the public.</b> – That is the burial of a <i>met mitzvah</i>, which overrides a negative commandment of the Torah. This says that human dignity overrides even Torah-level impurity.",
+   "note": ""
+  },
+  "3:1:25:1": {
+   "he": "<b>אין שואלין הלכה לפני מטתו של מת.</b> דהוי כלועג לרש:",
+   "h": "73dd8fb7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One does not ask a halakha before the bier of the dead.</b> – For it is like mocking the poor.",
+   "note": ""
+  },
+  "3:1:25:2": {
+   "he": "<b>והא ר' יוחנן שאיל לר' ינאי.</b> לפני מטתו של ר\"ש זה הדין אם הקדיש עולתו לבדק הבית מהו אם נתפסת קדושת בדק הבית בעולה שהיא קדשי המזבח:",
+   "h": "c64149ee",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>But Rabbi Yoḥanan asked Rabbi Yannai.</b> – Before the bier of Rabbi Shimon, this law: if one consecrated his burnt offering for the upkeep of the Temple, what is [the law]? Does the sanctity of the Temple upkeep take hold on a burnt offering, which is a sacred offering of the altar?",
+   "note": "Two kinds of consecration stand side by side here. <i>Kodshei mizbe'aḥ</i>, sacred offerings of the altar, are animals designated to be brought as sacrifices; <i>kodshei bedek ha-bayit</i>, consecrations for the upkeep of the Temple, are property given to the Temple treasury for its maintenance and repairs, to be sold or used for the building (2 Kings 12:5–17; Mishnah Shekalim 4). An animal already designated as a burnt offering (<i>olah</i>) is wholly given to the altar – its flesh is entirely burned and its hide goes to the priests (Leviticus 1; 7:8). The question Rabbi Yoḥanan put to Rabbi Yannai is whether a second consecration, to the treasury, can still take hold of it and give the treasury a claim on its value."
+  },
+  "3:1:25:3": {
+   "he": "<b>והוא מגיב ליה.</b> ור' ינאי היה משיבו ולא מיחה בידו אלמא דתרווייהו ס\"ל שמותר ומשני אימר כד הוו מסקון לי' לערסת דר\"ש לסודרא לסדר וכבוד שעשו לו היה כלומר שלא בפני מטתו ממש היה המעשה:",
+   "h": "b8fd8166",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he would answer him.</b> – And Rabbi Yannai would answer him and did not protest against him; hence both of them hold that it is permitted. And he answers: say it was when they were bringing up Rabbi Shimon's bier to the <i>sudra</i>, to the arrangement and the honor they did for him; that is, the incident was not actually before his bier.",
+   "note": ""
+  },
+  "3:1:25:4": {
+   "he": "<b>נימר כד הוה רחיק.</b> מהמטה ד' אמות היה משיבו שמותר הוא:",
+   "h": "44c0ac9b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us say when he was distant.</b> – Four cubits from the bier he would answer him, for it is permitted.",
+   "note": ""
+  },
+  "3:1:26:1": {
+   "he": "<b>הכתפים.</b> נושאי המטה:",
+   "h": "fd68c48a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The porters.</b> – Those who carry the bier.",
+   "note": ""
+  },
+  "3:1:27:1": {
+   "he": "<b>ר' זעירא שרע בדיבורא.</b> נפסק בתוך דיבורו ונשתומם כשעה חדא מלשון או שרוע:",
+   "h": "e7b7ca74",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ze'ira collapsed during the speech.</b> – He broke off in the middle of his speech and was stunned for about an hour; from the expression \"or stretched out\" (<i>sarua</i>).",
+   "note": ""
+  },
+  "3:1:27:2": {
+   "he": "<b>אתון.</b> ובעו לזקפו ולהחזיקו ומצאוהו מעונה ונחלש:",
+   "h": "c034106a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They came.</b> – And wanted to raise and support him, and found him afflicted and weakened.",
+   "note": ""
+  },
+  "3:1:27:3": {
+   "he": "<b>לכן דאתינן.</b> מפני שעסוקין היינו בעניני הספד ומיתה ונתתי הדברים אל לבי וגוע כחי והייתי נחלש על שם. דכתיב והחי יתן אל לבו:",
+   "h": "3ecaa148",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For that is where we are going.</b> – Because we were engaged in matters of eulogy and death, I took the words to heart, my strength failed and I grew weak, because of what is written, \"and the living will take it to heart\" (Ecclesiastes 7:2).",
+   "note": ""
+  },
+  "3:2:1:1": {
+   "he": "מתני' <b>קברו את המת וחזרו אם יכולין להתחיל ולגמור.</b> פ' אחד של ק\"ש:",
+   "h": "7060ed7e",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>They buried the dead and returned: if they can begin and finish.</b> – One section of the Shema.",
+   "note": ""
+  },
+  "3:2:1:2": {
+   "he": "<b>לשורה.</b> שהיו עושים שורות שורות סביב האבל לנחמו בשובם מן הקבר:",
+   "h": "4076959e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To the row.</b> – For they used to make rows and rows around the mourner to comfort him when they returned from the grave.",
+   "note": ""
+  },
+  "3:2:1:3": {
+   "he": "<b>ואם לאו.</b> שהיה הדרך קרוב מן הקבר עד המקום שבו עושים השורה ואין פנאי להתחיל ולגמור עד שלא יגיעו לשורה:",
+   "h": "45337bab",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if not.</b> – For the way from the grave to the place where they make the row was short, and there is no time to begin and finish before they reach the row.",
+   "note": ""
+  },
+  "3:2:1:4": {
+   "he": "<b>הפנימים.</b> הרואים את האבילים והחיצונים שאינם רואים פני האבילים:",
+   "h": "24b99f4b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The inner ones.</b> – Those who see the mourners; and the outer ones are those who do not see the faces of the mourners.",
+   "note": ""
+  },
+  "3:2:2:1": {
+   "he": "גמ' <b>תני.</b> באבל רבתי פ\"י ומייתי להסוגיא בפ' שני דסנהדרין בהלכה ב':",
+   "h": "c425c0b5",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>It is taught.</b> – In Evel Rabbati, chapter ten; and he brings the discussion in chapter two of Sanhedrin, halakha two.",
+   "note": ""
+  },
+  "3:2:2:2": {
+   "he": "<b>סמוך לק\"ש.</b> בענין שאין יכולין לקברו קודם שיגיע זמן ק\"ש:",
+   "h": "68b176a6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Close to the Shema.</b> – In such a way that they cannot bury him before the time of the Shema arrives.",
+   "note": ""
+  },
+  "3:2:2:3": {
+   "he": "<b>והתנינן קברו וכו' אם יכולין להתחיל וכו'.</b> אלמא דסמוך לזמן ק\"ש הוציאו:",
+   "h": "2c919e59",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But we learned \"They buried, etc., if they can begin, etc.\"</b> – Hence they carried him out close to the time of the Shema.",
+   "note": ""
+  },
+  "3:2:2:4": {
+   "he": "<b>תיפתר באילין דהוון סברין וכו'.</b> שהיו סבורין שיש עדיין עת וזמן לקברו שיגיע זמן ק\"ש ונתאחרו ונתעכבו בקבורתו ולא מצאו זמן:",
+   "h": "207d248d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Explain it as those who thought, etc.</b> – Who thought that there was still time and opportunity to bury him before the time of the Shema arrived, and they were delayed and held up in his burial and did not find time.",
+   "note": ""
+  },
+  "3:2:2:5": {
+   "he": "<b>תני.</b> בתוספתא דמכלתין פרק ב' הסופד וכל העסוקין בהספד מפסיקין לק\"ש וכו':",
+   "h": "24990e11",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – In the Tosefta of our tractate, chapter two: \"The eulogizer and all who are engaged in the eulogy interrupt for the Shema, etc.\"",
+   "note": ""
+  },
+  "3:2:3:1": {
+   "he": "<b>והא תנינן אם יכולין להתחיל ולגמור.</b> עד שלא יגיעו לשורה יתחילו ואם לאו לא יתחילו לקרות והיכי קתני בברייתא דאפי' הן עסוקין בהספד מפסיקין לקריאת שמע:",
+   "h": "48c58270",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But we learned \"if they can begin and finish.\"</b> – Before they reach the row, they should begin; and if not, they should not begin to recite. How then does the baraita teach that even while engaged in the eulogy they interrupt for the Shema?",
+   "note": ""
+  },
+  "3:2:3:2": {
+   "he": "<b>מתני' ביום הראשון.</b> מיירי דאז פטורין מקריאת שמע ומה דתני תנא בתוספתא דמפסיקין מהספד לק\"ש בהספד של יום השני:",
+   "h": "bbcbe613",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Mishnah [speaks of] the first day.</b> – For then they are exempt from the Shema; and what the Tanna in the Tosefta teaches, that one interrupts the eulogy for the Shema, is about a eulogy on the second day.",
+   "note": ""
+  },
+  "3:2:4:1": {
+   "he": "<b>אם יודע הוא מתחיל וגומר.</b> אם יכול להיות מתחיל וגומר עד שלא יתחילו כו':",
+   "h": "c69151b4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If he knows that he can begin and finish.</b> – If he can begin and finish before they begin, etc.",
+   "note": ""
+  },
+  "3:2:5:1": {
+   "he": "<b>תני ר' יודא אומר וכו'.</b> בתוספתא שם:",
+   "h": "9b41b470",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught: Rabbi Yehuda says, etc.</b> – In the Tosefta there.",
+   "note": ""
+  },
+  "3:2:5:2": {
+   "he": "<b>העומדים משום כבוד.</b> עצמן לא משום האבל חייבין בקרית שמע:",
+   "h": "015b3e21",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Those standing for honor.</b> – Their own [honor], not for the mourner, are obligated in the Shema.",
+   "note": ""
+  },
+  "3:2:5:3": {
+   "he": "<b>משום אבל.</b> משום כבוד האבל פטורין:",
+   "h": "78d62af0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For the mourner.</b> – For the honor of the mourner, they are exempt.",
+   "note": ""
+  },
+  "3:2:5:4": {
+   "he": "<b>הרואים פנים.</b> פני האבל פטורין:",
+   "h": "1587c11e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Those who see the face.</b> – The face of the mourner, are exempt.",
+   "note": ""
+  },
+  "3:2:5:5": {
+   "he": "<b>הוי הדא דתנינן וכו'.</b> כלומר דהש\"ס מפרש דלא תימא דר' יודה פליג אהא דתנא קמא דהתם בתוספתא דמחלק בין הרואין פני אבל דפטורין ושאינן רואין חייבין וכדתני במתני' דהא בשורה אחת הכל הן רואין פני האבל וא\"כ לדידיה לאו ברואין פני האבל תליא מילתא הלכך קאמר דלא פליג ר' יודה אלא כאן למשנה אחרונה וכאן למשנה ראשונה וכדלקמן:",
+   "h": "79ed07d2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This is what we learned, etc.</b> – That is, the Talmud explains: do not say that Rabbi Yehuda disagrees with the first Tanna there in the Tosefta, who distinguishes between those who see the face of the mourner, who are exempt, and those who do not see, who are obligated, as it teaches in the Mishnah. For in one row all see the face of the mourner; if so, according to him the matter does not depend on seeing the face of the mourner. Therefore he says that Rabbi Yehuda does not disagree; rather, here it is according to the later Mishnah and there according to the earlier Mishnah, as below.",
+   "note": ""
+  },
+  "3:2:5:6": {
+   "he": "<b>משנה אחרונה.</b> היינו כדמייתי לקמן להא דר' חנינא וכצ\"ל בראשונה היו משפחות עוברות ואבלין עומדין משרבת תחרות בציפורין התקין ר' יוסי בן חלפתא שיהיו המשפחות עומדות והאבלין עוברין. ובספרים כתוב בחילוף וטעות דמוכח הוא שהרי המחלוקת היתה ביניהם שכל אחת ואחת אומרת אני עוברת תחילה וע\"כ כמו שהגהתי הוא והשתא מפרש הש\"ס דהא דתנן במתני' העומדין בשורה וכו' אלמא שהעם היו עומדין והאבלין עוברין כמשנה האחרונה היא ולפיכך בראיית פני האבל תליא מילתא דכשעמדו ונעשו שורות שורות הפנימית שרואין פני האבל שעובר לפניהם פטורין ושאינם רואין חייבין והא דקאמר ר' יהודה העומדים משום כבוד חייבין זהו כמשנה ראשונה שהעם היו עוברים והיינו דקתני היו כלם שורה אחת לפי שלמשנה ראשונה שהעם היו עוברין מסתמא לא היו שורות שורות אלא כדרך העוברין זה אחר זה והכל בשורה אחת והא דקתני העומדים לאו שהיו עומדין בשורה אלא דה\"ק העומדים שם כדי לעבור לפני האבל אם משום כבוד שהן מקפידין על כבוד עצמן ועומדין שם כדי לעבור בראשונה אחר שיבא האבל חייבין בק\"ש ואם משום כבוד האבל כלומר אלו שאין מקפידין על כבוד עצמן ולעבור בראשונה אלא עומדין כדי לעבור לפני האבל ולנחמו פטורין:",
+   "h": "7079a89a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The later Mishnah.</b> – That is as he brings below, this [statement] of Rabbi Ḥanina; and one should read so: \"At first the families would pass and the mourners stand; when quarreling increased in Tzippori, Rabbi Yose ben Ḥalafta instituted that the families should stand and the mourners pass.\" In the books it is written reversed, and it is an error; this is proven, for the dispute among them was that each family said \"I pass first,\" and perforce it is as I corrected. Now the Talmud explains that what we learned in the Mishnah, \"those standing in the row, etc.,\" implying that the people were standing and the mourners passing, is according to the later Mishnah. Therefore the matter depends on seeing the face of the mourner: when they stood and formed rows and rows, the inner one, who see the face of the mourner passing before them, are exempt, and those who do not see are obligated. And what Rabbi Yehuda says, \"those standing for honor are obligated,\" is according to the earlier Mishnah, when the people would pass. That is why it teaches \"if they were all one row\": for according to the earlier Mishnah, when the people passed, presumably there were no rows and rows, but in the manner of those who pass one after another, all in one row. And what it teaches, \"those standing,\" does not mean that they were standing in a row; rather this is what it means: those standing there in order to pass before the mourner – if for their own honor, that they insist on their own honor and stand there to pass first after the mourner comes, they are obligated in the Shema; and if for the honor of the mourner, that is, those who do not insist on their own honor and on passing first, but stand in order to pass before the mourner and comfort him, they are exempt.",
+   "note": ""
+  },
+  "3:2:5:7": {
+   "he": "<b>והאי דתנינן תמן.</b> בפ\"ב דסנהדרין גבי כ\"ג וכשהוא מנחם את אחרים דרך כל העם עוברין וכו' אלמא' שהעם היו עוברין והאבל עומד האי אתיא כמשנה ראשונה. וכגי' ס\"א הכתובה בספרים וכדפרישית. ולנסחא דגרסי משנה אחרונה אפשר לומר דאהא דר\"ש תוספאה קאי דאמר שאח\"כ חזרו הדברים ליושנן ונהגו כבראשונה שהעם עוברין והאבלים עומדין וקרי לה משנה אחרונה נגד תקנת ר' יוסי בן חלפתא:",
+   "h": "b84491e4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And this that we learned there.</b> – In chapter two of Sanhedrin, about the High Priest: \"And when he comforts others, the way is that all the people pass one after another, etc.\" Hence the people would pass and the mourner stand; this goes according to the earlier Mishnah, and according to the other version written in the books, as I explained. And according to the version that reads \"the later Mishnah,\" one can say that it refers to this [statement] of Rabbi Shmuel the Toseftist, who said that afterwards things returned to their former state and they conducted themselves as at first, the people passing and the mourners standing; and he calls it \"the later Mishnah\" relative to the enactment of Rabbi Yose ben Ḥalafta.",
+   "note": "Mishnah Sanhedrin 2:1 sets out the special conduct of the High Priest (<i>kohen gadol</i>) in mourning, because his sanctity was bound to the Temple. He may not become impure even for his closest relatives, and when he follows the bier he may not leave the bounds of the Sanctuary, according to Rabbi Yehuda (Leviticus 21:10–12, \"he shall not go out of the Sanctuary\"); when he receives comfort, the people say \"We are your atonement\" and he answers \"May you be blessed from Heaven.\" When he comforts others, the people pass by one after another and the appointed officer (<i>memuneh</i>) stands between him and the people. The arrangement keeps the dignity of the High Priest's office, whose service on Yom Kippur was the people's atonement, even when he goes out to comfort mourners."
+  }
+ },
+ "review": {}
+}
