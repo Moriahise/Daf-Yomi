@@ -1,0 +1,363 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 2,
+ "teil": 4,
+ "template": {
+  "stand": "382d6c38",
+  "created": "2026-12-23",
+  "halakhot": [
+   "2:7"
+  ],
+  "comments": 42,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "2:7:1:1": {
+   "he": "מתני' <b>עם חשכה.</b> שאם יזכיר מבע\"י יפשעו ויאמרו עדיין יש שהות:",
+   "h": "4c421ee0",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Close to dark.</b> – For if he mentions it while it is still day, they will be negligent and say, \"There is still time.\"",
+   "note": ""
+  },
+  "2:7:1:2": {
+   "he": "<b>עשרתם.</b> פירות האילן לסעודת שבת שאף אכילת עראי של שבת קובעת למעשר:",
+   "h": "59bd2a84",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Have you tithed?</b> – The fruits of the tree for the Sabbath meal; for even casual eating on Shabbat establishes [produce] for tithing.",
+   "note": ""
+  },
+  "2:7:1:3": {
+   "he": "<b>ערבתם.</b> עירובי תחומין וחצירות והני תרי שייך למימר בלשון שאלה דשמא כבר עשה אבל בנר לא שייך הדלקתם דדבר הנראה לעיני' הוא:",
+   "h": "829f5297",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Have you made the <i>eruv</i>?</b> – <i>Eruvei teḥumin</i> and courtyards. And with these two it is appropriate to speak in the form of a question, for perhaps he has already done it; but with the lamp \"have you lit\" is not appropriate, for it is a thing visible to the eyes.",
+   "note": ""
+  },
+  "2:7:1:4": {
+   "he": "<b>ספק חשיכה.</b> כגון בין השמשות:",
+   "h": "498c5725",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>[If it is] doubtful [whether it is] dark.</b> – For example, twilight.",
+   "note": ""
+  },
+  "2:7:1:5": {
+   "he": "<b>אין מעשרין את הודאי.</b> דתיקון מעליא הוא אע\"ג דשבות בעלמא הוא קסבר גזרו על השבות אף בין השמשות:",
+   "h": "b95c2dd9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One does not tithe what is certainly [untithed].</b> – For it is a real rectification; even though it is a mere <i>shevut</i>, he holds that they decreed on <i>shevut</i> even at twilight.",
+   "note": ""
+  },
+  "2:7:1:6": {
+   "he": "<b>ואין מטבילין את הכלים.</b> דהוה נמי כשבות:",
+   "h": "24327142",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one does not immerse vessels.</b> – For it is also like <i>shevut</i>.",
+   "note": ""
+  },
+  "2:7:1:7": {
+   "he": "<b>ואין מדליקין.</b> כ\"ש דספיקא דארייתא היא וזו ואין צ\"ל זו קתני:",
+   "h": "d96f8e65",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one does not light.</b> – All the more so, for it is a doubt concerning a Torah [prohibition]; and it teaches \"this, and needless to say that.\"",
+   "note": ""
+  },
+  "2:7:1:8": {
+   "he": "<b>אבל מעשרין את הדמאי.</b> דלא דמי למתקן דרוב ע\"ה מעשרין הן:",
+   "h": "318c2f59",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But one tithes <i>demai</i>.</b> – For it is not like rectifying, since most unlearned people do tithe.",
+   "note": ""
+  },
+  "2:7:1:9": {
+   "he": "<b>ומערבין.</b> עירובי חצירות:",
+   "h": "1aaa49c5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one makes the <i>eruv</i>.</b> – <i>Eruvei ḥatzerot</i>.",
+   "note": ""
+  },
+  "2:7:1:10": {
+   "he": "<b>וטומנין את החמין.</b> נותנו בקופה של מוכין להיות חומה משתמר בהן אבל משחשכה ודאי אין טומנין בהן:",
+   "h": "81ca9e28",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one covers up hot food.</b> – He puts it in a basket of wool waste so that its heat is preserved in them; but once it is dark one certainly may not cover it up in them.",
+   "note": ""
+  },
+  "2:7:2:1": {
+   "he": "גמ' <b>הלכות הקדש וכו'.</b> מפרש להו בסמוך:",
+   "h": "d263a328",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>The laws of sacred things, etc.</b> – It explains them just below.",
+   "note": ""
+  },
+  "2:7:2:2": {
+   "he": "<b>דתנינן.</b> בחגיגה פרק ג' ביהודה נאמנין עמי הארץ על טהרת יין ושמן לקדש אם אמרו טהורין הן והימנוהו רבנן כדי שלא יהא כל אחד הולך ובונה במה לעצמו ושורף פרה אדומה לעצמו אבל על התרומ' אין נאמנין אלא בשעת הגיתות והבדים עברו הגיתות והבדים והביאו לו חבית יין של תרומה הרי זה לא יקבל הימנו ואם אמר הפרשתי לתוכו רביעית קדש נאמן על כולם ומקבלה כהן ושותה:",
+   "h": "5d55f49d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For we learned.</b> – In Ḥagigah chapter three: \"In Judea the unlearned are trusted regarding the purity of wine and oil for sacred [use]\" if they said \"they are pure.\" And the Rabbis trusted them, so that each one should not go and build a private altar (<i>bamah</i>) for himself and burn a red heifer for himself. \"But regarding terumah they are not trusted except at the time of the winepresses and the olive presses. When the winepresses and olive presses have passed, and they brought him a barrel of terumah wine, he should not accept it from him. And if he said, 'I set apart in it a quarter-log of sacred [wine],' he is trusted about all of it,\" and the priest accepts it and drinks.",
+   "note": "In Second Temple times, wine and oil for the altar's libations and meal offerings were bought from farmers throughout Judea, and the Mishnah (Ḥagigah 3:4) rules that even an unlearned person is trusted when he says they were kept pure. Korban HaEdah gives the reason found in the Bavli (Ḥagigah 22a): had the Sages rejected them, each one might have gone and built a private altar (<i>bamah</i>) and burned his own red heifer. Such private altars and rites had been forbidden ever since the Temple was built (Deuteronomy 12:13–14). The trust was meant to keep all of Israel attached to the one Temple in Jerusalem."
+  },
+  "2:7:2:3": {
+   "he": "<b>חטאת.</b> טהרת פרה אדומה שנקראת חטאת:",
+   "h": "675c5ebe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Sin-water (<i>ḥatat</i>).</b> – The purity of the red heifer, which is called <i>ḥatat</i>.",
+   "note": ""
+  },
+  "2:7:2:4": {
+   "he": "<b>דתנינן.</b> בפ\"ה דאהלות:",
+   "h": "a8e3f21b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For we learned.</b> – In chapter five of Ohalot.",
+   "note": ""
+  },
+  "2:7:2:5": {
+   "he": "<b>הכל נאמנין על החטאת.</b> ואפי' ע\"ה שלא יהא כל אחד שורף פרה לעצמו אי נמי מפני מעלות וחומרת שבה הכל נזהרין בה וכתיב והיתה לעדת בני ישראל למשמרת הכל נאמנין על שמירת':",
+   "h": "5983086e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All are trusted regarding the <i>ḥatat</i>.</b> – Even an unlearned person, so that each one should not burn a heifer for himself. Alternatively: because of its levels and stringency, all are careful with it; and it is written, \"and it shall be for the congregation of the children of Israel as a charge (<i>le-mishmeret</i>)\" (Numbers 19:9): all are trusted regarding its guarding.",
+   "note": ""
+  },
+  "2:7:2:6": {
+   "he": "<b>דתנינן.</b> במכשירין פ\"ו:",
+   "h": "b478712d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For we learned.</b> – In Makhshirin chapter six.",
+   "note": ""
+  },
+  "2:7:2:7": {
+   "he": "<b>ועל כולן.</b> בין ביצים בין פירות בין ציר:",
+   "h": "6cc493fc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And about all of them.</b> – Whether eggs, or fruits, or brine.",
+   "note": ""
+  },
+  "2:7:2:8": {
+   "he": "<b>נאמנין לומר טהורין הן.</b> שעדיין לא הוכשרו דאף דאינן נאמנין על השמירה מ\"מ על שלא הוכשרו נאמנין:",
+   "h": "96e38cb8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They are trusted to say, \"They are pure.\"</b> – That they have not yet been made susceptible; for even though they are not trusted regarding guarding, nevertheless regarding [the fact] that they were not made susceptible they are trusted.",
+   "note": ""
+  },
+  "2:7:2:9": {
+   "he": "<b>ה\"ג לא צורכה דלא הדליקו את הנר עישרתן ועירבתן אר\"ח וכו'.</b> וה\"פ לא צ\"ל אלא הדליקו תחלה שהוא איסור דאורייתא אם יעשה כן בשבת ואחר כך עישרתם עירבתם שהן איסורי דרבנן:",
+   "h": "27d88951",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Is it not needed: 'light the lamp; have you tithed; have you made the <i>eruv</i>'? Rabbi Ḥaggai said,\" etc.</b> – And this is the explanation: it should only have said \"light\" first, which is a Torah prohibition if he does so on Shabbat, and afterwards \"have you tithed, have you made the <i>eruv</i>,\" which are rabbinic prohibitions.",
+   "note": ""
+  },
+  "2:7:2:10": {
+   "he": "<b>מתוך שאתה מחמיר עליו בקלה.</b> באיסורי דרבנן אף הוא נזהר ביותר באיסורי דאורייתא החמורים:",
+   "h": "3698b5e9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Since you are strict with him in the light [matter].</b> – In rabbinic prohibitions, he too will be more careful in the grave Torah prohibitions.",
+   "note": ""
+  },
+  "2:7:2:11": {
+   "he": "<b>הוה מפקיד וכו'.</b> היה מצוה בתוך ביתו ע\"ש עם חשכה הני תרתי עירבתן הדליקו:",
+   "h": "26380408",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He would command, etc.</b> – He would command in his house on Sabbath eve close to dark these two: \"Have you made the <i>eruv</i>? Light.\"",
+   "note": ""
+  },
+  "2:7:2:12": {
+   "he": "<b>מן השוק.</b> היה לוקח ואוכל ולא היה אלא דמאי ויכול לעשר אפי' בשבת א\"נ מחבר היה לוקח ולא היה צריך לעשר לכך לא אמר עישרתם:",
+   "h": "2bda3d65",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From the market.</b> – He would buy and eat, and it was only <i>demai</i>, and he could tithe even on Shabbat. Alternatively, he would buy from a <i>ḥaver</i> and did not need to tithe; therefore he did not say \"have you tithed.\"",
+   "note": ""
+  },
+  "2:7:3:1": {
+   "he": "<b>לחלוץ את תפיליו.</b> של אביו שסבור שבת לאו זמן תפילין הוא ואסור להניחן שמא יצא בהן לרשות הרבים:",
+   "h": "19e0f0af",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To take off his tefillin.</b> – Of his father; for he thought that Shabbat is not a time for tefillin, and it is forbidden to put them on, lest he go out with them into the public domain.",
+   "note": ""
+  },
+  "2:7:3:2": {
+   "he": "<b>מצות הנר.</b> הדלקת הנר:",
+   "h": "0654202e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The commandment of the lamp.</b> – The lighting of the lamp.",
+   "note": ""
+  },
+  "2:7:3:3": {
+   "he": "ה\"ג נכנס הורקנוס לחלוץ תפיליו גער בו ויצא בנזיפה יצא לו והיה צועק ואמר אוי לי שדעתו של אבא נטרפה אמר ליה דעתך היא שנטרפ' דעתי היא לא נטרפה הינחת מצות הנר וכו' ואינן אלא מצוה כיון שראו תלמידיו וכו' כן הגי' בבבלי בסנהדרין פ\"ד מיתות:",
+   "h": "7013f3ff",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"Hyrcanus came in to take off his tefillin; he rebuked him, and he went out rebuked. He went out and was crying and said: Woe to me, for my father's mind has been disturbed. He said to him: your mind is what has been disturbed; my mind has not been disturbed. You left the commandment of the lamp,\" etc., \"and they are only a commandment. When his students saw,\" etc. So is the reading in the Bavli, Sanhedrin chapter \"Four deaths.\"",
+   "note": ""
+  },
+  "2:7:3:4": {
+   "he": "<b>וחייבין עליה כרת.</b> העושה בשבת:",
+   "h": "3b5ebbbb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one is liable to <i>karet</i> for it.</b> – One who does it on Shabbat.",
+   "note": ""
+  },
+  "2:7:3:5": {
+   "he": "<b>שאינן אלא רשות.</b> למ\"ד שבת לאו זמן תפילין אינן אלא רשות דמ\"מ המניחן קצת מצוה קעביד:",
+   "h": "d028b767",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That they are only optional.</b> – According to the one who says that Shabbat is not a time for tefillin, they are only optional; for nevertheless one who puts them on does somewhat of a commandment.",
+   "note": ""
+  },
+  "2:7:3:6": {
+   "he": "<b>ואינן אלא מצוה.</b> למ\"ד שבת זמן תפילין ומצוה גמורה היא אלא שחכמים גזרו עליהן שמא יצא בהן לרה\"ר עכ\"פ מצוה קעביד:",
+   "h": "12159b0a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they are only a commandment.</b> – According to the one who says that Shabbat is a time for tefillin and it is a complete commandment, but the Sages decreed about them lest he go out with them into the public domain: in any case he does a commandment.",
+   "note": ""
+  },
+  "2:7:3:7": {
+   "he": "<b>ונסתלקה נשמתו.</b> באמירת הדיבור שאמר טהור:",
+   "h": "b531dee7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And his soul departed.</b> – With saying the word, that he said \"pure.\"",
+   "note": ""
+  },
+  "2:7:3:8": {
+   "he": "<b>ועד כדון ניכר.</b> ומכאן הוא ניכר שהוא טהור בתמיה וכי אין אנו יודעין שטהור ונקי היה:",
+   "h": "c4c6ae49",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And until now is it recognizable?</b> – And from here it is recognizable that he is pure? In astonishment: do we not know that he was pure and clean?",
+   "note": ""
+  },
+  "2:7:3:9": {
+   "he": "<b>הותר הנדר.</b> שברכוהו:",
+   "h": "85892123",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The vow was released.</b> – That they blessed him.",
+   "note": ""
+  },
+  "2:7:3:10": {
+   "he": "<b>רכב ישראל ופרשיו.</b> טוב אתה לישראל בזכותך ובתפלתך מרכב ופרשים:",
+   "h": "5e796712",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"The chariot of Israel and its horsemen\" (2 Kings 2:12).</b> – You are better for Israel, through your merit and your prayer, than chariot and horsemen.",
+   "note": ""
+  },
+  "2:7:4:1": {
+   "he": "<b>בכלים גדולים.</b> שניכר. שעושה כן לטבילה ונראה כמתקן כלי:",
+   "h": "13a93390",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With large vessels.</b> – Where it is recognizable that he does so for immersion, and it looks like repairing a vessel.",
+   "note": ""
+  },
+  "2:7:4:2": {
+   "he": "<b>מערים עליהן.</b> כאלו צריך לשאוב בהן מים ומטבילן:",
+   "h": "67b9c0e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He uses a stratagem with them.</b> – As if he needs to draw water in them, and immerses them.",
+   "note": ""
+  },
+  "2:7:4:3": {
+   "he": "<b>נפלו כליו וכו'.</b> מערים עליהן ומטבילן כדין טבילה ואפי' לא. נפלו אלא במקצת מותר להטבילן כולן:",
+   "h": "00a6de42",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His vessels fell, etc.</b> – He uses a stratagem with them and immerses them according to the law of immersion; and even if they fell in only partly, it is permitted to immerse all of them.",
+   "note": ""
+  },
+  "2:7:4:4": {
+   "he": "<b>ה\"ג מתיב מ\"ד בולד טומאה למ\"ד באב הטומאה הא בעי הערב שמש.</b> וה\"פ בשלמא לדידי דאוקימנא לה בולד הטומאה ולא בעי הערב שמש הלכך מותר להערים ואם טבל בלא הערמה ישתמש בהן אלא לדידך דמוקמת ליה באב הטומאה וצריך הערב שמש ולא חזי לאישתמושי ביה רק בחול אם כן ה\"ל מטביל בשבת לצורך חול:",
+   "h": "90a5dec9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"The one who says 'with a derivative of impurity' objected to the one who says 'with a primary source of impurity': but it requires sunset.\"</b> – And this is the explanation: it is well according to me, for I established it as a derivative of impurity, and it does not require sunset; therefore it is permitted to use a stratagem, and if he immersed without a stratagem, he may use them. But according to you, who establish it as a primary source of impurity, and it requires sunset, and it is not fit to be used except on a weekday – if so, he is immersing on Shabbat for the need of a weekday.",
+   "note": ""
+  },
+  "2:7:4:5": {
+   "he": "לשתמש בהן חולין בטהרה דטבול יום שרי בחולין בלא הערב שמש:",
+   "h": "d7d80155",
+   "temple": "",
+   "note_required": false,
+   "en": "To use them for ordinary food in purity; for one who immersed that day (<i>tevul yom</i>) is permitted with ordinary food without sunset.",
+   "note": ""
+  },
+  "2:7:5:1": {
+   "he": "<b>פקחת.</b> חכמה:",
+   "h": "7d566738",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Clever.</b> – Wise.",
+   "note": ""
+  },
+  "2:7:5:2": {
+   "he": "<b>מדיחה כוס כאן.</b> בזוית הבית כאן וקערה במקום אחר נמצא כל הבית מתרבץ מן האבק דריבוץ להדיא אסור בשבת:",
+   "h": "23d3bb2e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She rinses a cup here.</b> – In this corner of the house, and a bowl in another place; it turns out that the whole house is sprinkled [and settled] from the dust. For sprinkling [the floor] outright is forbidden on Shabbat.",
+   "note": ""
+  },
+  "2:7:6:1": {
+   "he": "<b>דמאי דא מי תקן.</b> מפרש ל' דמאי מאי הוא וקאמר שהוא ל' ספק דמי תקן דמי לא תקן כלומר אם מתוקן במעשרות או לא:",
+   "h": "f10ceb04",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Demai</i>: <i>da mi tikken</i>.</b> – He explains the expression <i>demai</i>, what it is, and says that it is an expression of doubt: \"perhaps he prepared, perhaps he did not prepare\" – that is, whether it is rectified with tithes or not.",
+   "note": ""
+  },
+  "2:7:7:1": {
+   "he": "<b>דבר תורה הן.</b> פי' והוי כמתקן מנא כמעשר את הודאי וכמטביל את הכלים דאסר לעיל:",
+   "h": "7230559c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They are a matter of Torah.</b> – Explanation: and it is like repairing a vessel, like tithing what is certainly [untithed] and like immersing vessels, which it forbade above.",
+   "note": ""
+  },
+  "2:7:7:2": {
+   "he": "הדרן עלך פ' במה מדליקין",
+   "h": "58452171",
+   "temple": "",
+   "note_required": false,
+   "en": "We shall return to you, chapter \"With what may one light.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}

@@ -1,0 +1,916 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 2,
+ "teil": 3,
+ "template": {
+  "stand": "715df547",
+  "created": "2026-12-23",
+  "halakhot": [
+   "2:5",
+   "2:6"
+  ],
+  "comments": 111,
+  "temple_notes": 6,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "2:5:1:1": {
+   "he": "מתני' <b>מפני נכרים.</b> כגון פרסים שהיה להם יום חג שאין מניחין אור אלא בבית עכו\"ם שלהן:",
+   "h": "450afe47",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Mishnah: <b>Because of gentiles.</b> – Such as the Persians, who had a festival day on which they allowed no fire except in the house of their idolatry.",
+   "note": ""
+  },
+  "2:5:1:2": {
+   "he": "<b>ומפני הליסטים.</b> שלא יראו שיש שם אדם ויבאו עליו:",
+   "h": "7232ac4f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And because of bandits.</b> – That they should not see that someone is there and come upon him.",
+   "note": ""
+  },
+  "2:5:1:3": {
+   "he": "<b>ומפני רוח רעה.</b> הבאה עליו וכשאינו רואה נח לו:",
+   "h": "f8081d48",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And because of an evil spirit.</b> – That comes upon him, and when he does not see [light] he is at ease.",
+   "note": ""
+  },
+  "2:5:1:4": {
+   "he": "<b>כחס על הנר.</b> שרואהו שמתקלקל וחס עליו וכבה את הפתילה הנר קרוייזי\"ל:",
+   "h": "6b0d1caa",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>As one who spares the lamp.</b> – That he sees it being spoiled and spares it, and puts out the wick; the lamp is <i>croisel</i>.",
+   "note": ""
+  },
+  "2:5:1:5": {
+   "he": "<b>שהוא עושה פחם.</b> בכיבוי זו והוי מלאכה הצריכה לגופה:",
+   "h": "16c02a1a",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>For he makes charcoal.</b> – With this extinguishing, and it is a labor needed for its own sake.",
+   "note": ""
+  },
+  "2:5:2:1": {
+   "he": "גמ' <b>של סכנה.</b> שיש בהם סכנות נפשות אבל בלא\"ה אסור:",
+   "h": "1885cb07",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Gemara: <b>Of danger.</b> – That there is mortal danger with them; but without this it is forbidden.",
+   "note": ""
+  },
+  "2:5:2:2": {
+   "he": "<b>ניתני מותר.</b> דמשמע אפי' לכתחילה וקתני פטור משמע לשון דיעבד:",
+   "h": "b5f25bb8",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Let it teach \"permitted.\"</b> – Which implies even in the first place; and it teaches \"exempt,\" which implies after the fact.",
+   "note": ""
+  },
+  "2:5:2:3": {
+   "he": "<b>רבנן דקיסרין וכו' מותר.</b> גורסין במשנתם מותר:",
+   "h": "a140842e",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>The Rabbis of Caesarea, etc. – \"permitted.\"</b> – They read \"permitted\" in their Mishnah.",
+   "note": ""
+  },
+  "2:5:3:1": {
+   "he": "<b>מה בין וכו'.</b> כלומר למה כחס על השמן יהא אסור וכי מאי איכא בין הנוטל שמן מן הנר או מן הזית ומפרש כחס על השמן היינו שנוטל השמן מהנר:",
+   "h": "9ff5008f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>What is the difference, etc.?</b> – That is, why should \"as one who spares the oil\" be forbidden? What is the difference between one who takes oil from the lamp and from the olive? And he explains \"as one who spares the oil\" as taking the oil from the lamp.",
+   "note": ""
+  },
+  "2:5:3:2": {
+   "he": "<b>רבי שילא דינוה.</b> כך שמו:",
+   "h": "500754d6",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Shila judged it.</b> – So is his name.",
+   "note": ""
+  },
+  "2:5:3:3": {
+   "he": "<b>לא דומה.</b> וכי אין חילוק בין הנוטל מן הנר שהוא מכבה לנוטל מן הזית:",
+   "h": "27141a96",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>It is not comparable.</b> – Is there no difference between one who takes from the lamp, who extinguishes, and one who takes from the olive?",
+   "note": ""
+  },
+  "2:5:4:1": {
+   "he": "<b>בגופה של פתילה.</b> שהוא צריך לפחם הוא דחייב אבל בלא\"ה פטור:",
+   "h": "80664574",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>In the body of the wick.</b> – That he needs charcoal: then he is liable; but without this he is exempt.",
+   "note": ""
+  },
+  "2:5:4:2": {
+   "he": "<b>כן רש\"א.</b> מלאכה שאין צריכה לגופה פטור עליה ורבי יוסי כר\"ש סובר דאל\"כ למה פוטר בכחס על הנר:",
+   "h": "0b5bf039",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>So Rabbi Shimon says.</b> – For a labor not needed for its own sake one is exempt; and Rabbi Yose holds like Rabbi Shimon, for otherwise why does he exempt \"as one who spares the lamp\"?",
+   "note": ""
+  },
+  "2:5:4:3": {
+   "he": "<b>ופריך מה אית לך צורך בפחם.</b> לגופה של פתילה:",
+   "h": "429cae5d",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And he objects: what need do you have for charcoal?</b> – For the body of the wick.",
+   "note": ""
+  },
+  "2:5:4:4": {
+   "he": "<b>מחרכין.</b> את הפתולה מהבהבין אותה באור כדי שתאחז האור מיד כשצריכין להדליק:",
+   "h": "e4508a2e",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>They singe.</b> – The wick: they hold it over the fire so that the fire takes hold at once when they need to light.",
+   "note": ""
+  },
+  "2:5:4:5": {
+   "he": "ה\"ג מהו מחרכין לון מפספסין לון כמה דתימא ושער וגו':",
+   "h": "0fb1efe0",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "So we read: \"What is 'they singe them'? They rub them, as you say, 'and the hair,'\" etc. (Daniel 3:27).",
+   "note": ""
+  },
+  "2:5:4:6": {
+   "he": "<b>כמה דתימא.</b> מייתי ראיה דמחרך ל' הבהוב הוא:",
+   "h": "788e6f2d",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>As you say.</b> – He brings a proof that \"singe\" is an expression of holding over fire.",
+   "note": ""
+  },
+  "2:5:5:1": {
+   "he": "<b>תמן תנינן.</b> לקמן בפ' האורג:",
+   "h": "c07af503",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – Below in the chapter \"The weaver.\"",
+   "note": ""
+  },
+  "2:5:5:2": {
+   "he": "<b>ה\"ג ותני עלה חוץ מן המבעיר.</b> מדאסר רחמנא שריפת בת כהן בשבת דמקלקל הוא ש\"מ דמקלקל בהבערה חייב כגון השורף כלי דמקלקל הוא:",
+   "h": "04542936",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>So we read: \"And it is taught on it: except one who kindles.\"</b> – Since the Merciful One forbade burning the daughter of a priest on Shabbat (Exodus 35:3; Leviticus 21:9), though it is destructive, we learn from this that one who destroys through kindling is liable, for example one who burns a vessel, which is destructive.",
+   "note": ""
+  },
+  "2:5:5:3": {
+   "he": "<b>ומן העושה חבורה.</b> מדאיצטריך קרא למישרי מילה מכלל דשאר חובל חייב:",
+   "h": "4b02a9e7",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And except one who makes a wound.</b> – Since a verse was needed to permit circumcision, we learn that any other who wounds is liable.",
+   "note": ""
+  },
+  "2:5:5:4": {
+   "he": "<b>אפי' א\"צ לדם ולאפר.</b> דלכ\"ע מקלקל הוא אפ\"ה חייב כדמוכחי קראי:",
+   "h": "25d1122c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Even if he does not need the blood or the ash.</b> – For according to everyone it is destructive; nevertheless he is liable, as the verses prove.",
+   "note": ""
+  },
+  "2:5:5:5": {
+   "he": "<b>פליג' על ר\"י.</b> דסובר דאף חובל ומבעיר אינו חייב אלא בצריך לדם ולאפר קשיא עליה ממתני' דפ' המניח:",
+   "h": "e16a743c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>It disagrees with Rabbi Yoḥanan.</b> – Who holds that even one who wounds and one who kindles is liable only when he needs the blood or the ash; it is difficult for him from the Mishnah of the chapter \"One who leaves.\"",
+   "note": ""
+  },
+  "2:5:5:6": {
+   "he": "<b>חייב.</b> חצי נזק דמשונה הוא:",
+   "h": "40137be3",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He is liable.</b> – Half damages, for it is unusual.",
+   "note": ""
+  },
+  "2:5:5:7": {
+   "he": "<b>פטור.</b> מפני שמתחייב בנפשו:",
+   "h": "792d14d3",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He is exempt.</b> – Because he is liable with his life.",
+   "note": ""
+  },
+  "2:5:5:8": {
+   "he": "<b>שלא לצורך.</b> ודאי שלא לצורך ואדם דומיא דשור נמי שלא לצורך הוא ואפ\"ה פטור מפני שמתחייב בנפשו שמעי' מיניה דאפי' שלא לצורך מקלקל בחבורה חייב וקשה לר' יוחנן:",
+   "h": "64c4d8cd",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Without need.</b> – Certainly without need; and the man, parallel to the ox, is also without need; and even so he is exempt because he is liable with his life. We learn from this that even without need one who destroys through wounding is liable; and it is difficult for Rabbi Yoḥanan.",
+   "note": ""
+  },
+  "2:5:5:9": {
+   "he": "<b>ומשני תני.</b> הא דפטור במתני' מתשלומין לאו משום דליהוי ביה חיוב מיתה דהא מתני' אפי' בשוגג דליכא חיוב מיתה מיתוקמא והא דפטור מתשלומין כר\"ח בריה דר' הלל וכו':",
+   "h": "42e11057",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And he answers: it is taught.</b> – That he is exempt from payments in the Mishnah is not because there is a death penalty in it; for the Mishnah is established even as unwitting, where there is no death penalty. And that he is exempt from payments is like Rabbi Ḥiyya son of Rabbi Hillel, etc.",
+   "note": ""
+  },
+  "2:5:5:10": {
+   "he": "<b>בשוגג חייב חטאת.</b> ה\"ה כל שבמזיד פטור בשוגג נמי פטור:",
+   "h": "6020b75b",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Unwitting, he is liable to a sin offering.</b> – The same applies: whoever is exempt when deliberate is also exempt when unwitting.",
+   "note": ""
+  },
+  "2:5:5:11": {
+   "he": "<b>ה\"ג מאחר לצורך הוה מתחייב בנפשו.</b> וה\"פ הא דקתני במתני' מפני שמתחייב בנפשו ה\"ק מפני שאם עשה במזיד היה מתחייב בנפשו הלכך שלא לצורך ובשוגג נמי פטור כדילפינן ממכה בהמה:",
+   "h": "210c8c41",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>So we read: \"Since, for a need, he would be liable with his life.\"</b> – And this is the explanation: what is taught in the Mishnah, \"because he is liable with his life,\" means this: because if he had done it deliberately he would be liable with his life. Therefore without need, and unwitting, he is also exempt, as we learn from \"one who strikes an animal.\"",
+   "note": ""
+  },
+  "2:5:5:12": {
+   "he": "<b>מן הדא.</b> מהכא ילפינן דאפי' בשוגג פטור וכן הוא בבבלי פרק המניח מכה בהמה ישלמנה ומכה אדם יומת הוקשו יחד דמה מכה בהמה לעולם משלם ואפילו בשוגג וכדאמרי' אדם מועד לעולם אף מכה אדם דפטריה קרא מתשלומין דכתיב יומת לעולם פטור ואפי' בשוגג הואיל ובמזיד שייכא מיתה:",
+   "h": "800a73f1",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>From this.</b> – From here we learn that even unwitting he is exempt. And so it is in the Bavli, chapter \"One who leaves\": \"One who strikes an animal shall pay for it, and one who strikes a man shall be put to death\" (Leviticus 24:21) – they are compared together: just as one who strikes an animal always pays, even unwittingly, as we say \"a man is always forewarned,\" so one who strikes a man, whom the verse exempted from payments, since it is written \"he shall be put to death,\" is always exempt, even unwittingly, since when deliberate death applies.",
+   "note": ""
+  },
+  "2:5:6:1": {
+   "he": "<b>הבערה לימדה על כל מלאכות שבתורה.</b> שהיתה דבר שבכלל ויצא מן הכלל ללמד על הכלל כולו ואיך נימא דכל המלאכות שעשה שלא לצורך כגון המקלקלין פטורין והבערה גופה דלמידין ממנה אפילו שלא לצורך חייב:",
+   "h": "2b085966",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Kindling taught about all the labors in the Torah.</b> – For it was something included in the general rule that went out from the general rule to teach about the whole general rule. And how can we say that all labors done without need, such as destroying, are exempt, while kindling itself, from which we learn, is liable even without need?",
+   "note": ""
+  },
+  "2:5:6:2": {
+   "he": "<b>א\"ר יוסי.</b> אם יסבור בר קפרא כרבי יוחנן דאמר הבערה לחלק יצאה וללמד על כולן יפה אתה אומר אך בר קפרא סובר כרבי לעזר דאמר הבערה ללמד על עצמה יצאה לחייב עליה לאו ולא מיתה ולא קשיא ליה:",
+   "h": "f604669d",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Yose said.</b> – If Bar Kappara held like Rabbi Yoḥanan, who said that kindling went out to divide [the labors] and to teach about all of them, you would speak well. But Bar Kappara holds like Rabbi Elazar, who said that kindling went out to teach about itself, to make one liable for it with a negative commandment and not with death; and it is not difficult for him.",
+   "note": ""
+  },
+  "2:5:6:3": {
+   "he": "<b>ה\"ג ולית לרבי לעזר לחייב על כל אחת ואחת אשכח תני בשם רבי לעזר הנה לחייב על כל אחת.</b> וה\"פ וכי לית ליה לרבי לעזר שמלאכות שבת חייב על כל אחת כיון דסובר דהבער' על עצמה יצאה אח\"כ מצא ברייתא דתנינן בה דר\"א דריש מהנה דכתיב גבי חטאת לחייב על כל אחת ואחת דדריש לקרא הכי ועשה מאחת מהנה פעמים שכל מעשה עבירותיו חשובים אחת ופעמים קרויים הנה בלשון רבים כגון העושה מלאכות הרבה בהעלם אחת חייב על כל אחת ואחת:",
+   "h": "6961bc46",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>So we read: \"And does Rabbi Elazar not hold to make liable for each and every one? It was found taught in the name of Rabbi Elazar: 'these' – to make liable for each one.\"</b> – And this is the explanation: does Rabbi Elazar not hold that for the labors of Shabbat one is liable for each one, since he holds that kindling went out about itself? Afterwards he found a baraita in which it is taught that Rabbi Elazar expounds from \"these,\" which is written regarding the sin offering, to make liable for each and every one. For he expounds the verse so: \"and does one of these\" (Leviticus 4:2) – sometimes all his acts of transgression count as one, and sometimes they are called \"these,\" in the plural, for example one who does many labors in one lapse of awareness is liable for each and every one.",
+   "note": ""
+  },
+  "2:5:6:4": {
+   "he": "<b>ופריך ניחא הבערה.</b> כדשנינן אלא חבורה קשיא:",
+   "h": "de44cad2",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And he objects: kindling is well.</b> – As we answered; but wounding is difficult.",
+   "note": ""
+  },
+  "2:5:6:5": {
+   "he": "<b>אב שלה.</b> דהיינו שחיטה אינו חייב אלא כשעשאה לצורך וחבורה שהיא תולדה יהיה חייב עליה אפי' שלא לצורך:",
+   "h": "d204a0e0",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Its primary labor.</b> – That is, slaughtering: he is liable only when he did it for a need; and wounding, which is a derivative, he should be liable for even without need?",
+   "note": ""
+  },
+  "2:5:6:6": {
+   "he": "<b>וחורנה.</b> ואידך מחליף וסובר דחבורה אב ושחיטה תולדה ובר קפרא למ\"ד חבורה עיקר:",
+   "h": "3587d8e9",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And the other.</b> – And the other reverses and holds that wounding is the primary labor and slaughtering the derivative; and Bar Kappara [holds] like the one who says wounding is the main one.",
+   "note": ""
+  },
+  "2:5:7:1": {
+   "he": "<b>הבעיר וכיבה בנפיחה אחת.</b> כגון שהיו לפניו שתי נרות אחד כבה ואחד דולק ונתכוין ובנפיחה אחת כיבה את הדולק והבעיר את הכבה:",
+   "h": "eab82b59",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He kindled and extinguished with one blow.</b> – For example, there were before him two lamps, one out and one burning, and he intended and with one blow extinguished the burning one and kindled the extinguished one.",
+   "note": ""
+  },
+  "2:5:7:2": {
+   "he": "<b>חייב שתים.</b> אחת משום מכבה ואחת משום מבעיר:",
+   "h": "0008d224",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He is liable twice.</b> – Once for extinguishing and once for kindling.",
+   "note": ""
+  },
+  "2:5:7:3": {
+   "he": "<b>הדא אמרה.</b> זאת אומרת דנפיחה כעושה מעשה בידים דמי הלכך נפח בכלים ושיברן נמי חייב נזק שלם:",
+   "h": "325925f3",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>This says.</b> – This says that blowing is like doing an act with the hands; therefore if he blew on vessels and broke them, he is also liable for full damages.",
+   "note": ""
+  },
+  "2:5:7:4": {
+   "he": "<b>החותה.</b> הממלא כלי מצובר גחלים:",
+   "h": "37f8e665",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>One who rakes.</b> – One who fills a vessel from a heap of coals.",
+   "note": ""
+  },
+  "2:5:7:5": {
+   "he": "<b>שכבה את העליונות.</b> שעכשיו נעשות תחתונות וכבות מחמת משא של העליונות:",
+   "h": "0e71c8de",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>That he extinguished the upper ones.</b> – Which now become lower ones and go out because of the weight of the upper ones.",
+   "note": ""
+  },
+  "2:5:7:6": {
+   "he": "<b>ואחת שהבעיר את התחתונות.</b> שהיו כביות מחמת משא שעליהן וכשהן עכשיו עליונות נתבערות ואיירי בשנתכוין לכבות ולא להבעיר שלא היה יודע שסוף התחתונות להבעיר ת\"ק סבר לה כרבי שמעון דאמר דבר שאינו מתכוין פטור וראב\"צ סבר לה כר\"י דאמר דבר שאינו מתכוין חייב:",
+   "h": "0ea8bbfc",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And once that he kindled the lower ones.</b> – Which were extinguished because of the weight on them, and now, when they are on top, they are kindled. And it speaks of where he intended to extinguish and not to kindle, for he did not know that in the end the lower ones would be kindled. The first Tanna holds like Rabbi Shimon, who said that something unintended is exempt, and Rabbi Elazar ben Tzadok holds like Rabbi Yehuda, who said that something unintended is liable.",
+   "note": ""
+  },
+  "2:5:7:7": {
+   "he": "<b>ומתחמם כנגדן.</b> והובערו מאיליהן:",
+   "h": "edfee7be",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And warms himself opposite them.</b> – And they were kindled by themselves.",
+   "note": ""
+  },
+  "2:5:7:8": {
+   "he": "<b>במחלוקת.</b> הא דתני פטור היינו לת\"ק דאמר דאף החותה גחלים מתחת הקדרה אינו חייב אלא אחת הכא פטור לגמרי שא\"צ לא לכיבוי ולא להבערה רק לחמם:",
+   "h": "711e1861",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>In dispute.</b> – What is taught, \"exempt,\" is according to the first Tanna, who said that even one who rakes coals from under the pot is liable only once; here he is completely exempt, for he needs neither the extinguishing nor the kindling, only to warm himself.",
+   "note": ""
+  },
+  "2:5:7:9": {
+   "he": "<b>ברם כמאן דאמר.</b> אבל לראב\"צ דאמר דחייב שתים דדבר שאין מתכוין חייב ה\"נ חייב אף על גב דלא קא מכוין:",
+   "h": "4b3da8be",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>But according to the one who says.</b> – But according to Rabbi Elazar ben Tzadok, who said that he is liable twice, for something unintended is liable, here too he is liable, even though he does not intend.",
+   "note": ""
+  },
+  "2:5:7:10": {
+   "he": "<b>מעלין עליו כאלו חייב שתים.</b> ונפקא מיניה לקברו בין רשעים גמורים שהרשע נקבר אצל הרשעים וה\"נ אף על גב דלא מחייבי בית דין הוא הואיל ועביד תרתי קברינן ליה אצל הנסקלין:",
+   "h": "17ac341f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>They consider him as if liable twice.</b> – And the practical difference is to bury him among the completely wicked; for the wicked is buried beside the wicked. And so here, even though the court does not make him liable, since he did two, we bury him beside those who are stoned.",
+   "note": ""
+  },
+  "2:5:7:11": {
+   "he": "<b>אמר רבי יודן תמן וכו'.</b> בחותה גחלים להתחמם בהן אינו רוצה לא בהבער ולא בכיבוי שאינו רוצה אלא להתחמם בחתייתן:",
+   "h": "0582f47e",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Yudan said: there, etc.</b> – With one who rakes coals to warm himself by them, he wants neither the kindling nor the extinguishing, for he wants only to warm himself by raking them.",
+   "note": ""
+  },
+  "2:5:7:12": {
+   "he": "<b>ברם הכא.</b> החותה גחלים מתחת הקדרה רוצה הוא שיבערו התחתונות ויכבו העליונות:",
+   "h": "d6e0fecc",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>But here.</b> – One who rakes coals from under the pot wants the lower ones to burn and the upper ones to go out.",
+   "note": ""
+  },
+  "2:5:8:1": {
+   "he": "<b>הבעיר ובישל בבת אחת.</b> כגון שנפח והבעירו וע\"י כן נתבשל הקדרה:",
+   "h": "862c3902",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He kindled and cooked at once.</b> – For example, he blew and kindled it, and through this the pot was cooked.",
+   "note": ""
+  },
+  "2:5:8:2": {
+   "he": "<b>היידא היא.</b> איזהו הוא שחייבין עליה על הבערה או על הבישול פליגי בה ר\"י ור\"י:",
+   "h": "d42e190b",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Which is it?</b> – Which is it that one is liable for: for kindling or for cooking? Rabbi Yehuda and Rabbi Yose disagree about it.",
+   "note": ""
+  },
+  "2:5:8:3": {
+   "he": "<b>הבערה לימדה על כל המלאכות.</b> דהבערה לחלק יצאה ולמה לא יהא חייב על הבערה. הא אדרבא טפי מסתבר לחייב על ההעברה שהיא אב לכולן:",
+   "h": "1d149819",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Kindling taught about all the labors.</b> – For kindling went out to divide; and why should he not be liable for kindling? On the contrary, it is more reasonable to make him liable for kindling, which is the father of them all.",
+   "note": ""
+  },
+  "2:5:9:1": {
+   "he": "<b>ר\"ח רובא אמר שתים.</b> שתי איסורי קחשיב גבי זר דהא משום זרות אין כאן חטאת דהא על זדונו מיתה בידי שמים ואין חיוב חטאת אלא על שגגת כרת:",
+   "h": "0d485095",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥiyya the Elder said: two.</b> – He counts two prohibitions regarding the non-priest; for because of being a non-priest there is no sin offering here, since for his deliberate [act] there is death at the hands of Heaven, and the obligation of a sin offering is only for unwitting [transgression] of <i>karet</i>.",
+   "note": ""
+  },
+  "2:5:9:2": {
+   "he": "<b>עבודה.</b> בשבת במקדש שהכהן מותר בה למה יהא זר חייב עליה דהא מתחלה שבת לכל נאסרה כשהותרה במקדש הותרה אין כאן אלא זרות:",
+   "h": "af9828d9",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>Service.</b> – On Shabbat in the Temple, which the priest is permitted to do: why should a non-priest be liable for it? For from the start Shabbat was forbidden to all; when it was permitted in the Temple, it was permitted, and there is here only [the prohibition of] being a non-priest.",
+   "note": "On every Sabbath the priests offered the two daily offerings (<i>tamid</i>) and the additional offering of two lambs in the Temple (Numbers 28:3–10). They slaughtered, flayed, carried and burned on the altar, labors that are forbidden on Shabbat everywhere else, and the Sages said that the Temple service overrides the Sabbath. If a non-priest performed this service, he transgressed the prohibition of \"the stranger who comes near shall be put to death\" (Numbers 18:7), punished by death at the hands of Heaven. Bar Kappara argues that the Sabbath prohibition was lifted for the service as a whole. Rabbi Ḥiyya holds that it was lifted only for those who are entitled to serve, the priests."
+  },
+  "2:5:9:3": {
+   "he": "<b>ומותיב לה וכו'.</b> הוא מותיב לה והוא מפרק לה:",
+   "h": "f27c1645",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And he objects to it, etc.</b> – He objects to it and he resolves it.",
+   "note": ""
+  },
+  "2:5:9:4": {
+   "he": "<b>והרי קמיצה.</b> מנחה עד שלא נקמצה אסורה לכל משנקמצה הותרו השירים להכהנים ואסורה לזרים אף כאן כשהותרה שבת במקדש לכהנים הותרה ולא לזרים:",
+   "h": "9c23bead",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>But the taking of the handful.</b> – A meal offering, before its handful is taken, is forbidden to all; once its handful has been taken, the remainder is permitted to the priests and forbidden to non-priests. So too here: when Shabbat was permitted in the Temple, it was permitted to the priests and not to non-priests.",
+   "note": "With most meal offerings the priest took a full handful of the fine flour with its oil and frankincense and burned it on the altar as the \"memorial portion\" (<i>azkarah</i>). The rest belonged to the priests and was eaten as most holy food in the Temple courtyard (Leviticus 2:2–3; 6:7–9). Before the handful was taken, no one, priest or non-priest, could eat any of it. Afterwards the remainder was permitted only to the priests. Rabbi Ḥiyya argues that the same holds on Shabbat: the permission given for the service applies to priests only."
+  },
+  "2:5:9:5": {
+   "he": "<b>שנייא היא.</b> שאני קמיצה דאסר הכתוב בפירוש השיריים לזרים דכתיב וכל זר לא יאכל קודש משא\"כ שבת לא נאסרה במקדש לזרים:",
+   "h": "1dcc3bb2",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>It is different.</b> – The taking of the handful is different, for Scripture explicitly forbade the remainder to non-priests, as it is written, \"and no non-priest shall eat holy food\" (Leviticus 22:10); which is not so with Shabbat, [which] was not forbidden in the Temple to non-priests.",
+   "note": "Bar Kappara's answer rests on the verse \"no non-priest shall eat holy food\" (Leviticus 22:10). The meal-offering remainder, the meat of sin and guilt offerings, the showbread and the other most holy foods were eaten only by male priests in the Temple courtyard, and the lesser holy foods by the priests' households. The Torah thus forbids a non-priest to eat holy food explicitly, even what is permitted to priests. For Shabbat in the Temple there is no such verse, so once the service overrides Shabbat, he holds, the Sabbath prohibition is gone for everyone."
+  },
+  "2:5:9:6": {
+   "he": "<b>עד שלא נמלקה אסורה לזה ולזה.</b> משום אבר מן החי וגם נבילה לכל אסורה:",
+   "h": "04e1f6c7",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Before it is pinched, it is forbidden to this one and to that one.</b> – Because of a limb from a living [creature]; and also a carcass is forbidden to all.",
+   "note": ""
+  },
+  "2:5:9:7": {
+   "he": "<b>ומותרת לכהנים.</b> בחטאת העוף:",
+   "h": "d97639fe",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And permitted to priests.</b> – In the bird sin offering.",
+   "note": "A bird brought as a sin offering, a turtledove or a young pigeon, was not slaughtered with a knife. The priest pinched the back of its neck with his thumbnail at the southwestern corner of the altar, sprinkled its blood on the lower part of the altar wall and squeezed out the rest at the base (Leviticus 5:8–9; Mishnah Zevaḥim 6:4). Its meat was then eaten by the priests. For anyone else such a bird would be a carcass (<i>nevelah</i>), since it was not slaughtered, and before the pinching it is still alive. So it is forbidden to all before the pinching and permitted only to priests afterwards, Rabbi Ḥiyya's second proof."
+  },
+  "2:5:9:8": {
+   "he": "<b>טבל עד שלא ניתקן אסור לזה ולזה.</b> שאף הכהנים אסורים בטבל וחייבין להפריש תרומות ומעשרות והן שלהן שנא' כן תרימו גם אתם לרבות כהנים ולוים:",
+   "h": "4381b8b8",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Untithed produce, before it is rectified, is forbidden to this one and to that one.</b> – For even the priests are forbidden [to eat] untithed produce and must separate terumot and tithes, and they are theirs, as it is said, \"so you too shall set apart\" (Numbers 18:28), to include priests and Levites.",
+   "note": ""
+  },
+  "2:5:9:9": {
+   "he": "<b>משנתקן.</b> והופרשו התרומות ומעשרות מותרין לכהנים וישראל אסור בהן:",
+   "h": "75bc2386",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Once it is rectified.</b> – And the terumot and tithes have been separated, they are permitted to priests, and an Israelite is forbidden [to eat] them.",
+   "note": ""
+  },
+  "2:5:9:10": {
+   "he": "<b>אמרו נצא לחוץ.</b> בבית המדרש ונלמד מהן ל\"א נצא לתנאי' השונין ברייתא חוץ לביה\"מ ומהן נלמד:",
+   "h": "d0fb0686",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>They said: let us go outside.</b> – Of the study house, and learn from them. Another version: let us go out to the Tannaim who teach baraitot outside the study house, and learn from them.",
+   "note": ""
+  },
+  "2:5:9:11": {
+   "he": "<b>נפקון וכו'.</b> נפקו ושמעו בזר ששימש במקדש בשבת ובעל מום ששימש בטומאה פליגי בהו ר\"ש ור\"י:",
+   "h": "e5479e78",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>They went out, etc.</b> – They went out and heard that regarding a non-priest who served in the Temple on Shabbat and a blemished [priest] who served in impurity, Rabbi Shimon and Rabbi Yose disagree.",
+   "note": "The second case, a blemished priest who served in impurity, combines two Temple laws. A priest with a physical blemish may not perform the service at the altar, though he may eat the holy food (Leviticus 21:17–23). Service in a state of impurity is ordinarily forbidden, but when most of the people or of the priests are impure, communal offerings are brought in impurity (compare Mishnah Pesaḥim 7:6). Here too the question is whether the permission of impurity applies to everyone, so the blemished priest transgresses only his blemish, or only to fit priests, so he transgresses twice. The Tannaim Rabbi Yose and Rabbi Shimon already disagreed about this."
+  },
+  "2:5:9:12": {
+   "he": "<b>חורנייתא.</b> חטאת שנייה למה הוא בא:",
+   "h": "d119b132",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>The other.</b> – The second sin offering – why does it come?",
+   "note": ""
+  },
+  "2:5:9:13": {
+   "he": "<b>ומשני משום שחיטה.</b> שהיא אב מלאכה לכך חייב עליה חטאת:",
+   "h": "6caf78ea",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And he answers: because of slaughtering.</b> – Which is a primary labor; therefore he is liable to a sin offering for it.",
+   "note": ""
+  },
+  "2:5:9:14": {
+   "he": "<b>ופריך והרי שחיטה בזר כשירה.</b> נמצא שעבודתו כשירה והרי הוא בשחיטה ככהן ומותר לשחוט:",
+   "h": "da54815b",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And he objects: but slaughtering by a non-priest is valid.</b> – It turns out that his service is valid, and in slaughtering he is like a priest and is permitted to slaughter.",
+   "note": ""
+  },
+  "2:5:9:15": {
+   "he": "<b>אינו אלא משום שבות.</b> טלטול בעלמא ואין כאן חטאת:",
+   "h": "f51f79b7",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>It is only because of <i>shevut</i>.</b> – Mere carrying, and there is no sin offering here.",
+   "note": ""
+  },
+  "2:5:9:16": {
+   "he": "<b>הוי וכו'.</b> אלא אין החיוב אלא משום איכול אברי' ופדרי' דה\"ל מבעיר וזר ששמש פי' שהיה נותן האיברים ופדרים בליל שבת ע\"ג מזבח דזהו עבודת הכהנים:",
+   "h": "c66bb083",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>So, etc.</b> – Rather, the liability is only because of the consuming of the limbs and fats, for he is one who kindles; and \"a non-priest who served\" – explanation: that he put the limbs and fats on the altar on the night of Shabbat, for this is the service of the priests.",
+   "note": "The last stage of every burnt offering, and of the parts of other offerings that went to the altar, was the burning of the limbs and fats (<i>evarim u-fedarim</i>). The fire on the altar was never extinguished, and these parts could be placed on it all through the night after the day on which their blood was sprinkled (Leviticus 6:2–6; Mishnah Megillah 2:6). So the Yerushalmi finds a case where a non-priest is liable twice. On Friday night he placed the limbs and fats of Friday's offerings on the altar: this is priestly service, forbidden to a non-priest, and it is also the labor of kindling on the Sabbath."
+  },
+  "2:5:9:17": {
+   "he": "<b>על דעתיה דר\"י.</b> שהיה אומר לעיל שאינו חייב המבעיר והמבשל אלא משום בישול מה בישול יש כאן באיכול אברי' ופדרים:",
+   "h": "5a847d53",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>According to the view of Rabbi Yose.</b> – Who was saying above that one who kindles and cooks is liable only for cooking: what cooking is there in the consuming of limbs and fats?",
+   "note": ""
+  },
+  "2:5:9:18": {
+   "he": "ומשני כיון שרוצה שישרפו האברים הרי הוא כמבשל וחייב משום מבשל:",
+   "h": "e555cea1",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "And he answers: since he wants the limbs to be burned, he is like one who cooks, and is liable for cooking.",
+   "note": ""
+  },
+  "2:6:2:1": {
+   "he": "גמרא <b>אית תניי.</b> איכא תנאי דתני ילדות:",
+   "h": "98b55a8d",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Some Tannaim.</b> – There are Tannaim who teach \"young women.\"",
+   "note": ""
+  },
+  "2:6:2:2": {
+   "he": "<b>ילדות.</b> פי' בחורות ושונה במתני' מתות בשעת ילדותן:",
+   "h": "8dd472b6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Young women.</b> – Explanation: maidens; and he teaches in the Mishnah \"they die at the time of their youth.\"",
+   "note": ""
+  },
+  "2:6:2:3": {
+   "he": "<b>תני בשם ר\"י בעון נדרים בנים מתים.</b> ואף אלו ג' מצות לנשים כמו נדר וכיון שהן ילדות ואין להם עדיין בנים הלכך הן עצמן מתים וי\"מ פי' שיקשה למ\"ד ילדות שתמותנה בבחרותן על חטא אחר לכן הביא סמך מדר\"י דבנים מתים בעון נדרים:",
+   "h": "de20edd7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught in the name of Rabbi Yehuda: for the sin of vows children die.</b> – And these three commandments for women are also like a vow; and since they are young and do not yet have children, therefore they themselves die. And some commentators explain: since it is difficult for the one who says \"young women,\" that they die in their youth for another sin, therefore he brings support from Rabbi Yehuda, that children die for the sin of vows.",
+   "note": ""
+  },
+  "2:6:2:4": {
+   "he": "<b>לשוא הכיתי את בניכם.</b> על עסקי שוא ששקרו בנדריהם דדמי לשבוע':",
+   "h": "947b0ab7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"In vain have I struck your children\" (Jeremiah 2:30).</b> – For matters of vanity, that they lied in their vows, which resembles an oath.",
+   "note": ""
+  },
+  "2:6:2:5": {
+   "he": "<b>ולמ\"ד יולדות.</b> מ\"ש בשעת לידה:",
+   "h": "973ed4c4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And according to the one who says \"women giving birth.\"</b> – Why at the time of birth?",
+   "note": ""
+  },
+  "2:6:2:6": {
+   "he": "<b>אלא בשעת סכנה.</b> דריע מזלה:",
+   "h": "b2a7e39b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But at a time of danger.</b> – For her fortune is bad.",
+   "note": ""
+  },
+  "2:6:3:1": {
+   "he": "<b>ב\"ד של מעלה יושבי'.</b> ש\"מ שאז יש משמאילים וצריכין בית דין לישב עליהם:",
+   "h": "caf21e61",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The heavenly court sits.</b> – We learn from this that then there are some who incline to the left, and the court needs to sit over them.",
+   "note": ""
+  },
+  "2:6:3:2": {
+   "he": "<b>אינו צריך ליה שמירה.</b> בתמיה והלא לעולם צריך לשמור מעבירה:",
+   "h": "e636c785",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He does not need guarding.</b> – In astonishment: does one not always need to guard [oneself] from transgression?",
+   "note": ""
+  },
+  "2:6:3:3": {
+   "he": "<b>אלא מכאן שהשטן כו'.</b> ופי' מכל דבר מכל דבור שאל יפתח פיו לשטן בעת ההוא שאולי יכול לו לפי שהוא מקטרג אז:",
+   "h": "a70cef1f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But from here, that Satan, etc.</b> – And he explains \"from every thing\" as \"from every word\": that he should not open his mouth to Satan at that time, for perhaps he can prevail over him, since he accuses then.",
+   "note": ""
+  },
+  "2:6:4:1": {
+   "he": "<b>הא בבית לא.</b> בתמיה מלאך המות מה לי הכא מה לי התם ויעקב לא קאמר אלא פן יקראנו אסון משמע מיתה טבעית:",
+   "h": "dd753000",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But in the house, no?</b> – In astonishment: the Angel of Death – what difference does it make to me here or there? And Jacob said only \"lest harm befall him\" (Genesis 42:4), which implies a natural death.",
+   "note": ""
+  },
+  "2:6:5:1": {
+   "he": "<b>ונאצה היום הזה.</b> וסיפא דקרא כי באו בנים עד משבר וכח אין ללידה:",
+   "h": "18b01107",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And contempt is this day\" (Isaiah 37:3).</b> – And the end of the verse: \"for children have come to the birth-stool, and there is no strength to give birth.\"",
+   "note": ""
+  },
+  "2:6:5:2": {
+   "he": "<b>הא יום אחר לא.</b> בתמיה היום הזה והלא בכל יום אם באו עד משבר יום צרה הוא א\"נ למה קראו יום צרה הא עדיין לא נעשה דבר:",
+   "h": "688aa6b8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But another day, no?</b> – In astonishment: \"this day\"? On every day, if they came to the birth-stool, it is a day of distress. Alternatively: why did he call it a day of distress, when nothing has yet been done?",
+   "note": ""
+  },
+  "2:6:5:3": {
+   "he": "<b>אלא שאין השטן מקטרג כו'.</b> לכך קאמר שהיום הזה מוכן לצרה אחרת כיון שהוא שעת סכנה:",
+   "h": "4cd615a9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But that Satan accuses, etc.</b> – Therefore he says that \"this day\" is ready for another distress, since it is a time of danger.",
+   "note": ""
+  },
+  "2:6:6:1": {
+   "he": "<b>יצא צדיק אין כתיב כאן.</b> דבהשפטו משמע בשעת משפטו יצא רשע המלמד קטגוריא משם וכיון דדוד מילט קא לייט לשונאו הל\"ל יצא צדיק המלמד עליו סנגוריא:",
+   "h": "bf13b87d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Let him go out righteous\" is not written here.</b> – For \"when he is judged\" (Psalms 109:7) implies: at the time of his judgment let the wicked one go out, who teaches accusation from there. And since David was cursing his enemy, he should have said \"let the righteous one go out,\" who teaches defense for him.",
+   "note": ""
+  },
+  "2:6:6:2": {
+   "he": "<b>אלא מכאן שאין כו'.</b> וה\"ק בהשפטו יצא רשע והוא המלאך הרע יצא ממקומו ללמד עליו קטגוריא:",
+   "h": "fce6589b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But from here, that [Satan] does not, etc.</b> – And this is what it means: \"when he is judged, let the wicked one go out\" – that is the evil angel – let him go out from his place to teach accusation against him.",
+   "note": ""
+  },
+  "2:6:7:1": {
+   "he": "<b>נסר שהוא נתון מגג לגג.</b> השני שהן בשני צידי רה\"ר:",
+   "h": "6cb91515",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A board that is placed from roof to roof.</b> – The second, which are on two sides of the public domain.",
+   "note": ""
+  },
+  "2:6:7:2": {
+   "he": "<b>לעבור עליו מזה לזה.</b> אפי' רחב הרבה לא יעבור עליו:",
+   "h": "6977c0df",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To cross on it from this one to that one.</b> – Even if it is very wide, he should not cross on it.",
+   "note": ""
+  },
+  "2:6:7:3": {
+   "he": "<b>למה.</b> הלא כשהוא רחב כמה יכול לעבור עליו בטוב:",
+   "h": "3889f99e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Why?</b> – When it is quite wide, he can cross on it well.",
+   "note": ""
+  },
+  "2:6:7:4": {
+   "he": "<b>אלא שאין השטן וכו'.</b> ואם יהיה נסר רעוע ודאי מקום סכנה הוא ליפול גם המקום מוכן לסכנה אף על גב דעכשיו אין חשש סכנה לכך לא יעבור עליו והיינו כעין גשר האמור בבבלי:",
+   "h": "2c7899ff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But that Satan does not, etc.</b> – And if the board were shaky, it is certainly a place of danger to fall; also the place is ready for danger, even though now there is no fear of danger. Therefore he should not cross on it. And this is like the bridge mentioned in the Bavli.",
+   "note": ""
+  },
+  "2:6:8:1": {
+   "he": "<b>דניסטוס שלו.</b> מלוה שלו בלשון יו\"ן נקרא מלוה דניסטוס שרשאי לנוגשו תמיד:",
+   "h": "389ff875",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His <i>danistos</i>.</b> – His creditor; in Greek a creditor is called <i>danistes</i>, who is entitled to press him at all times.",
+   "note": ""
+  },
+  "2:6:8:2": {
+   "he": "<b>ישי מות עלימו.</b> עושה המות נושה עליו למה מפני שרעות במגורם שהיו רעועות הדירות שבקרבם ויקטרגם השטן שיפלו עליהם וירדו שאול חיים:",
+   "h": "9565921c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Let death come upon them by surprise (<i>yashi</i>)\" (Psalms 55:16).</b> – Death is a creditor upon them. Why? Because \"evil is in their dwelling\": the dwellings in their midst were shaky, and Satan will accuse them that they fall on them, and they go down alive to Sheol.",
+   "note": ""
+  },
+  "2:6:9:1": {
+   "he": "<b>בשלשה מקומות השטן מצוי לקטרג.</b> יותר מבשאר מקום סכנה:",
+   "h": "3d0bfa8c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In three places Satan is found to accuse.</b> – More than in another place of danger.",
+   "note": ""
+  },
+  "2:6:9:2": {
+   "he": "<b>לעצמו.</b> לבדו:",
+   "h": "05b531a2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>By himself.</b> – Alone.",
+   "note": ""
+  },
+  "2:6:9:3": {
+   "he": "<b>הנותן בים דרך.</b> שהקב\"ה צוה עלהים שיניח בני אדם לעבור בו:",
+   "h": "66f4d1b2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Who makes a way in the sea\" (Isaiah 43:16).</b> – For the Holy One, blessed be He, commanded the sea to let people pass through it.",
+   "note": ""
+  },
+  "2:6:9:4": {
+   "he": "<b>מיד היה מת.</b> מן גלי הים שהיו מכסים עליו:",
+   "h": "189ed9e7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He would have died at once.</b> – From the waves of the sea that would cover him.",
+   "note": ""
+  },
+  "2:6:9:5": {
+   "he": "<b>ורבנן אמרי וכו'.</b> משום דקשיא להו אם בים הגדול יש דרך מכ\"ש במים עזים שהם הנהרות יש דרך ולמה קאמר נתיבה דמשמע שהוא מקום צר לכך מפרשי לקרא דזמנים חלוקים יש:",
+   "h": "e520bd33",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Rabbis say, etc.</b> – Because it is difficult for them: if in the great sea there is a way, all the more so in \"mighty waters,\" which are the rivers, there is a way; and why does it say \"a path,\" which implies that it is a narrow place? Therefore they explain the verse, that there are different seasons.",
+   "note": ""
+  },
+  "2:6:9:6": {
+   "he": "<b>מן החג ועד החנוכה.</b> אפי' בנהרות אין שם אלא נתיבה מפני הרוחות ואין שם דרך ובים הגדול ששם שולטין הרוחות ביותר אפי' נתיבה ליכא כנ\"ל ודלא כי\"מ:",
+   "h": "d6e26cfd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From the Festival until Ḥanukkah.</b> – Even in the rivers there is only a path, because of the winds, and there is no way there; and in the great sea, where the winds rule most, there is not even a path. So it seems to me, and not like some commentators.",
+   "note": ""
+  },
+  "2:6:9:7": {
+   "he": "<b>עובדא היה באסיא.</b> מעשה היה במדינת אסיא באדם אחד ששמו אחא רצה לעבור בים הגדול בין חג לחנוכה:",
+   "h": "34ab6c98",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There was an incident in Asia.</b> – An incident happened in the province of Asia with a man whose name was Aḥa, who wanted to cross the great sea between the Festival and Ḥanukkah.",
+   "note": ""
+  },
+  "2:6:9:8": {
+   "he": "<b>חמתיה וכו'.</b> ראתה אותו מטרונא אחת אמרה ליה כעת הזאת מפרשין בים:",
+   "h": "a4e28c8a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She saw him, etc.</b> – A certain noblewoman saw him and said to him: at this time do people set sail on the sea?",
+   "note": ""
+  },
+  "2:6:9:9": {
+   "he": "<b>איתחמי ליה אבוי.</b> איתחזי ליה אביו בחלום וא\"ל שימות בלא קבורה כלו' שבים יפול וימות:",
+   "h": "e85fada3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His father appeared to him.</b> – His father appeared to him in a dream and told him that he would die without burial; that is, that he would fall into the sea and die.",
+   "note": ""
+  },
+  "2:6:9:10": {
+   "he": "ולא שמע לא למטרוניתא ולא לחלום ואזל בים כיון שלדבר מצוה הלך:",
+   "h": "36706896",
+   "temple": "",
+   "note_required": false,
+   "en": "And he listened neither to the noblewoman nor to the dream, and went on the sea, since he went for the sake of a commandment.",
+   "note": ""
+  },
+  "2:6:9:11": {
+   "he": "<b>הוה פריש.</b> דרכו היה לפרוש בים:",
+   "h": "3fc26e20",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He used to set sail.</b> – His way was to set sail on the sea.",
+   "note": ""
+  },
+  "2:6:9:12": {
+   "he": "<b>אמר לאחוי.</b> לר\"ח בר בא שיתפלל עליו שלא יטבע בים:",
+   "h": "98fb0773",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to his brother.</b> – To Rabbi Ḥiyya bar Ba, that he should pray for him that he not drown in the sea.",
+   "note": ""
+  },
+  "2:6:9:13": {
+   "he": "<b>א\"ל אין.</b> כלומר אמת שאתפלל עליך אלא כיון שאתה רואה שהציבור מתפללין על המטר דהיינו לאחר החג שאומרים משיב הרוח ומוריד הגשם:",
+   "h": "5cff32ee",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: yes.</b> – That is, it is true that I will pray for you; but once you see that the congregation prays for rain – that is, after the Festival, when they say \"who causes the wind to blow and the rain to fall\" –",
+   "note": ""
+  },
+  "2:6:9:14": {
+   "he": "<b>לא תתרחיץ.</b> לא תסמוך על תפלתי כי תפלת הרבים נשמעת ביותר:",
+   "h": "0310d058",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Do not rely.</b> – Do not rely on my prayer, for the prayer of the many is heard more.",
+   "note": ""
+  },
+  "2:6:9:15": {
+   "he": "<b>הא וכו'.</b> סימנא יהיב ליה משאתה קושר לולבך דהיינו ערב החג אתה צריך לקשור רגלך מלפרוש בים:",
+   "h": "1ea2180d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This, etc.</b> – He gave him a sign: once you tie your lulav – that is, the eve of the Festival – you must tie your foot from setting sail on the sea.",
+   "note": ""
+  },
+  "2:6:10:1": {
+   "he": "<b>אדה\"ר דמו של עולם דכתיב ואד וגו'.</b> וה\"פ דקרא וכל שיח השדה טרם יהיה בארץ וגו' כי לא המטיר ה' על הארץ ואדם אין על הארץ שמכיר בטובת הגשמים ויבא האדם ויתפלל עליהן גם איד לא עלה מן הארץ כשאין שם אדם אך כשיצר ה' את האדם אז ירדו גשמים וצמחו האילנות והדשאים הרי כמו שהדם נפש כל בשר אף האדם דמו של עולם בסיבת הגשם והי\"מ פי' בזה פירוש דחוק ע\"ש:",
+   "h": "31d37310",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The first man is the blood of the world, as it is written, \"and a mist,\" etc. (Genesis 2:6).</b> – And this is the explanation of the verse: \"and no shrub of the field was yet in the earth,\" etc., \"for the Lord had not caused it to rain upon the earth, and there was no man\" (Genesis 2:5) on the earth who would recognize the goodness of the rains and come and pray for them; also no mist went up from the earth while there was no man there. But when the Lord formed the man, then rains fell and the trees and grasses sprouted. So, just as the blood is the life of all flesh, so man is the blood of the world, through the cause of the rain. And some commentators explained this with a forced explanation; see there.",
+   "note": ""
+  },
+  "2:6:10:2": {
+   "he": "<b>מצות נדה.</b> שהרי מסר הכתוב לה דכתיב וספרה לה לעצמה ובשאר המצות והאיסורין אין הנשים נאמנות ואין אדם נאמן ע\"י עצמו אבל מצות נדה הטיל הכתוב עלה שתהא נאמנת לבעלה ללמדך לפי שעל ידה נאבד דמו של בעלה:",
+   "h": "1945fc02",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The commandment of the menstruant.</b> – For Scripture entrusted it to her, as it is written, \"and she shall count for herself\" (Leviticus 15:28). And in other commandments and prohibitions women are not trusted, and a person is not trusted about himself; but the commandment of the menstruant Scripture placed on her, that she should be trusted by her husband, to teach you that because through her the blood of her husband was lost.",
+   "note": ""
+  },
+  "2:6:11:1": {
+   "he": "<b>עפר.</b> משובח מן האדמה מתחת המזבח דכתיב מזבח אדמה וגו' שמשם הושתת כל עולם:",
+   "h": "e47a08e9",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Dust.</b> – Choice [dust] from the ground, from beneath the altar, as it is written, \"an altar of earth,\" etc. (Exodus 20:21), for from there the whole world was founded.",
+   "note": "Korban HaEdah follows the tradition that Adam was formed from the earth of the place where the altar would stand. The Torah commands, \"an altar of earth you shall make for Me\" (Exodus 20:21), and the outer altar of the Temple was a solid mass of earth and stones encased by its walls (Mishnah Middot 3:1–4). Tradition identifies its site on Mount Moriah as the place from which the world was founded and the place of the binding of Isaac (compare Genesis Rabbah 14:8). Adam, made from the dust of the place of atonement, is thus compared to ḥallah, the first portion separated from the dough and given to the priest."
+  },
+  "2:6:11:2": {
+   "he": "<b>מקשקשת העיסה במים.</b> ממחה העיסה במים מיד מפרשה החלה אף הקב\"ה גבל האדם במי שיתין:",
+   "h": "de7b284f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She mixes the dough with water.</b> – She dissolves the dough with water; immediately she separates the ḥallah. So too the Holy One, blessed be He, kneaded man with the water of the foundations (<i>shitin</i>).",
+   "note": ""
+  },
+  "2:6:12:1": {
+   "he": "<b>לפיכך מסרו מצות נר לאשה.</b> דכתיב נר אלקים נשמת אדם חופש כל חדרי בטן והיינו שחופש האשה בזמן שנפתחים חדרי בטנה והיינו בשעת לידה:",
+   "h": "0d042f52",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Therefore they entrusted the commandment of the lamp to the woman.</b> – For it is written, \"The lamp of God is the soul of man, searching all the chambers of the belly\" (Proverbs 20:27); and that is that He searches the woman at the time when the chambers of her belly are opened, and that is at the time of giving birth.",
+   "note": ""
+  },
+  "2:6:12:2": {
+   "he": "<b>דבקי מיתה.</b> שמדבקין ומקרבין מיתתן לפני זמנן כמאן דאמר לעיל דתני ילדות:",
+   "h": "bf1daf28",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Those that cleave to death.</b> – That cleave and bring near their death before their time, according to the one who says above that one teaches \"young women.\"",
+   "note": ""
+  },
+  "2:6:12:3": {
+   "he": "<b>ושלשתן נמסרו לאשה.</b> שתעסוק בו ותיענש עליה:",
+   "h": "4dd0b2e4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And all three of them were entrusted to the woman.</b> – That she should occupy herself with it and be punished for it.",
+   "note": ""
+  }
+ },
+ "review": {}
+}
