@@ -1,0 +1,595 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 7,
+ "teil": 7,
+ "template": {
+  "stand": "2de04b98",
+  "created": "2026-12-23",
+  "halakhot": [
+   "7:2"
+  ],
+  "comments": 71,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "7:2:25:1": {
+   "he": "<b>הדא איתתא.</b> האי איתתא שהיא מערבת החיטים כדי שיצא מהן הפסולת הדק חייבת משום מרקד:",
+   "h": "6dd996dc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This woman.</b> – This woman who mixes the wheat so that the fine refuse will come out of it is liable because of sifting.",
+   "note": ""
+  },
+  "7:2:25:2": {
+   "he": "<b>כד מפרכייא בראשייא.</b> כשהיא מפרכת אותן בראשין שלהן שהן נפרכין במישוש היד חייבת משום דש דבזה מסירה הקליפה וכבר אמרנו כל שבקליפה משום דש:",
+   "h": "344673cc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When she crumbles [them] at their tops.</b> – When she crumbles them at their tops, which are crumbled by the touch of the hand, she is liable because of threshing; for through this she removes the husk, and we have already said that whatever is in the husk is because of threshing.",
+   "note": ""
+  },
+  "7:2:25:3": {
+   "he": "<b>כד מתברא בצדדיא.</b> כשהיא שוברת הצדדים של החיטים דהיינו להסיר הפסולת שדבוק בצד החיטים חייבת משום בורר שמבררת האוכל מתוך הפסולת:",
+   "h": "9abcafba",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When she breaks [them] at the sides.</b> – When she breaks the sides of the wheat, that is, to remove the refuse that sticks to the side of the wheat, she is liable because of selecting, for she selects the food from among the refuse.",
+   "note": ""
+  },
+  "7:2:25:4": {
+   "he": "<b>כד מספייא.</b> כשהיא מוספת לכתוש חייבת משום טוחן:",
+   "h": "7d3ab455",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When she adds.</b> – When she adds to pound, she is liable because of grinding.",
+   "note": ""
+  },
+  "7:2:25:5": {
+   "he": "<b>כד מנפייא.</b> כשהיא מנפה בידיה חייבת משום זורה דמפרשת אוכל מן הפסולת:",
+   "h": "566e4750",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When she sifts.</b> – When she sifts with her hands, she is liable because of winnowing, for she separates food from the refuse.",
+   "note": ""
+  },
+  "7:2:26:1": {
+   "he": "<b>ההן כיתנייא בקופנא.</b> האי מאן דמכה במרה על הפשתן שיצא מתוך הקליפה:",
+   "h": "ed105c41",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This flax with the <i>qufna</i>.</b> – Whoever strikes the flax with a hoe so that it comes out of the husk.",
+   "note": ""
+  },
+  "7:2:26:2": {
+   "he": "<b>ה\"ג במערוכה.</b> והוא עץ ארכו אמה ומודדין בו הרקיקין:",
+   "h": "c405279f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"with the <i>ma'arukhah</i>.\"</b> – And it is a wood a cubit long with which they measure the wafers.",
+   "note": ""
+  },
+  "7:2:26:3": {
+   "he": "<b>משום טוחן.</b> שהוא כבד וטוחן הזרע פשתן:",
+   "h": "539589d0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of grinding.</b> – For it is heavy and grinds the flax seed.",
+   "note": ""
+  },
+  "7:2:26:4": {
+   "he": "<b>באפסטיתה.</b> שם כלי מנוקב:",
+   "h": "00821bd7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With the <i>afastitah</i>.</b> – The name of a perforated vessel.",
+   "note": ""
+  },
+  "7:2:26:5": {
+   "he": "<b>בכף.</b> אם נוטלו בכף והיא בורר הזרע מן הדק:",
+   "h": "d3ad40b3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With the palm.</b> – If he takes it with the palm, and it selects the seed from the fine [chaff].",
+   "note": ""
+  },
+  "7:2:26:6": {
+   "he": "<b>כד מפלוג.</b> כשהוא מחלק הפשתן ומפזרו חייב משום מנפץ:",
+   "h": "867e754b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he divides.</b> – When he divides the flax and scatters it, he is liable because of combing.",
+   "note": ""
+  },
+  "7:2:26:7": {
+   "he": "<b>כד מתלש.</b> כשתולש הגבעולים זה מזה חייב משום מחתך:",
+   "h": "6c22b756",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he plucks.</b> – When he plucks the stalks from one another, he is liable because of cutting.",
+   "note": ""
+  },
+  "7:2:27:1": {
+   "he": "<b>ההן דשחק תומא.</b> התי דכותש שום:",
+   "h": "801bcee9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who crushes garlic.</b> – This one who pounds garlic:",
+   "note": ""
+  },
+  "7:2:27:2": {
+   "he": "<b>כד מפרך בראשייא.</b> שמפרר הראשים של השומים:",
+   "h": "95ff9ff5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he crumbles at the tops.</b> – That he crumbles the tops of the garlic.",
+   "note": ""
+  },
+  "7:2:27:3": {
+   "he": "<b>חייב משום דש.</b> כדאמרינן לעיל גבי חיטין:",
+   "h": "537260c3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is liable because of threshing.</b> – As we said above regarding wheat.",
+   "note": ""
+  },
+  "7:2:27:4": {
+   "he": "<b>כד מברר בקלופייתה.</b> כשנוטל את השומים מתוך הקליפות:",
+   "h": "30ad405a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he selects from its peels.</b> – When he takes the garlic out of the peels.",
+   "note": ""
+  },
+  "7:2:27:5": {
+   "he": "<b>כד שחיק השומים במדוכה.</b> חייב משום טוחן:",
+   "h": "45f0a508",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he crushes the garlic in a mortar.</b> – He is liable because of grinding.",
+   "note": ""
+  },
+  "7:2:27:6": {
+   "he": "ה\"ג כד יהיב משקין משום לש:",
+   "h": "3b3ca9b4",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"When he puts liquids – because of kneading.\"",
+   "note": ""
+  },
+  "7:2:28:1": {
+   "he": "<b>ההן סיקורא.</b> האי סיקורא והוא הרך שסביב קליפה שבאילנות שהבנאים נותנים בין האבנים כשמניחים אותם במים כדי לחזק האבנים גם כדי למלאות הנקבים הקטנים וכן עושין בזמנינו:",
+   "h": "2e88eedb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This <i>siqura</i>.</b> – This <i>siqura</i>: it is the soft [material] around the bark of trees, which builders put between the stones when they set them in water, in order to strengthen the stones and also to fill the small holes; and so they do in our time.",
+   "note": ""
+  },
+  "7:2:28:2": {
+   "he": "<b>כד מובחר בגררי' בקלופיתיה.</b> כשהוא בוחר ומתחיל לגרר הקליפות והוא העץ שבקליפה שאין צריך לו חייב משום בורר:",
+   "h": "4b8a5779",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he selects with the scraper from its peels.</b> – When he selects and begins to scrape the bark, which is the wood in the bark that he does not need: he is liable because of selecting.",
+   "note": ""
+  },
+  "7:2:28:3": {
+   "he": "<b>כד מכתת במרגזייה.</b> כשהיא כותת הרך הזה שיהא רך ממש חייב משום דש לפי שהוא בקליפה:",
+   "h": "9036116d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he crushes with the <i>margazyah</i>.</b> – When he crushes this soft [material] so that it is truly soft: he is liable because of threshing, for it is in a husk.",
+   "note": ""
+  },
+  "7:2:28:4": {
+   "he": "<b>כד משקע באנטרין.</b> הוא התחלת בניין המערה ובלע\"ז נקרא התחלה אנטר\"ע חייב משום בונה:",
+   "h": "75626e93",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he sinks [it] into the <i>anṭarin</i>.</b> – It is the beginning of building the cave, and in the vernacular the beginning is called <i>entre</i>: he is liable because of building.",
+   "note": ""
+  },
+  "7:2:28:5": {
+   "he": "<b>כד מקטע בגומא.</b> כשהוא חותך מה שהוא נותר בהגומא נמצא שהוא תולש זה מזה וחייב משום מחתך:",
+   "h": "2f7a0cbf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he cuts off in the hollow.</b> – When he cuts what remains in the hollow, it turns out that he plucks this from that, and he is liable because of cutting.",
+   "note": ""
+  },
+  "7:2:29:1": {
+   "he": "<b>אם לגופן.</b> לאכול הדגים סחטן ממשקה הצף עליהן והנבלע בהן (מותר לכתחילה) דלאו מפרק הוא הואיל ולאו למשקה הוא צריך:",
+   "h": "cef14657",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If for themselves.</b> – If he squeezed the fish in order to eat them, from the liquid that floats on them and that is absorbed in them, (it is permitted in the first place;) for it is not extracting, since he does not need the liquid.",
+   "note": ""
+  },
+  "7:2:29:2": {
+   "he": "<b>ואם להוציא ציר.</b> שהוא צריך למימיו חייב חטאת:",
+   "h": "8161c953",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if to bring out brine.</b> – That he needs their water: he is liable to a sin offering.",
+   "note": ""
+  },
+  "7:2:29:3": {
+   "he": "ה\"ג רב אמר כבשים וכו':",
+   "h": "8c7183a4",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"Rav said: pickled [vegetables],\" etc.",
+   "note": ""
+  },
+  "7:2:29:4": {
+   "he": "<b>כבשים.</b> ירק חי כבוש ביין וחומץ:",
+   "h": "04eb8f08",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Pickled [vegetables].</b> – Raw vegetables pickled in wine and vinegar.",
+   "note": ""
+  },
+  "7:2:29:5": {
+   "he": "<b>למימיהן אסור.</b> דגזרינן אטו זיתים וענבים אבל אין בו חיוב חטאת שאין המשקה הזה מן הכבשין עצמן שגדל בתוכן:",
+   "h": "944902b9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For their water it is forbidden.</b> – For we decree because of olives and grapes; but there is no liability to a sin offering in it, for this liquid is not from the pickled vegetables themselves, growing within them.",
+   "note": ""
+  },
+  "7:2:29:6": {
+   "he": "<b>שלקות.</b> אפילו למימיהן לאו משקה נינהו אלא אוכל:",
+   "h": "ddd85b59",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Boiled [vegetables].</b> – Even for their water, they are not liquid but food.",
+   "note": ""
+  },
+  "7:2:29:7": {
+   "he": "<b>א\"ל ר' מנא למה.</b> כלומר במה פליג רב על ר\"י הא לתרווייהו לגופן מותר למימיהן אסור:",
+   "h": "350cd080",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Mana said to him: why?</b> – That is, in what does Rav disagree with Rabbi Yoḥanan? For according to both of them, for themselves it is permitted, for their water it is forbidden.",
+   "note": ""
+  },
+  "7:2:29:8": {
+   "he": "<b>ומשני דההן וכו'.</b> דרב אמר אסור למימיהן ור\"י מחייב חטאת ולגופן אמר רב מותר לכתחלה משמע ור\"י אמר פטור משמע אבל אסור:",
+   "h": "36256acb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: for this one, etc.</b> – For Rav said \"forbidden for their water,\" and Rabbi Yoḥanan makes him liable to a sin offering. And \"for themselves\" Rav said \"permitted,\" which implies in the first place; and Rabbi Yoḥanan said \"exempt,\" which implies: but forbidden.",
+   "note": ""
+  },
+  "7:2:30:1": {
+   "he": "<b>אם להוציא שורפו.</b> להוציא השרף שבתוכו שרי:",
+   "h": "d8defa69",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If to bring out its sap.</b> – To bring out the sap that is in it is permitted.",
+   "note": ""
+  },
+  "7:2:30:2": {
+   "he": "צנון מותר להניחו במלח ובלבד שלא ישהנו בתוכו זמן רב דנראה כמטמינו לחול א\"נ דדמיא למעבד:",
+   "h": "7dd6e8f4",
+   "temple": "",
+   "note_required": false,
+   "en": "A radish – it is permitted to put it in salt, provided he does not leave it in it a long time; for it looks as if he stores it for a weekday. Alternatively, because it resembles tanning.",
+   "note": ""
+  },
+  "7:2:30:3": {
+   "he": "<b>כליו מבית האומן לובשן.</b> כשמביאין לו כליו מבית האומן בשבת ואינו חושש שמא נגמרו בשבת ל\"א אסיפא דמותר ללובשן בשבת פעם ראשונה אף על גב שאינו יודע אם הם כמדתו ויוכל להיות שיהיו נקרעים ע\"י לבישתו אפ\"ה שרי ואיידי דמייתי כמה הלכות דאמר רבי זעירא בשם רב הונא מייתי נמי להנך הכא:",
+   "h": "7d60bfeb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His garments from the craftsman's house – he puts them on.</b> – When they bring him his garments from the craftsman's house on Shabbat, and he is not concerned lest they were finished on Shabbat. Another version: it refers to the last clause, that it is permitted to put them on on Shabbat for the first time, even though he does not know whether they are his measure, and it may be that they will be torn by his putting them on; even so it is permitted. And since he brings several laws that Rabbi Ze'ira said in the name of Rav Huna, he brings these here too.",
+   "note": ""
+  },
+  "7:2:30:4": {
+   "he": "<b>נסתבכו בגדיו בקוצים.</b> אם נתלו בגדיו בקוצים בשבת:",
+   "h": "b9671eb2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His garments became entangled in thorns.</b> – If his garments got caught in thorns on Shabbat:",
+   "note": ""
+  },
+  "7:2:30:5": {
+   "he": "<b>מפשרן וכו'.</b> מסלקן משם בצנעה שלא יראה אדם שנראה כמתקן:",
+   "h": "be6b4b75",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He loosens them, etc.</b> – He removes them from there in private, so that no one should see, for it looks like repairing.",
+   "note": ""
+  },
+  "7:2:30:6": {
+   "he": "<b>ובלבד שלא יקרע בגדיו.</b> בעת סילוקן:",
+   "h": "1df11d1a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided that he does not tear his garments.</b> – At the time of removing them.",
+   "note": ""
+  },
+  "7:2:30:7": {
+   "he": "ה\"ג נפל טיט על בגדיו:",
+   "h": "39a14ff1",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"Mud fell on his garments.\"",
+   "note": ""
+  },
+  "7:2:30:8": {
+   "he": "<b>ובלבד שלא יכסכסו.</b> שלא ישפשף דדמי לכיבוס:",
+   "h": "3c95c95a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided that he does not rub.</b> – That he should not rub [it], for it resembles laundering.",
+   "note": ""
+  },
+  "7:2:30:9": {
+   "he": "<b>ההן ננער.</b> הא דמות' לנער הבגדים ולקפלן דוקא באדם א' אבל בשלשה בני אדם אסור:",
+   "h": "39a3445e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one shakes out.</b> – What is permitted, to shake out the garments and to fold them, is specifically with one person; but with three people it is forbidden.",
+   "note": ""
+  },
+  "7:2:30:10": {
+   "he": "<b>ובתרתיי צריכה.</b> ובשני בני אדם מיבעיא לן אי שרי או לא:",
+   "h": "658fb4b7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And with two it is a question.</b> – And with two people it is a question for us whether it is permitted or not.",
+   "note": ""
+  },
+  "7:2:30:11": {
+   "he": "<b>ההן דסחי.</b> האי מאן דרחץ אם מותר להסתפג בבגדים ואיך יעשה במים שבשערות שלא יסחוט:",
+   "h": "03479419",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who bathes.</b> – Whoever bathed: whether it is permitted to dry himself with garments, and how he should do with the water in the hair so that he does not squeeze.",
+   "note": ""
+  },
+  "7:2:30:12": {
+   "he": "<b>הכין שרי והכין אסור.</b> כלומר הכי שרי להסתפג כל גופו בבת אחת שלא יבא לידי סחיטה והכי אסור להסתפג אבר אבר:",
+   "h": "0892d988",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So is permitted and so is forbidden.</b> – That is, so it is permitted to dry his whole body at once, so that he does not come to squeezing; and so it is forbidden, to dry limb by limb.",
+   "note": ""
+  },
+  "7:2:30:13": {
+   "he": "<b>ר\"א בר זמינ'.</b> נכנס לרחוץ עם ר\"ז ולא הניחו להסתפג כלל משום סחיטה:",
+   "h": "5d544689",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Abba bar Zemina.</b> – Entered to bathe with Rabbi Ze'ira, and he did not let him dry himself at all, because of squeezing.",
+   "note": ""
+  },
+  "7:2:31:1": {
+   "he": "<b>מנערה שרי.</b> מותר לנער המים שעל בגדיו:",
+   "h": "1b2a0c29",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Shaking it out is permitted.</b> – It is permitted to shake out the water that is on his garments.",
+   "note": ""
+  },
+  "7:2:31:2": {
+   "he": "<b>וממחקה אסור.</b> לנגבה ביד או בבגד אסור:",
+   "h": "71a1a331",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And rubbing it is forbidden.</b> – To dry it with the hand or with a garment is forbidden.",
+   "note": ""
+  },
+  "7:2:31:3": {
+   "he": "<b>וחרנה.</b> ואידך מחליף לנער אסור דמיחזי כמכבס ולמחקה שרי ולא חייש לסחיטה:",
+   "h": "88f9c0a3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the other.</b> – And the other reverses: shaking out is forbidden, for it looks like laundering; and rubbing it is permitted, and he is not concerned about squeezing.",
+   "note": ""
+  },
+  "7:2:32:1": {
+   "he": "ואינו חושש שמא יבוא לידי סחיטה או משום כבוס:",
+   "h": "1b53d8e6",
+   "temple": "",
+   "note_required": false,
+   "en": "And he is not concerned lest he come to squeezing or because of laundering.",
+   "note": ""
+  },
+  "7:2:32:2": {
+   "he": "<b>רוקק ושף.</b> הרוק ברגלו שלא יהא נראה ולא אמרינן דלמא אתי לאשוויי גומות:",
+   "h": "1c7b983c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He spits and rubs.</b> – The spittle with his foot, so that it will not be seen; and we do not say \"lest he come to level holes.\"",
+   "note": ""
+  },
+  "7:2:32:3": {
+   "he": "<b>בשאין שם פסיפס.</b> הוא רצפת אבנים אבל כשהקרקע מרוצף מותר לשפשף אפילו בשבת דליכא למיחש למידי:",
+   "h": "5a85b286",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Where there is no mosaic.</b> – It is a floor of stones; but when the ground is paved, it is permitted to rub even on Shabbat, for there is nothing to be concerned about.",
+   "note": ""
+  },
+  "7:2:32:4": {
+   "he": "<b>וכל דבר שהוא מחוסר לרוח.</b> פי' שהרוח מחסרו ומפררו לחלקים דקים חייב משום זורה:",
+   "h": "caf578bd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And anything that is diminished by the wind.</b> – Explanation: that the wind diminishes it and crumbles it into fine parts: he is liable because of winnowing.",
+   "note": ""
+  },
+  "7:2:33:1": {
+   "he": "<b>ואינו מתחייב.</b> שעדיין צרורות בכרי ולא הועיל כלום בברירתו:",
+   "h": "d8b7a36b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he does not become liable.</b> – For there are still pebbles in the heap, and he accomplished nothing by his selecting.",
+   "note": ""
+  },
+  "7:2:33:2": {
+   "he": "<b>היך עבידה.</b> היכי דמי:",
+   "h": "cf6fecbc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How is it done?</b> – How is it?",
+   "note": ""
+  },
+  "7:2:34:1": {
+   "he": "<b>רבי יונה בעי.</b> עיקרה במסכת ביצה פ\"ק אהא דתנן בית שמאי אומרים בורר אוכל ואוכל ובה\"א בורר כדרכו ואוכל ועלה בעי ר\"י אם עשה כן בשבת שבירר אוכל ואכל לב\"ש אם מחייב עליה חטאת או לא:",
+   "h": "53926c80",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yonah asked.</b> – Its main place is in tractate Beitzah, chapter one, on what we learned: \"Beit Shammai say: he selects food and eats; and Beit Hillel say: he selects in his usual manner and eats.\" And about it Rabbi Yonah asked: if he did so on Shabbat, that he selected food and ate, according to Beit Shammai, is he liable to a sin offering for it or not?",
+   "note": ""
+  },
+  "7:2:34:2": {
+   "he": "<b>ולמה לא.</b> יהא חייב חטאת ואלו עשה בשבת כמו שמתירין ב\"ה בי\"ט דהיינו ברירה כדרכו מי לא חייב חטאת ה\"ה לב\"ש אע\"ג דמתירן בי\"ט בשבת חייב חטאת ל\"א ה\"פ ולמה לא מיבעיא לך אלו עשה כן לדעת ב\"ה בשבת שמא אינו חייב אם בירר כדרכו בשבת לב\"ה בתמיה דודאי חייב א\"כ אין למילף שבת מי\"ט ותבעי לך נמי אם בירר אוכל ואכל מהו שיהא חייב חטאת לדעת ב\"ה:",
+   "h": "47413eb1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And why not?</b> – Let him be liable to a sin offering. And if he did on Shabbat as Beit Hillel permit on a festival, that is, selecting in his usual manner – would he not be liable to a sin offering? So too according to Beit Shammai: even though they permit it on a festival, on Shabbat he is liable to a sin offering. Another version: this is the explanation: and why is it not a question for you if he did so according to the view of Beit Hillel on Shabbat – perhaps he is not liable if he selected in his usual manner on Shabbat according to Beit Hillel? In wonder; for certainly he is liable. If so, one should not learn Shabbat from a festival; and ask also, if he selected food and ate, whether he is liable to a sin offering according to the view of Beit Hillel.",
+   "note": ""
+  },
+  "7:2:34:3": {
+   "he": "<b>ה\"ג יאות א\"ר יונה אבא.</b> שרבי יונה היה אביו של רבי מנא ואמר שפיר קאמר אבי דלא מיבעיא ליה אלא לב\"ש ולא לב\"ה:",
+   "h": "aa5fb487",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"My father Rabbi Yonah said well.\"</b> – For Rabbi Yonah was the father of Rabbi Mana, and he said: my father says well, for the question for him is only according to Beit Shammai and not according to Beit Hillel.",
+   "note": ""
+  },
+  "7:2:34:4": {
+   "he": "<b>למה שהותר מכלל ברירה בי\"ט.</b> דמספקא ליה אם סברו ב\"ש דמותר לברור בי\"ט אלא דלכך קאמרו בורר אוכל ואוכל דכל מאי דאפשר לשנוי משנינן הלכך בשבת בכה\"ג חייב או דלמא אפי' בי\"ט אסור לברור ובורר אוכל ואוכל לאו ברירה היא כלל ואפי' בשבת אינו חייב עליה:",
+   "h": "04271773",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because it was permitted from the general category of selecting on a festival.</b> – For it is doubtful to him whether Beit Shammai held that it is permitted to select on a festival, only that therefore they said \"he selects food and eats,\" because whatever can be varied we vary; therefore on Shabbat in such a case he is liable. Or perhaps even on a festival it is forbidden to select, and \"selects food and eats\" is not selecting at all, and even on Shabbat he is not liable for it.",
+   "note": ""
+  },
+  "7:2:35:1": {
+   "he": "<b>חזקיה אמר חייב.</b> דאף באוכל מתוך אוכל שייך ברירה שבורר אותו שאינו חפץ לאכול מתוך אותו מין שרוצה לאכול דאותו מין שאינו חפץ לאכלו עתה חשוב כפסולת לאותו שחפץ בו עתה ודוקא בבורר ומניח פליגו דבבורר לאכול לאלת' לכ\"ע שרי:",
+   "h": "7f91b736",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Ḥizkiyah said: he is liable.</b> – For even with food from among food selecting applies: for he selects what he does not want to eat from among that kind which he wants to eat; for that kind which he does not want to eat now is considered like refuse relative to that which he wants now. And they disagree specifically with one who selects and puts aside; but with one who selects to eat at once, according to everyone it is permitted.",
+   "note": ""
+  },
+  "7:2:35:2": {
+   "he": "<b>בורר ומניח על השלחן.</b> וקשיא לחזקיה:",
+   "h": "c2f8e7c8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He selects and places on the table.</b> – And it is difficult for Ḥizkiyah.",
+   "note": ""
+  },
+  "7:2:35:3": {
+   "he": "<b>תיפתר.</b> הא דתניא בורר ומניח על השלחן היינו שהאורחים אוכלים מיד מה שמניח על השלחן דה\"ל כבורר ואוכל מיד:",
+   "h": "7a9e34af",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Resolve it.</b> – What is taught, \"he selects and places on the table,\" is that the guests eat at once what he places on the table; and it is like one who selects and eats at once.",
+   "note": ""
+  },
+  "7:2:35:4": {
+   "he": "<b>והתני'.</b> בניחותא:",
+   "h": "c4692095",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is taught.</b> – As a statement.",
+   "note": ""
+  },
+  "7:2:35:5": {
+   "he": "<b>ובלבד שלא יברור כל המין.</b> ומ\"ט אלא דכשבורר כל המין ניכר הברירה במין הנשאר וזהו ודאי אסור שהרי אינו אוכלו עתה וה\"ל כבורר ומניח והיינו דחזקי':",
+   "h": "40edb837",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided that he does not select the whole kind.</b> – And what is the reason? Only that when he selects the whole kind, the selecting is noticeable in the kind that remains; and this certainly is forbidden, for he does not eat it now, and it is like one who selects and puts aside. And that is [the view] of Ḥizkiyah.",
+   "note": ""
+  },
+  "7:2:35:6": {
+   "he": "<b>אם עשה כן בשבת.</b> שבירר כל המין חייב:",
+   "h": "6d0cdb7e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If he did so on Shabbat.</b> – That he selected the whole kind: he is liable.",
+   "note": ""
+  },
+  "7:2:35:7": {
+   "he": "<b>ע\"ד דחזקיה.</b> לכך חייב אפי' בירר לאורחין:",
+   "h": "ab5c9096",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to the opinion of Ḥizkiyah.</b> – Therefore he is liable even if he selected for guests.",
+   "note": ""
+  },
+  "7:2:35:8": {
+   "he": "<b>שכן הבורר כדרכו בשבת חייב חטאת.</b> וזה הנשאר כבורר כדרכו הוא וכדפרישית א\"נ ברייתא בי\"ט נשנית וה\"ק לכך אסור אפי' בי\"ט לברור כל המין שכן בשבת חייב חטאת:",
+   "h": "3f94323d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For one who selects in his usual manner on Shabbat is liable to a sin offering.</b> – And this that remains is like one who selects in his usual manner, and as I explained. Alternatively, the baraita was taught about a festival, and it says thus: therefore it is forbidden even on a festival to select the whole kind, for on Shabbat he is liable to a sin offering.",
+   "note": ""
+  },
+  "7:2:35:9": {
+   "he": "<b>שכן הבורר כדרכו במקום אחר.</b> פי' הבורר אוכל מתוך הפסולת חייב לפיכך אם בירר כל המין חייב חטאת א\"נ לפי שבשבת בבורר אוכל מתוך הפסולת חייב חטאת אם בירר כל המין בי\"ט אסור:",
+   "h": "cf40c8ce",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For one who selects in his usual manner to another place.</b> – Explanation: one who selects food from among refuse is liable; therefore, if he selected the whole kind, he is liable to a sin offering. Alternatively, because on Shabbat with one who selects food from among refuse he is liable to a sin offering, if he selected the whole kind on a festival it is forbidden.",
+   "note": ""
+  },
+  "7:2:35:10": {
+   "he": "<b>ע\"ד דחזקיה.</b> דאוסר לברור אפי' אוכל מתוך אוכל ה\"ה אפי' עיגול של דבלה שהוא גדול אסור לברור מתוך שאר עיגולין וכן רמונים אסור לברור זה מתוך זה:",
+   "h": "a79bd15b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to the opinion of Ḥizkiyah.</b> – Who forbids selecting even food from among food: the same applies that even a round of pressed figs, which is large, it is forbidden to select from among other rounds; and likewise pomegranates, it is forbidden to select this one from among that.",
+   "note": ""
+  },
+  "7:2:35:11": {
+   "he": "<b>אין כיני.</b> אם כן היא אפי' בני אדם מתוך בני אדם אסור לברור לדעת חזקי':",
+   "h": "d76d75d7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If it is so.</b> – If it is so, even people from among people it would be forbidden to select according to the view of Ḥizkiyah.",
+   "note": ""
+  },
+  "7:2:35:12": {
+   "he": "<b>מאי כדון.</b> הלכתא מאי כחזקיה או כר\"י:",
+   "h": "45acaaf9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What then?</b> – What is the law: like Ḥizkiyah or like Rabbi Yoḥanan?",
+   "note": ""
+  },
+  "7:2:35:13": {
+   "he": "<b>כל עמא.</b> הכל מודים להא דרב אימי:",
+   "h": "7a0fad6c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All the people.</b> – Everyone agrees with this [case] of Rabbi Immi.",
+   "note": ""
+  },
+  "7:2:35:14": {
+   "he": "<b>דרבי אימי הוה ליה אורחין.</b> הוציא לפניהם תורמיסין עם הפסולת שלהם. ולא ביררם מקודם אמר להו הבו דעתיכם לברור האוכל שלא תאכלו הקיסמים בסוף שהיו הקיסמים מעורבי' עם התורמסים ש\"מ דאסור לברור אוכל מתוך פסולת אפי' לברור ולהניח על השלחן אסור אלא לברור לעצמו ולאכול מיד מותר ומחמיר טפי מחזקיה:",
+   "h": "4721b23e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For Rabbi Immi had guests.</b> – He brought out before them lupines with their refuse and had not selected them beforehand. He said to them: pay attention to select the food, so that you do not eat the sticks at the end; for the sticks were mixed with the lupines. We learn from it that it is forbidden to select food from among refuse; even to select and place on the table is forbidden; but to select for oneself and eat at once is permitted. And he is more stringent than Ḥizkiyah.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

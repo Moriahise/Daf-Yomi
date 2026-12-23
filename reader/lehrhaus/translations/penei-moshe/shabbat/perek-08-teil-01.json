@@ -1,0 +1,966 @@
+{
+ "work": "penei-moshe",
+ "masechet": "shabbat",
+ "perek": 8,
+ "teil": 1,
+ "template": {
+  "stand": "7fcf6ebb",
+  "created": "2026-12-23",
+  "halakhot": [
+   "8:1",
+   "8:2",
+   "8:3",
+   "8:4"
+  ],
+  "comments": 117,
+  "temple_notes": 1,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "8:1:1:1": {
+   "he": "מתני' <b>המוציא יין כדי מזיגת הכוס.</b> של ברכה והוא רובע רביעית יין חי שאם ימזוג אותו בשלשה חלקים מים כדרך שממזגין ליינות החזקים יעמידנו על רביעית והוא ביצה ומחצה וזהו שיעור כוס של ברכת המזון וקידוש:",
+   "h": "5f3e22de",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One who carries out wine, enough to mix a cup.</b> – Of blessing; and it is a quarter of a <i>revi'it</i> of undiluted wine, which, if one mixes it with three parts water, as one mixes strong wines, brings it up to a <i>revi'it</i>. And that is an egg and a half; and this is the measure of the cup for Grace after Meals and for Kiddush.",
+   "note": ""
+  },
+  "8:1:1:2": {
+   "he": "<b>חלב כדי גמיעה.</b> והיא פחות אפילו מכדי לוגמיו ומכ\"ש מרביעית ודוקא חלב בהמה טהורה דחזיא לשתיה אבל של בהמה טמאה דלא חזיא אלא לרפואה שיעורו כדי לכחול עין אחת. והוא שיעור הכחול ומשום דכל מידי ששייך בו אזלינן בתר שיעור הפחות לחומרא וחלב האשה וכן לובן ביצה שיעורו כדי ליתן במשיפה של קילור שהוא פחות יותר מפני שכן דרכן לכך:",
+   "h": "b1961d5a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Milk, enough for a gulp.</b> – And it is less even than a cheekful, and all the more so than a <i>revi'it</i>. And specifically milk of a pure animal, which is fit for drinking; but [milk] of an impure animal, which is fit only for healing, its measure is enough to paint one eye, and that is the measure of eye-paint. And because with whatever applies to it we go after the smallest measure, for stringency: and the milk of a woman, and likewise the white of an egg, its measure is enough to put into a salve-dressing of eye-salve, which is still less, because that is the way they [are used].",
+   "note": ""
+  },
+  "8:1:1:3": {
+   "he": "<b>דבש כדי ליתן על הכתית.</b> על ראשו של הכתית והוא מכה שעל גב הסוסים והגמלים שבאה להן מחמת המשאות שעליהן א\"נ כתית הוא מכה שעל גב היד ועל גב הרגל:",
+   "h": "8c382193",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Honey, enough to put on a sore (<i>katit</i>).</b> – On the head of a <i>katit</i>; and it is a wound on the back of horses and camels that comes to them from the loads on them. Alternatively, <i>katit</i> is a wound on the back of the hand and on the back of the foot.",
+   "note": ""
+  },
+  "8:1:1:4": {
+   "he": "<b>שמן כדי לסוך אבר קטן.</b> של קטן בן יומו והוא אצבע הקטנה שברגלו:",
+   "h": "6067c9b7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Oil, enough to anoint a small limb.</b> – Of a day-old infant; and that is the little toe of his foot.",
+   "note": ""
+  },
+  "8:1:1:5": {
+   "he": "<b>מים כדי לשוף בהן את הקילורית.</b> ומפרש הכא בגמ' דדוקא במים של הטל שאינן ראוין אלא לכך אבל בשאר מים שיעורן כדי לרחוץ בהן פני אמדוכה שהוא שיעור הפחות. וקילור עצמו שיעורו כדי לשוף אותן במים:",
+   "h": "9e616fe4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Water, enough to dissolve eye-salve with it.</b> – And it is explained here in the Gemara that this is specifically with water of dew, which is fit only for this; but with other water, its measure is enough to wash the face of a pestle, which is the smallest measure. And the eye-salve itself, its measure is enough to dissolve it in water.",
+   "note": ""
+  },
+  "8:1:1:6": {
+   "he": "<b>ושאר כל המשקין.</b> לאתויי דם וכל מיני משקין שיעורן ברביעית דלא חזו לרפואה ובפחות מרביעית לא חשיבי מידי:",
+   "h": "193ab504",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And all other liquids.</b> – To include blood and all kinds of liquids: their measure is a <i>revi'it</i>, for they are not fit for healing, and in less than a <i>revi'it</i> they are not significant at all.",
+   "note": ""
+  },
+  "8:1:1:7": {
+   "he": "<b>וכל השופכין.</b> שאינן ראוין אלא לשפוך אותן שהן רעים וסרוחים:",
+   "h": "66797316",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And all waste water.</b> – Which is fit only to be poured out, for it is bad and foul.",
+   "note": ""
+  },
+  "8:1:1:8": {
+   "he": "<b>שיעורן ברביעית.</b> דבהכי חזי לגבל בהן את הטיט:",
+   "h": "8de8b05f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Their measure is a <i>revi'it</i>.</b> – For with this it is fit to knead mortar with it.",
+   "note": ""
+  },
+  "8:1:1:9": {
+   "he": "<b>רבי שמעון אומר.</b> כל המשקין כולן ברביעית ולא נאמרו שיעורין הללו אלא למצניעיהן לכך דמדאצנע להן אחשבינהו וקסבר ר' שמעון דהמצניע בעית מיהת שיעורא זוטא ופליג אהא דתנן בפ' דלעיל כל שאין כשר להצניע ואין מצניעין כמוהו דהמצניע מיחייב עליו אפילו בכל שהיא. ואין הלכה כר\"ש:",
+   "h": "36f731b9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Shimon says.</b> – All liquids, all of them, [are] a <i>revi'it</i>; and these measures were stated only for those who store them away, for since he stored them away, he made them significant. And Rabbi Shimon holds that with one who stores away we require at least a small measure; and he disagrees with what we learned in the chapter above, \"whatever is not fit to be stored away and one does not store away the like of it,\" that the one who stores it away is liable for it even for any amount. And the law is not like Rabbi Shimon.",
+   "note": ""
+  },
+  "8:1:2:1": {
+   "he": "גמ' <b>כמה שיעורין של כוסות.</b> בלילי פסח. וגרסינן לכולה סוגיא לקמן בפ' ערבי פסחים בהלכה א':",
+   "h": "532e1d75",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>How much is the measure of the cups?</b> – On the nights of Pesaḥ. And we read the whole passage further on in the chapter \"On the eve of Pesaḥ,\" in halakhah one.",
+   "note": ""
+  },
+  "8:1:2:2": {
+   "he": "<b>וישנן רביעית יין באיטלקי.</b> של יין האיטלקי שהוא חזק וממזגין אותו על חד תלת במיא וא\"כ כל היין של הד' כוסות הוא רביעית הלוג:",
+   "h": "b3a812cf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they are a <i>revi'it</i> of Italian wine.</b> – Of Italian wine, which is strong, and one mixes it one to three with water; and if so, all the wine of the four cups is a <i>revi'it</i> of a <i>log</i>.",
+   "note": ""
+  },
+  "8:1:3:1": {
+   "he": "<b>תמן תנינן.</b> ריש פ' מפנין. ומשום דנמי נלמד סתום מן המפורש במקום אחר הוא מייתי לה הכא:",
+   "h": "9147074e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – At the beginning of the chapter \"One may clear away.\" And because [it teaches that] the unspecified is learned from the specified in another place, he brings it here.",
+   "note": ""
+  },
+  "8:1:3:2": {
+   "he": "<b>דתנינן תמן.</b> בפ\"ג דשקלים גבי תרומת הלשכה:",
+   "h": "37ad7119",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>For we learned there.</b> – In chapter three of Shekalim, regarding the withdrawal from the chamber.",
+   "note": "The size of the \"baskets\" in the Shabbat Mishnah is learned from Shekalim 3:2, the Mishnah on the \"withdrawal from the chamber\" (<i>terumat ha-lishkah</i>). Three times a year, before Pesaḥ, Shavuot and Sukkot, a treasurer of the Temple took a portion of the half-shekels collected from all Israel out of the chamber in the courtyard where they were stored. He filled three baskets of three se'ah each, marked alef, bet and gimel. From this money the communal offerings were bought: the daily offerings, the additional offerings, the incense and the other needs of the altar. So a Shabbat measure is fixed by the standard basket size of the Temple treasury, an instance of learning the unspecified from the specified."
+  },
+  "8:1:4:1": {
+   "he": "<b>דר' יהודה היא.</b> המתני' דתני בתוספתא פ\"ט מים וכו' ר' יהודה אומר כדי לשוף בהן את הקילור כך הוא בתוספתא ונדפס כאן אגב שיטפא דלקמן גבי יין. ובע\"פ גריס כדי מזיגת המזוג והיינו הך דהשיעור במים כדי למזוג בהן היין להכוס וצ\"ל דגי' אחרת היה להם בתוספתא כדמוכת מדלקמן ומיהו הא דקאמר דר' יהודה היא לא קאי אלא על שיעור היין דסתם לן התנא במתני' כר' יהודה דהתוספתא:",
+   "h": "8f517cb4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is Rabbi Yehuda's.</b> – The Mishnah, for it is taught in the Tosefta, chapter nine: \"Water,\" etc. \"Rabbi Yehuda says: enough to dissolve eye-salve with it\" – so it is in the Tosefta, and it was printed here through the flow of what follows regarding wine. And in \"On the eve of Pesaḥ\" the reading is \"enough to mix the mixed [cup],\" and that is the same: that the measure with water is enough to mix the wine with it for the cup. And one must say that they had another reading in the Tosefta, as is proven from what follows. However, what he says, \"it is Rabbi Yehuda's,\" refers only to the measure of wine; for the Tanna stated it anonymously for us in the Mishnah like Rabbi Yehuda of the Tosefta.",
+   "note": ""
+  },
+  "8:1:4:2": {
+   "he": "<b>מזוג בכמה.</b> אם הוציא מה שהוא כבר מזוג בכמה הוא שיעורו:",
+   "h": "11be3b2e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Mixed – by how much?</b> – If he carried out what is already mixed, how much is its measure?",
+   "note": ""
+  },
+  "8:1:4:3": {
+   "he": "<b>נישמעינה מן הדא.</b> גופה דקתני לר' יהודה שיעור שתיהן בהראוי להמזיגה:",
+   "h": "2f2cf2fa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us learn it from this.</b> – The [teaching] itself, which teaches that according to Rabbi Yehuda the measure of both of them is what is fit for mixing.",
+   "note": ""
+  },
+  "8:1:4:4": {
+   "he": "<b>א\"כ הדא אמרה מזוג אפילו בכמה כוסות.</b> כלומר לא איכפת לן אפי' כבר מזוג הוא בכמה כוסות מ\"מ השיעור הוא לעולם לפי ערך המזיגה שאם מזג רובע רביעית יין בשלשה חלקי רביעית מים ויש כאן רובע רביעית יין וג' רובע רביעית מים וכשהוציא ממנו משערין בו בהשיעור שיכולין למזוג בו יין אחר לפי ערך ואם כן אם הוציא כדי שיעור למזוג בו רובע רביעית יין א\"צ כאן ג' חלקי רובע רביעית לפי שכבר יש בו מהיין וכן לעולם משערין במזוג אפילו בא מהרבה כוסות מזוגין כמה הוא שיעורין של כוסות. כלומר ומה היא המדה של רביעית שאמרנו כשיעור הד' כוסות:",
+   "h": "634ae83c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If so, this says: mixed even in several cups.</b> – That is, it does not matter to us even if it is already mixed in several cups; in any case the measure is always according to the proportion of the mixing. For if he mixed a quarter of a <i>revi'it</i> of wine with three parts of a <i>revi'it</i> of water, there is here a quarter of a <i>revi'it</i> of wine and three quarters of a <i>revi'it</i> of water; and when he carried out from it, we measure by it the measure with which one could mix other wine according to the proportion. And if so, if he carried out enough of the measure to mix with it a quarter of a <i>revi'it</i> of wine, three parts of a quarter of a <i>revi'it</i> are not needed here, for there is already wine in it. And so we always measure with the mixed, even if it comes from many mixed cups. \"How much is the measure of the cups?\" That is, and what is the measure of the <i>revi'it</i> that we said as the measure of the four cups?",
+   "note": ""
+  },
+  "8:1:4:5": {
+   "he": "<b>טיטרטון.</b> שם המדה שהיה ידוע להם ורביע ממנו ה\"ז הרביעית ששיערו חכמים:",
+   "h": "40c851be",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Ṭiṭraṭon</i>.</b> – The name of a measure that was known to them; and a quarter of it, this is the <i>revi'it</i> that the Sages estimated.",
+   "note": ""
+  },
+  "8:1:5:1": {
+   "he": "<b>מהו לשתותן.</b> לד' כוסות בכרך אחד זה אחר זה או דילמא במקומן הוא דתקינו רבנן א' לקידוש והב' אחר חצי הלל ושתים שהן לברכת המזון ולאחר שגומר ההלל ופשיט לה מן מה דאמר ר' יוחנן בהלל אם שמעה בבה\"כ כדרך שנוהגין לאומרו אחר תפלת ערבית יצא וא\"צ לחזור ולאומרו על סדר הכוסות וא\"כ ש\"מ דגם סדר הכוסות אינן מעכבין ואפי' שתאן בזה אחר זה ולא על סדר ההלל יצא:",
+   "h": "979101b4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is [the law] about drinking them?</b> – The four cups at one time, one after another? Or perhaps the Rabbis enacted them in their places: one for Kiddush, and the second after half the Hallel, and two, which are for Grace after Meals and after one finishes the Hallel. And he resolves it from what Rabbi Yoḥanan said regarding Hallel: if he heard it in the synagogue, as they are accustomed to recite it after the evening prayer, he has fulfilled [the obligation] and need not recite it again in the order of the cups. And if so, we learn from it that the order of the cups too is not indispensable, and even if he drank them one after another and not in the order of the Hallel, he has fulfilled [the obligation].",
+   "note": ""
+  },
+  "8:1:5:2": {
+   "he": "<b>מהו לשתותן מפוסקין.</b> להפסיק בשיעור שתיית הכוס או שצריך לשתות השיעור בבת אחת ופשיט לה מהאי דאמרי' כלום אמרו אלא שישתה ולא שישתכר לשתות הרבה יותר מדאי ואם אתה אומר שהוא שותה אותן אפי' מפוסקין א\"כ אף הוא אינו משתכר ולמה הוצרכו לומר שלא ישתכר אלא ש\"מ דמצוה לשתות השיעור בבת אחת והלכך הזהירו בלבד שלא ישתה הרבה בבת אחת שלא ישתכר ולא יהיה יכול להגיד הסדר שתיקנו חכמים:",
+   "h": "15a1b40e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is [the law] about drinking them with interruptions?</b> – To interrupt within the measure of drinking the cup, or must he drink the measure at once? And he resolves it from what we say: \"they said only that he should drink, and not that he should become drunk\" by drinking too much. And if you say that he drinks them even with interruptions, then he too does not become drunk; and why did they need to say \"that he should not become drunk\"? Rather, we learn from it that it is a commandment to drink the measure at once; and therefore they warned only that he should not drink much at once, so that he does not become drunk and is [not] able to tell the order that the Sages enacted.",
+   "note": ""
+  },
+  "8:1:5:3": {
+   "he": "<b>מהו לצאת ביין של שביעית.</b> שניתותר לו אחר זמן הביעור:",
+   "h": "b0308398",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is [the law] about fulfilling [the obligation] with wine of the Sabbatical year?</b> – That remained to him after the time of removal.",
+   "note": ""
+  },
+  "8:1:5:4": {
+   "he": "<b>יוצאין ביין של שביעית.</b> אפי' אם הוא מאחר זמן הביעור דמצוה קא עביד:",
+   "h": "34a4d548",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One fulfils [it] with wine of the Sabbatical year.</b> – Even if it is after the time of removal, for he is performing a commandment.",
+   "note": ""
+  },
+  "8:1:5:5": {
+   "he": "<b>מהו לצאת בקונדיטין.</b> שנותנין בו דבש ופלפלין ונקרא יין קונדיטין:",
+   "h": "2242cb7e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is [the law] about fulfilling [it] with <i>qondițon</i>?</b> – That they put honey and peppers into it, and it is called <i>qondițon</i> wine.",
+   "note": ""
+  },
+  "8:1:5:6": {
+   "he": "<b>קונדיטין ביין.</b> מותר לערב הקונדיטין ביין:",
+   "h": "2ecea47d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Qondițon</i> in wine.</b> – It is permitted to mix the <i>qondițon</i> into wine.",
+   "note": ""
+  },
+  "8:1:5:7": {
+   "he": "<b>מהו לצאת מזיגין.</b> הרבה יותר משיעור מזיגה:",
+   "h": "50dfa6b3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is [the law] about fulfilling [it] with mixed [wine]?</b> – Much more than the measure of mixing.",
+   "note": ""
+  },
+  "8:1:5:8": {
+   "he": "<b>בין מזוגין.</b> הרבה והוא שיהא בהן עדיין טעם ומראה יין:",
+   "h": "c45c3cf0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whether mixed.</b> – Much; provided that there is still in it the taste and appearance of wine.",
+   "note": ""
+  },
+  "8:1:5:9": {
+   "he": "<b>אל תרא יין כי יתאדם.</b> מכלל דמשובח הוא:",
+   "h": "3e8c4eb5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Look not upon the wine when it is red\" (Proverbs 23:31).</b> – From which it follows that it is praiseworthy.",
+   "note": ""
+  },
+  "8:1:5:10": {
+   "he": "<b>מבושל כדי תבל.</b> ובפ\"ג דשקלים דאיתא ג\"כ להאי סוגיא גריס תני מבושל כמטובל והיינו הך ולענין מעשרות תנינן לה כדאמרי' לעיל בפ\"ד דמעשרות שהמבושל הוא טובל למעשר שהאש אחד מהששה דברים שקובעין למעשר ואסור אפי' באכילת עראי עד שיעשה:",
+   "h": "8a5a6085",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Cooked [wine] is like seasoned.</b> – And in chapter three of Shekalim, where this passage is also found, the reading is \"it is taught: cooked is like <i>tevel</i>,\" and that is the same. And we learned it regarding tithes, as we said above in chapter four of Ma'aserot: that cooked [food] is <i>tevel</i> for tithe, for fire is one of the six things that fix [produce] for tithe, and it is forbidden even for casual eating until he tithes.",
+   "note": ""
+  },
+  "8:1:5:11": {
+   "he": "<b>מהו לצאת.</b> ד' כוסות ביין מבושל:",
+   "h": "71dcd085",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is [the law] about fulfilling [it]?</b> – The four cups with cooked wine.",
+   "note": ""
+  },
+  "8:1:6:1": {
+   "he": "<b>ר' יונה.</b> דמתיר כדעתיה הוא שהיה מזיק לו יין של ד' כוסות שחיזק לראשו מחמתן עד העצרת:",
+   "h": "04d85072",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yonah.</b> – Who permits, according to his own opinion; for the wine of the four cups harmed him, for it strained his head because of them until Shavuot.",
+   "note": ""
+  },
+  "8:1:7:1": {
+   "he": "<b>אפוי נהירין.</b> שהיו פניו מאירות וצהובות תמיד:",
+   "h": "7f0adc21",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His face shone.</b> – For his face was always bright and radiant.",
+   "note": ""
+  },
+  "8:1:7:2": {
+   "he": "<b>חדא מן תלת מילין אית בך וכו'.</b> או מלוה בריבית או מגדל חזירין אתה ופרנסתך מצויה לך תמיד וא\"ל תיפח רוחיה וכו' ויין מזיק לי אפי' הד' כוסות שמחויב אני לשתותן אלא לימודי בתורה שכיח לי תדיר וכדכתיב חכמת אדם שתמיד בו תאיר פניו:",
+   "h": "c114664d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One of three things is in you, etc.</b> – Either you lend at interest, or you raise pigs, and your livelihood is always available to you. And he said to him: may his spirit be blown away, etc.; and wine harms me, even the four cups that I am obliged to drink; but my study of Torah is always available to me, as it is written, \"A man's wisdom makes his face shine\" (Ecclesiastes 8:1), that he is always in it.",
+   "note": ""
+  },
+  "8:1:7:3": {
+   "he": "<b>אשכח רבי אבהו סימה.</b> בודאי איזה אוצר ומציאה מצא:",
+   "h": "a4aa66f1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Abbahu found a treasure.</b> – Certainly he found some treasure and find.",
+   "note": ""
+  },
+  "8:1:7:4": {
+   "he": "<b>תוספתא עתיקא.</b> שכבר למדתיה והייתי מחפש אחריה ומצאתיה ונהניתי:",
+   "h": "f4cbb1c4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>An old Tosefta.</b> – That I had already learned, and I was searching for it, and I found it and rejoiced.",
+   "note": ""
+  },
+  "8:1:8:1": {
+   "he": "<b>תומנתה.</b> שמינית המדה הישינה שמודדין בה המורייס בציפורי:",
+   "h": "1e35e73e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Tumanta</i>.</b> – The eighth of the old measure with which they measure fish-brine in Tzippori.",
+   "note": ""
+  },
+  "8:1:8:2": {
+   "he": "<b>חכים.</b> מכיר אני לה דבית ר' ינאי היו רגילין למדוד בה דבש:",
+   "h": "d6f0fd63",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I recognize [it].</b> – I recognize it, for the house of Rabbi Yannai were accustomed to measure honey with it.",
+   "note": ""
+  },
+  "8:1:8:3": {
+   "he": "<b>תני.</b> היא החצר שמינית הישינה של טבריא:",
+   "h": "e561c1fd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – It is the old eighth of Tiberias.",
+   "note": ""
+  },
+  "8:1:8:4": {
+   "he": "<b>הדא דידן הוות.</b> זו מידה שלנו בטבריא היתה כמו כן מלפנים:",
+   "h": "fa1a556d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one was ours.</b> – This measure of ours in Tiberias was likewise so formerly.",
+   "note": ""
+  },
+  "8:1:8:5": {
+   "he": "<b>ולמה לא אמר.</b> עלה נמי עתיקתא כמו שקראו אותה הישינה וקאמר בשביל שהיתה כך גם בימיו וא\"ד שהיתה מקדם קטנה ואח\"כ גידלו אותה וחזרו והקטינו אבל לא כל כך כמו שהיתה ולפיכך לא קרא לה עתיקתא:",
+   "h": "1dd03ead",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And why did he not say?</b> – About it also \"old,\" as they called it \"the old one.\" And he says: because it was so also in his days. And some say that formerly it was small, and afterwards they enlarged it and again reduced it, but not as much as it had been; and therefore he did not call it \"old.\"",
+   "note": ""
+  },
+  "8:1:8:6": {
+   "he": "<b>כמה היא שיעורו של כוס.</b> שיחזיק בו רביעית הלוג:",
+   "h": "99a16380",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How much is the measure of the cup?</b> – That it should hold a <i>revi'it</i> of a <i>log</i>.",
+   "note": ""
+  },
+  "8:1:8:7": {
+   "he": "<b>תני.</b> בתוספתא פ\"ט יין יבש בכזית דברי ר' נתן:",
+   "h": "f6c4e55f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – In the Tosefta, chapter nine: \"Dry wine, an olive's bulk – the words of Rabbi Natan.\"",
+   "note": ""
+  },
+  "8:1:8:8": {
+   "he": "<b>אתייא דר' נתן כר\"ש.</b> דמתני' דאמר כולן ברביעית ואף היין ולפיכך קאמר ר' נתן ביבש בכזית שכן הרביעית לכשיקרש יעמוד על כזית:",
+   "h": "63317b15",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That of Rabbi Natan comes like Rabbi Shimon.</b> – Of the Mishnah, who said: all of them a <i>revi'it</i>, even wine. And therefore Rabbi Natan says regarding dry [wine], an olive's bulk; for a <i>revi'it</i>, when it congeals, comes to an olive's bulk.",
+   "note": ""
+  },
+  "8:1:9:1": {
+   "he": "<b>וטהרו דמה משום נבילה.</b> דדם נבילה לא מטמא כנבילה:",
+   "h": "9e9862c6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they declared its blood pure because of carcass.</b> – For the blood of a carcass does not make impure like the carcass.",
+   "note": ""
+  },
+  "8:1:9:2": {
+   "he": "<b>עד כמה.</b> הוא טהור ואם אפי' ברביעית ויותר מרביעית:",
+   "h": "59f3e0fc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Up to how much?</b> – Is it pure? And if even a <i>revi'it</i> and more than a <i>revi'it</i>?",
+   "note": ""
+  },
+  "8:1:9:3": {
+   "he": "<b>ולא אגיביה.</b> לא השיב לו ר' סימון כלום ושאל לו לריב\"ל עצמו וא\"ל דעד רביעית הוא שטהרו אבל רביעית ויותר טמא לפי שהרביעית בלח הוא כזית ביבש ודם הנבילה כבשרה לטמא בכזית להאי מ\"ד והורע בעיני ר' אלעזר שלא החזיר לו ר' סימון השמועה שהרי כך שמע הוא ג\"כ מריב\"ל:",
+   "h": "5d93d039",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he did not answer him.</b> – Rabbi Simon did not answer him anything; and he asked Rabbi Yehoshua ben Levi himself, and he said to him that up to a <i>revi'it</i> it is what they declared pure; but a <i>revi'it</i> and more is impure, because a <i>revi'it</i> of liquid is like an olive's bulk of dry, and the blood of a carcass is like its flesh, to make impure at an olive's bulk according to this one who says [so]. And it was bad in the eyes of Rabbi Elazar that Rabbi Simon did not report the teaching to him, for he too had heard so from Rabbi Yehoshua ben Levi.",
+   "note": ""
+  },
+  "8:1:9:4": {
+   "he": "<b>ורב ביבי.</b> היה יושב ומספר האי עובדא בענין אחר שר' יצחק שאל דרך שאלה לר' סימון אם עד רביעית דוקא טהור ויותר הוא טמא ובעט ביה ר' סימון בר' יצחק וגער בו ואמר ר' זריקן לר' סימון בגין דשאל לך הדין את בעט ביה וא\"ל אין משום דלא הוית דעתי עלי מיושבת וכהאי דאמר ר' חנין וכו' ואנא סמך על הפלטר ולפיכך אין דעתי עלי בכל פעם ופעם:",
+   "h": "1d0fe1bb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rav Bivi.</b> – Was sitting and telling this incident in another manner: that Rabbi Yitzḥak asked Rabbi Simon by way of a question whether specifically up to a <i>revi'it</i> it is pure and more is impure; and Rabbi Simon kicked at Rabbi Yitzḥak and rebuked him. And Rabbi Zeriqan said to Rabbi Simon: because this one asked you, you kick him? And he said to him: yes, because my mind was not settled on me; and like what Rabbi Ḥanin said, etc.: and I depend on the baker, and therefore my mind is not on me every time.",
+   "note": ""
+  },
+  "8:1:9:5": {
+   "he": "<b>סידקי.</b> הוא הסוחר המוכר בחנות להתבואה הוא ופלטר מוכר הלחם ותמיד הוא מייקר:",
+   "h": "f4815c0a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Sidqi</i>.</b> – He is the merchant who sells grain in a shop; and the baker sells bread and always raises the price.",
+   "note": ""
+  },
+  "8:1:9:6": {
+   "he": "<b>מאי כדון.</b> ומה הוי עלה של דם נבילה וקאמר כהאי דתנינן בריש פ\"ח דעדיות העיד וכו':",
+   "h": "bcda20d2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What then?</b> – And what is [concluded] about the blood of a carcass? And he says: like what we learned at the beginning of chapter eight of Eduyot: \"He testified,\" etc.",
+   "note": ""
+  },
+  "8:1:9:7": {
+   "he": "<b>מהו טהור.</b> אם טהור הוא מלהכשיר בשאר משקה הא לטמא מטמא הוא ופשיט ליה דתמן תנינן בפ\"ו דמכשירין דם השרץ כבשרו לענין טומאה אבל אינו מכשיר את הזרעי' ואין לנו כיוצא בו וא\"כ לא מצית אמרת בדם נבילה טהור מלהכשיר הא לטמאות מטמא שהרי שנינו בדם השרץ אין לנו כיוצא בו ודחי לה דאיכא למימר דה\"ק ואין לנו כיוצא בו לענין שיעור הטומאה ששיעור טומאת דמו בכעדשה כמו בשרו:",
+   "h": "04b01733",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is \"pure\"?</b> – Whether it is pure from making [food] susceptible like other liquid, but to make impure it does make impure. And he resolves it: for there we learned in chapter six of Makhshirin, \"the blood of a creeping thing is like its flesh regarding impurity, but it does not make seeds susceptible, and we have nothing like it.\" And if so, you cannot say that the blood of a carcass is pure from making susceptible but makes impure; for we learned regarding the blood of a creeping thing, \"we have nothing like it.\" And he rejects it: for one can say that it says thus: \"and we have nothing like it\" regarding the measure of impurity, that the measure of the impurity of its blood is the size of a lentil, like its flesh.",
+   "note": ""
+  },
+  "8:1:9:8": {
+   "he": "<b>אבל דמו מטמא היא כבשרו.</b> וכלומר לענין זה הוא שאין לנו כיוצא בו שלא מצינו בשאר דם ששיעורו כבשר ולא קאי על שאינו מכשיר ואכתי בדם נבילה מיבעיא לן דילמא טהור מלהכשיר קאמר הא לטמאות מטמאו אם הוא יותר מרביעית ולמעלה. ובפ\"ג דשקלים גריס ושיעור טומאתו שדמו מטמא כבשרו כלומר לענין שיעור טומאתו הוא דאמרי' שאין לנו כיוצא בו והיינו הך:",
+   "h": "66c47b33",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But its blood makes impure like its flesh.</b> – That is, regarding this it is that we have nothing like it: that we do not find with other blood that its measure is like the flesh; and it does not refer to \"it does not make susceptible.\" And still the question remains for us regarding the blood of a carcass: perhaps \"pure\" means [pure] from making susceptible, but it does make impure if it is more than a <i>revi'it</i> and upward. And in chapter three of Shekalim the reading is \"and the measure of its impurity, that its blood makes impure like its flesh\"; that is, regarding the measure of its impurity it is that we say \"we have nothing like it\"; and that is the same.",
+   "note": ""
+  },
+  "8:1:9:9": {
+   "he": "<b>א\"ר יוסף.</b> תנאי היא דאיכא מ\"ד טמא וכר' יהודה דריש פ\"ה דעדיות שהעיד ששה דברים מקולי ב\"ש ומחומרי ב\"ה דם נבילות ב\"ש מטהרין וב\"ה מטמאין וקי\"ל כב\"ה ואיכא מ\"ד טהור ואפי' ברביעית ור' יהושע בן בתירה דאמרן:",
+   "h": "2f15f8b5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yosef said.</b> – It is [a dispute of] Tannaim. For there is one who says impure, and like Rabbi Yehuda at the beginning of chapter five of Eduyot, who testified to six things among the leniencies of Beit Shammai and the stringencies of Beit Hillel: \"the blood of carcasses Beit Shammai declare pure and Beit Hillel declare impure\"; and we hold like Beit Hillel. And there is one who says pure, and even a <i>revi'it</i>; and [that is] Rabbi Yehoshua ben Beteira, whom we mentioned.",
+   "note": ""
+  },
+  "8:1:9:10": {
+   "he": "<b>רב אבדומה נחיתה.</b> כך היו קוראין אותו שהיה רגיל לירד לבבל מא\"י ויאות קאמר דלר' יהודה טמא ביותר מרביעית שהרי ר' יהודה מוריינא דבי נשיאה הוה ועל פיו טמאו במעשה של בית רבי:",
+   "h": "9c0fc0ac",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rav Avduma the descender.</b> – So they used to call him, for he was accustomed to go down from the Land of Israel to Babylonia. And he says well, that according to Rabbi Yehuda it is impure at more than a <i>revi'it</i>; for Rabbi Yehuda was the teacher of the house of the Patriarch, and on his word they declared impure in the incident of the house of Rabbi.",
+   "note": ""
+  },
+  "8:1:9:11": {
+   "he": "מה שהוא ביותר מרביעית וכדאסר ריב\"ל:",
+   "h": "c091b1a6",
+   "temple": "",
+   "note_required": false,
+   "en": "What is more than a <i>revi'it</i>; and as Rabbi Yehoshua ben Levi forbade.",
+   "note": ""
+  },
+  "8:1:10:1": {
+   "he": "תני בתוספתא שם רשב\"ג אומר דם כדי לכחול עין אחת שכך כוחלין לברקית והוא הכתם שנולד בעין:",
+   "h": "73cd3fb5",
+   "temple": "",
+   "note_required": false,
+   "en": "It is taught in the Tosefta there: \"Rabban Shimon ben Gamliel says: blood, enough to paint one eye,\" for so one paints for <i>barqit</i>, and it is the spot that arises in the eye.",
+   "note": ""
+  },
+  "8:1:10:2": {
+   "he": "<b>בדם עטלף שנו.</b> שזהו רפואה לברקית:",
+   "h": "be92ccc6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They taught about bat's blood.</b> – For it is a remedy for <i>barqit</i>.",
+   "note": ""
+  },
+  "8:1:12:1": {
+   "he": "<b>דבש הדא דאת אמר.</b> לשיעורא דמתני' בהדין עתיקא שנתקלקל ואינו ראוי לשום בישול אבל בזה שלנו וחדש הוא כדי לבשל בתוכה ביצה קלה:",
+   "h": "42673185",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Honey: this that you say.</b> – For the measure of the Mishnah, with this old [honey] that has spoiled and is not fit for any cooking; but with ours, which is new, it is enough to cook a light egg in it.",
+   "note": ""
+  },
+  "8:1:14:1": {
+   "he": "<b>הדא דאת אמר באילין מיא דטלא.</b> שבאין ממיץ הטל וכו' כדפרישית במתני':",
+   "h": "7458d566",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This that you say is with these waters of dew.</b> – Which come from the squeezing of dew, etc., as I explained in the Mishnah.",
+   "note": ""
+  },
+  "8:1:15:1": {
+   "he": "<b>במפנה מבית לבית היא מתני'.</b> ודרכו לשפוך אף אלו שעדיין ראוין קצת שאינו רוצה להטריח ולהביאן עמו:",
+   "h": "73fbbfeb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Our Mishnah is about one who moves from house to house.</b> – And his way is to pour out even those that are still somewhat fit, for he does not want to trouble himself to bring them with him.",
+   "note": ""
+  },
+  "8:1:16:1": {
+   "he": "<b>משיבין חכמים לר\"ש.</b> וכי אפשר לומר כן וכו' והוא השיב להן וכי אין אתם שונין בפ' יום הכפורים כל האוכלין מצטרפין לככותבת ואע\"ג דאיכא דחשיב טפי ליתובי דעתא ואיכא דלא חשיב כולי האי ואפ\"ה כולן מצטרפין הן וא\"כ אוף אנן אית לן כהאי כל המשקין וכו':",
+   "h": "6564a474",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Sages answer Rabbi Shimon.</b> – And is it possible to say so, etc.? And he answered them: and do you not teach in the chapter \"Yom Kippur,\" \"all foods combine to the size of a date\"? And even though there is one that is more significant for settling the mind and there is one that is not so much, even so all of them combine. And if so, we too have similarly: \"all liquids,\" etc.",
+   "note": ""
+  },
+  "8:1:17:1": {
+   "he": "<b>לא נאמרו וכו'.</b> וקס\"ד דר' מנא דר\"ש מודה להא דתנינן בפ' דלעיל ולפיכך מתמה למצניעין כל שהן וכי איצטרך שיעורא למצניע:",
+   "h": "4ecda7ea",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They were not stated, etc.</b> – And it occurred to Rabbi Mana that Rabbi Shimon agrees with what we learned in the chapter above; and therefore he wonders: for those who store them away, any amount – and is a measure needed for one who stores away?",
+   "note": ""
+  },
+  "8:1:17:2": {
+   "he": "<b>ותני כן.</b> וקאמר הש\"ס דבאמת איכא דתני הכי לר\"ש דלא למצניעהן קאמר אלא למוציאהן וכלומר דבשעת הוצא' הוא דאמרי להני שיעורין אבל מצניעיהן שיעורן בכל שהן ולא פליג ר\"ש את\"ק אלא דמפרש וקמ\"ל לחלק בין המוציא לבין המצניע:",
+   "h": "e37cfd68",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is taught so.</b> – And the Talmud says that in truth there is one who teaches so according to Rabbi Shimon: that he does not say \"for those who store them away\" but \"for those who carry them out\"; that is, at the time of carrying out these measures are said, but for those who store them away their measure is any amount. And Rabbi Shimon does not disagree with the first Tanna but explains, and teaches us to distinguish between one who carries out and one who stores away.",
+   "note": ""
+  },
+  "8:1:17:3": {
+   "he": "<b>ותני כן.</b> ואיכא דתני כן לרבנן דאינהו סברי כן וכדתנינן במתני' וגורסין בדברי ר\"ש כמו שהוא לפנינו לא נאמרו וכו' אלא למצניעיהן הא למוציאיהן ברביעית ופליג ר\"ש אמתני' דפ' דלעיל:",
+   "h": "e353e506",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is taught so.</b> – And there is one who teaches so according to the Rabbis, that they hold so, as we learned in the Mishnah. And they read in the words of Rabbi Shimon as it is before us: \"they were not stated, etc., except for those who store them away; but for those who carry them out, a <i>revi'it</i>\"; and Rabbi Shimon disagrees with the Mishnah of the chapter above.",
+   "note": ""
+  },
+  "8:2:1:1": {
+   "he": "מתני' <b>אזן לקופה.</b> לאחיזה:",
+   "h": "9f08405e",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>An ear for a basket.</b> – For holding.",
+   "note": ""
+  },
+  "8:2:1:2": {
+   "he": "<b>גמי כדי לעשות ממנו תלאי לתלות לנפה ולכברה.</b> שהוא פחות משיעור אזן אבל חבל מתוך שהוא קשה מהגמי ופוגם הוא את העץ אין דרך לעשות ממנו תלאי הלכך שיעורו כאזן:",
+   "h": "2e8c0985",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Reed-grass, enough to make from it a hanger to hang up a sieve and a riddle.</b> – Which is less than the measure of an ear. But rope, since it is harder than reed-grass and damages the wood, it is not the way to make a hanger from it; therefore its measure is [enough for] an ear.",
+   "note": ""
+  },
+  "8:2:1:3": {
+   "he": "<b>מדת מנעל.</b> להראות לאומן המדה לעשותו בשביל הקטן והוא יותר פחות מתלאי ואין הלכה כרבי יהודה:",
+   "h": "4fc1183a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The measure of a shoe.</b> – To show the craftsman the measure, to make it for a small child; and it is still less than a hanger. And the law is not like Rabbi Yehuda.",
+   "note": ""
+  },
+  "8:2:1:4": {
+   "he": "<b>קשר מוכסין.</b> הן שתי אותיות של הסימן להמוכסין ששילם המכס וגדולות הן מאותיות שלנו:",
+   "h": "c18e7460",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A tax collectors' receipt.</b> – They are two letters of the mark for the tax collectors that one has paid the tax; and they are larger than our letters.",
+   "note": ""
+  },
+  "8:2:1:5": {
+   "he": "<b>והמוציא קשר מוכסין חייב.</b> אע\"פ שכבר הראוהו למוכסן ונפטר ממנו מפני שהוא לו לסימן להראותו לאחר:",
+   "h": "117551e1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one who carries out a tax collectors' receipt is liable.</b> – Even though he already showed it to the tax collector and was exempted by him, for it is a sign for him to show to another.",
+   "note": ""
+  },
+  "8:2:1:6": {
+   "he": "<b>נייר מחוק.</b> ואינו ראוי לכתוב עליו שיעורו יותר גדול:",
+   "h": "d463bef6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Erased paper.</b> – Which is not fit to write on: its measure is larger.",
+   "note": ""
+  },
+  "8:2:1:7": {
+   "he": "<b>כדי לכרוך על פי צלוחית.</b> קטנה של שמן מבשמי פלייטון ולכסות אותה:",
+   "h": "536cff93",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Enough to wrap around the mouth of a flask.</b> – A small one, of oil of balsam spices, and to cover it.",
+   "note": ""
+  },
+  "8:2:2:1": {
+   "he": "גמ' <b>הדא דאת אמר בההן.</b> חבל רכיכה שהוא רך וחדש אבל בזה שהוא קשה ואינו ראוי לכופפו ולעשות ממנו אזן שיעורו כדי לבשל בו ביצה קלה:",
+   "h": "51a1c410",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>This that you say is with this.</b> – A soft rope, which is soft and new; but with this, which is hard and not fit to bend and to make an ear from it, its measure is enough to cook a light egg with it.",
+   "note": ""
+  },
+  "8:2:3:1": {
+   "he": "<b>הדא דאת אמר בהין גוויא.</b> בזו הקליפה הפנימית של הגמי אבל בהחיצונה ועושין ממנו סביבות הנפה והכברה כדי לעשות שני בתים לנפה ולכברה מפני שהוא קשה ואינה ראויה לתלאי:",
+   "h": "d458a020",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This that you say is with this inner.</b> – With this inner peel of the reed-grass; but with the outer one, from which they make the rims of the sieve and the riddle, [its measure is] enough to make two loops for a sieve and a riddle, because it is hard and not fit for a hanger.",
+   "note": ""
+  },
+  "8:2:3:2": {
+   "he": "<b>תני.</b> בתוספתא פ\"ט וכן להא דלקמן:",
+   "h": "6ab4dc84",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – In the Tosefta, chapter nine; and likewise for what follows.",
+   "note": ""
+  },
+  "8:2:3:3": {
+   "he": "<b>הוצין.</b> שעושין מהן מסיפס למחיצה:",
+   "h": "7f7a49c2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Palm leaves.</b> – From which they make a lattice for a partition.",
+   "note": ""
+  },
+  "8:2:3:4": {
+   "he": "הדא דאת אמר באילין שהן רכות וראויות לעשית מהן אוזן אבל באלו הקשות כדי לעשות צפירה והיא שעושין סביבות הכפיפה למעלה לשפה:",
+   "h": "8a9b8fac",
+   "temple": "",
+   "note_required": false,
+   "en": "This that you say is with these that are soft and fit to make an ear from them; but with these hard ones, enough to make a rim, and that is what they make around the top of the basket as a lip.",
+   "note": ""
+  },
+  "8:2:3:5": {
+   "he": "<b>כלי נצרים.</b> סיב שעושין ממנו כלי נצרים:",
+   "h": "05d60fb8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Wicker vessels.</b> – Fiber from which they make wicker vessels.",
+   "note": ""
+  },
+  "8:2:3:6": {
+   "he": "<b>תורי דקל.</b> הן השורות שסביבות הדקל והוא כעין הסיב:",
+   "h": "42acb770",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Palm rows.</b> – They are the rows around the palm, and it is like fiber.",
+   "note": ""
+  },
+  "8:2:3:7": {
+   "he": "<b>זמורות.</b> של עצי הגפנים:",
+   "h": "655b500f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Vine shoots.</b> – Of the wood of the vines.",
+   "note": ""
+  },
+  "8:2:3:8": {
+   "he": "<b>אם לבהמה.</b> כשהן רכות וראויות למאכל בהמה:",
+   "h": "0621658c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If for an animal.</b> – When they are soft and fit for animal food.",
+   "note": ""
+  },
+  "8:2:3:9": {
+   "he": "כשיעור העצים שהוא אם לתקן כל שהן ואם להיסק כדי לבשל ביצה קלה:",
+   "h": "1ba1e61c",
+   "temple": "",
+   "note_required": false,
+   "en": "Like the measure of wood, which is: if to repair, any amount; and if for fuel, enough to cook a light egg.",
+   "note": ""
+  },
+  "8:2:3:10": {
+   "he": "<b>לנשבין.</b> סביבות הנפה לחזק אותה:",
+   "h": "2f0eea6a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For <i>nashbin</i>.</b> – Around the sieve, to strengthen it.",
+   "note": ""
+  },
+  "8:2:3:11": {
+   "he": "<b>זיפי חזיר.</b> הן הנימין מהשדרה של חזיר ועומדות שורות שורות:",
+   "h": "18812bd2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Pig's bristles.</b> – They are the hairs from the spine of a pig, and they stand in rows upon rows.",
+   "note": ""
+  },
+  "8:2:3:12": {
+   "he": "<b>באילין רכיכתא.</b> שהאחת אינה ראויה לרצענין כעין שעושין בראש החוט של התפירה אא\"כ היא קשה:",
+   "h": "5f6c44b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With these soft ones.</b> – For one is not fit for awls, like what they make at the head of the sewing thread, unless it is hard.",
+   "note": ""
+  },
+  "8:2:3:13": {
+   "he": "<b>חשבון חמש.</b> אם הוציא הגרעינן לחשבון שיעורן בחמש משום שבחמש ראויין הן לסימן החשבון כדרך שעושין לסימן האחת הראשונה היא סימן לעשיריות והשניה הוא למאות והשלישית לאלפים והד' לרבבה והחמישי' למאה אלפים ומכאן ואילך א\"צ לסימן אלא חוזרין וכופלין:",
+   "h": "571d8e49",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For reckoning, five.</b> – If he carried out the pits for reckoning, their measure is five, because with five they are fit for the sign of reckoning, as they make for a sign: the first one is a sign for tens, and the second for hundreds, and the third for thousands, and the fourth for ten thousand, and the fifth for a hundred thousand; and from here on no sign is needed, but they go back and double.",
+   "note": ""
+  },
+  "8:2:3:14": {
+   "he": "אם להזייה של אפר פרה שמזין באזוב והן ג' גבעולין:",
+   "h": "cfed1ef0",
+   "temple": "",
+   "note_required": false,
+   "en": "If for sprinkling of the ash of the [red] heifer, which one sprinkles with hyssop – and they are three stalks.",
+   "note": "The ash of the red heifer (Numbers 19) was mixed with spring water to make the \"water of purification\" (<i>mei ḥattat</i>). It was sprinkled with a bunch of hyssop on anyone impure through contact with a corpse, on the third and seventh day, and only then could he enter the Temple or eat holy things. The Sages ruled that the bunch must consist of three stalks, each with its bud (Parah 11:9). That is why, according to the Tosefta, the measure for carrying out hyssop intended for sprinkling is three stalks. Ritual purity for the sanctuary thus sets a measure for the Shabbat law."
+  },
+  "8:2:4:1": {
+   "he": "<b>ובלבד קטן שהוא יודע לנעול.</b> את המנעל שלו אבל לא בקטן ביותר שאין מדת מנעלו כלום:",
+   "h": "6126bdf5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And provided [it is] a child who knows how to put on.</b> – His shoe; but not a very small child, for the measure of his shoe is nothing.",
+   "note": ""
+  },
+  "8:2:5:1": {
+   "he": "<b>להראותו למוכס אחר.</b> חזי דגברא דפרע מוכסא אנא:",
+   "h": "8704502d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To show it to another tax collector.</b> – \"See that I am a man who has paid the tax.\"",
+   "note": ""
+  },
+  "8:2:5:2": {
+   "he": "<b>לבעל חוב אחר.</b> שרוצה ללות הימנו ולומר חזי דגברא דפרע אנא:",
+   "h": "75e3b1e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To another creditor.</b> – From whom he wants to borrow, and to say: \"See that I am a man who pays.\"",
+   "note": ""
+  },
+  "8:2:6:1": {
+   "he": "<b>אם יש בו חלק וכו'.</b> וקמ\"ל דלא תימא מקום החלק בטל הוא לגביה דכוליה מחוק הוא:",
+   "h": "bbf1e340",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If there is in it a smooth [part], etc.</b> – And it teaches us: do not say that the place of the smooth [part] is nullified with respect to it, since all of it is erased.",
+   "note": ""
+  },
+  "8:3:1:1": {
+   "he": "מתני' <b>עור כדי לעשות קמיע.</b> אם הוא מעובד קצת כגון שהיה מלוח אבל עדיין לא נעשה בקמח ולא נתעבד בעפצים בזה שיעורו כדי לעשות ממנו קמיע ואם לא נתעבד כלל ועדיין הוא רך שיעורו כדי לצור בו משקלות קטנה שמשקלה שקל ואם הוא עשוי בקמח אבל עדיין לא נתעבד בעפצים שיעורו כדי לכתוב עליו את הגט ואם הוא מעובד כל צרכו שיעורו בחמשה על חמשה:",
+   "h": "016c043b",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Hide, enough to make an amulet.</b> – If it is somewhat processed, such as where it was salted but not yet treated with flour and not processed with gall-nuts: with this its measure is enough to make an amulet from it. And if it was not processed at all and is still soft, its measure is enough to tie up small weights with it, whose weight is a shekel. And if it was treated with flour but not yet processed with gall-nuts, its measure is enough to write a bill of divorce on it. And if it was processed as much as needed, its measure is five by five.",
+   "note": ""
+  },
+  "8:3:1:2": {
+   "he": "<b>דוכסוסטוס.</b> מדרך הוא שחולקין את העור לשנים והצד שהוא כנגד השער נקרא דוכסוסטוס וראוי לכתוב עליו מזוזה שמצותה בדוכסוסטוס והצד השני שהוא כנגד הבשר נקרא קלף וכותבין עליו תפילין ושיעורו כדי לכתוב עליו פרשה קטנה של תפילין שהוא שמע ישראל. ולהכי נקיט לפרש שהוא שמע ישראל לאשמעינן שמשערין בכתב קטנה של תפילין ובפרשה קטנה שבהן וכלומר דאע\"ג דבמזוזה נמי אית בה פרשת שמע ישראל לא משערינן בה מפני שרגילין לכתוב כתב של מזוזה יותר גדול מבשל תפילין ואנן אזלינן לחומרא בכל שיעורי שבת במידי דשייכא לכך ולכך ושכיחא לתרוייהו והא קמ\"ל במאי דשנה של תפילין ושהיא שמע ישראל:",
+   "h": "0836cfe8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Dukhsustos</i>.</b> – It is the way to split the hide in two; and the side that is toward the hair is called <i>dukhsustos</i> and is fit for writing a mezuzah on it, whose commandment is on <i>dukhsustos</i>; and the second side, which is toward the flesh, is called <i>qelaf</i>, and one writes tefillin on it. And its measure is enough to write on it the small section of the tefillin, which is \"Hear, O Israel.\" And therefore he took [care] to explain that it is \"Hear, O Israel,\" to teach us that we measure by the small writing of tefillin and by the small section in them. That is, even though in the mezuzah too there is the section \"Hear, O Israel,\" we do not measure by it, because they are accustomed to write the writing of a mezuzah larger than that of tefillin; and we go to stringency in all the measures of Shabbat with something that applies to this and to that and is common for both. And this teaches us, in what he taught \"of tefillin\" and that it is \"Hear, O Israel.\"",
+   "note": ""
+  },
+  "8:3:1:3": {
+   "he": "<b>דיו כדי לכתוב שתי אותיות.</b> והיינו אם הוציא אותו בקולמוס אבל אם הוציאו בכלי בפני עצמו צריך יותר ובכדי שיעלה ממנו על הקולמוס כדי לכתוב שתי אותיות והכי קאמר בגמרא:",
+   "h": "102428ee",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Ink, enough to write two letters.</b> – And that is if he carried it out in a pen; but if he carried it out in a vessel by itself, more is needed: enough that there will come up from it on the pen enough to write two letters. And so he says in the Gemara.",
+   "note": ""
+  },
+  "8:3:1:4": {
+   "he": "זפת וגפרית כדי לעשות נקב בגמרא קאמר במזניק שנו כלומר שמדרך שסותמין את החבית וזופין אותה בזפת ובגפרית שלא יצא היין דרך הסדקין ועושין נקב קטן בהן. שיהא זונק היין דרך הנקב כשהוא רוצה ואם יש בו כדי לעשות נקב קטן כזה זהו שיעור הוצאתן:",
+   "h": "e1228e47",
+   "temple": "",
+   "note_required": false,
+   "en": "Pitch and sulphur, enough to make a hole. In the Gemara he says, \"they taught about a spout\"; that is, that it is the way to close the barrel and pitch it with pitch and sulphur so that the wine does not come out through the cracks, and they make a small hole in them, so that the wine spurts out through the hole when he wants. And if there is in it enough to make such a small hole, that is the measure for carrying it out.",
+   "note": ""
+  },
+  "8:3:1:5": {
+   "he": "<b>שעוה כדי ליתן על פי נקב קטן.</b> לסותמו:",
+   "h": "4dd80803",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Wax, enough to put on the mouth of a small hole.</b> – To close it.",
+   "note": ""
+  },
+  "8:3:2:1": {
+   "he": "גמ' <b>אית תניי תני כדי ליתן על הקמיע.</b> ולא כדי לעשות כדתני במתני' ומפרש לה דמ\"ד כדי לעשות קמיע מיירי בההן רכיכה דהואיל שהוא רך ראוי לעשות הקמיע עליו ומ\"ד כדי ליתן על הקמיע ולכרוך בו מיירי בזה שהוא קשה ואינו ראוי אלא לכרוך בו:",
+   "h": "f5e2f96f",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Some Tannaim teach \"enough to put on the amulet.\"</b> – And not \"enough to make,\" as is taught in the Mishnah. And he explains it: the one who says \"enough to make an amulet\" speaks of this soft one, which, since it is soft, is fit to make the amulet on it; and the one who says \"enough to put on the amulet\" and to wrap it speaks of this hard one, which is fit only to wrap with it.",
+   "note": ""
+  },
+  "8:3:3:1": {
+   "he": "קלף וכו' הדא דאת אמר בקולף פני העור כדפרישית במתני' שחולק את העור לשנים ופני העור זהו החלק שכנגד הבשר וקולף זה של צד הבשר ומתקנו שיהא ראוי לכתוב עליו ולפיכך נקרא קלף וזה שיעורו בפרשה קטנה שבתפילין:",
+   "h": "969a6a6c",
+   "temple": "",
+   "note_required": false,
+   "en": "<i>Qelaf</i>, etc. This that you say is with one who peels the face of the hide, as I explained in the Mishnah: that he splits the hide in two, and the face of the hide is the part toward the flesh; and this one peels [the side] of the flesh and prepares it so that it is fit to write on it, and therefore it is called <i>qelaf</i>; and its measure is the small section of the tefillin.",
+   "note": ""
+  },
+  "8:3:3:2": {
+   "he": "<b>ברם בהון דוכסוסטין כדי לכתוב וכו'.</b> כלו' דקמ\"ל דאפילו כותב הוא בצד הבשר אלא שלא חילק את העור מתחלה נקרא כולו דוכסוסטוס ושיעורו כשיעור דוכסוסטוס ממש כדי לכתוב עליו שתי פרשיות שבמזוזה:",
+   "h": "2cf89d1e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But with the <i>dukhsustin</i>, enough to write, etc.</b> – That is, it teaches us that even if he writes on the side of the flesh, but he did not split the hide at first, all of it is called <i>dukhsustos</i>, and its measure is like the measure of real <i>dukhsustos</i>: enough to write on it the two sections of the mezuzah.",
+   "note": ""
+  },
+  "8:3:4:1": {
+   "he": "הוציא דיו וכו' כדפרישית במתני':",
+   "h": "e86f7775",
+   "temple": "",
+   "note_required": false,
+   "en": "He carried out ink, etc. – As I explained in the Mishnah.",
+   "note": ""
+  },
+  "8:3:4:2": {
+   "he": "<b>תמן תנינן.</b> בפ' י\"ב דפרה אוחז הוא הטהור בקרדום הטמא ובכנפו ומזה עליו ואע\"פ שיש עליו כדי הזייה טהור וכמה יהא במים ויהא בהם כדי הזייה כדי שיטבול ראשי גבעולים ויזה וכלו' חוץ ממה שהאזוב בולע:",
+   "h": "57a35b3c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – In chapter twelve of Parah: \"The pure person holds the impure axe by his garment and sprinkles on it; and even though there is on it enough for sprinkling, he is pure.\" And how much must there be in the water for there to be enough for sprinkling? Enough that he dips the tips of the stalks and sprinkles; that is, apart from what the hyssop absorbs.",
+   "note": "Parah 12 describes the practice of sprinkling the water of purification. A person who is himself pure may sprinkle on an impure vessel, such as an axe that had touched a corpse, while holding it by a cloth. He remains pure even though enough water for a sprinkling is left on the vessel (Parah 12:2). The Mishnah gives the minimum amount of water as enough to dip the tips of the hyssop stalks and sprinkle. The water was scarce and precious, since the ash of only a few red heifers was ever prepared (Parah 3:5). This purification was required of anyone impure through a corpse before entering the Temple or eating holy things."
+  },
+  "8:3:4:3": {
+   "he": "<b>ר' ירמיה בעי.</b> וכי לא מסתברא שאם היה בכלי שצריך יותר מזה ודומיא להא דאמרי' גבי דיו לענין הוצאה ואנן סתמא תנן כדי שיטבול ומשמע אפי' הן בכלי:",
+   "h": "ca44fbf5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yirmeyah asked.</b> – And is it not reasonable that if it was in a vessel, more than this is needed, similar to what we say regarding ink, regarding carrying out? And we learned without specification, \"enough that he dips,\" which implies even if they are in a vessel.",
+   "note": ""
+  },
+  "8:3:5:1": {
+   "he": "<b>כחול וכו' שכן אשה כוחלת.</b> לפעמים אפי' אחת מעיניה להתקשט ויוצאה לשוק והלכך שיעורו בעין אחת אפילו זונה שבזונות אינה עושה כן להתקשט בעין אחת וכלו' דאי אזלת בתר העושים להתקשט א\"כ מדרכן של אלו לכחול שתי העינים ואפי' היא זונה שבזונות ומופקרת לכל אף בלא קישוט כל כך מכל מקום מקפדת לכחול שתיהן ואמאי משער התנא בעין אחת. אלא היינו טעמא שכן אשה כשהיא חוששת באחת מעיניה ואינה יכולה לכחול אותה כוחלת היא עין אחרת שלה ויוצאת כך לשוק:",
+   "h": "dee98d61",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Eye-paint, etc. – for a woman paints.</b> – Sometimes even one of her eyes, to adorn herself, and goes out to the market; and therefore its measure is [for] one eye. Even the most promiscuous of harlots does not do so, to adorn herself with one eye. That is, if you go after those who do [it] to adorn themselves, then it is the way of these to paint both eyes; and even if she is the most promiscuous of harlots and available to all even without so much adornment, in any case she is particular to paint both of them. And why does the Tanna measure by one eye? Rather, this is the reason: for a woman, when she suffers in one of her eyes and cannot paint it, paints her other eye and goes out so to the market.",
+   "note": ""
+  },
+  "8:3:5:2": {
+   "he": "<b>אמר ר' מנא מה.</b> בתמיה וכי תנא חוששת בעיניה במתני' אלא כך הוא שכן אשה כוחלת אחת מעיניה ומטמנת השניה ויוצאת כך לשוק ודרך הצנועות לעשות כן מפני שהולכות מעוטפות ואינן מולות אלא עין אחת כדי לראות וכהאי דכתיב לבבתני באחת מעיניך אלמא שמדרך הצנועות כך הוא:",
+   "h": "d19721b9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Mana said: what?</b> – In wonder; and does the Mishnah teach \"suffers in her eyes\"? Rather, it is so: for a woman paints one of her eyes and hides the second and goes out so to the market. And it is the way of modest women to do so, for they go wrapped and expose only one eye in order to see; and like what is written, \"you have ravished my heart with one of your eyes\" (Song of Songs 4:9). From which [we see] that the way of modest women is so.",
+   "note": ""
+  },
+  "8:3:5:3": {
+   "he": "<b>שכן אשה סומא באחת מעיניה.</b> ועושה נמי כן שכוחלת את השניה:",
+   "h": "3e19ad09",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For a woman is blind in one of her eyes.</b> – And she too does so, that she paints the second.",
+   "note": ""
+  },
+  "8:3:6:1": {
+   "he": "<b>במזניק שנו.</b> כדפרישית במתני':",
+   "h": "a2a75a6c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They taught about a spout.</b> – As I explained in the Mishnah.",
+   "note": ""
+  },
+  "8:3:7:1": {
+   "he": "<b>על פי סדק קטן.</b> לאו נקב ממש אלא ע\"ג סדק שהיא יותר קטן מהנקב:",
+   "h": "8b3d36dd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>On the mouth of a small crack.</b> – Not a real hole, but on a crack, which is smaller than a hole.",
+   "note": ""
+  },
+  "8:4:1:1": {
+   "he": "מתני' <b>דבק כדי ליתן בראש השבשבת.</b> קנה של ציידין ועושין כעין דף קטן בראשו ומשימין עליו דבק כדי שהעוף הבא עליו יהא נדבק בו:",
+   "h": "e066a752",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Bird-lime, enough to put on the top of a fowler's rod.</b> – The reed of the fowlers: they make a kind of small board at its top and put lime on it, so that the bird that comes onto it will stick to it.",
+   "note": ""
+  },
+  "8:4:1:2": {
+   "he": "<b>חרסית.</b> מפרש בגמרא חוורא והוא מה שחופרין בהקרקע ומוציאין משם כעין סיד לבן ועושין ממנו הכור של צורפי הזהב שמתיכין בו ושיעורן כדי לעשות הפי של הכור:",
+   "h": "0a124075",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Clay.</b> – It is explained in the Gemara as \"white\"; and it is what they dig in the ground and bring out from there, like white lime, and they make from it the crucible of the goldsmiths in which they melt; and its measure is enough to make the mouth of the crucible.",
+   "note": ""
+  },
+  "8:4:1:3": {
+   "he": "<b>כדי לעשות פטפוט.</b> הוא הרגל למושב הכור:",
+   "h": "bf1f23c0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Enough to make a <i>patpot</i>.</b> – It is the foot for the seat of the crucible.",
+   "note": ""
+  },
+  "8:4:1:4": {
+   "he": "<b>סובין.</b> דרך לתת סובין על פי הכור שמתיכין בו הזהב או הכסף:",
+   "h": "cddbc677",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Bran.</b> – It is the way to put bran on the mouth of the crucible in which they melt gold or silver.",
+   "note": ""
+  },
+  "8:4:1:5": {
+   "he": "<b>כדי לסוד קטנה שבבנות.</b> דרך הבנות כשמגיעין לפרקן ולא בא להן האורח טופלות אותן בסיד שיהא האורח ממהר לבא וג\"כ להשיר את השער. ויש מפרשין לסוד אצבע קטנה שבבנות מפני שדרך לסוד אותן להשיר את השער ולעדן הבשר וטופלין אברים אברים כדי שלא יזיק להן הסיד:",
+   "h": "29d78ffd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Enough to plaster the smallest of girls.</b> – It is the way of girls, when they reach their age and their period has not come to them, to plaster them with lime so that the period will come quickly, and also to remove the hair. And some explain: to plaster the little finger of girls, because it is the way to plaster them to remove the hair and to refine the flesh; and they plaster limb by limb so that the lime should not harm them.",
+   "note": ""
+  },
+  "8:4:1:6": {
+   "he": "<b>כדי לעשות כלכול.</b> נקראת צידעא שטופלין הצדעין טינפל\"א בלע\"ז להשכיב את השיער:",
+   "h": "1afb10e3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Enough to make a <i>kalkul</i>.</b> – It is called <i>tzid'a</i>, that they plaster the temples – <i>templa</i> in the vernacular – to make the hair lie flat.",
+   "note": ""
+  },
+  "8:4:1:7": {
+   "he": "<b>אנדיפי.</b> היא בת צידעא שטופלין על הפדחת להסיר את שערות הקטנות והדקות והל' כת\"ק:",
+   "h": "ee970455",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Andifi</i>.</b> – It is the \"daughter of the temple,\" that they plaster on the forehead to remove the small and thin hairs. And the law is like the first Tanna.",
+   "note": ""
+  },
+  "8:4:2:1": {
+   "he": "גמ' <b>מהו חרסית חוורה.</b> כדפרישי' במתני':",
+   "h": "24bce061",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>What is clay? White.</b> – As I explained in the Mishnah.",
+   "note": ""
+  },
+  "8:4:2:2": {
+   "he": "<b>תני שמואל.</b> ובדבי שמואל תני שהעפר והאפר שיעורן כדי לכסות וכו':",
+   "h": "f6775569",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Shmuel taught.</b> – And in the [academy] of the house of Shmuel it is taught that earth and ash, their measure is enough to cover, etc.",
+   "note": ""
+  },
+  "8:4:3:1": {
+   "he": "<b>חרש כל שהוא וכן הגמי כל שהוא מותר לטלטלן בתוך הבית.</b> בשבת מפני שראוין לכסות בהן את הרוק וכיוצא בו:",
+   "h": "3fe42256",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A potsherd, any amount, and likewise reed-grass, any amount, it is permitted to move them within the house.</b> – On Shabbat, because they are fit to cover spittle and the like with them.",
+   "note": ""
+  },
+  "8:4:3:2": {
+   "he": "<b>ובלבד מן המוכן.</b> שתהא דעתו עליהן ולאפוקי אם השליכן לאשפה וכדתני כן וכו':",
+   "h": "ae73f192",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And provided [it is] from what is prepared.</b> – That his mind is on them; and to exclude if he threw them on the rubbish heap; and as it is taught, etc.",
+   "note": ""
+  },
+  "8:4:4:1": {
+   "he": "<b>אמר רבי וכו'.</b> כך היא בתוספתא פ\"ט:",
+   "h": "67eba846",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi said, etc.</b> – So it is in the Tosefta, chapter nine.",
+   "note": ""
+  },
+  "8:4:4:2": {
+   "he": "<b>בעשוי כביצה.</b> חתיכה עבה שראויה לכלכול ודברי ר' נחמיה בחבוט הסיב במים ונימוח הוא שראוי להנדיפי:",
+   "h": "227abd27",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With what is made like an egg.</b> – A thick piece that is fit for a <i>kalkul</i>; and the words of Rabbi Neḥemiah [refer] to beaten fiber in water that has dissolved, which is fit for the <i>andifi</i>.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

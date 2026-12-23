@@ -1,0 +1,380 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 7,
+ "teil": 10,
+ "template": {
+  "stand": "e39cf102",
+  "created": "2026-12-23",
+  "halakhot": [
+   "7:3",
+   "7:4"
+  ],
+  "comments": 44,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "7:3:1:1": {
+   "he": "מתני' <b>כל הכשר להצניע.</b> שהוא מין העשוי לצורך האדם:",
+   "h": "c097c9fb",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Whatever is fit to be stored away.</b> – That it is a kind made for the need of a person.",
+   "note": ""
+  },
+  "7:3:1:2": {
+   "he": "<b>ומצניעין כמוהו.</b> כמות זה כלומר שיש בו שיעור הראוי להצניע:",
+   "h": "f300e7b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one stores away the like of it.</b> – The quantity of this; that is, that there is in it a measure fit to be stored away.",
+   "note": ""
+  },
+  "7:3:1:3": {
+   "he": "<b>אינו חייב אלא המצניע.</b> אם נעשה חביב לאדם אחד והצניע חייב על הוצאתו אם חזר והוציאו אבל אדם אחר אינו חייב עליו דלגביה לאו מלאכה היא:",
+   "h": "9b61da42",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Only the one who stores it away is liable.</b> – If it became dear to one person and he stored it away, he is liable for carrying it out if he again carried it out; but another person is not liable for it, for with respect to him it is not a labor.",
+   "note": ""
+  },
+  "7:3:2:1": {
+   "he": "גמ' <b>לעכו\"ם איתאמרת.</b> הא דתנן כל הכשר להצניע לאפוקי איסורי עכו\"ם שאינו חייב עליהן:",
+   "h": "546a0c1d",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>It was said about idolatry.</b> – What we learned, \"whatever is fit to be stored away,\" is to exclude things forbidden as idolatry, for which he is not liable.",
+   "note": ""
+  },
+  "7:3:2:2": {
+   "he": "<b>לאיסורי הנאה איתאמרית.</b> לאו דוקא עכו\"ם דמאיסי וצריך לאבדן אלא אפילו שאר איסורי הנאה א\"נ בעכו\"ם אפשר דחייב כר' יהודה דאמר לקמן בפ' ר\"ע המוציא משמשי עכו\"ם כל שהוא חייב הלכך מוקי לה בשאר איסורי עכו\"ם:",
+   "h": "1006463f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was said about things forbidden for benefit.</b> – Not specifically idolatry, which is repulsive and must be destroyed, but even other things forbidden for benefit. Alternatively, with idolatry it is possible that he is liable, like Rabbi Yehuda, who says further on in the chapter \"Rabbi Akiva\": one who carries out accessories of idolatry, any amount, is liable. Therefore he establishes it with other things forbidden as idolatry.",
+   "note": ""
+  },
+  "7:3:2:3": {
+   "he": "<b>לשיעורין איתאמרית.</b> לאפוקי כשאין בו כשיעור ה\"ל אינו כשר להצניע:",
+   "h": "caac33dc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was said about the measures.</b> – To exclude where there is not in it the measure; it is [then] not fit to be stored away.",
+   "note": ""
+  },
+  "7:3:2:4": {
+   "he": "<b>אית תניי תני חייב חטאת.</b> פי' דתני במתני' והוציאו בשבת חייב חטאת והיינו כרב חסדא דאיירי בשהוציא בכשיעור:",
+   "h": "39ed0dd6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Some Tannaim teach \"liable to a sin offering.\"</b> – Explanation: that he teaches in the Mishnah \"and he carried it out on Shabbat, he is liable to a sin offering\"; and that is like Rav Ḥisda, who speaks of where he carried out the measure.",
+   "note": ""
+  },
+  "7:3:2:5": {
+   "he": "<b>ואית תניי תני במתני' חייב חטאת בכל שהוא.</b> דכיון דכשר להצניעו ומצניעין כמוהו חייב אפילו בפחות מכשיעור והיינו כר\"ל ור\"י ודלא כר' חסדא דהא לאו לשיעורין איתאמרית:",
+   "h": "02546e3a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And some Tannaim teach in the Mishnah \"liable to a sin offering for any amount.\"</b> – For since it is fit to store it away and one stores away the like of it, he is liable even for less than the measure. And that is like Resh Lakish and Rabbi Yoḥanan, and not like Rav Ḥisda, for it was not said about the measures.",
+   "note": ""
+  },
+  "7:3:2:6": {
+   "he": "<b>כגון המוך שהתקינה לנדתה.</b> אתי לאפוקי מוך שהתקינה לנדתה שאינו כשר להצניעו:",
+   "h": "882e9e09",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Such as the wad that she prepared for her menstruation.</b> – It comes to exclude the wad that she prepared for her menstruation, which is not fit to store away.",
+   "note": ""
+  },
+  "7:4:1:1": {
+   "he": "מתני' <b>עצה.</b> תבן של מיני קטניות:",
+   "h": "e05c311e",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Stalks.</b> – Straw of kinds of legumes.",
+   "note": ""
+  },
+  "7:4:1:2": {
+   "he": "<b>כמלא פי גמל.</b> נפיש שיעור' מפי פרה אבל כמלא פי פרה לא מיחייב שאין מאכילין אותו אלא לגמלים:",
+   "h": "a3cbb995",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The full mouth of a camel.</b> – Its measure is larger than the mouth of a cow; but at the full mouth of a cow he is not liable, for one feeds it only to camels.",
+   "note": ""
+  },
+  "7:4:1:3": {
+   "he": "<b>עמיר.</b> קשין של שבלים:",
+   "h": "9017f025",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Sheaf-stalks.</b> – The stalks of the ears.",
+   "note": ""
+  },
+  "7:4:1:4": {
+   "he": "<b>פי טלה.</b> נפיש מפי גדי הלכך עמיר דלא חזי לגדי לא מיחייב כמלא פי גדי עד דאיכא מלא פי טלה אבל עשבים הואיל וחזי בין לטלה בין לגדי מיחייב אפי' כמלא פי הגדי:",
+   "h": "7e326dbd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The mouth of a lamb.</b> – It is larger than the mouth of a kid. Therefore sheaf-stalks, which are not fit for a kid, he is not liable for at the full mouth of a kid until there is the full mouth of a lamb; but grasses, since they are fit both for a lamb and for a kid, he is liable for even at the full mouth of a kid.",
+   "note": ""
+  },
+  "7:4:1:5": {
+   "he": "<b>לחין.</b> הראויין לאדם כגרוגרת דזה שיעור לכל מאכל אדם לשבת אבל כמלא פי גדי לא דלחים לא חזי לגדי:",
+   "h": "fa5ea48d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Moist.</b> – Those fit for a person: the size of a dried fig, for this is the measure for all human food for Shabbat; but not the full mouth of a kid, for moist ones are not fit for a kid.",
+   "note": ""
+  },
+  "7:4:1:6": {
+   "he": "<b>ואין מצטרפין זה עם זה.</b> אם הוציא חצי שיעור מזה וחצי שיעור מזה:",
+   "h": "c341f0d3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they do not combine with one another.</b> – If he carried out half a measure of this and half a measure of that.",
+   "note": ""
+  },
+  "7:4:1:7": {
+   "he": "<b>אוכלין.</b> אוכלי אדם:",
+   "h": "0e3bf351",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Foods.</b> – Human foods.",
+   "note": ""
+  },
+  "7:4:1:8": {
+   "he": "<b>ומצטרפין.</b> כל אוכלי אדם זה עם זה:",
+   "h": "010dc2b7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they combine.</b> – All human foods with one another.",
+   "note": ""
+  },
+  "7:4:1:9": {
+   "he": "<b>חוץ מקליפיהן.</b> שאינן אוכלין ואין משלימין השיעור:",
+   "h": "a322a47e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Except for their peels.</b> – Which are not food and do not complete the measure.",
+   "note": ""
+  },
+  "7:4:1:10": {
+   "he": "<b>ועוקציהן.</b> זנב הפירי דהוא עץ בעלמא:",
+   "h": "8bafe651",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And their stalks.</b> – The tail of the fruit, which is mere wood.",
+   "note": ""
+  },
+  "7:4:1:11": {
+   "he": "<b>וסובן.</b> קליפת חיטין הנושרת מחמת כתישה:",
+   "h": "5428b8e6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And their bran.</b> – The husk of wheat that falls off because of the pounding.",
+   "note": ""
+  },
+  "7:4:1:12": {
+   "he": "<b>ומורסנן.</b> הנשאר בנפה דמידי דחשיב בעינן והני לאו אוכל נינהו:",
+   "h": "986c4f86",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And their coarse bran.</b> – What remains in the sieve; for we require something significant, and these are not food.",
+   "note": ""
+  },
+  "7:4:1:13": {
+   "he": "<b>כל הקליפות אין מצטרפין כדאמרן חוץ מקליפי עדשים שמצטרפות אותן שמתבשלות עמהן.</b> לאפוקי קליפה חיצונה שהן גדילות בתוכה הנושרת בגורן:",
+   "h": "c5188348",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All the peels do not combine, as we said, except the peels of lentils, which combine – those that are cooked with them.</b> – To exclude the outer husk in which they grow, which falls off on the threshing floor.",
+   "note": ""
+  },
+  "7:4:2:1": {
+   "he": "גמ' <b>חמור.</b> מי ששיעורו קטן הוא חמור משלים לדבר ששיעורו גדול וכדמפרש:",
+   "h": "5f5c631c",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>The severe.</b> – The one whose measure is small is severe, and completes the thing whose measure is large, as he explains.",
+   "note": ""
+  },
+  "7:4:2:2": {
+   "he": "<b>עשבים.</b> מצטרף עם תבן להשלים פי פרה:",
+   "h": "d3014a85",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Grasses.</b> – Combine with straw to complete the mouth of a cow.",
+   "note": ""
+  },
+  "7:4:2:3": {
+   "he": "<b>אין התבן משלים לעשבים.</b> לפי הגדי ששיעורו קטן וקל:",
+   "h": "c311d3ab",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Straw does not complete grasses.</b> – For the mouth of a kid, whose measure is small and light.",
+   "note": ""
+  },
+  "7:4:2:4": {
+   "he": "<b>תמן תנינן.</b> כלים פ' כ\"ז:",
+   "h": "85604705",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – Kelim, chapter twenty-seven.",
+   "note": ""
+  },
+  "7:4:2:5": {
+   "he": "<b>הבגד והשק.</b> מצטרפין שהבגד משלים שיעור השק שק עשוי מנוצה של עזים והבגד שלשה על שלשה והשק ד' על ד' והעור ה' על ה' מפץ ו' על ו':",
+   "h": "bbeca615",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The garment and the sack.</b> – Combine, for the garment completes the measure of the sack. A sack is made of goats' hair. And the garment [is] three by three, and the sack four by four, and the hide five by five, the mat six by six.",
+   "note": ""
+  },
+  "7:4:2:6": {
+   "he": "<b>רש\"א.</b> לכך מצטרפין מפני שהן ראוין לטמא מושב אם צירף משנים יחד טלאי למרדעת של חמור כשיעורו לענין מושב הזב אם קצע משנים מהם ותיקן טפח על טפח לישב עליו מיטמא ליה אב הטומא' במושב הזב דתניא המקצע מכולן טפח על טפח טמאה מושב וטעמו לפי שראוי לתלות ע\"ג החמור שאינו מקפיד אם הוא משני מינין:",
+   "h": "0e1f2a86",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Shimon said.</b> – Therefore they combine, because they are fit to become impure as a seat: if he joined two together as a patch for a donkey's saddle-cloth, its measure regarding the seat of the <i>zav</i> – if he cut from two of them and made a handbreadth by a handbreadth to sit on it, it becomes for him a primary source of impurity through the seat of the <i>zav</i>. For it is taught: one who cuts from all of them a handbreadth by a handbreadth, it is impure as a seat. And his reason is that it is fit to hang on the donkey, which is not particular whether it is of two kinds.",
+   "note": ""
+  },
+  "7:4:2:7": {
+   "he": "<b>רבי ירמיה פריך הניחא.</b> התם מצטרפין לפי שראויין לטמא מושב בטפח וכדפרישית:",
+   "h": "899974fb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yirmeyah objects: it is well.</b> – There they combine because they are fit to become impure as a seat at a handbreadth, and as I explained.",
+   "note": ""
+  },
+  "7:4:2:8": {
+   "he": "<b>ה\"ג הכא מניין.</b> וה\"פ מניין שמצטרפין כאן וקשיא אדר\"י בן חנינה:",
+   "h": "bf26aa18",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Here, from where?\"</b> – And this is the explanation: from where [do we know] that they combine here? And it is difficult for Rabbi Yose ben Ḥanina.",
+   "note": ""
+  },
+  "7:4:2:9": {
+   "he": "<b>שכן שוו בהיסק.</b> שהמוציא תבן ועשבים להסיק שווין בשיעורן:",
+   "h": "36138603",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For they are equal in fuel.</b> – For one who carries out straw and grasses to kindle with: they are equal in their measure.",
+   "note": ""
+  },
+  "7:4:2:10": {
+   "he": "<b>אנן בעינן הוצאה.</b> דמתני' בהוצאה איירי ועלה קאמר דמצטרפין ואת אמרת דשוין בהיסק:",
+   "h": "354c68d1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>We require carrying out.</b> – For the Mishnah speaks of carrying out, and about it he says that they combine; and you say that they are equal in fuel?",
+   "note": ""
+  },
+  "7:4:2:11": {
+   "he": "<b>ה\"ג אר\"ל בר\"י קומי ר' יוסי שכן שוו בדוגמא.</b> וה\"פ שכן שוו במי שיש לו למכור צובר מכולן להראות שיש לו למכור מכולן וניחא ליה שיהו מחוברין יחד דאיידי דזוטרא כל חד וחד הרוח מפזרתו:",
+   "h": "de2ad881",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Rabbi Elazar son of Rabbi Yose said before Rabbi Yose: for they are equal in a sample.\"</b> – And this is the explanation: for they are equal for one who has [them] to sell: he heaps [some] of all of them to show that he has [them] to sell of all of them; and it suits him that they should be joined together, for since each one is small, the wind scatters it.",
+   "note": ""
+  },
+  "7:4:2:12": {
+   "he": "<b>ניתני בהוצאת כוס קטן.</b> שדרך לתת הדוגמא בכוס קטן:",
+   "h": "d4a59fde",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let him teach about carrying out a small cup.</b> – For the way is to put the sample in a small cup.",
+   "note": ""
+  },
+  "7:4:2:13": {
+   "he": "<b>ומשני אר\"ח קופדה.</b> בשר משלים לפיסת לחם שהרי הבשר טוב יותר למאכל ה\"ה ה\"נ העשבים טובים לפרה לאכול מן התבן הלכך מצטרפין משא\"כ התבן לפי גדי הוה כלחם לבשר דלא מצטרפי:",
+   "h": "5ec97b68",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: Rabbi Ḥananiah said, the meat.</b> – Meat completes a piece of bread, for meat is better for food; so too here, grasses are better for a cow to eat than straw; therefore they combine. Which is not so with straw for the mouth of a kid: it is like bread for meat, and they do not combine.",
+   "note": ""
+  },
+  "7:4:2:14": {
+   "he": "<b>המוציא תבן לפרה.</b> להאכיל לפרה ויותר נ\"ל לגרוס המוציא עצה לפרה כמלא פי פרה ויש לזו הגירסא סמך מבבלי:",
+   "h": "1f3b2773",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who carries out straw for a cow.</b> – To feed a cow. And it seems more [correct] to me to read \"one who carries out stalks for a cow, the full mouth of a cow\"; and this reading has support from the Bavli.",
+   "note": ""
+  },
+  "7:4:2:15": {
+   "he": "<b>ר\"א משמיה דר\"י פריך מעתה.</b> לדברי ר\"ה דאמר דאזלינן בתר דעת המוציא אם כן אם הוציא אוכלין פחות מכשיעור כפי חולה יהא חייב:",
+   "h": "4d9a3a54",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Elazar in the name of Rabbi Yoḥanan objects: from now on.</b> – According to the words of Rabbi Hoshaya, who said that we go after the intention of the one who carries out, if so, if he carried out food less than the measure, according to a sick person, he should be liable.",
+   "note": ""
+  },
+  "7:4:2:16": {
+   "he": "<b>ה\"ג מודה רבי הושעיה שאם הוציא עשבים לפרה כמלא פי גדי שהוא פטור.</b> דלפי הגירסת שלפנינו קשיא הא מפורש קאמר כמלא פי פרה לפרה ועוד מתניתין היא ואפשר לדחוק ולקיים הגירסא דה\"ק מודה ר\"ה שאם הוציא וכו' ול\"ק ממוציא לחולה דמודה ר\"ה אפילו פרה שאינה אוכלת יותר מן גדי אפ\"ה שיעורו כסתם פרה:",
+   "h": "c4df7128",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Rabbi Hoshaya agrees that if he carried out grasses for a cow the full mouth of a kid, he is exempt.\"</b> – For according to the reading before us it is difficult: it says explicitly, \"the full mouth of a cow for a cow\"; and further, it is a Mishnah. And it is possible to force and maintain the reading, that it says thus: Rabbi Hoshaya agrees that if he carried out, etc. And there is no difficulty from one who carries out for a sick person, for Rabbi Hoshaya agrees that even [for] a cow that does not eat more than a kid, even so its measure is like an ordinary cow.",
+   "note": ""
+  },
+  "7:4:2:17": {
+   "he": "<b>דלא תסבור וכו'.</b> הא דאמינא לך דמודה ר\"ה היינו טעמא דלא תטעי ותאמר דאפי' לקולא אם הוציא עשבים מלא פו גדי לפרה דחייב קמ\"ל דפטור:",
+   "h": "4b0c8be8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That you should not think, etc.</b> – What I told you, that Rabbi Hoshaya agrees, this is the reason: so that you should not err and say that even for leniency, if he carried out grasses the full mouth of a kid for a cow, he is liable; it teaches us that he is exempt.",
+   "note": ""
+  },
+  "7:4:2:18": {
+   "he": "<b>הגע עצמך.</b> שאין במאכל עצמו כגרוגרת וכגרוגרת פסולת ויצטרפו בתמיה ולר\"י דמתניתין פריך:",
+   "h": "7ce3615d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Consider.</b> – That there is not in the food itself the size of a dried fig, and [there is] the size of a dried fig with refuse: shall they combine? In wonder; and he objects according to Rabbi Yehuda of the Mishnah.",
+   "note": ""
+  },
+  "7:4:3:1": {
+   "he": "<b>הדא דאת אמר.</b> דמצטרפין קליפי עדשים באדומות היינו חדשות:",
+   "h": "a985f7f6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This that you say.</b> – That peels of lentils combine – with red ones, that is, new ones.",
+   "note": ""
+  },
+  "7:4:3:2": {
+   "he": "<b>אבל בשחורות.</b> והן הישנות:",
+   "h": "d0f7a31d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But with black ones.</b> – And they are the old ones.",
+   "note": ""
+  },
+  "7:4:3:3": {
+   "he": "<b>פורשות הן.</b> אינו מתבשלות עמהן מפני שנראין כזבובין בקערה:",
+   "h": "6bdac3d8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They separate.</b> – They are not cooked with them, because they look like flies in a bowl.",
+   "note": ""
+  },
+  "7:4:3:4": {
+   "he": "הדרן עלך פרק כלל גדול",
+   "h": "32e86f59",
+   "temple": "",
+   "note_required": false,
+   "en": "We have finished the chapter \"A great principle.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}

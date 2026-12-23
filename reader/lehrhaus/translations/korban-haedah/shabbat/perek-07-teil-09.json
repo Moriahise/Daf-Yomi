@@ -1,0 +1,971 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 7,
+ "teil": 9,
+ "template": {
+  "stand": "a8f3245e",
+  "created": "2026-12-23",
+  "halakhot": [
+   "7:2"
+  ],
+  "comments": 118,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "7:2:44:1": {
+   "he": "<b>שהיו משרבטין בבהמה.</b> שהיו מכין את הבהמה בשרביט כי היכא דליתאדם העור כשיפשיטו אותה:",
+   "h": "7cba7ae6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For they used to strike the animal with a rod.</b> – For they used to strike the animal with a rod so that the hide would become red when they flayed it.",
+   "note": ""
+  },
+  "7:2:44:2": {
+   "he": "<b>ונצרר בה דם חייב.</b> משום צובע:",
+   "h": "ff6cc18b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And blood collected in it – he is liable.</b> – Because of dyeing.",
+   "note": ""
+  },
+  "7:2:44:3": {
+   "he": "<b>המאדים אודם בשפה.</b> פי' אפילו בשפה שהיא אדומה אלא שמוסיף בה אדמימות חייב משום צובע:",
+   "h": "3c176932",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who reddens [with] red on the lip.</b> – Explanation: even on a lip that is red, but he adds redness to it: he is liable because of dyeing.",
+   "note": ""
+  },
+  "7:2:44:4": {
+   "he": "<b>חייב משום נטילת נשמה.</b> שבאותו מקום כי הדם הוא הנפש:",
+   "h": "f5575855",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is liable because of taking a life.</b> – For in that place [there is life], for the blood is the life.",
+   "note": ""
+  },
+  "7:2:44:5": {
+   "he": "<b>הראשון.</b> שעושה הציור באבר או בדיו חייב משום כותב:",
+   "h": "e0f608dc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The first.</b> – Who makes the figure in lead or in ink is liable because of writing.",
+   "note": ""
+  },
+  "7:2:44:6": {
+   "he": "<b>והשני.</b> המעביר הצבע עליו חייב משום צובע:",
+   "h": "69c9095b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the second.</b> – Who passes the dye over it is liable because of dyeing.",
+   "note": ""
+  },
+  "7:2:44:7": {
+   "he": "<b>חיסור.</b> הראשון בהצורה אבר יבא השני וגמרה:",
+   "h": "2eae0cea",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He left lacking.</b> – The first [left] a limb in the figure; the second came and completed it.",
+   "note": ""
+  },
+  "7:2:44:8": {
+   "he": "<b>חייב משום מכה בפטיש.</b> דכל גמר מלאכה חייבין בה משום מכה בפטיש:",
+   "h": "bdb4a0fb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is liable because of striking with a hammer.</b> – For every completion of a labor one is liable because of striking with a hammer.",
+   "note": ""
+  },
+  "7:2:44:9": {
+   "he": "<b>היו עושין סחיטה מלאכה בפני עצמה.</b> מי שסוחט לא היה מכבס שתחלה מכבסין הבגדים במים וסוחטין אותו ואח\"כ צובעין אותו ועשו לסחיטה ענין בפני עצמה שלא ה\"ל תולדה דמלבן ונחשבת לאב מלאכה בפני עצמה:",
+   "h": "f0c5634f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They used to make squeezing a labor by itself.</b> – The one who squeezed was not the one who laundered; for first they launder the garments in water and squeeze it, and afterwards they dye it. And they made squeezing a matter by itself, so that it is not a derivative of whitening, and it is counted as a primary labor by itself.",
+   "note": ""
+  },
+  "7:2:44:10": {
+   "he": "<b>וניתני.</b> לר\"י בנו של ריב\"ב מ' מלאכות:",
+   "h": "ca4bd2c2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And let him teach.</b> – According to Rabbi Yishmael the son of Rabbi Yose ben Beroka, forty labors.",
+   "note": ""
+  },
+  "7:2:44:11": {
+   "he": "<b>ומשני לא אתינן מיתני.</b> לא אתא התנא למתני במתני' אלא מלאכות שהכל מודים בהו אבל בפלוגתא לא קמיירי:",
+   "h": "46a5f3ef",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: we do not come to teach.</b> – The Tanna did not come to teach in the Mishnah except labors about which everyone agrees; but he is not concerned with disputes.",
+   "note": ""
+  },
+  "7:2:45:1": {
+   "he": "<b>ההן דעביד חבלין.</b> האי מאן שעושה חבלי' או שעושה אזור חייב משום טווה:",
+   "h": "dc175e37",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who makes ropes.</b> – Whoever makes ropes, or who makes a belt, is liable because of spinning.",
+   "note": ""
+  },
+  "7:2:45:2": {
+   "he": "<b>קונטרין.</b> כמין שק העשוי מקנים:",
+   "h": "7defcf03",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Qontarin</i>.</b> – A kind of sack made of reeds.",
+   "note": ""
+  },
+  "7:2:45:3": {
+   "he": "<b>נפן.</b> היינו נפה:",
+   "h": "af237e33",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Nafan</i>.</b> – That is, a sieve.",
+   "note": ""
+  },
+  "7:2:45:4": {
+   "he": "<b>מחצלן.</b> מחצלת:",
+   "h": "fe02fabd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Maḥtzalan</i>.</b> – A mat.",
+   "note": ""
+  },
+  "7:2:45:5": {
+   "he": "<b>כד מישתייה בקוביה.</b> כשמשימה השתי בתוך הנקבים:",
+   "h": "d33e706a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When she warps the <i>qubya</i>.</b> – When she puts the warp into the holes.",
+   "note": ""
+  },
+  "7:2:45:6": {
+   "he": "<b>כד יהבה קדמה.</b> כשנותנת החוטי' בנקבי' שלפניה חייבת משום עושה בתי נירין:",
+   "h": "04f0c449",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When she puts the <i>qadmah</i>.</b> – When she puts the threads into the holes in front of her: she is liable because of making heddle loops.",
+   "note": ""
+  },
+  "7:2:45:7": {
+   "he": "ה\"ג משום עושה בתין:",
+   "h": "ee653043",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"because of making loops.\"",
+   "note": ""
+  },
+  "7:2:45:8": {
+   "he": "<b>כד מקימה.</b> כשמקמת האורג חייבת משום בונה:",
+   "h": "b5a32a92",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When she sets it up.</b> – When she sets up the loom: she is liable because of building.",
+   "note": ""
+  },
+  "7:2:45:9": {
+   "he": "<b>כד מתייא.</b> כשהיא מתחלת לארוג מעשה אורג מתרגמינן עובד מחי:",
+   "h": "d857c640",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When she strikes.</b> – When she begins to weave; \"the work of the weaver\" (Exodus 26:31; 28:32) we render \"the work of the striker.\"",
+   "note": ""
+  },
+  "7:2:45:10": {
+   "he": "<b>כד מקטעא בנימייא.</b> כשחותכים הנימין היוצאין:",
+   "h": "0633578e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When she cuts the threads.</b> – When they cut the threads that stick out.",
+   "note": ""
+  },
+  "7:2:45:11": {
+   "he": "<b>קופין.</b> קופות מקנים וסיב:",
+   "h": "dfd2f838",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Baskets.</b> – Baskets of reeds and fiber.",
+   "note": ""
+  },
+  "7:2:45:12": {
+   "he": "<b>כד צפר.</b> כשמתחיל לעשות גדיל סביב הקופה בשוליה:",
+   "h": "05a2d1f6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he braids.</b> – When he begins to make a braid around the basket at its bottom.",
+   "note": ""
+  },
+  "7:2:45:13": {
+   "he": "<b>כוף.</b> כפף הסביבו' לצדדין חייב משום בונה:",
+   "h": "5e605e72",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He bends.</b> – He bent the surroundings to the sides: he is liable because of building.",
+   "note": ""
+  },
+  "7:2:45:14": {
+   "he": "<b>מילין ערסיין.</b> מין עץ ששמו מילין עושה מטות:",
+   "h": "0d480d04",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Milin arsayin</i>.</b> – A kind of wood whose name is <i>milin</i>; he makes beds.",
+   "note": ""
+  },
+  "7:2:45:15": {
+   "he": "<b>קנקלטון.</b> הוא כחדרים קטנים כמו קנקילון:",
+   "h": "f1b38e2a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Qanqalṭon</i>.</b> – It is like small rooms, like a lattice.",
+   "note": ""
+  },
+  "7:2:45:16": {
+   "he": "<b>בחף אחד.</b> פי' היתידות היוצאין מעץ שקושרין בו הניר קרוי חף וקאמר דשני נירין בחף אחד או שני חפין בניר אחד כגון שכפל הניר חייב:",
+   "h": "14e46b98",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With one <i>ḥaf</i>.</b> – Explanation: the pegs that stick out of the wood to which they tie the heddle are called <i>ḥaf</i>. And he says that two heddles in one <i>ḥaf</i>, or two <i>ḥafin</i> in one heddle, such as where he doubled the heddle: he is liable.",
+   "note": ""
+  },
+  "7:2:46:1": {
+   "he": "<b>ומשני שהיו קושרין את המיתרים.</b> של הקלעים:",
+   "h": "01f3fc40",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: for they used to tie the cords.</b> – Of the hangings.",
+   "note": ""
+  },
+  "7:2:46:2": {
+   "he": "<b>ופריך ולא לשעה היתה.</b> הקשיר' הלזו שהרי כשנסעו התירו את הקשרים וה\"ל קשר שאינו של קיימא שאין חייבין עליו:",
+   "h": "b7a97f64",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: and was it not temporary?</b> – This tying; for when they journeyed they untied the knots, and it is a knot that is not permanent, for which one is not liable.",
+   "note": ""
+  },
+  "7:2:46:3": {
+   "he": "<b>כמו שהוא לעולם.</b> שהרי לא ידעו אימתי יסעו:",
+   "h": "f522e48c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>As if it were forever.</b> – For they did not know when they would journey.",
+   "note": ""
+  },
+  "7:2:46:4": {
+   "he": "<b>מכיון שהבטיחן הקב\"ה להכניסן לארץ.</b> ידעו שלא יהיו הקשרים לעולם וכיון שכן אינו קשר של קיימא וקשיא מאי קשירה היתה במשכן:",
+   "h": "4454cad2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Since the Holy One, blessed be He, promised them to bring them into the land.</b> – They knew that the knots would not be forever; and since so, it is not a permanent knot. And it is difficult: what tying was there in the Tabernacle?",
+   "note": ""
+  },
+  "7:2:46:5": {
+   "he": "<b>מתופרי יריעות למדו.</b> מלאכת הקושר והמתיר:",
+   "h": "f07e09d2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From the sewers of the curtains they learned.</b> – The labor of tying and untying.",
+   "note": ""
+  },
+  "7:2:46:6": {
+   "he": "<b>לעשותן קשרים קשרים.</b> תרי קשרי בהדי הדדי אי אפשר שמגונה הוא אלא לאחר אריגתו מתיר הראשון ומניח השני:",
+   "h": "429092e5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To make them knots upon knots.</b> – Two knots together is impossible, for it is unsightly; rather, after its weaving he unties the first and leaves the second.",
+   "note": ""
+  },
+  "7:2:46:7": {
+   "he": "<b>ההן חייטא אומנא.</b> חייט שהוא אומן אינו. מניח צדדי הקשירה של החוט שיהא נראה מבחוץ אלא מבליע שני ראשיו בתוך התפירה:",
+   "h": "8cbe8dc0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This expert tailor.</b> – A tailor who is an expert does not leave the sides of the tying of the thread so that it is seen from outside, but absorbs its two ends within the sewing.",
+   "note": ""
+  },
+  "7:2:46:8": {
+   "he": "<b>והיידא אמרה דא.</b> אהאי קאמר חזקיה דבר זה שהחייט האומן מבליע אותן:",
+   "h": "d87ccf95",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And which one says this?</b> – About this Ḥizkiyah says this thing, that the expert tailor absorbs them.",
+   "note": ""
+  },
+  "7:2:46:9": {
+   "he": "<b>מאורג היריעות למדו.</b> וקשיא א\"כ היה מגונה שהרי חוטין היו כפול ששה לכך קאמר שהיו מבליעין הצדדים:",
+   "h": "3fa425a3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From the weaver of the curtains they learned.</b> – And it is difficult: if so, it would be unsightly, for the threads were sixfold; therefore he says that they absorbed the ends.",
+   "note": "The Sages teach that each thread of the Mishkan curtains and of the priestly garments was \"sixfold\" (<i>kaful shishah</i>), each strand twisted from six fibres (Yoma 71b). They derive this from the repeated word <i>shesh</i>, \"fine linen,\" and from \"twisted\" (<i>moshzar</i>) in Exodus 26:1 and 28:6. A knot in such a heavy thread would show clearly in the fabric. Korban HaEdah therefore explains that the weavers worked the loose ends into the weave, so that the curtain stayed perfectly smooth. The same standard held in the Second Temple for the weaving of the parokhet and the priestly garments (Shekalim 8:5; Yoma 3:7)."
+  },
+  "7:2:46:10": {
+   "he": "<b>אורך היריעה האחת.</b> שתהא נארגת באחת ולא שיארגו חתיכות חתיכות ואח\"כ יתפרם יחד ולא היו החוטין ארוכים כל כך והיו צריכין לקשו':",
+   "h": "d44525c4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"The length of the one curtain\" (Exodus 26:2).</b> – That it should be woven in one [piece], and not that they weave pieces upon pieces and afterwards sew them together. And the threads were not so long, and they needed to tie.",
+   "note": ""
+  },
+  "7:2:46:11": {
+   "he": "<b>הוה שרי ליה.</b> פתח אותו ומעייל את הצדדים לתוכו:",
+   "h": "9e81918e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He would untie it.</b> – He opened it and brought the ends into it.",
+   "note": ""
+  },
+  "7:2:46:12": {
+   "he": "<b>אפי' ערב.</b> שביריעות לא היה בהן קשר ולא שום חיבור וכ\"ש בשתי שניכר יותר:",
+   "h": "ab14fcb4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even the woof.</b> – That in the curtains there was no knot nor any joining, and all the more so in the warp, which is more noticeable.",
+   "note": ""
+  },
+  "7:2:47:1": {
+   "he": "<b>חותל של תמרים.</b> כלי העשוי מכפות תמרים ועושין כמין סלים ונותנין לתוכו תמרים רעים להתבשל:",
+   "h": "05077057",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A <i>ḥotal</i> of dates.</b> – A vessel made of palm fronds; they make a kind of baskets and put bad dates into it to ripen.",
+   "note": ""
+  },
+  "7:2:47:2": {
+   "he": "<b>ופטילייא.</b> היא קופה:",
+   "h": "b3128183",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And <i>petilaya</i>.</b> – It is a basket.",
+   "note": ""
+  },
+  "7:2:47:3": {
+   "he": "<b>קורע ומתיר.</b> הכיסוי בשבת אם היא קשור בחבל:",
+   "h": "472de33c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He tears and unties.</b> – The cover on Shabbat, if it is tied with a rope.",
+   "note": ""
+  },
+  "7:2:47:4": {
+   "he": "<b>ובלבד שלא יקשור.</b> הכיסוי על גבי החותל:",
+   "h": "ba08b431",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided that he does not tie.</b> – The cover on the <i>ḥotal</i>.",
+   "note": ""
+  },
+  "7:2:48:1": {
+   "he": "<b>ואין זו התרה.</b> מה שמתיר החותל שנעשה כשובר החבית לאכול ממנה גרוגרת דמתיר לקמן במתניתין:",
+   "h": "9e948a17",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And is this not untying?</b> – What he unties the <i>ḥotal</i> is like one who breaks the barrel to eat a dried fig from it, which is permitted further on in the Mishnah.",
+   "note": ""
+  },
+  "7:2:48:2": {
+   "he": "<b>דוסיקיא.</b> שני שקים מחוברין זה לזה ויש לו שני אזנים שפותחין בהן:",
+   "h": "a79c7850",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Dusiqaya</i>.</b> – Two sacks joined to each other, and it has two ears by which one opens [them].",
+   "note": ""
+  },
+  "7:2:49:1": {
+   "he": "<b>עד יחות כל סטרא.</b> אמתניתין קאי שהתופר אינו חייב עד שיחות כל החוט חוץ לנקב התפירה. ל\"א לענין כלאים קאמר דאינו חיבור עד שירד כל הצד של הבגד דאל\"כ שלא יחבר כל הצד של הבגד יחזור ויתפרק:",
+   "h": "8ab50cab",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Until it goes down through all the side.</b> – It refers to the Mishnah: that one who sews is not liable until he pulls the whole thread out of the hole of the sewing. Another version: regarding <i>kilayim</i> he says that it is not a joining until it goes down through the whole side of the garment; for otherwise, if it does not join the whole side of the garment, it will come apart again.",
+   "note": ""
+  },
+  "7:2:49:2": {
+   "he": "<b>צא וקרא.</b> שר\"ח היה קורא א\"ל שילך ויקרא כלומר שלא יעסוק אלא במקרא ולא בגמרא:",
+   "h": "ab8a767d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Go out and read.</b> – For Rabbi Ḥanina was a reader [of Scripture]; he told him to go and read, that is, that he should occupy himself only with Scripture and not with Gemara.",
+   "note": ""
+  },
+  "7:2:49:3": {
+   "he": "<b>והא תנינן.</b> סוף מסכת כלאים:",
+   "h": "fababd8c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And did we not learn?</b> – At the end of tractate Kilayim.",
+   "note": ""
+  },
+  "7:2:49:4": {
+   "he": "<b>עשה שני ראשיה לצד אחד.</b> כגון שהעביר המחט פעם אחת ולא העביר כל החוט והעביר המחט פעם שנית ונמצאו שני ראשיה לצד אחד חייב משום תופר בשבת:",
+   "h": "89f68b80",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He made its two ends to one side.</b> – Such as that he passed the needle once and did not pass the whole thread, and passed the needle a second time, and its two ends turned out to be on one side: he is liable because of sewing on Shabbat.",
+   "note": ""
+  },
+  "7:2:49:5": {
+   "he": "<b>ה\"ג מעתה עד שיחות ויסוק.</b> וה\"פ לפ\"ז אינו חייב משום תופר אלא א\"כ הוציא כל המחט פעם אחת כולו לפנים וחזר והעלה המחט והוציאה כולה לחוץ וללשון בתרא ה\"פ מעתה נאמר עד שיעלה מלמט' עד לראש הבגד:",
+   "h": "bf22f7d5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"From now on, until it goes down and comes up.\"</b> – And this is the explanation: according to this, he is not liable because of sewing unless he brought out the whole needle once, all of it, inside, and again brought the needle up and brought all of it outside. And according to the latter version, this is the explanation: from now on we would say, until it comes up from below to the top of the garment.",
+   "note": ""
+  },
+  "7:2:49:6": {
+   "he": "<b>והתנינן רבי יהודה אומר וכו'.</b> כלומר ותו הא תנינן בסיפא דמתניתין דכלאים רבי יהודה אומר עד שישלש נאמר שיעביר החוטי כולו שלשה פעמים לפנים ולחוץ ולפנים וזה ודאי אין הדעת מסכמת:",
+   "h": "78a965b8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And did we not learn, \"Rabbi Yehuda says,\" etc.?</b> – That is, and further, did we not learn in the last clause of the Mishnah of Kilayim, \"Rabbi Yehuda says: until he makes three\"? Shall we say that he passes the whole thread three times, inside and outside and inside? And this certainly the mind does not accept.",
+   "note": ""
+  },
+  "7:2:49:7": {
+   "he": "<b>אלא הכן והכן.</b> בין כך ובין כך הוה חיבור:",
+   "h": "33da7adc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rather, so and so.</b> – Either way it is a joining.",
+   "note": ""
+  },
+  "7:2:49:8": {
+   "he": "<b>חוט שהשחילו במחט.</b> פי' חוט שהמשיכו במחט אפי' קשרו מכאן ומכאן משני צדדיו ואינו יכול להוציאו מן המחט אלא א\"כ יקרענו אפ\"ה אינו חיבור למחט לענין טומאה:",
+   "h": "d7916eff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A thread that one threaded through a needle.</b> – Explanation: a thread that he drew through a needle, even if he tied it on this side and on that side, on its two sides, and he cannot take it out of the needle unless he tears it; even so it is not a joining to the needle regarding impurity.",
+   "note": ""
+  },
+  "7:2:49:9": {
+   "he": "<b>החוט חיבור לבגד.</b> אם נטמא זה גם השני טמא וכן לענין כלאים דהא אי אפשר להוציאו שמצד אחד הקשרים של החוט ומצד השני המחט:",
+   "h": "f62c9f79",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The thread is a joining to the garment.</b> – If this one became impure, the second too is impure; and likewise regarding <i>kilayim</i>, for it is impossible to take it out, for on one side are the knots of the thread and on the second side the needle.",
+   "note": ""
+  },
+  "7:2:49:10": {
+   "he": "<b>ואינו חיבור להמחט.</b> שהחוט בתוכו לפי שסופו ליטלו ממנו שלא יניחנה כך:",
+   "h": "e25617c8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is not a joining to the needle.</b> – For the thread is in it, because in the end he will take it from it, for he will not leave it so.",
+   "note": ""
+  },
+  "7:2:49:11": {
+   "he": "<b>בקשור מיכן ומיכן.</b> הא דאמרי' עשה שני ראשיה לצד אחד ה\"ז חיבור דוקא כשקשור החוט משני קצותיו הא לאו הכי לא הוי חיבור מפני שהוא מתפרק אח\"כ:",
+   "h": "88ed05ca",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When it is tied on this side and on that side.</b> – What we said, \"he made its two ends to one side, this is a joining,\" is specifically when the thread is tied at its two ends; but otherwise it is not a joining, because it comes apart afterwards.",
+   "note": ""
+  },
+  "7:2:49:12": {
+   "he": "<b>מיליהון דרבנן.</b> הא דאר\"י בשם רב בסמוך פליג אהא דר\"י ור\"י:",
+   "h": "6e126f45",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The words of the Rabbis.</b> – What Rabbi Yirmeyah said in the name of Rav nearby disagrees with this [view] of Rabbi Yonah and Rabbi Yose.",
+   "note": ""
+  },
+  "7:2:49:13": {
+   "he": "<b>הממתח צדדיו בשבת.</b> אם נתפרקו חוטי התפירה והוא מותח בקצותיו כדי להדקם חייב משום תופר:",
+   "h": "07ede700",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who stretches its sides on Shabbat.</b> – If the threads of the sewing came apart and he stretches their ends in order to tighten them: he is liable because of sewing.",
+   "note": ""
+  },
+  "7:2:49:14": {
+   "he": "<b>נאמר משום תופר ומשום קושר.</b> כלומר ואס\"ד דלא הוי תפירה עד שיקשור א\"כ ליחייב נמי משום קושר אלא ודאי דלא בעינן קשירה רק כשמהדק התפירות חייב אע\"ג דסופו להתפרק השתא מיהת לא נתפרקו:",
+   "h": "dfa9ab33",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us say \"because of sewing and because of tying.\"</b> – That is, if it occurred to you that it is not sewing until he ties, then let him be liable also because of tying. Rather, certainly we do not require tying; but when he tightens the stitches he is liable, even though in the end it will come apart; now at least they have not come apart.",
+   "note": ""
+  },
+  "7:2:50:1": {
+   "he": "<b>ה\"ג קריעה בבגדים וחתיכה בעורות.</b> וה\"פ הא דקחשיב במתני' באבות מלאכות הקורע והמחתכו אע\"ג ששניהם ענין אחד לכך קאמר דקורע שייך בבגדים וחתיכה בעורות:",
+   "h": "2129acf5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"tearing with garments and cutting with hides.\"</b> – And this is the explanation: what he counts in the Mishnah among the primary labors, \"one who tears\" and \"one who cuts it,\" even though both are one matter – therefore he says that tearing applies to garments and cutting to hides.",
+   "note": ""
+  },
+  "7:2:50:2": {
+   "he": "<b>קריעה בבגדים באמצע.</b> בסתם היא באמצע הבגד והחתיכה סתמא בעורות מן הצד:",
+   "h": "459c8ed8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Tearing with garments in the middle.</b> – Without specification it is in the middle of the garment; and cutting without specification, with hides, from the side.",
+   "note": ""
+  },
+  "7:2:50:3": {
+   "he": "<b>ואית דמחלפין דקריעה.</b> דמתני' איירי בעורות וחתיכה בבגדים:",
+   "h": "d98e3066",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And some reverse, that tearing.</b> – Of the Mishnah speaks of hides and cutting of garments.",
+   "note": ""
+  },
+  "7:2:50:4": {
+   "he": "<b>באילין רכיכיא.</b> בהנך עורות הרכים:",
+   "h": "e33f6576",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With those soft ones.</b> – With those soft hides.",
+   "note": ""
+  },
+  "7:2:50:5": {
+   "he": "<b>באילן לבדייא.</b> באותן בגדים העשויים מלבד שהן קשים:",
+   "h": "66a302c7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With those felts.</b> – With those garments made of felt, which are hard.",
+   "note": ""
+  },
+  "7:2:51:1": {
+   "he": "<b>הפוצעו.</b> דוחקו בידיו שיצא דמו:",
+   "h": "b3b02760",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who cracks it.</b> – Presses it with his hands so that its blood comes out.",
+   "note": ""
+  },
+  "7:2:51:2": {
+   "he": "<b>היידא.</b> איזו היא האחת שחייב עליה:",
+   "h": "3de67fb2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Which?</b> – Which is the one for which he is liable?",
+   "note": ""
+  },
+  "7:2:51:3": {
+   "he": "<b>ולית ליה צידה.</b> דאינו חייב משום צידה ואינה בכלל אבות מלאכות שלא היתה צידה במשכן כלל דחלזון לתכלת ודאי לא היה במדבר שחלזון לא נמצא אלא בא\"י ובחלקו של זבולן ותכלת היה להן לישראל ממצרים ובבהמות דהיינו באלים שהיו צריכין לעורות לא שייך צידה אלא דבתחשים איכא למימר דהיתה צידה:",
+   "h": "a0577517",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he does not hold [there is] trapping.</b> – For he is not liable because of trapping, and it is not among the primary labors; for there was no trapping in the Tabernacle at all. For the <i>ḥilazon</i> for the blue dye certainly was not in the wilderness, for the <i>ḥilazon</i> is found only in the Land of Israel and in the portion of Zebulun; and Israel had the blue [wool] from Egypt. And with animals, that is, with rams, which they needed for the hides, trapping does not apply. But with the <i>taḥash</i> animals one can say that there was trapping.",
+   "note": "The blue thread (<i>tekhelet</i>) of the Mishkan curtains, the parokhet and the high priest's robe (Exodus 26:1, 31; 28:31) was dyed with a dye from the <i>ḥilazon</i>, a sea creature. The Sages placed its habitat on the coast of Zebulun, following the blessing \"they shall suck the abundance of the seas\" (Deuteronomy 33:19; Megillah 6a). Korban HaEdah concludes that it could not have been caught in the wilderness, so the Israelites must have brought blue-dyed wool out of Egypt. Hence trapping can be derived from the Mishkan only through the <i>taḥash</i>, whose skins formed the uppermost covering of the Tabernacle (Exodus 26:14). In the Second Temple period the blue wool for the priestly garments and the parokhet was again obtained from the <i>ḥilazon</i>."
+  },
+  "7:2:51:4": {
+   "he": "<b>ואתיא כההיא דאר\"א וכו'.</b> מין חיה טהורה ברא הקב\"ה למשה וכו' א\"כ בה ודאי לא שייך צידה כיון דלא נבראת אלא למשה לבדו ובאתה אליו הלכך לית ליה צידה. ל\"א ולית לה צידה משום צידה אינו חייב ואתיא כהאי דאר\"א וכו' כלומר הא דאמרת דליכא צידה בחלזון א\"כ צידה במשכן מי הוה דבבהמה לא שייך צידה לכך קאמר דסבירא ליה כר\"א והיה שם חיה ובה היה צידה:",
+   "h": "c8853d94",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it comes like what Rabbi Elazar said, etc.</b> – \"A kind of pure wild animal the Holy One, blessed be He, created for Moses,\" etc. If so, with it certainly trapping does not apply, since it was created only for Moses alone and came to him; therefore he does not hold [there is] trapping. Another version: \"and he does not hold [there is] trapping\" – he is not liable because of trapping; \"and it comes like what Rabbi Elazar said,\" etc. That is, what you said, that there is no trapping with the <i>ḥilazon</i> – if so, was there trapping in the Tabernacle? For with domestic animals trapping does not apply. Therefore he says that he holds like Rabbi Elazar, and there was a wild animal there, and with it there was trapping.",
+   "note": ""
+  },
+  "7:2:51:5": {
+   "he": "<b>דחדא קרן.</b> קרש קרן א' היה לו:",
+   "h": "c4752527",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That had one horn.</b> – A single horn it had.",
+   "note": ""
+  },
+  "7:2:51:6": {
+   "he": "<b>ותיטב לה' וגו'.</b> ה\"ק דוד תהא תפלתי רצויה לפניך משור פר שהקריב אדם ומקרן ומפריס ומתחשים שבראת במדבר לצורך המשכן:",
+   "h": "29fb9f8f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And it shall please the Lord,\" etc. (Psalms 69:32).</b> – David said thus: may my prayer be acceptable before You more than the ox, the bull that Adam offered, and than [the beast] with horns and hoofs, and than the <i>taḥash</i> animals that You created in the wilderness for the need of the Tabernacle.",
+   "note": ""
+  },
+  "7:2:51:7": {
+   "he": "<b>מקרן כתיב.</b> ללמד על התחש:",
+   "h": "5ec04fa5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Having horns\" (<i>maqrin</i>) is written.</b> – To teach about the <i>taḥash</i>.",
+   "note": ""
+  },
+  "7:2:52:1": {
+   "he": "<b>לית כאן שחיטה.</b> אין שחיטה אב אלא חבורה אב:",
+   "h": "1f829dc9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There is no slaughtering here.</b> – Slaughtering is not primary, but wounding is primary.",
+   "note": ""
+  },
+  "7:2:52:2": {
+   "he": "<b>ולמה לא תנינתה עמהון.</b> חבורה ולמה תני שחיטה בכלל אבות מלאכות:",
+   "h": "fb32c213",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And why did we not learn it with them?</b> – Wounding; and why does he teach slaughtering among the primary labors?",
+   "note": ""
+  },
+  "7:2:52:3": {
+   "he": "אלא משום דתני סדר סעודה תני לשחיטה במקום חבורה:",
+   "h": "795c22cd",
+   "temple": "",
+   "note_required": false,
+   "en": "Rather, because he teaches the order of a meal, he teaches slaughtering in place of wounding.",
+   "note": ""
+  },
+  "7:2:53:1": {
+   "he": "<b>מה עיבוד היה במשכן.</b> דסובר תלא אילן היו התחשים ויופי שלהן היא העור עם השערות שעליהן שיש לה גוונין הרבה וא\"כ לא עיבדו אותן ופריך מה עיבוד היה במשכן דאי אמרינן עורות בהמה טהורה היו י\"ל שעיבדו אותן כדי לצבוע אותן כעין תלא אילן ואיכא מ\"ד דסובר הכי. ומשני שהיו משרטטין בעורות:",
+   "h": "151fd504",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What tanning was there in the Tabernacle?</b> – For he holds that the <i>taḥash</i> animals were the <i>tala ilan</i>, and their beauty is the hide with the hairs on it, which has many colours; and if so, they did not tan them. And he objects: what tanning was there in the Tabernacle? For if we say they were hides of a pure animal, one can say that they tanned them in order to dye them like the <i>tala ilan</i>; and there is one who holds so. And he answers: for they used to rule lines on the hides.",
+   "note": ""
+  },
+  "7:2:53:2": {
+   "he": "<b>ופריך מה משרטטין.</b> לאיזה צורך היו משרטטין:",
+   "h": "d66856b4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: what did they rule?</b> – For what need did they rule?",
+   "note": ""
+  },
+  "7:2:53:3": {
+   "he": "<b>ומשני מסרגלין היו להשוות הצדדים לחברן יחד.</b> ואתיא הא דפריך מה עיבוד וכו':",
+   "h": "11964bd2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: they ruled with a ruler to even the sides, to join them together.</b> – And what he objects, \"what tanning,\" etc., comes [out well].",
+   "note": ""
+  },
+  "7:2:53:4": {
+   "he": "<b>כהאי דאמר רבי שמעון וכו'.</b> דמותר לעשות אהלים מעור בהמה טמאה דהא על המשכן היה אהל מתחשים שהם תלא אילן והיא בהמה טמאה דקס\"ד דאסור לעשות אהלים מעור בהמה טמאה דכתיב טמאים הם וטמאים יהיו לכם חד לאיסור אכילה וחד לאיסור הנאה קמ\"ל דמוקמינן לכם להיתר הנאה:",
+   "h": "2c737e74",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like what Rabbi Shimon said, etc.</b> – That it is permitted to make tents from the hide of an impure animal; for over the Tabernacle there was a tent of <i>taḥash</i> skins, which are the <i>tala ilan</i>, and it is an impure animal. For it occurred to us that it is forbidden to make tents from the hide of an impure animal, for it is written, \"they are impure, and they shall be impure to you\" (Leviticus 11:35): one for the prohibition of eating and one for the prohibition of benefit. It teaches us that we establish \"to you\" as permission of benefit.",
+   "note": ""
+  },
+  "7:2:54:1": {
+   "he": "<b>שהיו שפין העור ע\"ג העמוד.</b> כדי להחליק העמוד מן הגומות שבתוכו:",
+   "h": "f86c7e66",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For they used to rub the hide on the pillar.</b> – In order to smooth the pillar from the hollows in it.",
+   "note": ""
+  },
+  "7:2:54:2": {
+   "he": "<b>הדא דאת אמר.</b> דלכ\"ע חייב בשף העור ע\"ג העמוד דוקא בעמוד חדש אבל עמוד ישן מחלוקת וחכמים:",
+   "h": "9078ccf1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This that you say.</b> – That according to everyone one is liable who rubs the hide on the pillar – specifically with a new pillar; but with an old pillar it is a dispute, and the Sages.",
+   "note": ""
+  },
+  "7:2:54:3": {
+   "he": "ל\"א השף העור ע\"ג העמודים והוא עושה לצורך העור ועלה קאמר דוקא בעור חדש חייב אבל בעור ישן פטור והראשון נ\"ל עיקר:",
+   "h": "67a2f7a8",
+   "temple": "",
+   "note_required": false,
+   "en": "Another version: one who rubs the hide on the pillars, and he does it for the need of the hide; and about this he says: specifically with a new hide he is liable, but with an old hide he is exempt. And the first seems to me the main one.",
+   "note": ""
+  },
+  "7:2:54:4": {
+   "he": "<b>ולא פליגין.</b> דאף רבנן מודים בעמוד דחייב:",
+   "h": "2a149413",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they do not disagree.</b> – For even the Rabbis agree with the pillar that he is liable.",
+   "note": ""
+  },
+  "7:2:54:5": {
+   "he": "<b>המכבד.</b> את הבית. המרבץ. במים להרביץ את האבק שלא יעלה:",
+   "h": "829f75fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who sweeps.</b> – The house. \"One who sprinkles\": with water, to settle the dust so that it does not rise.",
+   "note": ""
+  },
+  "7:2:54:6": {
+   "he": "<b>המגבן.</b> העושה גבינות:",
+   "h": "d4ba18dd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who makes cheese.</b> – Who makes cheeses.",
+   "note": ""
+  },
+  "7:2:54:7": {
+   "he": "<b>המחבץ.</b> המעמיד החלב שבקיבה ל\"א מחבץ עושה כמין כלי גמי ונותן הקפוי בתוכו ומי החלב שהם נסיובי נוטפים:",
+   "h": "65245ffa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who curdles.</b> – Who curdles the milk in the stomach. Another version: one who curdles makes a kind of vessel of reeds and puts the curds into it, and the whey, which is the milk-water, drips out.",
+   "note": ""
+  },
+  "7:2:54:8": {
+   "he": "<b>ה\"ג המכבד המרבץ חייב משום חורש.</b> וה\"פ משום דאתי לאשוויי גומות:",
+   "h": "b08b5a56",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"One who sweeps, one who sprinkles is liable because of ploughing.\"</b> – And this is the explanation: because he will come to level holes.",
+   "note": ""
+  },
+  "7:2:54:9": {
+   "he": "<b>חייב משום קוצר.</b> שכל שמבדיל דבר מחיותו חייב משום קוצר:",
+   "h": "0634bcd0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is liable because of reaping.</b> – For whoever separates a thing from its life is liable because of reaping.",
+   "note": ""
+  },
+  "7:2:54:10": {
+   "he": "<b>למי נצרכה.</b> דהסוחט זיתים מאביהן חייב לר\"א דמחייב נמי בחולב וברודה חלות דבש אבל לרבנן דפטרי בחולב פטרי נמי בסוחט זיתים מאביהן:",
+   "h": "e217962d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For whom was it needed?</b> – That one who squeezes olives from their father [tree] is liable – according to Rabbi Eliezer, who makes liable also one who milks and one who scoops out honeycombs. But according to the Rabbis, who exempt one who milks, they also exempt one who squeezes olives from their father [tree].",
+   "note": ""
+  },
+  "7:2:55:1": {
+   "he": "<b>הגורד ראשי כלונסות.</b> שיהו ראשיהן שוין זה כזה:",
+   "h": "9046fe67",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who scrapes the tops of poles.</b> – So that their tops will be even with one another.",
+   "note": ""
+  },
+  "7:2:55:2": {
+   "he": "<b>הממרח את האספלנית.</b> מחליק תחבושת על המכה:",
+   "h": "53f2502b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who smooths the plaster.</b> – Smooths a dressing on the wound.",
+   "note": ""
+  },
+  "7:2:56:1": {
+   "he": "<b>מחק אות אחת וכו' חייב.</b> שאין מלאכת מחיקה חשובה אלא ע\"מ לכתוב והרי יש מקום לשתי אותיות:",
+   "h": "948386b6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He erased one letter, etc. – he is liable.</b> – For the labor of erasing is not significant except in order to write; and here there is space for two letters.",
+   "note": ""
+  },
+  "7:2:56:2": {
+   "he": "<b>כתב אות אחת גדולה וכו' פטור.</b> שבקרשי המשכן היו כותבים אחת בזו ואחת בזו כדי לזווגן כשסותרים אותן:",
+   "h": "69cef725",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He wrote one large letter, etc. – he is exempt.</b> – For on the boards of the Tabernacle they used to write one [letter] on this one and one on that one, in order to pair them when they dismantled them.",
+   "note": ""
+  },
+  "7:2:56:3": {
+   "he": "<b>ר' מנחם בי רבי יוסי וכו'.</b> הא קמ\"ל מאן ת\"ק ר' מנחם בר יוסי:",
+   "h": "7b551e4f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Menaḥem son of Rabbi Yose, etc.</b> – This teaches us who the first Tanna is: Rabbi Menaḥem bar Yose.",
+   "note": ""
+  },
+  "7:2:56:4": {
+   "he": "<b>יש שהוא כותב נקודה אחת וחייב עליה.</b> אע\"פ שאינו אלא הגהת אות א' הואיל וזהו תיקון הספר דאסור לאדם לשהות ספר שאינו מוגה משום אל תשכן באהליך עולה ה\"ל ככתב אות אחת והשלימה לספר דחייב:",
+   "h": "c76489a8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There is one who writes one point and is liable for it.</b> – Even though it is only the correction of one letter, since this is the repair of the scroll – for it is forbidden for a person to keep a scroll that is not corrected, because of \"let not iniquity dwell in your tents\" (Job 11:14) – it is like one who wrote one letter and completed the scroll, who is liable.",
+   "note": ""
+  },
+  "7:2:56:5": {
+   "he": "<b>היך עבידא.</b> כלומר היכי דמי:",
+   "h": "25448eef",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How is it done?</b> – That is, how is it?",
+   "note": ""
+  },
+  "7:2:56:6": {
+   "he": "<b>היה דלי\"ת ועשאו רי\"ש.</b> זהו המוחק נקודה אחת:",
+   "h": "4c884756",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was a <i>dalet</i> and he made it a <i>resh</i>.</b> – This is one who erases one point.",
+   "note": ""
+  },
+  "7:2:57:1": {
+   "he": "<b>ופריך ולא לשעה הית'.</b> בניין הקרשים ואמאי יהא חייב:",
+   "h": "ef5011d8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: and was it not temporary?</b> – The building of the boards; and why should he be liable?",
+   "note": ""
+  },
+  "7:2:57:2": {
+   "he": "<b>כמי שהוא לעולם.</b> שהרי לא ידעו אימתי יסעו:",
+   "h": "a19adc61",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>As if it is forever.</b> – For they did not know when they would journey.",
+   "note": ""
+  },
+  "7:2:57:3": {
+   "he": "<b>מכיון שהבטיחן הקב\"ה להכניסן לארץ.</b> ידעו שלא יהיה הבניין לעולם והדרא קושיא לדוכתא:",
+   "h": "35647690",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Since the Holy One, blessed be He, promised them to bring them into the land.</b> – They knew that the building would not be forever, and the difficulty returns to its place.",
+   "note": ""
+  },
+  "7:2:57:4": {
+   "he": "<b>הדא אמרה.</b> זאת אומרת אפילו בניין לשעה הוה בניין וחייב עליה:",
+   "h": "1f218442",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This says.</b> – This says: even a temporary building is a building, and one is liable for it.",
+   "note": ""
+  },
+  "7:2:57:5": {
+   "he": "<b>הדא אמרה.</b> וש\"מ בניין מן הצד שמיה בניין שהרי העמדת הקרשים לאו בניין ממש הוי:",
+   "h": "8fb4dc87",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This says.</b> – And we learn from it that building from the side is called building; for setting up the boards is not real building.",
+   "note": ""
+  },
+  "7:2:57:6": {
+   "he": "הדא אמרה וש\"מ אפי' נתן הבניין ע\"ג ד\"א ולא ע\"ג הקרקע ממש הוה בניין:",
+   "h": "f33b6ae9",
+   "temple": "",
+   "note_required": false,
+   "en": "This says, and we learn from it, that even if he put the building on another thing and not on the ground itself, it is building.",
+   "note": ""
+  },
+  "7:2:57:7": {
+   "he": "<b>הדא אמרה.</b> וש\"מ נמי דבניין ע\"ג הכלים הוה בניין דקס\"ד דאדנים ככלים חשובין:",
+   "h": "5e594e58",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This says.</b> – And we learn from it also that building on top of vessels is building; for it occurred to us that the sockets are considered like vessels.",
+   "note": ""
+  },
+  "7:2:57:8": {
+   "he": "<b>ומשני אדנים כקרקע הן.</b> וליכא למפשט מיניה שום דבר לא מן הצד ולא ע\"ג דבר אחר ולא ע\"ג כלים ל\"א אכלים לחוד קאי דליכא למפשט מינה:",
+   "h": "87284546",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: the sockets are like the ground.</b> – And one cannot resolve anything from it: neither from the side, nor on top of another thing, nor on top of vessels. Another version: it refers only to vessels, that one cannot resolve [anything] from it.",
+   "note": "The hundred silver sockets of the Mishkan, each cast from a talent of the half-shekel silver, formed the foundation of the boards and of the pillars of the veil (Exodus 38:25–27). They were laid directly on the ground and bore the whole weight of the walls. The Yerushalmi's conclusion that they count \"like the ground\" treats them as the fixed foundation of the sanctuary rather than as movable vessels. The setting up of the boards is therefore building on the ground itself. No conclusion can be drawn from it for building on vessels or on another object."
+  },
+  "7:2:58:1": {
+   "he": "<b>הנותן את הטיט חייב.</b> אבל הנותן את האבן פטור:",
+   "h": "7221e720",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who puts the mortar is liable.</b> – But one who puts the stone is exempt.",
+   "note": ""
+  },
+  "7:2:58:2": {
+   "he": "<b>דימוס.</b> שורת אבני חומה:",
+   "h": "e381fe10",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Dimos</i>.</b> – A course of stones of a wall.",
+   "note": ""
+  },
+  "7:2:58:3": {
+   "he": "<b>למי נצרכה.</b> לא צריכין להא דבנאי שיישר את האבן בראש הדימוס שהוא חייב אלא לרבנן אבל לר' יוסי אפי' נתן את האבן בארץ חייב:",
+   "h": "5cfca5c0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For whom was it needed?</b> – This [ruling] about a builder who straightened the stone on top of the course, that he is liable, was needed only according to the Rabbis; but according to Rabbi Yose, even if he put the stone on the ground he is liable.",
+   "note": ""
+  },
+  "7:2:58:4": {
+   "he": "<b>וההין דעביד דפין.</b> והאי דעושה דפין ע\"ג הקורות או שעושה סיפי הבית חייב משום בונה:",
+   "h": "16fab39b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And this one who makes boards.</b> – And this one who makes boards on top of the beams, or who makes the thresholds of the house: he is liable because of building.",
+   "note": ""
+  },
+  "7:2:59:1": {
+   "he": "<b>ובלבד לצורך.</b> הוא דחייב אסותר והיינו בסותר ע\"מ לבנות:",
+   "h": "4fea6a23",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And provided that it is for a need.</b> – That he is liable for demolishing; and that is with one who demolishes in order to build.",
+   "note": ""
+  },
+  "7:2:59:2": {
+   "he": "<b>הגודל כלי צורי.</b> כלים העשוים מצורי דקל שאפשר להאריך אותן ולהגדילן חייב משום בונה:",
+   "h": "beef9e6f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who braids vessels of fiber.</b> – Vessels made of palm fiber, which one can lengthen and enlarge: he is liable because of building.",
+   "note": ""
+  },
+  "7:2:59:3": {
+   "he": "<b>הנופח כלי זכוכית.</b> ובנפיחה זו הם נעשים גדולים והיינו בתחלת עשיית כלי זכוכית שעיקר הוויתו ע\"י הנפיחה:",
+   "h": "e63ae5b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who blows glass vessels.</b> – And through this blowing they become large; and that is at the beginning of making glass vessels, whose main formation is through blowing.",
+   "note": ""
+  },
+  "7:2:59:4": {
+   "he": "<b>יש דברים.</b> בענין האבות מלאכות שהן קרובים למלאכה אחת ורחוקים וחייב על כל אחת משום מלאכה אחרת וכן בהיפך רחוקים וקרובים:",
+   "h": "25e179ff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There are things.</b> – In the matter of the primary labors, which are near to one labor and far, and he is liable for each one because of another labor; and likewise in the reverse, far and near.",
+   "note": ""
+  },
+  "7:2:59:5": {
+   "he": "<b>כולהון משום בונה.</b> ואע\"ג דאין בניין בכלים דוקא בכלים שנתפרקו להחזירן אבל לעשותן בתחלה יש בניין:",
+   "h": "ac7bf784",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All of them because of building.</b> – And even though there is no building with vessels – specifically with vessels that came apart, to restore them; but to make them in the first place, there is building.",
+   "note": ""
+  },
+  "7:2:59:6": {
+   "he": "<b>ה\"ג הבורר והזורה והמרקד כולהן וכו'.</b> ול\"ג משמר דהא משמר או תולדת בורר או תולדת מרקד היא כדאמרינן לעיל בפירקן:",
+   "h": "0bf162b4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"One who selects, one who winnows and one who sifts – all of them,\" etc.</b> – And we do not read \"one who strains,\" for one who strains is either a derivative of selecting or a derivative of sifting, as we said above in our chapter.",
+   "note": ""
+  },
+  "7:2:59:7": {
+   "he": "<b>ופריך למה לא תני המושיט מרה\"י לרה\"י ורה\"ר באמצע דמיחייב.</b> כדלקמן בתוך אבות מלאכות:",
+   "h": "809e45ef",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: why did he not teach one who hands over from a private domain to a private domain with the public domain in between, who is liable?</b> – As further on, among the primary labors.",
+   "note": ""
+  },
+  "7:2:59:8": {
+   "he": "<b>מפני מחלוקת ר\"ע וחכמים.</b> לקמן בפ' הזורק וכל שהוא במחלוקת לא תני במתני' כדאמרינן לעיל בפרקין:",
+   "h": "403b439c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of the dispute of Rabbi Akiva and the Sages.</b> – Further on in the chapter \"One who throws\"; and whatever is in dispute he does not teach in the Mishnah, as we said above in our chapter.",
+   "note": ""
+  },
+  "7:2:59:9": {
+   "he": "<b>יתר עליהן הושטה.</b> באמת הושטה אב מלאכה והותירה התנא והא דלא תני אותה התנא במתני' כל המלאכות באחת. באדם אחד וזו. הושטה בשני בני אדם שמושיטין זה לזה ל\"א באחת במקום אחד וזו בשתים בשתי מקומות מרה\"י לרה\"י דרך רה\"ר:",
+   "h": "02b8be78",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Handing over exceeds them.</b> – In truth handing over is a primary labor, and the Tanna left it over. And the reason that the Tanna does not teach it in the Mishnah: all the labors are with one – with one person – and this, handing over, is with two people who hand to each other. Another version: \"with one\" – in one place; \"and this with two\" – in two places, from a private domain to a private domain by way of the public domain.",
+   "note": ""
+  },
+  "7:2:59:10": {
+   "he": "<b>וזו.</b> הושטה אין לה תולדה. שתהא כיוצא בה:",
+   "h": "9953c924",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And this.</b> – Handing over has no derivative that would be like it.",
+   "note": ""
+  }
+ },
+ "review": {}
+}
