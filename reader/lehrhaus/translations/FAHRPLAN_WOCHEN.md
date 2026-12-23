@@ -56,335 +56,335 @@ Stand 2026-12-23. Je Band: Dafim der Woche (Sonntag–Schabbat, Diaspora-Lesung)
 | Shabbat Rosh Hashana 5788 | 2027-09-26 – 2027-10-02 | Shabbat 49–55 | – | 0 | ✓ |
 | Haazinu 5788 | 2027-10-03 – 2027-10-09 | Shabbat 56–62 | – | 0 | ✓ |
 | Shabbat Succos 5788 | 2027-10-10 – 2027-10-16 | Shabbat 63–69 | – | 0 | ✓ |
-| Shabbat Shmini Atzeres 5788 | 2027-10-17 – 2027-10-23 | Shabbat 70–76 | Korban HaEdah 208 | 208 | offen |
-| Bereshit 5788 | 2027-10-24 – 2027-10-30 | Shabbat 77–83 | Pnei Moshe 156, Korban HaEdah 203 | 567 | offen |
-| Noach 5788 | 2027-10-31 – 2027-11-06 | Shabbat 84–90 | Pnei Moshe 100, Korban HaEdah 129 | 796 | offen |
-| Lech Lecha 5788 | 2027-11-07 – 2027-11-13 | Shabbat 91–97 | Pnei Moshe 102, Korban HaEdah 152 | 1.050 | offen |
-| Vayera 5788 | 2027-11-14 – 2027-11-20 | Shabbat 98–104 | Pnei Moshe 121, Korban HaEdah 206 | 1.377 | offen |
-| Chayei Sara 5788 | 2027-11-21 – 2027-11-27 | Shabbat 105–111 | Pnei Moshe 292, Korban HaEdah 459 | 2.128 | offen |
-| Toldot 5788 | 2027-11-28 – 2027-12-04 | Shabbat 112–118 | Pnei Moshe 110, Korban HaEdah 187 | 2.425 | offen |
-| Vayetzei 5788 | 2027-12-05 – 2027-12-11 | Shabbat 119–125 | Pnei Moshe 105, Korban HaEdah 141 | 2.671 | offen |
-| Vayishlach 5788 | 2027-12-12 – 2027-12-18 | Shabbat 126–132 | Pnei Moshe 193, Korban HaEdah 314 | 3.178 | offen |
-| Vayeshev 5788 | 2027-12-19 – 2027-12-25 | Shabbat 133–139 | Pnei Moshe 151, Korban HaEdah 92 | 3.421 | offen |
-| Miketz 5788 | 2027-12-26 – 2028-01-01 | Shabbat 140–146 | – | 3.421 | offen |
-| Vayigash 5788 | 2028-01-02 – 2028-01-08 | Shabbat 147–153 | – | 3.421 | offen |
-| Vayechi 5788 | 2028-01-09 – 2028-01-15 | Shabbat 154–157 · Eruvin 2–4 | Pnei Moshe 384, Korban HaEdah 499 | 4.304 | offen |
-| Shemot 5788 | 2028-01-16 – 2028-01-22 | Eruvin 5–11 | – | 4.304 | offen |
-| Vaera 5788 | 2028-01-23 – 2028-01-29 | Eruvin 12–18 | Pnei Moshe 145, Korban HaEdah 208 | 4.657 | offen |
-| Bo 5788 | 2028-01-30 – 2028-02-05 | Eruvin 19–25 | – | 4.657 | offen |
-| Beshalach 5788 | 2028-02-06 – 2028-02-12 | Eruvin 26–32 | Pnei Moshe 235, Korban HaEdah 356 | 5.248 | offen |
-| Yitro 5788 | 2028-02-13 – 2028-02-19 | Eruvin 33–39 | – | 5.248 | offen |
-| Mishpatim 5788 | 2028-02-20 – 2028-02-26 | Eruvin 40–46 | Pnei Moshe 125, Korban HaEdah 162 | 5.535 | offen |
-| Terumah 5788 | 2028-02-27 – 2028-03-04 | Eruvin 47–53 | Pnei Moshe 195, Korban HaEdah 276 | 6.006 | offen |
-| Tetzaveh 5788 | 2028-03-05 – 2028-03-11 | Eruvin 54–60 | – | 6.006 | offen |
-| Ki Tisa 5788 | 2028-03-12 – 2028-03-18 | Eruvin 61–67 | Pnei Moshe 222, Korban HaEdah 295 | 6.523 | offen |
-| Vayakhel-Pekudei 5788 | 2028-03-19 – 2028-03-25 | Eruvin 68–74 | – | 6.523 | offen |
-| Vayikra 5788 | 2028-03-26 – 2028-04-01 | Eruvin 75–81 | Pnei Moshe 152, Korban HaEdah 227 | 6.902 | offen |
-| Tzav 5788 | 2028-04-02 – 2028-04-08 | Eruvin 82–88 | Pnei Moshe 165, Korban HaEdah 238 | 7.305 | offen |
-| Shabbat Pesach 5788 | 2028-04-09 – 2028-04-15 | Eruvin 89–95 | Pnei Moshe 322, Korban HaEdah 453 | 8.080 | offen |
-| Shemini 5788 | 2028-04-16 – 2028-04-22 | Eruvin 96–102 | – | 8.080 | offen |
-| Tazria-Metzora 5788 | 2028-04-23 – 2028-04-29 | Eruvin 103–105 · Pesachim 2–5 | Pnei Moshe 272, Korban HaEdah 418 | 8.770 | offen |
-| Acharei Mot-Kedoshim 5788 | 2028-04-30 – 2028-05-06 | Pesachim 6–12 | – | 8.770 | offen |
-| Emor 5788 | 2028-05-07 – 2028-05-13 | Pesachim 13–19 | – | 8.770 | offen |
-| Behar-Bechukotai 5788 | 2028-05-14 – 2028-05-20 | Pesachim 20–26 | Pnei Moshe 264, Korban HaEdah 406 | 9.440 | offen |
-| Bamidbar 5788 | 2028-05-21 – 2028-05-27 | Pesachim 27–33 | – | 9.440 | offen |
-| Nasso 5788 | 2028-05-28 – 2028-06-03 | Pesachim 34–40 | – | 9.440 | offen |
-| Behaalotcha 5788 | 2028-06-04 – 2028-06-10 | Pesachim 41–47 | Pnei Moshe 177, Korban HaEdah 240 | 9.857 | offen |
-| Shelach 5788 | 2028-06-11 – 2028-06-17 | Pesachim 48–54 | Pnei Moshe 220, Korban HaEdah 291 | 10.368 | offen |
-| Korach 5788 | 2028-06-18 – 2028-06-24 | Pesachim 55–61 | Pnei Moshe 297, Korban HaEdah 356 | 11.021 | offen |
-| Chukat 5788 | 2028-06-25 – 2028-07-01 | Pesachim 62–68 | Pnei Moshe 186, Korban HaEdah 295 | 11.502 | offen |
-| Balak 5788 | 2028-07-02 – 2028-07-08 | Pesachim 69–75 | Pnei Moshe 404, Korban HaEdah 503 | 12.409 | offen |
-| Pinchas 5788 | 2028-07-09 – 2028-07-15 | Pesachim 76–82 | – | 12.409 | offen |
-| Matot-Masei 5788 | 2028-07-16 – 2028-07-22 | Pesachim 83–89 | Pnei Moshe 207, Korban HaEdah 256 | 12.872 | offen |
-| Devarim 5788 | 2028-07-23 – 2028-07-29 | Pesachim 90–96 | Pnei Moshe 174, Korban HaEdah 212 | 13.258 | offen |
-| Vaetchanan 5788 | 2028-07-30 – 2028-08-05 | Pesachim 97–103 | Pnei Moshe 110, Korban HaEdah 200 | 13.568 | offen |
-| Eikev 5788 | 2028-08-06 – 2028-08-12 | Pesachim 104–110 | – | 13.568 | offen |
-| Reeh 5788 | 2028-08-13 – 2028-08-19 | Pesachim 111–117 | – | 13.568 | offen |
-| Shoftim 5788 | 2028-08-20 – 2028-08-26 | Pesachim 118–121 · Shekalim 2–4 | – | 13.568 | offen |
-| Ki Tetzei 5788 | 2028-08-27 – 2028-09-02 | Shekalim 5–11 | – | 13.568 | offen |
-| Ki Tavo 5788 | 2028-09-03 – 2028-09-09 | Shekalim 12–18 | – | 13.568 | offen |
-| Nitzavim-Vayelech 5788 | 2028-09-10 – 2028-09-16 | Shekalim 19–22 · Yoma 2–4 | Pnei Moshe 228, Korban HaEdah 349 | 14.145 | offen |
-| Haazinu 5789 | 2028-09-17 – 2028-09-23 | Yoma 5–11 | – | 14.145 | offen |
-| Shabbat Yom Kippur 5789 | 2028-09-24 – 2028-09-30 | Yoma 12–18 | – | 14.145 | offen |
-| Shabbat Succos 5789 | 2028-10-01 – 2028-10-07 | Yoma 19–25 | Pnei Moshe 204, Korban HaEdah 246 | 14.595 | offen |
-| Bereshit 5789 | 2028-10-08 – 2028-10-14 | Yoma 26–32 | Pnei Moshe 228, Korban HaEdah 312 | 15.135 | offen |
-| Noach 5789 | 2028-10-15 – 2028-10-21 | Yoma 33–39 | Pnei Moshe 176, Korban HaEdah 223 | 15.534 | offen |
-| Lech Lecha 5789 | 2028-10-22 – 2028-10-28 | Yoma 40–46 | – | 15.534 | offen |
-| Vayera 5789 | 2028-10-29 – 2028-11-04 | Yoma 47–53 | Pnei Moshe 277, Korban HaEdah 300 | 16.111 | offen |
-| Chayei Sara 5789 | 2028-11-05 – 2028-11-11 | Yoma 54–60 | – | 16.111 | offen |
-| Toldot 5789 | 2028-11-12 – 2028-11-18 | Yoma 61–67 | Pnei Moshe 139, Korban HaEdah 190 | 16.440 | offen |
-| Vayetzei 5789 | 2028-11-19 – 2028-11-25 | Yoma 68–74 | Pnei Moshe 242, Korban HaEdah 346 | 17.028 | offen |
-| Vayishlach 5789 | 2028-11-26 – 2028-12-02 | Yoma 75–81 | – | 17.028 | offen |
-| Vayeshev 5789 | 2028-12-03 – 2028-12-09 | Yoma 82–88 | – | 17.028 | offen |
-| Miketz 5789 | 2028-12-10 – 2028-12-16 | Sukkah 2–8 | Pnei Moshe 198, Korban HaEdah 354, Raschi 72 | 17.652 | offen |
-| Vayigash 5789 | 2028-12-17 – 2028-12-23 | Sukkah 9–15 | Raschi 289 | 17.941 | offen |
-| Vayechi 5789 | 2028-12-24 – 2028-12-30 | Sukkah 16–22 | Raschi 354, Pnei Moshe 106, Korban HaEdah 155 | 18.556 | offen |
-| Shemot 5789 | 2028-12-31 – 2029-01-06 | Sukkah 23–29 | Raschi 306, Pnei Moshe 186, Korban HaEdah 252 | 19.300 | offen |
-| Vaera 5789 | 2029-01-07 – 2029-01-13 | Sukkah 30–36 | Raschi 370 | 19.670 | offen |
-| Bo 5789 | 2029-01-14 – 2029-01-20 | Sukkah 37–43 | Raschi 272, Pnei Moshe 144, Korban HaEdah 208 | 20.294 | offen |
-| Beshalach 5789 | 2029-01-21 – 2029-01-27 | Sukkah 44–50 | Raschi 399, Pnei Moshe 142, Korban HaEdah 233 | 21.068 | offen |
-| Yitro 5789 | 2029-01-28 – 2029-02-03 | Sukkah 51–56 · Beitzah 2 | Raschi 391, Pnei Moshe 246, Korban HaEdah 405 | 22.110 | offen |
-| Mishpatim 5789 | 2029-02-04 – 2029-02-10 | Beitzah 3–9 | Raschi 275 | 22.385 | offen |
-| Terumah 5789 | 2029-02-11 – 2029-02-17 | Beitzah 10–16 | Raschi 443, Pnei Moshe 146, Korban HaEdah 201 | 23.175 | offen |
-| Tetzaveh 5789 | 2029-02-18 – 2029-02-24 | Beitzah 17–23 | Raschi 305, Pnei Moshe 87, Korban HaEdah 135 | 23.702 | offen |
-| Ki Tisa 5789 | 2029-02-25 – 2029-03-03 | Beitzah 24–30 | Raschi 451, Pnei Moshe 148, Korban HaEdah 151 | 24.452 | offen |
-| Vayakhel-Pekudei 5789 | 2029-03-04 – 2029-03-10 | Beitzah 31–37 | Raschi 356, Pnei Moshe 154, Korban HaEdah 215 | 25.177 | offen |
-| Vayikra 5789 | 2029-03-11 – 2029-03-17 | Beitzah 38–40 · Rosh Hashanah 2–5 | Raschi 227, Pnei Moshe 281, Korban HaEdah 428 | 26.113 | offen |
-| Tzav 5789 | 2029-03-18 – 2029-03-24 | Rosh Hashanah 6–12 | Raschi 298 | 26.411 | offen |
-| Shabbat Pesach 5789 | 2029-03-25 – 2029-03-31 | Rosh Hashanah 13–19 | Raschi 233 | 26.644 | offen |
-| Shabbat Pesach 5789 | 2029-04-01 – 2029-04-07 | Rosh Hashanah 20–26 | Raschi 350, Pnei Moshe 271, Korban HaEdah 373 | 27.638 | offen |
-| Shemini 5789 | 2029-04-08 – 2029-04-14 | Rosh Hashanah 27–33 | Raschi 210, Pnei Moshe 117, Korban HaEdah 161 | 28.126 | offen |
-| Tazria-Metzora 5789 | 2029-04-15 – 2029-04-21 | Rosh Hashanah 34–35 · Taanit 2–6 | Raschi 402, Pnei Moshe 211, Korban HaEdah 373 | 29.112 | offen |
-| Acharei Mot-Kedoshim 5789 | 2029-04-22 – 2029-04-28 | Taanit 7–13 | Raschi 317 | 29.429 | offen |
-| Emor 5789 | 2029-04-29 – 2029-05-05 | Taanit 14–20 | Raschi 406, Pnei Moshe 331, Korban HaEdah 535 | 30.701 | offen |
-| Behar-Bechukotai 5789 | 2029-05-06 – 2029-05-12 | Taanit 21–27 | Raschi 338, Pnei Moshe 265, Korban HaEdah 517 | 31.821 | offen |
-| Bamidbar 5789 | 2029-05-13 – 2029-05-19 | Taanit 28–31 · Megillah 2–4 | Raschi 282, Pnei Moshe 511, Korban HaEdah 854 | 33.468 | offen |
-| Nasso 5789 | 2029-05-20 – 2029-05-26 | Megillah 5–11 | Raschi 263 | 33.731 | offen |
-| Behaalotcha 5789 | 2029-05-27 – 2029-06-02 | Megillah 12–18 | Raschi 166, Pnei Moshe 142, Korban HaEdah 194 | 34.233 | offen |
-| Shelach 5789 | 2029-06-03 – 2029-06-09 | Megillah 19–25 | Raschi 244, Pnei Moshe 397, Korban HaEdah 616 | 35.490 | offen |
-| Korach 5789 | 2029-06-10 – 2029-06-16 | Megillah 26–32 | Raschi 286 | 35.776 | offen |
-| Chukat 5789 | 2029-06-17 – 2029-06-23 | Moed Katan 2–8 | Raschi 430, Pnei Moshe 211, Korban HaEdah 298 | 36.715 | offen |
-| Balak 5789 | 2029-06-24 – 2029-06-30 | Moed Katan 9–15 | Raschi 369, Pnei Moshe 429, Korban HaEdah 699 | 38.212 | offen |
-| Pinchas 5789 | 2029-07-01 – 2029-07-07 | Moed Katan 16–22 | Raschi 356 | 38.568 | offen |
-| Matot-Masei 5789 | 2029-07-08 – 2029-07-14 | Moed Katan 23–29 | Raschi 203 | 38.771 | offen |
-| Devarim 5789 | 2029-07-15 – 2029-07-21 | Chagigah 2–8 | Raschi 302, Pnei Moshe 150, Korban HaEdah 295 | 39.518 | offen |
-| Vaetchanan 5789 | 2029-07-22 – 2029-07-28 | Chagigah 9–15 | Raschi 211, Pnei Moshe 170, Korban HaEdah 433 | 40.332 | offen |
-| Eikev 5789 | 2029-07-29 – 2029-08-04 | Chagigah 16–22 | Raschi 270, Pnei Moshe 261, Korban HaEdah 338 | 41.201 | offen |
-| Reeh 5789 | 2029-08-05 – 2029-08-11 | Chagigah 23–27 · Yevamot 2–3 | Raschi 205, Pnei Moshe 302, Korban HaEdah 318 | 42.026 | offen |
-| Shoftim 5789 | 2029-08-12 – 2029-08-18 | Yevamot 4–10 | Raschi 269 | 42.295 | offen |
-| Ki Tetzei 5789 | 2029-08-19 – 2029-08-25 | Yevamot 11–17 | Raschi 240, Pnei Moshe 263, Korban HaEdah 253 | 43.051 | offen |
-| Ki Tavo 5789 | 2029-08-26 – 2029-09-01 | Yevamot 18–24 | Raschi 393 | 43.444 | offen |
-| Nitzavim 5789 | 2029-09-02 – 2029-09-08 | Yevamot 25–31 | Raschi 270, Pnei Moshe 221, Korban HaEdah 236 | 44.171 | offen |
-| Vayelech 5790 | 2029-09-09 – 2029-09-15 | Yevamot 32–38 | Raschi 311, Pnei Moshe 349, Korban HaEdah 368 | 45.199 | offen |
-| Haazinu 5790 | 2029-09-16 – 2029-09-22 | Yevamot 39–45 | Raschi 292 | 45.491 | offen |
-| Shabbat Succos 5790 | 2029-09-23 – 2029-09-29 | Yevamot 46–52 | Raschi 344, Pnei Moshe 139, Korban HaEdah 136 | 46.110 | offen |
-| Bereshit 5790 | 2029-09-30 – 2029-10-06 | Yevamot 53–59 | Pnei Moshe 185, Korban HaEdah 170, Raschi 267 | 46.732 | offen |
-| Noach 5790 | 2029-10-07 – 2029-10-13 | Yevamot 60–66 | Raschi 365, Pnei Moshe 200, Korban HaEdah 200 | 47.497 | offen |
-| Lech Lecha 5790 | 2029-10-14 – 2029-10-20 | Yevamot 67–73 | Raschi 269, Pnei Moshe 384, Korban HaEdah 401 | 48.551 | offen |
-| Vayera 5790 | 2029-10-21 – 2029-10-27 | Yevamot 74–80 | Raschi 364 | 48.915 | offen |
-| Chayei Sara 5790 | 2029-10-28 – 2029-11-03 | Yevamot 81–87 | Raschi 214, Pnei Moshe 449, Korban HaEdah 403 | 49.981 | offen |
-| Toldot 5790 | 2029-11-04 – 2029-11-10 | Yevamot 88–94 | Raschi 289 | 50.270 | offen |
-| Vayetzei 5790 | 2029-11-11 – 2029-11-17 | Yevamot 95–101 | Raschi 249, Pnei Moshe 515, Korban HaEdah 455 | 51.489 | offen |
-| Vayishlach 5790 | 2029-11-18 – 2029-11-24 | Yevamot 102–108 | Raschi 359, Pnei Moshe 267, Korban HaEdah 254 | 52.369 | offen |
-| Vayeshev 5790 | 2029-11-25 – 2029-12-01 | Yevamot 109–115 | Raschi 230, Pnei Moshe 310, Korban HaEdah 279 | 53.188 | offen |
-| Miketz 5790 | 2029-12-02 – 2029-12-08 | Yevamot 116–122 | Raschi 282, Pnei Moshe 178, Korban HaEdah 156 | 53.804 | offen |
-| Vayigash 5790 | 2029-12-09 – 2029-12-15 | Ketubot 2–8 | Raschi 322, Pnei Moshe 377, Korban HaEdah 410 | 54.913 | offen |
-| Vayechi 5790 | 2029-12-16 – 2029-12-22 | Ketubot 9–15 | Raschi 297, Pnei Moshe 260, Korban HaEdah 317 | 55.787 | offen |
-| Shemot 5790 | 2029-12-23 – 2029-12-29 | Ketubot 16–22 | Raschi 338 | 56.125 | offen |
-| Vaera 5790 | 2029-12-30 – 2030-01-05 | Ketubot 23–29 | Raschi 234, Pnei Moshe 304, Korban HaEdah 310 | 56.973 | offen |
-| Bo 5790 | 2030-01-06 – 2030-01-12 | Ketubot 30–36 | Raschi 354 | 57.327 | offen |
-| Beshalach 5790 | 2030-01-13 – 2030-01-19 | Ketubot 37–43 | Raschi 245, Pnei Moshe 315, Korban HaEdah 361 | 58.248 | offen |
-| Yitro 5790 | 2030-01-20 – 2030-01-26 | Ketubot 44–50 | Raschi 347 | 58.595 | offen |
-| Mishpatim 5790 | 2030-01-27 – 2030-02-02 | Ketubot 51–57 | Raschi 260, Pnei Moshe 298, Korban HaEdah 287 | 59.440 | offen |
-| Terumah 5790 | 2030-02-03 – 2030-02-09 | Ketubot 58–64 | Raschi 420 | 59.860 | offen |
-| Tetzaveh 5790 | 2030-02-10 – 2030-02-16 | Ketubot 65–71 | Pnei Moshe 350, Korban HaEdah 364, Raschi 271 | 60.845 | offen |
-| Ki Tisa 5790 | 2030-02-17 – 2030-02-23 | Ketubot 72–78 | Raschi 380, Pnei Moshe 121, Korban HaEdah 169 | 61.515 | offen |
-| Vayakhel 5790 | 2030-02-24 – 2030-03-02 | Ketubot 79–85 | Raschi 298, Pnei Moshe 236, Korban HaEdah 276 | 62.325 | offen |
-| Pekudei 5790 | 2030-03-03 – 2030-03-09 | Ketubot 86–92 | Raschi 319, Pnei Moshe 127, Korban HaEdah 130 | 62.901 | offen |
-| Vayikra 5790 | 2030-03-10 – 2030-03-16 | Ketubot 93–99 | Raschi 222, Pnei Moshe 145, Korban HaEdah 207 | 63.475 | offen |
-| Tzav 5790 | 2030-03-17 – 2030-03-23 | Ketubot 100–106 | Raschi 347, Pnei Moshe 361, Korban HaEdah 463 | 64.646 | offen |
-| Shemini 5790 | 2030-03-24 – 2030-03-30 | Ketubot 107–112 · Nedarim 2 | Raschi 246, Pnei Moshe 163, Korban HaEdah 178 | 65.233 | offen |
-| Tazria 5790 | 2030-03-31 – 2030-04-06 | Nedarim 3–9 | Raschi 137 | 65.370 | offen |
-| Metzora 5790 | 2030-04-07 – 2030-04-13 | Nedarim 10–16 | Raschi 231, Pnei Moshe 89, Korban HaEdah 91 | 65.781 | offen |
-| Shabbat Pesach 5790 | 2030-04-14 – 2030-04-20 | Nedarim 17–23 | Raschi 192, Pnei Moshe 198, Korban HaEdah 220 | 66.391 | offen |
-| Acharei Mot 5790 | 2030-04-21 – 2030-04-27 | Nedarim 24–30 | Raschi 260 | 66.651 | offen |
-| Kedoshim 5790 | 2030-04-28 – 2030-05-04 | Nedarim 31–37 | Raschi 194, Pnei Moshe 121, Korban HaEdah 172 | 67.138 | offen |
-| Emor 5790 | 2030-05-05 – 2030-05-11 | Nedarim 38–44 | Raschi 224 | 67.362 | offen |
-| Behar 5790 | 2030-05-12 – 2030-05-18 | Nedarim 45–51 | Pnei Moshe 265, Korban HaEdah 340, Raschi 185 | 68.152 | offen |
-| Bechukotai 5790 | 2030-05-19 – 2030-05-25 | Nedarim 52–58 | Raschi 255, Pnei Moshe 97, Korban HaEdah 90 | 68.594 | offen |
-| Bamidbar 5790 | 2030-05-26 – 2030-06-01 | Nedarim 59–65 | Raschi 175, Pnei Moshe 246, Korban HaEdah 276 | 69.291 | offen |
-| Shabbat Shavuos 5790 | 2030-06-02 – 2030-06-08 | Nedarim 66–72 | Raschi 191, Pnei Moshe 156, Korban HaEdah 157 | 69.795 | offen |
-| Nasso 5790 | 2030-06-09 – 2030-06-15 | Nedarim 73–79 | Raschi 165, Pnei Moshe 185, Korban HaEdah 185 | 70.330 | offen |
-| Behaalotcha 5790 | 2030-06-16 – 2030-06-22 | Nedarim 80–86 | Raschi 192 | 70.522 | offen |
-| Shelach 5790 | 2030-06-23 – 2030-06-29 | Nedarim 87–91 · Nazir 2–3 | Raschi 147, Pnei Moshe 146, Korban HaEdah 166 | 70.981 | offen |
-| Korach 5790 | 2030-06-30 – 2030-07-06 | Nazir 4–10 | Raschi 210, Pnei Moshe 180, Korban HaEdah 166 | 71.537 | offen |
-| Chukat-Balak 5790 | 2030-07-07 – 2030-07-13 | Nazir 11–17 | Raschi 136, Pnei Moshe 148, Korban HaEdah 141 | 71.962 | offen |
-| Pinchas 5790 | 2030-07-14 – 2030-07-20 | Nazir 18–24 | Raschi 210, Pnei Moshe 154, Korban HaEdah 161 | 72.487 | offen |
-| Matot-Masei 5790 | 2030-07-21 – 2030-07-27 | Nazir 25–31 | Raschi 169, Pnei Moshe 184, Korban HaEdah 177 | 73.017 | offen |
-| Devarim 5790 | 2030-07-28 – 2030-08-03 | Nazir 32–38 | Raschi 212, Pnei Moshe 309, Korban HaEdah 347 | 73.885 | offen |
-| Vaetchanan 5790 | 2030-08-04 – 2030-08-10 | Nazir 39–45 | Raschi 176 | 74.061 | offen |
-| Eikev 5790 | 2030-08-11 – 2030-08-17 | Nazir 46–52 | Raschi 207, Pnei Moshe 249, Korban HaEdah 294 | 74.811 | offen |
-| Reeh 5790 | 2030-08-18 – 2030-08-24 | Nazir 53–59 | Raschi 121, Pnei Moshe 115, Korban HaEdah 104 | 75.151 | offen |
-| Shoftim 5790 | 2030-08-25 – 2030-08-31 | Nazir 60–66 | Raschi 229, Pnei Moshe 236, Korban HaEdah 234 | 75.850 | offen |
-| Ki Tetzei 5790 | 2030-09-01 – 2030-09-07 | Sotah 2–8 | Raschi 470, Pnei Moshe 310, Korban HaEdah 403 | 77.033 | offen |
-| Ki Tavo 5790 | 2030-09-08 – 2030-09-14 | Sotah 9–15 | Raschi 363, Pnei Moshe 232, Korban HaEdah 265 | 77.893 | offen |
-| Nitzavim-Vayelech 5790 | 2030-09-15 – 2030-09-21 | Sotah 16–22 | Raschi 315, Pnei Moshe 247, Korban HaEdah 283 | 78.738 | offen |
-| Shabbat Rosh Hashana 5791 | 2030-09-22 – 2030-09-28 | Sotah 23–29 | Pnei Moshe 366, Korban HaEdah 390, Raschi 186 | 79.680 | offen |
-| Haazinu 5791 | 2030-09-29 – 2030-10-05 | Sotah 30–36 | Raschi 293, Pnei Moshe 323, Korban HaEdah 351 | 80.647 | offen |
-| Shabbat Succos 5791 | 2030-10-06 – 2030-10-12 | Sotah 37–43 | Raschi 240, Pnei Moshe 245, Korban HaEdah 253 | 81.385 | offen |
-| Shabbat Shmini Atzeres 5791 | 2030-10-13 – 2030-10-19 | Sotah 44–49 · Gittin 2 | Raschi 429, Pnei Moshe 659, Korban HaEdah 667 | 83.140 | offen |
-| Bereshit 5791 | 2030-10-20 – 2030-10-26 | Gittin 3–9 | Raschi 259 | 83.399 | offen |
-| Noach 5791 | 2030-10-27 – 2030-11-02 | Gittin 10–16 | Raschi 356, Pnei Moshe 157, Korban HaEdah 166 | 84.078 | offen |
-| Lech Lecha 5791 | 2030-11-03 – 2030-11-09 | Gittin 17–23 | Raschi 260 | 84.338 | offen |
-| Vayera 5791 | 2030-11-10 – 2030-11-16 | Gittin 24–30 | Raschi 367, Pnei Moshe 202, Korban HaEdah 226 | 85.133 | offen |
-| Chayei Sara 5791 | 2030-11-17 – 2030-11-23 | Gittin 31–37 | Raschi 296, Pnei Moshe 239, Korban HaEdah 256 | 85.924 | offen |
-| Toldot 5791 | 2030-11-24 – 2030-11-30 | Gittin 38–44 | Raschi 464 | 86.388 | offen |
-| Vayetzei 5791 | 2030-12-01 – 2030-12-07 | Gittin 45–51 | Raschi 266, Pnei Moshe 368, Korban HaEdah 372 | 87.394 | offen |
-| Vayishlach 5791 | 2030-12-08 – 2030-12-14 | Gittin 52–58 | Raschi 358 | 87.752 | offen |
-| Vayeshev 5791 | 2030-12-15 – 2030-12-21 | Gittin 59–65 | Raschi 345, Pnei Moshe 192, Korban HaEdah 182 | 88.471 | offen |
-| Miketz 5791 | 2030-12-22 – 2030-12-28 | Gittin 66–72 | Raschi 602, Pnei Moshe 205, Korban HaEdah 211 | 89.489 | offen |
-| Vayigash 5791 | 2030-12-29 – 2031-01-04 | Gittin 73–79 | Raschi 295, Pnei Moshe 192, Korban HaEdah 200 | 90.176 | offen |
-| Vayechi 5791 | 2031-01-05 – 2031-01-11 | Gittin 80–86 | Raschi 410, Pnei Moshe 201, Korban HaEdah 232 | 91.019 | offen |
-| Shemot 5791 | 2031-01-12 – 2031-01-18 | Gittin 87–90 · Kiddushin 2–4 | Raschi 213, Pnei Moshe 764, Korban HaEdah 1.068 | 93.064 | offen |
-| Vaera 5791 | 2031-01-19 – 2031-01-25 | Kiddushin 5–11 | Raschi 223 | 93.287 | offen |
-| Bo 5791 | 2031-01-26 – 2031-02-01 | Kiddushin 12–18 | Raschi 344 | 93.631 | offen |
-| Beshalach 5791 | 2031-02-02 – 2031-02-08 | Kiddushin 19–25 | Raschi 281 | 93.912 | offen |
-| Yitro 5791 | 2031-02-09 – 2031-02-15 | Kiddushin 26–32 | Raschi 254 | 94.166 | offen |
-| Mishpatim 5791 | 2031-02-16 – 2031-02-22 | Kiddushin 33–39 | Raschi 237 | 94.403 | offen |
-| Terumah 5791 | 2031-02-23 – 2031-03-01 | Kiddushin 40–46 | Raschi 346, Pnei Moshe 255, Korban HaEdah 367 | 95.371 | offen |
-| Tetzaveh 5791 | 2031-03-02 – 2031-03-08 | Kiddushin 47–53 | Raschi 318 | 95.689 | offen |
-| Ki Tisa 5791 | 2031-03-09 – 2031-03-15 | Kiddushin 54–60 | Raschi 341, Pnei Moshe 309, Korban HaEdah 474 | 96.813 | offen |
-| Vayakhel-Pekudei 5791 | 2031-03-16 – 2031-03-22 | Kiddushin 61–67 | Raschi 301 | 97.114 | offen |
-| Vayikra 5791 | 2031-03-23 – 2031-03-29 | Kiddushin 68–74 | Raschi 465, Pnei Moshe 234, Korban HaEdah 391 | 98.204 | offen |
-| Tzav 5791 | 2031-03-30 – 2031-04-05 | Kiddushin 75–81 | Raschi 427 | 98.631 | offen |
-| Shabbat Pesach 5791 | 2031-04-06 – 2031-04-12 | Kiddushin 82 · Bava Kamma 2–7 | Pnei Moshe 1.537, Raschi 236 · Jeruschalmi-Text anlegen | 100.404 | offen |
-| Shemini 5791 | 2031-04-13 – 2031-04-19 | Bava Kamma 8–14 | Raschi 370 | 100.774 | offen |
-| Tazria-Metzora 5791 | 2031-04-20 – 2031-04-26 | Bava Kamma 15–21 | Raschi 312 | 101.086 | offen |
-| Acharei Mot-Kedoshim 5791 | 2031-04-27 – 2031-05-03 | Bava Kamma 22–28 | Raschi 316 | 101.402 | offen |
-| Emor 5791 | 2031-05-04 – 2031-05-10 | Bava Kamma 29–35 | Raschi 214 | 101.616 | offen |
-| Behar-Bechukotai 5791 | 2031-05-11 – 2031-05-17 | Bava Kamma 36–42 | Raschi 259 | 101.875 | offen |
-| Bamidbar 5791 | 2031-05-18 – 2031-05-24 | Bava Kamma 43–49 | Raschi 196 | 102.071 | offen |
-| Nasso 5791 | 2031-05-25 – 2031-05-31 | Bava Kamma 50–56 | Raschi 286 | 102.357 | offen |
-| Behaalotcha 5791 | 2031-06-01 – 2031-06-07 | Bava Kamma 57–63 | Raschi 171 | 102.528 | offen |
-| Shelach 5791 | 2031-06-08 – 2031-06-14 | Bava Kamma 64–70 | Raschi 224 | 102.752 | offen |
-| Korach 5791 | 2031-06-15 – 2031-06-21 | Bava Kamma 71–77 | Raschi 149 | 102.901 | offen |
-| Chukat 5791 | 2031-06-22 – 2031-06-28 | Bava Kamma 78–84 | Raschi 326 | 103.227 | offen |
-| Balak 5791 | 2031-06-29 – 2031-07-05 | Bava Kamma 85–91 | Raschi 188 | 103.415 | offen |
-| Pinchas 5791 | 2031-07-06 – 2031-07-12 | Bava Kamma 92–98 | Raschi 317 | 103.732 | offen |
-| Matot-Masei 5791 | 2031-07-13 – 2031-07-19 | Bava Kamma 99–105 | Raschi 196 | 103.928 | offen |
-| Devarim 5791 | 2031-07-20 – 2031-07-26 | Bava Kamma 106–112 | Raschi 364 | 104.292 | offen |
-| Vaetchanan 5791 | 2031-07-27 – 2031-08-02 | Bava Kamma 113–119 | Raschi 338 | 104.630 | offen |
-| Eikev 5791 | 2031-08-03 – 2031-08-09 | Bava Metzia 2–8 | Pnei Moshe 1.402, Raschi 317 · Jeruschalmi-Text anlegen | 106.349 | offen |
-| Reeh 5791 | 2031-08-10 – 2031-08-16 | Bava Metzia 9–15 | Raschi 259 | 106.608 | offen |
-| Shoftim 5791 | 2031-08-17 – 2031-08-23 | Bava Metzia 16–22 | Raschi 315 | 106.923 | offen |
-| Ki Tetzei 5791 | 2031-08-24 – 2031-08-30 | Bava Metzia 23–29 | Raschi 294 | 107.217 | offen |
-| Ki Tavo 5791 | 2031-08-31 – 2031-09-06 | Bava Metzia 30–36 | Raschi 373 | 107.590 | offen |
-| Nitzavim-Vayelech 5791 | 2031-09-07 – 2031-09-13 | Bava Metzia 37–43 | Raschi 340 | 107.930 | offen |
-| Haazinu 5792 | 2031-09-14 – 2031-09-20 | Bava Metzia 44–50 | Raschi 394 | 108.324 | offen |
-| Shabbat Yom Kippur 5792 | 2031-09-21 – 2031-09-27 | Bava Metzia 51–57 | Raschi 334 | 108.658 | offen |
-| Shabbat Succos 5792 | 2031-09-28 – 2031-10-04 | Bava Metzia 58–64 | Raschi 386 | 109.044 | offen |
-| Bereshit 5792 | 2031-10-05 – 2031-10-11 | Bava Metzia 65–71 | Raschi 284 | 109.328 | offen |
-| Noach 5792 | 2031-10-12 – 2031-10-18 | Bava Metzia 72–78 | Raschi 412 | 109.740 | offen |
-| Lech Lecha 5792 | 2031-10-19 – 2031-10-25 | Bava Metzia 79–85 | Raschi 340 | 110.080 | offen |
-| Vayera 5792 | 2031-10-26 – 2031-11-01 | Bava Metzia 86–92 | Raschi 402 | 110.482 | offen |
-| Chayei Sara 5792 | 2031-11-02 – 2031-11-08 | Bava Metzia 93–99 | Raschi 214 | 110.696 | offen |
-| Toldot 5792 | 2031-11-09 – 2031-11-15 | Bava Metzia 100–106 | Raschi 431 | 111.127 | offen |
-| Vayetzei 5792 | 2031-11-16 – 2031-11-22 | Bava Metzia 107–113 | Raschi 288 | 111.415 | offen |
-| Vayishlach 5792 | 2031-11-23 – 2031-11-29 | Bava Metzia 114–119 · Bava Batra 2 | Raschi 295, Pnei Moshe 1.495 · Jeruschalmi-Text anlegen | 113.205 | offen |
-| Vayeshev 5792 | 2031-11-30 – 2031-12-06 | Bava Batra 3–9 | Raschi 277 | 113.482 | offen |
-| Miketz 5792 | 2031-12-07 – 2031-12-13 | Bava Batra 10–16 | Raschi 324 | 113.806 | offen |
-| Vayigash 5792 | 2031-12-14 – 2031-12-20 | Bava Batra 17–23 | Raschi 257 | 114.063 | offen |
-| Vayechi 5792 | 2031-12-21 – 2031-12-27 | Bava Batra 24–30 | Raschi 201 | 114.264 | offen |
-| Shemot 5792 | 2031-12-28 – 2032-01-03 | Bava Batra 31–37 | – | 114.264 | offen |
-| Vaera 5792 | 2032-01-04 – 2032-01-10 | Bava Batra 38–44 | – | 114.264 | offen |
-| Bo 5792 | 2032-01-11 – 2032-01-17 | Bava Batra 45–51 | – | 114.264 | offen |
-| Beshalach 5792 | 2032-01-18 – 2032-01-24 | Bava Batra 52–58 | – | 114.264 | offen |
-| Yitro 5792 | 2032-01-25 – 2032-01-31 | Bava Batra 59–65 | – | 114.264 | offen |
-| Mishpatim 5792 | 2032-02-01 – 2032-02-07 | Bava Batra 66–72 | – | 114.264 | offen |
-| Terumah 5792 | 2032-02-08 – 2032-02-14 | Bava Batra 73–79 | – | 114.264 | offen |
-| Tetzaveh 5792 | 2032-02-15 – 2032-02-21 | Bava Batra 80–86 | – | 114.264 | offen |
-| Ki Tisa 5792 | 2032-02-22 – 2032-02-28 | Bava Batra 87–93 | – | 114.264 | offen |
-| Vayakhel-Pekudei 5792 | 2032-02-29 – 2032-03-06 | Bava Batra 94–100 | – | 114.264 | offen |
-| Vayikra 5792 | 2032-03-07 – 2032-03-13 | Bava Batra 101–107 | – | 114.264 | offen |
-| Tzav 5792 | 2032-03-14 – 2032-03-20 | Bava Batra 108–114 | – | 114.264 | offen |
-| Shabbat Pesach 5792 | 2032-03-21 – 2032-03-27 | Bava Batra 115–121 | – | 114.264 | offen |
-| Shabbat Pesach 5792 | 2032-03-28 – 2032-04-03 | Bava Batra 122–128 | – | 114.264 | offen |
-| Shemini 5792 | 2032-04-04 – 2032-04-10 | Bava Batra 129–135 | – | 114.264 | offen |
-| Tazria-Metzora 5792 | 2032-04-11 – 2032-04-17 | Bava Batra 136–142 | – | 114.264 | offen |
-| Acharei Mot-Kedoshim 5792 | 2032-04-18 – 2032-04-24 | Bava Batra 143–149 | – | 114.264 | offen |
-| Emor 5792 | 2032-04-25 – 2032-05-01 | Bava Batra 150–156 | – | 114.264 | offen |
-| Behar-Bechukotai 5792 | 2032-05-02 – 2032-05-08 | Bava Batra 157–163 | – | 114.264 | offen |
-| Bamidbar 5792 | 2032-05-09 – 2032-05-15 | Bava Batra 164–170 | – | 114.264 | offen |
-| Nasso 5792 | 2032-05-16 – 2032-05-22 | Bava Batra 171–176 · Sanhedrin 2 | Raschi 105, Pnei Moshe 388, Korban HaEdah 503 | 115.260 | offen |
-| Behaalotcha 5792 | 2032-05-23 – 2032-05-29 | Sanhedrin 3–9 | Raschi 287 | 115.547 | offen |
-| Shelach 5792 | 2032-05-30 – 2032-06-05 | Sanhedrin 10–16 | Raschi 349 | 115.896 | offen |
-| Korach 5792 | 2032-06-06 – 2032-06-12 | Sanhedrin 17–23 | Raschi 253, Pnei Moshe 499, Korban HaEdah 583 | 117.231 | offen |
-| Chukat 5792 | 2032-06-13 – 2032-06-19 | Sanhedrin 24–30 | Raschi 443 | 117.674 | offen |
-| Balak 5792 | 2032-06-20 – 2032-06-26 | Sanhedrin 31–37 | Raschi 302, Pnei Moshe 137, Korban HaEdah 156 | 118.269 | offen |
-| Pinchas 5792 | 2032-06-27 – 2032-07-03 | Sanhedrin 38–44 | Raschi 449, Pnei Moshe 287, Korban HaEdah 368 | 119.373 | offen |
-| Matot-Masei 5792 | 2032-07-04 – 2032-07-10 | Sanhedrin 45–51 | Raschi 348, Pnei Moshe 418, Korban HaEdah 513 | 120.652 | offen |
-| Devarim 5792 | 2032-07-11 – 2032-07-17 | Sanhedrin 52–58 | Raschi 437 | 121.089 | offen |
-| Vaetchanan 5792 | 2032-07-18 – 2032-07-24 | Sanhedrin 59–65 | Raschi 329 | 121.418 | offen |
-| Eikev 5792 | 2032-07-25 – 2032-07-31 | Sanhedrin 66–72 | Raschi 452, Pnei Moshe 153, Korban HaEdah 180 | 122.203 | offen |
-| Reeh 5792 | 2032-08-01 – 2032-08-07 | Sanhedrin 73–79 | Raschi 295, Pnei Moshe 192, Korban HaEdah 196 | 122.886 | offen |
-| Shoftim 5792 | 2032-08-08 – 2032-08-14 | Sanhedrin 80–86 | Raschi 376, Pnei Moshe 137, Korban HaEdah 169 | 123.568 | offen |
-| Ki Tetzei 5792 | 2032-08-15 – 2032-08-21 | Sanhedrin 87–93 | Raschi 328, Pnei Moshe 269, Korban HaEdah 485 | 124.650 | offen |
-| Ki Tavo 5792 | 2032-08-22 – 2032-08-28 | Sanhedrin 94–100 | Raschi 556 | 125.206 | offen |
-| Nitzavim 5792 | 2032-08-29 – 2032-09-04 | Sanhedrin 101–107 | Raschi 409 | 125.615 | offen |
-| Vayelech 5793 | 2032-09-05 – 2032-09-11 | Sanhedrin 108–113 · Makkot 2 | Raschi 429, Pnei Moshe 119, Korban HaEdah 134 | 126.297 | offen |
-| Haazinu 5793 | 2032-09-12 – 2032-09-18 | Makkot 3–9 | Raschi 198, Pnei Moshe 215, Korban HaEdah 173 | 126.883 | offen |
-| Shabbat Succos 5793 | 2032-09-19 – 2032-09-25 | Makkot 10–16 | Raschi 323 | 127.206 | offen |
-| Bereshit 5793 | 2032-09-26 – 2032-10-02 | Makkot 17–23 | Raschi 236 | 127.442 | offen |
-| Noach 5793 | 2032-10-03 – 2032-10-09 | Makkot 24 · Shevuot 2–7 | Raschi 214, Pnei Moshe 240, Korban HaEdah 290 | 128.186 | offen |
-| Lech Lecha 5793 | 2032-10-10 – 2032-10-16 | Shevuot 8–14 | Raschi 310, Pnei Moshe 134, Korban HaEdah 153 | 128.783 | offen |
-| Vayera 5793 | 2032-10-17 – 2032-10-23 | Shevuot 15–21 | Raschi 251, Pnei Moshe 238, Korban HaEdah 270 | 129.542 | offen |
-| Chayei Sara 5793 | 2032-10-24 – 2032-10-30 | Shevuot 22–28 | Raschi 241 | 129.783 | offen |
-| Toldot 5793 | 2032-10-31 – 2032-11-06 | Shevuot 29–35 | Raschi 277, Pnei Moshe 138, Korban HaEdah 204 | 130.402 | offen |
-| Vayetzei 5793 | 2032-11-07 – 2032-11-13 | Shevuot 36–42 | Raschi 292, Pnei Moshe 383, Korban HaEdah 115 | 131.192 | offen |
-| Vayishlach 5793 | 2032-11-14 – 2032-11-20 | Shevuot 43–49 | Raschi 200, Pnei Moshe 361 | 131.753 | offen |
-| Vayeshev 5793 | 2032-11-21 – 2032-11-27 | Avodah Zarah 2–8 | Pnei Moshe 1.720, Raschi 319 · Jeruschalmi-Text anlegen | 133.792 | offen |
-| Miketz 5793 | 2032-11-28 – 2032-12-04 | Avodah Zarah 9–15 | Raschi 267 | 134.059 | offen |
-| Vayigash 5793 | 2032-12-05 – 2032-12-11 | Avodah Zarah 16–22 | Raschi 358 | 134.417 | offen |
-| Vayechi 5793 | 2032-12-12 – 2032-12-18 | Avodah Zarah 23–29 | Raschi 392 | 134.809 | offen |
-| Shemot 5793 | 2032-12-19 – 2032-12-25 | Avodah Zarah 30–36 | Raschi 335 | 135.144 | offen |
-| Vaera 5793 | 2032-12-26 – 2033-01-01 | Avodah Zarah 37–43 | Raschi 298 | 135.442 | offen |
-| Bo 5793 | 2033-01-02 – 2033-01-08 | Avodah Zarah 44–50 | Raschi 409 | 135.851 | offen |
-| Beshalach 5793 | 2033-01-09 – 2033-01-15 | Avodah Zarah 51–57 | Raschi 220 | 136.071 | offen |
-| Yitro 5793 | 2033-01-16 – 2033-01-22 | Avodah Zarah 58–64 | Raschi 192 | 136.263 | offen |
-| Mishpatim 5793 | 2033-01-23 – 2033-01-29 | Avodah Zarah 65–71 | Raschi 156 | 136.419 | offen |
-| Terumah 5793 | 2033-01-30 – 2033-02-05 | Avodah Zarah 72–76 · Horayot 2–3 | Raschi 305, Pnei Moshe 706 · Jeruschalmi-Text anlegen | 137.430 | offen |
-| Tetzaveh 5793 | 2033-02-06 – 2033-02-12 | Horayot 4–10 | Raschi 430 | 137.860 | offen |
-| Ki Tisa 5793 | 2033-02-13 – 2033-02-19 | Horayot 11–14 · Zevachim 2–4 | Raschi 312 | 138.172 | offen |
-| Vayakhel 5793 | 2033-02-20 – 2033-02-26 | Zevachim 5–11 | Raschi 288 | 138.460 | offen |
-| Pekudei 5793 | 2033-02-27 – 2033-03-05 | Zevachim 12–18 | Raschi 383 | 138.843 | offen |
-| Vayikra 5793 | 2033-03-06 – 2033-03-12 | Zevachim 19–25 | Raschi 289 | 139.132 | offen |
-| Tzav 5793 | 2033-03-13 – 2033-03-19 | Zevachim 26–32 | Raschi 376 | 139.508 | offen |
-| Shemini 5793 | 2033-03-20 – 2033-03-26 | Zevachim 33–39 | Raschi 296 | 139.804 | offen |
-| Tazria 5793 | 2033-03-27 – 2033-04-02 | Zevachim 40–46 | Raschi 377 | 140.181 | offen |
-| Metzora 5793 | 2033-04-03 – 2033-04-09 | Zevachim 47–53 | Raschi 275 | 140.456 | offen |
-| Shabbat Pesach 5793 | 2033-04-10 – 2033-04-16 | Zevachim 54–60 | Raschi 349 | 140.805 | offen |
-| Acharei Mot 5793 | 2033-04-17 – 2033-04-23 | Zevachim 61–67 | Raschi 281 | 141.086 | offen |
-| Kedoshim 5793 | 2033-04-24 – 2033-04-30 | Zevachim 68–74 | Raschi 275 | 141.361 | offen |
-| Emor 5793 | 2033-05-01 – 2033-05-07 | Zevachim 75–81 | Raschi 212 | 141.573 | offen |
-| Behar 5793 | 2033-05-08 – 2033-05-14 | Zevachim 82–88 | Raschi 376 | 141.949 | offen |
-| Bechukotai 5793 | 2033-05-15 – 2033-05-21 | Zevachim 89–95 | Raschi 295 | 142.244 | offen |
-| Bamidbar 5793 | 2033-05-22 – 2033-05-28 | Zevachim 96–102 | Raschi 362 | 142.606 | offen |
-| Shabbat Shavuos 5793 | 2033-05-29 – 2033-06-04 | Zevachim 103–109 | Raschi 279 | 142.885 | offen |
-| Nasso 5793 | 2033-06-05 – 2033-06-11 | Zevachim 110–116 | Raschi 392 | 143.277 | offen |
-| Behaalotcha 5793 | 2033-06-12 – 2033-06-18 | Zevachim 117–120 · Menachot 2–4 | Raschi 269 | 143.546 | offen |
-| Shelach 5793 | 2033-06-19 – 2033-06-25 | Menachot 5–11 | Raschi 312 | 143.858 | offen |
-| Korach 5793 | 2033-06-26 – 2033-07-02 | Menachot 12–18 | Raschi 358 | 144.216 | offen |
-| Chukat-Balak 5793 | 2033-07-03 – 2033-07-09 | Menachot 19–25 | Raschi 236 | 144.452 | offen |
-| Pinchas 5793 | 2033-07-10 – 2033-07-16 | Menachot 26–32 | Raschi 404 | 144.856 | offen |
-| Matot-Masei 5793 | 2033-07-17 – 2033-07-23 | Menachot 33–39 | Raschi 249 | 145.105 | offen |
-| Devarim 5793 | 2033-07-24 – 2033-07-30 | Menachot 40–46 | Raschi 383 | 145.488 | offen |
-| Vaetchanan 5793 | 2033-07-31 – 2033-08-06 | Menachot 47–53 | Raschi 278 | 145.766 | offen |
-| Eikev 5793 | 2033-08-07 – 2033-08-13 | Menachot 54–60 | Raschi 323 | 146.089 | offen |
-| Reeh 5793 | 2033-08-14 – 2033-08-20 | Menachot 61–67 | Raschi 267 | 146.356 | offen |
-| Shoftim 5793 | 2033-08-21 – 2033-08-27 | Menachot 68–74 | Raschi 401 | 146.757 | offen |
-| Ki Tetzei 5793 | 2033-08-28 – 2033-09-03 | Menachot 75–81 | Raschi 324 | 147.081 | offen |
-| Ki Tavo 5793 | 2033-09-04 – 2033-09-10 | Menachot 82–88 | Raschi 363 | 147.444 | offen |
-| Nitzavim-Vayelech 5793 | 2033-09-11 – 2033-09-17 | Menachot 89–95 | Raschi 261 | 147.705 | offen |
-| Shabbat Rosh Hashana 5794 | 2033-09-18 – 2033-09-24 | Menachot 96–102 | Raschi 367 | 148.072 | offen |
-| Haazinu 5794 | 2033-09-25 – 2033-10-01 | Menachot 103–109 | Raschi 302 | 148.374 | offen |
-| Shabbat Succos 5794 | 2033-10-02 – 2033-10-08 | Menachot 110 · Chullin 2–7 | Raschi 222 | 148.596 | offen |
-| Shabbat Shmini Atzeres 5794 | 2033-10-09 – 2033-10-15 | Chullin 8–14 | Raschi 400 | 148.996 | offen |
-| Bereshit 5794 | 2033-10-16 – 2033-10-22 | Chullin 15–21 | Raschi 323 | 149.319 | offen |
-| Noach 5794 | 2033-10-23 – 2033-10-29 | Chullin 22–28 | Raschi 409 | 149.728 | offen |
-| Lech Lecha 5794 | 2033-10-30 – 2033-11-05 | Chullin 29–35 | Raschi 271 | 149.999 | offen |
-| Vayera 5794 | 2033-11-06 – 2033-11-12 | Chullin 36–42 | Raschi 419 | 150.418 | offen |
-| Chayei Sara 5794 | 2033-11-13 – 2033-11-19 | Chullin 43–49 | Raschi 377 | 150.795 | offen |
-| Toldot 5794 | 2033-11-20 – 2033-11-26 | Chullin 50–56 | Raschi 544 | 151.339 | offen |
-| Vayetzei 5794 | 2033-11-27 – 2033-12-03 | Chullin 57–63 | Raschi 314 | 151.653 | offen |
-| Vayishlach 5794 | 2033-12-04 – 2033-12-10 | Chullin 64–70 | Raschi 372 | 152.025 | offen |
-| Vayeshev 5794 | 2033-12-11 – 2033-12-17 | Chullin 71–77 | Raschi 365 | 152.390 | offen |
-| Miketz 5794 | 2033-12-18 – 2033-12-24 | Chullin 78–84 | Raschi 378 | 152.768 | offen |
-| Vayigash 5794 | 2033-12-25 – 2033-12-31 | Chullin 85–91 | Raschi 299 | 153.067 | offen |
-| Vayechi 5794 | 2034-01-01 – 2034-01-07 | Chullin 92–98 | Raschi 392 | 153.459 | offen |
-| Shemot 5794 | 2034-01-08 – 2034-01-14 | Chullin 99–105 | Raschi 268 | 153.727 | offen |
-| Vaera 5794 | 2034-01-15 – 2034-01-21 | Chullin 106–112 | Raschi 351 | 154.078 | offen |
-| Bo 5794 | 2034-01-22 – 2034-01-28 | Chullin 113–119 | Raschi 282 | 154.360 | offen |
-| Beshalach 5794 | 2034-01-29 – 2034-02-04 | Chullin 120–126 | Raschi 474 | 154.834 | offen |
-| Yitro 5794 | 2034-02-05 – 2034-02-11 | Chullin 127–133 | Raschi 378 | 155.212 | offen |
-| Mishpatim 5794 | 2034-02-12 – 2034-02-18 | Chullin 134–140 | Raschi 540 | 155.752 | offen |
-| Terumah 5794 | 2034-02-19 – 2034-02-25 | Chullin 141–142 · Bekhorot 2–6 | – | 155.752 | offen |
+| Shabbat Shmini Atzeres 5788 | 2027-10-17 – 2027-10-23 | Shabbat 70–76 | – | 0 | ✓ |
+| Bereshit 5788 | 2027-10-24 – 2027-10-30 | Shabbat 77–83 | Korban HaEdah 28 | 28 | offen |
+| Noach 5788 | 2027-10-31 – 2027-11-06 | Shabbat 84–90 | Pnei Moshe 100, Korban HaEdah 129 | 257 | offen |
+| Lech Lecha 5788 | 2027-11-07 – 2027-11-13 | Shabbat 91–97 | Pnei Moshe 102, Korban HaEdah 152 | 511 | offen |
+| Vayera 5788 | 2027-11-14 – 2027-11-20 | Shabbat 98–104 | Pnei Moshe 121, Korban HaEdah 206 | 838 | offen |
+| Chayei Sara 5788 | 2027-11-21 – 2027-11-27 | Shabbat 105–111 | Pnei Moshe 292, Korban HaEdah 459 | 1.589 | offen |
+| Toldot 5788 | 2027-11-28 – 2027-12-04 | Shabbat 112–118 | Pnei Moshe 110, Korban HaEdah 187 | 1.886 | offen |
+| Vayetzei 5788 | 2027-12-05 – 2027-12-11 | Shabbat 119–125 | Pnei Moshe 105, Korban HaEdah 141 | 2.132 | offen |
+| Vayishlach 5788 | 2027-12-12 – 2027-12-18 | Shabbat 126–132 | Pnei Moshe 193, Korban HaEdah 314 | 2.639 | offen |
+| Vayeshev 5788 | 2027-12-19 – 2027-12-25 | Shabbat 133–139 | Pnei Moshe 151, Korban HaEdah 92 | 2.882 | offen |
+| Miketz 5788 | 2027-12-26 – 2028-01-01 | Shabbat 140–146 | – | 2.882 | offen |
+| Vayigash 5788 | 2028-01-02 – 2028-01-08 | Shabbat 147–153 | – | 2.882 | offen |
+| Vayechi 5788 | 2028-01-09 – 2028-01-15 | Shabbat 154–157 · Eruvin 2–4 | Pnei Moshe 384, Korban HaEdah 499 | 3.765 | offen |
+| Shemot 5788 | 2028-01-16 – 2028-01-22 | Eruvin 5–11 | – | 3.765 | offen |
+| Vaera 5788 | 2028-01-23 – 2028-01-29 | Eruvin 12–18 | Pnei Moshe 145, Korban HaEdah 208 | 4.118 | offen |
+| Bo 5788 | 2028-01-30 – 2028-02-05 | Eruvin 19–25 | – | 4.118 | offen |
+| Beshalach 5788 | 2028-02-06 – 2028-02-12 | Eruvin 26–32 | Pnei Moshe 235, Korban HaEdah 356 | 4.709 | offen |
+| Yitro 5788 | 2028-02-13 – 2028-02-19 | Eruvin 33–39 | – | 4.709 | offen |
+| Mishpatim 5788 | 2028-02-20 – 2028-02-26 | Eruvin 40–46 | Pnei Moshe 125, Korban HaEdah 162 | 4.996 | offen |
+| Terumah 5788 | 2028-02-27 – 2028-03-04 | Eruvin 47–53 | Pnei Moshe 195, Korban HaEdah 276 | 5.467 | offen |
+| Tetzaveh 5788 | 2028-03-05 – 2028-03-11 | Eruvin 54–60 | – | 5.467 | offen |
+| Ki Tisa 5788 | 2028-03-12 – 2028-03-18 | Eruvin 61–67 | Pnei Moshe 222, Korban HaEdah 295 | 5.984 | offen |
+| Vayakhel-Pekudei 5788 | 2028-03-19 – 2028-03-25 | Eruvin 68–74 | – | 5.984 | offen |
+| Vayikra 5788 | 2028-03-26 – 2028-04-01 | Eruvin 75–81 | Pnei Moshe 152, Korban HaEdah 227 | 6.363 | offen |
+| Tzav 5788 | 2028-04-02 – 2028-04-08 | Eruvin 82–88 | Pnei Moshe 165, Korban HaEdah 238 | 6.766 | offen |
+| Shabbat Pesach 5788 | 2028-04-09 – 2028-04-15 | Eruvin 89–95 | Pnei Moshe 322, Korban HaEdah 453 | 7.541 | offen |
+| Shemini 5788 | 2028-04-16 – 2028-04-22 | Eruvin 96–102 | – | 7.541 | offen |
+| Tazria-Metzora 5788 | 2028-04-23 – 2028-04-29 | Eruvin 103–105 · Pesachim 2–5 | Pnei Moshe 272, Korban HaEdah 418 | 8.231 | offen |
+| Acharei Mot-Kedoshim 5788 | 2028-04-30 – 2028-05-06 | Pesachim 6–12 | – | 8.231 | offen |
+| Emor 5788 | 2028-05-07 – 2028-05-13 | Pesachim 13–19 | – | 8.231 | offen |
+| Behar-Bechukotai 5788 | 2028-05-14 – 2028-05-20 | Pesachim 20–26 | Pnei Moshe 264, Korban HaEdah 406 | 8.901 | offen |
+| Bamidbar 5788 | 2028-05-21 – 2028-05-27 | Pesachim 27–33 | – | 8.901 | offen |
+| Nasso 5788 | 2028-05-28 – 2028-06-03 | Pesachim 34–40 | – | 8.901 | offen |
+| Behaalotcha 5788 | 2028-06-04 – 2028-06-10 | Pesachim 41–47 | Pnei Moshe 177, Korban HaEdah 240 | 9.318 | offen |
+| Shelach 5788 | 2028-06-11 – 2028-06-17 | Pesachim 48–54 | Pnei Moshe 220, Korban HaEdah 291 | 9.829 | offen |
+| Korach 5788 | 2028-06-18 – 2028-06-24 | Pesachim 55–61 | Pnei Moshe 297, Korban HaEdah 356 | 10.482 | offen |
+| Chukat 5788 | 2028-06-25 – 2028-07-01 | Pesachim 62–68 | Pnei Moshe 186, Korban HaEdah 295 | 10.963 | offen |
+| Balak 5788 | 2028-07-02 – 2028-07-08 | Pesachim 69–75 | Pnei Moshe 404, Korban HaEdah 503 | 11.870 | offen |
+| Pinchas 5788 | 2028-07-09 – 2028-07-15 | Pesachim 76–82 | – | 11.870 | offen |
+| Matot-Masei 5788 | 2028-07-16 – 2028-07-22 | Pesachim 83–89 | Pnei Moshe 207, Korban HaEdah 256 | 12.333 | offen |
+| Devarim 5788 | 2028-07-23 – 2028-07-29 | Pesachim 90–96 | Pnei Moshe 174, Korban HaEdah 212 | 12.719 | offen |
+| Vaetchanan 5788 | 2028-07-30 – 2028-08-05 | Pesachim 97–103 | Pnei Moshe 110, Korban HaEdah 200 | 13.029 | offen |
+| Eikev 5788 | 2028-08-06 – 2028-08-12 | Pesachim 104–110 | – | 13.029 | offen |
+| Reeh 5788 | 2028-08-13 – 2028-08-19 | Pesachim 111–117 | – | 13.029 | offen |
+| Shoftim 5788 | 2028-08-20 – 2028-08-26 | Pesachim 118–121 · Shekalim 2–4 | – | 13.029 | offen |
+| Ki Tetzei 5788 | 2028-08-27 – 2028-09-02 | Shekalim 5–11 | – | 13.029 | offen |
+| Ki Tavo 5788 | 2028-09-03 – 2028-09-09 | Shekalim 12–18 | – | 13.029 | offen |
+| Nitzavim-Vayelech 5788 | 2028-09-10 – 2028-09-16 | Shekalim 19–22 · Yoma 2–4 | Pnei Moshe 228, Korban HaEdah 349 | 13.606 | offen |
+| Haazinu 5789 | 2028-09-17 – 2028-09-23 | Yoma 5–11 | – | 13.606 | offen |
+| Shabbat Yom Kippur 5789 | 2028-09-24 – 2028-09-30 | Yoma 12–18 | – | 13.606 | offen |
+| Shabbat Succos 5789 | 2028-10-01 – 2028-10-07 | Yoma 19–25 | Pnei Moshe 204, Korban HaEdah 246 | 14.056 | offen |
+| Bereshit 5789 | 2028-10-08 – 2028-10-14 | Yoma 26–32 | Pnei Moshe 228, Korban HaEdah 312 | 14.596 | offen |
+| Noach 5789 | 2028-10-15 – 2028-10-21 | Yoma 33–39 | Pnei Moshe 176, Korban HaEdah 223 | 14.995 | offen |
+| Lech Lecha 5789 | 2028-10-22 – 2028-10-28 | Yoma 40–46 | – | 14.995 | offen |
+| Vayera 5789 | 2028-10-29 – 2028-11-04 | Yoma 47–53 | Pnei Moshe 277, Korban HaEdah 300 | 15.572 | offen |
+| Chayei Sara 5789 | 2028-11-05 – 2028-11-11 | Yoma 54–60 | – | 15.572 | offen |
+| Toldot 5789 | 2028-11-12 – 2028-11-18 | Yoma 61–67 | Pnei Moshe 139, Korban HaEdah 190 | 15.901 | offen |
+| Vayetzei 5789 | 2028-11-19 – 2028-11-25 | Yoma 68–74 | Pnei Moshe 242, Korban HaEdah 346 | 16.489 | offen |
+| Vayishlach 5789 | 2028-11-26 – 2028-12-02 | Yoma 75–81 | – | 16.489 | offen |
+| Vayeshev 5789 | 2028-12-03 – 2028-12-09 | Yoma 82–88 | – | 16.489 | offen |
+| Miketz 5789 | 2028-12-10 – 2028-12-16 | Sukkah 2–8 | Pnei Moshe 198, Korban HaEdah 354, Raschi 72 | 17.113 | offen |
+| Vayigash 5789 | 2028-12-17 – 2028-12-23 | Sukkah 9–15 | Raschi 289 | 17.402 | offen |
+| Vayechi 5789 | 2028-12-24 – 2028-12-30 | Sukkah 16–22 | Raschi 354, Pnei Moshe 106, Korban HaEdah 155 | 18.017 | offen |
+| Shemot 5789 | 2028-12-31 – 2029-01-06 | Sukkah 23–29 | Raschi 306, Pnei Moshe 186, Korban HaEdah 252 | 18.761 | offen |
+| Vaera 5789 | 2029-01-07 – 2029-01-13 | Sukkah 30–36 | Raschi 370 | 19.131 | offen |
+| Bo 5789 | 2029-01-14 – 2029-01-20 | Sukkah 37–43 | Raschi 272, Pnei Moshe 144, Korban HaEdah 208 | 19.755 | offen |
+| Beshalach 5789 | 2029-01-21 – 2029-01-27 | Sukkah 44–50 | Raschi 399, Pnei Moshe 142, Korban HaEdah 233 | 20.529 | offen |
+| Yitro 5789 | 2029-01-28 – 2029-02-03 | Sukkah 51–56 · Beitzah 2 | Raschi 391, Pnei Moshe 246, Korban HaEdah 405 | 21.571 | offen |
+| Mishpatim 5789 | 2029-02-04 – 2029-02-10 | Beitzah 3–9 | Raschi 275 | 21.846 | offen |
+| Terumah 5789 | 2029-02-11 – 2029-02-17 | Beitzah 10–16 | Raschi 443, Pnei Moshe 146, Korban HaEdah 201 | 22.636 | offen |
+| Tetzaveh 5789 | 2029-02-18 – 2029-02-24 | Beitzah 17–23 | Raschi 305, Pnei Moshe 87, Korban HaEdah 135 | 23.163 | offen |
+| Ki Tisa 5789 | 2029-02-25 – 2029-03-03 | Beitzah 24–30 | Raschi 451, Pnei Moshe 148, Korban HaEdah 151 | 23.913 | offen |
+| Vayakhel-Pekudei 5789 | 2029-03-04 – 2029-03-10 | Beitzah 31–37 | Raschi 356, Pnei Moshe 154, Korban HaEdah 215 | 24.638 | offen |
+| Vayikra 5789 | 2029-03-11 – 2029-03-17 | Beitzah 38–40 · Rosh Hashanah 2–5 | Raschi 227, Pnei Moshe 281, Korban HaEdah 428 | 25.574 | offen |
+| Tzav 5789 | 2029-03-18 – 2029-03-24 | Rosh Hashanah 6–12 | Raschi 298 | 25.872 | offen |
+| Shabbat Pesach 5789 | 2029-03-25 – 2029-03-31 | Rosh Hashanah 13–19 | Raschi 233 | 26.105 | offen |
+| Shabbat Pesach 5789 | 2029-04-01 – 2029-04-07 | Rosh Hashanah 20–26 | Raschi 350, Pnei Moshe 271, Korban HaEdah 373 | 27.099 | offen |
+| Shemini 5789 | 2029-04-08 – 2029-04-14 | Rosh Hashanah 27–33 | Raschi 210, Pnei Moshe 117, Korban HaEdah 161 | 27.587 | offen |
+| Tazria-Metzora 5789 | 2029-04-15 – 2029-04-21 | Rosh Hashanah 34–35 · Taanit 2–6 | Raschi 402, Pnei Moshe 211, Korban HaEdah 373 | 28.573 | offen |
+| Acharei Mot-Kedoshim 5789 | 2029-04-22 – 2029-04-28 | Taanit 7–13 | Raschi 317 | 28.890 | offen |
+| Emor 5789 | 2029-04-29 – 2029-05-05 | Taanit 14–20 | Raschi 406, Pnei Moshe 331, Korban HaEdah 535 | 30.162 | offen |
+| Behar-Bechukotai 5789 | 2029-05-06 – 2029-05-12 | Taanit 21–27 | Raschi 338, Pnei Moshe 265, Korban HaEdah 517 | 31.282 | offen |
+| Bamidbar 5789 | 2029-05-13 – 2029-05-19 | Taanit 28–31 · Megillah 2–4 | Raschi 282, Pnei Moshe 511, Korban HaEdah 854 | 32.929 | offen |
+| Nasso 5789 | 2029-05-20 – 2029-05-26 | Megillah 5–11 | Raschi 263 | 33.192 | offen |
+| Behaalotcha 5789 | 2029-05-27 – 2029-06-02 | Megillah 12–18 | Raschi 166, Pnei Moshe 142, Korban HaEdah 194 | 33.694 | offen |
+| Shelach 5789 | 2029-06-03 – 2029-06-09 | Megillah 19–25 | Raschi 244, Pnei Moshe 397, Korban HaEdah 616 | 34.951 | offen |
+| Korach 5789 | 2029-06-10 – 2029-06-16 | Megillah 26–32 | Raschi 286 | 35.237 | offen |
+| Chukat 5789 | 2029-06-17 – 2029-06-23 | Moed Katan 2–8 | Raschi 430, Pnei Moshe 211, Korban HaEdah 298 | 36.176 | offen |
+| Balak 5789 | 2029-06-24 – 2029-06-30 | Moed Katan 9–15 | Raschi 369, Pnei Moshe 429, Korban HaEdah 699 | 37.673 | offen |
+| Pinchas 5789 | 2029-07-01 – 2029-07-07 | Moed Katan 16–22 | Raschi 356 | 38.029 | offen |
+| Matot-Masei 5789 | 2029-07-08 – 2029-07-14 | Moed Katan 23–29 | Raschi 203 | 38.232 | offen |
+| Devarim 5789 | 2029-07-15 – 2029-07-21 | Chagigah 2–8 | Raschi 302, Pnei Moshe 150, Korban HaEdah 295 | 38.979 | offen |
+| Vaetchanan 5789 | 2029-07-22 – 2029-07-28 | Chagigah 9–15 | Raschi 211, Pnei Moshe 170, Korban HaEdah 433 | 39.793 | offen |
+| Eikev 5789 | 2029-07-29 – 2029-08-04 | Chagigah 16–22 | Raschi 270, Pnei Moshe 261, Korban HaEdah 338 | 40.662 | offen |
+| Reeh 5789 | 2029-08-05 – 2029-08-11 | Chagigah 23–27 · Yevamot 2–3 | Raschi 205, Pnei Moshe 302, Korban HaEdah 318 | 41.487 | offen |
+| Shoftim 5789 | 2029-08-12 – 2029-08-18 | Yevamot 4–10 | Raschi 269 | 41.756 | offen |
+| Ki Tetzei 5789 | 2029-08-19 – 2029-08-25 | Yevamot 11–17 | Raschi 240, Pnei Moshe 263, Korban HaEdah 253 | 42.512 | offen |
+| Ki Tavo 5789 | 2029-08-26 – 2029-09-01 | Yevamot 18–24 | Raschi 393 | 42.905 | offen |
+| Nitzavim 5789 | 2029-09-02 – 2029-09-08 | Yevamot 25–31 | Raschi 270, Pnei Moshe 221, Korban HaEdah 236 | 43.632 | offen |
+| Vayelech 5790 | 2029-09-09 – 2029-09-15 | Yevamot 32–38 | Raschi 311, Pnei Moshe 349, Korban HaEdah 368 | 44.660 | offen |
+| Haazinu 5790 | 2029-09-16 – 2029-09-22 | Yevamot 39–45 | Raschi 292 | 44.952 | offen |
+| Shabbat Succos 5790 | 2029-09-23 – 2029-09-29 | Yevamot 46–52 | Raschi 344, Pnei Moshe 139, Korban HaEdah 136 | 45.571 | offen |
+| Bereshit 5790 | 2029-09-30 – 2029-10-06 | Yevamot 53–59 | Pnei Moshe 185, Korban HaEdah 170, Raschi 267 | 46.193 | offen |
+| Noach 5790 | 2029-10-07 – 2029-10-13 | Yevamot 60–66 | Raschi 365, Pnei Moshe 200, Korban HaEdah 200 | 46.958 | offen |
+| Lech Lecha 5790 | 2029-10-14 – 2029-10-20 | Yevamot 67–73 | Raschi 269, Pnei Moshe 384, Korban HaEdah 401 | 48.012 | offen |
+| Vayera 5790 | 2029-10-21 – 2029-10-27 | Yevamot 74–80 | Raschi 364 | 48.376 | offen |
+| Chayei Sara 5790 | 2029-10-28 – 2029-11-03 | Yevamot 81–87 | Raschi 214, Pnei Moshe 449, Korban HaEdah 403 | 49.442 | offen |
+| Toldot 5790 | 2029-11-04 – 2029-11-10 | Yevamot 88–94 | Raschi 289 | 49.731 | offen |
+| Vayetzei 5790 | 2029-11-11 – 2029-11-17 | Yevamot 95–101 | Raschi 249, Pnei Moshe 515, Korban HaEdah 455 | 50.950 | offen |
+| Vayishlach 5790 | 2029-11-18 – 2029-11-24 | Yevamot 102–108 | Raschi 359, Pnei Moshe 267, Korban HaEdah 254 | 51.830 | offen |
+| Vayeshev 5790 | 2029-11-25 – 2029-12-01 | Yevamot 109–115 | Raschi 230, Pnei Moshe 310, Korban HaEdah 279 | 52.649 | offen |
+| Miketz 5790 | 2029-12-02 – 2029-12-08 | Yevamot 116–122 | Raschi 282, Pnei Moshe 178, Korban HaEdah 156 | 53.265 | offen |
+| Vayigash 5790 | 2029-12-09 – 2029-12-15 | Ketubot 2–8 | Raschi 322, Pnei Moshe 377, Korban HaEdah 410 | 54.374 | offen |
+| Vayechi 5790 | 2029-12-16 – 2029-12-22 | Ketubot 9–15 | Raschi 297, Pnei Moshe 260, Korban HaEdah 317 | 55.248 | offen |
+| Shemot 5790 | 2029-12-23 – 2029-12-29 | Ketubot 16–22 | Raschi 338 | 55.586 | offen |
+| Vaera 5790 | 2029-12-30 – 2030-01-05 | Ketubot 23–29 | Raschi 234, Pnei Moshe 304, Korban HaEdah 310 | 56.434 | offen |
+| Bo 5790 | 2030-01-06 – 2030-01-12 | Ketubot 30–36 | Raschi 354 | 56.788 | offen |
+| Beshalach 5790 | 2030-01-13 – 2030-01-19 | Ketubot 37–43 | Raschi 245, Pnei Moshe 315, Korban HaEdah 361 | 57.709 | offen |
+| Yitro 5790 | 2030-01-20 – 2030-01-26 | Ketubot 44–50 | Raschi 347 | 58.056 | offen |
+| Mishpatim 5790 | 2030-01-27 – 2030-02-02 | Ketubot 51–57 | Raschi 260, Pnei Moshe 298, Korban HaEdah 287 | 58.901 | offen |
+| Terumah 5790 | 2030-02-03 – 2030-02-09 | Ketubot 58–64 | Raschi 420 | 59.321 | offen |
+| Tetzaveh 5790 | 2030-02-10 – 2030-02-16 | Ketubot 65–71 | Pnei Moshe 350, Korban HaEdah 364, Raschi 271 | 60.306 | offen |
+| Ki Tisa 5790 | 2030-02-17 – 2030-02-23 | Ketubot 72–78 | Raschi 380, Pnei Moshe 121, Korban HaEdah 169 | 60.976 | offen |
+| Vayakhel 5790 | 2030-02-24 – 2030-03-02 | Ketubot 79–85 | Raschi 298, Pnei Moshe 236, Korban HaEdah 276 | 61.786 | offen |
+| Pekudei 5790 | 2030-03-03 – 2030-03-09 | Ketubot 86–92 | Raschi 319, Pnei Moshe 127, Korban HaEdah 130 | 62.362 | offen |
+| Vayikra 5790 | 2030-03-10 – 2030-03-16 | Ketubot 93–99 | Raschi 222, Pnei Moshe 145, Korban HaEdah 207 | 62.936 | offen |
+| Tzav 5790 | 2030-03-17 – 2030-03-23 | Ketubot 100–106 | Raschi 347, Pnei Moshe 361, Korban HaEdah 463 | 64.107 | offen |
+| Shemini 5790 | 2030-03-24 – 2030-03-30 | Ketubot 107–112 · Nedarim 2 | Raschi 246, Pnei Moshe 163, Korban HaEdah 178 | 64.694 | offen |
+| Tazria 5790 | 2030-03-31 – 2030-04-06 | Nedarim 3–9 | Raschi 137 | 64.831 | offen |
+| Metzora 5790 | 2030-04-07 – 2030-04-13 | Nedarim 10–16 | Raschi 231, Pnei Moshe 89, Korban HaEdah 91 | 65.242 | offen |
+| Shabbat Pesach 5790 | 2030-04-14 – 2030-04-20 | Nedarim 17–23 | Raschi 192, Pnei Moshe 198, Korban HaEdah 220 | 65.852 | offen |
+| Acharei Mot 5790 | 2030-04-21 – 2030-04-27 | Nedarim 24–30 | Raschi 260 | 66.112 | offen |
+| Kedoshim 5790 | 2030-04-28 – 2030-05-04 | Nedarim 31–37 | Raschi 194, Pnei Moshe 121, Korban HaEdah 172 | 66.599 | offen |
+| Emor 5790 | 2030-05-05 – 2030-05-11 | Nedarim 38–44 | Raschi 224 | 66.823 | offen |
+| Behar 5790 | 2030-05-12 – 2030-05-18 | Nedarim 45–51 | Pnei Moshe 265, Korban HaEdah 340, Raschi 185 | 67.613 | offen |
+| Bechukotai 5790 | 2030-05-19 – 2030-05-25 | Nedarim 52–58 | Raschi 255, Pnei Moshe 97, Korban HaEdah 90 | 68.055 | offen |
+| Bamidbar 5790 | 2030-05-26 – 2030-06-01 | Nedarim 59–65 | Raschi 175, Pnei Moshe 246, Korban HaEdah 276 | 68.752 | offen |
+| Shabbat Shavuos 5790 | 2030-06-02 – 2030-06-08 | Nedarim 66–72 | Raschi 191, Pnei Moshe 156, Korban HaEdah 157 | 69.256 | offen |
+| Nasso 5790 | 2030-06-09 – 2030-06-15 | Nedarim 73–79 | Raschi 165, Pnei Moshe 185, Korban HaEdah 185 | 69.791 | offen |
+| Behaalotcha 5790 | 2030-06-16 – 2030-06-22 | Nedarim 80–86 | Raschi 192 | 69.983 | offen |
+| Shelach 5790 | 2030-06-23 – 2030-06-29 | Nedarim 87–91 · Nazir 2–3 | Raschi 147, Pnei Moshe 146, Korban HaEdah 166 | 70.442 | offen |
+| Korach 5790 | 2030-06-30 – 2030-07-06 | Nazir 4–10 | Raschi 210, Pnei Moshe 180, Korban HaEdah 166 | 70.998 | offen |
+| Chukat-Balak 5790 | 2030-07-07 – 2030-07-13 | Nazir 11–17 | Raschi 136, Pnei Moshe 148, Korban HaEdah 141 | 71.423 | offen |
+| Pinchas 5790 | 2030-07-14 – 2030-07-20 | Nazir 18–24 | Raschi 210, Pnei Moshe 154, Korban HaEdah 161 | 71.948 | offen |
+| Matot-Masei 5790 | 2030-07-21 – 2030-07-27 | Nazir 25–31 | Raschi 169, Pnei Moshe 184, Korban HaEdah 177 | 72.478 | offen |
+| Devarim 5790 | 2030-07-28 – 2030-08-03 | Nazir 32–38 | Raschi 212, Pnei Moshe 309, Korban HaEdah 347 | 73.346 | offen |
+| Vaetchanan 5790 | 2030-08-04 – 2030-08-10 | Nazir 39–45 | Raschi 176 | 73.522 | offen |
+| Eikev 5790 | 2030-08-11 – 2030-08-17 | Nazir 46–52 | Raschi 207, Pnei Moshe 249, Korban HaEdah 294 | 74.272 | offen |
+| Reeh 5790 | 2030-08-18 – 2030-08-24 | Nazir 53–59 | Raschi 121, Pnei Moshe 115, Korban HaEdah 104 | 74.612 | offen |
+| Shoftim 5790 | 2030-08-25 – 2030-08-31 | Nazir 60–66 | Raschi 229, Pnei Moshe 236, Korban HaEdah 234 | 75.311 | offen |
+| Ki Tetzei 5790 | 2030-09-01 – 2030-09-07 | Sotah 2–8 | Raschi 470, Pnei Moshe 310, Korban HaEdah 403 | 76.494 | offen |
+| Ki Tavo 5790 | 2030-09-08 – 2030-09-14 | Sotah 9–15 | Raschi 363, Pnei Moshe 232, Korban HaEdah 265 | 77.354 | offen |
+| Nitzavim-Vayelech 5790 | 2030-09-15 – 2030-09-21 | Sotah 16–22 | Raschi 315, Pnei Moshe 247, Korban HaEdah 283 | 78.199 | offen |
+| Shabbat Rosh Hashana 5791 | 2030-09-22 – 2030-09-28 | Sotah 23–29 | Pnei Moshe 366, Korban HaEdah 390, Raschi 186 | 79.141 | offen |
+| Haazinu 5791 | 2030-09-29 – 2030-10-05 | Sotah 30–36 | Raschi 293, Pnei Moshe 323, Korban HaEdah 351 | 80.108 | offen |
+| Shabbat Succos 5791 | 2030-10-06 – 2030-10-12 | Sotah 37–43 | Raschi 240, Pnei Moshe 245, Korban HaEdah 253 | 80.846 | offen |
+| Shabbat Shmini Atzeres 5791 | 2030-10-13 – 2030-10-19 | Sotah 44–49 · Gittin 2 | Raschi 429, Pnei Moshe 659, Korban HaEdah 667 | 82.601 | offen |
+| Bereshit 5791 | 2030-10-20 – 2030-10-26 | Gittin 3–9 | Raschi 259 | 82.860 | offen |
+| Noach 5791 | 2030-10-27 – 2030-11-02 | Gittin 10–16 | Raschi 356, Pnei Moshe 157, Korban HaEdah 166 | 83.539 | offen |
+| Lech Lecha 5791 | 2030-11-03 – 2030-11-09 | Gittin 17–23 | Raschi 260 | 83.799 | offen |
+| Vayera 5791 | 2030-11-10 – 2030-11-16 | Gittin 24–30 | Raschi 367, Pnei Moshe 202, Korban HaEdah 226 | 84.594 | offen |
+| Chayei Sara 5791 | 2030-11-17 – 2030-11-23 | Gittin 31–37 | Raschi 296, Pnei Moshe 239, Korban HaEdah 256 | 85.385 | offen |
+| Toldot 5791 | 2030-11-24 – 2030-11-30 | Gittin 38–44 | Raschi 464 | 85.849 | offen |
+| Vayetzei 5791 | 2030-12-01 – 2030-12-07 | Gittin 45–51 | Raschi 266, Pnei Moshe 368, Korban HaEdah 372 | 86.855 | offen |
+| Vayishlach 5791 | 2030-12-08 – 2030-12-14 | Gittin 52–58 | Raschi 358 | 87.213 | offen |
+| Vayeshev 5791 | 2030-12-15 – 2030-12-21 | Gittin 59–65 | Raschi 345, Pnei Moshe 192, Korban HaEdah 182 | 87.932 | offen |
+| Miketz 5791 | 2030-12-22 – 2030-12-28 | Gittin 66–72 | Raschi 602, Pnei Moshe 205, Korban HaEdah 211 | 88.950 | offen |
+| Vayigash 5791 | 2030-12-29 – 2031-01-04 | Gittin 73–79 | Raschi 295, Pnei Moshe 192, Korban HaEdah 200 | 89.637 | offen |
+| Vayechi 5791 | 2031-01-05 – 2031-01-11 | Gittin 80–86 | Raschi 410, Pnei Moshe 201, Korban HaEdah 232 | 90.480 | offen |
+| Shemot 5791 | 2031-01-12 – 2031-01-18 | Gittin 87–90 · Kiddushin 2–4 | Raschi 213, Pnei Moshe 764, Korban HaEdah 1.068 | 92.525 | offen |
+| Vaera 5791 | 2031-01-19 – 2031-01-25 | Kiddushin 5–11 | Raschi 223 | 92.748 | offen |
+| Bo 5791 | 2031-01-26 – 2031-02-01 | Kiddushin 12–18 | Raschi 344 | 93.092 | offen |
+| Beshalach 5791 | 2031-02-02 – 2031-02-08 | Kiddushin 19–25 | Raschi 281 | 93.373 | offen |
+| Yitro 5791 | 2031-02-09 – 2031-02-15 | Kiddushin 26–32 | Raschi 254 | 93.627 | offen |
+| Mishpatim 5791 | 2031-02-16 – 2031-02-22 | Kiddushin 33–39 | Raschi 237 | 93.864 | offen |
+| Terumah 5791 | 2031-02-23 – 2031-03-01 | Kiddushin 40–46 | Raschi 346, Pnei Moshe 255, Korban HaEdah 367 | 94.832 | offen |
+| Tetzaveh 5791 | 2031-03-02 – 2031-03-08 | Kiddushin 47–53 | Raschi 318 | 95.150 | offen |
+| Ki Tisa 5791 | 2031-03-09 – 2031-03-15 | Kiddushin 54–60 | Raschi 341, Pnei Moshe 309, Korban HaEdah 474 | 96.274 | offen |
+| Vayakhel-Pekudei 5791 | 2031-03-16 – 2031-03-22 | Kiddushin 61–67 | Raschi 301 | 96.575 | offen |
+| Vayikra 5791 | 2031-03-23 – 2031-03-29 | Kiddushin 68–74 | Raschi 465, Pnei Moshe 234, Korban HaEdah 391 | 97.665 | offen |
+| Tzav 5791 | 2031-03-30 – 2031-04-05 | Kiddushin 75–81 | Raschi 427 | 98.092 | offen |
+| Shabbat Pesach 5791 | 2031-04-06 – 2031-04-12 | Kiddushin 82 · Bava Kamma 2–7 | Pnei Moshe 1.537, Raschi 236 · Jeruschalmi-Text anlegen | 99.865 | offen |
+| Shemini 5791 | 2031-04-13 – 2031-04-19 | Bava Kamma 8–14 | Raschi 370 | 100.235 | offen |
+| Tazria-Metzora 5791 | 2031-04-20 – 2031-04-26 | Bava Kamma 15–21 | Raschi 312 | 100.547 | offen |
+| Acharei Mot-Kedoshim 5791 | 2031-04-27 – 2031-05-03 | Bava Kamma 22–28 | Raschi 316 | 100.863 | offen |
+| Emor 5791 | 2031-05-04 – 2031-05-10 | Bava Kamma 29–35 | Raschi 214 | 101.077 | offen |
+| Behar-Bechukotai 5791 | 2031-05-11 – 2031-05-17 | Bava Kamma 36–42 | Raschi 259 | 101.336 | offen |
+| Bamidbar 5791 | 2031-05-18 – 2031-05-24 | Bava Kamma 43–49 | Raschi 196 | 101.532 | offen |
+| Nasso 5791 | 2031-05-25 – 2031-05-31 | Bava Kamma 50–56 | Raschi 286 | 101.818 | offen |
+| Behaalotcha 5791 | 2031-06-01 – 2031-06-07 | Bava Kamma 57–63 | Raschi 171 | 101.989 | offen |
+| Shelach 5791 | 2031-06-08 – 2031-06-14 | Bava Kamma 64–70 | Raschi 224 | 102.213 | offen |
+| Korach 5791 | 2031-06-15 – 2031-06-21 | Bava Kamma 71–77 | Raschi 149 | 102.362 | offen |
+| Chukat 5791 | 2031-06-22 – 2031-06-28 | Bava Kamma 78–84 | Raschi 326 | 102.688 | offen |
+| Balak 5791 | 2031-06-29 – 2031-07-05 | Bava Kamma 85–91 | Raschi 188 | 102.876 | offen |
+| Pinchas 5791 | 2031-07-06 – 2031-07-12 | Bava Kamma 92–98 | Raschi 317 | 103.193 | offen |
+| Matot-Masei 5791 | 2031-07-13 – 2031-07-19 | Bava Kamma 99–105 | Raschi 196 | 103.389 | offen |
+| Devarim 5791 | 2031-07-20 – 2031-07-26 | Bava Kamma 106–112 | Raschi 364 | 103.753 | offen |
+| Vaetchanan 5791 | 2031-07-27 – 2031-08-02 | Bava Kamma 113–119 | Raschi 338 | 104.091 | offen |
+| Eikev 5791 | 2031-08-03 – 2031-08-09 | Bava Metzia 2–8 | Pnei Moshe 1.402, Raschi 317 · Jeruschalmi-Text anlegen | 105.810 | offen |
+| Reeh 5791 | 2031-08-10 – 2031-08-16 | Bava Metzia 9–15 | Raschi 259 | 106.069 | offen |
+| Shoftim 5791 | 2031-08-17 – 2031-08-23 | Bava Metzia 16–22 | Raschi 315 | 106.384 | offen |
+| Ki Tetzei 5791 | 2031-08-24 – 2031-08-30 | Bava Metzia 23–29 | Raschi 294 | 106.678 | offen |
+| Ki Tavo 5791 | 2031-08-31 – 2031-09-06 | Bava Metzia 30–36 | Raschi 373 | 107.051 | offen |
+| Nitzavim-Vayelech 5791 | 2031-09-07 – 2031-09-13 | Bava Metzia 37–43 | Raschi 340 | 107.391 | offen |
+| Haazinu 5792 | 2031-09-14 – 2031-09-20 | Bava Metzia 44–50 | Raschi 394 | 107.785 | offen |
+| Shabbat Yom Kippur 5792 | 2031-09-21 – 2031-09-27 | Bava Metzia 51–57 | Raschi 334 | 108.119 | offen |
+| Shabbat Succos 5792 | 2031-09-28 – 2031-10-04 | Bava Metzia 58–64 | Raschi 386 | 108.505 | offen |
+| Bereshit 5792 | 2031-10-05 – 2031-10-11 | Bava Metzia 65–71 | Raschi 284 | 108.789 | offen |
+| Noach 5792 | 2031-10-12 – 2031-10-18 | Bava Metzia 72–78 | Raschi 412 | 109.201 | offen |
+| Lech Lecha 5792 | 2031-10-19 – 2031-10-25 | Bava Metzia 79–85 | Raschi 340 | 109.541 | offen |
+| Vayera 5792 | 2031-10-26 – 2031-11-01 | Bava Metzia 86–92 | Raschi 402 | 109.943 | offen |
+| Chayei Sara 5792 | 2031-11-02 – 2031-11-08 | Bava Metzia 93–99 | Raschi 214 | 110.157 | offen |
+| Toldot 5792 | 2031-11-09 – 2031-11-15 | Bava Metzia 100–106 | Raschi 431 | 110.588 | offen |
+| Vayetzei 5792 | 2031-11-16 – 2031-11-22 | Bava Metzia 107–113 | Raschi 288 | 110.876 | offen |
+| Vayishlach 5792 | 2031-11-23 – 2031-11-29 | Bava Metzia 114–119 · Bava Batra 2 | Raschi 295, Pnei Moshe 1.495 · Jeruschalmi-Text anlegen | 112.666 | offen |
+| Vayeshev 5792 | 2031-11-30 – 2031-12-06 | Bava Batra 3–9 | Raschi 277 | 112.943 | offen |
+| Miketz 5792 | 2031-12-07 – 2031-12-13 | Bava Batra 10–16 | Raschi 324 | 113.267 | offen |
+| Vayigash 5792 | 2031-12-14 – 2031-12-20 | Bava Batra 17–23 | Raschi 257 | 113.524 | offen |
+| Vayechi 5792 | 2031-12-21 – 2031-12-27 | Bava Batra 24–30 | Raschi 201 | 113.725 | offen |
+| Shemot 5792 | 2031-12-28 – 2032-01-03 | Bava Batra 31–37 | – | 113.725 | offen |
+| Vaera 5792 | 2032-01-04 – 2032-01-10 | Bava Batra 38–44 | – | 113.725 | offen |
+| Bo 5792 | 2032-01-11 – 2032-01-17 | Bava Batra 45–51 | – | 113.725 | offen |
+| Beshalach 5792 | 2032-01-18 – 2032-01-24 | Bava Batra 52–58 | – | 113.725 | offen |
+| Yitro 5792 | 2032-01-25 – 2032-01-31 | Bava Batra 59–65 | – | 113.725 | offen |
+| Mishpatim 5792 | 2032-02-01 – 2032-02-07 | Bava Batra 66–72 | – | 113.725 | offen |
+| Terumah 5792 | 2032-02-08 – 2032-02-14 | Bava Batra 73–79 | – | 113.725 | offen |
+| Tetzaveh 5792 | 2032-02-15 – 2032-02-21 | Bava Batra 80–86 | – | 113.725 | offen |
+| Ki Tisa 5792 | 2032-02-22 – 2032-02-28 | Bava Batra 87–93 | – | 113.725 | offen |
+| Vayakhel-Pekudei 5792 | 2032-02-29 – 2032-03-06 | Bava Batra 94–100 | – | 113.725 | offen |
+| Vayikra 5792 | 2032-03-07 – 2032-03-13 | Bava Batra 101–107 | – | 113.725 | offen |
+| Tzav 5792 | 2032-03-14 – 2032-03-20 | Bava Batra 108–114 | – | 113.725 | offen |
+| Shabbat Pesach 5792 | 2032-03-21 – 2032-03-27 | Bava Batra 115–121 | – | 113.725 | offen |
+| Shabbat Pesach 5792 | 2032-03-28 – 2032-04-03 | Bava Batra 122–128 | – | 113.725 | offen |
+| Shemini 5792 | 2032-04-04 – 2032-04-10 | Bava Batra 129–135 | – | 113.725 | offen |
+| Tazria-Metzora 5792 | 2032-04-11 – 2032-04-17 | Bava Batra 136–142 | – | 113.725 | offen |
+| Acharei Mot-Kedoshim 5792 | 2032-04-18 – 2032-04-24 | Bava Batra 143–149 | – | 113.725 | offen |
+| Emor 5792 | 2032-04-25 – 2032-05-01 | Bava Batra 150–156 | – | 113.725 | offen |
+| Behar-Bechukotai 5792 | 2032-05-02 – 2032-05-08 | Bava Batra 157–163 | – | 113.725 | offen |
+| Bamidbar 5792 | 2032-05-09 – 2032-05-15 | Bava Batra 164–170 | – | 113.725 | offen |
+| Nasso 5792 | 2032-05-16 – 2032-05-22 | Bava Batra 171–176 · Sanhedrin 2 | Raschi 105, Pnei Moshe 388, Korban HaEdah 503 | 114.721 | offen |
+| Behaalotcha 5792 | 2032-05-23 – 2032-05-29 | Sanhedrin 3–9 | Raschi 287 | 115.008 | offen |
+| Shelach 5792 | 2032-05-30 – 2032-06-05 | Sanhedrin 10–16 | Raschi 349 | 115.357 | offen |
+| Korach 5792 | 2032-06-06 – 2032-06-12 | Sanhedrin 17–23 | Raschi 253, Pnei Moshe 499, Korban HaEdah 583 | 116.692 | offen |
+| Chukat 5792 | 2032-06-13 – 2032-06-19 | Sanhedrin 24–30 | Raschi 443 | 117.135 | offen |
+| Balak 5792 | 2032-06-20 – 2032-06-26 | Sanhedrin 31–37 | Raschi 302, Pnei Moshe 137, Korban HaEdah 156 | 117.730 | offen |
+| Pinchas 5792 | 2032-06-27 – 2032-07-03 | Sanhedrin 38–44 | Raschi 449, Pnei Moshe 287, Korban HaEdah 368 | 118.834 | offen |
+| Matot-Masei 5792 | 2032-07-04 – 2032-07-10 | Sanhedrin 45–51 | Raschi 348, Pnei Moshe 418, Korban HaEdah 513 | 120.113 | offen |
+| Devarim 5792 | 2032-07-11 – 2032-07-17 | Sanhedrin 52–58 | Raschi 437 | 120.550 | offen |
+| Vaetchanan 5792 | 2032-07-18 – 2032-07-24 | Sanhedrin 59–65 | Raschi 329 | 120.879 | offen |
+| Eikev 5792 | 2032-07-25 – 2032-07-31 | Sanhedrin 66–72 | Raschi 452, Pnei Moshe 153, Korban HaEdah 180 | 121.664 | offen |
+| Reeh 5792 | 2032-08-01 – 2032-08-07 | Sanhedrin 73–79 | Raschi 295, Pnei Moshe 192, Korban HaEdah 196 | 122.347 | offen |
+| Shoftim 5792 | 2032-08-08 – 2032-08-14 | Sanhedrin 80–86 | Raschi 376, Pnei Moshe 137, Korban HaEdah 169 | 123.029 | offen |
+| Ki Tetzei 5792 | 2032-08-15 – 2032-08-21 | Sanhedrin 87–93 | Raschi 328, Pnei Moshe 269, Korban HaEdah 485 | 124.111 | offen |
+| Ki Tavo 5792 | 2032-08-22 – 2032-08-28 | Sanhedrin 94–100 | Raschi 556 | 124.667 | offen |
+| Nitzavim 5792 | 2032-08-29 – 2032-09-04 | Sanhedrin 101–107 | Raschi 409 | 125.076 | offen |
+| Vayelech 5793 | 2032-09-05 – 2032-09-11 | Sanhedrin 108–113 · Makkot 2 | Raschi 429, Pnei Moshe 119, Korban HaEdah 134 | 125.758 | offen |
+| Haazinu 5793 | 2032-09-12 – 2032-09-18 | Makkot 3–9 | Raschi 198, Pnei Moshe 215, Korban HaEdah 173 | 126.344 | offen |
+| Shabbat Succos 5793 | 2032-09-19 – 2032-09-25 | Makkot 10–16 | Raschi 323 | 126.667 | offen |
+| Bereshit 5793 | 2032-09-26 – 2032-10-02 | Makkot 17–23 | Raschi 236 | 126.903 | offen |
+| Noach 5793 | 2032-10-03 – 2032-10-09 | Makkot 24 · Shevuot 2–7 | Raschi 214, Pnei Moshe 240, Korban HaEdah 290 | 127.647 | offen |
+| Lech Lecha 5793 | 2032-10-10 – 2032-10-16 | Shevuot 8–14 | Raschi 310, Pnei Moshe 134, Korban HaEdah 153 | 128.244 | offen |
+| Vayera 5793 | 2032-10-17 – 2032-10-23 | Shevuot 15–21 | Raschi 251, Pnei Moshe 238, Korban HaEdah 270 | 129.003 | offen |
+| Chayei Sara 5793 | 2032-10-24 – 2032-10-30 | Shevuot 22–28 | Raschi 241 | 129.244 | offen |
+| Toldot 5793 | 2032-10-31 – 2032-11-06 | Shevuot 29–35 | Raschi 277, Pnei Moshe 138, Korban HaEdah 204 | 129.863 | offen |
+| Vayetzei 5793 | 2032-11-07 – 2032-11-13 | Shevuot 36–42 | Raschi 292, Pnei Moshe 383, Korban HaEdah 115 | 130.653 | offen |
+| Vayishlach 5793 | 2032-11-14 – 2032-11-20 | Shevuot 43–49 | Raschi 200, Pnei Moshe 361 | 131.214 | offen |
+| Vayeshev 5793 | 2032-11-21 – 2032-11-27 | Avodah Zarah 2–8 | Pnei Moshe 1.720, Raschi 319 · Jeruschalmi-Text anlegen | 133.253 | offen |
+| Miketz 5793 | 2032-11-28 – 2032-12-04 | Avodah Zarah 9–15 | Raschi 267 | 133.520 | offen |
+| Vayigash 5793 | 2032-12-05 – 2032-12-11 | Avodah Zarah 16–22 | Raschi 358 | 133.878 | offen |
+| Vayechi 5793 | 2032-12-12 – 2032-12-18 | Avodah Zarah 23–29 | Raschi 392 | 134.270 | offen |
+| Shemot 5793 | 2032-12-19 – 2032-12-25 | Avodah Zarah 30–36 | Raschi 335 | 134.605 | offen |
+| Vaera 5793 | 2032-12-26 – 2033-01-01 | Avodah Zarah 37–43 | Raschi 298 | 134.903 | offen |
+| Bo 5793 | 2033-01-02 – 2033-01-08 | Avodah Zarah 44–50 | Raschi 409 | 135.312 | offen |
+| Beshalach 5793 | 2033-01-09 – 2033-01-15 | Avodah Zarah 51–57 | Raschi 220 | 135.532 | offen |
+| Yitro 5793 | 2033-01-16 – 2033-01-22 | Avodah Zarah 58–64 | Raschi 192 | 135.724 | offen |
+| Mishpatim 5793 | 2033-01-23 – 2033-01-29 | Avodah Zarah 65–71 | Raschi 156 | 135.880 | offen |
+| Terumah 5793 | 2033-01-30 – 2033-02-05 | Avodah Zarah 72–76 · Horayot 2–3 | Raschi 305, Pnei Moshe 706 · Jeruschalmi-Text anlegen | 136.891 | offen |
+| Tetzaveh 5793 | 2033-02-06 – 2033-02-12 | Horayot 4–10 | Raschi 430 | 137.321 | offen |
+| Ki Tisa 5793 | 2033-02-13 – 2033-02-19 | Horayot 11–14 · Zevachim 2–4 | Raschi 312 | 137.633 | offen |
+| Vayakhel 5793 | 2033-02-20 – 2033-02-26 | Zevachim 5–11 | Raschi 288 | 137.921 | offen |
+| Pekudei 5793 | 2033-02-27 – 2033-03-05 | Zevachim 12–18 | Raschi 383 | 138.304 | offen |
+| Vayikra 5793 | 2033-03-06 – 2033-03-12 | Zevachim 19–25 | Raschi 289 | 138.593 | offen |
+| Tzav 5793 | 2033-03-13 – 2033-03-19 | Zevachim 26–32 | Raschi 376 | 138.969 | offen |
+| Shemini 5793 | 2033-03-20 – 2033-03-26 | Zevachim 33–39 | Raschi 296 | 139.265 | offen |
+| Tazria 5793 | 2033-03-27 – 2033-04-02 | Zevachim 40–46 | Raschi 377 | 139.642 | offen |
+| Metzora 5793 | 2033-04-03 – 2033-04-09 | Zevachim 47–53 | Raschi 275 | 139.917 | offen |
+| Shabbat Pesach 5793 | 2033-04-10 – 2033-04-16 | Zevachim 54–60 | Raschi 349 | 140.266 | offen |
+| Acharei Mot 5793 | 2033-04-17 – 2033-04-23 | Zevachim 61–67 | Raschi 281 | 140.547 | offen |
+| Kedoshim 5793 | 2033-04-24 – 2033-04-30 | Zevachim 68–74 | Raschi 275 | 140.822 | offen |
+| Emor 5793 | 2033-05-01 – 2033-05-07 | Zevachim 75–81 | Raschi 212 | 141.034 | offen |
+| Behar 5793 | 2033-05-08 – 2033-05-14 | Zevachim 82–88 | Raschi 376 | 141.410 | offen |
+| Bechukotai 5793 | 2033-05-15 – 2033-05-21 | Zevachim 89–95 | Raschi 295 | 141.705 | offen |
+| Bamidbar 5793 | 2033-05-22 – 2033-05-28 | Zevachim 96–102 | Raschi 362 | 142.067 | offen |
+| Shabbat Shavuos 5793 | 2033-05-29 – 2033-06-04 | Zevachim 103–109 | Raschi 279 | 142.346 | offen |
+| Nasso 5793 | 2033-06-05 – 2033-06-11 | Zevachim 110–116 | Raschi 392 | 142.738 | offen |
+| Behaalotcha 5793 | 2033-06-12 – 2033-06-18 | Zevachim 117–120 · Menachot 2–4 | Raschi 269 | 143.007 | offen |
+| Shelach 5793 | 2033-06-19 – 2033-06-25 | Menachot 5–11 | Raschi 312 | 143.319 | offen |
+| Korach 5793 | 2033-06-26 – 2033-07-02 | Menachot 12–18 | Raschi 358 | 143.677 | offen |
+| Chukat-Balak 5793 | 2033-07-03 – 2033-07-09 | Menachot 19–25 | Raschi 236 | 143.913 | offen |
+| Pinchas 5793 | 2033-07-10 – 2033-07-16 | Menachot 26–32 | Raschi 404 | 144.317 | offen |
+| Matot-Masei 5793 | 2033-07-17 – 2033-07-23 | Menachot 33–39 | Raschi 249 | 144.566 | offen |
+| Devarim 5793 | 2033-07-24 – 2033-07-30 | Menachot 40–46 | Raschi 383 | 144.949 | offen |
+| Vaetchanan 5793 | 2033-07-31 – 2033-08-06 | Menachot 47–53 | Raschi 278 | 145.227 | offen |
+| Eikev 5793 | 2033-08-07 – 2033-08-13 | Menachot 54–60 | Raschi 323 | 145.550 | offen |
+| Reeh 5793 | 2033-08-14 – 2033-08-20 | Menachot 61–67 | Raschi 267 | 145.817 | offen |
+| Shoftim 5793 | 2033-08-21 – 2033-08-27 | Menachot 68–74 | Raschi 401 | 146.218 | offen |
+| Ki Tetzei 5793 | 2033-08-28 – 2033-09-03 | Menachot 75–81 | Raschi 324 | 146.542 | offen |
+| Ki Tavo 5793 | 2033-09-04 – 2033-09-10 | Menachot 82–88 | Raschi 363 | 146.905 | offen |
+| Nitzavim-Vayelech 5793 | 2033-09-11 – 2033-09-17 | Menachot 89–95 | Raschi 261 | 147.166 | offen |
+| Shabbat Rosh Hashana 5794 | 2033-09-18 – 2033-09-24 | Menachot 96–102 | Raschi 367 | 147.533 | offen |
+| Haazinu 5794 | 2033-09-25 – 2033-10-01 | Menachot 103–109 | Raschi 302 | 147.835 | offen |
+| Shabbat Succos 5794 | 2033-10-02 – 2033-10-08 | Menachot 110 · Chullin 2–7 | Raschi 222 | 148.057 | offen |
+| Shabbat Shmini Atzeres 5794 | 2033-10-09 – 2033-10-15 | Chullin 8–14 | Raschi 400 | 148.457 | offen |
+| Bereshit 5794 | 2033-10-16 – 2033-10-22 | Chullin 15–21 | Raschi 323 | 148.780 | offen |
+| Noach 5794 | 2033-10-23 – 2033-10-29 | Chullin 22–28 | Raschi 409 | 149.189 | offen |
+| Lech Lecha 5794 | 2033-10-30 – 2033-11-05 | Chullin 29–35 | Raschi 271 | 149.460 | offen |
+| Vayera 5794 | 2033-11-06 – 2033-11-12 | Chullin 36–42 | Raschi 419 | 149.879 | offen |
+| Chayei Sara 5794 | 2033-11-13 – 2033-11-19 | Chullin 43–49 | Raschi 377 | 150.256 | offen |
+| Toldot 5794 | 2033-11-20 – 2033-11-26 | Chullin 50–56 | Raschi 544 | 150.800 | offen |
+| Vayetzei 5794 | 2033-11-27 – 2033-12-03 | Chullin 57–63 | Raschi 314 | 151.114 | offen |
+| Vayishlach 5794 | 2033-12-04 – 2033-12-10 | Chullin 64–70 | Raschi 372 | 151.486 | offen |
+| Vayeshev 5794 | 2033-12-11 – 2033-12-17 | Chullin 71–77 | Raschi 365 | 151.851 | offen |
+| Miketz 5794 | 2033-12-18 – 2033-12-24 | Chullin 78–84 | Raschi 378 | 152.229 | offen |
+| Vayigash 5794 | 2033-12-25 – 2033-12-31 | Chullin 85–91 | Raschi 299 | 152.528 | offen |
+| Vayechi 5794 | 2034-01-01 – 2034-01-07 | Chullin 92–98 | Raschi 392 | 152.920 | offen |
+| Shemot 5794 | 2034-01-08 – 2034-01-14 | Chullin 99–105 | Raschi 268 | 153.188 | offen |
+| Vaera 5794 | 2034-01-15 – 2034-01-21 | Chullin 106–112 | Raschi 351 | 153.539 | offen |
+| Bo 5794 | 2034-01-22 – 2034-01-28 | Chullin 113–119 | Raschi 282 | 153.821 | offen |
+| Beshalach 5794 | 2034-01-29 – 2034-02-04 | Chullin 120–126 | Raschi 474 | 154.295 | offen |
+| Yitro 5794 | 2034-02-05 – 2034-02-11 | Chullin 127–133 | Raschi 378 | 154.673 | offen |
+| Mishpatim 5794 | 2034-02-12 – 2034-02-18 | Chullin 134–140 | Raschi 540 | 155.213 | offen |
+| Terumah 5794 | 2034-02-19 – 2034-02-25 | Chullin 141–142 · Bekhorot 2–6 | – | 155.213 | offen |

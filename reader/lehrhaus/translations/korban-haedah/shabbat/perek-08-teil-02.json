@@ -1,0 +1,807 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 8,
+ "teil": 2,
+ "template": {
+  "stand": "f82885b8",
+  "created": "2026-12-23",
+  "halakhot": [
+   "8:3",
+   "8:4",
+   "8:5",
+   "8:6",
+   "8:7"
+  ],
+  "comments": 97,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "8:3:1:1": {
+   "he": "מתני' <b>עור כדי לעשות קמיע.</b> היינו דמליח ולא קמיח ולא עפיץ דבכה\"ג שיעורו כדי לעשות קמיע:",
+   "h": "a36b8e30",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Hide, enough to make an amulet.</b> – That is, salted, but not treated with flour and not with gall-nuts; for in such a case its measure is enough to make an amulet.",
+   "note": ""
+  },
+  "8:3:1:2": {
+   "he": "<b>קלף.</b> היינו דמליח וקמיח ועפיץ:",
+   "h": "8be67bd5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Qelaf</i>.</b> – That is, salted, treated with flour and with gall-nuts.",
+   "note": ""
+  },
+  "8:3:1:3": {
+   "he": "<b>כדי לכתוב עליו פרשה קטנה.</b> דאיירי דדמיה יקרים לא עביד מיניה קשר מוכסין אלא תפילין ומזוזות ולא מחייב בשיעורא זוטא:",
+   "h": "c770f3e1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Enough to write on it a small section.</b> – For it speaks [of a case] where its price is high: one does not make a tax collectors' receipt from it but tefillin and mezuzot, and he is not liable for a small measure.",
+   "note": ""
+  },
+  "8:3:1:4": {
+   "he": "<b>דיו כדי לכתוב בו שתי אותיות.</b> לרשום על שתי חוליות או על שני קרשים לזוגן:",
+   "h": "8d2c8e28",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Ink, enough to write two letters with it.</b> – To mark on two vertebrae, or on two boards, to pair them.",
+   "note": ""
+  },
+  "8:3:1:5": {
+   "he": "<b>כדי לכחול עין אחת.</b> מפרש בגמ' כדי לעשות נקב. קטן כלי שנותנין בו כסף חי סותם פיו בזפת או בגפרית ונוקב בתוך הסתימה נקב דק להוציא בו:",
+   "h": "635c64b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Enough to paint one eye.</b> – It is explained in the Gemara: enough to make a small hole. A vessel into which one puts quicksilver: he closes its mouth with pitch or with sulphur, and pierces in the closure a thin hole to bring [it] out through it.",
+   "note": ""
+  },
+  "8:3:2:1": {
+   "he": "גמ' <b>בהין רכיכה.</b> באותן עורות הרכים וראויין לכתוב עליה שיעורן כדי לעשות קמיע:",
+   "h": "6bd54b3a",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>With these soft ones.</b> – With those soft hides that are fit to write on: their measure is enough to make an amulet.",
+   "note": ""
+  },
+  "8:3:3:1": {
+   "he": "<b>בקולף פני העור.</b> היינו שנוטל חלק התחתון מהעור:",
+   "h": "d171b126",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With one who peels the face of the hide.</b> – That is, that he takes the lower part of the hide.",
+   "note": ""
+  },
+  "8:3:4:1": {
+   "he": "<b>אם בכלי צריך יותר.</b> שא\"א שלא ידבק מן הדיו בצדדי הכלי נמצא שנתמעט מלכתוב בו שתי אותיות:",
+   "h": "960108f0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If in a vessel, more is needed.</b> – For it is impossible that some of the ink should not stick to the sides of the vessel; it turns out that it is diminished from [the amount needed] to write two letters with it.",
+   "note": ""
+  },
+  "8:3:4:2": {
+   "he": "<b>תמן תנינן.</b> במס' פרה פרק י\"ב:",
+   "h": "48383142",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – In tractate Parah, chapter twelve.",
+   "note": ""
+  },
+  "8:3:4:3": {
+   "he": "<b>כמה יהא במים.</b> של מי חטאת:",
+   "h": "61ace648",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How much must there be in the water?</b> – Of the water of purification.",
+   "note": ""
+  },
+  "8:3:4:4": {
+   "he": "<b>ויהא בהם כדי הזייה.</b> ויטמא אדם הנושא אותם ומסיים שם כדי שיטבל בהן ראשי גבעולין והיינו שיהי' בכלי יותר משיעור הזייה כדי שיטבול בהן ראשי הגבעולין ויזה בהם:",
+   "h": "a15e8761",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And there be in it enough for sprinkling.</b> – And the person who carries it becomes impure. And it concludes there: \"enough that he dips the tips of the stalks in it\"; and that is, that there should be in the vessel more than the measure of sprinkling, so that he dips the tips of the stalks in it and sprinkles with it.",
+   "note": "The water of purification (<i>mei ḥattat</i>), made of living water and the ash of the red heifer, has a paradoxical status. It purifies the impure person on whom it is sprinkled, yet makes impure the pure person who carries or touches it when it is not being used for sprinkling (Numbers 19:21; Parah 12:2). Parah 12:2 fixes the measure at enough water for the tips of the hyssop stalks to be dipped and sprinkled. This was the procedure by which anyone impure through a corpse was purified for entering the Temple or eating holy things."
+  },
+  "8:3:4:5": {
+   "he": "<b>ר\"י בעי.</b> ר\"י פריך לדבריך דבכלי צריך יותר א\"כ גם כאן צריך יותר משיטביל בהן שהרי צריך נמי מה שנבלע בכלי:",
+   "h": "9d1c3343",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yirmeyah asked.</b> – Rabbi Yirmeyah objects: according to your words, that in a vessel more is needed, then here too more is needed than that he dips in it, for also what is absorbed in the vessel is needed.",
+   "note": ""
+  },
+  "8:3:5:1": {
+   "he": "<b>אפילו זונה שבזונות.</b> הפרוצה ביותר אינה עושה כן שתהא כוחלת אחת מעיניה ויוצאת בשנייה מגולה בלי כחל:",
+   "h": "b4a81395",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even the most promiscuous of harlots.</b> – The most wanton does not do so, that she paints one of her eyes and goes out with the second uncovered without paint.",
+   "note": ""
+  },
+  "8:3:5:2": {
+   "he": "<b>חוששת אחת מעיניה.</b> חולי באחת מעיניה ואינה כוחלת אלא השני:",
+   "h": "f84a3946",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Suffers in one of her eyes.</b> – An illness in one of her eyes, and she paints only the second.",
+   "note": ""
+  },
+  "8:3:5:3": {
+   "he": "<b>מה תנא חוששת.</b> א\"צ לאוקמ' מתני' בחוששת אלא באשה צנועה שטומנת אחת ואינה יוצאת לשוק מגולה אלא באחת מעיניה:",
+   "h": "f7d0222b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What does he teach, \"suffers\"?</b> – There is no need to establish the Mishnah with one who suffers, but with a modest woman who hides one [eye] and goes out to the market uncovered only in one of her eyes.",
+   "note": ""
+  },
+  "8:3:5:4": {
+   "he": "<b>לבבתני באחת מעיניך.</b> מביא פסוק זה לראיה שדרך הצנועו' לצאת באחת מעיני' מכוסה ואחת מגולה:",
+   "h": "9ff77ffc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"You have ravished my heart with one of your eyes\" (Song of Songs 4:9).</b> – He brings this verse as proof that the way of modest women is to go out with one of their eyes covered and one uncovered.",
+   "note": ""
+  },
+  "8:3:6:1": {
+   "he": "<b>במזניק שנו.</b> כשהן מקלחין והן מהותכין עושין בהן נקב:",
+   "h": "e0e11ae0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They taught about a spout.</b> – When they flow and are melted, they make a hole with them.",
+   "note": ""
+  },
+  "8:3:7:1": {
+   "he": "<b>על פי סדק קטן.</b> והוא קטן מנקב קטן:",
+   "h": "3e4b7d77",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>On the mouth of a small crack.</b> – And it is smaller than a small hole.",
+   "note": ""
+  },
+  "8:4:1:1": {
+   "he": "מתני' <b>דבק.</b> גליד:",
+   "h": "ee6cdf60",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Bird-lime.</b> – Glue.",
+   "note": ""
+  },
+  "8:4:1:2": {
+   "he": "<b>כדי ליתן בראש השבשבת.</b> שבראש קנה של ציידין:",
+   "h": "f45058d7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Enough to put on the top of a fowler's rod.</b> – That is at the top of the reed of the fowlers.",
+   "note": ""
+  },
+  "8:4:1:3": {
+   "he": "<b>חרסית.</b> לבינה כתושה:",
+   "h": "2402a0b8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Clay.</b> – Pounded brick.",
+   "note": ""
+  },
+  "8:4:1:4": {
+   "he": "<b>לעשות פי כור.</b> שהמפוח נכנס בו:",
+   "h": "2fefcda2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To make the mouth of a crucible.</b> – Into which the bellows enters.",
+   "note": ""
+  },
+  "8:4:1:5": {
+   "he": "<b>פטפוט.</b> רגל למקום מושב הכור שהיו מושיבין אותו על כן הראוי לכך כגון טריפו\"ס לשפות הקדרה:",
+   "h": "da376c6b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A <i>patpot</i>.</b> – A foot for the place of the seat of the crucible; for they used to set it on a stand fit for this, like a tripod for setting the pot.",
+   "note": ""
+  },
+  "8:4:1:6": {
+   "he": "<b>סובין כדי ליתן ע\"פ כור.</b> של צורפי זהב. במקום שאין פחמין צורפן הזהב באש של סובין:",
+   "h": "b0ed4699",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Bran, enough to put on the mouth of a crucible.</b> – Of goldsmiths: in a place where there are no coals, they refine the gold in a fire of bran.",
+   "note": ""
+  },
+  "8:4:1:7": {
+   "he": "<b>לסוד קטנה שבבנות.</b> טופלת בסיד להשיר את השער:",
+   "h": "a0e9a3ab",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To plaster the smallest of girls.</b> – She plasters with lime to remove the hair.",
+   "note": ""
+  },
+  "8:4:1:8": {
+   "he": "<b>כלכול.</b> הצדעים:",
+   "h": "8eaedc71",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Kalkul</i>.</b> – The temples.",
+   "note": ""
+  },
+  "8:4:1:9": {
+   "he": "<b>אנדיפי.</b> המצח:",
+   "h": "50ba2336",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Andifi</i>.</b> – The forehead.",
+   "note": ""
+  },
+  "8:4:2:1": {
+   "he": "גמ' <b>חוורה.</b> עפר לבן:",
+   "h": "84a81fcf",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>White.</b> – White earth.",
+   "note": ""
+  },
+  "8:4:3:1": {
+   "he": "<b>מותר לטלטלן בתוך הבית.</b> שראויין לתשמיש ושם כלי עלייהו:",
+   "h": "4082a663",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is permitted to move them within the house.</b> – For they are fit for use, and the name of a vessel is on them.",
+   "note": ""
+  },
+  "8:4:3:2": {
+   "he": "<b>ובלבד מן המוכן.</b> שהכינם לתשמיש מע\"ש:",
+   "h": "457a13e3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And provided [it is] from what is prepared.</b> – That he prepared them for use from the eve of Shabbat.",
+   "note": ""
+  },
+  "8:4:3:3": {
+   "he": "<b>ותני כן.</b> ותניא נמי הכי דבעינן מן המוכן:",
+   "h": "535a09ec",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is taught so.</b> – And it is also taught so, that we require [it to be] from what is prepared.",
+   "note": ""
+  },
+  "8:4:4:1": {
+   "he": "<b>בעשוי כביצה.</b> סיד הנגבל במים ועשוי ביצים ביצים הוא עשוי לסוד כלכל:",
+   "h": "23c24371",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With what is made like an egg.</b> – Lime kneaded with water and made into egg-shaped [lumps] is made for plastering the temples.",
+   "note": ""
+  },
+  "8:4:4:2": {
+   "he": "<b>בחביט.</b> סיד הנימוח במים הרבה דהוא עשוי לסוד אנדיפי:",
+   "h": "96837be2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With what is beaten.</b> – Lime dissolved in much water, which is made for plastering the forehead.",
+   "note": ""
+  },
+  "8:5:1:1": {
+   "he": "מתני' <b>אדמה.</b> טיט אדום:",
+   "h": "ef2fba5d",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Earth.</b> – Red mud.",
+   "note": ""
+  },
+  "8:5:1:2": {
+   "he": "<b>מרצופין.</b> שקין גדולים העשוים מקליפת עץ ונושאין בהן פרקמטיא בספינות וחותמין אותן:",
+   "h": "9b1acc98",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Martzufin</i>.</b> – Large sacks made of tree bark, in which they carry merchandise in ships and seal them.",
+   "note": ""
+  },
+  "8:5:1:3": {
+   "he": "<b>כחותם האגרות.</b> שחותמין אותם שלא יקרא אדם אחר בהן אלא מי שנשתלחו לו ושעורא דרבנן זוטר מדרבי ר' עקיבא:",
+   "h": "32e12d7a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like the seal of letters.</b> – That they seal them so that no other person should read them except the one to whom they were sent. And the measure of the Rabbis is smaller than that of Rabbi Akiva.",
+   "note": ""
+  },
+  "8:5:1:4": {
+   "he": "<b>לזבל כרישא.</b> ושיעוריה זוטר משל כרוב:",
+   "h": "e7ba9741",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To manure a leek.</b> – And its measure is smaller than that of a cabbage.",
+   "note": ""
+  },
+  "8:5:1:5": {
+   "he": "<b>מלא כף סיד.</b> של סיידין:",
+   "h": "27b050e9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A full trowel of lime.</b> – Of the plasterers.",
+   "note": ""
+  },
+  "8:5:1:6": {
+   "he": "<b>מרוסס.</b> ריסוקי' הרבה:",
+   "h": "4065c31a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Crushed.</b> – Much crushed.",
+   "note": ""
+  },
+  "8:5:1:7": {
+   "he": "<b>ביצה קלה.</b> ביצת תרנגולת שהיא קלה לבשל מכל ביצים שבעולם:",
+   "h": "bebe9866",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A light egg.</b> – A hen's egg, which is the lightest to cook of all eggs in the world.",
+   "note": ""
+  },
+  "8:5:1:8": {
+   "he": "<b>טרופה.</b> בשמן ונתונה באלפס:",
+   "h": "d29f6f65",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Beaten.</b> – In oil and put in a pan.",
+   "note": ""
+  },
+  "8:5:2:1": {
+   "he": "גמ' <b>ניחא עד הכא.</b> אם עד קשר העליון של אמצע היד ודאי חייב:",
+   "h": "36aabfa1",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Is it well up to here?</b> – If up to the upper joint of the middle of the hand, he is certainly liable.",
+   "note": ""
+  },
+  "8:5:2:2": {
+   "he": "<b>דלמא עד הכא.</b> קשר תחתון של אמצע האצבע סגי והמוציא קולמס המגעת עד אמצע קשר אצבע חייב:",
+   "h": "c7d723cb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Perhaps up to here.</b> – The lower joint of the middle of the finger suffices; and one who carries out a pen that reaches to the middle joint of the finger is liable.",
+   "note": ""
+  },
+  "8:5:2:3": {
+   "he": "<b>תמן תנינן.</b> במסכת כלים פי\"ג:",
+   "h": "0903f38c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – In tractate Kelim, chapter thirteen.",
+   "note": ""
+  },
+  "8:5:2:4": {
+   "he": "<b>מכתב.</b> ראשו אחד חד כמחט לכתוב על פנקס של שעוה וראשו אחד עב וחלק למחוק בו הכתב החקוק בשעוה ולהחליקו כדי שיהא ראוי לחזור ולכתוב בו:",
+   "h": "c394fd41",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A stylus.</b> – One end of it is sharp like a needle, to write on a wax tablet; and one end of it is thick and smooth, to erase with it the writing engraved in the wax and to smooth it, so that it will be fit to write on it again.",
+   "note": ""
+  },
+  "8:5:2:5": {
+   "he": "<b>ניטל המוחק טמא מפני הכותב.</b> ותניא בתוספתא נחלק לבדו ונשתייר בו הכותב מגיע לקשרי אצבעותיו ובמוחק מלא פיסת ידו טמא וקמבעיא ליה לרבי זעירא לענין טומאה כי היכא דקמבעיא ליה לענין שבת אם קאי על הקשר של יד או של אצבע:",
+   "h": "bda14b43",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If the eraser was removed, it is impure because of the writer.</b> – And it is taught in the Tosefta: \"If it was split by itself and there remained of it the writer reaching to the joints of his fingers, and of the eraser a full handbreadth, it is impure.\" And Rabbi Ze'ira asks regarding impurity, just as he asks regarding Shabbat, whether it refers to the joint of the hand or of the finger.",
+   "note": ""
+  },
+  "8:5:2:6": {
+   "he": "<b>כל ביצה דתנינן בכלים.</b> כי הא דתנן בפ\"ה דמסכת כלים איזהו גמר מלאכה משיסיקנה כדי לבשל עליה ביצה קלה היינו ביצה ממש כשהיא שלימה:",
+   "h": "3f01c06d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Every egg that we learned in Kelim.</b> – Like what we learned in chapter five of tractate Kelim: \"What is the completion of its work? Once he heats it enough to cook a light egg on it\": that is a real egg, when it is whole.",
+   "note": ""
+  },
+  "8:5:2:7": {
+   "he": "בשבת כגרוגרת מביצה קלה שהיא ממהרת לבשל ולא כביצה שלימה:",
+   "h": "888dd2c4",
+   "temple": "",
+   "note_required": false,
+   "en": "On Shabbat [it is] like a dried fig of a light egg, which cooks quickly, and not like a whole egg.",
+   "note": ""
+  },
+  "8:6:1:1": {
+   "he": "מתני' <b>תרווד.</b> כף:",
+   "h": "52637824",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>A ladle.</b> – A spoon.",
+   "note": ""
+  },
+  "8:6:1:2": {
+   "he": "<b>חף.</b> שיני הפותחת:",
+   "h": "e19e47c9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Ḥaf</i>.</b> – The teeth of the lock.",
+   "note": ""
+  },
+  "8:6:1:3": {
+   "he": "<b>כרכוד.</b> עץ יש לאורגין וראשו חד:",
+   "h": "e2d2ab26",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Karkod</i>.</b> – Weavers have a wood whose head is sharp.",
+   "note": ""
+  },
+  "8:6:1:4": {
+   "he": "<b>כדי לזרוק בבהמה.</b> דלא טרח איניש למשקל צרור משום עוף להבריחו דבקלא בעלמא סגי:",
+   "h": "a93f03ba",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Enough to throw at an animal.</b> – For a person does not trouble himself to take a pebble for a bird, to chase it away; for a mere voice suffices.",
+   "note": ""
+  },
+  "8:6:2:1": {
+   "he": "גמ' <b>סרגיד.</b> היא הפותחת עצמה ל\"א סרגיד הם השיניים הקבועים במנעול:",
+   "h": "004d2044",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b><i>Sargid</i>.</b> – It is the lock itself. Another version: the <i>sargid</i> are the teeth fixed in the lock.",
+   "note": ""
+  },
+  "8:6:2:2": {
+   "he": "<b>תמן תנינן.</b> בכלים פי\"ד:",
+   "h": "334f0f85",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – In Kelim, chapter fourteen.",
+   "note": ""
+  },
+  "8:6:2:3": {
+   "he": "<b>ניטלה חפין.</b> ועדיין יש נקבים במפתח טמא מפני הנקבים שמכניס אותן נקבים בשיני המנעול ופותח:",
+   "h": "5392d85a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Its teeth were removed.</b> – And there are still holes in the key: it is impure because of the holes, for he brings those holes onto the teeth of the lock and opens.",
+   "note": ""
+  },
+  "8:6:2:4": {
+   "he": "<b>טמא מפני חפים.</b> שמכניס החפין בנקבי המנעול ופותח:",
+   "h": "43b0f2f7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Impure because of the teeth.</b> – For he brings the teeth into the holes of the lock and opens.",
+   "note": ""
+  },
+  "8:6:2:5": {
+   "he": "<b>תמן הוא עביד חף.</b> התם קורא חף השינים שבמפתח:",
+   "h": "ced0f48b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There he makes <i>ḥaf</i>.</b> – There he calls <i>ḥaf</i> the teeth in the key.",
+   "note": ""
+  },
+  "8:6:2:6": {
+   "he": "<b>ה\"ג והכא הוא עבד חף סרגיד.</b> פי' כאן קורא חף למפתח עצמו ולל\"א ה\"פ דהכא הוא קורא חף לשיני המנעול:",
+   "h": "4d5a7e37",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"And here he makes <i>ḥaf</i> the <i>sargid</i>.\"</b> – Explanation: here he calls the key itself <i>ḥaf</i>. And according to the other version this is the explanation: here he calls <i>ḥaf</i> the teeth of the lock.",
+   "note": ""
+  },
+  "8:6:3:1": {
+   "he": "<b>תמן תנינן.</b> לקמן פ' כל הכלים:",
+   "h": "8d2c31a9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – Further on in the chapter \"All vessels.\"",
+   "note": ""
+  },
+  "8:6:3:2": {
+   "he": "<b>והכא את אמר הכין.</b> דסגי לגרור בו ראש הכרכוד שהיא שיעורא זוטה:",
+   "h": "2c42eb74",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And here you say so.</b> – That enough to scrape with it the head of the <i>karkod</i> suffices, which is a small measure.",
+   "note": ""
+  },
+  "8:6:3:3": {
+   "he": "<b>כאן בעבה.</b> זכוכית עב בעינן שיעורא רבה:",
+   "h": "3e926d69",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here with a thick one.</b> – Thick glass: we require a large measure.",
+   "note": ""
+  },
+  "8:6:3:4": {
+   "he": "<b>כאן בחדה.</b> כדי לגרור בו ראש הכרכוד:",
+   "h": "ae97bedf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here with a sharp one.</b> – Enough to scrape with it the head of the <i>karkod</i>.",
+   "note": ""
+  },
+  "8:6:3:5": {
+   "he": "<b>כאן במטלטל.</b> דלקמן פרק כל הכלים איירי במטלטל וצריך שיעורא רבה שיהא כלי ממש:",
+   "h": "0cb17322",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here with moving.</b> – Further on, the chapter \"All vessels\" speaks of moving, and a large measure is needed, so that it is a real vessel.",
+   "note": ""
+  },
+  "8:6:3:6": {
+   "he": "<b>כאן במוציא.</b> אפילו בשיעורא זוטא חייב כל שיש בו צורך:",
+   "h": "9fe1beaa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here with one who carries out.</b> – Even with a small measure he is liable, wherever there is use in it.",
+   "note": ""
+  },
+  "8:6:4:1": {
+   "he": "<b>וירגיש.</b> עוף זה בהכאתו:",
+   "h": "14dd026a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it will feel.</b> – This bird, at being struck.",
+   "note": ""
+  },
+  "8:6:5:1": {
+   "he": "<b>מקורזל.</b> ביקוע כדי שיהא ראוי לקינוח:",
+   "h": "1ce9bedf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rounded.</b> – Broken so that it is fit for wiping.",
+   "note": ""
+  },
+  "8:6:5:2": {
+   "he": "<b>כזית כאגוז וכביצה.</b> שלש מכניסין לקינוח ומקנח בזו אחר זו בתחלה מקנח פי הרעי בקטנה להסיר הרעי הנדבק שם שהגדולה פוחתת ומלכלך סביבותיו:",
+   "h": "9bc9e9ba",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like an olive, like a nut and like an egg.</b> – Three [stones] one brings in for wiping, and wipes with them one after another: first he wipes the opening with the small one, to remove the excrement that stuck there; for the large one would diminish [the effect] and soil around it.",
+   "note": ""
+  },
+  "8:6:5:3": {
+   "he": "<b>עד מלא היד.</b> בין שלשתן או אפילו ד' וה' ובין כולן מלא סיד:",
+   "h": "9c3f9d99",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Up to a handful.</b> – Whether three of them, or even four and five; and all of them a handful.",
+   "note": ""
+  },
+  "8:6:5:4": {
+   "he": "<b>אמר בייתוס בן זונין.</b> וכי כך אנו אומרים שצריך לשקול ביד קודם שיקנח בתמיה:",
+   "h": "c0380c31",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Baitos ben Zonin said.</b> – And do we say so, that he must weigh in the hand before he wipes? In wonder.",
+   "note": ""
+  },
+  "8:6:5:5": {
+   "he": "<b>חוץ מן העשוי בחפיסה.</b> שהוא חמת קטן כלומר ביד הכל שרי ובלבד שלא יקח בכלי:",
+   "h": "38312abe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Except for what is made like a case.</b> – Which is a small leather bag. That is, in the hand everything is permitted, provided that he does not take [them] in a vessel.",
+   "note": ""
+  },
+  "8:6:5:6": {
+   "he": "<b>כמלוא רגל וכו'.</b> מותר לטלטל:",
+   "h": "ef05bb59",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A foot's full, etc.</b> – It is permitted to move.",
+   "note": ""
+  },
+  "8:6:5:7": {
+   "he": "<b>של בשם.</b> של מוכרי בשמים:",
+   "h": "720096ad",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Of perfume.</b> – Of the perfume sellers.",
+   "note": ""
+  },
+  "8:6:5:8": {
+   "he": "<b>לא אמרו אלא של בשם.</b> שטוחנין בו בשם אחד אבל אם היא גדולה שטוחנין בה הרבה מיני בשמים אסור:",
+   "h": "7865916f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They said only of [a mortar] of perfume.</b> – In which they grind one perfume; but if it is large, in which they grind many kinds of perfume, it is forbidden.",
+   "note": ""
+  },
+  "8:6:5:9": {
+   "he": "<b>נוטלו ומקנח בו רגליו.</b> שאינו מתכוין לתלוש ומותר דהלכה כרבי שמעון:",
+   "h": "ea8f3d8d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He takes it and wipes his feet with it.</b> – For he does not intend to detach, and it is permitted; for the law is like Rabbi Shimon.",
+   "note": ""
+  },
+  "8:6:5:10": {
+   "he": "<b>והתולש ממנו.</b> במתכוין חייב דמקום גידולו הוא ואף על פי שהוא צרור ואינו עפר:",
+   "h": "2179a809",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one who detaches from it.</b> – Intentionally, is liable; for it is the place of its growth, and even though it is a pebble and not earth.",
+   "note": ""
+  },
+  "8:6:5:11": {
+   "he": "<b>אסור לקנח בו.</b> משום כשפים:",
+   "h": "0502aec3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is forbidden to wipe with it.</b> – Because of sorcery.",
+   "note": ""
+  },
+  "8:6:5:12": {
+   "he": "<b>לא סוף דבר חרש.</b> שהוא מקרע הבשר:",
+   "h": "30fa185e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not only a potsherd.</b> – Which tears the flesh;",
+   "note": ""
+  },
+  "8:6:5:13": {
+   "he": "<b>אלא אפי' אזני החביות.</b> שהם חלקים ואינן מקרעין הבשר אסור משום כשפים:",
+   "h": "0dd0cd90",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But even the handles of barrels.</b> – Which are smooth and do not tear the flesh, it is forbidden because of sorcery.",
+   "note": ""
+  },
+  "8:6:5:14": {
+   "he": "<b>וכל דבר הנכנס לאור ויוצא.</b> פי' שאין האור שולטת בו:",
+   "h": "cfb8a177",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And anything that enters the fire and comes out.</b> – Explanation: that the fire does not have power over it.",
+   "note": ""
+  },
+  "8:6:5:15": {
+   "he": "<b>שליקלק בהן הכלב.</b> שתיית הכלב קרוייה לקיקה:",
+   "h": "518debd6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That a dog lapped.</b> – The drinking of a dog is called lapping.",
+   "note": ""
+  },
+  "8:6:5:16": {
+   "he": "<b>וההן דמשזגיגו ביבנא.</b> והנך מים שרוחצין בהם הביבין ושרוחצין בהן האמבטאות קשה לטבעות מין חולי בפי הטבעת אמי שגורף הביבים ומרחץ האמבטאות קשה לו לתחתונית:",
+   "h": "6339da84",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And these that rinse in the sewer.</b> – And those waters with which they wash the sewers and with which they wash the bathtubs are harmful to the anus – a kind of illness at the anus. Alternatively, for one who scours the sewers and washes the bathtubs, it is harmful to his lower parts.",
+   "note": ""
+  },
+  "8:6:5:17": {
+   "he": "<b>בקלומית.</b> כמו קרומית:",
+   "h": "379beb82",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With the <i>qelumit</i>.</b> – Like <i>qerumit</i>, a membrane.",
+   "note": ""
+  },
+  "8:6:5:18": {
+   "he": "<b>אין שוחטין וכו'.</b> כולהו משום שהקסמין ניתזין ממנו:",
+   "h": "da05a2d1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One may not slaughter, etc.</b> – All of them because splinters fly off from it.",
+   "note": ""
+  },
+  "8:6:5:19": {
+   "he": "<b>ואין מקנחין מפני שהרוח רעה שורה עליה.</b> אקינוח לחוד קאי אבל באינך הטעם כדפרישית בסמוך:",
+   "h": "ea09bc47",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one may not wipe, because an evil spirit rests on it.</b> – It refers to wiping alone; but in the others the reason is as I explained nearby.",
+   "note": ""
+  },
+  "8:7:1:1": {
+   "he": "מתני' <b>בין פצים לחבירו.</b> כשמסדרין פצימין ועמודין וקורות ועושין סואר של קורות על הארץ ויש חלל בין זה לזה סומכין מתחתיו שלא יתעקם:",
+   "h": "ea1c1995",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Between one lath and its fellow.</b> – When they arrange laths and pillars and beams, and make a pile of beams on the ground, and there is a space between one and another, they support [them] from below so that they will not bend.",
+   "note": ""
+  },
+  "8:7:1:2": {
+   "he": "<b>זכר לדבר.</b> דחרס חשיב בחתיית האור:",
+   "h": "374b0f1d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A hint of the matter.</b> – That a potsherd is significant for taking fire.",
+   "note": ""
+  },
+  "8:7:1:3": {
+   "he": "<b>לחשוף.</b> לדלות:",
+   "h": "60abab52",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To scoop.</b> – To draw.",
+   "note": ""
+  },
+  "8:7:1:4": {
+   "he": "<b>מגבא.</b> גומא שהמים נקבצין בתוכה:",
+   "h": "d218b4c3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A cistern.</b> – A pit in which water collects.",
+   "note": ""
+  },
+  "8:7:2:1": {
+   "he": "גמ' <b>מקדשין.</b> מי חטאת בחרס שנשבר וראוי ליתן בין פצים לחבירו מפני שאינו מקבל טומאה. דשברי כלי חרס אינן מקבלין טומאה:",
+   "h": "9b04f053",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>One may sanctify.</b> – Water of purification, in a potsherd that broke and is fit to put between one lath and its fellow, because it does not receive impurity; for fragments of earthenware vessels do not receive impurity.",
+   "note": ""
+  },
+  "8:7:2:2": {
+   "he": "<b>בכלי חרס קטן שהוא שלם.</b> אפי' מחזיק כל שהוא מקדשין בו אם כן ה\"ה כאן:",
+   "h": "af505b00",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With a small earthenware vessel that is whole.</b> – Even if it holds any amount, one may sanctify with it; if so, the same applies here.",
+   "note": ""
+  },
+  "8:7:2:3": {
+   "he": "<b>הוי וכו'.</b> אלא אין טעמו של רבי שמעון בן לקיש אלא מפני שאין עליו תואר כלי וכתיב מים חיים אל כלי:",
+   "h": "acb066db",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is, etc.</b> – Rather, the reason of Rabbi Shimon ben Lakish is only that it has no form of a vessel; and it is written, \"living water into a vessel\" (Numbers 19:17).",
+   "note": "The Torah requires that for the water of purification \"living water shall be put to it in a vessel\" (Numbers 19:17). Spring water was drawn into a vessel and the ash of the red heifer placed on it (Parah 6:1–2). Resh Lakish's reasoning makes the shape of the vessel decisive: a potsherd that no longer counts as a vessel cannot serve for the sanctification, however much water it holds. For the Temple practice this decided which vessels could be used to prepare the water that purified those impure through a corpse."
+  },
+  "8:7:2:4": {
+   "he": "<b>וקשיא על דר\"י.</b> דאמר דמקדשין בו:",
+   "h": "33bbb7fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is difficult according to Rabbi Yoḥanan.</b> – Who said that one may sanctify with it.",
+   "note": ""
+  },
+  "8:7:2:5": {
+   "he": "<b>לפסול את הגויה אינו פוסל.</b> דהא בעינן שישתה דוקא רביעית משקין טמאין ואפ\"ה מכשיר לקדש בו:",
+   "h": "3bf669d5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To disqualify the body it does not disqualify.</b> – For we require that he drink specifically a <i>revi'it</i> of impure liquids; and even so it is valid to sanctify with it.",
+   "note": ""
+  },
+  "8:7:2:6": {
+   "he": "<b>אלא רבי יוחנן סובר כרבי יוסי.</b> דבכלי חרש אפי' בכל שהוא מקדשין:",
+   "h": "d10d9fcf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rather, Rabbi Yoḥanan holds like Rabbi Yose.</b> – That with an earthenware vessel, even any amount, one may sanctify.",
+   "note": ""
+  },
+  "8:7:2:7": {
+   "he": "<b>ופריך כלום אמר רבי יוסי דמקדשין בכל שהוא דוקא בכלי שלם.</b> אבל מנ\"ל לר\"י דאפילו בכלי שבור ואינו מחזיק רביעית דמקדשין בו ואנן בשבור קיימין:",
+   "h": "2575fe2a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: did Rabbi Yose say that one may sanctify with any amount except specifically in a whole vessel?</b> – But from where does Rabbi Yoḥanan [know] that even in a broken vessel that does not hold a <i>revi'it</i> one may sanctify with it? And we are dealing with a broken one.",
+   "note": ""
+  },
+  "8:7:2:8": {
+   "he": "<b>תני רבי שמעון בן יוחי.</b> דאין מקדשין כרשב\"ל:",
+   "h": "32fa7267",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Shimon ben Yoḥai taught.</b> – That one may not sanctify, like Resh Lakish.",
+   "note": ""
+  },
+  "8:7:2:9": {
+   "he": "הדרן עלך פרק המוציא יין",
+   "h": "6d4f721d",
+   "temple": "",
+   "note_required": false,
+   "en": "We have finished the chapter \"One who carries out wine.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}

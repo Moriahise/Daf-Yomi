@@ -1,0 +1,628 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 9,
+ "teil": 1,
+ "template": {
+  "stand": "8e8c4352",
+  "created": "2026-12-23",
+  "halakhot": [
+   "9:1",
+   "9:2"
+  ],
+  "comments": 75,
+  "temple_notes": 1,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "9:1:1:1": {
+   "he": "מתני' <b>מנין לעכו\"ם.</b> משום דבעי למיתני בתר הכי מניין שמרחיצין את המילה כלל להנך בהדה דדמיין לה ופתח בזו אגב דתני לעיל בסוף המוציא קראי דאסמכתא גבי חרס נקיט נמי הנך קראי דאסמכתא דתזרם דסמיך להאי קרא דאייתי לעיל לא ימצא במכיתתו:",
+   "h": "272ce787",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>From where [do we learn] about idolatry.</b> – Because afterwards he wants to teach \"from where [do we learn] that one washes the circumcision,\" he includes with it these that resemble it. And he opens with this, since above at the end of \"One who carries out\" he taught verses used as support regarding a potsherd; he also takes these verses used as support, \"you shall scatter them\" (Isaiah 30:22), which is adjacent to that verse that he brought above, \"there shall not be found among its pieces\" (Isaiah 30:14).",
+   "note": ""
+  },
+  "9:1:1:2": {
+   "he": "<b>במשא.</b> אדם הנושאה:",
+   "h": "4ab7e6fc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Through carrying.</b> – The person who carries it.",
+   "note": ""
+  },
+  "9:1:1:3": {
+   "he": "<b>תזרם כמו דוה.</b> בנדה כתיב והדו' בנדתה ובעכו\"ם משתעי:",
+   "h": "ebbbe571",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"You shall scatter them as a menstruous thing\" (Isaiah 30:22).</b> – Regarding the menstruant it is written, \"and of her that is sick (<i>ha-davah</i>) with her impurity\" (Leviticus 15:33); and it speaks of idolatry.",
+   "note": ""
+  },
+  "9:1:2:1": {
+   "he": "גמ' <b>אבל אין אני יודע לאיזה מהן הוקשה.</b> עכו\"ם אם לתועבה של נדה או לשל שרצים:",
+   "h": "52fcd90b",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>But I do not know to which of them it is compared.</b> – Idolatry: whether to the abomination of the menstruant or to that of creeping things.",
+   "note": ""
+  },
+  "9:1:2:2": {
+   "he": "<b>באבן מסמא.</b> אבן ששמוהו על גבי יתדות וכלים תחתיה כדכתיב והיתית אבן חדא ושומת על פום גובא ונדה או זב יושבין עליה אף על פי שלא הכבידו על הכלים טמאים הכלים כדכתיב גבי זב כל אשר יהיה תחתיו יטמא:",
+   "h": "f677ca7d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Through a heavy stone.</b> – A stone that they put on pegs, with vessels beneath it, as it is written, \"and a stone was brought and laid upon the mouth of the den\" (Daniel 6:18); and a menstruant or a <i>zav</i> sits on it. Even though they did not weigh on the vessels, the vessels are impure, as it is written regarding the <i>zav</i>, \"whatever is under him shall be impure\" (Leviticus 15:10).",
+   "note": ""
+  },
+  "9:1:2:3": {
+   "he": "<b>מודה רבי עקיבא לחכמים שאין עכו\"ם מטמא באבן מסמא.</b> דלהכי איתקוש לשרץ מה שרץ אינו מטמא באבן מסמא אף עכו\"ם כן:",
+   "h": "e0223c36",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Akiva agrees with the Sages that idolatry does not make impure through a heavy stone.</b> – For therefore it was compared to a creeping thing: just as a creeping thing does not make impure through a heavy stone, so too idolatry.",
+   "note": ""
+  },
+  "9:1:2:4": {
+   "he": "<b>ה\"ג אי מה המת מטמא משיכניס ראשי אצבעותיו יכול אף עכו\"ם משיכניס ראשי אצבעותיו.</b> וכ\"ה במסכת עכו\"ם וה\"פ דאפי' לא הכניס אלא ראש אצבעו באוהל המת טמא דבית כמאן דמליא טומאה דמי נימא אף בעכו\"ם כן:",
+   "h": "8b8b1bd4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"If just as a corpse makes impure once he brings in the tips of his fingers, one might think idolatry too once he brings in the tips of his fingers.\"</b> – And so it is in tractate Avodah Zarah. And this is the explanation: that even if he brought only the tip of his finger into the tent of the corpse, he is impure, for the house is as if it is full of impurity; shall we say so with idolatry too?",
+   "note": ""
+  },
+  "9:1:2:5": {
+   "he": "<b>ומשני נתיצה נתיצה מבית המנוגע ילפי'.</b> דגבי עכו\"ם כתיב את מזבחותם תתוצון וגבי בית המנוגע כתיב ונתצו האבנים:",
+   "h": "beeba9e3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: \"pulling down\" – \"pulling down\" we learn from the afflicted house.</b> – For regarding idolatry it is written, \"you shall pull down their altars\" (Deuteronomy 7:5), and regarding the afflicted house it is written, \"and they shall pull down the stones\" (Leviticus 14:45).",
+   "note": ""
+  },
+  "9:1:2:6": {
+   "he": "<b>מה בית בית המנוגע עד שיכניס ראשו ורובו.</b> כדתנן בפי\"ג מנגעים ויליף לה בת\"כ מדכתיב והבא אל הבית עד שיכניס רובו:",
+   "h": "dcfb8a43",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Just as with the afflicted house, until he brings in his head and most of his body.</b> – As we learned in chapter thirteen of Nega'im, and it is derived in Torat Kohanim from what is written, \"and he that goes into the house\" (Leviticus 14:46): until he brings in most of himself.",
+   "note": ""
+  },
+  "9:1:2:7": {
+   "he": "<b>שאין טומאת עכו\"ם מחוורת.</b> שאינה מן התורה אלא מדרבנן:",
+   "h": "04f86c42",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That the impurity of idolatry is not clear.</b> – That it is not from the Torah but rabbinic.",
+   "note": ""
+  },
+  "9:1:2:8": {
+   "he": "<b>דלא כן.</b> דאל\"כ אלא שמדאורייתא היא:",
+   "h": "9dec362e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For otherwise.</b> – For if not, but that it is from the Torah:",
+   "note": ""
+  },
+  "9:1:2:9": {
+   "he": "<b>מקישה לכלים וכו'.</b> כלומר מכדי לקולא ולחומרא לחומרא מקשינן ומ\"ט מקשינן הכא להקל ולא להחמיר אלא ודאי דמדרבנן היא:",
+   "h": "8c7a3092",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He compares it to vessels, etc.</b> – That is, for between leniency and stringency, we compare for stringency; and what is the reason that we compare here for leniency and not for stringency? Rather, certainly it is rabbinic.",
+   "note": ""
+  },
+  "9:1:2:10": {
+   "he": "<b>א\"ר מנא.</b> לעולם מדאורייתא היא ודקשיא ניקיש לחומרא והא דמקשינן למת ולשרץ לקול' היינו בעכו\"ם שבורה אבל בשלימה באמת מקשינן לחומרא ושבורה מדרבנן ושלימה מדאורייתא דהא אפי' בכל שהוא מטמאה:",
+   "h": "d31bd0ef",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Mana said.</b> – In truth it is from the Torah. And what is difficult, \"let us compare for stringency\" – what we compare to a corpse and to a creeping thing for leniency is with broken idolatry; but with whole [idolatry] in truth we compare for stringency. And broken is rabbinic, and whole is from the Torah, for it makes impure even in any amount.",
+   "note": ""
+  },
+  "9:1:2:11": {
+   "he": "<b>הבעל.</b> ע\"ז של בעל:",
+   "h": "3bee393c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Baal.</b> – The idol of Baal.",
+   "note": ""
+  },
+  "9:1:2:12": {
+   "he": "<b>ראש גוייה היה.</b> ראש אמה היה:",
+   "h": "98d82953",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was the head of the organ.</b> – It was the head of the member.",
+   "note": ""
+  },
+  "9:1:2:13": {
+   "he": "<b>וכאפון היה.</b> כמין ניאוף היה בגיד שנתקשה ועל שם כך נקרא בעל כדאמרינן מפלצתה שעשתה מפלצת לעכו\"ם וראש הגוייה אינו מחזיק כזית ש\"מ דבשלימה א\"צ כזית:",
+   "h": "b38425e8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And like a bean it was.</b> – Like a kind of adultery it was, with the member erect; and on account of this it is called Baal, as we say regarding \"her abominable image\" (<i>miflatztah</i>, 1 Kings 15:13), that she made an abominable thing for idolatry. And the head of the organ does not hold an olive's bulk; we learn from it that with a whole [idol] an olive's bulk is not needed.",
+   "note": ""
+  },
+  "9:1:2:14": {
+   "he": "<b>וישימו להם בעל ברית.</b> ע\"ז של בעל העשוייה כברית:",
+   "h": "1b00aca6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And they made Baal-berith their god\" (Judges 8:33).</b> – The idol of Baal, made like the covenant (<i>berit</i>).",
+   "note": ""
+  },
+  "9:1:3:1": {
+   "he": "<b>מ\"ט דר\"ע.</b> דמדמה אותה לנדה:",
+   "h": "90b67341",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is the reason of Rabbi Akiva?</b> – Who likens it to the menstruant.",
+   "note": ""
+  },
+  "9:1:3:2": {
+   "he": "<b>תעב תתעבנו.</b> בתיעוב הגדול שבכולן והיינו נדה דאע\"ג דכתיב נמי גבי שרץ תיעוב אפ\"ה מדמי' לנדה שטומאתה גדולה משל שרץ:",
+   "h": "5a50a315",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"You shall utterly abhor it.\"</b> – With the greatest abhorrence of all, and that is the menstruant; for even though \"abhorrence\" is also written regarding the creeping thing, even so he likens it to the menstruant, whose impurity is greater than that of the creeping thing.",
+   "note": ""
+  },
+  "9:1:3:3": {
+   "he": "<b>שקץ תשקצנו.</b> לשון שקץ כשרץ:",
+   "h": "39869f51",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"You shall utterly detest it.\"</b> – The expression \"detestable thing,\" like a creeping thing.",
+   "note": ""
+  },
+  "9:1:3:4": {
+   "he": "<b>צאיהו נבלהו.</b> שיוציאנה וינבל אותה כלומר שיתעבנה יותר מדאי:",
+   "h": "3dadb430",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Call it excrement, defame it.</b> – That he should remove it and defame it; that is, that he should abhor it very much.",
+   "note": ""
+  },
+  "9:1:3:5": {
+   "he": "<b>נבליהו.</b> בלשון בזיון:",
+   "h": "9b6b8650",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Defame it.</b> – With a language of contempt.",
+   "note": ""
+  },
+  "9:1:3:6": {
+   "he": "<b>ה\"ג מה הן לרבנן נבליהו.</b> וכ\"ה במסכת עכו\"ם וה\"פ מה ענין נבליהו לרבנן בשלמא לר\"ע פי' נבליהו לבזותה כנדה אבל לרבנן מאי נבליהו:",
+   "h": "96f6535f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"What are they to the Rabbis, 'defame it'?\"</b> – And so it is in tractate Avodah Zarah. And this is the explanation: what is the matter of \"defame it\" to the Rabbis? Granted, according to Rabbi Akiva, the explanation of \"defame it\" is to despise it like a menstruant; but according to the Rabbis, what is \"defame it\"?",
+   "note": ""
+  },
+  "9:1:3:7": {
+   "he": "<b>צואה תאמר לו.</b> לכנותה בלשון צואה:",
+   "h": "dd61e187",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>You shall say to it \"excrement.\"</b> – To name it with a language of excrement.",
+   "note": ""
+  },
+  "9:1:3:8": {
+   "he": "<b>גדיא.</b> לשון מזל קורין אותו גליא שיהא נגלה למקום אחר:",
+   "h": "433bcc0e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Gadya</i>.</b> – An expression of fortune; they call it <i>galya</i>, that it should be exiled to another place.",
+   "note": ""
+  },
+  "9:1:3:9": {
+   "he": "<b>לא רצה להיקרות עמדה.</b> פי' דמתחלה היו קורין אותה עמדה שהיא לשון שבח ועכשיו קורין אותו עמידה שהוא לשון גנאי כדמפרש בסמוך וי\"ג היו קורין אותו עמלה ועכשיו קורין אותו עמילה:",
+   "h": "b2949e4d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It did not want to be called <i>amadah</i>.</b> – Explanation: that at first they used to call it <i>amadah</i>, which is a language of praise; and now they call it <i>amidah</i>, which is a language of disgrace, as he explains nearby. And some read: they used to call it <i>amalah</i>, and now they call it <i>amilah</i>.",
+   "note": ""
+  },
+  "9:1:3:10": {
+   "he": "<b>צווחין.</b> פי' קורין:",
+   "h": "ce14d6b9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They cry out.</b> – Explanation: they call.",
+   "note": ""
+  },
+  "9:1:3:11": {
+   "he": "<b>לרחוץ של מימי רגלים.</b> פי' כלי שמטילין לתוכו:",
+   "h": "86ece316",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For washing of urine.</b> – Explanation: a vessel into which they pass [urine].",
+   "note": ""
+  },
+  "9:1:3:12": {
+   "he": "<b>מכאן שא\"א לאדם צא עד שיכנס ראשו ורובו.</b> שאין עכו\"ם מטמא עד שתכנוס באהל ראשו ורובו כדאמרי' לעיל:",
+   "h": "73c369ff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From here, that one may not [say] to a person \"Get out\" until he brings in his head and most of his body.</b> – That idolatry does not make impure until he brings his head and most of his body into the tent, as we said above.",
+   "note": ""
+  },
+  "9:1:4:1": {
+   "he": "<b>אות מתניתא אמרה.</b> איכא ברייתות דתני בה:",
+   "h": "452a06ff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A baraita says.</b> – There are baraitot in which it is taught.",
+   "note": ""
+  },
+  "9:1:4:2": {
+   "he": "<b>משמשיה.</b> כלים המשמשין לעכו\"ם:",
+   "h": "054e0ea2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Its accessories.</b> – Vessels that serve the idolatry.",
+   "note": ""
+  },
+  "9:1:4:3": {
+   "he": "<b>כל עצמו.</b> שתהא עכו\"ם מטמא לא שמעינן אלא מדכתיב תזרם כמו דוה וברישא דהאי קרא כתוב וטמאתם את צפוי וגו' והיינו משמשין:",
+   "h": "bd1e8b9f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The whole essence.</b> – That idolatry makes impure we hear only from what is written, \"you shall scatter them as a menstruous thing\"; and at the beginning of this verse it is written, \"And you shall defile the overlaying,\" etc. (Isaiah 30:22), and that is the accessories.",
+   "note": ""
+  },
+  "9:1:4:4": {
+   "he": "<b>ומשני תיפתר.</b> תפרש להך קרא וטמאתם וגו' דאיירי בעכו\"ם שחקוקים על הציפויים ועל האפודים לכך הם כעכו\"ם ממש:",
+   "h": "11606921",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: resolve it.</b> – Explain this verse, \"And you shall defile,\" etc., as speaking of idolatry that is engraved on the overlayings and on the ephods; therefore they are like real idolatry.",
+   "note": ""
+  },
+  "9:1:4:5": {
+   "he": "<b>במשתחוה לאפוד עצמה.</b> שעשה לאפוד עכו\"ם כדמצינו באפוד שעשה גדעון שעשו הם אותו לעכו\"ם:",
+   "h": "c7daf6a4",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>With one who bows down to the ephod itself.</b> – That he made the ephod an idol, as we find with the ephod that Gideon made, which they made into an idol.",
+   "note": "In the Temple the ephod was one of the eight garments of the high priest: an apron-like garment woven of gold thread, blue, purple and scarlet wool and twisted linen. On its shoulder-straps were the two onyx stones engraved with the names of the tribes, and the breastplate with the Urim and Thummim hung from it (Exodus 28:6–30). Gideon made an ephod from the golden earrings taken from Midian and set it up in his town of Ophrah, \"and all Israel went astray after it there\" (Judges 8:24–27). Korban HaEdah follows the Yerushalmi in holding that one can worship a cult object shaped like the sacred garment, which then takes on the full impurity of an idol. This sharpens the contrast with the true ephod, which belonged to the holiest service in the sanctuary."
+  },
+  "9:1:4:6": {
+   "he": "<b>מתני'.</b> דעכו\"ם דמייתי בסמוך אתיא כמ\"ד דלר\"ע עכו\"ם ומשמשיה כנידה:",
+   "h": "129e0d05",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Mishnah.</b> – Of Avodah Zarah, which he brings nearby, comes like the one who says that according to Rabbi Akiva idolatry and its accessories are like a menstruant.",
+   "note": ""
+  },
+  "9:1:4:7": {
+   "he": "<b>ותנינן.</b> כלומר דתנינן בפ\"ג דעכו\"ם:",
+   "h": "292ffb18",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And we learned.</b> – That is, for we learned in chapter three of Avodah Zarah:",
+   "note": ""
+  },
+  "9:1:4:8": {
+   "he": "<b>אבניו ועציו ועפרו של בית עכו\"ם מטמאין כשרץ.</b> ר\"ע אומר כנידה והני משמשין נינהו ואפילו הכי קאמר ר\"ע דמטמאין כנדה:",
+   "h": "38ea0ee6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The stones, the wood and the dust of a house of idolatry make impure like a creeping thing.</b> – \"Rabbi Akiva says: like a menstruant.\" And these are accessories, and even so Rabbi Akiva says that they make impure like a menstruant.",
+   "note": ""
+  },
+  "9:1:4:9": {
+   "he": "<b>תיפתר בשהשתחוה לבי' ואח\"כ בנאו.</b> שהבית עצמו הוא עכו\"ם:",
+   "h": "1e89ab02",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Resolve it where he bowed down to the house and afterwards built it.</b> – That the house itself is the idol.",
+   "note": ""
+  },
+  "9:1:4:10": {
+   "he": "<b>ופריך והא תנינן.</b> שם במסכת עכו\"ם:",
+   "h": "48b8f955",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: and did we not learn?</b> – There in tractate Avodah Zarah:",
+   "note": ""
+  },
+  "9:1:4:11": {
+   "he": "<b>ג' בתים הן.</b> ואחד מהן סיידו וכיידו לשם עכו\"ם וחידש נוטל מה שחידש ואין חידו' זה אלא משמשין ואפ\"ה מטמאין כנדה דבסיפא דהך מתני' דלעיל דאר\"ע כנדה מיתנייא הך מתני' דג' בתים:",
+   "h": "2ac5ea1e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There are three houses.</b> – And one of them, \"he plastered it and decorated it for idolatry and renewed [it]: he removes what he renewed.\" And this renewal is only accessories, and even so they make impure like a menstruant; for in the last clause of this Mishnah above, where Rabbi Akiva says \"like a menstruant,\" this Mishnah of the three houses is taught.",
+   "note": ""
+  },
+  "9:1:4:12": {
+   "he": "<b>תיפתר שהשתחוה לבית ואח\"כ חידשו.</b> פי' שהשתחוה תחלה למה שחידש ואח\"כ חידשו וקושיא זו ופירוקה דחוקים ובמס' עכו\"ם פ\"ג ל\"ג לה וכ\"נ עיקר:",
+   "h": "0d7cb591",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Resolve it where he bowed down to the house and afterwards renewed it.</b> – Explanation: that he bowed down first to what he renewed, and afterwards renewed it. And this difficulty and its resolution are forced; and in tractate Avodah Zarah, chapter three, we do not read it, and so it seems the main [reading].",
+   "note": ""
+  },
+  "9:1:4:13": {
+   "he": "<b>המשתחוה לבית אסרו.</b> דקסבר תלוש ולבסוף חברו כאבני הבית שהיו תלושין ולבסוף חיברן בקרק' בבנין כתלוש דמי:",
+   "h": "fc16db0e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who bows down to a house has forbidden it.</b> – For he holds that detached and in the end attached, like the stones of the house that were detached and in the end he attached them to the ground in a building, is like detached.",
+   "note": ""
+  },
+  "9:1:4:14": {
+   "he": "<b>ה\"ג המקדיש את הבית אין מועלין בו.</b> וה\"פ סובר ר' יוחנן דכמחובר לקרקע הוא ואין מעילה במחובר לקרקע:",
+   "h": "86de65c8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"One who consecrates the house – one is not liable for misappropriation of it.\"</b> – And this is the explanation: Rabbi Yoḥanan holds that it is like attached to the ground, and there is no misappropriation with what is attached to the ground.",
+   "note": ""
+  },
+  "9:1:4:15": {
+   "he": "<b>הוויי בה רבנן.</b> פירשו בה התלמידים דר\"י ורב פליגו:",
+   "h": "0a24c757",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Rabbis discussed it.</b> – The students explained about it that Rabbi Yoḥanan and Rav disagree.",
+   "note": ""
+  },
+  "9:1:4:16": {
+   "he": "<b>מ\"ד אסרו.</b> המשתחוה לבית אסרו סובר נמי דמועלין בו דכיון דהוא כתלוש מועלין נמי בו:",
+   "h": "1af1c2a9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The one who says he forbade it.</b> – \"One who bows down to a house has forbidden it\" also holds that one is liable for misappropriation of it; for since it is like detached, one is also liable for misappropriation of it.",
+   "note": "Misappropriation (<i>me'ilah</i>) is the use for private benefit of something dedicated to the Temple. Whoever does so unknowingly brings a guilt offering, a ram worth two shekels, and repays the value plus a fifth to the Temple treasury (Leviticus 5:14–16; Me'ilah 5:1). A principle of the Sages is that there is no misappropriation with things attached to the ground, which they learn from the analogy with the Temple's own land (Me'ilah 4:4). For a house dedicated to the sanctuary it therefore matters whether its stones count as loose, as they were before building, or as part of the ground. On the view that it is \"like detached,\" anyone who used such a house for himself would commit misappropriation against Temple property."
+  },
+  "9:1:4:17": {
+   "he": "<b>ה\"ג מ\"ד אין מועלין בו לא אסרו.</b> וה\"פ מאן דאמר אין מועלין בו דכמחובר לקרקע הוא ואינו נאסר דכתיב אלהיהם על ההרים ולא ההרים אלהיהם ה\"נ דלא אסרו אם השתחוה לו:",
+   "h": "29a1c4a1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"The one who says one is not liable for misappropriation of it [holds] he did not forbid it.\"</b> – And this is the explanation: the one who says one is not liable for misappropriation of it, for it is like attached to the ground, and it is not forbidden, for it is written, \"their gods upon the mountains\" (Deuteronomy 12:2), and not \"the mountains are their gods\"; here too he did not forbid it if he bowed down to it.",
+   "note": ""
+  },
+  "9:1:4:18": {
+   "he": "<b>מתניתא.</b> דפ\"ד דמקואות:",
+   "h": "6c91b303",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A Mishnah.</b> – Of chapter four of Mikva'ot.",
+   "note": ""
+  },
+  "9:1:4:19": {
+   "he": "<b>השוקת.</b> אבן חלולה על שפת המעיין והמים נכנסים לה דרך חור שבדופנה ומשקין בה הבהמות:",
+   "h": "61b40264",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The trough.</b> – A hollow stone at the edge of the spring, and the water enters it through a hole in its side, and they water the animals with it.",
+   "note": ""
+  },
+  "9:1:4:20": {
+   "he": "ה\"ג אין ממלאין בה ואין מקדשין בה ואין מזין ממנה וא\"צ צמיד פתיל ואינה פוסלת המקוה היתה כלי וחיברה בסיד ממלאין בה וכו' וכ\"ה במסכת ע\"ז וה\"פ אין ממלאין בה מים לקדש בהן אפר פרה דבעינן שיהיו המים בכלי ושוקת לאו כלי הוא כיון שחיברה ולבסוף חקקה ואינה צריכה צמיד פתיל אם היתה באהל המת מצלת על מה שבתוכה בכסוי לבד בלא צמיד פתיל לפי שאינה חשובה כלי אלא כבור ודות שמצילין על מה שבתוכן בכיסוי בלא צמיד פתיל ואינה פוסלת המקוה אם נפלו מי גשמים מתוכה למקוה אין נחשבים מים שאובים לפסול המקוה שלא באו מכלי למקוה:",
+   "h": "8bf35642",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"One may not fill with it, and one may not sanctify with it, and one may not sprinkle from it, and it does not need a tightly fitting cover, and it does not disqualify the <i>mikveh</i>. If it was a vessel and he attached it with lime, one may fill with it,\" etc. And so it is in tractate Avodah Zarah. And this is the explanation: one may not fill water with it to sanctify the ash of the heifer in them, for we require that the water be in a vessel, and a trough is not a vessel, since he attached it and in the end hollowed it out. \"And it does not need a tightly fitting cover\": if it was in the tent of a corpse, it protects what is in it with a covering alone, without a tightly fitting cover, because it is not considered a vessel but like a pit and a cistern, which protect what is in them with a covering without a tightly fitting cover. \"And it does not disqualify the <i>mikveh</i>\": if rainwater fell from it into the <i>mikveh</i>, it is not considered drawn water to disqualify the <i>mikveh</i>, for it did not come from a vessel into the <i>mikveh</i>.",
+   "note": "The Mishnah lists five consequences of a rock trough not counting as a vessel (Parah 5:7; Mikva'ot 4:5). Three of them concern the red heifer rite that purified people for the Temple. One may not fill it with water for the rite, because that water must be \"living water in a vessel\" (Numbers 19:17). One may not \"sanctify\" in it, that is, put the ash on the water. And one may not sprinkle from it on the impure. Purity for entering the sanctuary thus hung on whether a trough was a vessel. The answer turned on the order in which it was made: hollowed while loose, it was a vessel; hollowed after being set in place, it was not."
+  },
+  "9:1:4:21": {
+   "he": "<b>מפני שחקקה תחלה ואח\"כ חיברה.</b> אמרינן בסיפא דהוה כלי:",
+   "h": "316485da",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because he hollowed it first and afterwards attached it.</b> – We say in the last clause that it is a vessel.",
+   "note": ""
+  },
+  "9:1:4:22": {
+   "he": "<b>הא אם חיברה ואח\"כ חקקה לא.</b> הוה כלי דה\"ל כמחובר מעיקרו:",
+   "h": "90a3b58d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But if he attached it and afterwards hollowed it, no.</b> – It is not a vessel, for it is like attached from its origin.",
+   "note": ""
+  },
+  "9:1:4:23": {
+   "he": "<b>ה\"ג וההן בית לאו כמי שחיברו ואחר כך חקקו הוא.</b> וה\"ל כמחובר מעיקרו וקשיא לרב:",
+   "h": "e61fe97b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"And is not that house like one who attached and afterwards hollowed?\"</b> – And it is like attached from its origin, and it is difficult for Rav.",
+   "note": ""
+  },
+  "9:1:4:24": {
+   "he": "<b>מה עביד לה רב.</b> כלומר ולרב קשיא מתני' סיתותן של אבנים. הקיצוץ שמקצצין האבנים הוא הגמר והקיצוץ נעשה קודם הבניין והוה ליה כחקקו ולבסוף חיברו הלכך כתלוש הוא:",
+   "h": "9f2582a5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What does Rav do with it?</b> – That is, and for Rav the Mishnah is difficult. \"The dressing of the stones\": the cutting with which they cut the stones is the completion, and the cutting is done before the building; and it is like one who hollowed and in the end attached; therefore it is like detached.",
+   "note": ""
+  },
+  "9:1:4:25": {
+   "he": "<b>ה\"ג ולית הדא פליגא על רבי יוחנן וכו' ד\"ה מותר תיפתר שהשתחוה לכל אבן וכו'.</b> וה\"פ ולית הדא מתני' דתנן בה עציו ואבניו ועפרו אסורין וכי אינה פליגא על ר\"י דאמר דעכו\"ם שנשתברה אסורה דהא סברנן לומר דבאינו עתיד להחזירן לכליין מודה ר\"י והנך נמי אין עתיד להחזיר כולם ואפ\"ה אסורין וקשיא אפי' לר' יוחנן וכ\"ש לרשב\"ל ומשני שהשתחוה לכל אבן ואבן והנך שברים כל אחד עכו\"ם לעצמו ואפי' אין עתיד להחזירו אסור ואפי' נשתבר האבן עצמו הרי הוא כעכו\"ם שנשתברה ואסור:",
+   "h": "11954443",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"And does this not disagree with Rabbi Yoḥanan, etc.; everyone [agrees it is] permitted; resolve it where he bowed down to each stone,\" etc.</b> – And this is the explanation: and does this Mishnah, in which it is taught \"its wood, its stones and its dust are forbidden,\" not disagree with Rabbi Yoḥanan, who said that an idol that broke is forbidden? For we thought to say that where he is not going to restore them to their vessels Rabbi Yoḥanan agrees; and these too he is not going to restore all of them, and even so they are forbidden. And it is difficult even for Rabbi Yoḥanan, and all the more so for Resh Lakish. And he answers: where he bowed down to each and every stone, and these fragments are each an idol by itself; and even if he is not going to restore it, it is forbidden; and even if the stone itself broke, it is like an idol that broke and is forbidden.",
+   "note": ""
+  },
+  "9:1:4:26": {
+   "he": "<b>ואפי' על רשב\"ל.</b> ל\"ק ממתני' לא כן סברנו לומר אם בעתיד להחזירן. השברים לכליין אסורין והנך אבנים ועצים אע\"ג דאין עתיד להחזירן מ\"מ כיון שהם מונחים במקומן אסורין כמי שעתיד להחזיר וכדר' יודן:",
+   "h": "fab881dc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And even against Resh Lakish.</b> – There is no difficulty from the Mishnah. Did we not think to say that if where he is going to restore the fragments to their vessels, they are forbidden? And these stones and wood, even though he is not going to restore them, nevertheless, since they lie in their place, they are forbidden like one who is going to restore, and like Rabbi Yudan.",
+   "note": ""
+  },
+  "9:1:4:27": {
+   "he": "<b>ה\"ג אם היו מונחין במקומן כמי שהוא עתיד וכו'.</b> והא תנינן שלש אשירות הן. וקס\"ד אע\"ג שלא השתחוה לו אלא לאחר נטיעה:",
+   "h": "3724edb0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"If they were lying in their place, it is as if he is going,\" etc. \"And did we not learn: there are three <i>asherot</i>?\"</b> – And it occurred to us: even though he bowed down to it only after planting.",
+   "note": ""
+  },
+  "9:1:5:1": {
+   "he": "<b>היה לו שעת תלישה.</b> הי' תלוש מעיקרו:",
+   "h": "da5eaae6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It had a time of being detached.</b> – It was detached from its origin.",
+   "note": ""
+  },
+  "9:1:5:2": {
+   "he": "<b>מערה.</b> לא היתה תלושה מעולם ולא נאסרה:",
+   "h": "b1326538",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A cave.</b> – Was never detached and was not forbidden.",
+   "note": ""
+  },
+  "9:2:1:1": {
+   "he": "מתני' <b>שהיא טהורה.</b> שאינה מקבלת טומאה. בלב ים. הרי היא כים:",
+   "h": "d2a19e8a",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>That it is pure.</b> – That it does not receive impurity. \"In the heart of the sea\": it is like the sea.",
+   "note": ""
+  },
+  "9:2:1:2": {
+   "he": "<b>שזורעין בתוכה ה' זרעונין.</b> ולא הוי עירבוב שיש בה כדי להפריש ביניהם הפרש הראוי. ד' מד' רוחות הערוגה. ממלא את כל הרוח עד סמוך לקרן:",
+   "h": "d2ab5a5e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That one sows in it five kinds of seeds.</b> – And it is not a mixing, for there is in it enough to separate between them the fitting separation: four on the four sides of the bed – he fills the whole side up to near the corner.",
+   "note": ""
+  },
+  "9:2:1:3": {
+   "he": "<b>ואחת באמצע.</b> גרעין אחד ובגמרא מפרש לה:",
+   "h": "2a0d2862",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one in the middle.</b> – One seed; and it is explained in the Gemara.",
+   "note": ""
+  },
+  "9:2:2:1": {
+   "he": "גמ' <b>ופריך ולא מן הים למדת.</b> שהספינה טהורה אלא מן השק למדת דספינה טהורה ולמה לי קרא דרך אניה בלב ים:",
+   "h": "5ebfbc7d",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>And he objects: and did you not learn from the sea?</b> – That the ship is pure; rather from the sack you learned that the ship is pure. And why do I need the verse \"the way of a ship in the heart of the sea\"?",
+   "note": ""
+  },
+  "9:2:2:2": {
+   "he": "<b>ומשני רבנן דקסרין אמרי בספינה של חרס.</b> איירי מתני' דלא איתקש לשק שאין כלי חרש כתוב שם בפרשה גבי שק לכך איצטריך אניה בלב ים:",
+   "h": "84969bac",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: the Rabbis of Caesarea say [it is] about a ship of earthenware.</b> – The Mishnah speaks; for it is not compared to the sack, for an earthenware vessel is not written there in the section next to the sack. Therefore \"a ship in the heart of the sea\" was needed.",
+   "note": ""
+  },
+  "9:2:3:1": {
+   "he": "<b>ופריך מיעוט זירועיה שנים.</b> ומניין אתה למד חמשה:",
+   "h": "f95b30db",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: the minimum of <i>zeru'eha</i> is two.</b> – And from where do you learn five?",
+   "note": ""
+  },
+  "9:2:3:2": {
+   "he": "<b>הכא גרסינן מה שנים את נותן בתחלת ששה וכו'.</b> דעל כרחך בראש תור איירי כזה שאף על פי שראשי הזרעים נוגעים זה בזה שרי לפי שניכרים הן אם כן הוא הדין ארבע זרעים נמי שריין כזה שהרי כל א' ניכר לעצמו מן התחלת הזוית עד סופו:",
+   "h": "e693fa62",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here we read: \"Just as with two you put at the beginning of the six,\" etc.</b> – That perforce it speaks of the head of a row, like this: that even though the ends of the seeds touch each other it is permitted, because they are recognizable. If so, the same applies that four seeds too are permitted like this; for each one is recognizable by itself from the beginning of the corner to its end.",
+   "note": ""
+  },
+  "9:2:3:3": {
+   "he": "<b>אפשר שלא יהא וכו'.</b> כלומר אי אפשר שלא יהא שם באמצע מקום פנוי דאל\"כ הקצוות הפנימיים מעורבבין וע\"כ צריך להניח מקום פנוי באמצע אם כן שם הוא זורע הזרע החמישי והוא האמצעי שאף הוא ניכר לעצמו:",
+   "h": "8b76c3cf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Is it possible that there should not be, etc.?</b> – That is, it is impossible that there should not be there in the middle an empty place; for otherwise the inner ends would be mixed. And perforce he must leave an empty place in the middle; if so, there he sows the fifth seed, and it is the middle one, which too is recognizable by itself.",
+   "note": ""
+  },
+  "9:2:3:4": {
+   "he": "<b>א\"ר יונה וכו'.</b> ר\"י פריך אהא דאר\"ש דמשנים יליף ארבעה והחמשה באמצע במקום הפנוי וקאמר הא ודאי מודינא לך שזורע ארבעה שאע\"פ שאחת נוגעת בחברתה שרי כיון שניכרים הם:",
+   "h": "ebef510b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yonah said, etc.</b> – Rabbi Yonah objects to what Rabbi Shmuel said, that from two he learns four, and the five in the middle in the empty place. And he says: this certainly I agree with you, that he sows four; for even though one touches its neighbour it is permitted, since they are recognizable.",
+   "note": ""
+  },
+  "9:2:3:5": {
+   "he": "<b>ואין מין פוגע בחבירו לחובשו.</b> אלא הא קשיא שהמין האמצעי הרי היא חבוש באמצע שאין לו מקום פנוי לחוץ והרי היא כחבוש בבית האסורים שאסור לעשות כן הלכך ליכא למילף מהכא היתירא לחמש זרעונין:",
+   "h": "78629ff5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one kind does not meet its neighbour to press it.</b> – But this is difficult: that the middle kind is pressed in the middle, for it has no empty place outward, and it is as if pressed in prison, which is forbidden to do. Therefore there is nothing to learn from here a permission for five kinds of seeds.",
+   "note": ""
+  },
+  "9:2:3:6": {
+   "he": "<b>זרע אחד זרעיה ביו\"ד שנים זרועיה שנים.</b> הרי כאן חמשה:",
+   "h": "3dafdb64",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Zera</i> one, <i>zar'eha</i> with a <i>yod</i> two, <i>zeru'eha</i> two.</b> – Here are five.",
+   "note": ""
+  },
+  "9:2:3:7": {
+   "he": "<b>וכר\"י.</b> דסובר ששה יליף נמי מהאי קרא אלא דדריש זרע חד זרעה חד זרעיה תרי זירועיה תרי הרי כאן ששה:",
+   "h": "f758fe12",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And like Rabbi Yehuda.</b> – Who holds six, he also derives from this verse; only he expounds: <i>zera</i> one, <i>zar'ah</i> one, <i>zar'eha</i> two, <i>zeru'eha</i> two; here are six.",
+   "note": ""
+  },
+  "9:2:3:8": {
+   "he": "<b>ה\"ג ר' חגי אמר זרעיה ה' כל ההן דאנא משכח לה וכו'.</b> וה\"פ כל היכא שאני מוצא בספר כתוב זרועיה מלא בוי\"ו אני מוחק אותו שחסר וי\"ו כתיב וטעמא דר\"י דדריש הקרי שהוא זרועיה:",
+   "h": "a916dcc0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Rabbi Ḥaggai said: <i>zar'eha</i> – five. Every one that I find,\" etc.</b> – And this is the explanation: wherever I find in a book <i>zeru'eha</i> written fully with a <i>vav</i>, I erase it, for it is written defectively without a <i>vav</i>. And the reason of Rabbi Yehuda is that he expounds the reading, which is <i>zeru'eha</i>.",
+   "note": ""
+  },
+  "9:2:3:9": {
+   "he": "<b>אישתאלי'.</b> שאלו לר\"ה סופר של בית המדרש ואמר זירועיה מלא כתיב:",
+   "h": "f96e35bc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was asked.</b> – They asked Rav Huna, the scribe of the study house, and he said that <i>zeru'eha</i> is written fully.",
+   "note": ""
+  },
+  "9:2:3:10": {
+   "he": "<b>כולהון חוץ לששה.</b> שיהו הזרעים זרועי' חוץ לו' טפחים והאמצעי של ערוג' שהוא מקום ו' טפחים פנוי לגמרי:",
+   "h": "42cd8c8b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All of them outside of six.</b> – That the seeds should be sown outside of six handbreadths, and the middle of the bed, which is a place of six handbreadths, is completely empty.",
+   "note": ""
+  },
+  "9:2:3:11": {
+   "he": "<b>ופריך אם זורע כל הזרעים חוץ לששה ניתני תשעה.</b> שהרי כשזורע שלשה בכל צד עדיין הם מרוחקים שלשה טפחים זה מזה שאפי' מקום הגרעינים אינן ממעטים שהרי חוץ לששה טפחים הוא זורע נמצא שהמקום המפסיק הוא מששה טפחים מלבד מקום הזרע:",
+   "h": "f20965ce",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: if he sows all the seeds outside of six, let him teach nine.</b> – For when he sows three on each side, they are still three handbreadths distant from one another; for even the place of the seeds does not diminish, for he sows outside of six handbreadths. It turns out that the separating place is six handbreadths apart from the place of the seed.",
+   "note": ""
+  },
+  "9:2:3:12": {
+   "he": "<b>בערוגה שבערוגות היא מתני'.</b> נמצא כשיזרע בכל צד באמצע זרע אחר אינו יכול לזרוע בערוגה שנייה באמצע שהרי סמוכין זה לזה בשלמא בצדדין ניכר ההרחק (אבל באמצע אין כאן הרחקה) דאיכא מקום הקרנות זויתיה ואתה יכול להמשיך זרע גרעין שתזרע בצד גבולין של זו לצפון ושל זו לדרום של זו למזרח ושל זו למערב ולזרוע אותן גרעינים אצל הקרנות ואינך צריך להמשיכן מכנגד אותן שבחבירו מבפנים אלא הפרש טפח והר\"ש פירש סוגיא זו בדרך אחרת והנ\"ל לפום פשטא דשמעתתא כתבתי:",
+   "h": "87db069d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Mishnah is about a bed among beds.</b> – It turns out that when he sows on each side in the middle another seed, he cannot sow in the second bed in the middle, for they are adjacent to each other. Granted, at the sides the distance is recognizable (but in the middle there is no distance here), for there is the place of the corners, its angles; and you can extend the sowing of a seed that you sow at the side of the borders – of this one to the north and of that one to the south, of this one to the east and of that one to the west – and sow those seeds next to the corners, and you need not extend them opposite those of its neighbour inside, except [with] a separation of a handbreadth. And Rabbi Shimson explained this passage in another way; and what seems to me according to the plain meaning of the passage I have written.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

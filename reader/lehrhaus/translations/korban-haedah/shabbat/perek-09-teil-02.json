@@ -1,0 +1,830 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 9,
+ "teil": 2,
+ "template": {
+  "stand": "fcf6e1c7",
+  "created": "2026-12-23",
+  "halakhot": [
+   "9:3",
+   "9:4",
+   "9:5",
+   "9:6"
+  ],
+  "comments": 100,
+  "temple_notes": 1,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "9:3:1:1": {
+   "he": "מתני' <b>שהיא טמאה.</b> דיום השלישי אכתי לא מסרחא שכבת זרע וראויה לקלוט להיות ולד נוצר הימנה וקרינן ביה שכבת זרע הראוי' להזריע:",
+   "h": "7f75a31b",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>That she is impure.</b> – For on the third day the semen has not yet become putrid and is fit to be received so that a child is formed from it; and we apply to it \"semen fit to fertilize.\"",
+   "note": ""
+  },
+  "9:3:1:2": {
+   "he": "<b>לג' ימים.</b> דהקפיד הכתוב על טומאת קרי במתן תורה וכדמפרש בגמ' מנין שמרחיצין. דאף ביום הג' מסוכן הוא:",
+   "h": "e9deab02",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For three days.</b> – For Scripture was particular about the impurity of a seminal emission at the giving of the Torah, and as he explains in the Gemara. \"From where [do we learn] that one washes\": that even on the third day he is in danger.",
+   "note": ""
+  },
+  "9:3:2:1": {
+   "he": "גמ' <b>מסיני למדו.</b> דביום השלישי טמאה דסובר תנא דמתני' לא ניתנה תורה לטבול יום:",
+   "h": "497128f2",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>They learned it from Sinai.</b> – That on the third day she is impure; for the Tanna of the Mishnah holds that the Torah was not given to those immersed that day [and awaiting sunset].",
+   "note": ""
+  },
+  "9:3:2:2": {
+   "he": "ה\"ג כל מי שפירש בשלישי יש כאן שלישי ליל רביעי וכו' בלילה טמאה ביום טהורה ירד משה ברביעי כל מי שפירש ברביעי וכו' א\"ר יוחנן זו בסיני ולדורות או בארבע או בשש. ולפי גירסא זו מתפרשת הסוגיא כפשטא ועיין בתוס' פירשתי הסוגיא כפי הגירסא שלפנינו:",
+   "h": "d3f66e4c",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"Whoever separated on the third – there is here the third, the night of the fourth, etc.; at night she is impure, by day she is pure. Moses came down on the fourth; whoever separated on the fourth, etc. Rabbi Yoḥanan said: this was at Sinai; and for the generations, either in four or in six.\" And according to this reading the passage is explained according to its plain meaning; and see in the Tosafot, where I explained the passage according to the reading before us.",
+   "note": ""
+  },
+  "9:3:2:3": {
+   "he": "<b>לעולם הן חמש.</b> כמו שאפרש בסמוך:",
+   "h": "c9685b34",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They are always five.</b> – As I shall explain nearby.",
+   "note": ""
+  },
+  "9:3:3:1": {
+   "he": "<b>תמן תנינן.</b> במסכת מקואות פ\"ח:",
+   "h": "9b34d3e6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – In tractate Mikva'ot, chapter eight.",
+   "note": ""
+  },
+  "9:3:3:2": {
+   "he": "<b>ביום הג'.</b> כגון ששמשה בו' ופלטה ש\"ז במוצאי שבת ל\"ש שמשה תחלת ליל ששי דאשתהי ד' עונות שלמות ליל ששי וששי וליל שביעי ושביעי ל\"ש שמשה יום ו' קודם חשכה דלא אשתהי אלא מקצתו וליל שביעי ושביעי דליכא אלא יום ולילה ומשהו אפ\"ה טהורה כשפלטה בתחלת ליל מ\"ש וכדמפרש בסמוך:",
+   "h": "b181c9ca",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>On the third day.</b> – Such as that she had intercourse on the sixth and discharged semen on the night after Shabbat. It makes no difference [if] she had intercourse at the beginning of the night of the sixth, so that four full periods passed – the night of the sixth and the sixth, the night of the seventh and the seventh; it makes no difference [if] she had intercourse on the sixth day before dark, so that only part of it passed, and the night of the seventh and the seventh, so that there is only a day and a night and any amount: even so she is pure when she discharged at the beginning of the night after Shabbat, and as he explains nearby.",
+   "note": ""
+  },
+  "9:3:3:3": {
+   "he": "<b>רי\"א פעמים שהן וכו'.</b> בא לחלוק ולומר דפולטת בג' לשימוש טמאה אבל פולטת בד' טהורה ובסיני פירשו ביום ד' וטבלו בליל שבת הרי ליום הרביעי טבלו ומודה לת\"ק דמקצת היום ככולו דלא קפיד קרא אלא במניין הימים ולא במניין העונות:",
+   "h": "ec63a6fc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yishmael says: sometimes they are, etc.</b> – He comes to disagree and say that one who discharges on the third [day] from intercourse is impure, but one who discharges on the fourth is pure; and at Sinai they separated on the fourth day and immersed on the night of Shabbat; thus on the fourth day they immersed. And he agrees with the first Tanna that part of the day is like all of it; for Scripture is particular only about the count of the days and not about the count of the periods.",
+   "note": ""
+  },
+  "9:3:3:4": {
+   "he": "<b>ופעמים שהן ד' עונות.</b> שלמות שאם שמשה ד' בשבת קודם חשכה פליטתה טמאה עד תחלת שבת:",
+   "h": "87a73294",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And sometimes they are four periods.</b> – Full; for if she had intercourse on the fourth [day] of the week before dark, her discharge is impure until the beginning of Shabbat.",
+   "note": ""
+  },
+  "9:3:3:5": {
+   "he": "<b>פעמים שהן ה' עונות.</b> אם שמשה יום רביעי עם הנץ החמה:",
+   "h": "05e1f435",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Sometimes they are five periods.</b> – If she had intercourse on the fourth day at sunrise.",
+   "note": ""
+  },
+  "9:3:3:6": {
+   "he": "<b>פעמים שהן ו'.</b> אם שמשה תחלת ליל ד' בין השמשות:",
+   "h": "5c4ed0e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Sometimes they are six.</b> – If she had intercourse at the beginning of the night of the fourth, at twilight.",
+   "note": ""
+  },
+  "9:3:3:7": {
+   "he": "<b>לעולם הן חמש.</b> דפירשו ביום ד' בהשכמה וטבלו בליל שבת הרי ה' עונות שלמות:",
+   "h": "6117c7f5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They are always five.</b> – For they separated on the fourth day early and immersed on the night of Shabbat: thus five full periods.",
+   "note": ""
+  },
+  "9:3:3:8": {
+   "he": "<b>משלימין לה מקצת עונה ששית.</b> קס\"ד דלעולם אינה טהורה עד שיעברו עליה ג' ימים וביום הד' טהורה:",
+   "h": "05ff78bd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One completes for her part of the sixth period.</b> – It occurs to us that she is never pure until three days have passed over her, and on the fourth day she is pure.",
+   "note": ""
+  },
+  "9:3:3:9": {
+   "he": "ופריך הא ר\"י סובר יום מיקרי עונה אחת ולילה עונה אחת וכן סובר ר\"ע:",
+   "h": "5a9557f1",
+   "temple": "",
+   "note_required": false,
+   "en": "And he objects: but Rabbi Yishmael holds that a day is called one period and a night one period; and so Rabbi Akiva holds.",
+   "note": ""
+  },
+  "9:3:3:10": {
+   "he": "<b>מה ביניהון.</b> איכא בין ר\"ע לר\"י:",
+   "h": "d3ab3e7b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is [the difference] between them?</b> – What is there between Rabbi Akiva and Rabbi Yishmael?",
+   "note": ""
+  },
+  "9:3:3:11": {
+   "he": "<b>עונות שלמות ביניהון.</b> לר\"י לא בעינן עונות שלמות ולר\"ע בעינן עונות שלמות:",
+   "h": "2d71f89e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Full periods are [the difference] between them.</b> – According to Rabbi Yishmael we do not require full periods, and according to Rabbi Akiva we require full periods.",
+   "note": ""
+  },
+  "9:3:3:12": {
+   "he": "<b>ותני כן.</b> בברייתא מפורש דלר\"ע בעינן עונות שלמות:",
+   "h": "66c4da31",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is taught so.</b> – In a baraita it is explicit that according to Rabbi Akiva we require full periods.",
+   "note": ""
+  },
+  "9:3:3:13": {
+   "he": "<b>על דר\"ע.</b> לדעת ר\"ע:",
+   "h": "dd9ece2f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to Rabbi Akiva.</b> – According to the view of Rabbi Akiva.",
+   "note": ""
+  },
+  "9:3:3:14": {
+   "he": "<b>יום ולילה.</b> מיקרי עונה:",
+   "h": "ab921988",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A day and a night.</b> – Is called a period.",
+   "note": ""
+  },
+  "9:3:3:15": {
+   "he": "<b>ומקצת עונה ככולה.</b> ואם פלטה תחלת יום ג' שהוא עונה ג' טהורה וכן בהתחלת העונות וכמו שמפרש בסמוך:",
+   "h": "22c9c040",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And part of a period is like all of it.</b> – And if she discharged at the beginning of the third day, which is the third period, she is pure; and likewise at the beginning of the periods, and as he explains nearby.",
+   "note": ""
+  },
+  "9:3:3:16": {
+   "he": "<b>היך עבידא.</b> היכי דמי:",
+   "h": "d3af9a43",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How is it done?</b> – How is it?",
+   "note": ""
+  },
+  "9:3:3:17": {
+   "he": "<b>שמשה.</b> עם בעלה:",
+   "h": "57281037",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She had intercourse.</b> – With her husband.",
+   "note": ""
+  },
+  "9:3:3:18": {
+   "he": "<b>הרי יש כאן יום וכל שהוא והיא טהורה.</b> שהרי לא פלטה עד יום ג':",
+   "h": "1a713364",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Thus there is here a day and any amount, and she is pure.</b> – For she did not discharge until the third day.",
+   "note": ""
+  },
+  "9:3:3:19": {
+   "he": "<b>מדברי כולם וכו'.</b> לד\"ה טבלו בליל שבת ה\"ל טבולי יום כשקבלו התורה שלא היה להם הערב שמש אחר הטבילה וכיון דהכי הוא טפי איכא למימר דמבעוד יום טבלו ואפילו הכי פליטתן טהורה ובצרו להו חדא עונה אליבא דכולהו אלא ודאי דקים להו ניתנה תורה לטבולי יום:",
+   "h": "13e75917",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From the words of all of them, etc.</b> – According to everyone they immersed on the night of Shabbat, so they were <i>tevulei yom</i> when they received the Torah, for they did not have the setting of the sun after the immersion. And since it is so, there is more to say that they immersed while it was still day, and even so their discharge is pure, and they lack one period according to all of them. Rather, certainly it was established to them that the Torah was given to <i>tevulei yom</i>.",
+   "note": ""
+  },
+  "9:3:3:20": {
+   "he": "<b>הדא דאת אמר.</b> הא דאמרן ניתנה תורה לטבולי יום היינו בנשים שלא באו אלא לשמוע:",
+   "h": "8ccd1c21",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This that you say.</b> – What we said, that the Torah was given to <i>tevulei yom</i>, is with the women, who came only to hear.",
+   "note": ""
+  },
+  "9:3:3:21": {
+   "he": "<b>אבל באנשים.</b> שמיד שפירשו וטבלו טהרו מטומאת קרי:",
+   "h": "9b0ad05c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But with the men.</b> – That as soon as they separated and immersed, they became pure from the impurity of a seminal emission.",
+   "note": ""
+  },
+  "9:3:3:22": {
+   "he": "<b>מה טעמא.</b> כלומר מנא לן:",
+   "h": "dd03f244",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is the reason?</b> – That is, from where do we have it?",
+   "note": ""
+  },
+  "9:3:3:23": {
+   "he": "<b>וקדשתם היום ומחר וכבסו שמלותם.</b> הרי שביום מחר כבר כבסו השמלות וכ\"ש שטהרו עצמן בטבילה והתורה לא ניתנה עד יום ג' כדכתיב היו נכונים ליום הג':",
+   "h": "c4c56fe4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And sanctify them today and tomorrow, and let them wash their clothes\" (Exodus 19:10).</b> – Thus on the next day they had already washed the garments, and all the more so they purified themselves by immersion; and the Torah was not given until the third day, as it is written, \"Be ready for the third day\" (Exodus 19:11).",
+   "note": ""
+  },
+  "9:3:3:24": {
+   "he": "<b>עד ג' ימים.</b> דהיינו שש עונות שלמות בעינן:",
+   "h": "a3ac8b6f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Up to three days.</b> – That is, we require six full periods.",
+   "note": ""
+  },
+  "9:3:3:25": {
+   "he": "<b>מיכן והילך.</b> מיום ד' ואילך דהיינו עונה השביעית טהורה:",
+   "h": "2dc8fb7e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From here on.</b> – From the fourth day on, that is, the seventh period, she is pure.",
+   "note": ""
+  },
+  "9:3:3:26": {
+   "he": "<b>מה תורת הזב עד ג' ימים.</b> דאם ראה ג' ראיות בג' ימים טמא אבל אם ראה ג' ראיות בד' ימים טהור וכב\"ה בריש מסכת זבים:",
+   "h": "33e67fb8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Just as the law of the <i>zav</i> is up to three days.</b> – That if he saw three sightings in three days he is impure; but if he saw three sightings in four days he is pure; and like Beit Hillel at the beginning of tractate Zavim.",
+   "note": ""
+  },
+  "9:3:3:27": {
+   "he": "<b>אף תורת שכבת זרע.</b> היוצאת ממנה טמאה עד יום ד' ולא מסיני יליף:",
+   "h": "7b3316f8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So too the law of semen.</b> – That which comes out of her is impure until the fourth day; and he does not learn it from Sinai.",
+   "note": ""
+  },
+  "9:3:4:1": {
+   "he": "<b>אנן תנינן.</b> במתני' מרחיצין את הקטן דמשמע כל גופו:",
+   "h": "240c08bf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>We learned.</b> – In the Mishnah, \"one may wash the infant,\" which implies his whole body.",
+   "note": ""
+  },
+  "9:3:4:2": {
+   "he": "<b>תניי דבי רב תני מרחיצין את המילה.</b> דמשמע מילה דוקא ולא שאר הגוף:",
+   "h": "949f1587",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A Tanna of the house of Rav taught: \"one may wash the circumcision.\"</b> – Which implies the circumcision specifically and not the rest of the body.",
+   "note": ""
+  },
+  "9:3:4:3": {
+   "he": "<b>על כורחך וכו'.</b> כלומר תדע דמרחיצין את הקטן תנן מדתני שמואל:",
+   "h": "0185a963",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Perforce, etc.</b> – That is, know that we learned \"one may wash the infant,\" from what Shmuel taught.",
+   "note": ""
+  },
+  "9:3:4:4": {
+   "he": "<b>ה\"ג כל שעה הוה רבי זעירא רבי בא אמר לי וכו'.</b> וה\"פ כל שעה היה רבי זעירא אומר בשם רבי בא שא\"ל תני מתניתך דלקמן פרק רבי אליעזר דמילה מרחיצין את הקטן בין לפני המילה בין לאחר המילה ולא עוד אלא שמזלפין מים על גבי מכה בשבת:",
+   "h": "8797ba52",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"At every hour Rabbi Ze'ira, Rabbi Ba would say to me,\" etc.</b> – And this is the explanation: at every hour Rabbi Ze'ira would say in the name of Rabbi Ba, who said to him: \"teach your Mishnah\" of further on, the chapter \"Rabbi Eliezer [says]\" on circumcision: \"one may wash the infant, whether before the circumcision or after the circumcision\"; and not only that, but one may sprinkle water on a wound on Shabbat.",
+   "note": ""
+  },
+  "9:3:4:5": {
+   "he": "<b>אם אומר וכו'.</b> ואי ס\"ד שמרחיצין את המילה תנן אבל לא כל גופו ל\"ל למתני כלל הא מילה נמי מכה היא ומאי איכא בין מכתו של גדול לשל קטן כי היכי דמתירין בשל גדול ה\"ה נמי בשל קטן:",
+   "h": "8a45ff18",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If you say, etc.</b> – And if it occurred to you that we learned \"one may wash the circumcision\" but not his whole body, why do I need to teach [it] at all? For the circumcision too is a wound; and what is there between the wound of an adult and that of a child? Just as one permits with that of an adult, so too with that of a child.",
+   "note": ""
+  },
+  "9:3:5:1": {
+   "he": "<b>בהיותם כואב אין כתיב כאן.</b> דהוה משמע כאב המילה לחוד:",
+   "h": "28e7cb5c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"When he was sore\" is not written here.</b> – Which would imply the pain of the circumcision alone;",
+   "note": ""
+  },
+  "9:3:5:2": {
+   "he": "<b>אלא בהיותם כואבים.</b> דמשמע שכל איבריהם היה כואב להם שמע מינה דביום השלישי אית בה סכנת נפשות:",
+   "h": "6bdd93af",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But \"when they were sore.\"</b> – Which implies that all their limbs were sore for them; we learn from it that on the third day there is danger to life in it.",
+   "note": ""
+  },
+  "9:3:5:3": {
+   "he": "<b>מפקדין לחייתא.</b> היו מצוים למילדות:",
+   "h": "502c1561",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They used to command the midwives.</b> – They were commanding the midwives:",
+   "note": ""
+  },
+  "9:3:5:4": {
+   "he": "<b>כל שיקויין.</b> כל הרפואות שאתם עושין לילד הנימול לאחר המילה בחול תעשו לו אף בשבת:",
+   "h": "84c2bc83",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All drinks.</b> – All the remedies that you make for the circumcised child after the circumcision on a weekday, make for him also on Shabbat.",
+   "note": ""
+  },
+  "9:3:5:5": {
+   "he": "<b>לכן צריכה.</b> לא נצרכה אלא אפילו ביום השלישי שחל להיות בשבת תעשו לו כל הרפואות:",
+   "h": "c9b05b11",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Therefore it was needed.</b> – It was needed only [to teach] that even on the third day that falls on Shabbat you should make for him all the remedies.",
+   "note": ""
+  },
+  "9:3:5:6": {
+   "he": "<b>מפני הסכנה.</b> שמניעת חמין סכנה היא לו:",
+   "h": "5a3fdf4a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of the danger.</b> – For withholding hot water is a danger for him.",
+   "note": ""
+  },
+  "9:3:5:7": {
+   "he": "<b>אם מפני הסכנה.</b> מתירין לו לרחוץ פשיטא דהא אפי' לכתחילה מותר לחמם לו חמין לחולה שיש בו סכנה:",
+   "h": "50f6b514",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If because of the danger.</b> – They permit him to wash: it is obvious, for even in the first place it is permitted to heat hot water for a sick person in whom there is danger.",
+   "note": ""
+  },
+  "9:3:5:8": {
+   "he": "<b>בשם רבנן.</b> שבבבל דמחמין לו חמין לתינוק בשבת ביום הג' מפני הסכנה:",
+   "h": "c5b0a668",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the name of the Rabbis.</b> – Who are in Babylonia, that one heats hot water for the infant on Shabbat on the third day because of the danger.",
+   "note": ""
+  },
+  "9:3:5:9": {
+   "he": "<b>ותני כן.</b> ותניא נמי הכי:",
+   "h": "202b543b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is taught so.</b> – And it is also taught so.",
+   "note": ""
+  },
+  "9:3:5:10": {
+   "he": "<b>לונטית.</b> בגד שמסתפגין בו:",
+   "h": "cd9c73b3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Towel.</b> – A garment with which one dries oneself.",
+   "note": ""
+  },
+  "9:3:5:11": {
+   "he": "<b>לא יטול וכו'.</b> שמא ישפכו עליו ונמצא רוחץ בחמים בשבת א\"נ דאיירי כשאלונטית עדיין ע\"ג מעיו ויש לחוש לסחיט':",
+   "h": "0239ae86",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One should not take, etc.</b> – Lest they pour on him and it turns out that he washes with hot water on Shabbat. Alternatively, that it speaks of where the towel is still on his stomach, and there is [reason] to be concerned about squeezing.",
+   "note": ""
+  },
+  "9:3:5:12": {
+   "he": "<b>לית כאן אלא מותר.</b> צריך לשנות בבריי' נוטל אדם עריבה וכו' דאפי' רוחץ בהן בשבת אין כאן איסור כיון דאינו רוחץ בהן כל גופו:",
+   "h": "1a8dd17d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There is here only \"permitted.\"</b> – One must teach in the baraita, \"a person may take a trough,\" etc.; for even if he washes with them on Shabbat there is no prohibition here, since he does not wash his whole body with them.",
+   "note": ""
+  },
+  "9:3:6:1": {
+   "he": "<b>בראשונה היו קושרין.</b> כל אחד לשון של זהורית בחלונו:",
+   "h": "51a7cf4a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>At first they used to tie.</b> – Each one a strip of crimson in his window.",
+   "note": "Korban HaEdah reads \"at first\" as an early custom of the people, not of the Temple. On Yom Kippur each household tied a strip of crimson in its window and watched whether it turned white like the strip on the goat sent away. The Mishnah (Yoma 6:8) and the Bavli (Yoma 67a) describe how the main strip was moved: first at the entrance of the Temple hall, then inside, then at the cliff in the wilderness. The strip that whitened was taken as a sign that God had accepted the high priest's atonement for Israel, after Isaiah 1:18."
+  },
+  "9:3:6:2": {
+   "he": "<b>ויש מהן.</b> שנמחלו עוונותיהם והיה הלשון מלבין:",
+   "h": "d4fb69af",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And there were among them.</b> – Whose sins were forgiven, and the strip would turn white.",
+   "note": ""
+  },
+  "9:3:6:3": {
+   "he": "<b>ויש מהן שהיה מאדים.</b> כלומר שלא היה מלבין ואפשר לומר מי שהיה עוונותיו מרובין ביותר היה הלשון מאדים:",
+   "h": "c44c644e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And there were among them whose turned red.</b> – That is, that it would not turn white. And it is possible to say: one whose sins were very many, the strip would turn red.",
+   "note": ""
+  },
+  "9:3:6:4": {
+   "he": "<b>ויש שנים שהיה מאדים.</b> והיו עצבון כל השנה כולה א\"נ שלא יודע הדבר בין האומות:",
+   "h": "ce577281",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And there were years when it turned red.</b> – And they were sad the whole year. Alternatively, so that the matter should not become known among the nations.",
+   "note": ""
+  },
+  "9:3:6:5": {
+   "he": "<b>חזרו וקשרו אותו בסלע.</b> שעל ההר שדחף השעיר המשתלח ממנו:",
+   "h": "c8fef944",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>They went back and tied it to the rock.</b> – That is on the mountain from which he pushed the goat that is sent away.",
+   "note": "The goat \"for Azazel\" was led by an appointed man, usually a priest, from Jerusalem along a road with ten booths into the wilderness, to a steep cliff called <i>Tzuk</i> (Yoma 6:4–6). There he divided the strip of crimson, tied half to the rock and half between the goat's horns, and pushed the goat backward down the slope, where it was dashed to pieces. People waited in Jerusalem for word that the goat had reached the wilderness, and signal posts reported it. When the strip turned white, the sins of Israel were forgiven (Yoma 6:8). The custom of tying the strip to the rock was the final stage of the arrangement and lasted until the last decades of the Second Temple."
+  },
+  "9:3:7:1": {
+   "he": "<b>כשנים שבין שמים לארץ כשלג ילבינו.</b> משום דקשיא ליה כשני מיבעיא ליה דומיא דסיפא דכתיב כשלג ילבינו ולא כתיב כשלגים אלא למידרש שיהיו רחוקים כשנים שבין שמים לארץ דכתיב כרחוק מזרח ממערב הרחיק ממנו פשעינו ומן שמים לארץ המרחק כמו ממזרח למערב כדאמרי' בחגיגה אידי ואידי חד שיעורא:",
+   "h": "2b50a69a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like the years between heaven and earth, they shall be white as snow.</b> – Because it is difficult for him: it should have said \"like scarlet\" (<i>ke-shani</i>), similar to the last clause where it is written \"white as snow,\" and it is not written \"as snows\"; rather, to expound that they should be distant like the years between heaven and earth; for it is written, \"As far as the east is from the west, so far has He removed our transgressions from us\" (Psalms 103:12); and from heaven to earth the distance is like from east to west, as we say in Ḥagigah: both of them are one measure.",
+   "note": ""
+  },
+  "9:3:7:2": {
+   "he": "<b>כצמר יהיו.</b> שהשלג יותר לבן מן הצמר כדתנן בנגעים בהרת עזה כשלג שאת כצמר לבן:",
+   "h": "7b3538cc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"They shall be like wool.\"</b> – For snow is whiter than wool, as we learned in Nega'im: \"a bright spot, bright as snow; a rising, like white wool.\"",
+   "note": ""
+  },
+  "9:3:7:3": {
+   "he": "<b>כשני אבות.</b> שהם תק\"ב אברהם קע\"ה יצחק ק\"פ יעקב קמ\"ז:",
+   "h": "a2a8e0fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like the years of the fathers.</b> – Which are 502: Abraham 175, Isaac 180, Jacob 147.",
+   "note": ""
+  },
+  "9:3:7:4": {
+   "he": "<b>בראשון.</b> כשחטאו בפעם ראשונה:",
+   "h": "745d9749",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the first.</b> – When they sinned the first time.",
+   "note": ""
+  },
+  "9:3:7:5": {
+   "he": "<b>בשני.</b> כששנה בחטאו אינו מתכפר לו כל כך:",
+   "h": "be64eb66",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the second.</b> – When he repeats his sin, it is not atoned for him so much.",
+   "note": ""
+  },
+  "9:3:7:6": {
+   "he": "<b>כפי שניו.</b> שימי האדם מתחלק לג' חלקים ילדות ובחרות וזקנה ובכל חלק מהם יתאוה לתאוה אחרת ע\"כ אמר אם החטא כפי שניו שהבחור מנאף והזקן רודף אחר הכבוד ומשתכר אין חטאם גדול כל כך כמו זקן מנאף ובחור משתכר ביין משתיו:",
+   "h": "57e5370b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to his years.</b> – For the days of a person are divided into three parts – childhood, youth and old age – and in each part of them he desires a different desire. Therefore he said: if the sin is according to his years – for the young man commits adultery, and the old man pursues honour and gets drunk – their sin is not so great as an old man who commits adultery and a young man drunk with wine.",
+   "note": ""
+  },
+  "9:3:7:7": {
+   "he": "<b>ויתר מכאן.</b> דהיינו זקן מנאף כצמר יהיו:",
+   "h": "9d8c7796",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And more than this.</b> – That is, an old man who commits adultery: \"they shall be like wool.\"",
+   "note": ""
+  },
+  "9:3:7:8": {
+   "he": "<b>בשעה שעוונותיו קלין.</b> דהיינו עשה ול\"ת כשלג ילבינו:",
+   "h": "cdacffa0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>At a time when his sins are light.</b> – That is, positive and negative commandments: \"they shall be white as snow.\"",
+   "note": ""
+  },
+  "9:3:7:9": {
+   "he": "<b>בשעה שהן כבדין.</b> דהיינו חמורות כגון כריתות ומיתות בית דין וחילול השם כצמר יהיו א\"נ קלין שהמצות הם יתירות על העבירות הם קלין ואם העבירות יתירות הם כבידין:",
+   "h": "8ae40a44",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>At a time when they are heavy.</b> – That is, severe ones, such as <i>karet</i> and death by the court and profanation of the Name: \"they shall be like wool.\" Alternatively, light: where the commandments are more than the transgressions, they are light; and if the transgressions are more, they are heavy.",
+   "note": ""
+  },
+  "9:4:1:1": {
+   "he": "מתני' <b>כמים בקרבו וכשמן בעצמותיו.</b> מקיש סיכה לשתייה:",
+   "h": "ad148250",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>\"Like water into his inward parts, and like oil into his bones\" (Psalms 109:18).</b> – He compares anointing to drinking.",
+   "note": ""
+  },
+  "9:4:2:1": {
+   "he": "גמ' <b>בשבת.</b> כל סיכה מותרת ובלבד דלא מוכחא מילתא דלרפואה קעביד:",
+   "h": "4ae8e633",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>On Shabbat.</b> – All anointing is permitted, provided that it is not evident that he does it for healing.",
+   "note": ""
+  },
+  "9:4:2:2": {
+   "he": "<b>בין סיכה שאינה של תענוג.</b> כגון שיש לו חטטין בראשו:",
+   "h": "f2637894",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whether anointing that is not for pleasure.</b> – Such as that he has sores on his head.",
+   "note": ""
+  },
+  "9:4:3:1": {
+   "he": "<b>לאיסור.</b> גבי מעשר שני ותרומה ולאיסור עשה וכדמסיק:",
+   "h": "83f86151",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For prohibition.</b> – Regarding second tithe and <i>terumah</i>, and for the prohibition of a positive commandment, as he concludes.",
+   "note": ""
+  },
+  "9:4:3:2": {
+   "he": "<b>ולתשלומין.</b> אם סך זר בתרומה חייב לשלם חומש כאלו שתה ולא מיקרי מזיק וכן בקדש:",
+   "h": "21d645fc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And for payments.</b> – If a non-priest anointed with <i>terumah</i>, he is liable to pay a fifth as if he had drunk, and it is not called damaging; and likewise with holy things.",
+   "note": "A non-priest who unknowingly ate or drank <i>terumah</i> had to repay its value plus a fifth to a priest (Leviticus 22:14). Similarly, someone who unknowingly used holy things of the Temple repaid the value plus a fifth to the treasury and brought a guilt offering (Leviticus 5:16). Korban HaEdah notes that anointing counts as consumption for this purpose: whoever anoints himself with priests' oil or with holy oil pays the fifth as if he had drunk it, not merely compensation for damage. This placed the holy oil of the priests and the sanctuary under the strict rules of sacred restitution."
+  },
+  "9:4:3:3": {
+   "he": "<b>אבל לא לעונש.</b> למלקות וכרת:",
+   "h": "5aaf2100",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But not for punishment.</b> – For lashes and <i>karet</i>.",
+   "note": ""
+  },
+  "9:4:3:4": {
+   "he": "<b>ופריך והא תני ולא יחללו.</b> ככתי' בתרומה לרבות השותה והסך ש\"מ דאף סך איכא עונש וקשיא. אהך ברייתא דתני בה אבל לא לעונש:",
+   "h": "f3fb1c45",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: but it is taught, \"and they shall not profane\"?</b> – As it is written regarding <i>terumah</i>, \"to include the one who drinks and the one who anoints\"; we learn from it that even with one who anoints there is punishment. And it is difficult regarding this baraita in which it is taught \"but not for punishment.\"",
+   "note": ""
+  },
+  "9:4:3:5": {
+   "he": "<b>ומשני אר\"י לית כאן סך.</b> כלומר סמי מכאן סך ולא יחללו להביא את השותה היא דאתי:",
+   "h": "94f2739a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: Rabbi Yose said, there is no \"one who anoints\" here.</b> – That is, remove \"one who anoints\" from here; and \"and they shall not profane\" comes to include the one who drinks.",
+   "note": ""
+  },
+  "9:4:3:6": {
+   "he": "<b>דלא כן.</b> דאל\"כ אלא דלא יחללו להביא את השותה הוא דאתי ש\"מ דאין שתייה בכלל אכילה דאי בכלל אכילה היא ל\"ל קרא לרבויי:",
+   "h": "04c8020c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For otherwise.</b> – For if not – but that \"and they shall not profane\" comes to include the one who drinks – we learn from it that drinking is not included in eating; for if it is included in eating, why do I need a verse to include it?",
+   "note": ""
+  },
+  "9:4:3:7": {
+   "he": "<b>דבר שהוא בא משני לאוין מצטרף.</b> בתמיה ואנן תנן במתני' פ\"ח דיומא האוכל ושותה מצטרפין ואי שתייה לאו בכלל אכילה ומולא יחללו מרבינן אותו איך מצטרפין אלא ודאי דכולא ברייתא משבשתא בשלמא אי מרבינן סך מולא יחללו י\"ל דה\"ק לרבות את הסך כשותה וכ\"ה בבבלי בנדה אבל אי תני שותה לבדו קשיא:",
+   "h": "5ef27abf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Does a thing that comes from two negative commandments combine?</b> – In wonder. And we learned in the Mishnah of chapter eight of Yoma that eating and drinking combine. And if drinking is not included in eating, and we include it from \"and they shall not profane,\" how do they combine? Rather, certainly the whole baraita is corrupt. Granted, if we include the one who anoints from \"and they shall not profane,\" one can say that it says thus: to include the one who anoints like the one who drinks; and so it is in the Bavli in Niddah. But if he teaches the one who drinks alone, it is difficult.",
+   "note": ""
+  },
+  "9:4:3:8": {
+   "he": "<b>מניין שהוא מחוור בעשה.</b> מניין שיש איסור עשה בסיכה של מעשר שני:",
+   "h": "3e3124d0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From where [do we learn] that it is clear by a positive commandment?</b> – From where [do we learn] that there is a prohibition of a positive commandment in anointing with second tithe?",
+   "note": ""
+  },
+  "9:4:3:9": {
+   "he": "<b>אם להביא לו ארון ותכריכין למת.</b> בא הכתיב לאסור השתא לחי הוא אסור ליקח בו חלוק דלא הותר רק מה שהוא צורך לאכילה וצריך לאכלו בקדושת מעשר כ\"ש שאסור למת:",
+   "h": "fb5172cc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If to bring him a coffin and shrouds for the dead.</b> – Did the verse come to forbid [this]? Now, for a living person it is forbidden to buy a shirt with it, for only what is a need for eating was permitted, and he must eat it in the holiness of tithe; all the more so that it is forbidden for the dead.",
+   "note": "Second tithe was redeemed for money, and the money could be spent in Jerusalem only on food, drink and anointing oil, which had to be consumed there in purity (Deuteronomy 14:24–26; Ma'aser Sheni 1:7). Buying clothing or other goods with it was forbidden. In the confession of the tithe, made in Temple times on the last day of Pesaḥ of the fourth and seventh years, the farmer declared, \"nor have I given of it for the dead\" (Deuteronomy 26:14; Ma'aser Sheni 5:10–12). Korban HaEdah explains that this cannot mean a coffin or shrouds, which are forbidden even for the living. It must refer to anointing, which is permitted for the living and forbidden for the dead."
+  },
+  "9:4:3:10": {
+   "he": "<b>איזהו דבר.</b> ששייך בחי ובמת והתירה התורה לחי ואסרו למת הוי אומר זו סיכה ש\"מ דבסיכה איסור דאוריי' ואינו אלא עשה דלא נאמרו הדברי' אלא בסיפור דברים של הוידוי וליכא למשמע לאו מיניה:",
+   "h": "45093084",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Which thing?</b> – That applies to the living and to the dead, and the Torah permitted it for the living and forbade it for the dead? Say: this is anointing. We learn from it that with anointing there is a Torah prohibition, and it is only a positive commandment; for the words were said only in the narration of the confession, and one cannot derive a negative commandment from it.",
+   "note": ""
+  },
+  "9:5:1:1": {
+   "he": "מתני' <b>ביצה קלה.</b> כבר מפורש שזו היא ביצת תרנגולת שהיא קלה לבשל ולא בשיעור כל ביצה שיערו אלא כגרוגרת מביצה קלה:",
+   "h": "5084dc0e",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>A light egg.</b> – It has already been explained that this is a hen's egg, which is light to cook; and they did not estimate by the measure of a whole egg, but like a dried fig of a light egg.",
+   "note": ""
+  },
+  "9:5:1:2": {
+   "he": "<b>מצטרפין.</b> כל מיני תבלין זה עם זה:",
+   "h": "af74fbf0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They combine.</b> – All kinds of spices with one another.",
+   "note": ""
+  },
+  "9:5:1:3": {
+   "he": "<b>קליפי אגוזים.</b> הגדילה ע\"ג הקליפה בעודן לחין:",
+   "h": "dba43fd4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Nut peels.</b> – Which grow on the shell while they are moist.",
+   "note": ""
+  },
+  "9:5:1:4": {
+   "he": "<b>סטים.</b> קרו\"ג צבע כמו תכלת:",
+   "h": "1e7e97e6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Woad (<i>satis</i>).</b> – A colour like blue.",
+   "note": ""
+  },
+  "9:5:1:5": {
+   "he": "<b>פואה.</b> וורנצ\"א עשב שצובעין בו אדום:",
+   "h": "bfb6b7af",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Madder (<i>pu'ah</i>).</b> – <i>Varancia</i>, a grass with which they dye red.",
+   "note": ""
+  },
+  "9:5:1:6": {
+   "he": "<b>פי שבכה.</b> בראש השבכה שעשאה בקליעה נותן מעט בגד:",
+   "h": "57586bfd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The opening of a hairnet.</b> – At the top of the hairnet that she made by braiding, she puts a little garment.",
+   "note": ""
+  },
+  "9:5:1:7": {
+   "he": "<b>נתר.</b> מין אדמה:",
+   "h": "3d53b0bf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Natron.</b> – A kind of earth.",
+   "note": ""
+  },
+  "9:5:1:8": {
+   "he": "<b>קמוליא ואשלג.</b> מיני עשב הם:",
+   "h": "f41ff28d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Qamulya</i> and <i>ashlag</i>.</b> – They are kinds of grass.",
+   "note": ""
+  },
+  "9:5:1:9": {
+   "he": "<b>את הכתם.</b> של דם נדה שאלו הסממנין מעבירין על כתם של דם נדה בבגד לטהרו:",
+   "h": "9c198034",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Over the stain.</b> – Of menstrual blood; for these substances are passed over a stain of menstrual blood on a garment to purify it.",
+   "note": ""
+  },
+  "9:5:2:1": {
+   "he": "גמ' <b>וקשיא.</b> אמתני' דתנן תבלין כדי לתבל ביצה קלה ומצטרפין זה עם זה והלא כמון ומלח דשניהן מיני תבלין וכי ראויין להצטרף הלא אין טעמן שוה ולא בזה כדי לתבל ולא בזה כדי לתבל:",
+   "h": "a5ba215c",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>And it is difficult.</b> – Against the Mishnah that we learned, \"spices, enough to season a light egg, and they combine with one another.\" But cumin and salt, both of which are kinds of spices, are they fit to combine? Is not their taste different? And there is neither in this enough to season nor in that enough to season.",
+   "note": ""
+  },
+  "9:5:2:2": {
+   "he": "<b>במיני מתיקה שנו.</b> הא דמצטרפין זה עם זה היינו במיני מתיקה דטעמן שוה ואין אחד פוגם טעמו של חבירו:",
+   "h": "a0b6e350",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They taught about kinds of sweetening.</b> – That they combine with one another is with kinds of sweetening, whose taste is the same, and one does not spoil the taste of its neighbour.",
+   "note": ""
+  },
+  "9:5:3:1": {
+   "he": "<b>תמן תנינן.</b> לקמן בפ' האורג:",
+   "h": "c07af503",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – Further on in the chapter \"One who weaves.\"",
+   "note": ""
+  },
+  "9:5:3:2": {
+   "he": "<b>שיעור המלבן וכו'.</b> כמלא רוחב הסיט כפול והכא אתה מצריך שיעורא רבא כדי בגד קטן:",
+   "h": "990e11e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The measure of one who whitens, etc.</b> – Is the full width of the <i>sit</i> doubled; and here you require a large measure, enough for a small garment.",
+   "note": ""
+  },
+  "9:5:3:3": {
+   "he": "<b>ומשני תמן בצובע.</b> בשיעורא זוטא חייב אבל הכא במוציא סממנים לצבוע צריך יותר שאין אדם טורח לשרות סממנים שאין בהן לצבוע בגד קטן:",
+   "h": "0175e41b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: there with one who dyes.</b> – He is liable for a small measure; but here, with one who carries out substances to dye, more is needed; for a person does not trouble himself to soak substances that do not have in them enough to dye a small garment.",
+   "note": ""
+  },
+  "9:5:4:1": {
+   "he": "<b>ביריתה.</b> גפרית:",
+   "h": "d4af1b36",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Biritah</i>.</b> – Sulphur.",
+   "note": ""
+  },
+  "9:5:4:2": {
+   "he": "<b>אצרות רוח.</b> דמשתכח בנוקבא דמרגניתא ומפקי ליה ברמצא דפרזלא וכיון שהוא נתון בנקב מעצר להרוח שלא יכנוס בו והרוח שבתוכו מתאצר שלא יצא לחוץ:",
+   "h": "c3fabd4a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Treasures of the wind.</b> – Which is found in the hole of a pearl, and they take it out with an iron needle; and since it is placed in the hole, it holds back the wind so that it does not enter it, and the wind inside it is stored up so that it does not go out.",
+   "note": ""
+  },
+  "9:6:1:1": {
+   "he": "מתני' פלפלת כל שהו ואינו פלפל שלנו וראוי לריח הפה:",
+   "h": "0cd6765f",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: Pepper, any amount; and it is not our pepper, and it is fit for the smell of the mouth.",
+   "note": ""
+  },
+  "9:6:1:2": {
+   "he": "<b>מיני בשמים כל שהן.</b> לריח טוב:",
+   "h": "931ce567",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Kinds of spices, any amount.</b> – For a good smell.",
+   "note": ""
+  },
+  "9:6:1:3": {
+   "he": "<b>מיני מתכות כל שהן.</b> שראויין לדרבן קטן:",
+   "h": "05629ad2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Kinds of metals, any amount.</b> – For they are fit for a small goad.",
+   "note": ""
+  },
+  "9:6:1:4": {
+   "he": "<b>מקק ספרים.</b> אכילת תולעת אוכלת הספרים ומרקבן ושמו מקק:",
+   "h": "d4c5f8ee",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rot of books.</b> – The eating of a worm that eats the books and rots them, and its name is <i>maqaq</i>.",
+   "note": ""
+  },
+  "9:6:1:5": {
+   "he": "<b>שמצניעין אותו לגונזן.</b> שכל דבר קדש טעון גניזה:",
+   "h": "622edd89",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That one stores away to put away.</b> – For everything holy requires putting away.",
+   "note": ""
+  },
+  "9:6:1:6": {
+   "he": "<b>מאומה.</b> אלמא אחשביה קרא לאיסורא:",
+   "h": "a4fe11cd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Anything.\"</b> – From which [we see] that Scripture made it significant for prohibition.",
+   "note": ""
+  },
+  "9:6:2:1": {
+   "he": "גמ' <b>אף ריח רע.</b> שמעשנים בהם חולין ותינוקות. כגון חלטית להבריח מעליו המזיקין:",
+   "h": "f5849b26",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Also a bad smell.</b> – With which one fumigates the sick and children, such as asafoetida, to drive away the harmful spirits from him.",
+   "note": ""
+  },
+  "9:6:2:2": {
+   "he": "<b>אף' ר\"ש מודה בה וכו'.</b> אף על גב דסובר רבי שמעון מלאכה שאינה צריכה לגופה פטור עליה והכי נמי אין צריך למשמשין אלו אפילו הכי מודה דחייב גבי איסורי הנאה שהוא רוצה בביעורן שלא יכשל בהן:",
+   "h": "3ba7260f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even Rabbi Shimon agrees with it, etc.</b> – Even though Rabbi Shimon holds that for a labor not needed for itself one is exempt, and here too he does not need these accessories, even so he agrees that he is liable regarding things forbidden for benefit, for he wants their removal, so that he should not stumble through them.",
+   "note": ""
+  }
+ },
+ "review": {}
+}
