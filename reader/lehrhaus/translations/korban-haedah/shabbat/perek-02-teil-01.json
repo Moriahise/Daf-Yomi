@@ -1,0 +1,868 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 2,
+ "teil": 1,
+ "template": {
+  "stand": "93031db0",
+  "created": "2026-12-23",
+  "halakhot": [
+   "2:1",
+   "2:2"
+  ],
+  "comments": 105,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "2:1:1:1": {
+   "he": "מתני' <b>במה מדליקין.</b> לעשות פתילה:",
+   "h": "bf176050",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>With what may one light.</b> – To make a wick.",
+   "note": ""
+  },
+  "2:1:1:2": {
+   "he": "<b>לא בזפת ולא בשעוה.</b> לא לענין פתילה אלא לתת במקום שמן וכל הני מזפת ואילך פסולי שמני' הן:",
+   "h": "503ab67b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not with pitch and not with wax.</b> – Not regarding a wick, but to put in place of oil; and all these from pitch onward are disqualified oils.",
+   "note": ""
+  },
+  "2:1:2:1": {
+   "he": "גמ' <b>היא הדא.</b> כלומר לוגשא ורדינין חדא היא אלא שבמקום אחד קורין אותו כך ובמקום אחר כך:",
+   "h": "c89fa23e",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>It is this one.</b> – That is, <i>lugsha</i> and <i>ardinin</i> are one; but in one place they call it so and in another place so.",
+   "note": ""
+  },
+  "2:1:3:1": {
+   "he": "<b>שלא ננערה.</b> מן הדק שבה ואין השמן נמשך אחריו:",
+   "h": "b026d612",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That was not combed.</b> – Of the fine [tow] in it, and the oil is not drawn after it.",
+   "note": ""
+  },
+  "2:1:6:1": {
+   "he": "<b>כשמועה.</b> כמשמעו פתילות הגדלים במדבר והוא מין עשב ארוך שקורין לו קורט\"א:",
+   "h": "6c17effd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>As it sounds.</b> – As it sounds: wicks that grow in the wilderness; and it is a kind of long grass that they call <i>corta</i>.",
+   "note": ""
+  },
+  "2:1:7:1": {
+   "he": "<b>כיתן דמוי.</b> פשתן הגדל על מים:",
+   "h": "caa76761",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Water flax.</b> – Flax that grows on water.",
+   "note": ""
+  },
+  "2:1:8:1": {
+   "he": "<b>עד כאן.</b> עד ירוקה שע\"פ המי' פסול פתילות:",
+   "h": "b2fad2f7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Up to here.</b> – Up to \"the green that is on the surface of the water\" are the disqualified wicks.",
+   "note": ""
+  },
+  "2:1:8:2": {
+   "he": "<b>מכאן ואילך פסול שמנים.</b> שלא יתן חתיכה זפת או שעוה בנר במקום שמן:",
+   "h": "9261d692",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From here on, disqualified oils.</b> – That he should not put a piece of pitch or wax in the lamp in place of oil.",
+   "note": ""
+  },
+  "2:1:9:1": {
+   "he": "<b>ומוצי' את הפתיל'.</b> בשבת:",
+   "h": "4f1eb04f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And takes out the wick.</b> – On Shabbat.",
+   "note": ""
+  },
+  "2:1:9:2": {
+   "he": "<b>שלא הוצאת.</b> פי' שלא הודלק האור ברוב ובנר של שבת בעינן שידלק ברוב היוצא:",
+   "h": "7856d604",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That was not kindled.</b> – Explanation: that the fire did not catch most [of it]; and with the Sabbath lamp we require that it burn in most of what protrudes.",
+   "note": ""
+  },
+  "2:1:9:3": {
+   "he": "<b>ר\"ז פריך מעתה.</b> ניליף מכאן פתילת שבת צריך שידליק ברוב היוצא:",
+   "h": "90d1440a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ze'ira objects: now then.</b> – Let us learn from here that the Sabbath wick must burn in most of what protrudes.",
+   "note": ""
+  },
+  "2:1:9:4": {
+   "he": "<b>אתא רבי שמואל וכו'.</b> ואמר דבאמת הדין כן שצריך להדליק ברוב היוצא:",
+   "h": "cfbdb41e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Shmuel came, etc.</b> – And said that in truth the law is so, that one must light most of what protrudes.",
+   "note": ""
+  },
+  "2:1:9:5": {
+   "he": "<b>והא קורה.</b> שהדליקה מערב שבת אמרינן לעיל ספ\"ק דסגי ברוב היקיפה והכי לא הודלקה ברוב היוצא א\"נ ה\"ג והא קירא הא לא וכו' וה\"פ והרי של שעוה דסגי בכל שהוא ואין צריך שידליק רוב היוצא וכן נראה מדברי הרמב\"ם ספ\"ג מה\"ש:",
+   "h": "fb43f69b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But a beam.</b> – Which he lit on Sabbath eve: we said above, at the end of the first chapter, that most of its circumference suffices; and so it was not lit in most of what protrudes. Alternatively, so we read: \"but wax – no,\" etc.; and this is the explanation: but [a candle] of wax, for which any amount suffices and it need not burn most of what protrudes. And so it appears from the words of Rambam at the end of chapter three of the Laws of Shabbat.",
+   "note": ""
+  },
+  "2:1:9:6": {
+   "he": "<b>והא ששיתא.</b> פתילה של נר של חלב אין צריך שידליק ברוב היוצא:",
+   "h": "d3189fc7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But a lantern.</b> – A wick of a lamp of fat need not burn in most of what protrudes.",
+   "note": ""
+  },
+  "2:1:9:7": {
+   "he": "<b>מדורת החלב נמי בכל שהוא.</b> לכך לא בעינן בששיתא רוב הדלק דהא דוקא הני ד' מדורות דסגי בכל שהן מה שאין כן בשאר דברים ושעוה כחלב:",
+   "h": "2d6e5b5a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A pyre of fat too [needs] any amount.</b> – Therefore we do not require with a lantern most of the fuel. For specifically these four pyres, for which any amount suffices, which is not so with other things; and wax is like fat.",
+   "note": ""
+  },
+  "2:1:9:8": {
+   "he": "<b>שבת של חנוכה.</b> נמי אסור להדליק בשמנים ופתילות שאסרו חכמים והרי אסור להשתמש לנר חנוכה אפילו לראות מטבע וכ\"ש שאר תשמישים וליכא למיחש שמא ישכח ויוציא את הפתילה ומ\"ט אסור להדליק בהן:",
+   "h": "8885fd33",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Shabbat of Ḥanukkah.</b> – It is also forbidden to light with oils and wicks that the Sages forbade; and it is forbidden to use the Ḥanukkah lamp even to look at a coin, and all the more so other uses. And there is no concern lest he forget and take out the wick; so what is the reason it is forbidden to light with them?",
+   "note": ""
+  },
+  "2:1:9:9": {
+   "he": "ה\"ג הרי אינו שוכח ומוציא וכו':",
+   "h": "42be678d",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"So he does not forget and take out,\" etc.",
+   "note": ""
+  },
+  "2:1:9:10": {
+   "he": "<b>הוי וכו'.</b> אלא אין טעם איסורו אלא משום שאין האור נתלה בהם ולא הוצת האור ברוב הדלק:",
+   "h": "469a336b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So, etc.</b> – Rather the reason for its prohibition is only because the flame does not take hold of them, and the fire did not catch most of the fuel.",
+   "note": ""
+  },
+  "2:1:10:1": {
+   "he": "<b>ואת הקאת.</b> הכתוב בעופות טמאים זהו עוף ששמו קיק:",
+   "h": "4cad7982",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And the <i>ka'at</i>\" (Leviticus 11:18).</b> – Which is written among the impure birds: this is the bird whose name is <i>kik</i>.",
+   "note": ""
+  },
+  "2:1:11:1": {
+   "he": "<b>במדורת קדשים.</b> פי' במדורה ששורפין בה קדשים שנפסלו:",
+   "h": "8b7eccb4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In a pyre of sacred things.</b> – Explanation: in a pyre in which one burns sacred things that became disqualified.",
+   "note": "Sacrificial meat that became disqualified – by impurity, by being left beyond its time (<i>notar</i>), or by an improper intention (<i>piggul</i>) – was not buried but burned, \"in fire it shall be burned\" (Leviticus 7:17–19). In the Temple there was a place set aside for this burning: according to the Mishnah, disqualified sacrifices were burned in the Temple, in the \"place of burning\" (<i>beit ha-birah</i>) or by the ash-heap, depending on how they became disqualified (compare Mishnah Pesaḥim 3:8; 7:8). The Yerushalmi asks whether such a pyre, lit on Sabbath eve, may go on burning into Shabbat. Rav Ḥisda forbids it, since the Torah forbids burning sacred things on a festival or on Shabbat."
+  },
+  "2:1:11:2": {
+   "he": "<b>והיא דליקה בשבת.</b> לפי שאין שורפין קדשים בשבת כדמפרש בסמוך:",
+   "h": "eb0a4085",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it burns on Shabbat.</b> – Because one does not burn sacred things on Shabbat, as is explained just below.",
+   "note": ""
+  },
+  "2:1:11:3": {
+   "he": "<b>במדורת בית המוקד.</b> ומ\"ש ממדורת קדשים:",
+   "h": "16f59fd0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the pyre of the Chamber of the Hearth.</b> – And what is the difference from the pyre of sacred things?",
+   "note": ""
+  },
+  "2:1:11:4": {
+   "he": "<b>לא תעשה.</b> אתה כל מלאכה וכיון שנעשית מאיליה שרי:",
+   "h": "e70dbb79",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"You shall not do.\"</b> – You [shall not do] any work; and since it is done by itself, it is permitted.",
+   "note": ""
+  },
+  "2:1:11:5": {
+   "he": "<b>מה חמית לומר כן.</b> מה ראית לומר כן שאין שורפין קדשים בי\"ט כלומר מנ\"ל:",
+   "h": "2e2ac8be",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What did you see to say so?</b> – What did you see to say so, that one does not burn sacred things on a festival day? That is, from where do we know?",
+   "note": ""
+  },
+  "2:1:11:6": {
+   "he": "<b>שנאמר לא תותירו וגומר.</b> שאין ת\"ל עד בוקר בתרא דהא כבר כתיב ברישא עד בוקר:",
+   "h": "295da2ae",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For it is said: \"You shall not leave,\" etc. (Exodus 12:10).</b> – For Scripture need not say the last \"until morning,\" for \"until morning\" is already written at the beginning.",
+   "note": ""
+  },
+  "2:1:11:7": {
+   "he": "<b>אלא אחר שני בקרים.</b> ישרפנו:",
+   "h": "a9b656f2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rather, after two mornings.</b> – He shall burn it.",
+   "note": ""
+  },
+  "2:1:11:8": {
+   "he": "<b>ואחר בוקרו של ט\"ז.</b> והיינו ביום ט\"ז:",
+   "h": "56001539",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And after the morning of the sixteenth.</b> – And that is on the sixteenth day.",
+   "note": ""
+  },
+  "2:1:11:9": {
+   "he": "<b>וכתיב והנותר וגו'.</b> כלומר מצינו כיוצא בזה שנשרף ביום השלישי בשלמים הנאכלין לשני ימים ולילה אחד:",
+   "h": "42c867cc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is written: \"And what remains,\" etc. (Leviticus 7:17).</b> – That is, we find something similar, that it is burned on the third day, with peace offerings that are eaten for two days and one night.",
+   "note": ""
+  },
+  "2:1:12:1": {
+   "he": "<b>מהו להצית את האור במדורת חמץ.</b> מעי\"ט שתהא דולקת ביום טוב:",
+   "h": "f6b1b244",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>May one kindle the fire in a pyre of ḥametz?</b> – From the eve of the festival, so that it burns on the festival day.",
+   "note": ""
+  },
+  "2:1:12:2": {
+   "he": "<b>ומשני מאן דיליף חמץ מנותר.</b> פלוגתא דר\"י ורבנן בפרק כל שעה:",
+   "h": "cbafc45c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: the one who learns ḥametz from <i>notar</i>.</b> – The dispute of Rabbi Yehuda and the Rabbis in the chapter \"All the time.\"",
+   "note": ""
+  },
+  "2:1:12:3": {
+   "he": "<b>אסור.</b> דכשם שאין שורפין קדשים ביום טוב ה\"ה חמץ אסור:",
+   "h": "33fb443a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is forbidden.</b> – For just as one does not burn sacred things on a festival day, so too ḥametz is forbidden.",
+   "note": ""
+  },
+  "2:1:12:4": {
+   "he": "<b>ר' אחא בשם רב חסדא.</b> פליג אהא דלעיל וסובר דמותר להצית וכו' והא דקאמר זאת אומרת אף לזאת המתני' יש לומר דמותר להצית וכו':",
+   "h": "0241ff4b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Aḥa in the name of Rav Ḥisda.</b> – Disagrees with the above and holds that it is permitted to kindle, etc.; and what it says, \"this says,\" [means] even according to this Mishnah one can say that it is permitted to kindle, etc.",
+   "note": ""
+  },
+  "2:1:12:5": {
+   "he": "ופריך והא תנינן אין מדליקין וכו' ומ\"ט משום אין שורפין קדשים ביום טוב:",
+   "h": "632600a2",
+   "temple": "",
+   "note_required": false,
+   "en": "And he objects: but we learned, \"one may not light,\" etc. And what is the reason? Because one does not burn sacred things on a festival day.",
+   "note": ""
+  },
+  "2:1:12:6": {
+   "he": "<b>ומשני מפני יום טוב שחל בערב שבת.</b> ששורף הקדשים בי\"ט אבל אי מדליק מערב שבת או מערב יום טוב שרי:",
+   "h": "8a0103e6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: because of a festival day that falls on Sabbath eve.</b> – Where he burns sacred things on the festival day; but if he lights on Sabbath eve or on the eve of a festival day, it is permitted.",
+   "note": ""
+  },
+  "2:1:12:7": {
+   "he": "מעתה וכו' רבי אחא מייתי סייעתא דאין הטעם משום שריפת קדשים דלדבריך דשמן שריפה לשריפת קדשים דמיא לא ישרפו בלילה דומיא דקדשים:",
+   "h": "5364a1a3",
+   "temple": "",
+   "note_required": false,
+   "en": "\"Now then,\" etc. – Rabbi Aḥa brings support that the reason is not because of burning sacred things; for according to your words, that oil for burning is like the burning of sacred things, they should not burn it at night, like sacred things.",
+   "note": ""
+  },
+  "2:1:12:8": {
+   "he": "ומשני אר\"י סבר ליה כר\"י דשריפת קדשים נמי בלילה מותר:",
+   "h": "db8e6e60",
+   "temple": "",
+   "note_required": false,
+   "en": "And he answers: Rabbi Yoḥanan said, he holds like Rabbi Yishmael, that the burning of sacred things is also permitted at night.",
+   "note": ""
+  },
+  "2:1:12:9": {
+   "he": "<b>כך.</b> קדשים שעבר זמנם דהיינו לאחר יום השני של תודה ויום השלישי של שלמים שורפין אפי' בלילה:",
+   "h": "a1c8a6ea",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So.</b> – Sacred things whose time has passed – that is, after the second day of a thanksgiving offering and the third day of a peace offering – one burns even at night.",
+   "note": "Each offering had a fixed time for eating. The thanksgiving offering (<i>todah</i>) was eaten on the day it was offered and the following night (Leviticus 7:15). An ordinary peace offering (<i>shelamim</i>) was eaten for two days and the night between them, and whatever was left on the third day \"shall be burned in fire\" (Leviticus 7:16–17). The usual rule is that sacred things are burned only by day. Here Korban HaEdah explains Rabbi Yishmael's view: once the time for eating has passed, the meat may be burned even at night. Impure terumah oil is compared to this, since once it is impure it too can no longer be eaten."
+  },
+  "2:1:12:10": {
+   "he": "<b>ופריך ומה אית לך וכו'.</b> כלומר הא לא דמיא להדדי דשמן שריפה הרי אין לו זמן ולעולם לא יהו שורפין אותו אלא ביום:",
+   "h": "3e8ed4f7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: and what do you have, etc.?</b> – That is, these are not comparable to each other; for oil for burning has no time, and they would always burn it only by day.",
+   "note": ""
+  },
+  "2:1:12:11": {
+   "he": "<b>ומשני רבי יודה בר פזי מכיון שנטמא.</b> השמן של תרומה הרי הוא כאלו עבר זמנו דמצותו לשרפו מיד:",
+   "h": "c3ffe7f1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi Yuda bar Pazi answers: since it became impure.</b> – The terumah oil is as though its time has passed, for its commandment is to burn it immediately.",
+   "note": ""
+  },
+  "2:1:13:1": {
+   "he": "<b>מנין לכל הנימולים.</b> אפי' שלא בזמנו:",
+   "h": "90a398cd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From where [do we know] for all who are circumcised?</b> – Even not in its time.",
+   "note": ""
+  },
+  "2:1:13:2": {
+   "he": "<b>וביום.</b> וי\"ו יתירא דה\"מ למיכתב ביום השמיני ימול וכתיב וביום לאתויי מילה שלא בזמנה:",
+   "h": "571e6159",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And on the day.\"</b> – An extra <i>vav</i>; for He could have written \"on the eighth day he shall be circumcised,\" and it is written \"and on the day,\" to include circumcision not in its time.",
+   "note": ""
+  },
+  "2:1:13:3": {
+   "he": "<b>ויש כאן זו.</b> וכי אפשר לומר כן הלא נדה שטבילתה בלילה בזמנה ואפילו הכי כשעבר זמן טובלת בין ביום בין בלילה:",
+   "h": "565c4859",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And is there this here?</b> – And is it possible to say so? A menstruant, whose immersion in its time is at night, and even so, when the time has passed, she immerses either by day or by night.",
+   "note": ""
+  },
+  "2:1:13:4": {
+   "he": "<b>טבילתן ביום.</b> כדילפינן מדכתיב וחטאו ביום השביעי ורחץ במים וגו':",
+   "h": "fba2909d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Their immersion is by day.</b> – As we learn from what is written, \"and he shall purify him on the seventh day, and he shall bathe in water,\" etc. (Numbers 19:19).",
+   "note": ""
+  },
+  "2:1:13:5": {
+   "he": "<b>נדה ויולדת שאינה טובלת אלא בלילה.</b> נדה דכתיב שבעת ימים תהיה בנדתה כל שבעה ויולדת כימי נדת דותה תטמא:",
+   "h": "a0987320",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A menstruant and a woman after childbirth, who immerse only at night.</b> – A menstruant, for it is written, \"seven days she shall be in her menstrual impurity\" (Leviticus 15:19), all seven; and a woman after childbirth, \"as in the days of her menstrual impurity she shall be impure\" (Leviticus 12:2).",
+   "note": ""
+  },
+  "2:1:13:6": {
+   "he": "<b>תמן אמרין.</b> בבבל אמרו:",
+   "h": "91187af7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There they say.</b> – In Babylonia they said.",
+   "note": ""
+  },
+  "2:1:13:7": {
+   "he": "<b>אפי' עבר זמנה.</b> לא תטבול ביום:",
+   "h": "0ef3c8b5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even if her time has passed.</b> – She should not immerse by day.",
+   "note": ""
+  },
+  "2:1:13:8": {
+   "he": "<b>מפני חמותה וכלתה.</b> שרואין אותה טובלת ביום ויבואו גם הם לטבול בזמנה ביום ואתי' לידי כרת ולא ידעי שהיא בשמיני הוא דטובלה ביום:",
+   "h": "c1389159",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of her mother-in-law and her daughter-in-law.</b> – Who see her immersing by day, and they too will come to immerse in its time by day, and come to [a sin punishable by] <i>karet</i>; and they do not know that it is on the eighth [day] that she immerses by day.",
+   "note": ""
+  },
+  "2:1:13:9": {
+   "he": "<b>נאמר.</b> ע\"כ צריכין לומר שכבר עבר זמנה והיה לאחר יום השביעי:",
+   "h": "60d307c3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>We say.</b> – Perforce we must say that her time had already passed, and it was after the seventh day.",
+   "note": ""
+  },
+  "2:1:14:1": {
+   "he": "<b>כיון שנאנסה וטבלה.</b> כגון שנפלה מן הגשר:",
+   "h": "09448680",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Since she was forced and immersed.</b> – For example, she fell from the bridge.",
+   "note": ""
+  },
+  "2:1:14:2": {
+   "he": "<b>לביתה.</b> ליזקק לבעלה:",
+   "h": "1f2a5e63",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For her household.</b> – To be with her husband.",
+   "note": ""
+  },
+  "2:1:14:3": {
+   "he": "<b>וכובס שנית וטהר.</b> דבנגעי בגדים כתיב ב' כבוסים תכבוסת ראשונה דכתי' וכבסו את אשר בו הנגע והסגירו וגו' לראות אם יפשה או יעמוד או יכהה וכיבוס שני לאחר הסגר שאחר כיבוס ראשון והבגד או השתי או הערב או כל כלי העור אשר תכבס בראשונה קודם הסגר וסר מהם הנגע בימי הסגר וכובס שנית לשום טבילה וטהר מה ת\"ל שנית פשיטא דשנית הוא אלא להקיש תכבוסת שנייה שהיא לשם טבילת טהרה לתכבוסת הראשונה שהיא להסגיר:",
+   "h": "7bdf815f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And it shall be washed a second time, and it shall be pure\" (Leviticus 13:58).</b> – For regarding plagues of garments, two washings are written. The first washing, as it is written, \"and they shall wash the thing in which the plague is, and he shall shut it up,\" etc. (Leviticus 13:54), to see whether it spreads, or stays, or becomes dim. And the second washing is after the shutting-up that follows the first washing: \"And the garment, or the warp, or the woof, or any vessel of skin which you shall wash\" first, before the shutting-up, \"and the plague has departed from them\" in the days of shutting-up, \"it shall be washed a second time\" for the sake of immersion, \"and it shall be pure.\" Why does Scripture say \"a second time\"? It is obvious that it is the second! Rather, to compare the second washing, which is for the sake of the immersion of purification, to the first washing, which is for shutting up.",
+   "note": ""
+  },
+  "2:1:14:4": {
+   "he": "<b>מה ראשונה לדעת.</b> אדם דכתיב וצוה הכהן וכבסו:",
+   "h": "b66d87a0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Just as the first is with intention.</b> – Of a person, for it is written, \"and the priest shall command, and they shall wash.\"",
+   "note": ""
+  },
+  "2:1:14:5": {
+   "he": "<b>אף שנייה לדעת.</b> ולא שיפול במים מאליו:",
+   "h": "e0650e8a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So the second is with intention.</b> – And not that it falls into the water by itself.",
+   "note": ""
+  },
+  "2:1:15:1": {
+   "he": "<b>ה\"ג מצוה להקדים כדי לזרז וכן חמיין שרבנן מקדמין לעיבורה.</b> וה\"פ מצוה להקדים להדליק נר של שבת מבע\"י כדי לזרז עצמו למצות שבת וכן רואין שרבנן מקדימין עצמן כשעולין לעיבור שנה והיינו כדי לזרז עצמן:",
+   "h": "fee54992",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"It is a commandment to advance, in order to be quick; and likewise we see that the Rabbis go early to its intercalation.\"</b> – And this is the explanation: it is a commandment to advance the lighting of the Sabbath lamp while it is still day, in order to make oneself quick for the commandment of Shabbat; and likewise we see that the Rabbis go early when they go up for the intercalation of the year, and that is in order to make themselves quick.",
+   "note": ""
+  },
+  "2:1:16:1": {
+   "he": "<b>טובלת פתילה בשמן שריפה.</b> ואינה חוששת והטעם לפי שדבר מועט הוא והרי הוא נשרף בעמידת הכהנת א\"נ הנאת כילוי לא אסור לזרי' אלא מדרבנן ובדבר מועט לא גזרו:",
+   "h": "c2018d91",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She dips a wick in oil for burning.</b> – And she is not concerned. And the reason is because it is a small amount, and it is burned while the priest's wife is standing there. Alternatively, benefit in its consumption is forbidden to non-priests only by rabbinic law, and for a small amount they did not decree.",
+   "note": ""
+  },
+  "2:1:16:2": {
+   "he": "<b>אמר רב הונא בר' ינאי.</b> טעמא אחרינא אית ביה שהתירו לטבול הפתילה שידלק מהרה בטוב:",
+   "h": "1753d291",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rav Huna said in the name of Rabbi Yannai.</b> – There is another reason for it, that they permitted dipping the wick so that it burns quickly and well.",
+   "note": ""
+  },
+  "2:1:16:3": {
+   "he": "<b>שעת משלחת זאבים היתה.</b> ומפני הסכנה התירו:",
+   "h": "effbe9ef",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was a time of the sending of wolves.</b> – And because of the danger they permitted it.",
+   "note": ""
+  },
+  "2:1:16:4": {
+   "he": "<b>ולא עמד ב\"ד וביטל.</b> כלומר משעבר המשלחת לא עמדו בית דין וביטלו ועמדו בהיתירן עד עתה:",
+   "h": "01349756",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And no court rose and annulled it.</b> – That is, once the sending [of wolves] passed, no court rose and annulled it, and they have remained in their permission until now.",
+   "note": ""
+  },
+  "2:1:16:5": {
+   "he": "<b>כמה דתימר תמן.</b> בשביעית פ\"ח שדה שנטייבה בזמן הזה בשביעית שרי אף על גב דלא התירו חכמים אלא בזמן שהיו חייבין ליתן מהם מס למלך והתירו מפני הסכנה ועכשיו שנתבטל הגזירה ראוי שיחזור לאיסורו מכל מקום כיון שלא נתבטל התקנה בפי' אף על גב שנתבטל הטעם בהיתירא קאי ה\"נ היתר טבילת הפתילה לעולם עומד כל זמן שלא עמד בית דין וביטל:",
+   "h": "0841425d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>As you say there.</b> – In Shevi'it chapter eight: a field that was ploughed at this time in the Sabbatical year is permitted, even though the Sages permitted it only at the time when they were obligated to give a tax from them to the king, and they permitted it because of the danger. And now that the decree has been annulled, it would be fitting for it to return to its prohibition; nevertheless, since the enactment was not explicitly annulled, even though the reason was annulled, it stands in its permission. So too the permission to dip the wick stands forever, as long as no court rose and annulled it.",
+   "note": ""
+  },
+  "2:1:17:1": {
+   "he": "<b>ה\"ג בקרו של כהן שהי' אוכל אצל ישראל.</b> כן הוא במסכת תרומות וה\"פ כהן שנתן בהמתו לישראל שיאכילנה אף על פי שהכהן נותן לישראל שכרו אפי' הכי מותר להדליק בשמן שריפה בשעה שמאכיל לבהמתו כיון דלצורך הכהן קעביד והרמב\"ם גורס בקרו של כהן שהיה עומד אצל בקרו של ישראל וכן היא בתוספתא ולפי זה קמ\"ל אף על גב דגם הישראל נהנה ממנו שרי כיון דגם לכהן יש בו צורך:",
+   "h": "ffc8485d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"The cattle of a priest that was eating with an Israelite.\"</b> – So it is in tractate Terumot. And this is the explanation: a priest who gave his animal to an Israelite to feed it – even though the priest gives the Israelite his wage, even so it is permitted to light with oil for burning while he feeds his animal, since he does it for the need of the priest. And Rambam reads: \"the cattle of a priest that was standing beside the cattle of an Israelite\"; and so it is in the Tosefta. And according to this it teaches us that even though the Israelite also benefits from it, it is permitted, since the priest also needs it.",
+   "note": ""
+  },
+  "2:1:17:2": {
+   "he": "<b>והדליק.</b> הישראל לפני הכהן שמן שריפה:",
+   "h": "6c031c8b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he lit.</b> – The Israelite, before the priest, oil for burning.",
+   "note": ""
+  },
+  "2:1:17:3": {
+   "he": "<b>ר\"ח בר עכברא.</b> ישראל היה והלך לעשות מלאכה אצל ר\"ח ציפורי שהיה כהן כשרצה לילך ר\"ח לביתו מילא לו ר' חייא נרו משמן שריפה:",
+   "h": "7d14a804",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥananya bar Akhbara.</b> – He was an Israelite, and went to do work with Rabbi Ḥiyya of Sepphoris, who was a priest. When Rabbi Ḥananya wanted to go to his house, Rabbi Ḥiyya filled his lamp for him with oil for burning.",
+   "note": ""
+  },
+  "2:1:17:4": {
+   "he": "<b>ופריך ולא כן כו' ולא של ישראל.</b> וזהו לצורך ישראל:",
+   "h": "4989b1fd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: and is it not so, etc., \"and not of an Israelite\"?</b> – And this is for the need of an Israelite.",
+   "note": ""
+  },
+  "2:1:17:5": {
+   "he": "<b>ומשני אמרין.</b> אלו לא נתן לו כדי שהיה לו לילך לביתו לא היה בא אצלו בפעם אחר בלילה כי היה סובר טרם שיבא לביתו יכבה הנר ויהיה צריך לילך בחשך לכך הוצרך להוסיף בו שמן נמצא כל זה למלאכתו של כהן הוה כדי שיבוא אצל הכהן בפעם אחר:",
+   "h": "76bd0ab2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: they say.</b> – If he had not given him [enough] to go to his house, he would not come to him another time at night; for he would think that before he reached his house the lamp would go out and he would have to walk in the dark. Therefore he needed to add oil to it. It turns out that all this was for the work of the priest, so that he would come to the priest another time.",
+   "note": ""
+  },
+  "2:1:17:6": {
+   "he": "<b>אר\"ח.</b> במותר השמן שכבה כשבא לביתו על ידו היה בא בשחר וע\"י היה בא בערב למלאכתו לבית רבי חייא ציפוריי ולא שהיה רבי חנניא משתמש בו בביתו:",
+   "h": "bc298c19",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥanina said.</b> – With the remainder of the oil, which he put out when he came to his house: by its means he would come at dawn, and by its means he would come in the evening to his work at the house of Rabbi Ḥiyya of Sepphoris; and not that Rabbi Ḥananya used it in his house.",
+   "note": ""
+  },
+  "2:1:17:7": {
+   "he": "<b>קרץ.</b> חושך ותקם בטרם יכיר מתרגמינן וקמת בקריצותא עד לא אשתמודע ל\"א סברוה שכשהגיע לביתו היה מכבה וא\"ר חנינא שאף בביתו היה דולק ממנו כדי להקדים למלאכת הכהן:",
+   "h": "a07fbcfd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Keratz</i>.</b> – Darkness; \"and she rose before one could recognize\" (Ruth 3:14) is rendered in the Targum \"and she rose in the darkness (<i>be-keritzuta</i>) before one could recognize.\" Another version: they thought that when he reached his house he would put it out; and Rabbi Ḥanina said that even in his house he burned it, in order to come early to the priest's work.",
+   "note": ""
+  },
+  "2:1:18:1": {
+   "he": "<b>אדא.</b> שם איש שהיה משמש לחולים:",
+   "h": "48515a5a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Adda.</b> – The name of a man who attended the sick.",
+   "note": ""
+  },
+  "2:1:18:2": {
+   "he": "<b>בגין.</b> משום שאני טובל הפתילה מכהן חולה ואני מדליק בביתאי שרי או לא:",
+   "h": "acf7230b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because.</b> – Because I dip the wick from a sick priest, and I light in my house: is it permitted or not?",
+   "note": ""
+  },
+  "2:1:18:3": {
+   "he": "<b>א\"ל בטיל הוא.</b> המעט שמן שבפתילה ע\"ג פתילה ושרי:",
+   "h": "cee3e48f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: it is nullified.</b> – The little oil in the wick is nullified on the wick, and it is permitted.",
+   "note": ""
+  },
+  "2:1:18:4": {
+   "he": "<b>כן.</b> שמותרין ליקח פתילה מכהן:",
+   "h": "83aaa93a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So.</b> – That they are permitted to take a wick from a priest.",
+   "note": ""
+  },
+  "2:1:18:5": {
+   "he": "<b>נסב.</b> פתילה משמן שריפה:",
+   "h": "c8c61bd7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He took.</b> – A wick of oil for burning.",
+   "note": ""
+  },
+  "2:1:18:6": {
+   "he": "<b>ר' לייא.</b> הוא ר' אילא:",
+   "h": "e55351bd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Laya.</b> – He is Rabbi Ila.",
+   "note": ""
+  },
+  "2:1:18:7": {
+   "he": "ופריך ולא מודה ר' אילא לר\"א דמותר ליטול דהא בטיל הוא השמן ע\"ג פתילה וכדתניא לעיל בת ישראל טובלת אפי' בשמן שריפה:",
+   "h": "ce44e909",
+   "temple": "",
+   "note_required": false,
+   "en": "And he objects: and does Rabbi Ila not agree with Rabbi Elazar that it is permitted to take [it]? For the oil is nullified on the wick, and as is taught above, \"a daughter of Israel dips even in oil for burning.\"",
+   "note": ""
+  },
+  "2:1:18:8": {
+   "he": "<b>ומשני חשש הוא משום וכו'.</b> לכך לא נסב ר' אילא משום גזל ליטול בלא דעת כהן דה\"ל גזל שבט:",
+   "h": "a66a3efb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: he was concerned because of, etc.</b> – Therefore Rabbi Ila did not take [it], because of theft, to take without the knowledge of the priest, for it would be theft from the [priestly] tribe.",
+   "note": ""
+  },
+  "2:1:18:9": {
+   "he": "<b>ה\"ג במס' תרומות ובלא מן הדין שמשא וכו'.</b> וה\"פ הא דחשש ר' אילא היה שלא מן הדין דאיהו גופיה ס\"ל להתירא אלא שמש שהיה בביתו היה מבזה בהקדשות ע\"כ החמיר עליו שלא ליטול אפילו פתילה:",
+   "h": "40893db0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read in tractate Terumot: \"And not by law – the attendant,\" etc.</b> – And this is the explanation: what Rabbi Ila was concerned about was not by law, for he himself held that it is permitted; but an attendant who was in his house would degrade sacred things; therefore he was strict with him, not to take even a wick.",
+   "note": ""
+  },
+  "2:1:19:1": {
+   "he": "<b>מהו להוסיף שמן חולין.</b> על שמן שריפה ולבטלו ברוב כי היכא דאמרינן בתרומת חוצה לארץ דמבטלה ברובא ואוכלה בימי טומאתו כיון דאינה אלא מדרבנן ה\"נ איסור הנאה לזרים בשעת כילוי אינו אלא מדרבנן ומותר לבטלו ברוב:",
+   "h": "4c864297",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>May one add ordinary oil?</b> – To oil for burning, and nullify it in the majority, just as we say regarding terumah from outside the Land that one nullifies it in the majority and eats it in the days of one's impurity, since it is only rabbinic; so too the prohibition of benefit to non-priests at the time of consumption is only rabbinic, and it is permitted to nullify it in the majority.",
+   "note": ""
+  },
+  "2:1:19:2": {
+   "he": "<b>אלא אין חייבין למצותו.</b> פי' נר שהדליקו בו שמן שריפה אין חייב למצות ממנו המעט השמן שבדופניו אבל שמעינן מזה שאם יש בו שמן בעין אסור ליתן בו חולין כדי לבטלו:",
+   "h": "7463d102",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But they are not obligated to drain it.</b> – Explanation: a lamp in which oil for burning was lit, one is not obligated to drain from it the little oil on its sides; but we learn from this that if there is oil in substance in it, it is forbidden to put ordinary [oil] into it in order to nullify it.",
+   "note": ""
+  },
+  "2:1:20:1": {
+   "he": "<b>מוסיף לתוכו שמן חול כ\"ש ומדליק.</b> אף על גב דאין מדליקין בשמן שריפה בשבת כשהוסיף בו כ\"ש חולין שרי:",
+   "h": "23502737",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He adds a little ordinary oil into it and lights.</b> – Even though one may not light with oil for burning on Shabbat, when he added into it a little ordinary [oil] it is permitted.",
+   "note": ""
+  },
+  "2:1:20:2": {
+   "he": "<b>ומה הוה טיביה.</b> של רבי יונתן בן עכמאי אם ראוי הוא לסמוך עליו:",
+   "h": "d48bc3ff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And what was his goodness?</b> – Of Rabbi Yonatan ben Akhmai: whether he is fit to be relied on.",
+   "note": ""
+  },
+  "2:1:20:3": {
+   "he": "<b>ופירשה ר\"ח.</b> להא דרבי יונתן בן עכמאי קמיה רב ומינה אותו לחכם:",
+   "h": "4bd849b8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi Ḥiyya explained it.</b> – This of Rabbi Yonatan ben Akhmai before Rabbi, and he appointed him a Sage.",
+   "note": ""
+  },
+  "2:1:21:1": {
+   "he": "<b>מה אנן קיימין.</b> במאי קאמר רב דסגי בהטפת שמן:",
+   "h": "e81418f5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What are we dealing with?</b> – With what does Rav say that dripping oil suffices?",
+   "note": ""
+  },
+  "2:1:21:2": {
+   "he": "<b>אם במחוי.</b> פי' בחלב מהותך לא בעינן הטפת שמן שמעצמו נמשך אחר הפתילה:",
+   "h": "d87ec155",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If with liquid.</b> – Explanation: with melted fat we do not require dripping oil, for of itself it is drawn after the wick.",
+   "note": ""
+  },
+  "2:1:21:3": {
+   "he": "<b>ואינו קרוש.</b> כל זמן שהנר דולק ה\"ל כמחוי ואף החלב כיוצא בו:",
+   "h": "ac79812f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And does not congeal.</b> – As long as the lamp burns, it is like liquid; and fat too is like it.",
+   "note": ""
+  },
+  "2:1:21:4": {
+   "he": "<b>ואם בשאינו מחוי.</b> ואם בחלב שאינו מהותך מאי מהני הטפת שמן:",
+   "h": "5c3a4b27",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if with what is not liquid.</b> – And if with fat that is not melted, what does dripping oil help?",
+   "note": ""
+  },
+  "2:1:21:5": {
+   "he": "<b>אתא ר\"ח.</b> ואמר דהכי אמר רב ברונא בשם רב דחלב מהותך וקרבי דגי' שנימוחו מותר להדליק בהן ואפי' בלא הטפת שמן:",
+   "h": "40f08e40",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥiyya came.</b> – And said that so said Rav Beruna in the name of Rav: melted fat and fish entrails that dissolved – it is permitted to light with them, even without dripping oil.",
+   "note": ""
+  },
+  "2:1:21:6": {
+   "he": "<b>עני מייתי קומי רב.</b> היה לו עת לבוא לפני רב ולא בא:",
+   "h": "034a776a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He was late in coming before Rav.</b> – He had a time to come before Rav, and he did not come.",
+   "note": ""
+  },
+  "2:1:21:7": {
+   "he": "<b>א\"ל.</b> רב היכן היית שלא באת בזמנך:",
+   "h": "6a7864a6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – Rav: where were you, that you did not come at your time?",
+   "note": ""
+  },
+  "2:1:21:8": {
+   "he": "<b>א\"ל.</b> שהלך ליקח שמן זית לנר של שבת:",
+   "h": "b451e0d2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – That he had gone to buy olive oil for the Sabbath lamp.",
+   "note": ""
+  },
+  "2:1:21:9": {
+   "he": "<b>א\"ל.</b> רב ולא היה לך קרבי דגים היה לך להדליק אותן. ומותר להדליק בהן וכשמעתתיה:",
+   "h": "7e5158fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – Rav: and did you not have fish entrails? You should have lit with them. And it is permitted to light with them, according to his teaching.",
+   "note": ""
+  },
+  "2:1:22:1": {
+   "he": "<b>אר\"ח.</b> לא פליגי:",
+   "h": "c6931927",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥanina said.</b> – They do not disagree.",
+   "note": ""
+  },
+  "2:1:22:2": {
+   "he": "מ\"ד מדליקין היינו בנפט שחור ומאן דאמר אין מדליקין היינו בנפט לבן שהוא סכנה שהשלהבת עף ואוחז בקירות הבית ויש לחוש שישרף ביתו:",
+   "h": "3e91927e",
+   "temple": "",
+   "note_required": false,
+   "en": "The one who says one lights – that is with black naphtha; and the one who says one may not light – that is with white naphtha, which is dangerous, for the flame flies and catches the walls of the house, and there is reason to fear that his house will burn.",
+   "note": ""
+  },
+  "2:2:1:1": {
+   "he": "מתני' <b>שמן שריפה.</b> שמן של תרומה טמאה:",
+   "h": "40cdff12",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Oil for burning.</b> – Oil of impure terumah.",
+   "note": ""
+  },
+  "2:2:1:2": {
+   "he": "<b>עטרן.</b> פסולתא דזיפתא שבתחלה זב הזפת עב ואח\"כ הצלול ונקרא עיטרן וכיון שהוא צלול נמשך אחר הפתילה אלא שמפני כבוד השבת הוא שאין מדליקין בו דמתוך שריחו רע שמא יניחנו ויצא:",
+   "h": "56b3fe81",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Itran</i>.</b> – The residue of pitch. For at first the thick pitch flows, and afterwards the clear [part], and it is called <i>itran</i>; and since it is clear, it is drawn after the wick. But because of the honor of the Sabbath one may not light with it, for since its smell is bad, perhaps he will leave it and go out.",
+   "note": ""
+  },
+  "2:2:1:3": {
+   "he": "<b>בשמן שומשמין.</b> מסקנא דמלתא דחכמים הוא:",
+   "h": "f05c52d5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With sesame oil.</b> – The conclusion of the matter is [that of] the Sages.",
+   "note": ""
+  },
+  "2:2:1:4": {
+   "he": "<b>צנונות.</b> צנון:",
+   "h": "e5e29833",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Radishes.</b> – Radish.",
+   "note": ""
+  },
+  "2:2:1:5": {
+   "he": "<b>שמן דגים.</b> מקרבי דגים שנימוחו:",
+   "h": "d917f6d6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Fish oil.</b> – From fish entrails that dissolved.",
+   "note": ""
+  },
+  "2:2:1:6": {
+   "he": "<b>פקועות.</b> דלעת מדברי:",
+   "h": "ed6f7118",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Pakku'ot</i>.</b> – A wild gourd.",
+   "note": ""
+  },
+  "2:2:1:7": {
+   "he": "<b>נפט.</b> מין שמן שריחו רע:",
+   "h": "1780a158",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Naphtha.</b> – A kind of oil whose smell is bad.",
+   "note": ""
+  },
+  "2:2:1:8": {
+   "he": "מתני' <b>אין מדליקין.</b> בו לעשות פתילה:",
+   "h": "c19ae227",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One may not light.</b> – With it, to make a wick.",
+   "note": ""
+  },
+  "2:2:2:1": {
+   "he": "גמ' <b>הא.</b> בכל השאר דתני לעיל במתני' מותר להדליק בהן בי\"ט חוץ משמן שריפה:",
+   "h": "efe576f8",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>But.</b> – With all the others taught above in the Mishnah it is permitted to light on a festival day, except oil for burning.",
+   "note": ""
+  },
+  "2:2:3:1": {
+   "he": "<b>מה בין עיטרן מה בין קרבי דגים.</b> דקס\"ד דעיטרן אסור דגזרינן אטו זפת עב שזב תחלה שאינו נמשך אחר הפתילה וקשיא לי' א\"כ אף בקרבי דגים נגזר אטו קרבי דגים שאינן נימוחים א\"נ קרבי דגים נמי ריחן רע:",
+   "h": "ca89300c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is the difference between <i>itran</i> and fish entrails?</b> – For he assumed that <i>itran</i> is forbidden because we decree on account of the thick pitch that flows first, which is not drawn after the wick. And it is difficult for him: if so, also with fish entrails let us decree on account of fish entrails that have not dissolved. Alternatively: fish entrails too have a bad smell.",
+   "note": ""
+  },
+  "2:2:3:2": {
+   "he": "<b>ומשני קרבי דגים כל זמן וכו'.</b> וטעמו מתוך שריחו רע שמא יניחנו ויצא ונר של שבת חובה וכיון דאין ריחו רע אלא לאחר שכבה ליכא למיחש למידי:",
+   "h": "69839aa0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: fish entrails, as long as, etc.</b> – And the reason is that since its smell is bad, perhaps he will leave it and go out, and the Sabbath lamp is an obligation. And since its smell is bad only after it has gone out, there is no concern about anything.",
+   "note": ""
+  },
+  "2:2:3:3": {
+   "he": "<b>שלא תאמר וכו'.</b> כלומר ועוד טעם אחר אית ביה דתני עיטרן במתני' לאשמועינן דאע\"ג דריחו רע אין בו איסור אלא שלא להדליק אבל א\"צ להרחיק ממנו ד\"א לק\"ש ולתפלה:",
+   "h": "47c303e1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That you should not say, etc.</b> – That is, and there is another reason why <i>itran</i> is taught in the Mishnah: to teach us that even though its smell is bad, there is no prohibition in it other than not to light [with it]; but one need not keep four cubits away from it for the recitation of the Shema and for prayer.",
+   "note": ""
+  },
+  "2:2:5:1": {
+   "he": "<b>ה\"ג לא כך ולא כך.</b> אלא נפט:",
+   "h": "ead28452",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Not this and not this.\"</b> – But naphtha.",
+   "note": ""
+  },
+  "2:2:5:2": {
+   "he": "<b>ה\"ג אלא מה שאסרו ראשונים.</b> והיינו שמנים דמתני' אין מדליקין צרי. שאינו בא מן הפרי אלא מן העץ ושרף בעלמא הוא וה\"ל כזפת ואינו נמשך:",
+   "h": "9f261c79",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"But what the early ones forbade.\"</b> – And that is the oils of the Mishnah. One may not light with balm, which does not come from the fruit but from the tree, and it is mere resin, and it is like pitch and is not drawn [after the wick].",
+   "note": ""
+  }
+ },
+ "review": {}
+}

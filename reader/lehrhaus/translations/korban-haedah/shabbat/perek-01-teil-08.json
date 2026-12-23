@@ -1,0 +1,806 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 1,
+ "teil": 8,
+ "template": {
+  "stand": "d30381b1",
+  "created": "2026-12-23",
+  "halakhot": [
+   "1:8",
+   "1:9",
+   "1:10",
+   "1:11"
+  ],
+  "comments": 97,
+  "temple_notes": 2,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "1:8:1:1": {
+   "he": "מתני' <b>אין מוכרין לעכו\"ם ולא טוענין עמו.</b> על החמור:",
+   "h": "abba36b4",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One may not sell to a gentile, nor load with him.</b> – On the donkey.",
+   "note": ""
+  },
+  "1:8:1:2": {
+   "he": "<b>ולא מגביהין עליו.</b> משאו על כתיפו דנראה כמסייעו להוליך בשבת:",
+   "h": "951c9aa7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Nor lift onto him.</b> – His burden onto his shoulder, for it looks as though he helps him carry on Shabbat.",
+   "note": ""
+  },
+  "1:8:1:3": {
+   "he": "<b>אלא כדי שיגיע למקום קרוב.</b> כלומר שיהא המקום קרוב שיוליכנו מבעוד יום:",
+   "h": "f3dbc003",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Unless [there is time] for him to reach a nearby place.</b> – That is, that the place be near enough that he can carry it there while it is still day.",
+   "note": ""
+  },
+  "1:8:2:1": {
+   "he": "גמ' <b>מן חוטרא.</b> שם מקום:",
+   "h": "88cdf04b",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>From Ḥutra.</b> – The name of a place.",
+   "note": ""
+  },
+  "1:8:2:2": {
+   "he": "<b>עד שיגיע.</b> העכו\"ם לביתו מבעוד יום ואע\"ג דבדידיה קא טרח מחמירים ב\"ש דמיחליף בשלוחו:",
+   "h": "f6a40529",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Until he reaches.</b> – Until the gentile reaches his house while it is still day. And even though he is exerting himself for his own [affairs], Beit Shammai are strict, because he may be mistaken for his agent.",
+   "note": ""
+  },
+  "1:8:2:3": {
+   "he": "עד שהעכו\"ם מגיע לעיר אחרת שהוא דר שם שהרי יכול להניח שם בבית הסמוך לחומה:",
+   "h": "9416ba64",
+   "temple": "",
+   "note_required": false,
+   "en": "Until the gentile reaches another city where he lives; for he can put it down there in the house next to the wall.",
+   "note": ""
+  },
+  "1:8:2:4": {
+   "he": "<b>כדי שיצא מפתח ביתו.</b> של ישראל:",
+   "h": "7d7ca8da",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>[Time] for him to go out of the entrance of his house.</b> – Of the Jew.",
+   "note": ""
+  },
+  "1:8:2:5": {
+   "he": "<b>זו דברי ר\"י.</b> כך אמר ר\"י שר\"ע בא לפרש דברי ב\"ה:",
+   "h": "b804f782",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>These are the words of Rabbi Yehuda.</b> – So Rabbi Yehuda said: Rabbi Akiva came to explain the words of Beit Hillel.",
+   "note": ""
+  },
+  "1:8:2:6": {
+   "he": "<b>אין נותנין לעכו\"ם.</b> חפצים ע\"מ לצאת דעד כאן לא שרו ב\"ה אלא מע\"ש אבל בשבת אסור אלא אם כן שלא ע\"מ לצאת:",
+   "h": "431f07a4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One may not give to a gentile.</b> – Objects on condition that he go out; for Beit Hillel permitted only on Sabbath eve, but on Shabbat it is forbidden, unless [he gives] not on condition that he go out.",
+   "note": ""
+  },
+  "1:8:3:1": {
+   "he": "<b>בקיבולת.</b> שקצץ עמו בשכר כל מלאכתו דאין פסידא לישראל אם לא יעשה היום ועכו\"ם אדעתיה דנפשיה קעביד:",
+   "h": "57a7dd94",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>By contract.</b> – Where he fixed with him a price for all his work; for there is no loss to the Jew if he does not do it today, and the gentile is working for his own sake.",
+   "note": ""
+  },
+  "1:8:3:2": {
+   "he": "<b>אבל בשכיר יום.</b> דמקפיד ישראל על עשיית מלאכה אסור:",
+   "h": "742ed6ad",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But a day-laborer.</b> – Where the Jew is particular about the doing of the work: it is forbidden.",
+   "note": ""
+  },
+  "1:8:3:3": {
+   "he": "<b>אבל מחובר לקרקע.</b> כגון לסתת אבנים:",
+   "h": "466e9bf8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But attached to the ground.</b> – For example, to hew stones.",
+   "note": ""
+  },
+  "1:8:3:4": {
+   "he": "<b>אסור.</b> אפי' בקיבולת:",
+   "h": "19fd92b7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is forbidden.</b> – Even by contract.",
+   "note": ""
+  },
+  "1:8:3:5": {
+   "he": "<b>בעיר אחרת.</b> שנתן לעכו\"ם לעשות לו בעיר אחרת דליכא למיחש למראית עין:",
+   "h": "0499e210",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In another city.</b> – Where he gave [work] to a gentile to do for him in another city, for there is no concern about appearances.",
+   "note": ""
+  },
+  "1:8:3:6": {
+   "he": "<b>מהו בין כך וכו'.</b> מי אמרי' בין בתלוש בין במחובר או דלמא בין בשכיר בין בקיבולת:",
+   "h": "616b5fc9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is \"between this and that,\" etc.?</b> – Do we say: whether detached or attached? Or perhaps: whether a day-laborer or by contract?",
+   "note": ""
+  },
+  "1:8:3:7": {
+   "he": "<b>ובלבד בקיבולת.</b> אף בעיר אחרת לא שרי אלא בקיבולת:",
+   "h": "b73bd5c5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided that it is by contract.</b> – Even in another city it is permitted only by contract.",
+   "note": ""
+  },
+  "1:8:3:8": {
+   "he": "<b>בשבת.</b> הא דאמרן:",
+   "h": "a619ed60",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>On Shabbat.</b> – What we said.",
+   "note": ""
+  },
+  "1:8:3:9": {
+   "he": "<b>ובאבל.</b> שאסור ליתן לשכיר יום בימי אבלו:",
+   "h": "63a46176",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And for a mourner.</b> – That it is forbidden to give [work] to a day-laborer in the days of his mourning.",
+   "note": ""
+  },
+  "1:8:3:10": {
+   "he": "<b>ובעכו\"ם.</b> שאסור לישראל לשכור ביתו לעכו\"ם אם מכניס בו עכו\"ם מפני שנקרא על שמו:",
+   "h": "03d434cd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And for a gentile.</b> – That it is forbidden for a Jew to rent his house to a gentile if he brings idolatry into it, because it is called by his name.",
+   "note": ""
+  },
+  "1:8:4:1": {
+   "he": "<b>וב\"ה מתירין.</b> ברביעי בשבת:",
+   "h": "35b5e7d4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Beit Hillel permit.</b> – On the fourth day of the week.",
+   "note": ""
+  },
+  "1:8:4:2": {
+   "he": "<b>שלא נמצא כתב ידו.</b> שלא יוליכנו בשבת:",
+   "h": "0b0e94b9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That his handwriting should not be found.</b> – That he should not carry it on Shabbat.",
+   "note": ""
+  },
+  "1:8:5:1": {
+   "he": "<b>ואין מפרישין.</b> מן יבשה לים:",
+   "h": "7c2a7cfd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one may not set out.</b> – From dry land to sea.",
+   "note": ""
+  },
+  "1:8:5:2": {
+   "he": "<b>ואם היה דבר של סכנה כגון מצור לצידן.</b> נראה שגזרו שלא ישבות ישראל בצור ולא היה להם מקום בטוח בין צור לצידון והיו מוכרחין לילך בספינה מצור לצידון שישבתו שם:",
+   "h": "f2f4bf91",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if it was a matter of danger, such as from Tyre to Sidon.</b> – It seems that they decreed that a Jew should not stay in Tyre over Shabbat, and they had no safe place between Tyre and Sidon, and they were forced to go by ship from Tyre to Sidon in order to spend Shabbat there.",
+   "note": ""
+  },
+  "1:8:6:1": {
+   "he": "<b>וביום הז' תסובו את העיר ז' פעמים.</b> הל\"ל וביום הז' תעשו כן שבע פעמים ולא קאמר אלא תסובו ש\"מ שביום השביעי לא היה יום מעשה ובי\"מ לא פי' כן והנ\"ל פירשתי:",
+   "h": "6adda4c4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And on the seventh day you shall go around the city seven times\" (Joshua 6:4).</b> – It should have said \"and on the seventh day you shall do so seven times\"; and it says only \"you shall go around.\" We learn from this that the seventh day was not a day of [doing] work. And some commentators did not explain so; and I have explained as seems [correct] to me.",
+   "note": ""
+  },
+  "1:9:1:1": {
+   "he": "מתני' <b>עם השמש.</b> בעוד החמה זורחת:",
+   "h": "4172d361",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>With the sun.</b> – While the sun is still shining.",
+   "note": ""
+  },
+  "1:9:1:2": {
+   "he": "<b>כלי לבן.</b> שהוא קשה לכבס וצריך ג' ימים ומחמירין על עצמו כב\"ש:",
+   "h": "d0fda28f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A white garment.</b> – Which is hard to launder and needs three days; and he is strict with himself like Beit Shammai.",
+   "note": ""
+  },
+  "1:9:1:3": {
+   "he": "<b>שטוענין.</b> את הזיתים בקורות בית הבד ואת הענבים בעגולי הגת. שלא היו בוצרין אותן בגלגל כמו שלנו אלא טוענין אותן בקורות כבידים והני דגת קרי עיגולין שהיו הדפין עבין עשוין כעיגולין ושוין שטוענין אותן בעוד יום והמשקה הולך וזב ממנו כל השבת:",
+   "h": "c1e610e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That one loads.</b> – The olives under the beams of the olive press and the grapes in the circles of the winepress. For they did not press them with a wheel as ours [do], but loaded them under heavy beams; and those of the winepress are called \"circles,\" for the boards were thick, made like circles. And they agree that one loads them while it is still day, and the liquid goes on flowing from it all Shabbat.",
+   "note": ""
+  },
+  "1:9:2:1": {
+   "he": "גמ' <b>עד איכן.</b> כמה יהיה לפני חשיכה ואב\"ה קאי דקאמרי עם השמש:",
+   "h": "dc69b629",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Until when?</b> – How long must it be before dark? And it refers to Beit Hillel, who say \"with the sun.\"",
+   "note": ""
+  },
+  "1:9:2:2": {
+   "he": "ייבא וכו' אתיא כמו דאמר ר\"י וכו' עד כדי הילוך ד' מיל שהוא בין השמשות ולפני כדי הילוך ד' מיל מותר ליתן:",
+   "h": "fbba5bfe",
+   "temple": "",
+   "note_required": false,
+   "en": "It comes as Rabbi Yoḥanan said, etc.: up to [the time of] walking four mil, which is twilight; and before [the time of] walking four mil it is permitted to give.",
+   "note": ""
+  },
+  "1:9:2:3": {
+   "he": "<b>וכא.</b> ל\"ג:",
+   "h": "594659a2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And here.</b> – We do not read [this].",
+   "note": ""
+  },
+  "1:9:2:4": {
+   "he": "ובא ומצאן עושין בו מלאכתו אסור ללבשן בשבת אם הביאן לו אחר כך אע\"ג שהוא בידו בקיבולת א\"נ בשאינו עושה בקיבולת. איירי:",
+   "h": "73d5cbb7",
+   "temple": "",
+   "note_required": false,
+   "en": "And he came and found them doing his work on it: it is forbidden to wear them on Shabbat if he brought them to him afterwards, even though [it is] in his hand by contract. Alternatively: it speaks of one who does not work by contract.",
+   "note": ""
+  },
+  "1:9:2:5": {
+   "he": "<b>ויאמר ליה.</b> וצריך שיאמר לעכו\"ם שלא יעבוד בו בשבת:",
+   "h": "5853da55",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he should say to him.</b> – And he must tell the gentile not to work on it on Shabbat.",
+   "note": ""
+  },
+  "1:9:2:6": {
+   "he": "<b>הדא דתימר.</b> שצריך לומר לעכו\"ם שלא יעבוד דוקא כשעושה העכו\"ם בחנם:",
+   "h": "51f7c75f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This that you say.</b> – That he must tell the gentile not to work – specifically when the gentile works for free.",
+   "note": ""
+  },
+  "1:9:2:7": {
+   "he": "<b>אבל בשכיר.</b> וקצץ בשביל עצמו הוא דקא עושה וא\"צ למחות בו:",
+   "h": "dc079590",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But a hired [worker].</b> – And he fixed [a price]: he works for his own sake, and one need not protest to him.",
+   "note": ""
+  },
+  "1:9:3:1": {
+   "he": "<b>הא צבועים.</b> אפי' בע\"ש מותר ליתן:",
+   "h": "41c08921",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But dyed ones.</b> – Even on Sabbath eve it is permitted to give.",
+   "note": ""
+  },
+  "1:9:3:2": {
+   "he": "<b>לפי דרכנו למדנו וכו'.</b> ונפקא מיניה לשכר כובס:",
+   "h": "6cc3f149",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From our way we learned, etc.</b> – And it has practical bearing on the wage of the launderer.",
+   "note": ""
+  },
+  "1:9:4:1": {
+   "he": "<b>כבר נעקרה כל טפה ממקומה.</b> וה\"ל כאלו נעשית כל המלאכה בע\"ש:",
+   "h": "4907fc4e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Each drop has already been uprooted from its place.</b> – And it is as if all the work had been done on Sabbath eve.",
+   "note": ""
+  },
+  "1:9:4:2": {
+   "he": "<b>מהו ליגע.</b> ביין שמושך ממנו בשבת דהא משקין שזבו נינהו:",
+   "h": "e42403d7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>May one touch?</b> – The wine that one draws from it on Shabbat, for they are liquids that flowed out.",
+   "note": ""
+  },
+  "1:9:4:3": {
+   "he": "<b>מתניתא.</b> ברייתא פליג על רבי יוסי בר חנינא דבפי' תני בה דאסור ליגע במושך:",
+   "h": "d6880f29",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A baraita.</b> – A baraita disputes Rabbi Yose bar Ḥanina, for it is taught in it explicitly that it is forbidden to touch what is drawn.",
+   "note": ""
+  },
+  "1:10:1:1": {
+   "he": "מתני' <b>חררה.</b> עוגת רצפים פוגאר\"ה בלע\"ז:",
+   "h": "fce119d9",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b><i>Ḥararah</i>.</b> – A cake baked on coals, <i>fogace</i> in the vernacular.",
+   "note": ""
+  },
+  "1:10:1:2": {
+   "he": "<b>יקרמו.</b> כמו קרום קורשטי\"ן בלע\"ז:",
+   "h": "f33f82f6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That they form a crust.</b> – Like a crust, <i>crouste</i> in the vernacular.",
+   "note": ""
+  },
+  "1:10:1:3": {
+   "he": "<b>התחתון.</b> מפרש בגמרא:",
+   "h": "8667afac",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The lower.</b> – It explains in the Gemara.",
+   "note": ""
+  },
+  "1:10:2:1": {
+   "he": "גמ' <b>שאינה קטומה.</b> שדרך לפזר אפר ע\"ג גחלים להפיג חומו שלא יוסיף הבל בשבת תבשיל שנתבשל כל צרכו לא חיישינן אם נתבשל והולך בשבת:",
+   "h": "0ce02f50",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>That is not banked.</b> – For the way is to scatter ashes on the coals to reduce their heat, so that it does not add heat on Shabbat. A dish that was cooked fully – we are not concerned if it continues to cook on Shabbat.",
+   "note": ""
+  },
+  "1:10:2:2": {
+   "he": "<b>בעי.</b> פריך:",
+   "h": "a7d94101",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He asked.</b> – He objects.",
+   "note": ""
+  },
+  "1:10:2:3": {
+   "he": "<b>מצטמק ורע לו.</b> מתמעט וכויץ לשון שדים צומקין ודוקא אלו כדתנן במתני' וזהו. שאר תבשילים דמצטמק ויפה לו אסור:",
+   "h": "42e37e53",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It shrinks and is harmed.</b> – It diminishes and shrivels, an expression like \"dry breasts\" (Hosea 9:14); and specifically these, as we learned in the Mishnah. And other dishes that shrink and are improved are forbidden.",
+   "note": ""
+  },
+  "1:10:2:4": {
+   "he": "<b>דלמא לא קאמרת אלא במים חמין.</b> שמצטמק ורע לו בכל ענין לכך התירו:",
+   "h": "3b2b9bf8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Perhaps you said it only about hot water.</b> – Which shrinks and is harmed in every case; therefore they permitted it.",
+   "note": ""
+  },
+  "1:10:2:5": {
+   "he": "<b>אסור לשהותן.</b> דקסבר לא שרו ב\"ה אלא להשהות חמין ותבשיל בגרוף וקטום אבל באינו קטו' בכל ענין אסו' וקשי' לי' מתני' דמשמע מיהת לאח' שצלו כל צרכו מותר להשהותן על הגחלי':",
+   "h": "972ea66b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is forbidden to leave them.</b> – For he holds that Beit Hillel permitted only leaving hot water and a dish on a [stove that is] swept or banked; but on one that is not banked it is forbidden in every case. And our Mishnah is difficult for him, which implies at least that after it has been roasted fully it is permitted to leave them on the coals.",
+   "note": ""
+  },
+  "1:10:2:6": {
+   "he": "<b>תבשיל בשר שור.</b> רבותא קמ\"ל אפילו בשר שור שצריך בשול רב:",
+   "h": "51b3f061",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A dish of ox meat.</b> – It teaches us a novelty: even ox meat, which needs much cooking.",
+   "note": ""
+  },
+  "1:10:2:7": {
+   "he": "<b>ותייא כיי.</b> פי' ואתיא כי האי:",
+   "h": "6c0db2d6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it comes like this.</b> – Explanation: and it comes like this.",
+   "note": ""
+  },
+  "1:10:2:8": {
+   "he": "<b>כמאכל בן דרוסאי.</b> לסטים היה ומבשל בישולו שליש:",
+   "h": "6cd6021a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like the food of Ben Drosai.</b> – He was a bandit, and cooked his food a third.",
+   "note": ""
+  },
+  "1:10:2:9": {
+   "he": "<b>השופת.</b> המעמיד:",
+   "h": "199dfc0e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who sets [a pot].</b> – One who places [it].",
+   "note": ""
+  },
+  "1:10:2:10": {
+   "he": "<b>מתרין בו.</b> שיקחנה מע\"ג גחלים:",
+   "h": "a71b5abd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They warn him.</b> – That he should take it off the coals.",
+   "note": ""
+  },
+  "1:10:2:11": {
+   "he": "<b>ה\"ג כשיתבשל כמאכל בן דרוסאי חייב.</b> דהוה כאלו גמר בישולו:",
+   "h": "5e8fd194",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"When it is cooked like the food of Ben Drosai, he is liable.\"</b> – For it is as if its cooking were completed.",
+   "note": ""
+  },
+  "1:10:2:12": {
+   "he": "<b>בעי.</b> פריך:",
+   "h": "a7d94101",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He asked.</b> – He objects.",
+   "note": ""
+  },
+  "1:10:2:13": {
+   "he": "<b>לשהות.</b> חמין ע\"ג כירה שאינה קטומה אמרי' לעיל דאסור:",
+   "h": "984cf469",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To leave.</b> – Hot water on a stove that is not banked – we said above that it is forbidden.",
+   "note": ""
+  },
+  "1:10:2:14": {
+   "he": "<b>ולהחזיר מותר.</b> בתמיה:",
+   "h": "8ab2e2f4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And to return it is permitted?</b> – In astonishment.",
+   "note": ""
+  },
+  "1:10:2:15": {
+   "he": "<b>דלמא לא קאמרת.</b> דמותר להחזיר אלא בפסח דבני חבורה זריזין הן:",
+   "h": "6442bc44",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Perhaps you said it only.</b> – That it is permitted to return, only regarding the Pesaḥ, for the members of a group are careful.",
+   "note": ""
+  },
+  "1:10:2:16": {
+   "he": "<b>אתא רבי אחא וכו'.</b> ואמר בפי' דלא נאמרו הדברים אלא גבי פסח:",
+   "h": "e96e4e62",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Aḥa came, etc.</b> – And said explicitly that the words were said only regarding the Pesaḥ.",
+   "note": ""
+  },
+  "1:10:3:1": {
+   "he": "<b>זריזות הן וכו'.</b> כלומר לכך סגי בפת בקרימת פנים שזריזין הן הנשים בו יותר מן התבשיל לאפותו מבעוד יום ומלתא דלא שכיחא הוא להמתין עד הערב ומילתא דלא שכיחא לא גזרו רבנן:",
+   "h": "daf9397e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They are careful, etc.</b> – That is, therefore with bread a crust on its face suffices, for the women are more careful with it than with a dish, to bake it while it is still day; and waiting until evening is something uncommon, and for something uncommon the Rabbis did not decree.",
+   "note": ""
+  },
+  "1:10:3:2": {
+   "he": "<b>ופריך מה בין פת לתבשיל.</b> דפת לא שכיחא ותבשיל. שכיחא:",
+   "h": "52a647e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: what is the difference between bread and a dish?</b> – That bread is uncommon and a dish is common.",
+   "note": ""
+  },
+  "1:10:3:3": {
+   "he": "<b>תבשיל דרכו לאכול רותח.</b> לכך שכיח להמתין עד סמוך לערב א\"נ טעמא אחרינא קאמר דתבשיל כיון דדרכו לאכול רותח גזרו בו דלמא אתי לחתויי:",
+   "h": "dccc5451",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A dish – its way is to be eaten hot.</b> – Therefore it is common to wait until close to evening. Alternatively, he states another reason: a dish, since its way is to be eaten hot, they decreed concerning it lest he come to rake the coals.",
+   "note": ""
+  },
+  "1:10:3:4": {
+   "he": "<b>חמתה.</b> חולי המחמם הגוף בצידה שוכן אצלו כלומר מיד כשאוכל פת חמה יבוא עליו החולי ההוא והוא מין קדחת:",
+   "h": "dc361ffb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Its fever.</b> – An illness that heats the body dwells beside it; that is, immediately when he eats hot bread that illness will come upon him, and it is a kind of fever.",
+   "note": ""
+  },
+  "1:10:3:5": {
+   "he": "<b>צירעה.</b> מי שעוקצו צירעה רפואתו לאכול צונן:",
+   "h": "ca795313",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A hornet.</b> – One whom a hornet stings, his remedy is to eat something cold.",
+   "note": ""
+  },
+  "1:10:3:6": {
+   "he": "<b>עקרב.</b> לעקיצת עקרב רפואתו חמין:",
+   "h": "f478086e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A scorpion.</b> – For the sting of a scorpion the remedy is hot things.",
+   "note": ""
+  },
+  "1:10:3:7": {
+   "he": "<b>מאן דמיחלף.</b> ועושה רפואה חמה לצירעה או צונן לעקרב סכנה:",
+   "h": "0aa065c6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who reverses.</b> – And makes a hot remedy for a hornet or a cold one for a scorpion – it is dangerous.",
+   "note": ""
+  },
+  "1:10:4:1": {
+   "he": "<b>מודה ר\"א.</b> אע\"ג שהוא מיקל כאן וסובר דבקרימה כל דהוא סגי מודה בלחם פנים שאינן קרוין לחם עד שיקרמו גם מלמעלה:",
+   "h": "d24b07c8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Eliezer agrees.</b> – Even though he is lenient here and holds that any crust at all suffices, he agrees regarding the showbread (<i>leḥem ha-panim</i>), that they are not called bread until they form a crust also on top.",
+   "note": "The showbread was twelve loaves set out every Sabbath on the golden Table in the Sanctuary of the Tabernacle and the Temple, in two rows of six (Leviticus 24:5–9). They were baked on Sabbath eve, because their baking does not override the Sabbath (Mishnah Menaḥot 11:2). Each week the priests replaced the old loaves with new ones, and the old ones were eaten by the priests. The Torah calls them \"bread\" (<i>leḥem</i>), and Rabbi Eliezer holds that a loaf counts as bread only once it has formed a crust on its upper side as well. Here, then, he is stricter than for ordinary baking left in the oven on Sabbath eve."
+  },
+  "1:11:1:1": {
+   "he": "מתני' <b>משלשלין את הפסח כו'.</b> והוא נצלה והולך משתחשך ואע\"ג דבעלמא אין צולין כדאמרן הכא שרי דבני חבורה זריזין הן ומדכרי אהדדי ולא אתי לחתויי בגחלים:",
+   "h": "5413323e",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Mishnah: <b>One lowers the Pesaḥ, etc.</b> – And it goes on roasting after dark. And even though in general one does not roast, as we said, here it is permitted, for the members of a group are careful and remind one another, and will not come to rake the coals.",
+   "note": "The Pesaḥ offering was slaughtered in the Temple courtyard on the afternoon of the fourteenth of Nisan and had to be eaten roasted, \"not raw, nor boiled at all in water, but roasted with fire\" (Exodus 12:8–9). When the fourteenth fell on a Friday, the members of each group lowered the whole lamb on its spit into the roasting oven just before Shabbat and let it roast through the night. The Mishnah allows this although other roasting must be finished before dark, because the group that has registered for one Pesaḥ is attentive and its members remind one another not to stir the coals."
+  },
+  "1:11:1:2": {
+   "he": "<b>ומאחיזין את האור.</b> מעט מעט בעצים של מדורות בית המוקד שהיתה בעזרה והיא מתבער' והולכת משתחשך ולא חיישינן שמא יהיו הכהני' צריכי' להבעיר' משתחשך:",
+   "h": "708ee8fa",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>And one lets the fire take hold.</b> – Little by little, in the wood of the pyres of the Chamber of the Hearth (<i>Beit ha-Moked</i>), which was in the Temple courtyard, and it goes on burning after dark; and we are not concerned lest the priests need to kindle it after dark.",
+   "note": "The fire in question was the fire in the Chamber of the Hearth in the Second Temple, a large domed building on the north side of the courtyard where the priests on watch spent the night (Mishnah Middot 1:6–9; Tamid 1:1). On Sabbath eve it was lit while it was still day and the fire spread through the wood by itself during the night. In the Temple there is no concern that the priests would stoke it after dark, because priests are careful and in any case \"there is no rabbinic prohibition in the Temple.\" Outside the Temple, in the provinces (<i>gevulin</i>), the fire must have taken hold of most of the wood before Shabbat."
+  },
+  "1:11:1:3": {
+   "he": "<b>בית המוקד.</b> לשכה היה שהכהני' מתחממים שם במדורת אש הנסקת בה תמיד מפני שמהלכים יחפים ע\"ג רצפת שיש בעזרה וכדתניא בזבחים הואיל ורצפה מקדשת דכתיב ביום ההוא קדש המלך את תוך החצר וכלי שרת מקדשין מה כלי שרת לא יהא דבר חוצץ בינו לבין כלי שרת אף רצפה לא יהא דבר חוצץ בינו לבין הרצפה:",
+   "h": "1f0216f4",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>The Chamber of the Hearth.</b> – It was a chamber where the priests warmed themselves at a fire that was always lit there, because they walk barefoot on the marble floor of the courtyard. And as it is taught in Zevaḥim: since the floor sanctifies, for it is written \"On that day the king consecrated the middle of the court\" (1 Kings 8:64), and the service vessels sanctify – just as with service vessels nothing may interpose between him and the service vessel, so with the floor nothing may interpose between him and the floor.",
+   "note": "The priests performed the whole service barefoot, as Moses removed his shoes at the burning bush (Exodus 3:5). The Bavli (Zevaḥim 24a) derives this from the floor of the courtyard: Solomon \"consecrated the middle of the court\" (1 Kings 8:64), so the floor counts like a service vessel, and nothing may come between the priest and it. Since the priests walked on the cold stone all day and much of the night, the fire in the Chamber of the Hearth burned continually so that they could warm themselves. The Mishnah lets it be kindled before Shabbat even though it burned through the Sabbath."
+  },
+  "1:11:1:4": {
+   "he": "<b>ובגבולין.</b> צריך להבעיר מדורתן מבעוד יום כדי שתאחוז האש ברובו:",
+   "h": "22e0de14",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And in the provinces.</b> – They must kindle their pyre while it is still day, so that the fire takes hold of most of it.",
+   "note": ""
+  },
+  "1:11:1:5": {
+   "he": "<b>ר\"י אומר.</b> אם היתה מדורת פחמין אין צריך להאחיז בהן האור אלא כל שהוא והיא דולקת והולכת דאין דרכה להיות כבה והולכת ואין צריך לחתו' בהן:",
+   "h": "f66144ac",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Yehuda says.</b> – If it was a pyre of charcoal, one need not let the fire take hold of it more than a little, and it goes on burning; for its way is not to go out, and one need not rake it.",
+   "note": ""
+  },
+  "1:11:2:1": {
+   "he": "גמ' <b>תמן תנינן.</b> פסחים פ\"ה:",
+   "h": "8831106f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Gemara: <b>There we learned.</b> – Pesaḥim chapter five.",
+   "note": ""
+  },
+  "1:11:2:2": {
+   "he": "<b>חשיכה.</b> מוצאי שבת יצאו וצלו את פסחיהן אבל בשבת לא:",
+   "h": "14876b04",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>When it became dark.</b> – At the end of Shabbat they went out and roasted their Pesaḥ offerings, but not on Shabbat.",
+   "note": ""
+  },
+  "1:11:2:3": {
+   "he": "<b>ואת אמרת הכין.</b> שצלייתו דוחה את השבת שהרי משלשלין עם חשיכה ומפרש עם חשיכה היינו בחשיכה א\"נ סלקא דעתיה דבפסח לא גזרו דלמא אתו לחתויי דהיכא דא\"א אפילו לכתחילה שרי:",
+   "h": "6d2a4808",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And you say so?</b> – That its roasting overrides the Sabbath, since one lowers [it] \"with darkness\"; and he explains \"with darkness\" as \"in darkness.\" Alternatively, he assumed that regarding the Pesaḥ they did not decree lest he come to rake the coals; for where it is impossible [otherwise], it is permitted even in the first place.",
+   "note": ""
+  },
+  "1:11:2:4": {
+   "he": "<b>זריזים הן.</b> ולא אתו לחתויי והא דקאמר משלשלין היינו להחזירו:",
+   "h": "0847657b",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>They are careful.</b> – And will not come to rake the coals; and what it says, \"one lowers,\" means to return it.",
+   "note": ""
+  },
+  "1:11:3:1": {
+   "he": "<b>מחזירו את שלם.</b> שעדיין לכל בני חבורה חלק בו אבל מחותך לא:",
+   "h": "5d6f7265",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He returns a whole one.</b> – For all the members of the group still have a share in it; but a cut one, no.",
+   "note": ""
+  },
+  "1:11:3:2": {
+   "he": "<b>מפני הפסול.</b> כדי שלא יבוא הפסח לידי פסול אסור להחזיר אפי' שלם:",
+   "h": "5fbb602b",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Because of disqualification.</b> – So that the Pesaḥ should not come to disqualification, it is forbidden to return even a whole one.",
+   "note": ""
+  },
+  "1:11:3:3": {
+   "he": "<b>ויאות.</b> שפיר קאמר ר\"ש מפני פסולו שיש פסול כשאתה מתיר להחזיר הפסח לעולם אפילו לא נצלה כל צרכו:",
+   "h": "aa70f379",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And it is well.</b> – Rabbi Shimon said well, \"because of its disqualification,\" for there is a disqualification when you permit returning the Pesaḥ at all times, even if it was not roasted fully.",
+   "note": ""
+  },
+  "1:11:3:4": {
+   "he": "<b>לאוכלו.</b> אם לא נצלה כל צרכו אסור לאוכלו משום נא:",
+   "h": "453044ca",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>To eat it.</b> – If it was not roasted fully, it is forbidden to eat it, because of \"raw\" (Exodus 12:9).",
+   "note": ""
+  },
+  "1:11:3:5": {
+   "he": "<b>מתוך שאתה אומר וכו'.</b> ואם נתיר לו להחזיר יסמוך על זה ועי\"כ לא יצלה כל צרכו מבע\"י נמצא מביא לידי פסול ומתוך שאתה אומר וכו' אבל מתוך שאתה אוסר לו להחזיר יהא זהיר ולא יבוא לידי פסול:",
+   "h": "c6a97edc",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Since you say, etc.</b> – And if we permit him to return it, he will rely on this, and therefore he will not roast it fully while it is still day; it turns out that he brings it to disqualification. \"And since you say,\" etc. – but since you forbid him to return it, he will be careful and will not come to disqualification.",
+   "note": ""
+  },
+  "1:11:3:6": {
+   "he": "<b>מהו.</b> להחזיר ולחממו אצל האש לאחר שכבר נצלה כל צרכו ולא יחם לו מתרגמינן ולא שחין ליה:",
+   "h": "9db19832",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>What [is the law]?</b> – To return it and warm it by the fire after it has already been roasted fully. \"And he shall not be warm\" (1 Kings 1:1) is rendered in the Targum \"and it shall not be warm for him.\"",
+   "note": ""
+  },
+  "1:11:4:1": {
+   "he": "<b>מדורה.</b> לשון היסק:",
+   "h": "414f7501",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>A pyre.</b> – An expression of fuel.",
+   "note": ""
+  },
+  "1:11:4:2": {
+   "he": "<b>כל שהן.</b> אין צריכין רוב:",
+   "h": "44a06396",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Any amount.</b> – They do not need most [to have caught].",
+   "note": ""
+  },
+  "1:11:4:3": {
+   "he": "<b>גלעינין.</b> כמו גרעינין:",
+   "h": "9efeb93a",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Pits (<i>gal'inin</i>).</b> – Like <i>gar'inin</i>.",
+   "note": ""
+  },
+  "1:11:5:1": {
+   "he": "<b>חותל.</b> הוא סל שעושין מלולבין שנותנים בו התאנים:",
+   "h": "6519bbbd",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>A <i>ḥotal</i>.</b> – It is a basket made from palm shoots, in which they put figs.",
+   "note": ""
+  },
+  "1:11:5:2": {
+   "he": "<b>אם מכונסות.</b> שהגרעינין מונחים במקום אחד:",
+   "h": "b6d8b69a",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>If they are gathered.</b> – That the pits lie in one place.",
+   "note": ""
+  },
+  "1:11:5:3": {
+   "he": "<b>ברוב כל פרידה.</b> כל גרעין וגרעין:",
+   "h": "35a57cba",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>In most of each piece.</b> – Each and every pit.",
+   "note": ""
+  },
+  "1:11:5:4": {
+   "he": "<b>ופריך ומה ופליג.</b> הא סותר דברי עצמו שאמר בחותל מלא גרעינין סגי בכל שהוא:",
+   "h": "2b97e544",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And he objects: and how does he disagree?</b> – But he contradicts his own words, for he said that with a <i>ḥotal</i> full of pits any amount suffices.",
+   "note": ""
+  },
+  "1:11:5:5": {
+   "he": "<b>ומשני כאן בבריאות.</b> שהיו הגרעינים טובות סגי בכל שהוא:",
+   "h": "9096d9bc",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And he answers: here with healthy ones.</b> – Where the pits were good, any amount suffices.",
+   "note": ""
+  },
+  "1:11:5:6": {
+   "he": "<b>כאן בתשות.</b> שהן רעות ברובו ויש לפרש בהיפך בבריאות שעדיין יש בהן לחו' הרבה בעינן רוב בתשות שאין בהן לחות בכל שהן סגי:",
+   "h": "946a78d2",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>There with weak ones.</b> – Which are poor: [it needs] most of it. And one may explain the reverse: with healthy ones, which still have much moisture, we require most; with weak ones, which have no moisture, any amount suffices.",
+   "note": ""
+  },
+  "1:11:6:1": {
+   "he": "<b>חריות.</b> הם ענפי דקלים:",
+   "h": "046832bf",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Palm branches (<i>ḥariyot</i>).</b> – They are branches of date palms.",
+   "note": ""
+  },
+  "1:11:6:2": {
+   "he": "<b>מותר.</b> שהן דולקים והולכים ואינן כבין:",
+   "h": "c5955d50",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>It is permitted.</b> – For they go on burning and do not go out.",
+   "note": ""
+  },
+  "1:11:7:1": {
+   "he": "<b>ה\"ג קורה ברוב הקיפה א\"נ ה\"ג ברוב' אר\"ה וכו' ברוב הקיפה.</b> ואמתני' קאי:",
+   "h": "e90b741f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>So we read: \"A beam – in most of its circumference\"; alternatively, so we read: \"in most of it; Rav Huna said,\" etc., \"in most of its circumference.\"</b> – And it refers to the Mishnah.",
+   "note": ""
+  },
+  "1:11:7:2": {
+   "he": "<b>ממקום אחד.</b> של הקורה סגי ברוב הקיפה או בכל אורך הקורה בעינן רוב היקף לישנא אחרינא רוב עביו שיכנס האור בתוך עביו עד רובו רוב היקפו מבחוץ ועיקר:",
+   "h": "875f14d2",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>From one place.</b> – Of the beam: does most of its circumference suffice, or do we require most of the circumference along the whole length of the beam? Another version: most of its thickness, that the fire should enter into its thickness up to most of it; most of its circumference, from the outside. And this is the main one.",
+   "note": ""
+  },
+  "1:11:7:3": {
+   "he": "<b>עד שתפסול מלעשות מלאכה.</b> והיינו בכל הקורה:",
+   "h": "f1adcea7",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Until it becomes unfit for doing work.</b> – And that is in the whole beam.",
+   "note": ""
+  },
+  "1:11:8:1": {
+   "he": "<b>כיני מתני'.</b> כן היא מתניתין רי\"א אף בפחמין כל שהן דלא פליג ר\"י את\"ק אלא מוסיף על דבריו ובגבולין איירי ר\"י:",
+   "h": "2a51643f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>So is the Mishnah.</b> – So is the Mishnah: \"Rabbi Yehuda says: even with charcoal, any amount\"; for Rabbi Yehuda does not disagree with the first Tanna but adds to his words, and Rabbi Yehuda speaks of the provinces.",
+   "note": ""
+  },
+  "1:11:8:2": {
+   "he": "הדרן עלך יציאות השבת",
+   "h": "67cadd3c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "We shall return to you, [chapter] \"The goings-out of the Sabbath.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}

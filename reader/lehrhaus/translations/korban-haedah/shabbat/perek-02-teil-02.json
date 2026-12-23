@@ -1,0 +1,604 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 2,
+ "teil": 2,
+ "template": {
+  "stand": "452e3421",
+  "created": "2026-12-23",
+  "halakhot": [
+   "2:3",
+   "2:4"
+  ],
+  "comments": 72,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "2:3:1:1": {
+   "he": "<b>אלא פשתן.</b> דאיקרי עץ דכתיב ותטמנם בפשתי עץ:",
+   "h": "57bd7442",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Except flax.</b> – Which is called \"tree,\" as it is written, \"and she hid them under the stalks of flax of the tree\" (Joshua 2:6).",
+   "note": ""
+  },
+  "2:3:1:2": {
+   "he": "<b>אינו מטמא טומאת אוהלים.</b> אם עשה מהן אהל וחיברו לקרקע והמת תחתיו הוי כשאר בית וא\"צ להטביל האהל עצמו דלא קבל טומאה אלא כלים שתחתיו:",
+   "h": "85bc15a9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Does not become impure with tent-impurity.</b> – If he made a tent of them and attached it to the ground, and the corpse is under it, it is like any other house, and one need not immerse the tent itself, for it did not receive impurity; only the vessels under it [did].",
+   "note": ""
+  },
+  "2:3:1:3": {
+   "he": "<b>אלא פשתן.</b> שאף האהל טמא כדכתיב והזה על האהל ובפשתן משתעי קרא:",
+   "h": "802d19ba",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Except flax.</b> – That the tent too is impure, as it is written, \"and he shall sprinkle on the tent\" (Numbers 19:18); and the verse speaks of flax.",
+   "note": ""
+  },
+  "2:3:1:4": {
+   "he": "<b>שקיפלה.</b> כמו שגדלין פתילות:",
+   "h": "8730cb05",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That he folded.</b> – As one twists wicks.",
+   "note": ""
+  },
+  "2:3:1:5": {
+   "he": "<b>הבהבה.</b> על השלהבת כדי שתהא מחורכת ותדליק יפה:",
+   "h": "3a1af2d0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Singed it.</b> – Over the flame, so that it should be charred and light well.",
+   "note": ""
+  },
+  "2:3:1:6": {
+   "he": "<b>טמאה היא.</b> דבגד כלי הוא ומקבל טומאה אם היה שלש על שלש דקפול אין מבטלה מתורת בגד הואיל ולא הבהבה:",
+   "h": "622ade84",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is impure.</b> – For a garment is a vessel and receives impurity if it was three by three; for folding does not remove it from the status of a garment, since he did not singe it.",
+   "note": ""
+  },
+  "2:3:1:7": {
+   "he": "<b>אין מדליקין בה.</b> כדמפרש טעמא בגמרא:",
+   "h": "fb00fe5e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One may not light with it.</b> – As the reason is explained in the Gemara.",
+   "note": ""
+  },
+  "2:3:2:1": {
+   "he": "גמ' <b>שאין לך עושה שלהבת.</b> שיעלה למעלה אלא פתילות של פשתן:",
+   "h": "4473941a",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>For there is nothing that makes a flame.</b> – That rises upward, except wicks of flax.",
+   "note": ""
+  },
+  "2:3:2:2": {
+   "he": "<b>ואין בו משום שלש על שלש.</b> לקבל טומאה בשלש אצבעות:",
+   "h": "a52839fc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is not subject to [the law of] three by three.</b> – To receive impurity at three fingerbreadths.",
+   "note": ""
+  },
+  "2:3:2:3": {
+   "he": "<b>ומסככין בו.</b> סוכה הואיל ואינו מקבל טומאה דאין מסככין בדבר המקבל טומאה:",
+   "h": "82c2ba47",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one roofs with it.</b> – A sukkah, since it does not receive impurity; for one does not roof with something that receives impurity.",
+   "note": ""
+  },
+  "2:3:2:4": {
+   "he": "<b>חוץ מפשתן.</b> דילפינן מדכתיב ותטמנם בפשתי עץ ש\"מ דמיקרי עץ ומקבל טומאת נגעים כמפורש בקרא:",
+   "h": "29452b34",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Except flax.</b> – For we learn from what is written, \"and she hid them under the stalks of flax of the tree,\" that it is called \"tree,\" and it receives the impurity of plagues, as is explicit in the verse.",
+   "note": ""
+  },
+  "2:3:2:5": {
+   "he": "<b>דתנינן.</b> בפ' כ\"ח מכלים:",
+   "h": "c137bd73",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For we learned.</b> – In chapter twenty-eight of Kelim.",
+   "note": ""
+  },
+  "2:3:2:6": {
+   "he": "<b>העבין.</b> בגדים העבים כגון הלבדין:",
+   "h": "30f73583",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The coarse.</b> – Coarse garments, such as felts.",
+   "note": ""
+  },
+  "2:3:2:7": {
+   "he": "<b>והרכים.</b> בגדים שהם דקים ביותר:",
+   "h": "a9a486d3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the soft.</b> – Garments that are very fine.",
+   "note": ""
+  },
+  "2:3:2:8": {
+   "he": "<b>אין בהן משום שלש על שלש.</b> עד שיהא בהן שלשה:",
+   "h": "64de8457",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They are not subject to three by three.</b> – Until they have three [handbreadths].",
+   "note": ""
+  },
+  "2:3:2:9": {
+   "he": "<b>מן המשכן למדו.</b> דפשתן איקרי אוהל. וכתיב פארי פשתן וגומר וכתיב ואת פארי המגבעות שש:",
+   "h": "3581fff7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From the Tabernacle they learned.</b> – That linen is called a tent. And it is written, \"linen turbans,\" etc. (Ezekiel 44:18), and it is written, \"and the ornamented turbans of fine linen (<i>shesh</i>)\" (Exodus 39:28).",
+   "note": "The priests in the Tabernacle and the Temple wore four garments: tunic, breeches, belt and turban, and the High Priest wore four more (Exodus 28; 39:27–29). The tunic, breeches and turban were of <i>shesh</i>, and Ezekiel, describing the priests in the future Temple, says they will wear linen turbans and linen breeches, with no wool on them (Ezekiel 44:17–18). Comparing the verses shows that <i>shesh</i> is linen. The ten inner curtains that formed the \"tent\" of the Tabernacle were also <i>shesh</i> (Exodus 26:1), so linen is the material of a \"tent\" in the laws of corpse-impurity, which are derived from the Tabernacle."
+  },
+  "2:3:2:10": {
+   "he": "<b>את למד שש.</b> האמור ביריעות משש האמור במגבעות:",
+   "h": "a3022227",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>You learn <i>shesh</i>.</b> – That is said of the curtains, from the <i>shesh</i> that is said of the turbans.",
+   "note": ""
+  },
+  "2:3:2:11": {
+   "he": "<b>ושש.</b> האמור במגבעות ילפינן מפארי האמור בהן עצמן. ופארי האמור במגבעות ילפינן מפארי פשתן דכתיב ביחזקאל דאיירי במגבעות כדכתיב יהיו על ראשם:",
+   "h": "194e2151",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And <i>shesh</i>.</b> – That is said of the turbans we learn from \"ornaments\" said of them themselves; and \"ornaments\" said of the turbans we learn from \"linen turbans (<i>pa'arei</i>)\" written in Ezekiel, which speaks of turbans, as it is written, \"they shall be on their heads.\"",
+   "note": ""
+  },
+  "2:3:3:1": {
+   "he": "<b>מהו לעשות וכו'.</b> כלומר עם עשה אוהל מעור בהמה טמאה אי איקרי אוהל:",
+   "h": "14bb431d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>May one make, etc.?</b> – That is, if he made a tent of the hide of an impure animal, is it called a tent?",
+   "note": ""
+  },
+  "2:3:3:2": {
+   "he": "<b>ופריך והכתיב ועורת תחשים מלמעלה.</b> כלומר מאי קמיבעיא ליה הרי ממשכן יליף ובמשכן כתיב עורות תחשים ותחשים מין חיה טמאה הן:",
+   "h": "a03b8814",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: but it is written, \"and taḥash skins above\" (Exodus 26:14).</b> – That is, what is he asking? He learns from the Tabernacle, and in the Tabernacle \"taḥash skins\" are written, and <i>teḥashim</i> are a species of impure wild animal.",
+   "note": ""
+  },
+  "2:3:3:3": {
+   "he": "<b>ומשני ר' יהודה ור\"נ ורבנן.</b> פליגו אי תחשים חיה טמאה או לא:",
+   "h": "f8965aba",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: Rabbi Yehuda and Rabbi Neḥemiah and the Rabbis.</b> – Disagree whether <i>teḥashim</i> are an impure wild animal or not.",
+   "note": ""
+  },
+  "2:3:3:4": {
+   "he": "<b>טיינון.</b> עורות אילים צבועים היו עורות תחשים ונקראים תחשים על שם צבע שדומין לתחשים:",
+   "h": "6a9924ca",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Tayanon</i>.</b> – The taḥash skins were dyed rams' skins, and they are called <i>teḥashim</i> because of the color, which resembles <i>teḥashim</i>.",
+   "note": ""
+  },
+  "2:3:3:5": {
+   "he": "<b>גלקטינין.</b> שם צבע:",
+   "h": "c11db497",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Galaktinin</i>.</b> – The name of a color.",
+   "note": ""
+  },
+  "2:3:3:6": {
+   "he": "<b>וגדילה במדבר.</b> נתגדלה במדבר:",
+   "h": "c1134cdb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it grew in the wilderness.</b> – It grew up in the wilderness.",
+   "note": ""
+  },
+  "2:3:3:7": {
+   "he": "<b>ותייא.</b> ואתיא הא דאמרו רבנן כי האי דאמר רשב\"ל וכו':",
+   "h": "76c92231",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it comes.</b> – And this that the Rabbis said comes like what Resh Lakish said, etc.",
+   "note": ""
+  },
+  "2:3:3:8": {
+   "he": "<b>דחדא קרן.</b> קרן אחד היה לו לקרש:",
+   "h": "2b41f5f7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That had one horn.</b> – The <i>keresh</i> had one horn.",
+   "note": ""
+  },
+  "2:3:3:9": {
+   "he": "<b>ותיטב לה' וגו'.</b> ה\"ק דוד תהא תפלתי רצויה לפניך משור פר שהקריב אדם ומקרן ומפריס ומתחשים שבראת במדבר לצורך המשכן:",
+   "h": "29fb9f8f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And it shall please the Lord,\" etc. (Psalms 69:32).</b> – This is what David said: may my prayer be accepted before You more than an ox, a bull, that a person offers, and \"having a horn and hoofs\" – more than the taḥash that You created in the wilderness for the need of the Tabernacle.",
+   "note": "The verse in Psalms compares prayer with sacrifice: \"it shall please the Lord more than an ox, a bull having horns and hoofs.\" The Sages connect this to the first sacrifice, that of Adam, and the Yerushalmi notes the unusual singular <i>makrin</i>, \"having a horn.\" Rabbi Hoshaya understands it as one horn, and Korban HaEdah reads the verse as also alluding to the taḥash. On this view God created it in the wilderness only so that its hide could be the top covering of the Tabernacle (Exodus 26:14). Since it had one horn and was fit for that holy purpose, it must have been a pure animal."
+  },
+  "2:3:3:10": {
+   "he": "<b>מקרן כתב רחמנא.</b> ללמד על התחש:",
+   "h": "2266a5a8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Merciful One wrote <i>makrin</i>.</b> – To teach about the taḥash.",
+   "note": ""
+  },
+  "2:3:4:1": {
+   "he": "<b>תמן תנינן.</b> בכלים פכ\"ח:",
+   "h": "74ccfef5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – In Kelim chapter twenty-eight.",
+   "note": ""
+  },
+  "2:3:4:2": {
+   "he": "<b>פחות משלש על שלש.</b> דאלו שלש על שלש חשיב ולא בטיל ואע\"ג דקילי כגון סמרטוטין:",
+   "h": "91be09ab",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Less than three by three.</b> – For three by three is considered important and is not nullified, even though they are light things, such as rags.",
+   "note": ""
+  },
+  "2:3:4:3": {
+   "he": "<b>שהתקינו.</b> שהקצו לכך:",
+   "h": "a41f268d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That he prepared.</b> – That he designated for this.",
+   "note": ""
+  },
+  "2:3:4:4": {
+   "he": "<b>לפוק בו את המרחץ.</b> נקבים שהמים באים דרך שם למרחץ:",
+   "h": "c0ba4ee1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To stop up the bathhouse with it.</b> – The holes through which the water comes into the bathhouse.",
+   "note": ""
+  },
+  "2:3:4:5": {
+   "he": "<b>ולנער בהן את הקדירה.</b> לאחוז בהן שולי הקדירה. ולנער בתוך התמחוי:",
+   "h": "8cf89983",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And to shake the pot with them.</b> – To hold the bottom of the pot with them; and to shake inside the dish.",
+   "note": ""
+  },
+  "2:3:4:6": {
+   "he": "<b>בין מן המוכן.</b> לקמן מפרש:",
+   "h": "ff42f23a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whether from what is prepared.</b> – Below it explains.",
+   "note": ""
+  },
+  "2:3:4:7": {
+   "he": "<b>ה\"ג רי\"א בין מן המוכן וכו'.</b> בין שהכינה להניחה בתוך הבית לצורכי הבית:",
+   "h": "c95ccfc9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Rabbi Yehoshua says: whether from what is prepared,\" etc.</b> – Whether he prepared it to leave it in the house for the needs of the house.",
+   "note": ""
+  },
+  "2:3:4:8": {
+   "he": "<b>והתנן.</b> בפ' כ\"ז דכלים ר' ליעזר אומר אף וכו' דברישא תנן ג' על ג' שהשליכה באשפות טהורה וכו' חוץ משל ארגמן ושל זהורית טובה ר' אליעזר אומר אף מטלית חדשה כיוצא בהן פי' כמו ארגמן זהורית טובה שאין השלכת' מטהרה:",
+   "h": "dfad68a3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But we learned.</b> – In chapter twenty-seven of Kelim: \"Rabbi Eliezer says: also,\" etc. For in the first clause we learned: \"Three by three that he threw onto the rubbish heaps is pure,\" etc., \"except [cloth] of purple and of fine scarlet. Rabbi Eliezer says: also a new patch is like them.\" Explanation: like purple and fine scarlet, whose throwing does not purify it.",
+   "note": ""
+  },
+  "2:3:4:9": {
+   "he": "<b>ולית בר נש וכו'.</b> ואין אדם אומר אף או אפי' אלא א\"כ מודה בראשון וכיון דמודה במונח באשפה דטהור בשאר כל הבגדים ומתני' סתמא איירי אף בשאר בגדים א\"כ הדרא קושיא לדוכתי' מה בין מן המוכן וכו'. ומשני בין שהכינה לטלותה על הבגד. זה מן המוכן ועלה קאמר ר\"א דטמא אבל באשפה אף ר\"א מודה דטהור:",
+   "h": "44cc64b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And no person, etc.</b> – And a person does not say \"also\" or \"even\" unless he agrees with the first [statement]. And since he agrees that [cloth] lying on the rubbish heap is pure with all other garments, and the Mishnah speaks without qualification also of other garments, if so the difficulty returns to its place: what is the difference between \"from what is prepared,\" etc.? And he answers: whether he prepared it to hang it on the garment – this is \"from what is prepared,\" and about it Rabbi Eliezer says that it is impure; but on the rubbish heap even Rabbi Eliezer agrees that it is pure.",
+   "note": ""
+  },
+  "2:3:4:10": {
+   "he": "<b>הדא ילפא מן ההיא וההיא וכו'.</b> פי' ממתני' דהכא ילפי' על מתני' דכלים ומשם ילפינן על מתני' דהכא:",
+   "h": "75322c49",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This learns from that, and that, etc.</b> – Explanation: from the Mishnah here we learn about the Mishnah of Kelim, and from there we learn about the Mishnah here.",
+   "note": ""
+  },
+  "2:3:4:11": {
+   "he": "<b>דברי ר' ליעזר והוא שקיפלה.</b> אבל אי ביטל' מתורת בגד כגון שזרקה לאשפה הרי זו מבוטלת מטומאתה א\"נ אע\"פ שקיפלה טמאה שאין הקיפול מבטלה מתורת בגד:",
+   "h": "d4a4153e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The words of Rabbi Eliezer – and that is where he folded it.</b> – But if he removed it from the status of a garment, for example he threw it onto the rubbish heap, it is nullified from its impurity. Alternatively: even though he folded it, it is impure, for folding does not remove it from the status of a garment.",
+   "note": ""
+  },
+  "2:3:4:12": {
+   "he": "<b>אבל הכינה לטלותה.</b> אפי' ר\"ע מודה דטמאה דמתני' דהכא כשלא הכינה לטלותה:",
+   "h": "31ab90af",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But [if] he prepared it to hang it.</b> – Even Rabbi Akiva agrees that it is impure; for the Mishnah here [speaks of] where he did not prepare it to hang it.",
+   "note": ""
+  },
+  "2:3:5:1": {
+   "he": "<b>ומ\"ט דר\"א.</b> דאוסר בהדלקה:",
+   "h": "d17deb56",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And what is the reason of Rabbi Eliezer?</b> – Who forbids lighting.",
+   "note": ""
+  },
+  "2:3:5:2": {
+   "he": "<b>נעשה כמטהר כלים בשבת.</b> דע\"י הדלקה אזדא לה טומאתה:",
+   "h": "bb513bb7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He becomes like one who purifies vessels on Shabbat.</b> – For through the lighting its impurity departs.",
+   "note": ""
+  },
+  "2:3:5:3": {
+   "he": "<b>ופריך מכיון שקיפלה לא טיהרה.</b> בתמיה הא נתבטלה מכלי:",
+   "h": "42c03f42",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: since he folded it, did it not become pure?</b> – In astonishment: it was nullified from being a vessel.",
+   "note": ""
+  },
+  "2:3:5:4": {
+   "he": "<b>ומשני שכן שמשים אומנים.</b> רוצים בבגד טוב שיהא דוקא מקופל נמצא שאין הקיפל מבטל:",
+   "h": "a444628f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: for so the attendants and craftsmen.</b> – Want a good garment to be specifically folded; it turns out that folding does not nullify [it].",
+   "note": ""
+  },
+  "2:3:5:5": {
+   "he": "<b>ופריך ולא מבעוד יום.</b> שהתחיל להדליק בה כבר טהרה מטומאתה ולא נראה כמטהרה:",
+   "h": "cbae4fce",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: and is it not from while it is still day?</b> – That he began to light with it: it has already become pure from its impurity, and it does not look as though he purifies it.",
+   "note": ""
+  },
+  "2:3:5:6": {
+   "he": "<b>מפני י\"ט שחל להיות בע\"ש.</b> נמצא שמטהר כלים בי\"ט:",
+   "h": "f2b65ea7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of a festival day that falls on Sabbath eve.</b> – It turns out that he purifies vessels on a festival day.",
+   "note": ""
+  },
+  "2:3:5:7": {
+   "he": "<b>ופריך ולא מאיליה היא טהורה.</b> והוא לא מידי קעביד דקס\"ד שהבגד גדול נמצא שבשעת הדלקה עדיין הבגד לא נטהר מטומאתו:",
+   "h": "e4f9be3a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: and does it not become pure by itself?</b> – And he does nothing. For he assumed that the garment is large; it turns out that at the time of lighting the garment has not yet become pure from its impurity.",
+   "note": ""
+  },
+  "2:3:5:8": {
+   "he": "<b>שהיה בה ג' על ג' מצומצמות.</b> עסקינן כשמתחיל להדליק בה מטהרה מטומאת':",
+   "h": "21e411bd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Where it had exactly three by three.</b> – We are dealing [with this]; when he begins to light with it, he purifies it from its impurity.",
+   "note": ""
+  },
+  "2:3:6:1": {
+   "he": "<b>עשאה מזור.</b> הוא מן אספלנית שעושין מטלנית כמו פתילה מושימין אותו בתוך נקב המכה:",
+   "h": "0674ccb1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He made it into a <i>mazor</i>.</b> – It is a kind of plaster that one makes from a rag like a wick, and they put it into the opening of the wound.",
+   "note": ""
+  },
+  "2:3:6:2": {
+   "he": "<b>מזור.</b> מלשון אין דן דינך למזור:",
+   "h": "e5cee0ab",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Mazor</i>.</b> – From the expression \"there is none to plead your cause, for your wound (<i>le-mazor</i>)\" (Jeremiah 30:13).",
+   "note": ""
+  },
+  "2:3:6:3": {
+   "he": "<b>טהורה.</b> ואפילו לר\"א דכיון שעשאה למזור בטלה מתורת כלי:",
+   "h": "3618c174",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is pure.</b> – Even according to Rabbi Eliezer; for since he made it into a <i>mazor</i>, it is nullified from the status of a vessel.",
+   "note": ""
+  },
+  "2:3:6:4": {
+   "he": "<b>ופריך שרייה בשמן.</b> וכי אינה כאלו עשאה מזור ואפ\"ה תנן במתני' דטמאה ולמה תהא עשאה למזור טהורה ולא משני מידי:",
+   "h": "8d618da3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: he soaked it in oil.</b> – And is it not as though he made it into a <i>mazor</i>? And nevertheless we learned in the Mishnah that it is impure. And why should [one that] he made into a <i>mazor</i> be pure? And he does not answer anything.",
+   "note": ""
+  },
+  "2:3:6:5": {
+   "he": "<b>שהוא אומר מעין שניהן.</b> פי' שהוא מכריע:",
+   "h": "7a27293f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For he says something of both.</b> – Explanation: for he decides.",
+   "note": ""
+  },
+  "2:3:6:6": {
+   "he": "<b>ואינה אלא כר\"י.</b> שאף ר\"ע מודה לו הכא במתני' דאר\"ע טהורה היא מקולא זו שהקיל בה ר\"י טיהר ר\"ע אפי' במוכנת ואפילו שלש על שלש ודייק ליה מדתני במתני' פתילת הבגד דמשמע בגד ולא קתני של בגד דמשמע הבאה מבגד אלא ודאי דאפי' הוא בגד קצת וחשוב בעיניו מטהר ר\"ע וכר' יהושע:",
+   "h": "4e228be9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is only like Rabbi Yehoshua.</b> – For even Rabbi Akiva agrees with him here in the Mishnah, where Rabbi Akiva says \"it is pure.\" From this leniency in which Rabbi Yehoshua was lenient, Rabbi Akiva declared pure even [cloth] that is prepared, and even three by three. And he infers it from what is taught in the Mishnah, \"a wick of cloth,\" which implies a garment, and it does not teach \"of a garment,\" which would imply what comes from a garment. Rather certainly, even if it is somewhat a garment and important in his eyes, Rabbi Akiva declares it pure, like Rabbi Yehoshua.",
+   "note": ""
+  },
+  "2:3:6:7": {
+   "he": "<b>לא סוף דבר.</b> לאו דוקא בבגד טהורה קאמר ר\"ע מדליקין אלא אפי' בטמאה מקיל ר\"ע:",
+   "h": "25c15a9b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not only.</b> – Rabbi Akiva did not say \"one lights [with it]\" specifically with a pure garment; rather even with an impure one Rabbi Akiva is lenient.",
+   "note": ""
+  },
+  "2:3:6:8": {
+   "he": "<b>בגין רב.</b> הא דתנן במתני' בגד ולא תני של בגד היינו טעמא דאי מבגד היא אפי' ר' עקיבא מודה דאין מדליקין בו דאין מדליקין בשברי כלים כדרב ולעולם לא חזר בו נ\"ע לגבי ר' יהושע:",
+   "h": "93195c53",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of Rav.</b> – What we learned in the Mishnah, \"a garment,\" and it does not teach \"of a garment\" – this is the reason: for if it is from a garment, even Rabbi Akiva agrees that one may not light with it, for one does not light with broken pieces of vessels, as Rav [holds]. And in truth Rabbi Akiva did not retract in favor of Rabbi Yehoshua.",
+   "note": ""
+  },
+  "2:4:1:1": {
+   "he": "מתני' <b>שתהא מנטפת.</b> ויתקיים הנר שהשמן מטפטף כל שעה לתוך הנר וטעמא מפרש בגמרא:",
+   "h": "30dee0fc",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>So that it drips.</b> – And the lamp will last, for the oil drips continually into the lamp. And the reason is explained in the Gemara.",
+   "note": ""
+  },
+  "2:4:1:2": {
+   "he": "<b>ואפי'.</b> אותו שפופרת של חרס דמאיסא ליה אסור:",
+   "h": "2b30001e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And even.</b> – That earthenware tube, which is repulsive to him, is forbidden.",
+   "note": ""
+  },
+  "2:4:1:3": {
+   "he": "<b>ואם חיברה היוצר.</b> ליכא למיחש דמשום איסור שבת בדיל מיניה:",
+   "h": "c1e2fd4d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if the potter joined it.</b> – There is no concern, for because of the Sabbath prohibition he keeps away from it.",
+   "note": ""
+  },
+  "2:4:1:4": {
+   "he": "<b>ויתן ראש הפתילה.</b> השני שהוא יוצא דרך הנקב האחר שבנר לשאוב ושמן נמשך דרך הפתילה לראש הדולק:",
+   "h": "9d0b8d02",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And put the end of the wick.</b> – The second [end], which comes out through the other hole of the lamp, to draw; and the oil is drawn by way of the wick to the end that burns.",
+   "note": ""
+  },
+  "2:4:1:5": {
+   "he": "<b>ור' יהודה מתיר.</b> דלא גזר:",
+   "h": "083f4640",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi Yehuda permits.</b> – For he did not decree.",
+   "note": ""
+  },
+  "2:4:2:1": {
+   "he": "גמ' <b>למה.</b> כלומר מ\"ט לא יקוב אדם וכו':",
+   "h": "326d0210",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Why?</b> – That is, what is the reason that \"a person should not pierce,\" etc.?",
+   "note": ""
+  },
+  "2:4:2:2": {
+   "he": "<b>משום שלא הותחל.</b> מבעוד יום הנר להדליק בכל טפה וטפה שמן שבנר משא\"כ כשהשמן בנר כשמושך הפתילה טפה אחת שאצלה כל השמן שבנר נמשך אחריו והרי הוא כאלו כבר התחיל להדליק כולו:",
+   "h": "31f595ec",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because it was not begun.</b> – While it was still day, to light the lamp with each and every drop of oil that is in the lamp. Which is not so when the oil is in the lamp: when the wick draws one drop that is beside it, all the oil in the lamp is drawn after it, and it is as though he had already begun to light all of it.",
+   "note": ""
+  },
+  "2:4:2:3": {
+   "he": "<b>שמא ישכח ויערה.</b> א\"ד לכך אסור שמא ישכח ויסתפק מן השמן שבביצה וכיון שהקצהו לנר חייב משום מכבה:",
+   "h": "fc53dfbe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Lest he forget and pour.</b> – Some say it is forbidden for this reason: lest he forget and take from the oil that is in the eggshell; and since he set it aside for the lamp, he is liable for extinguishing.",
+   "note": ""
+  },
+  "2:4:2:4": {
+   "he": "<b>מה נפיק מן ביניהון.</b> כלומר מאי איכא בין הנך תרי טעמא:",
+   "h": "d89abb5a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What emerges between them?</b> – That is, what is the difference between these two reasons?",
+   "note": ""
+  },
+  "2:4:2:5": {
+   "he": "<b>ההן זקוקה דיקלון.</b> פי' נודות העשויות מן דקל והן סתומות מכל צד וליכא למיחש שמא יסתפק מהן א\"נ שהן מאוסות:",
+   "h": "9d0a0d68",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This <i>zekuka de-diklon</i>.</b> – Explanation: skin bottles made from palm, and they are closed on every side, and there is no concern lest he take from them. Alternatively: that they are repulsive.",
+   "note": ""
+  },
+  "2:4:3:1": {
+   "he": "<b>ופריך שנייא היא שכולה אחד.</b> הלא כולו אחד היא אם חיברה היוצר ופשיטא דמותר:",
+   "h": "6a7075b7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: it is different, for all of it is one.</b> – Is not all of it one, if the potter joined it? And it is obvious that it is permitted.",
+   "note": ""
+  },
+  "2:4:3:2": {
+   "he": "<b>אלא אם חיברה.</b> הבעל הבית עצמו מבעוד יום בסיד או בגיפסת מותר והא דקתני יוצר כעין יוצר:",
+   "h": "5d9f148d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rather, if he joined it.</b> – The householder himself, while it was still day, with lime or with gypsum, it is permitted; and that it teaches \"potter\" [means] like a potter.",
+   "note": ""
+  },
+  "2:4:3:3": {
+   "he": "<b>יאות ר\"י כדעתיה.</b> שפיר אזיל ר\"י לשיטתו:",
+   "h": "13dd28f3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yehuda well follows his own view.</b> – Rabbi Yehuda goes well according to his approach.",
+   "note": ""
+  },
+  "2:4:3:4": {
+   "he": "<b>משקה טופח חיבור.</b> וה\"ה ניצוק וה\"נ כיון שהשמן זב מן הביצה על הנר ה\"ל חיבור וכאלו הותחל בכל טפה וטפה:",
+   "h": "66b73d14",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Moistening liquid is a connection.</b> – And the same applies to a poured stream; and so too here, since the oil flows from the eggshell onto the lamp, it is a connection, and it is as though it had been begun with each and every drop.",
+   "note": ""
+  },
+  "2:4:3:5": {
+   "he": "<b>פתילה אחת.</b> מינחת בשתי כוסות:",
+   "h": "55c36b49",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One wick.</b> – Lying in two cups.",
+   "note": ""
+  },
+  "2:4:3:6": {
+   "he": "<b>משקה טופח.</b> שבפתילה חיבור וה\"ל כאלו הן כוס אחד:",
+   "h": "b7d35451",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Moistening liquid.</b> – That is in the wick is a connection, and it is as though they were one cup.",
+   "note": ""
+  }
+ },
+ "review": {}
+}
