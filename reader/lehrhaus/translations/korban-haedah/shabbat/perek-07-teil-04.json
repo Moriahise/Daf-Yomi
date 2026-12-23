@@ -1,0 +1,563 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 7,
+ "teil": 4,
+ "template": {
+  "stand": "d396a7cf",
+  "created": "2026-12-23",
+  "halakhot": [
+   "7:2"
+  ],
+  "comments": 67,
+  "temple_notes": 9,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "7:2:9:1": {
+   "he": "<b>א\"ר מנא.</b> מעיקרא ל\"ק דנדרוש השתחויה ליוצא מן הכלל דשאני השתחויה מהבערה:",
+   "h": "1b5dc063",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Mana said.</b> – From the outset there is no difficulty that we should expound bowing down as \"going out of the general category,\" for bowing down is different from kindling.",
+   "note": ""
+  },
+  "7:2:9:2": {
+   "he": "<b>לצורך יצאת.</b> לגופא איצטרך דה\"א דפטור עליה לפי שאינו מעשה ולא יהא חייב עלי' לכך איצטרך קרא ולא לחלק אפי' בהשתחויה גופה:",
+   "h": "e6cbeff6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It went out for a need.</b> – It was needed for itself; for I would have said that he is exempt for it because it is not an act and he should not be liable for it. Therefore the verse was needed, and not to divide, even with bowing down itself.",
+   "note": ""
+  },
+  "7:2:9:3": {
+   "he": "<b>אתא.</b> הא דר' מנא דאמר השתחויה על עצמה יצאה כדקתני חזקיה:",
+   "h": "22984676",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It comes.</b> – This [view] of Rabbi Mana, who said that bowing down went out for itself, as Ḥizkiyah teaches.",
+   "note": ""
+  },
+  "7:2:9:4": {
+   "he": "<b>ללמד על הכל.</b> לחייב על כל אחת ואחת:",
+   "h": "09a2f23e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To teach about everything.</b> – To make liable for each and every one.",
+   "note": ""
+  },
+  "7:2:9:5": {
+   "he": "<b>או חלף.</b> נימא בהיפך דזביח' על עצמה יצאה (לחלק) והשתחויה ללמד על הכל:",
+   "h": "15c56ff2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Or the reverse.</b> – Let us say the reverse: that slaughtering went out for itself (to divide) and bowing down to teach about everything.",
+   "note": ""
+  },
+  "7:2:9:6": {
+   "he": "ומשני דבר שהוא מעשה וכו':",
+   "h": "43cf9bd5",
+   "temple": "",
+   "note_required": false,
+   "en": "And he answers: a thing that is an act, etc.",
+   "note": ""
+  },
+  "7:2:9:7": {
+   "he": "<b>ופריך דאמר ר' ירמיה הבער' לצורך יצא'.</b> א\"כ מנ\"ל לחלק:",
+   "h": "0f1f139a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: for Rabbi Yirmeyah said, kindling went out for a need.</b> – If so, from where do we have [the rule] to divide?",
+   "note": ""
+  },
+  "7:2:9:8": {
+   "he": "<b>ומ\"ט.</b> כלומר מנא ליה:",
+   "h": "f03334e7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And what is the reason?</b> – That is, from where does he have it?",
+   "note": ""
+  },
+  "7:2:9:9": {
+   "he": "<b>ה\"ג והיו אלה לכם לחק' וגו'.</b> גבי מיתת ב\"ד כתיב בפ' רוצחי':",
+   "h": "5e5e35e5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"And these shall be a statute to you,\" etc. (Numbers 35:29).</b> – It is written regarding execution by the court, in the section of murderers.",
+   "note": ""
+  },
+  "7:2:9:10": {
+   "he": "ה\"ג מה מושבות האמור להלן במיתת ב\"ד הכתוב מדבר וכו':",
+   "h": "e1bbd325",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"Just as 'dwellings' stated there – Scripture speaks of execution by the court,\" etc.",
+   "note": ""
+  },
+  "7:2:9:11": {
+   "he": "<b>מכיון דתימר לצורך יצאת.</b> ללמד על מיתת ב\"ד:",
+   "h": "06d002b3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Since you say it went out for a need.</b> – To teach about execution by the court.",
+   "note": ""
+  },
+  "7:2:9:12": {
+   "he": "<b>כמי שיצאת שלא לצורך.</b> דהרי עכ\"פ שמעינן שחייב מיתה אף על מלאכה אחת. ל\"א מכיון שיצאת לצורך מה שאתה אומר שיצאה לצורך אין צורך בהבערה שיצאה דהרי ה\"מ למכתב בכל מושבותיכם גבי לא תעשה כל מלאכה והבערה שיצאה לחלק:",
+   "h": "094d62b8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is as if it went out not for a need.</b> – For in any case we learn that he is liable to death even for one labor. Another version: since it went out for a need – what you say, that it went out for a need – there is no need for kindling to go out, for it could have written \"in all your dwellings\" with \"you shall not do any labor\"; and kindling went out to divide.",
+   "note": ""
+  },
+  "7:2:9:13": {
+   "he": "<b>ודבר שיצא שלא לצורך מלמד.</b> סיומא דמלתא דר' שמואל היא:",
+   "h": "a3842235",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And a thing that went out not for a need teaches.</b> – It is the end of the statement of Rabbi Shmuel.",
+   "note": ""
+  },
+  "7:2:10:1": {
+   "he": "<b>הדא אמרה.</b> זאת אומרת:",
+   "h": "11bc038c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This says.</b> – This says.",
+   "note": ""
+  },
+  "7:2:10:2": {
+   "he": "<b>מהו שיחלוקו.</b> מי אמרינן לחלק יצאו או נימא דה\"ל כב' כתובים ואין מלמדין:",
+   "h": "6af5e919",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is [the law], do they divide?</b> – Do we say they went out to divide, or shall we say it is like two verses [that come as one], and they do not teach?",
+   "note": ""
+  },
+  "7:2:10:3": {
+   "he": "<b>קדשי קדשים.</b> כגון זבחי שלמי צבור שהן כבשי עצרת:",
+   "h": "cd5cf9bd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Most holy things.</b> – Such as the communal peace offerings, which are the lambs of Shavuot.",
+   "note": ""
+  },
+  "7:2:10:4": {
+   "he": "<b>מותר העומר.</b> שירים שנותרו מן הקומץ:",
+   "h": "4d5aa7be",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>The remainder of the <i>omer</i>.</b> – The remainders that were left from the handful.",
+   "note": "The <i>omer</i> was the measure of new barley offered on the sixteenth of Nisan, the day after the first day of Pesaḥ; only afterwards was the new grain permitted (Leviticus 23:10–14). The barley was reaped at night, roasted, ground and sifted thirteen times. Then the priest waved it, took a handful (<i>kometz</i>) and burned it on the altar, and the remainder was eaten by the priests (Menaḥot 10:3–4). That remainder is therefore something \"of which a portion has gone to the fires.\" Placing it on the altar would transgress \"you shall not burn of it\" (Leviticus 2:11), even though it is pure barley and contains no leaven."
+  },
+  "7:2:10:5": {
+   "he": "<b>לא תקטירו ממנו וכו'.</b> ממנו מיותר הוא לדרשא:",
+   "h": "bcff7e77",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"You shall not burn of it,\" etc.</b> – \"Of it\" is superfluous, for exposition.",
+   "note": ""
+  },
+  "7:2:10:6": {
+   "he": "<b>כל שממנו לאישים.</b> כל שעל' כבר ממנו ע\"ג המזבח ומבשר הקרבנות כבר עלו חלב וכליות ומן המנחות כבר עלה הקומץ ומשתי הלחם כבר עלו חלב כבשי עצרת הבאין עמהן וכגופן דמי ומלחם הפני' בזיכי הלבונה:",
+   "h": "a667a489",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Whatever of it [went] to the fires.</b> – Whatever of it has already gone up on the altar: from the flesh of the offerings the fat and the kidneys have already gone up; and from the meal offerings the handful has already gone up; and from the two loaves the fat of the lambs of Shavuot that come with them has already gone up, and it is like themselves; and from the showbread, the dishes of frankincense.",
+   "note": "Korban HaEdah lists the cases in which part of a holy thing has already reached the altar fire. For animal offerings these are the fat and the two kidneys (Leviticus 3:3–4); for meal offerings, the handful with its frankincense (Leviticus 2:2). For the two loaves of Shavuot it is the portions of the two lambs of the peace offering waved together with them (Leviticus 23:19–20). For the showbread it is the two dishes of frankincense set on the table with the twelve loaves and burned on the altar when the bread was changed each Sabbath (Leviticus 24:7; Menaḥot 11:7). In every case what remains belongs to the priests or the owners and may no longer be placed on the altar. Korban HaEdah's phrase \"like themselves\" means that the portions of the lambs count as if burned from the loaves themselves."
+  },
+  "7:2:11:1": {
+   "he": "<b>יצאו שתי הלחם וכו'.</b> כל הקדשים השנוים בברייתא דאסור להעלותן ע\"ג המזבח אם ילפינן משתי לחם דאסורין להעלותן אף ע\"ג הכבש או לא ילפינן:",
+   "h": "fd337a5e",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>The two loaves went out, etc.</b> – All the holy things taught in the baraita that it is forbidden to bring up on the altar: do we learn from the two loaves that it is forbidden to bring them up even on the ramp, or do we not learn [so]?",
+   "note": "The ramp (<i>kevesh</i>) led up to the altar on its south side, thirty-two cubits long and sixteen wide (Middot 3:3). The priests carried the limbs of the offerings up it, and on its lower half the limbs of the daily offering were laid and salted (Tamid 4:3). The question is whether the rule stated for the two loaves applies to all such holy things: that not only the altar top but already the ramp counts as \"the altar.\" If so, carrying the priests' portion of a sin offering or of a meal offering up the ramp as an offering would already be a transgression."
+  },
+  "7:2:11:2": {
+   "he": "<b>ואל המזבח לא יעלו.</b> דסמיך ללא תקטירו ממנו אשה:",
+   "h": "57388dd5",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>\"But they shall not go up on the altar\" (Leviticus 2:12).</b> – Which is adjacent to \"you shall not burn of it as a fire offering.\"",
+   "note": "Leviticus 2:12 refers to leavened bread and honey: they may be brought \"as an offering of first fruits,\" but they \"shall not go up on the altar.\" The verb \"go up\" (<i>ya'alu</i>) rather than \"burn\" is read as covering the ascent itself, so that bringing them onto the ramp is already forbidden. Placed directly after \"you shall not burn of it\" (Leviticus 2:11), the verse invites the question whether the extension to the ramp also covers the holy things expounded there."
+  },
+  "7:2:11:3": {
+   "he": "<b>ושלא לעבודה.</b> אפילו המעלה שתי לחם ע\"ג כבש שלא לשם עבודה יהא חייב:",
+   "h": "f7980422",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And not for service.</b> – Even one who brings the two loaves up on the ramp not for the sake of service should be liable.",
+   "note": ""
+  },
+  "7:2:11:4": {
+   "he": "<b>אמר ליה.</b> ר\"א לר\"י:",
+   "h": "8b8150b8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – Rabbi Eliezer to Rabbi Yoḥanan.",
+   "note": ""
+  },
+  "7:2:11:5": {
+   "he": "<b>אותם.</b> דכתיב גבי שאור ודבש קרבן ראשית תקריבו אותם דהיינו שתי הלחם שהן מן שאור וביכורים שהן מן דבש דכתיבי בהאי קרא וה\"ק קרבן ראשית תקריבו אותם דהיינו שתי לחם מן השאור דכתיב חמץ תאפנה וראשית מיקרו דהן ראשית לכל המנחות הבאות מתבואת שנה זו דכתיב בה מנחה חדשה וביכורים מן הדבש ואיקרו ראשית דכתיב ראשית ביכורי אדמתך הנך הוא דרבי ליה כבש כמזבח כדכתיב ואל המזבח לא יעלו:",
+   "h": "388109bd",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>\"Them.\"</b> – For it is written regarding leaven and honey, \"As an offering of first fruits you shall bring them\": that is, the two loaves, which are of leaven, and the first fruits, which are of honey, which are written in this verse. And it says thus: \"As an offering of first fruits you shall bring them\" – that is, the two loaves of leaven, for it is written, \"they shall be baked leavened\" (Leviticus 23:17); and they are called \"first,\" for they are the first of all the meal offerings that come from the grain of this year, for it is written about it, \"a new meal offering.\" And first fruits of honey, and they are called \"first,\" for it is written, \"the first of the first fruits of your land\" (Exodus 23:19). These are the ones for which He included the ramp as the altar, as it is written, \"but they shall not go up on the altar.\"",
+   "note": "Korban HaEdah reads the \"first fruits\" of Leviticus 2:12 as two offerings. One is the two leavened loaves of Shavuot, the first offering from the new wheat crop, after which meal offerings of new wheat could be brought to the Temple (Menaḥot 10:6). The other is the first fruits (<i>bikkurim</i>) of date honey and other fruits brought to the Temple from Shavuot onward. The bikkurim were not burned. The owner placed the basket beside the altar, at the southwest corner of its base, made his declaration (Deuteronomy 26:1–11) and gave the fruit to the priests (Bikkurim 3:6–12). The word \"them\" restricts the ramp rule to these two, which are by nature unfit for the altar fire."
+  },
+  "7:2:11:6": {
+   "he": "<b>מפני שכתוב אותם.</b> כלומר טעמא דכתב רחמנא אותם הא לאו הכי מלמדין ולא אמרינן דיצאו שתי הלחם וביכורים לחלוק שאם העלה שניה' בבת אחת שיהא חייב שתים ואות' לא אתי אלא למעט שאר קדשים שאינן חלוקין שאפי' עשאן בהעלם אחת אינו חייב אלא אחת:",
+   "h": "685dfe8f",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Because \"them\" is written.</b> – That is, the reason is that the Merciful One wrote \"them\"; hence otherwise they would teach. And we do not say that the two loaves and the first fruits went out to divide, so that if he brought both of them up at once he would be liable twice. And \"them\" comes only to exclude other holy things, which are not divided: that even if he did them in one lapse of awareness, he is liable only once.",
+   "note": "The conclusion bears on liability in the Temple. Whoever brings the two loaves or the first fruits up onto the altar or its ramp as an offering transgresses the prohibition of Leviticus 2:12. Bringing both at once does not make him liable twice, because their being singled out serves to define the rule, not to divide it. The other holy things whose portions have already been burned are forbidden only on the altar itself (Leviticus 2:11), not on the ramp. Korban HaEdah adds that several of them brought up in one lapse of awareness also count as a single transgression."
+  },
+  "7:2:11:7": {
+   "he": "<b>הדא אמרה.</b> זאת אומרת:",
+   "h": "11bc038c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This says.</b> – This says.",
+   "note": ""
+  },
+  "7:2:11:8": {
+   "he": "<b>לחלוק אינן חולקין.</b> אבל שמעינן מכאן דאע\"פ ששני דברים יצאו מן הכלל מלמדין דלכך איצטריך אותם:",
+   "h": "6a9c210e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To divide they do not divide.</b> – But we learn from here that even though two things went out of the general category, they teach; for therefore \"them\" was needed.",
+   "note": ""
+  },
+  "7:2:12:1": {
+   "he": "<b>לא אמר כן.</b> שר\"א סובר דרשא דאותם אלא ר\"י השיב לו מאותם:",
+   "h": "4c4c18b1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He did not say so.</b> – That Rabbi Eliezer holds the exposition of \"them\"; rather, Rabbi Yoḥanan answered him from \"them.\"",
+   "note": ""
+  },
+  "7:2:12:2": {
+   "he": "<b>וכרבי ישמעאל חולקין.</b> ור\"י סובר דחולקין:",
+   "h": "e6b543e4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And according to Rabbi Yishmael they divide.</b> – And Rabbi Yishmael holds that they divide.",
+   "note": ""
+  },
+  "7:2:12:3": {
+   "he": "<b>בכלל.</b> מכשפים היו:",
+   "h": "df89f97d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Included.</b> – They were among the sorcerers.",
+   "note": ""
+  },
+  "7:2:12:4": {
+   "he": "<b>לחילוק.</b> לחייב חטאת על הניחוש בפני עצמו ועל העינון בפני עצמו:",
+   "h": "4f4854cf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For division.</b> – To make liable to a sin offering for divining by itself and for soothsaying by itself.",
+   "note": ""
+  },
+  "7:2:13:1": {
+   "he": "<b>ה\"ג כלל בהיכרת ופרט בלאו.</b> שהרי לא כתיב אלא לא תנחשו ואין כתיב שם כרת ובמכשפים שהן אוב וידעוני שיצאו על הכלל כולו לענין כרת. ל\"א כלל בהיכרת ופרט בהיכרת מילתא באנפי נפשה היא דסלקא אדעתין דלא הוה כלל ופרט אלא שיהא כלל בכרת ופרט בלאו אבל בכרת וכרת לא לכך קאמר דר\"י סובר דה\"ל כלל ופרט:",
+   "h": "21e4b0f5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"A general category with <i>karet</i> and a specification with a prohibition.\"</b> – For only \"you shall not divine\" is written, and <i>karet</i> is not written there; and with the sorcerers, which are <i>ov</i> and <i>yidde'oni</i>, that went out about the whole general category regarding <i>karet</i>. Another version: \"a general category with <i>karet</i> and a specification with <i>karet</i>\" is a matter by itself. For it occurred to us that it is not a general category and a specification unless there is a general category with <i>karet</i> and a specification with a prohibition; but with <i>karet</i> and <i>karet</i>, not. Therefore he says that Rabbi Yoḥanan holds that it is a general category and a specification.",
+   "note": ""
+  },
+  "7:2:13:2": {
+   "he": "<b>מלתי' דר\"י אמר.</b> ר\"י סובר כגון זה כלל ופרט היא:",
+   "h": "e03a3131",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A statement of Rabbi Yoḥanan says.</b> – Rabbi Yoḥanan holds that such a case is a general category and a specification.",
+   "note": ""
+  },
+  "7:2:13:3": {
+   "he": "<b>ה\"ג אחותו בכלל היתה.</b> שהיא בכר' דכתיב בכל עריות ונכרתו הנפשות העושות והדר כתיב איש אשר יקח את אחותו. וגו' ונכרתו לעיני וגו':",
+   "h": "e4ea08b7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"His sister was included.\"</b> – For she is under <i>karet</i>, for it is written about all forbidden relations, \"and the souls that do them shall be cut off\" (Leviticus 18:29); and then it is written, \"And if a man shall take his sister,\" etc., \"and they shall be cut off in the sight,\" etc. (Leviticus 20:17).",
+   "note": ""
+  },
+  "7:2:13:4": {
+   "he": "<b>לחילוק על הכלל.</b> לחייב על כל אחת ואחת אם עשאן בהעלם אחד דמה אחותו שהיא ערוה וחייבין עליה בפני עצמו אף כל שהוא ערוה חייבין עליה בפני עצמו:",
+   "h": "0f116fb6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For division about the general category.</b> – To make liable for each and every one if he did them in one lapse of awareness: just as his sister, who is a forbidden relation, one is liable for her by herself, so too whatever is a forbidden relation, one is liable for it by itself.",
+   "note": ""
+  },
+  "7:2:13:5": {
+   "he": "<b>והכתיב ערות אחות וגו'.</b> ל\"ל תיפוק לי' שהיא ככל העריות:",
+   "h": "34e6bea4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But it is written, \"the nakedness of the sister,\" etc.</b> – Why do I need it? Derive it from her being like all forbidden relations.",
+   "note": ""
+  },
+  "7:2:13:6": {
+   "he": "<b>לידון בערייה.</b> אף על פי שלא גמר ביאתו חייב:",
+   "h": "0ae3937a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To judge with initial contact.</b> – Even though he did not complete his act of intercourse, he is liable.",
+   "note": ""
+  },
+  "7:2:13:7": {
+   "he": "<b>הואיל ואין חייבין על הנדה משום טומאה.</b> פי' משום ערוה אלא משום נדה לא ילפינן משאר עריות לכך איצטריך למיכתב גבי נדה. ל\"א הואיל ואין חייבין על שאר עריות משום טומאה שיהיה הבעל טמא כמו בנדה שמטמאה את בועלה לכך איצטריך באחותו:",
+   "h": "e434220e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Since one is not liable for the menstruant because of impurity.</b> – Explanation: [one is liable] because of a forbidden relation; but because of menstruation we do not learn from the other forbidden relations; therefore it was needed to write it regarding the menstruant. Another version: since one is not liable for the other forbidden relations because of impurity, that the husband should be impure, as with the menstruant, who makes the one who has relations with her impure; therefore it was needed with his sister.",
+   "note": ""
+  },
+  "7:2:13:8": {
+   "he": "<b>דמר ר' יודן.</b> כלומר תרי זימנין לידון בערירי ל\"ל לכדאמר ר\"י:",
+   "h": "33739864",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For Rabbi Yudan said.</b> – That is, why do I need twice \"to judge with childlessness\"? For what Rabbi Yudan said.",
+   "note": ""
+  },
+  "7:2:13:9": {
+   "he": "<b>כל ההן.</b> כל היכא דכתיב ערירים יהיו פי' שלא יוליד בנים:",
+   "h": "e5d247dd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Wherever.</b> – Wherever it is written \"they shall be childless,\" the explanation is that he will not beget children.",
+   "note": ""
+  },
+  "7:2:13:10": {
+   "he": "<b>ערירים ימותו.</b> פי' אם יהיה לו בן או אם היה לו בן קודם שחטא ימותו:",
+   "h": "d618f4c5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"They shall die childless.\"</b> – Explanation: if he will have a son, or if he had a son before he sinned, they will die.",
+   "note": ""
+  },
+  "7:2:14:1": {
+   "he": "<b>דודתו לצורך יצאת.</b> הא דקשיא לך כרת בדודתו ל\"ל איצטריך:",
+   "h": "06e9547e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His aunt went out for a need.</b> – What is difficult for you, why do I need <i>karet</i> for his aunt? It was needed.",
+   "note": ""
+  },
+  "7:2:14:2": {
+   "he": "<b>באחי אביו מאביו הכתוב מדבר.</b> דהוא הוי קרוב לענין גאולה ומצות גאולה מוטל עליו יותר מקרובי האם אף כאן מן האב ולא מן האם:",
+   "h": "30818a92",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Scripture speaks of his father's paternal brothers.</b> – For he is a relative regarding redemption, and the commandment of redemption is incumbent on him more than on the mother's relatives; so too here, from the father and not from the mother.",
+   "note": ""
+  },
+  "7:2:14:3": {
+   "he": "<b>ופריך אף אשת אחיו נוכל למילף מדודתו.</b> דדוקא אשת אחיו מאביו ולא מאם:",
+   "h": "68f60ecb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: we can learn also \"his brother's wife\" from \"his aunt.\"</b> – That specifically his paternal brother's wife and not [his brother] from the mother.",
+   "note": ""
+  },
+  "7:2:14:4": {
+   "he": "<b>לרעמד כדון לר\"ע.</b> כלומר הניחא אבל לר\"י קשיא:",
+   "h": "3a52cf9b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So far according to Rabbi Akiva.</b> – That is, it is well; but according to Rabbi Yishmael it is difficult.",
+   "note": ""
+  },
+  "7:2:14:5": {
+   "he": "<b>מה נדה יש לה היתר לאחר איסורה.</b> לאחר שטבלה חוזר להיתרה הראשון:",
+   "h": "be5f07bc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Just as a menstruant has permission after her prohibition.</b> – After she has immersed, she returns to her first permission.",
+   "note": ""
+  },
+  "7:2:14:6": {
+   "he": "<b>אף אשת אחיו מאביו.</b> אם מת בלא בנים חוזרת להיתירה הראשון ואי ס\"ל כר' יוסה תיפוק ליה מדודתו:",
+   "h": "22959687",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So too his paternal brother's wife.</b> – If he died without children, she returns to her first permission. And if he holds like Rabbi Yose, let him derive it from \"his aunt.\"",
+   "note": ""
+  },
+  "7:2:15:1": {
+   "he": "<b>הא ר\"י מקשה.</b> כלומר הלא עיקר הקושי' לר\"י וכיון דלדידיה לא צריך א\"כ ליתא לתירוצא דר' יוסה:",
+   "h": "791d0fee",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here Rabbi Yoḥanan objects.</b> – That is, is not the main difficulty for Rabbi Yoḥanan? And since for him it is not needed, then the answer of Rabbi Yose is not [valid].",
+   "note": ""
+  },
+  "7:2:15:2": {
+   "he": "<b>לאוין חולקין לכריתות.</b> ואם עשה לשניהם בהעלם אחד חייב שני חטאות:",
+   "h": "d4445d8a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Prohibitions divide [into separate] <i>karet</i>s.</b> – And if he did both of them in one lapse of awareness, he is liable to two sin offerings.",
+   "note": ""
+  },
+  "7:2:15:3": {
+   "he": "<b>מ\"ט.</b> מנא לן:",
+   "h": "14f8ce27",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is the reason?</b> – From where do we have it?",
+   "note": ""
+  },
+  "7:2:15:4": {
+   "he": "<b>מה עביד לה ר\"י.</b> בכרת באחותו למה יצאה הא אין צריך לחלק דכל ערוה כתיב בה לאו בפני עצמו:",
+   "h": "5c4a6345",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What does Rabbi Yoḥanan do with it?</b> – With <i>karet</i> for his sister, why did it go out? For there is no need to divide, for with every forbidden relation a prohibition by itself is written.",
+   "note": ""
+  },
+  "7:2:15:5": {
+   "he": "<b>באנשים הכתוב מדבר.</b> הלאוין כתיבי בלשון זכר:",
+   "h": "5e3deda1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Scripture speaks of men.</b> – The prohibitions are written in the masculine.",
+   "note": ""
+  },
+  "7:2:15:6": {
+   "he": "<b>ובאת אחותו ללמד על כל הנשים.</b> דכתיב ונכרתו הנפשות העושות:",
+   "h": "8f5e6210",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And his sister came to teach about all the women.</b> – For it is written, \"and the souls that do them shall be cut off.\"",
+   "note": ""
+  },
+  "7:2:15:7": {
+   "he": "<b>ופריך ולית ליה לר\"א.</b> שאף הנשים חייבין כרת:",
+   "h": "47fdba59",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: and does Rabbi Eliezer not hold.</b> – That women too are liable to <i>karet</i>?",
+   "note": ""
+  },
+  "7:2:15:8": {
+   "he": "<b>ומשני אית ליה.</b> ויליף לי' מדכתיב לא תקרבו לשון רבים משמע אחד איש ואחד אשה:",
+   "h": "2be52d71",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: he holds.</b> – And he learns it from what is written, \"you shall not approach,\" in the plural, which implies both a man and a woman.",
+   "note": ""
+  },
+  "7:2:15:9": {
+   "he": "<b>מה עביד לה.</b> בכרת באחותו דהא כבר כתיב לא תקרבו:",
+   "h": "2c369b6c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What does he do with it?</b> – With <i>karet</i> for his sister, for \"you shall not approach\" is already written.",
+   "note": ""
+  },
+  "7:2:15:10": {
+   "he": "<b>פתר לה.</b> ר\"י נמי מתרץ למאי אצטרך כרת באחותו:",
+   "h": "c2cb6da0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He explained it.</b> – Rabbi Yoḥanan too answers for what <i>karet</i> for his sister was needed.",
+   "note": ""
+  },
+  "7:2:15:11": {
+   "he": "<b>ואינו מחוור.</b> ואין התירוץ ברור לכך לא פי' מה הוא התירוץ:",
+   "h": "786cee4a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is not clear.</b> – And the answer is not clear; therefore he did not explain what the answer is.",
+   "note": ""
+  },
+  "7:2:15:12": {
+   "he": "<b>ועוד מן הדא.</b> פריך אי ס\"ד דלאוין מחלקין:",
+   "h": "203172d2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And further from this.</b> – He objects: if it occurred to you that prohibitions divide.",
+   "note": ""
+  },
+  "7:2:15:13": {
+   "he": "<b>ויצאו שלמים.</b> ברייתא היא בת\"כ ומביאה הבבלי בכריתות דף ב' ע\"ב דתני' והנפש אשר תאכל בשר והלא שלמים בכלל כל הקדשי' היו ולמה יצאו להקיש אליהן מה שלמים שהן קדשי מזבח וחייבין עליהן אף כל שהן קדשי מזבח חייבין עליהן יצאו קדשי בדק הבית שאין עונש כרת האוכלו בטומא' הגוף וקשיא אי ס\"ד דלאוין מחלקין ל\"ל להוציא שלמים הא בכולן כתיב לאו בפני עצמו:",
+   "h": "ee1f5678",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>And the peace offerings went out.</b> – It is a baraita in Torat Kohanim, and the Bavli brings it in Keritot, page 2b. For it is taught: \"'But the soul that eats the flesh' (Leviticus 7:20) – were not the peace offerings included in all the holy things? And why did they go out? To compare to them: just as peace offerings are holy things of the altar and one is liable for them, so too whatever are holy things of the altar, one is liable for them. Excluded are holy things of Temple maintenance,\" for there is no punishment of <i>karet</i> for one who eats them in bodily impurity. And it is difficult: if it occurred to you that prohibitions divide, why do I need to single out peace offerings? For with all of them a prohibition by itself is written.",
+   "note": "The <i>karet</i> for eating sacrificial meat in impurity is stated three times in Leviticus 7:20–21 and again for \"all the holy things\" in Leviticus 22:3. The baraita in Torat Kohanim, cited in the Bavli at Keritot 2b, explains why the peace offering is mentioned specifically: to limit the punishment to holy things of the altar. Holy things of Temple maintenance (<i>bedek ha-bayit</i>), such as dedicated money or building material, carry no <i>karet</i> when eaten in impurity, because they were never meant to be eaten as offerings. For the priests and owners eating holy meat in the courtyard or in Jerusalem, this marked the line between offerings and Temple property."
+  },
+  "7:2:15:14": {
+   "he": "<b>למעט קדשי בדק הבית.</b> לחוד יצאו שלמים ולא על עצמו ולא על הכלל לחייב כרת דלאוין מחלקין:",
+   "h": "e0565f9f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To exclude holy things of Temple maintenance.</b> – For this alone the peace offerings went out, and not for themselves nor about the general category, to make liable to <i>karet</i>; for the prohibitions divide.",
+   "note": ""
+  },
+  "7:2:15:15": {
+   "he": "ה\"ג למעט קדשי בדק הבית שלא יהיו חייבין עליהן משום פגול ונותר וטמא:",
+   "h": "0e6e4465",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"to exclude holy things of Temple maintenance, that one should not be liable for them because of <i>piggul</i>, <i>notar</i> and impurity.\"",
+   "note": ""
+  },
+  "7:2:15:16": {
+   "he": "<b>ולא מתניתא היא.</b> דבקדשי בדק הבית אין בהן פיגול ונותר וטמא:",
+   "h": "eab3fec5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And is it not a Mishnah?</b> – That with holy things of Temple maintenance there is no <i>piggul</i>, <i>notar</i> and impurity.",
+   "note": ""
+  },
+  "7:2:15:17": {
+   "he": "<b>קדשי מזבח מצטרפין זה עם זה למעילה.</b> שאם נהנה משני מיני קדשי מזבח בשוה פרוטה מעל ומצטרפין נמי לכזית לחייב עליהן משום פגול ונותר וטמא או משום מעלה בחוץ:",
+   "h": "16834fb5",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Holy things of the altar combine with one another for misappropriation.</b> – That if he benefited from two kinds of holy things of the altar to the value of a <i>perutah</i>, he has misappropriated. And they also combine to an olive's bulk, to make liable for them because of <i>piggul</i>, <i>notar</i> and impurity, or because of one who offers outside.",
+   "note": "Mishnah Me'ilah 4:1 teaches that all holy things of the altar form one category for the minimum measures. For misappropriation (<i>me'ilah</i>), benefit worth a <i>perutah</i> from several offerings counts together. For <i>piggul</i>, <i>notar</i> and eating in impurity, half an olive's bulk of one offering and half of another combine into an olive's bulk. Korban HaEdah adds offering outside the Temple (Leviticus 17:8–9) to the list, where pieces of different offerings likewise combine to the measure for liability (Zevaḥim 13:4). Underlying this is a single concept of \"altar holiness\" that joins all sacrifices into one category."
+  },
+  "7:2:15:18": {
+   "he": "<b>מה שאין כן בקדשי בדק הבית.</b> דאין מצטרפין:",
+   "h": "287e2974",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Which is not so with holy things of Temple maintenance.</b> – For they do not combine.",
+   "note": ""
+  },
+  "7:2:15:19": {
+   "he": "<b>מכיון שאין מצטרפין חלוקין.</b> פי' מכיון שאין מצטרפין למעילה הם חולקין שאם נהנה מקדשי מזבח וקדשי בדק הבית בהעלם אחת יהא חייב שתים:",
+   "h": "e5777462",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Since they do not combine, they are divided.</b> – Explanation: since they do not combine for misappropriation, they divide; that if he benefited from holy things of the altar and holy things of Temple maintenance in one lapse of awareness, he should be liable twice.",
+   "note": "Holy things of the altar and of Temple maintenance belong to two separate Temple treasuries. The first are offerings and their meat, the second the property used for the upkeep of the sanctuary and its building works, administered by the treasurers (<i>gizbarim</i>; Shekalim 5:2). On Korban HaEdah's reading, because benefit from the two cannot be added together into one <i>perutah</i>, they count as separate objects of misappropriation. Whoever benefits from both in one lapse of awareness owes two guilt offerings for misappropriation (Leviticus 5:15–16), each with its added fifth."
+  },
+  "7:2:15:20": {
+   "he": "<b>וכיני.</b> וכן הוא ומה בכך באמת שחלוקין ואין מצטרפין לענין מעילה:",
+   "h": "2c32224b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And so.</b> – And so it is; and what of it? In truth they are divided and do not combine regarding misappropriation.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

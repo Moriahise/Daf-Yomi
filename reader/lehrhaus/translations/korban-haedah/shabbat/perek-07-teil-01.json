@@ -1,0 +1,563 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 7,
+ "teil": 1,
+ "template": {
+  "stand": "76a4b57a",
+  "created": "2026-12-23",
+  "halakhot": [
+   "7:1"
+  ],
+  "comments": 67,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "7:1:1:1": {
+   "he": "מתני' <b>כלל גדול.</b> בגמרא מפרש אמאי קרי ליה גדול:",
+   "h": "dbc56f67",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>A great principle.</b> – In the Gemara he explains why he calls it \"great.\"",
+   "note": ""
+  },
+  "7:1:1:2": {
+   "he": "<b>השוכח עיקר שבת.</b> כסבור אין שבת בתורה:",
+   "h": "936fc7ab",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who forgets the essence of Shabbat.</b> – He thinks there is no Shabbat in the Torah.",
+   "note": ""
+  },
+  "7:1:1:3": {
+   "he": "<b>אינו חייב אלא חטאת אחת.</b> בגמרא יליף לה':",
+   "h": "5867b1ed",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is liable only to one sin offering.</b> – In the Gemara he derives it.",
+   "note": ""
+  },
+  "7:1:1:4": {
+   "he": "<b>היודע עיקר שבת.</b> שיש שבת בתורה ונאסרו בה מלאכות:",
+   "h": "a143bba3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who knows the essence of Shabbat.</b> – That there is Shabbat in the Torah and labors were forbidden on it.",
+   "note": ""
+  },
+  "7:1:1:5": {
+   "he": "ועשה מלאכות הרבה בשבתות הרבה ע\"י שגגת שבת ששכח ששבת היום מדקתני סיפא היודע שהוא שבת מכלל דרישא בשאין יודע שהוא שבת ועשה מלאכות הרבה בשבתות הרבה בענין זה ולא נודע בינתים שחטא:",
+   "h": "62a41d76",
+   "temple": "",
+   "note_required": false,
+   "en": "And did many labors on many Sabbaths through error regarding Shabbat, that he forgot that today is Shabbat. Since the last clause teaches \"one who knows that it is Shabbat,\" it follows that the first clause [speaks] of where he does not know that it is Shabbat; and he did many labors on many Sabbaths in this manner, and it did not become known to him in between that he sinned.",
+   "note": ""
+  },
+  "7:1:1:6": {
+   "he": "<b>חייב על כל שבת ושבת.</b> חטאת אחת לכל שבת ואע\"פ שלא נודע לו בינתים והעלם אחת הוא אמרינן ימים שבינתים הווין ידיעה שאי אפשר שלא שמע בינתים שאותו יום שבת היה ואע\"פ שלא נודע לו שחטא שלא נזכר במלאכות שעשה בו כיון דשגגה קמייתא משום שבת הוא דהויא והא אתיידע ליה ביני וביני כל שבת חדא שגגה היא ומיהו על הרבה מלאכות שבכל שבת ושבת לא מחייב אלא חדא דכולא שבת חדא שגגה היא דהא לא שגג אמלאכות דיודע הוא שמלאכות אסורות אלא אשבת הוא דשגג:",
+   "h": "98b17d31",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is liable for each and every Sabbath.</b> – One sin offering for each Sabbath, even though it did not become known to him in between and it is one lapse of awareness. We say that the intervening days are [like] awareness, for it is impossible that he did not hear in between that that day was Shabbat; and even though it did not become known to him that he sinned, for he did not remember the labors that he did on it, since the first error was because of Shabbat, and that became known to him in between, each Shabbat is a single error. However, for the many labors on each and every Shabbat he is liable only once, for the whole Shabbat is a single error; for he did not err regarding the labors, for he knows that the labors are forbidden, but he erred regarding Shabbat.",
+   "note": ""
+  },
+  "7:1:1:7": {
+   "he": "<b>היודע שהוא שבת ועשה מלאכות הרבה.</b> שלא ידע שהמלאכות הללו אסורות ועשאם כמה פעמים בכמה שבתות:",
+   "h": "64fa23c9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who knows that it is Shabbat and did many labors.</b> – That he did not know that these labors are forbidden, and he did them several times on several Sabbaths.",
+   "note": ""
+  },
+  "7:1:1:8": {
+   "he": "<b>חייב על כל אב מלאכה ומלאכה.</b> חטאת אחד ואע\"פ שחזר וכפלה בכמה שבתות כולה חדא שגגה היא דהא לא נודע בינתים ולענין שגגת שבת הוא דאיכא למימר ימים שבינתים הויא ידיעה לחלק אבל לענין שגגת מלאכות לא אמרינן הכי דמשום הפסק ימים אין לו לדעת אא\"כ ישב ועסק לפני חכמים בהלכות שבת ומיהו בחטאת אחת לא מיפטר על כל שבת דשגגה לאו בשבת היא אלא במלאכה ושגגות טובא הוו לשבת אחת ובגמרא יליף פעמים שהוא חייב על כל אחת ואחת ופעמים שאינו חייב אלא אחת על כל שבת ומסתברא דחיובא בזדון שבת ושגגות מלאכות דאיכא שגגות טובא ופטורא בשגגת שבת וזדון מלאכו' דחדא שגגה היא ואב מלאכה דנקט לאו למעוטי תולדו' דה\"ה לתולדו' ובלבד שיהו תולדות דשני אבות אלא למעוטי היכא דהוו שתי תולדות דאב אחד או אב ותולדה דידיה דאינו חייב אלא אחת כדקתני סיפא העושה מלאכו' הרבה מעין מלאכה אחת אינו חייב אלא אחת דהרי הוא כעושה וחוזר ועושה בהעלם אחד ואין חילוק חטאת בהעלם אחד אלא בגופי עבירה שאינן דומין או בחילוק שבתו' לענין שגגת שבת:",
+   "h": "9f8b888a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is liable for each and every primary labor.</b> – One sin offering, and even though he repeated it on several Sabbaths, it is all a single error, for it did not become known in between. And regarding error about Shabbat one can say that the intervening days are awareness to divide; but regarding error about the labors we do not say so, for because of an interruption of days he has no [way] to know, unless he sat and studied the laws of Shabbat before the Sages. However, he is not exempted with one sin offering for each Shabbat, for the error is not about Shabbat but about the labor, and there are many errors for one Shabbat. And in the Gemara he derives that sometimes he is liable for each and every one and sometimes he is liable only once for each Shabbat. And it is reasonable that the liability [for each] is with deliberateness regarding Shabbat and error regarding the labors, where there are many errors; and the exemption is with error regarding Shabbat and deliberateness regarding the labors, for it is a single error. And \"primary labor\" that he states is not to exclude derivatives, for the same applies to derivatives, provided that they are derivatives of two primary labors; but to exclude where there were two derivatives of one primary labor, or a primary labor and its own derivative, where he is liable only once, as the last clause teaches: \"one who does many labors of the type of one labor is liable only once,\" for he is like one who does and does again in one lapse of awareness. And there is no division of sin offerings in one lapse of awareness except with bodies of transgression that are not alike, or with the division of Sabbaths regarding error about Shabbat.",
+   "note": ""
+  },
+  "7:1:2:1": {
+   "he": "גמ' <b>שהוא גדול מכלל שביעית.</b> שגדול עונשו של שבת משל שביעי':",
+   "h": "a21ad0fa",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>For it is greater than the principle of the Sabbatical year.</b> – For the punishment of Shabbat is greater than that of the Sabbatical year.",
+   "note": ""
+  },
+  "7:1:2:2": {
+   "he": "<b>שהשבת חלה על הכל.</b> דאיסור מלאכות איתנהו בין בתלוש בין במחובר:",
+   "h": "82e16d1e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For Shabbat applies to everything.</b> – For the prohibition of labors applies both to what is detached and to what is attached.",
+   "note": ""
+  },
+  "7:1:2:3": {
+   "he": "<b>ושביעית אינה חלה אלא על עבודת הארץ.</b> דבמחובר איתא בתלוש ליתא:",
+   "h": "c03291ae",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Sabbatical year applies only to work of the land.</b> – For it applies to what is attached and does not apply to what is detached.",
+   "note": ""
+  },
+  "7:1:2:4": {
+   "he": "<b>תמן תנינן.</b> בשביעי' פרק שביעי:",
+   "h": "81b33302",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – In Shevi'it chapter seven.",
+   "note": ""
+  },
+  "7:1:2:5": {
+   "he": "<b>בין על אוכלי בהמה.</b> דכתיב ולבהמתך ולחיה וכו':",
+   "h": "8e4070ee",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Both to animal food.</b> – For it is written, \"and for your cattle and for the beasts,\" etc. (Leviticus 25:7).",
+   "note": ""
+  },
+  "7:1:2:6": {
+   "he": "<b>מעשרות אינן חלין אלא על אוכלי אדם.</b> דמדאורייתא דגן תירוש ויצהר כתיב ורבנן תקנו אף פירות האילן וירק דמאכל אדם כדקתני כל שהוא מאכל אדם:",
+   "h": "ca810645",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Tithes apply only to human food.</b> – For by Torah law \"grain, wine and oil\" is written (Deuteronomy 14:23), and the Rabbis enacted also for fruits of the tree and vegetables that are human food, as it teaches, \"whatever is human food.\"",
+   "note": ""
+  },
+  "7:1:2:7": {
+   "he": "<b>תני בר קפרא.</b> בתוספתא דידיה:",
+   "h": "f91b6f22",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Bar Kappara taught.</b> – In his Tosefta.",
+   "note": ""
+  },
+  "7:1:2:8": {
+   "he": "מכניסו לקיום לאפוקי ירק כגון לפת וקפלוטות:",
+   "h": "12b4db00",
+   "temple": "",
+   "note_required": false,
+   "en": "One brings it in for storage – to exclude vegetables, such as turnips and leeks.",
+   "note": ""
+  },
+  "7:1:2:9": {
+   "he": "<b>ובין על דבר שאין מכניסו לקיום.</b> דלא פלוג רבנן בתקנתא דידהו בפירות אילן וירק בין מין למין וכולהו חייבין במעשרות:",
+   "h": "2951d04a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And also to a thing that one does not bring in for storage.</b> – For the Rabbis did not distinguish in their enactment about fruits of the tree and vegetables between kind and kind, and all of them are liable to tithes.",
+   "note": ""
+  },
+  "7:1:2:10": {
+   "he": "<b>שיש למטה ממנו.</b> שיש כלל למטה ממנו א\"נ שיש בו אבות ותולדות:",
+   "h": "7994ae2b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That there is below it.</b> – That there is a principle below it; alternatively, that there are in it primary labors and derivatives.",
+   "note": ""
+  },
+  "7:1:3:1": {
+   "he": "<b>אנן תנינן.</b> ברישא דמתניתין:",
+   "h": "f4a3c409",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>We learned.</b> – In the first clause of the Mishnah.",
+   "note": ""
+  },
+  "7:1:3:2": {
+   "he": "<b>ר' לעזר.</b> הי' שונה כמתני' כל השוכח ור\"י היה שונה כתנא דבי ר' כל שאינו יודע עיקר שבת:",
+   "h": "168fb6d9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Elazar.</b> – Used to teach like the Mishnah, \"whoever forgets,\" and Rabbi Yoḥanan used to teach like the Tanna of the house of Rabbi, \"whoever does not know the essence of Shabbat.\"",
+   "note": ""
+  },
+  "7:1:3:3": {
+   "he": "<b>הא ר\"ל אמר וכו'.</b> כלומר גופא אמר ר\"ל:",
+   "h": "ee37da84",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here, Resh Lakish said, etc.</b> – That is, [the statement] itself: Resh Lakish said.",
+   "note": ""
+  },
+  "7:1:3:4": {
+   "he": "<b>הא אם אינו יודע כל עיקר פטור.</b> כך סלקא אדעתין למידק מיניה:",
+   "h": "b201f7c0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Hence if he does not know at all, he is exempt.</b> – So it occurred to us to infer from it.",
+   "note": ""
+  },
+  "7:1:3:5": {
+   "he": "<b>מן מה דרב תני.</b> כמתני' כל השוכח עיקר שבת ואפ\"ה פתר לה באינו יודע עיקר שבת ש\"מ מאן דתני השוכח ה\"ה לאינו יודע נמי מחיי' אחת אלא ששונה המשנה כאשר קיבלה מרבו:",
+   "h": "2e725e68",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From what Rav teaches.</b> – Like the Mishnah, \"whoever forgets the essence of Shabbat,\" and even so he explained it as one who does not know the essence of Shabbat; we learn from it that the one who teaches \"who forgets\" [holds that] the same applies to one who does not know, that he is also liable once; only he teaches the Mishnah as he received it from his teacher.",
+   "note": ""
+  },
+  "7:1:3:6": {
+   "he": "<b>קטן שנשבה בין העכו\"ם.</b> ולא ידע מעולם שיש שבת בתורה:",
+   "h": "022644af",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A child who was taken captive among the gentiles.</b> – And never knew that there is Shabbat in the Torah.",
+   "note": ""
+  },
+  "7:1:3:7": {
+   "he": "<b>הדא אמרה הוא הדא הוא הדא.</b> פי' זאת אומרת דשוכח ואינו יודע עיקר שבת שוין:",
+   "h": "6a8fc9fa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This says: this is that, this is that.</b> – Explanation: this says that one who forgets and one who does not know the essence of Shabbat are equal.",
+   "note": ""
+  },
+  "7:1:3:8": {
+   "he": "<b>הא אר\"י כל שאין וכו'.</b> כמו גופא אר\"י:",
+   "h": "fb2acd9a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here, Rabbi Yoḥanan said: whoever does not, etc.</b> – Like \"[the statement] itself: Rabbi Yoḥanan said.\"",
+   "note": ""
+  },
+  "7:1:3:9": {
+   "he": "<b>הא אינו יודע ושכח.</b> סלקא אדעתין דחייב על כל שבת ושבת:",
+   "h": "ba25009e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Hence one who does not know and forgot.</b> – It occurred to us that he is liable for each and every Sabbath.",
+   "note": ""
+  },
+  "7:1:3:10": {
+   "he": "<b>כל הדא הלכתא.</b> כולה מתני' כר' ליעזר. דכריתות פ' אמרו לו דסובר דחייב על כל אחת ואחת:",
+   "h": "bb71aa99",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All this law.</b> – The whole Mishnah is like Rabbi Eliezer of Keritot, chapter \"They said to him,\" who holds that he is liable for each and every one.",
+   "note": ""
+  },
+  "7:1:3:11": {
+   "he": "<b>ברם כרבנן.</b> אבל רבנן דר\"א והיינו ר\"ע דשאל מר\"א אם חייב בזדון שבת ושגגת מלאכות על כל מלאכה ומלאכה:",
+   "h": "9c1aeb2d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But according to the Rabbis.</b> – But the Rabbis [disputing] Rabbi Eliezer, and that is Rabbi Akiva, who asked Rabbi Eliezer whether with deliberateness regarding Shabbat and error regarding the labors he is liable for each and every labor.",
+   "note": ""
+  },
+  "7:1:3:12": {
+   "he": "<b>אינו חייב אלא אחת.</b> על כל אב מלאכה וכן בשגגת שבת וזדון מלאכות אינו חייב אלא אחת על כולן דלא אמרינן ימי' שבינתים הווין ידיעה לחלק:",
+   "h": "e9577aa2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is liable only once.</b> – For each primary labor; and likewise with error regarding Shabbat and deliberateness regarding the labors he is liable only once for all of them, for we do not say that the intervening days are awareness to divide.",
+   "note": ""
+  },
+  "7:1:3:13": {
+   "he": "<b>הדא אמרה היא הדא היא הדא.</b> דכיון דר' ליעזר מנדה יליף לחייב בשגגת שבת וזדון מלאכות א\"כ בשוכח עיקר שבת נמי פטור כמו נדה בשלמא אם אמרי' דמקרא יליף דמדכתיב שמירה אחת לשבתות הרבה ושמירה לכל שבת ושבת ומוקמינן קרא במסתבר שפיר איכא למימר דמוקמינן שמירה אחת לשבתות הרבה לאינו יודע עיקר שבת ושמירות לכל שבת לשוכח אבל אי מנדה יליף ודאי שניהם אחת הם ואין חילוק בין שוכח לאינו יודע עיקר שבת:",
+   "h": "854004c3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This says: this is that, this is that.</b> – For since Rabbi Eliezer learns from the menstruant to make liable with error regarding Shabbat and deliberateness regarding the labors, then with one who forgets the essence of Shabbat too [it is] exempt, like the menstruant. Granted, if we say that he learns from Scripture – since one keeping for many Sabbaths is written, and a keeping for each and every Sabbath, and we establish the verse according to reason – one can well say that we establish one keeping for many Sabbaths as one who does not know the essence of Shabbat, and keepings for each Sabbath as one who forgets. But if he learns from the menstruant, certainly both of them are one, and there is no distinction between one who forgets and one who does not know the essence of Shabbat.",
+   "note": ""
+  },
+  "7:1:3:14": {
+   "he": "<b>את מה שמעת מן אבוך.</b> ר' יוסי:",
+   "h": "815cb018",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What did you hear from your father?</b> – Rabbi Yose.",
+   "note": ""
+  },
+  "7:1:3:15": {
+   "he": "<b>אמר כרבי יוחנן.</b> שמע מאביו:",
+   "h": "cd2a9534",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said: like Rabbi Yoḥanan.</b> – He heard from his father.",
+   "note": ""
+  },
+  "7:1:3:16": {
+   "he": "<b>לא אמר כן.</b> בריה דר' יוסי הוה פשט עם בריה דר\"י. היה יושב ולומד עם בנו של ר' יוסי:",
+   "h": "b511532b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He did not say so.</b> – The son of Rabbi Yose used to study with the son of Rabbi Yoḥanan; he used to sit and learn with the son of Rabbi Yose.",
+   "note": ""
+  },
+  "7:1:3:17": {
+   "he": "<b>ושמע ממנו.</b> דכר' ליעזר נוטין הדברים:",
+   "h": "796b62fd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he heard from him.</b> – That the words lean like Rabbi Eliezer.",
+   "note": ""
+  },
+  "7:1:4:1": {
+   "he": "<b>ועשה אחת ועשה הנה.</b> הוה מצי למכתב וכתיב ועשה מאחת ועשה מהנה מ\"ם היתירה למדרש קאתי וגם הנה מיותר דה\"מ למכתב ועשה אחת ולמשתק דרוש ביה הכי:",
+   "h": "bb346279",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And does one\" and \"does them.\"</b> – It could have written [so], and it is written \"and does of one (<i>me-aḥat</i>),\" \"and does of them (<i>me-henah</i>)\" (Leviticus 4:2): the superfluous <i>mem</i> comes for exposition. And also \"them\" is superfluous, for it could have written \"and does one\" and been silent. He expounds in it so:",
+   "note": ""
+  },
+  "7:1:4:2": {
+   "he": "<b>ועשה מאחת לחייב על כל אחת ואחת.</b> דה\"ק ועשה מאחת שבת אחת הוא מחלל וחייב הנה חטאו' הרבה כגון שגגות שבת וזדון מלאכות:",
+   "h": "7f3eab32",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And does of one\" – to make liable for each and every one.</b> – For it says thus: \"and does of one\" – he profanes one Shabbat and is liable \"them,\" many sin offerings; such as errors [regarding the labors] on Shabbat and deliberateness regarding the labors.",
+   "note": ""
+  },
+  "7:1:4:3": {
+   "he": "<b>הנה לחיי' על כולהן אחת.</b> פעמים שהוא עושה הנה מלאכות הרבה ואינו חייב אלא אחת כגון שגגת שבת וזדון מלאכות:",
+   "h": "ce5e1928",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Them\" – to make liable for all of them once.</b> – Sometimes he does \"them,\" many labors, and is liable only once; such as error regarding Shabbat and deliberateness regarding the labors.",
+   "note": ""
+  },
+  "7:1:4:4": {
+   "he": "מהנה לחייב על תולדות:",
+   "h": "acb18bdc",
+   "temple": "",
+   "note_required": false,
+   "en": "\"Of them\" – to make liable for derivatives.",
+   "note": ""
+  },
+  "7:1:4:5": {
+   "he": "<b>ופריך או נימר.</b> דקרא ועשה מאחת מהנה בעכו\"ם מדבר דהא האי קרא בחטאת סתמא כתיב ונדרשיה נמי בעכו\"ם:",
+   "h": "3017cabc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: or shall we say.</b> – That the verse \"and does of one of them\" speaks of idolatry, for this verse is written about the sin offering without specification, and let us expound it also about idolatry.",
+   "note": ""
+  },
+  "7:1:4:6": {
+   "he": "<b>תני ר' זכיי.</b> ור\"י אמר שטעה מעתה יש לפרש קרא בעכו\"ם וכדמסיק:",
+   "h": "1cb75f4b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Zakkai taught.</b> – And Rabbi Yoḥanan said that he erred; from now there is [room] to explain the verse about idolatry, and as he concludes.",
+   "note": ""
+  },
+  "7:1:4:7": {
+   "he": "<b>לחייב על כל אחת ואחת.</b> דיליף מהשתחואה יתירא דכתיב בעכו\"ם דלחלק יצאה:",
+   "h": "d0b6b885",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To make liable for each and every one.</b> – For he learns from the superfluous bowing down written regarding idolatry, that it went out to divide.",
+   "note": ""
+  },
+  "7:1:4:8": {
+   "he": "<b>בבלייא.</b> ר' זכיי מבבל היה וא\"ל ר\"י עברת תלת נהרין שההולך מבבל לא\"י צריך לעבור ג' נהרות כלומר שכך מהלך גדול הלכת ללמוד תורה וסכנת לעבור על ג' נהרות:",
+   "h": "340ab3d2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Babylonian.</b> – Rabbi Zakkai was from Babylonia, and Rabbi Yoḥanan said to him: \"you have crossed three rivers\"; for one who goes from Babylonia to the Land of Israel must cross three rivers. That is, you walked such a great journey to learn Torah and endangered [yourself] crossing three rivers.",
+   "note": ""
+  },
+  "7:1:4:9": {
+   "he": "<b>ואיתברית.</b> ונשברת וטעית דאינו חייב אלא אחת השתחואה לאו לחלק יצאה ל\"א עברת תלת נהרין דרשת מ\"ם דמאחת ומ\"ם דמהנה והנה ואיתברית דאפילו הכי אינו חייב אלא אחת והראשון עיקר:",
+   "h": "d9dfffce",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And you have been broken.</b> – And you were broken and erred, for he is liable only once; bowing down did not go out to divide. Another version: \"you have crossed three rivers\" – you expounded the <i>mem</i> of <i>me-aḥat</i>, the <i>mem</i> of <i>me-henah</i>, and <i>henah</i>; \"and you have been broken,\" for even so he is liable only once. And the first is the main one.",
+   "note": ""
+  },
+  "7:1:4:10": {
+   "he": "<b>עד לא יתברינה וכו'.</b> סתמא דש\"ס פריך איך עלה על דעת לפרש ועשה מאחת מהנה על עכו\"ם ממה נפשך עד שלא טעה ולא דריש השתחואה יתירה דכתיב בעכו\"ם לחלק א\"כ לא היה חייב על כולן אלא אחת:",
+   "h": "03797c06",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>As long as it has not been broken, etc.</b> – The anonymous Talmud objects: how did it occur [to you] to explain \"and does of one of them\" about idolatry? Whichever way you take it: as long as he had not erred and did not expound the superfluous bowing down written regarding idolatry to divide, then he would be liable for all of them only once.",
+   "note": ""
+  },
+  "7:1:4:11": {
+   "he": "<b>יש כאן אחת.</b> שאינו חייב אפי' עשה הנה:",
+   "h": "3496bb5f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There is here \"one.\"</b> – That he is not liable [more] even if he did \"them.\"",
+   "note": ""
+  },
+  "7:1:4:12": {
+   "he": "<b>אין כאן בעכו\"ם הנה.</b> שיהא חייב הרבה:",
+   "h": "db0256e7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There is not here, with idolatry, \"them.\"</b> – That he should be liable many [times].",
+   "note": ""
+  },
+  "7:1:4:13": {
+   "he": "<b>מן דתברה בידיה.</b> וסובר דהשתחואה לחלק יצאה:",
+   "h": "cc41b790",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Once it has been broken in his hand.</b> – And he holds that bowing down went out to divide.",
+   "note": ""
+  },
+  "7:1:4:14": {
+   "he": "<b>יש כאן הנה.</b> פעמים שהוא עושה אחת כגון שעשה אלו עבודות זיבח וקיטר וכו' בהעלם אחת חייב הנה:",
+   "h": "96dc5fa3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There is here \"them.\"</b> – Sometimes he does \"one,\" such as that he did these services, slaughtered and burned incense, etc., in one lapse of awareness: he is liable \"them.\"",
+   "note": ""
+  },
+  "7:1:4:15": {
+   "he": "<b>אין כאן אחת.</b> דלמאי אתא א\"נ עד דלא תברי' קודם שהשיב ר\"י שטעה ומדתברי' היינו משאמר לו ר\"י דטעה ואין חילוק בין שני פירושים אלו:",
+   "h": "34fd5efd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There is not here \"one.\"</b> – For what would it come [to teach]? Alternatively, \"as long as it has not been broken\": before Rabbi Yoḥanan answered that he erred; and \"once it has been broken\": that is, after Rabbi Yoḥanan told him that he erred. And there is no difference between these two explanations.",
+   "note": ""
+  },
+  "7:1:4:16": {
+   "he": "<b>והיכן בעכו\"ם.</b> סיומא דקושיא הוא ואיך אפשר לאוקמ' בעכו\"ם:",
+   "h": "d3b318f5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And where with idolatry?</b> – It is the end of the difficulty: and how is it possible to establish it with idolatry?",
+   "note": ""
+  },
+  "7:1:4:17": {
+   "he": "<b>ומשני ובעבודת' ובעבודת גבוה ובהשתחוייה.</b> בהני תלת איכא לאוקמי כולא קרא כדמפרש ואזיל:",
+   "h": "d547a373",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: and with its service, and with the service of the Most High, and with bowing down.</b> – With these three one can establish the whole verse, as he goes on to explain.",
+   "note": ""
+  },
+  "7:1:4:18": {
+   "he": "<b>בעבודתה.</b> בעבודה שועבדין אותה אף על גב דלאו כעין פנים הוא שאין עובדין בעבודה כזו לגבוה חייב עליה:",
+   "h": "64d4c520",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With its service.</b> – With the service with which they serve it, even though it is not like the inner [services], for one does not serve the Most High with such a service: he is liable for it.",
+   "note": ""
+  },
+  "7:1:4:19": {
+   "he": "<b>לחייב על כל אחת ואחת.</b> אפי' יש לה עבודות הרבה ועשאן בהעלם אחד חייב על כל אחת ולהכי איצטריך מאחת:",
+   "h": "8fadce0a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To make liable for each and every one.</b> – Even if it has many services and he did them in one lapse of awareness, he is liable for each one; and therefore \"of one\" was needed.",
+   "note": ""
+  },
+  "7:1:4:20": {
+   "he": "<b>בעבודת גבוה.</b> דהיינו ד' עבודות דקחשיב ר' זכיי שבהן עובדין לגבוה:",
+   "h": "5eecd926",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With the service of the Most High.</b> – That is, the four services that Rabbi Zakkai counts, with which one serves the Most High.",
+   "note": ""
+  },
+  "7:1:4:21": {
+   "he": "<b>לחייב על כולהון אחת.</b> כרבי יוחנן ומהנה קדריש לה:",
+   "h": "06fa1fbe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To make liable for all of them once.</b> – Like Rabbi Yoḥanan; and he expounds it from \"of them.\"",
+   "note": ""
+  },
+  "7:1:4:22": {
+   "he": "<b>בהשתחווייה לחייב על מקצתה.</b> היינו שלא השתחווה בפישוט ידים ורגלי' אפ\"ה חייב עליה והכי דריש לה ממ\"ם דמהנה ל\"א שהיה שוגג בהשתחוייה וזדון בעכו\"ם או זדון בהשתחויי' ושוגג בעבודה מקצתה קרי ליה:",
+   "h": "9811a468",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With bowing down, to make liable for part of it.</b> – That is, where he did not bow down with spreading of hands and feet; even so he is liable for it. And so he expounds it from the <i>mem</i> of <i>me-henah</i>. Another version: that he was in error regarding bowing down and deliberate regarding idolatry, or deliberate regarding bowing down and in error regarding the service – he calls it \"part of it.\"",
+   "note": ""
+  },
+  "7:1:4:23": {
+   "he": "<b>כתיב.</b> לבתר ועשה מאחת מהנה כתיב אם הכהן וגו' מצות שהמשיח מביא עליהן פר איירי קרא:",
+   "h": "f56e5b27",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is written.</b> – After \"and does of one of them\" it is written, \"If the anointed priest,\" etc. (Leviticus 4:3): the verse speaks of commandments for which the anointed [priest] brings a bull.",
+   "note": ""
+  },
+  "7:1:4:24": {
+   "he": "<b>יצאה עכו\"ם שאינה מביא עליה משיח פר אלא שעירה.</b> כיחיד הלכך ליכא לאוקמי קרא דמאחת בעכו\"ם:",
+   "h": "89160996",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Idolatry is excluded, for the anointed [priest] does not bring a bull for it, but a she-goat.</b> – Like an individual; therefore one cannot establish the verse \"of one\" with idolatry.",
+   "note": ""
+  },
+  "7:1:4:25": {
+   "he": "<b>הרי חלבים ועריות.</b> וה\"ה לשאר חייבי כריתות:",
+   "h": "099ff44e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Behold, forbidden fats and forbidden relations.</b> – And the same applies to others liable to <i>karet</i>.",
+   "note": ""
+  },
+  "7:1:4:26": {
+   "he": "<b>הרי משיח מביא עליהן פר.</b> נוקמי לקרא דמאחת בהני נמי:",
+   "h": "a590c716",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For them the anointed [priest] brings a bull.</b> – Let us establish the verse \"of one\" with these too.",
+   "note": ""
+  },
+  "7:1:4:27": {
+   "he": "<b>משני לא אתינן מתני.</b> אי אפשר למתניי' בהני אלא בדברים שיש להן תולדת כגון שבת ועכו\"ם ותולדות דעכו\"ם כגון שבר מקל לפניה שהיא תולדה דהשתחווייה אבל חלבי' ועריות אין להן תולדות כלל:",
+   "h": "c08a86e8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He answers: we do not come to teach.</b> – It is impossible to teach it with these, but only with things that have derivatives, such as Shabbat and idolatry; and derivatives of idolatry, such as breaking a stick before it, which is a derivative of bowing down. But forbidden fats and forbidden relations have no derivatives at all.",
+   "note": ""
+  },
+  "7:1:4:28": {
+   "he": "<b>עריות.</b> נמי לית בהו תולדות שבפי' עשה הכתוב בהן המערה דהיינו הכנס' העטרה כגומר כל הביאה:",
+   "h": "a0649f15",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Forbidden relations.</b> – Also have no derivatives, for Scripture explicitly made one who makes initial contact – that is, the insertion of the corona – like one who completes the whole act of intercourse.",
+   "note": ""
+  },
+  "7:1:4:29": {
+   "he": "<b>חברייא אמרין.</b> דלאו מאחת מהנה קדרשי:",
+   "h": "eff94217",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The colleagues say.</b> – That they do not expound \"of one of them.\"",
+   "note": ""
+  },
+  "7:1:4:30": {
+   "he": "<b>שבת הוא לה'.</b> דמשמע לכל שבת בפני עצמו חייב:",
+   "h": "e60c292d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"It is a Sabbath to the Lord\" (Leviticus 23:3).</b> – Which implies that for each Sabbath by itself he is liable.",
+   "note": ""
+  },
+  "7:1:4:31": {
+   "he": "<b>לא העושה בו ובחבירו.</b> כגון שעשה מלאכה בין השמשות שבין שבת ויה\"כ דאין מצטרפין שני הימים לחייב עליה:",
+   "h": "31cc5b92",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not one who does on it and on another.</b> – Such as that he did a labor at twilight between Shabbat and Yom Kippur, for the two days do not combine to make him liable for it.",
+   "note": ""
+  },
+  "7:1:4:32": {
+   "he": "<b>את אמר.</b> מכאן שמעי' דאין השבתות מיצטרפות מיבעיא לן אם חולקות כגון שעשה מלאכה בשבת ובאותו העלם עשה גם ביה\"כ מי אמרינן דהימים מחלקין וחייב על כל אחד או לא:",
+   "h": "1219df0a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>You say.</b> – From here we learn that Sabbaths do not combine; the question for us is whether they divide: such as that he did a labor on Shabbat, and in the same lapse of awareness he did [one] also on Yom Kippur – do we say that the days divide and he is liable for each one, or not?",
+   "note": ""
+  }
+ },
+ "review": {}
+}

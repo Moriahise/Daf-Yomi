@@ -1,0 +1,507 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 7,
+ "teil": 3,
+ "template": {
+  "stand": "93fb2913",
+  "created": "2026-12-23",
+  "halakhot": [
+   "7:2"
+  ],
+  "comments": 60,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "7:2:1:1": {
+   "he": "מתני' <b>אבות מלאכות.</b> אותן מלאכות שהיו במשכן קרויות אבות וכולהו מלאכות אחרנייתא מהנך נפקו והוו תולדות:",
+   "h": "acecd921",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Primary labors.</b> – Those labors that were in the Tabernacle are called primary, and all the other labors come out of these and are derivatives.",
+   "note": ""
+  },
+  "7:2:1:2": {
+   "he": "<b>המעמר.</b> המאסף העמרים:",
+   "h": "22eefd97",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who gathers sheaves.</b> – One who collects the sheaves.",
+   "note": ""
+  },
+  "7:2:1:3": {
+   "he": "<b>הזורה.</b> ברחת לרוח:",
+   "h": "796ea5fb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who winnows.</b> – With a winnowing shovel, to the wind.",
+   "note": ""
+  },
+  "7:2:1:4": {
+   "he": "<b>הבורר.</b> פסולת בידיו:",
+   "h": "fdc0d4ef",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who selects.</b> – Refuse with his hands.",
+   "note": ""
+  },
+  "7:2:1:5": {
+   "he": "<b>המרקד.</b> בנפה והני תלת זורה ובורר ומרקד כולן להפריש פסולת מתוך אוכל נינהו וקחשיב להו בתלת כיון דהוו במשכן ואינן בזמן א' אלא בזה אחר זה. זורה. בתבן. בורר. בצרורות. מרקד. בסובין:",
+   "h": "aeff253a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who sifts.</b> – With a sieve. And these three, winnowing, selecting and sifting, are all for separating refuse from food; and he counts them as three, since they were in the Tabernacle and not at one time but one after another. Winnowing – with straw; selecting – with pebbles; sifting – with bran.",
+   "note": ""
+  },
+  "7:2:1:6": {
+   "he": "<b>האופה.</b> בגמ' פריך והרי אפי' תולדה דבישול:",
+   "h": "847d5ee0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who bakes.</b> – In the Gemara he objects: but it is only a derivative of cooking!",
+   "note": ""
+  },
+  "7:2:1:7": {
+   "he": "<b>הגוזז את הצמר.</b> גיזה ושאר מלאכות של צמר השנויו' במשנתינו כולן היו בצמר תכלת של מלאכת המשכן:",
+   "h": "d38d541c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who shears the wool.</b> – Shearing and the other labors of wool taught in our Mishnah were all with the blue wool of the work of the Tabernacle.",
+   "note": ""
+  },
+  "7:2:1:8": {
+   "he": "<b>המלבנו.</b> המכבסו בנתר:",
+   "h": "c2a76160",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who whitens it.</b> – One who launders it with natron.",
+   "note": ""
+  },
+  "7:2:1:9": {
+   "he": "<b>המנפצו.</b> קרפי\"ר בלע\"ז:",
+   "h": "f9b15a5e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who combs it.</b> – <i>Carpir</i> in the vernacular.",
+   "note": ""
+  },
+  "7:2:1:10": {
+   "he": "<b>המיסך.</b> אורדי\"ר בלע\"ז:",
+   "h": "e72f3087",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who warps.</b> – <i>Ordir</i> in the vernacular.",
+   "note": ""
+  },
+  "7:2:1:11": {
+   "he": "<b>בתי נירין.</b> ליצ\"ש שנתן שני חוטין בתוך הבית ניר ובגוזז ובמלבן ובכולהו אינך מפרש שיעורייהו לקמן בפ' האורג:",
+   "h": "dea8808c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Heddle loops.</b> – <i>Liches</i>: that he put two threads into the heddle loop. And for shearing and whitening and all the others he explains their measures further on in the chapter \"One who weaves.\"",
+   "note": ""
+  },
+  "7:2:1:12": {
+   "he": "<b>הפוצע.</b> כשהחוט ניתק פוצע ראשיהן ושוזרן ביד עד שיהא נארג וקאמר דאם עשה כן בשני חוטין חייב והני כולהו ממיסך ואילך עד קושר ומתיר שייכי בציידי חלזון. ותופר וקורע ביריעות הוה:",
+   "h": "5b15ac84",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who separates.</b> – When the thread is broken, he separates their ends and twists them by hand until it is woven. And he says that if he did so with two threads he is liable. And all these, from warping onward up to tying and untying, belong to the trappers of the <i>ḥilazon</i>; and sewing and tearing were with the curtains.",
+   "note": ""
+  },
+  "7:2:1:13": {
+   "he": "<b>על מנת לתפור.</b> פעמים שהנקב עגול ואינו יכול לתופרו יפה אא\"כ קורע אבל קורע שלא לתפור לא היה במשכן:",
+   "h": "0f239f1d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In order to sew.</b> – Sometimes the hole is round and he cannot sew it well unless he tears; but tearing not in order to sew was not in the Tabernacle.",
+   "note": ""
+  },
+  "7:2:1:14": {
+   "he": "<b>הצד צבי.</b> וכל מלאכת עורו נוהגת בתחשים ובעורותיהן למשכן:",
+   "h": "7559dafb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who traps a deer.</b> – And all the work of its hide applied to the <i>taḥash</i> animals and their hides for the Tabernacle.",
+   "note": ""
+  },
+  "7:2:1:15": {
+   "he": "<b>המולחו.</b> לעור:",
+   "h": "fca1ded0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who salts it.</b> – The hide.",
+   "note": ""
+  },
+  "7:2:1:16": {
+   "he": "<b>הממחקו.</b> המגרד שערו:",
+   "h": "b124b2f2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who scrapes it.</b> – One who scrapes its hair.",
+   "note": ""
+  },
+  "7:2:1:17": {
+   "he": "<b>מחתכו.</b> מקצעו ומחתכו לרצועות ולסנדלים:",
+   "h": "ac531c96",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who cuts it.</b> – Trims it and cuts it into straps and sandals.",
+   "note": ""
+  },
+  "7:2:1:18": {
+   "he": "<b>כותב ומוחק.</b> לקמן פ' הבונה מפרש שכן רושמין על קרשי משכן לידע איזו בן זוגו וכותב אות בזה ואות בזה ומוחק פעמים שטעה:",
+   "h": "a5584497",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who writes and one who erases.</b> – Further on in the chapter \"One who builds\" he explains: for so they marked the boards of the Tabernacle, to know which is its pair; and he writes a letter on this one and a letter on that one, and erases at times when he erred.",
+   "note": "The forty-eight boards of the Mishkan were taken apart at every journey and set up again at every encampment (Numbers 4:31–32). To put each board back in its proper place beside its neighbour, the Levites marked them with letters, one on each of two adjoining boards. Writing and erasing are counted among the labors of the Mishkan because of these marks. The Bavli says the same (Shabbat 103b): \"they wrote on the boards of the Tabernacle to know which is its pair.\" Only writing with a constructive purpose counts, and erasing counts only in order to write correctly again."
+  },
+  "7:2:1:19": {
+   "he": "<b>מכבה ומבעיר.</b> באש שתחת הדוד של סממנין:",
+   "h": "73158bf2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who extinguishes and one who kindles.</b> – With the fire that is under the cauldron of dyes.",
+   "note": ""
+  },
+  "7:2:1:20": {
+   "he": "<b>מכה בפטיש.</b> הוא גמר כל מלאכה שכן אומן מכה בקורנס על הסדן להחליקו בגמר מלאכה ומתני' נמי לא מחייב ליה אלא בגמר מלאכה. וי\"מ שהאומן מכה בפטיש על הכלי להשוו' עקמומיתו וכן על האבן שבבנין להשוותה לחברותיה וכה\"ג אע\"ג דלא הוה מלאכה מצד עצמה מיחייב בה משום גמר מלאכה:",
+   "h": "43f6d4ef",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who strikes with a hammer.</b> – It is the completion of every labor; for so a craftsman strikes with a mallet on the anvil to smooth it at the completion of the work. And the Mishnah too makes him liable only at the completion of the labor. And some explain that the craftsman strikes with a hammer on the vessel to even out its crookedness, and likewise on the stone in the building to even it with its fellows; and the like: even though it is not a labor in itself, he is liable for it because of the completion of the labor.",
+   "note": ""
+  },
+  "7:2:2:1": {
+   "he": "גמ' <b>כנגד מ' חסר אחת מלאכות שכתובין בכל התורה.</b> וה\"ק קרא לא תעשו כל מלאכה כמנין כל מלאכה שבתורה:",
+   "h": "10941558",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Corresponding to the forty less one [occurrences of] labor that are written in the whole Torah.</b> – And the verse says thus: \"you shall not do any labor\" – according to the count of every \"labor\" in the Torah.",
+   "note": ""
+  },
+  "7:2:2:2": {
+   "he": "<b>כל הן.</b> כל היכא דכתיב מלאכות לשון רבים בתורה אם הם חשובים כשנים או לא:",
+   "h": "5658f663",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Wherever.</b> – Wherever \"labors\" in the plural is written in the Torah, are they counted as two or not?",
+   "note": ""
+  },
+  "7:2:2:3": {
+   "he": "<b>אשגר' עייניה.</b> שלח ר' אחא עיניו בכל התורה ולא מצא כתוב מלאכות בתורה:",
+   "h": "77059dee",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He sent his eye.</b> – Rabbi Aḥa sent his eyes through the whole Torah and did not find \"labors\" written in the Torah.",
+   "note": ""
+  },
+  "7:2:2:4": {
+   "he": "<b>בעיא דא מילת'.</b> הא קא מיבעיא ליה:",
+   "h": "2732ecf3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This matter is a question.</b> – This is what is a question for him.",
+   "note": ""
+  },
+  "7:2:2:5": {
+   "he": "<b>ויבא.</b> יוסף הביתה לעשות מלאכתו:",
+   "h": "4b2c4f87",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And he went in.\"</b> – Joseph, into the house, to do his labor (Genesis 39:11).",
+   "note": ""
+  },
+  "7:2:2:6": {
+   "he": "<b>מהם.</b> מן המלאכה או לא מי אמרינן לעשות צרכיו נכנס לשכב עמה או דלמא מלאכה ממש הוא וממנינא הוא:",
+   "h": "37f9ec9c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Of them.</b> – Of [the count of] labor or not? Do we say that he entered to do his needs, to lie with her; or perhaps it is a real labor and it is of the count?",
+   "note": ""
+  },
+  "7:2:2:7": {
+   "he": "<b>מלאכתו אשר עשה.</b> ממנינא הוא דמלאכה ממש היא או דלמא דשלים עבידתיה דלא שייך בו ית' מלאכה וכל מה שאחד רוצה לעשות מיקרי עבודה:",
+   "h": "006bd115",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"His labor which He had made\" (Genesis 2:2).</b> – Is it of the count, for it is a real labor? Or perhaps [it means] that He completed His work, for labor does not apply to Him, may He be blessed, and whatever one wants to do is called work.",
+   "note": ""
+  },
+  "7:2:4:1": {
+   "he": "<b>דבר.</b> ה\"מ למכתב וכתיב דברי הרי תרי וה\"מ למכתב דברי וכתיב דברים הרי תלת ואלה בגימטרי' ל\"ו הרי ל\"ט:",
+   "h": "f28ea8dd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Word.\"</b> – It could have written [so], and it is written \"words of\" – here are two; and it could have written \"words of,\" and it is written \"the words\" – here are three. And <i>eleh</i> in gematria is thirty-six – here are thirty-nine.",
+   "note": ""
+  },
+  "7:2:4:2": {
+   "he": "<b>רבנן אמרי.</b> מאלה לחוד מצי למדרש ל\"ט:",
+   "h": "d5dc47db",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Rabbis say.</b> – From <i>eleh</i> alone one can expound thirty-nine.",
+   "note": ""
+  },
+  "7:2:4:3": {
+   "he": "<b>מן אתרא.</b> ממקומ' הוא מוכרע:",
+   "h": "5182f1ef",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From its place.</b> – From its own place it is decided.",
+   "note": ""
+  },
+  "7:2:4:4": {
+   "he": "<b>לא מיתמנעין חכמים לדרוש ה' לח'.</b> דאותיות אחה\"ע מתחלפין נמצא שהן ל\"ט:",
+   "h": "d50ac50d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Sages do not refrain from expounding <i>he</i> as <i>ḥet</i>.</b> – For the letters <i>alef</i>, <i>he</i>, <i>ḥet</i>, <i>ayin</i> are interchangeable; it turns out that they are thirty-nine.",
+   "note": ""
+  },
+  "7:2:5:1": {
+   "he": "<b>עבדין.</b> קושיות בפ' כלל גדול שלשה שנים ומחצה והוציאו בפילפול' מ' חסר אחת תולדות לכל אחת מל\"ט אבות מלאכות:",
+   "h": "5c07d81b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They engaged.</b> – In difficulties on the chapter \"A great principle\" for three and a half years, and brought out through their analysis forty less one derivatives for each one of the thirty-nine primary labors.",
+   "note": ""
+  },
+  "7:2:5:2": {
+   "he": "<b>מן דאשכחון וכו'.</b> מה שמצאו לו סמך להסמיכו לאב סמכו ותולדה שלא מצאו לה סמיכה לאב עשאו אותה תולדה דמכה בפטיש:",
+   "h": "b88e783c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What they found, etc.</b> – What they found a support for, to attach it to a primary labor, they attached; and a derivative for which they did not find an attachment to a primary labor, they made a derivative of striking with a hammer.",
+   "note": ""
+  },
+  "7:2:6:1": {
+   "he": "<b>בני דר\"ח רובא.</b> בניו של ר\"ח הגדול עשו קושיות בפרק כלל גדול ששה חדשים והוציאו וי\"ו תולדות לכל אב:",
+   "h": "731ed080",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The sons of Rabbi Ḥiyya the Great.</b> – The sons of Rabbi Ḥiyya the Great raised difficulties on the chapter \"A great principle\" for six months and brought out six derivatives for each primary labor.",
+   "note": ""
+  },
+  "7:2:6:2": {
+   "he": "<b>בנוי דר\"ח.</b> סתמא דש\"ס קאמר בניו של ר\"ח אזלו בשיטת אבוהן:",
+   "h": "1bce6b40",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The sons of Rabbi Ḥiyya.</b> – The anonymous Talmud says: the sons of Rabbi Ḥiyya went in the method of their father.",
+   "note": ""
+  },
+  "7:2:6:3": {
+   "he": "<b>כולהון משום קוצר.</b> הרי ששה תולדות לקוצר:",
+   "h": "7c12c8e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All of them because of reaping.</b> – Here are six derivatives for reaping.",
+   "note": ""
+  },
+  "7:2:6:4": {
+   "he": "<b>רבי סירוד.</b> שם חכם:",
+   "h": "73b52a72",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Sirod.</b> – The name of a sage.",
+   "note": ""
+  },
+  "7:2:6:5": {
+   "he": "<b>יהודא בנו של ר'.</b> למד מסכת מכשירין ששה חדשים לסוף בא אחד מתלמידי ר' סימאי ושאל לו דבר במכשירין ולא ידע להשיבו:",
+   "h": "a4a51826",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Yehuda the son of Rabbi.</b> – Studied tractate Makhshirin for six months; at the end one of the students of Rabbi Simai came and asked him something in Makhshirin, and he did not know how to answer him.",
+   "note": ""
+  },
+  "7:2:6:6": {
+   "he": "<b>שלא עבר על פתחה של תורה.</b> כאילו לא התחיל ללמוד מעולם:",
+   "h": "5bb8cb51",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Who did not pass over the threshold of the Torah.</b> – As if he had never begun to learn.",
+   "note": ""
+  },
+  "7:2:7:1": {
+   "he": "<b>ליידא מילה.</b> לאיזה דבר תני מנינא במתני' ממיל' קא חזינא שהן ארבעים חסר אחת:",
+   "h": "baf56f4b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For what matter?</b> – For what matter is the number taught in the Mishnah? From the matter itself we see that they are forty less one.",
+   "note": ""
+  },
+  "7:2:7:2": {
+   "he": "<b>ומשני אם עשאן וכו'.</b> בא להודיעך שאם נתעלמו ממנו כל הלכות שבת כמה חטאות חייב עליו:",
+   "h": "e84b5c23",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: if he did them, etc.</b> – It comes to let you know that if all the laws of Shabbat were hidden from him, how many sin offerings he is liable for.",
+   "note": ""
+  },
+  "7:2:8:1": {
+   "he": "<b>חייב על כל אחת ואחת.</b> דמהשתחוי' יתירה דריש לחלק לחייב על כל אחת:",
+   "h": "0cda694d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is liable for each and every one.</b> – For he expounds from the superfluous bowing down, to divide, to make liable for each one.",
+   "note": ""
+  },
+  "7:2:8:2": {
+   "he": "<b>בבלייא.</b> ר' זכיי מבבל היה ואמר ליה ר\"י עברת תלת נהרין כלומר הטרח' עצמך לעבור ג' נהרות:",
+   "h": "e5068f61",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Babylonian.</b> – Rabbi Zakkai was from Babylonia, and Rabbi Yoḥanan said to him, \"you have crossed three rivers\"; that is, you troubled yourself to cross three rivers.",
+   "note": ""
+  },
+  "7:2:8:3": {
+   "he": "<b>ואתברית.</b> ונשברת וטעית דאפילו הכי אינו חייב אלא אחת דהשתחויה לעצמה יצאה שאינו מעשה:",
+   "h": "2fdbb280",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And you have been broken.</b> – And you were broken and erred, for even so he is liable only once; for bowing down went out for itself, for it is not an act.",
+   "note": ""
+  },
+  "7:2:8:4": {
+   "he": "<b>עד לא יתברינה.</b> ר\"י קאמר לה א\"נ סתמא דש\"ס פריך איך אפשר לומר דקרא ועשה מאחת מהנה בעכו\"ם משתעי אייתר לן או אחת או הנה דאם נאמר כר' זכאי שהוא חייב על כל אחת ואחת א\"כ שפיר קאמר אחת שהוא הנה אבל הנה שהיא אחת אין כאן:",
+   "h": "adae5b29",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>As long as it has not been broken.</b> – Rabbi Yoḥanan says it; alternatively, the anonymous Talmud objects: how is it possible to say that the verse \"and does of one of them\" speaks of idolatry? Either \"one\" or \"them\" is superfluous for us. For if we say like Rabbi Zakkai, that he is liable for each and every one, then \"one that is them\" is said well; but \"them that is one\" is not here.",
+   "note": ""
+  },
+  "7:2:8:5": {
+   "he": "<b>מן דתבריה בידיה.</b> ואינו חייב אלא אחת על כולן יש כאן הנה שהיא אחת אבל אחת שהיא הנה אין כאן א\"כ א\"א לומר דמאחת מהנה יליף לחלק אלא מהשתחואה יתירה והשתחוי' לעצמה יצאה וכדמסיק. ויותר נראה דל\"ג הכא מן עד לא וכו' עד אין כאן אחת:",
+   "h": "a5256059",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Once it has been broken in his hand.</b> – And he is liable only once for all of them: there is here \"them that is one,\" but \"one that is them\" is not here. If so, it is impossible to say that he learns to divide from \"of one of them,\" but from the superfluous bowing down; and bowing down went out for itself, as he concludes. And it seems more [correct] that we do not read here from \"as long as it has not,\" etc., up to \"there is not here 'one.'\"",
+   "note": ""
+  },
+  "7:2:8:6": {
+   "he": "<b>ויהא חייב בעכו\"ם על כל אחת.</b> כי היכי דאמרינן גבי שבת:",
+   "h": "131ecfa6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And let him be liable with idolatry for each one.</b> – Just as we say regarding Shabbat.",
+   "note": ""
+  },
+  "7:2:8:7": {
+   "he": "<b>הבערה בכלל.</b> לא תעשה כל מלאכה היתה:",
+   "h": "de5a4820",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Kindling was included.</b> – In \"you shall not do any labor.\"",
+   "note": ""
+  },
+  "7:2:8:8": {
+   "he": "<b>מעשה יחידי.</b> מלאכה אחת:",
+   "h": "d45aae1d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A single act.</b> – One labor.",
+   "note": ""
+  },
+  "7:2:8:9": {
+   "he": "<b>וחייבין עליה בפני עצמה.</b> אם עשאן עם שאר מלאכות בהעלם א':",
+   "h": "f7dd3b99",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one is liable for it by itself.</b> – If he did them with other labors in one lapse of awareness.",
+   "note": ""
+  },
+  "7:2:8:10": {
+   "he": "<b>שיש בו.</b> בכלל לא תעשה כל מלאכה:",
+   "h": "aa4afe3b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That is in it.</b> – In the general category of \"you shall not do any labor.\"",
+   "note": ""
+  },
+  "7:2:8:11": {
+   "he": "<b>לא תעבדם כלל.</b> בכל מיני עבודה:",
+   "h": "b755170d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Nor serve them\" is a general category.</b> – In all kinds of service.",
+   "note": ""
+  },
+  "7:2:8:12": {
+   "he": "<b>כלל במקום א'.</b> בפ' כי תשא:",
+   "h": "2985d9ad",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A general category in one place.</b> – In the section \"When you take\" (<i>Ki Tissa</i>).",
+   "note": ""
+  },
+  "7:2:8:13": {
+   "he": "<b>ופרט במקום אחר.</b> בויקהל:",
+   "h": "45960221",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And a specification in another place.</b> – In \"And he assembled\" (<i>Vayakhel</i>).",
+   "note": ""
+  },
+  "7:2:8:14": {
+   "he": "<b>כלל שהוא בצד הפרט.</b> דסמיך ליה בחד קרא לא תשתחוה להם ולא תעבדם ולא ה\"ל יוצא מן הכלל ללמד על הכלל כולו:",
+   "h": "d868041b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A general category that is beside the specification.</b> – For it is adjacent to it in one verse, \"You shall not bow down to them nor serve them\"; and it is not \"going out of the general category to teach about the whole general category.\"",
+   "note": ""
+  },
+  "7:2:8:15": {
+   "he": "<b>כיון שאת לומד בצדו.</b> כיון שכבר כתוב בצד הכלל תו לא ה\"ל יוצא מן הכלל אע\"ג שכתוב הפרט עוד במקום אחר שלא במקום הכלל:",
+   "h": "682b4387",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Since you learn beside it.</b> – Since it is already written beside the general category, it is no longer \"going out of the general category,\" even though the specification is written again in another place, not in the place of the general category.",
+   "note": ""
+  },
+  "7:2:8:16": {
+   "he": "<b>לא שנייא.</b> אין חילוק בין כלל ואח\"כ פרט וכו' לעולם כלל ופרט הוא אלא הכא בעכו\"ם טעמא אחרינא אית ביה דלא דריש:",
+   "h": "0588c1e2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It makes no difference.</b> – There is no difference between a general category and afterwards a specification, etc.; it is always a general category and a specification. But here with idolatry there is another reason that he does not expound [it].",
+   "note": ""
+  },
+  "7:2:8:17": {
+   "he": "<b>בעכו\"ם פרט.</b> תחלה לא תשתחוה ואח\"כ כלל לא תעבדם ולא מיקרי יוצא מן הכלל:",
+   "h": "248225ae",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With idolatry the specification.</b> – First \"you shall not bow down\" and afterwards the general category \"nor serve them\"; and it is not called \"going out of the general category.\"",
+   "note": ""
+  },
+  "7:2:8:18": {
+   "he": "<b>בע\"ז כלל.</b> לא תעבדם משמע בעבודה שעובדין אותה:",
+   "h": "e0764d75",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With idolatry the general category.</b> – \"Nor serve them\" implies the service with which they serve it.",
+   "note": ""
+  },
+  "7:2:8:19": {
+   "he": "<b>ופרט בעבודת גבוה.</b> דהשתחוי' אחד מד' עבודות שעובדין להשם היא ולא דרשינן בכלל ופרט:",
+   "h": "e54e537c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the specification is in the service of the Most High.</b> – For bowing down is one of the four services with which one serves the Name; and we do not expound it with \"a general category and a specification.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}

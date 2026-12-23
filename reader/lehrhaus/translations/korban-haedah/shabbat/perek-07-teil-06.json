@@ -1,0 +1,555 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 7,
+ "teil": 6,
+ "template": {
+  "stand": "6c296680",
+  "created": "2026-12-23",
+  "halakhot": [
+   "7:2"
+  ],
+  "comments": 66,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "7:2:20:1": {
+   "he": "<b>שהותר מכלל בישול ביום טוב.</b> מתוך שהותר בישול לצורך הותר נמי שלא לצורך:",
+   "h": "53f4b97f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For it was permitted from the general category of cooking on a festival.</b> – Since cooking was permitted for a need, it was permitted also not for a need.",
+   "note": ""
+  },
+  "7:2:20:2": {
+   "he": "<b>לוקה.</b> דלא אמרינן מתוך וכו':",
+   "h": "281ebbeb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is lashed.</b> – For we do not say \"since,\" etc.",
+   "note": ""
+  },
+  "7:2:20:3": {
+   "he": "<b>שהותר מכלל חרישה ביום טוב.</b> אי מזדמני ליה צפור וחיה לשחוט ואם היה מבקש אחר עפר ינגב הדם או יטשטש ע\"י מים ולא יקיים מצות כיסוי וגם אין יכול לקפלו וליטלו מותר לחפור לכסות בו דמן ובברייתא תניא דחייב ובבבלי בפסחים (דף מ\"ד) מביא הברייתא:",
+   "h": "920ce0bb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For it was permitted from the general category of ploughing on a festival.</b> – If a bird or a wild animal happens to him to slaughter, and if he were to look for other earth the blood would dry up or be smeared by water and he would not fulfil the commandment of covering, and he also cannot fold it up and take it: it is permitted to dig, to cover their blood with it. And in a baraita it is taught that he is liable; and the Bavli in Pesaḥim (page 44) brings the baraita.",
+   "note": ""
+  },
+  "7:2:20:4": {
+   "he": "<b>לא הותרה חרישה כדרכה.</b> אף כשהתירו לו חרישה לכיסוי בי\"ט לא התירו אלא ע\"י שינוי ואינו אלא שבות בעלמא משא\"כ בישול כדרכו מותר הלכך אמרינן מתוך:",
+   "h": "8a4384ef",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Ploughing was not permitted in its usual manner.</b> – Even when they permitted him ploughing for covering on a festival, they permitted it only with a variation, and it is only a mere rabbinic rest; which is not so with cooking, which is permitted in its usual manner. Therefore we say \"since.\"",
+   "note": ""
+  },
+  "7:2:20:5": {
+   "he": "<b>דר' שמעון היא.</b> הא דמתירין ב\"ש בריש ביצה שיחפור בדקר ויכסה ובית הלל דמתירין אם היה דקר נעוץ מ\"מ גומא קעביד וצריכין לומר דהיינו טעמא דסבירא ליה כר\"ש:",
+   "h": "2e9873d1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is Rabbi Shimon's.</b> – What Beit Shammai permit at the beginning of Beitzah, that he may dig with a spade and cover; and Beit Hillel, who permit if the spade was stuck [in the ground] – in any case he makes a hole; and one must say that this is the reason, that they hold like Rabbi Shimon.",
+   "note": ""
+  },
+  "7:2:20:6": {
+   "he": "<b>דרבי שמעון אמר.</b> מלאכה שא\"צ לגופה כגון הכא שא\"צ לחרישה ולא לגומא אלא לעפרה אינו חייב עליה ואף על גב דמדרבנן אוסר ר' שמעון מכל מקום משום שמחת י\"ט התירו:",
+   "h": "2d985ee8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For Rabbi Shimon said.</b> – A labor that is not needed for itself, such as here, where he needs neither the ploughing nor the hole but only its earth, he is not liable for it. And even though Rabbi Shimon forbids it rabbinically, nevertheless because of the joy of the festival they permitted it.",
+   "note": ""
+  },
+  "7:2:20:7": {
+   "he": "<b>ה\"ג קם ר\"י עם ר' אלעזר.</b> וכ\"ה בביצה:",
+   "h": "e0ee15c6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Rabbi Yose stood up with Rabbi Elazar.\"</b> – And so it is in Beitzah.",
+   "note": ""
+  },
+  "7:2:20:8": {
+   "he": "<b>אתה אמרת דבר זה.</b> דמתני' דביצה כר' שמעון:",
+   "h": "d7d74019",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>You said this thing.</b> – That the Mishnah of Beitzah is like Rabbi Shimon.",
+   "note": ""
+  },
+  "7:2:20:9": {
+   "he": "<b>וזה.</b> השוחט חיה ועוף בי\"ט ב\"ש אומרים יתפור בדקר ויכסה ובה\"א לא ישחוט אא\"כ היה לו וכו'. א' מהם נאמר כ\"ג הן. דהא אי רבי מאיר כרבי יהודה ס\"ל דמלאכה שא\"צ לגופה לכ\"ע חייבין עליה ע\"כ לומר דלא פליגי ב\"ש וב\"ה בדבר זה דלר\"י הכל אסור לדבריך שאתה אומר דכחרישה ממש היא חפירת דקר ולא הותרה חרישה מעולם בי\"ט:",
+   "h": "9c60c19d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And this.</b> – \"One who slaughters a wild animal or a bird on a festival: Beit Shammai say he digs with a spade and covers, and Beit Hillel say he shall not slaughter unless he had,\" etc. – one of them. Shall we say they are twenty-three? For if Rabbi Meir holds like Rabbi Yehuda, that for a labor not needed for itself one is liable according to everyone, one must say that Beit Shammai and Beit Hillel do not disagree about this thing; for according to Rabbi Yehuda everything is forbidden, according to your words, that you say digging with a spade is like real ploughing, and ploughing was never permitted on a festival.",
+   "note": ""
+  },
+  "7:2:20:10": {
+   "he": "<b>אלא ר' מאיר ור\"ש אמרו דבר אחד.</b> ע\"כ לומר דר' מאיר ור\"ש תרווייהו סברי דמלאכה שא\"צ לגופה לכ\"ע פטור עליה ושפיר פליגי ב\"ש וב\"ה בשמחת י\"ט:",
+   "h": "8e5c4c9b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rather, Rabbi Meir and Rabbi Shimon said one thing.</b> – One must say that Rabbi Meir and Rabbi Shimon both hold that for a labor not needed for itself one is exempt according to everyone; and Beit Shammai and Beit Hillel well disagree about the joy of the festival.",
+   "note": ""
+  },
+  "7:2:20:11": {
+   "he": "<b>ולא כן סברנן מימר.</b> לא כן א\"ר יוחנן לעיל בפ' במה מדליקין (דף י ע\"א) גבי המכבה את הנר דר\"י פוטר בכולן חוץ מן הפתילה וא\"ר יוחנן ר' יוסי ור\"ש אמרו דבר אחד דטעמא דר' יוסי מפני שיש לו צורך בגוף הפתילה ולדבריך הול\"ל דשלשתם אמרו דבר אחד:",
+   "h": "2a4536e3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And did we not think to say so?</b> – Did not Rabbi Yoḥanan say so above in the chapter \"With what may one light\" (page 10a), regarding one who extinguishes the lamp, that Rabbi Yose exempts in all of them except for the wick? And Rabbi Yoḥanan said: Rabbi Yose and Rabbi Shimon said one thing; for the reason of Rabbi Yose is that he has a need for the wick itself. And according to your words he should have said that the three of them said one thing.",
+   "note": ""
+  },
+  "7:2:20:12": {
+   "he": "<b>ה\"ג אלא מילי דצריכין לרבנן פשיטין לכון פשיטין לרבנן צריכין לכון.</b> וה\"פ מאי דמיבעיא לרבנן והיינו ר' יוחנן דמיבעיא ליה הך בעי' דבסמוך בקצירת העשבים פשיטא לכם דהא גם בחופר לכסות פסיק רישיה הוא ואפ\"ה מתיר ר' שמי אליבא דר\"ש ומאי דפשיטא לרבנן דטעמא דמתני' דביצה משום דחרישה כלאחר יד הוא מספקא לכון אם לא אמרינן מתוך אפי' בכה\"ג:",
+   "h": "7ea85ee9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Rather, matters that are in question for the Rabbis are obvious to you; obvious ones for the Rabbis are in question for you.\"</b> – And this is the explanation: what is a question for the Rabbis, that is, Rabbi Yoḥanan, who asks the question nearby about reaping grasses, is obvious to you; for also with one who digs to cover it is an inevitable consequence, and even so Rabbi Shammai permits according to Rabbi Shimon. And what is obvious to the Rabbis, that the reason of the Mishnah of Beitzah is that it is ploughing in an unusual manner, is doubtful for you, whether we do not say \"since\" even in such a case.",
+   "note": ""
+  },
+  "7:2:20:13": {
+   "he": "<b>קצר לצורך עשבים.</b> כלו' פשיטא אם קצר לצורך עשבים שחייב משום קוצר ואינו חייב משום שהוא מייפה את הקרקע כיון דא\"צ לגופה שאין כוונתו בקצירת עשבים לייפות הקרקע כי אם ליהנות מן העשבים:",
+   "h": "a6d47c31",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He reaped for the need of grasses.</b> – That is, it is obvious: if he reaped for the need of grasses, he is liable because of reaping and is not liable because he improves the ground, since it is not needed for itself; for his intention in reaping the grasses is not to improve the ground but only to benefit from the grasses.",
+   "note": ""
+  },
+  "7:2:20:14": {
+   "he": "<b>לא צורכה.</b> לא מיבעיא לן אלא בקוצר לייפת הקרקע אם הוא חייב משום קוצר דה\"ל פסיק רישיה שא\"א לייפות הקרקע אם לא בקצירה ומודה ר\"ש דחייב:",
+   "h": "abe420c7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is needed only.</b> – The question for us is only with one who reaps to improve the ground: whether he is liable because of reaping, for it is an inevitable consequence, for it is impossible to improve the ground except by reaping, and Rabbi Shimon agrees that he is liable;",
+   "note": ""
+  },
+  "7:2:20:15": {
+   "he": "<b>ומשום מייפה את הקרקע.</b> שהיא תולדה דחורש או לא מחייב אלא משום חורש ולא משום קוצר דאף בפסיק רישיה פליג ר\"ש:",
+   "h": "2cf6ebd7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And because of improving the ground.</b> – Which is a derivative of ploughing. Or is he liable only because of ploughing and not because of reaping, for Rabbi Shimon disagrees even with an inevitable consequence?",
+   "note": ""
+  },
+  "7:2:20:16": {
+   "he": "<b>ואפי' תימר דר\"ש.</b> כלומר הא דקמיבעיא לן לר\"ש ומיבעי לן מי מודי ר\"ש בפסיק רישיה או לא אבל לרבנן דר\"ש דסוברים מלאכה שא\"צ לגופה חייבין עליה ודאי אפי' נתכוין לקצירת עשבים חייב אתרווייהו דהא מ\"מ קצר וגם הוא מייפה את הקרקע:",
+   "h": "4e5ce48f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And even if you say it is Rabbi Shimon's.</b> – That is, what is a question for us is according to Rabbi Shimon, and we ask whether Rabbi Shimon agrees with an inevitable consequence or not. But according to the Rabbis [disputing] Rabbi Shimon, who hold that for a labor not needed for itself one is liable, certainly even if he intended to reap grasses he is liable for both; for in any case he reaped, and he also improves the ground.",
+   "note": ""
+  },
+  "7:2:20:17": {
+   "he": "<b>מיליהון דרבנן.</b> הא דר' חייא בשם ר' יוחנן:",
+   "h": "87ac2a41",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The words of the Rabbis.</b> – This [statement] of Rabbi Ḥiyya in the name of Rabbi Yoḥanan.",
+   "note": ""
+  },
+  "7:2:20:18": {
+   "he": "<b>ה\"ג מסייעין לר' שמי.</b> דלעיל דאמר דלר\"ש אפי' בפסיק רישיה פטור:",
+   "h": "53916d5c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"support Rabbi Shammai.\"</b> – Above, who said that according to Rabbi Shimon even with an inevitable consequence he is exempt.",
+   "note": ""
+  },
+  "7:2:20:19": {
+   "he": "<b>לגופו.</b> אם לאכול הדג סחטו ממשקה שצף עליו והנבלע בו מותר לכתחלה דלאו מפרק הוא הואיל ולאו למשקה הוא צריך:",
+   "h": "beca4eec",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For itself.</b> – If he squeezed the fish in order to eat it, from the liquid that floats on it and that is absorbed in it, it is permitted in the first place; for it is not extracting, since he does not need the liquid.",
+   "note": ""
+  },
+  "7:2:20:20": {
+   "he": "<b>אם להוציא ציר.</b> שהוא צריך למימיו חייב חטאת:",
+   "h": "94c85ab3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If to bring out the brine.</b> – That he needs its water: he is liable to a sin offering.",
+   "note": ""
+  },
+  "7:2:20:21": {
+   "he": "<b>ואפי' תימר דר\"ש היא דמר.</b> הא ודאי כר\"ש אמר ר\"י למילתיה דלרבנן אפי' לגופו חייב דאע\"ג דא\"צ למימיו מ\"מ הרי סחט והוציא ציר:",
+   "h": "8481f6cc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And even if you say it is Rabbi Shimon's, as he said.</b> – Certainly Rabbi Yoḥanan said his statement according to Rabbi Shimon; for according to the Rabbis, even for itself he is liable, for even though he does not need its water, in any case he squeezed and brought out brine.",
+   "note": ""
+  },
+  "7:2:21:1": {
+   "he": "<b>כל דבר שהוא מבחיל את הפרי.</b> שמסייע לבשל ולגמור הפירי מלשון צמל ובחל:",
+   "h": "9790af16",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Anything that ripens the fruit.</b> – That helps to ripen and complete the fruit; from the expression \"ripe\" and \"ripening.\"",
+   "note": ""
+  },
+  "7:2:21:2": {
+   "he": "<b>המקרסם.</b> שחותך ענפים יבשים וקרסום וזימור א' הן אלא שזימור בגפן וקרסום בשאר אילנות:",
+   "h": "f1f19ff8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who trims.</b> – Who cuts dry branches. And trimming and pruning are one, only pruning is with a vine and trimming with other trees.",
+   "note": ""
+  },
+  "7:2:21:3": {
+   "he": "<b>מזרד.</b> מחתך ענפים לחים אם יש לאילן ענפים יותר מדאי:",
+   "h": "131756a0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who prunes.</b> – Cuts moist branches, if the tree has too many branches.",
+   "note": ""
+  },
+  "7:2:21:4": {
+   "he": "<b>המפסל.</b> שנוטל הפסולת:",
+   "h": "3ad5d18c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who removes the refuse.</b> – Who takes away the refuse.",
+   "note": ""
+  },
+  "7:2:21:5": {
+   "he": "<b>המזהם.</b> כשקליפות אילן נושרים מדביקים שם זבל להבריאו כדי שלא ימות האילן וי\"מ מזהם שמושחין האילנות בדבר שריחו רע כדי שיברחו התולעים מן הריח רע וימותו:",
+   "h": "f812a923",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who smears.</b> – When the bark of a tree falls off, they stick manure there to heal it so that the tree will not die. And some explain \"one who smears\": that they anoint the trees with something whose smell is bad, so that the worms will flee from the bad smell and die.",
+   "note": ""
+  },
+  "7:2:21:6": {
+   "he": "<b>המפרק.</b> פורק אבנים שעל עיקרי האילנות וי\"מ מפרק העלין מעל האילן להקל מעליו:",
+   "h": "87ca4283",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who removes.</b> – Removes stones that are on the roots of the trees; and some explain: one who removes the leaves from the tree to lighten it.",
+   "note": ""
+  },
+  "7:2:21:7": {
+   "he": "<b>מאבק.</b> שרשים המגולין מכסין אותן באבנים:",
+   "h": "629dbadf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who covers with dust.</b> – Exposed roots: they cover them with stones.",
+   "note": ""
+  },
+  "7:2:21:8": {
+   "he": "<b>המעשן.</b> עושה עשן תחת האילן להמית התולעים הגדלים בו:",
+   "h": "98caf1de",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who smokes.</b> – Makes smoke under the tree to kill the worms that grow in it.",
+   "note": ""
+  },
+  "7:2:21:9": {
+   "he": "<b>המתליע.</b> שנוטל התולעים שע\"ג האילן:",
+   "h": "9c6f688a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who removes worms.</b> – Who takes the worms that are on the tree.",
+   "note": ""
+  },
+  "7:2:21:10": {
+   "he": "<b>הקוטם.</b> נותן אפר בשרשים או שובר הראשים שבענפים כמו נקטם בראשו:",
+   "h": "8cd9f79e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who cuts back.</b> – Puts ash on the roots, or breaks the tops of the branches, as in \"cut off at its top.\"",
+   "note": ""
+  },
+  "7:2:21:11": {
+   "he": "<b>הסך.</b> פירות שלא נגמר בישולן סכין אותן בשמן כשהן מחוברין לאילן למהר בישולן:",
+   "h": "aee2676e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who anoints.</b> – Fruits whose ripening is not complete: they anoint them with oil while they are attached to the tree, to hasten their ripening.",
+   "note": ""
+  },
+  "7:2:21:12": {
+   "he": "<b>והמשקה.</b> את האילן:",
+   "h": "f0d2d32b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one who waters.</b> – The tree.",
+   "note": ""
+  },
+  "7:2:21:13": {
+   "he": "<b>והמנקב.</b> פגים כדי שיכנסו בהן הגשמים ויתבשלו מהרה:",
+   "h": "7db03bc2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one who pierces.</b> – Unripe figs, so that the rain will enter them and they will ripen quickly.",
+   "note": ""
+  },
+  "7:2:21:14": {
+   "he": "<b>והעושה בתים.</b> רגילין היו לעשות לאילן גדר אמה סביבותיו וממלאים אותו עפר וי\"מ שעושין לו סוכה מלמעלה להגן עליו מן החמה או מן הצנה:",
+   "h": "656cf86b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one who makes shelters.</b> – They were accustomed to make for the tree a fence of a cubit around it and fill it with earth. And some explain that they make for it a booth above to protect it from the sun or from the cold.",
+   "note": ""
+  },
+  "7:2:21:15": {
+   "he": "<b>חייב משום זורע.</b> שאף הנטיעה לצמוח פירי היא נעשית וזה אב בזרעים וזה אב באילנות:",
+   "h": "7331238c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is liable because of sowing.</b> – For planting too is done in order to grow fruit; and this is primary with seeds and this is primary with trees.",
+   "note": ""
+  },
+  "7:2:22:1": {
+   "he": "<b>הזומר כנוטע.</b> דלצמוחי עביד:",
+   "h": "c24dfa62",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who prunes is like one who plants.</b> – For he does it to make [it] grow.",
+   "note": ""
+  },
+  "7:2:22:2": {
+   "he": "<b>נטע וזמר בשבת.</b> בהעלם אחת:",
+   "h": "9dcd8a67",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He planted and pruned on Shabbat.</b> – In one lapse of awareness.",
+   "note": ""
+  },
+  "7:2:22:3": {
+   "he": "<b>על דעתיה דכהנ' חייב שתים.</b> דסובר דוקא נוטע כזורע אבל זומר חייב משום קוצר הלכך חייב שתים:",
+   "h": "f481c908",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to the opinion of Kahana he is liable twice.</b> – For he holds that specifically planting is like sowing, but pruning makes him liable because of reaping; therefore he is liable twice.",
+   "note": ""
+  },
+  "7:2:22:4": {
+   "he": "<b>אינו חייב אלא אחת.</b> שהרי הן שתי תולדות מאב אחד:",
+   "h": "d283a351",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is liable only once.</b> – For they are two derivatives of one primary labor.",
+   "note": ""
+  },
+  "7:2:22:5": {
+   "he": "<b>כלום א\"ר זעירא אלא הזומר כנוטע.</b> ולא כקוצר. בתמיה דא\"כ קשיא:",
+   "h": "33a5f99a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Did Rabbi Ze'ira say anything but \"one who prunes is like one who plants\"?</b> – And not like one who reaps? In wonder; for if so it is difficult.",
+   "note": ""
+  },
+  "7:2:22:6": {
+   "he": "ה\"ג ולמה לא אמר הנוטע כזומר שהרי הכל היה בכלל שדך לא תזרע האמור בשביעית:",
+   "h": "73c976a0",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"And why did he not say 'one who plants is like one who prunes'? For everything was included in 'you shall not sow your field' stated regarding the Sabbatical year.\"",
+   "note": ""
+  },
+  "7:2:22:7": {
+   "he": "<b>ויצאת זמירה.</b> דכתיב וכרמך לא תזמור. להחמיר על עצמה וכי מפני שיצאה זמירה להחמיר על עצמה. נקל עליה:",
+   "h": "d1ba83e3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And pruning went out.</b> – For it is written, \"nor prune your vineyard\" (Leviticus 25:4), to be stringent about itself. And because pruning went out to be stringent about itself, shall we be lenient about it?",
+   "note": ""
+  },
+  "7:2:22:8": {
+   "he": "<b>ה\"ג את פוטרו משום קוצר.</b> בתמיה:",
+   "h": "5d9fd554",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"You exempt him because of reaping?\"</b> – In wonder.",
+   "note": ""
+  },
+  "7:2:22:9": {
+   "he": "<b>הוי לא שנא נטע וזמר בין לרב כהנא בין לר' זעירא חייב שתים.</b> והא דקאמר ר' זעירא הזומר כנוטע היינו אף כנוטע:",
+   "h": "9c572c79",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So it makes no difference: he planted and pruned – whether according to Rav Kahana or according to Rabbi Ze'ira, he is liable twice.</b> – And what Rabbi Ze'ira says, \"one who prunes is like one who plants,\" is: also like one who plants.",
+   "note": ""
+  },
+  "7:2:23:1": {
+   "he": "<b>המוסק.</b> בזיתים:",
+   "h": "2c884b9b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who gathers.</b> – Olives.",
+   "note": ""
+  },
+  "7:2:23:2": {
+   "he": "<b>הגודר.</b> בתמרים:",
+   "h": "223846e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who cuts.</b> – Dates.",
+   "note": ""
+  },
+  "7:2:23:3": {
+   "he": "<b>אורה.</b> בתאנים:",
+   "h": "1b58824e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who picks.</b> – Figs.",
+   "note": ""
+  },
+  "7:2:23:4": {
+   "he": "<b>ההן דגזז ספוג.</b> האי מאן דקוצר ספוג או גמי או קרולין והוא האלמוג והן מיני אילנות:",
+   "h": "4023ac5c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who cut a sponge.</b> – Whoever reaps a sponge, or reeds, or <i>qarolin</i>, which is coral; and they are kinds of trees.",
+   "note": ""
+  },
+  "7:2:23:5": {
+   "he": "<b>חייב משום קוצר ומשום נוטע.</b> דע\"י הוא גדל שנית ומתעבה:",
+   "h": "ef4ffaa2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is liable because of reaping and because of planting.</b> – For through it it grows again and thickens.",
+   "note": ""
+  },
+  "7:2:23:6": {
+   "he": "<b>קוסבר וכו'.</b> כולן מיני עשבים נינהו:",
+   "h": "7e39589c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Coriander, etc.</b> – All of them are kinds of herbs.",
+   "note": ""
+  },
+  "7:2:23:7": {
+   "he": "<b>חייב משום קוצר ומשום זורע.</b> דגבי עשבים זריעה היא האב:",
+   "h": "ae43de09",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is liable because of reaping and because of sowing.</b> – For with herbs sowing is the primary labor.",
+   "note": ""
+  },
+  "7:2:23:8": {
+   "he": "<b>חייב עליה משום קוצר ומשום זורע.</b> דע\"י שניתן השני על הראשון אי אפשר להתגדל הזרע שבראשון והשני הוא יונק מן הארץ וה\"ל כזורע:",
+   "h": "ae27dbfe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is liable for it because of reaping and because of sowing.</b> – For through putting the second on the first, the seed in the first cannot grow, and the second draws from the ground, and it is like sowing.",
+   "note": ""
+  },
+  "7:2:23:9": {
+   "he": "<b>ולא פליגון.</b> הנך תרי מימרות שאמרתי בשם ריש לקיש:",
+   "h": "3b528bd7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they do not disagree.</b> – These two statements that I said in the name of Resh Lakish.",
+   "note": ""
+  },
+  "7:2:23:10": {
+   "he": "<b>הקוצצה חייב משום קוצר ומשום זורע.</b> שקצירתו מצמחת אותו ומגדלתו והיינו כמו גבי עציץ נקוב:",
+   "h": "70a4e051",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who cuts it is liable because of reaping and because of sowing.</b> – For its reaping makes it sprout and grow; and that is like with a perforated pot.",
+   "note": ""
+  },
+  "7:2:23:11": {
+   "he": "<b>המוחקה.</b> שממחק את הקורה בקציצתו וראוי למלאכה ה\"ז מכה בפטיש וחייב שלש וזהו דוקא בקורות שקמה ולא בעציץ נקוב:",
+   "h": "de831cfd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who smooths it.</b> – That he smooths the beam in his cutting and it is fit for work: this is striking with a hammer, and he is liable three times. And this is specifically with sycamore beams and not with a perforated pot.",
+   "note": ""
+  },
+  "7:2:23:12": {
+   "he": "<b>ההן דצייד כוורא.</b> האי מאן דצד דגים ממקום שהיה ניצוד ועומד מבעוד יום:",
+   "h": "99405574",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who catches a fish.</b> – Whoever catches fish from a place where they were caught and standing from the previous day.",
+   "note": ""
+  },
+  "7:2:24:1": {
+   "he": "<b>שמעית טעם.</b> שמעתי מן ר\"ש איזהו תולדות העימור ואיני יודע מה שמעתי כי שכחתי:",
+   "h": "e4e75e18",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I heard a reason.</b> – I heard from Rabbi Shimon which are the derivatives of gathering sheaves, and I do not know what I heard, for I forgot.",
+   "note": ""
+  },
+  "7:2:24:2": {
+   "he": "<b>מאי כדון.</b> מאי הוה עלה איזהו תולדות עימור:",
+   "h": "bb87def6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What then?</b> – What was [concluded] about it: which are the derivatives of gathering sheaves?",
+   "note": ""
+  },
+  "7:2:24:3": {
+   "he": "<b>ההן דכתות אורז.</b> האי מאן דכותת אורז ושעורין וחילקה כדי להסיר קליפתן חייב משום דש:",
+   "h": "da0586c3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who crushes rice.</b> – Whoever crushes rice and barley and smooths it in order to remove their husk is liable because of threshing.",
+   "note": ""
+  },
+  "7:2:24:4": {
+   "he": "<b>ההן דשטח.</b> האי מאן דפריס:",
+   "h": "d9ea2815",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who spreads.</b> – Whoever spreads out:",
+   "note": ""
+  },
+  "7:2:24:5": {
+   "he": "<b>צלין.</b> מין תאנים:",
+   "h": "4854bca3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Tzalin</i>.</b> – A kind of figs.",
+   "note": ""
+  },
+  "7:2:24:6": {
+   "he": "<b>צימוקין.</b> ענבים יבשי':",
+   "h": "29bed254",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Raisins.</b> – Dried grapes.",
+   "note": ""
+  },
+  "7:2:24:7": {
+   "he": "<b>מסוסל'.</b> מלח:",
+   "h": "bf018b2b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Mesusalah</i>.</b> – Salt.",
+   "note": ""
+  },
+  "7:2:24:8": {
+   "he": "<b>בוקלטה.</b> עצים יבשים ששוטחין ליבש וי\"ג מסוסלה קלטה חייב וכו' וה\"פ אם קבצן להנך מינים חייב משום מעמר וכ\"נ עיקר:",
+   "h": "afb9660d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Boqlatah</i>.</b> – Dry wood that they spread out to dry. And some read \"<i>mesusalah qalṭah</i>, he is liable,\" etc.; and this is the explanation: if he gathered these kinds, he is liable because of gathering sheaves. And so it seems the main [reading].",
+   "note": ""
+  },
+  "7:2:24:9": {
+   "he": "<b>כל שהוא נוגע באוכל.</b> עצמו תולדה דמעמר אבל המאספן להסיר קליפתן הוה תולדה דדש:",
+   "h": "3a92e899",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whoever touches food.</b> – Itself: [it is] a derivative of gathering sheaves; but one who gathers them to remove their husk, it is a derivative of threshing.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

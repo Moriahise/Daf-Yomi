@@ -1,0 +1,539 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 7,
+ "teil": 5,
+ "template": {
+  "stand": "5b2d0406",
+  "created": "2026-12-23",
+  "halakhot": [
+   "7:2"
+  ],
+  "comments": 64,
+  "temple_notes": 1,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "7:2:16:1": {
+   "he": "<b>כלל בעשה ופרט בלא תעשה.</b> מי דרשינן בכלל ופרט או לא:",
+   "h": "bea0e0cd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A general category in a positive commandment and a specification in a negative commandment.</b> – Do we expound [it] as a general category and a specification or not?",
+   "note": ""
+  },
+  "7:2:16:2": {
+   "he": "<b>ושבתה הארץ שבת לה' כלל.</b> היינו עשה:",
+   "h": "68d078f3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And the land shall keep a Sabbath to the Lord\" (Leviticus 25:2) is a general category.</b> – That is, a positive commandment.",
+   "note": ""
+  },
+  "7:2:16:3": {
+   "he": "<b>שדך וגו' פרט.</b> היינו לא תעשה:",
+   "h": "25ac0345",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Your field,\" etc., is a specification.</b> – That is, a negative commandment.",
+   "note": ""
+  },
+  "7:2:16:4": {
+   "he": "<b>הזרע והזמיר בכלל היה וכו'.</b> ור\"א לאו בכלל ופרט דריש לה דא\"כ אין בכלל אלא מה שבפרט אלא בדבר שהיה בכלל יליף:",
+   "h": "18d9fb50",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Sowing and pruning were included, etc.</b> – And Rabbi Elazar does not expound it as a general category and a specification, for if so the general category includes only what is in the specification; rather, he learns it [as] a thing that was included in the general category.",
+   "note": ""
+  },
+  "7:2:16:5": {
+   "he": "<b>דבר שהיא עבודה בארץ ובאילן.</b> וחרישה נמי עבודת אילן שחורשין לאילנות כדתנן. בשביעית:",
+   "h": "68d349f5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A thing that is work on the land and on a tree.</b> – And ploughing too is work for a tree, for one ploughs for trees, as we learned in Shevi'it.",
+   "note": ""
+  },
+  "7:2:16:6": {
+   "he": "<b>מה עביד לה ר\"י.</b> בכלל ופרט דר\"א:",
+   "h": "5df0bb90",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What does Rabbi Yoḥanan do with it?</b> – With the general category and specification of Rabbi Elazar.",
+   "note": ""
+  },
+  "7:2:16:7": {
+   "he": "<b>שני דברים יצאו מן הכלל.</b> הזרע והזמיר:",
+   "h": "c08e666c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Two things went out of the general category.</b> – Sowing and pruning.",
+   "note": ""
+  },
+  "7:2:16:8": {
+   "he": "<b>ושני דברים שיצאו מן הכלל אינן חולקין.</b> לא אמרינן שיצאו לחלק לחייב על כל אחת:",
+   "h": "ed71862d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And two things that went out of the general category do not divide.</b> – We do not say that they went out to divide, to make liable for each one.",
+   "note": ""
+  },
+  "7:2:16:9": {
+   "he": "<b>ולית לרבי אלעזר חולקין.</b> וכי לית ליה לרבי אלעזר ששני דברים שיצאו מן הכלל שאינן חולקין:",
+   "h": "afa72205",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And does Rabbi Elazar not hold \"they divide\"?</b> – And does Rabbi Elazar not hold that two things that went out of the general category do not divide?",
+   "note": ""
+  },
+  "7:2:16:10": {
+   "he": "<b>ומשני לחלוק אינן חולקין.</b> מודה ר\"א אבל סבירא ליה דמכל מקום ה\"ל כדבר היוצא מן הכלל ללמד על הכלל הנך דדמי' לפרטא באיזה צד מרבינן בכלל:",
+   "h": "e6a4e66c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: to divide they do not divide.</b> – Rabbi Elazar agrees; but he holds that in any case it is like a thing that went out of the general category to teach about the general category: those that resemble the specification in some respect we include in the general category.",
+   "note": ""
+  },
+  "7:2:16:11": {
+   "he": "<b>ומשני שנייא היא.</b> מודה ר\"י דאפי' שני דברים שיצאו מן הכלל מלמדין מיהו שאני הכא:",
+   "h": "d35b3a28",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: it is different.</b> – Rabbi Yoḥanan agrees that even two things that went out of the general category teach; however, here it is different.",
+   "note": ""
+  },
+  "7:2:16:12": {
+   "he": "<b>שהכלל בעשה.</b> ושבתה הארץ:",
+   "h": "5257239e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For the general category is in a positive commandment.</b> – \"And the land shall rest.\"",
+   "note": ""
+  },
+  "7:2:16:13": {
+   "he": "<b>ופרט בל\"ת.</b> לא תזרע:",
+   "h": "279d7991",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the specification in a negative commandment.</b> – \"You shall not sow.\"",
+   "note": ""
+  },
+  "7:2:16:14": {
+   "he": "<b>ועשה מלמד על ל\"ת.</b> פי' כשהכלל בעשה והפרט בל\"ת נמצא שהעשה מוסיף על הפרט ניחא דהעשה חשובה דדחיה לא תעשה לכך היא יכולה להוסיף על לא תעשה אבל בהיפך כשהכלל בל\"ת והפרט בעשה מודה ר\"א דאין מלמדין מהפרט על הכלל:",
+   "h": "371482b2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And does a positive commandment teach about a negative commandment?</b> – Explanation: when the general category is in a positive commandment and the specification in a negative commandment, it turns out that the positive commandment adds to the specification. It is well, for the positive commandment is important, for it overrides a negative commandment; therefore it can add to a negative commandment. But in the reverse, when the general category is in a negative commandment and the specification in a positive commandment, Rabbi Elazar agrees that one does not teach from the specification about the general category.",
+   "note": ""
+  },
+  "7:2:16:15": {
+   "he": "<b>ה\"ג על דעתיה דר\"א ניחא וכו' ע\"ד דר\"י מהו וכו'.</b> וה\"פ ע\"ד דר\"א דסוב' דזריעה וזמירה מלמדין על הכלל ובעינן דוקא דבר שהוא לצורך הארץ לאפוקי חפירת בורות וכו' דמותרים אפילו לכתחלה על דעתיה דר\"י דאמר דהכלל במקומו עומד א\"כ אפי' חפירת בורות וכו' אסור דבכלל ושבתה היא:",
+   "h": "723571e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"According to the opinion of Rabbi Elazar it is well, etc.; according to the opinion of Rabbi Yoḥanan, what is [the law], etc.\"</b> – And this is the explanation: according to the opinion of Rabbi Elazar, who holds that sowing and pruning teach about the general category, and we require specifically a thing that is for the need of the land, excluding the digging of pits, etc., which are permitted even in the first place. According to the opinion of Rabbi Yoḥanan, who says that the general category stands in its place, then even digging pits, etc., is forbidden, for it is in the general category of \"and it shall rest.\"",
+   "note": ""
+  },
+  "7:2:16:16": {
+   "he": "<b>ומשני כשם שאין מלמדין.</b> מן הכלל לענין איסור דלוקין על החרישה:",
+   "h": "920bb7d7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: just as they do not teach.</b> – From the general category regarding prohibition, that one is lashed for ploughing,",
+   "note": ""
+  },
+  "7:2:16:17": {
+   "he": "<b>כך אין מלמדין לענין היתר.</b> ואסורין כל מיני מלאכת הארץ:",
+   "h": "f3d35aa9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So they do not teach regarding permission.</b> – And all kinds of work of the land are forbidden.",
+   "note": ""
+  },
+  "7:2:16:18": {
+   "he": "<b>שש שנים וכו'.</b> וכל לא תעשה שבא מכח עשה הרי הוא כעשה נמצא שגם הפרט בעשה ומרבינן חרישה בעשה וממעטין חפירות בורות דפטור עלייהו (א\"נ כל לא תעשה שהוא בא מכח עשה וכו'):",
+   "h": "f2320e50",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Six years,\" etc.</b> – And every negative commandment that comes by implication of a positive commandment is like a positive commandment. It turns out that the specification too is in a positive commandment, and we include ploughing in the positive commandment and exclude digging pits, for which he is exempt. (Alternatively, every negative commandment that comes by implication of a positive commandment, etc.)",
+   "note": ""
+  },
+  "7:2:16:19": {
+   "he": "<b>אפי' עשה אין בו.</b> בחרישה לרבי יוחנן:",
+   "h": "841e8d75",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There is not even a positive commandment in it.</b> – With ploughing, according to Rabbi Yoḥanan.",
+   "note": ""
+  },
+  "7:2:16:20": {
+   "he": "<b>עובר בעשה.</b> החורש בשביעית:",
+   "h": "27024999",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He transgresses a positive commandment.</b> – One who ploughs in the Sabbatical year.",
+   "note": ""
+  },
+  "7:2:16:21": {
+   "he": "<b>וליידא מילה.</b> ולאיזה דבר כתיב ושבתה הארץ דמשמט שכל המלאכות אסורות בשביעית וקשיא לרבי יוסי דאמר אפילו עשה אין בו:",
+   "h": "b135db56",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And for what matter?</b> – And for what matter is \"and the land shall rest\" written, which implies that all labors are forbidden in the Sabbatical year? And it is difficult for Rabbi Yose, who said that there is not even a positive commandment in it.",
+   "note": ""
+  },
+  "7:2:16:22": {
+   "he": "<b>לענין לא תעשה שבו.</b> דדריש ליה בכלל ופרט אף על פי שהכלל בעשה ופרט בלא תעשה דריש ליה בכלל ופרט ואין בכלל אלא מה שבפרט וזריעה וזמירה וכו' אין אבל שאר מילי לא:",
+   "h": "93cd1dec",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For the matter of the negative commandment in it.</b> – For he expounds it as a general category and a specification: even though the general category is in a positive commandment and the specification in a negative commandment, he expounds it as a general category and a specification, and the general category includes only what is in the specification: sowing and pruning, etc., yes, but other matters, no.",
+   "note": ""
+  },
+  "7:2:17:1": {
+   "he": "<b>יכול יהו לוקין על התוספת.</b> כך מתחלת ברייתא ומסיק שם דפטור וכך היא שנויה בבבלי בפ\"ק דמ\"ק:",
+   "h": "a8afa8af",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One might think one is lashed for the addition.</b> – So the baraita begins, and it concludes there that he is exempt; and so it is taught in the Bavli in the first chapter of Mo'ed Katan.",
+   "note": ""
+  },
+  "7:2:17:2": {
+   "he": "<b>ר\"י פתר.</b> להך ברייתא על חרישה וה\"ק יכול ילקה על חרישה ולהכי קרי לה תוס' דלא נפיק עיקרו מן התורה דבפרט לא כתיב אלא זריעה וזמירה כדאמרי':",
+   "h": "c5fa108a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yoḥanan explained.</b> – This baraita as about ploughing, and it says thus: one might think he is lashed for ploughing. And therefore he calls it an \"addition,\" for its essence does not come from the Torah, for in the specification only sowing and pruning are written, as we said.",
+   "note": ""
+  },
+  "7:2:17:3": {
+   "he": "<b>יכול ילקה על איסור שני פרקים הראשונים.</b> דהיינו תוספת שביעית שאין חורשין בששית בשדה לבן אלא עד הפסח ובשדה אילן עד עצרת ונסיב לפטורא דגמר משבת בראשית מה להלן לפניה ולאחריה מותר אף כאן היא אסורה לפניה ולאחריה מותר:",
+   "h": "a61ce625",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One might think he is lashed for the prohibition of the first two chapters.</b> – That is, the addition to the Sabbatical year: that one may plough in the sixth year in a white field only until Pesaḥ and in an orchard until Shavuot. And it concludes for exemption, for he learns from the Sabbath of creation: just as there, before it and after it is permitted, so too here, it is forbidden, [but] before it and after it is permitted.",
+   "note": ""
+  },
+  "7:2:17:4": {
+   "he": "<b>אית תניי תני.</b> איסור חרישה מקראי דשש שנים וכו' ואיכא דמפיק מן הלאוין חדא כר\"י וחדא כר\"א ל\"א הנך תנאי תנו בסיומא דברייתא דלעיל יכול ילקה על התוס' בשביעית איכא תנא דמפיק ליה מדכתיב שש שנים והיינו כר\"י דה\"ק כיון דאיכא פרט בעשה דה\"ל לאו הבא מכלל עשה ודאי דמוקמי' הכלל ופרט בעשה ופטור על החרישה דאין בכלל אלא מה שבפרט ואיכא תנא דמפיק מדכתיב שדך לא תזרע דברישא דקרא כתיב ובשנה השביעית וכו' שדך לא תזרע דוקא בשנה השביעית אסור אבל קודם לכן אע\"ג דנהנ' ממנה בשביעית שרי אבל בשביעית עצמה אפי' על החרישה חייב וכר\"א:",
+   "h": "33d52987",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There are Tannaim who teach.</b> – The prohibition of ploughing from the verse \"six years,\" etc.; and there are those who derive it from the negative commandments: one like Rabbi Yoḥanan and one like Rabbi Elazar. Another version: these Tannaim taught at the end of the baraita above, \"one might think one is lashed for the addition in the Sabbatical year\": there is a Tanna who derives it from what is written, \"six years,\" and that is like Rabbi Yoḥanan. For it says thus: since there is a specification in a positive commandment, for it is a negative commandment that comes by implication of a positive commandment, certainly we establish the general category and specification in a positive commandment, and he is exempt for ploughing, for the general category includes only what is in the specification. And there is a Tanna who derives it from what is written, \"you shall not sow your field\": for at the beginning of the verse it is written, \"But in the seventh year,\" etc., \"you shall not sow your field\": specifically in the seventh year it is forbidden, but before that, even though one benefits from it in the seventh year, it is permitted; but in the seventh year itself he is liable even for ploughing; and like Rabbi Elazar.",
+   "note": ""
+  },
+  "7:2:17:5": {
+   "he": "<b>השמר בלא תעשה.</b> גבי שחוטי חוץ כתיב השמר פן תעלה עולותיך בכל מקום אשר תראה כי אם במקום אשר יבחר ה' באחד שבטיך שם תעלה עולותיך ושם תעשה וגו' והשמר פן ואל אינן אלא לא תעשה:",
+   "h": "9f1f5c6f",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>\"Take heed\" is a negative commandment.</b> – Regarding [offerings] slaughtered outside it is written, \"Take heed to yourself that you do not offer your burnt offerings in every place that you see; but in the place which the Lord shall choose in one of your tribes, there you shall offer your burnt offerings, and there you shall do,\" etc. (Deuteronomy 12:13–14). And \"take heed,\" \"lest\" and \"do not\" are only negative commandments.",
+   "note": "Deuteronomy 12:13–14 is the foundation of the exclusive sanctity of the Temple: from the time \"the place which the Lord shall choose\" was established, sacrifices may be offered only there and nowhere else. The Sages call offerings outside the sanctuary <i>sheḥutei ḥutz</i>; offering up (Leviticus 17:8–9) and slaughtering (Leviticus 17:3–4) outside the courtyard are both punished with <i>karet</i> (Zevaḥim 13:1). Korban HaEdah points out the linguistic rule that \"take heed,\" \"lest\" and \"do not\" always mark a negative commandment. So \"take heed lest you offer\" makes offering up outside a negative commandment, while \"there you shall offer\" makes offering in the Temple a positive one."
+  },
+  "7:2:17:6": {
+   "he": "<b>מה העלאה שהיא בעשה.</b> דשם תעלה אבל בחוץ לא דה\"ל לאו הבא מכלל עשה שהוא עשה:",
+   "h": "592d604b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Just as offering up, which is in a positive commandment.</b> – \"There you shall offer,\" but not outside; for it is a negative commandment that comes by implication of a positive commandment, which is a positive commandment.",
+   "note": ""
+  },
+  "7:2:17:7": {
+   "he": "<b>הרי הוא בלא תעשה.</b> דכתיב השמר פן תעלה וגו' והשמר ל\"ת הוא:",
+   "h": "20e6a82e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Is also in a negative commandment.</b> – For it is written, \"Take heed lest you offer,\" etc., and \"take heed\" is a negative commandment.",
+   "note": ""
+  },
+  "7:2:17:8": {
+   "he": "<b>אף שחיטה וזריקה שהן בעשה.</b> דשם תעשה:",
+   "h": "8b82e88c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So too slaughtering and sprinkling, which are in a positive commandment.</b> – \"And there you shall do.\"",
+   "note": ""
+  },
+  "7:2:17:9": {
+   "he": "<b>בגין דכתיב וכו'.</b> כלומר טעמא דכתב רחמנא שם תעלה ושם תעשה להקיש שחיטה וזריקה להעלייה ילפינן דאית בהו לא תעשה:",
+   "h": "966260e8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because it is written, etc.</b> – That is, the reason is that the Merciful One wrote \"there you shall offer and there you shall do,\" to compare slaughtering and sprinkling to offering up; [from this] we learn that there is a negative commandment in them.",
+   "note": ""
+  },
+  "7:2:17:10": {
+   "he": "<b>הא.</b> אי לא הוה כתיב היקישא לא היינו שומעין ל\"ת בשחיטה וזריקה אע\"ג דהעלאה בכלל ושם תעשה היתה ונאמר דהעלאה ה\"ל דבר שהיה בכלל ויצא מן הכלל ללמד על הכלל כולו יצאה אלא ודאי כיון דהלאו בל\"ת ופרט בעשה לא ה\"ל דבר היוצא מן הכלל וקשיא לר\"א:",
+   "h": "81fa6ea2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Hence.</b> – If the comparison had not been written, we would not hear a negative commandment with slaughtering and sprinkling, even though offering up was included in \"and there you shall do.\" And we would say that offering up is a thing that was included in the general category and went out of the general category to teach about the whole general category! Rather, certainly, since the prohibition is in a negative commandment and the specification in a positive commandment, it is not a thing that goes out of the general category; and it is difficult for Rabbi Elazar.",
+   "note": ""
+  },
+  "7:2:17:11": {
+   "he": "<b>מה עביד לה ר\"י.</b> ל\"ג בכלאים ואי גרסי' צ\"ל מה עביד לה ר\"א:",
+   "h": "3ddb8513",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What does Rabbi Yoḥanan do with it?</b> – We do not read it in Kilayim; and if we read it, one must say, \"What does Rabbi Elazar do with it?\"",
+   "note": ""
+  },
+  "7:2:17:12": {
+   "he": "<b>ומשני שלא תאמר וכו'.</b> לעולם אף דכלל בעשה ופרט בלא תעשה דרשינן בדבר היוצא מן הכלל והיקישא איצטריך לחלק דה\"א דאם עשאן כולן בהעלם אחת אינו חייב אלא אחת איצטרך היקישא דחייב על כל אחת ואי קשיא כיון דהעלאה יצאה מן הכלל לחלק נמי יצאה לכך קאמר שלא תאמר דשאני שחיטה וזריקה דבלאו א' נאמרו ושייכי להדדי כמו תולדות לאבות ולא יצאה העלאה אלא לחייב על אחת מהן אם עשאה בפני עצמה לכך כתיב היקישא למשמע מינה לחלק נמי שאם עשאן בהעלם אחת שחייב על כל אחת ואחת:",
+   "h": "4740e04b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: so that you should not say, etc.</b> – In truth, even where the general category is in a positive commandment and the specification in a negative commandment, we expound with a thing that goes out of the general category; and the comparison was needed to divide. For I would have said that if he did all of them in one lapse of awareness he is liable only once; the comparison was needed, that he is liable for each one. And if it is difficult – since offering up went out of the general category, it also went out to divide – therefore he says \"so that you should not say\": that slaughtering and sprinkling are different, for they were stated in one prohibition and belong to each other, like derivatives to primary labors; and offering up went out only to make liable for one of them if he did it by itself. Therefore the comparison is written, to learn from it also to divide: that if he did them in one lapse of awareness he is liable for each and every one.",
+   "note": ""
+  },
+  "7:2:18:1": {
+   "he": "<b>כל הן דתנינן.</b> כל היכא דתני תנא אבות יש להן תולדות:",
+   "h": "0646cdec",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Wherever we learned.</b> – Wherever the Tanna teaches \"primary,\" they have derivatives.",
+   "note": ""
+  },
+  "7:2:18:2": {
+   "he": "<b>תמן תנינן.</b> בריש ב\"ק:",
+   "h": "5156a338",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – At the beginning of Bava Kamma.",
+   "note": ""
+  },
+  "7:2:18:3": {
+   "he": "<b>נגיפה ודחיפה אב.</b> שכתובין בתורה כי יגח וכי יגוף:",
+   "h": "fcc528c2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Goring and pushing are primary.</b> – For they are written in the Torah, \"if it gores\" (Exodus 21:28) and \"if it hurts\" (Exodus 21:35).",
+   "note": ""
+  },
+  "7:2:18:4": {
+   "he": "<b>רבץ.</b> שראה כלים בדרך והלך ורבץ עליהן כדי לשברן:",
+   "h": "0e1ebddc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It lay down.</b> – That it saw vessels on the way and went and lay down on them in order to break them.",
+   "note": ""
+  },
+  "7:2:18:5": {
+   "he": "<b>בעט.</b> שבעט ברגליו ושבר את הכלים ואהכי הוה תולדה דקרן דכוונתן להזיק ואין הנאה להיזיקו ואין היזיקו מצוי ותדיר דכל הנך איתנהו נמי בקרן:",
+   "h": "a6a9e2dd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It kicked.</b> – That it kicked with its feet and broke the vessels. And therefore it is a derivative of the horn, for their intention is to damage, and there is no benefit in its damage, and its damage is not common and frequent; for all these are also present with the horn.",
+   "note": ""
+  },
+  "7:2:18:6": {
+   "he": "<b>תמן תנינן.</b> בריש כלים:",
+   "h": "e8bf9a56",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – At the beginning of Kelim.",
+   "note": ""
+  },
+  "7:2:18:7": {
+   "he": "<b>מדפות.</b> הקלים מן השרץ כמו שמפרש בסמוך דהנוגע בשרץ הוא תולדה דשרץ:",
+   "h": "92aa202e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Madafot</i>.</b> – Those lighter than the creeping thing, as he explains nearby: for one who touches a creeping thing is a derivative of the creeping thing.",
+   "note": ""
+  },
+  "7:2:18:8": {
+   "he": "<b>וולד טומאה.</b> ראשון ושני:",
+   "h": "55cf4490",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And offspring of impurity.</b> – First and second [degree].",
+   "note": ""
+  },
+  "7:2:18:9": {
+   "he": "<b>לטמא זיבה.</b> אינן נעשין אב הטומאה במשכב ומושב של הזב א\"נ אינן נעשין אב להיות משכב ומושב לזב לפי שאינן מיוחדין לישיבה:",
+   "h": "1058168c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To make impure [through] <i>zivah</i>.</b> – They do not become a primary source of impurity through lying and sitting of the <i>zav</i>; alternatively, they do not become primary as lying and sitting for the <i>zav</i>, because they are not designated for sitting.",
+   "note": ""
+  },
+  "7:2:18:10": {
+   "he": "<b>והכא תנינן אבות מלאכות וכו'.</b> תולדות מאי ניהו ומפרש להו כולן בסוגיין:",
+   "h": "43bfe750",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And here we learned \"primary labors,\" etc.</b> – What are the derivatives? And he explains all of them in our passage.",
+   "note": ""
+  },
+  "7:2:18:11": {
+   "he": "<b>חרץ.</b> עושה חריצין בקרקע:",
+   "h": "b813cd4f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He ditched.</b> – He makes ditches in the ground.",
+   "note": ""
+  },
+  "7:2:19:1": {
+   "he": "<b>ופריך כל אבות מלאכות מן המשכן למדו.</b> ולאיזה צורך היתה החרישה במשכן:",
+   "h": "f84a0df8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: all the primary labors they learned from the Tabernacle.</b> – And for what need was ploughing in the Tabernacle?",
+   "note": ""
+  },
+  "7:2:19:2": {
+   "he": "<b>ומשני שהיו חורשין ליטע סממנין.</b> שהיו צריכין לשמן המשחה ולצבוע תכלת ועורות אלים וכדפירשתי במתני' זכרותה של חיטה. הוא המקום החד שבראש אחד של חטה:",
+   "h": "02d9f6e1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: for they used to plough to plant herbs.</b> – For they needed [them] for the anointing oil and to dye the blue wool and the rams' skins, and as I explained in the Mishnah. \"The male [part] of wheat\": it is the sharp place at one end of a grain of wheat.",
+   "note": "The Yerushalmi needs a source in the Mishkan for ploughing. It finds one in the cultivation of the plants used in the sanctuary. The anointing oil required spices: myrrh, cinnamon, fragrant cane and cassia (Exodus 30:23–25). The blue, purple and scarlet wool for the curtains and the priestly garments, and the rams' skins dyed red (Exodus 26:14), required plant dyes. On this reading the work of the field was planting for the needs of the sanctuary. Both the anointing oil and the dyes were later prepared again for the Temple, the dyes being needed above all for the priestly garments and the parokhet."
+  },
+  "7:2:19:3": {
+   "he": "<b>תמן תנינן.</b> לקמן ס\"פ ר\"ע:",
+   "h": "79e4b11b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – Further on at the end of the chapter \"Rabbi Akiva.\"",
+   "note": ""
+  },
+  "7:2:19:4": {
+   "he": "<b>חטים מדיות.</b> חטים שבאין ממדינת מדי:",
+   "h": "54b30bbc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Median wheat.</b> – Wheat that comes from the country of Media.",
+   "note": ""
+  },
+  "7:2:19:5": {
+   "he": "<b>עשו אותן כשאר זרעוני גינה שאינן נאכלין.</b> דליחייב על שתי חיטין אף על פי שאין בהן גרוגרת:",
+   "h": "fe5e98e8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They made them like other garden seeds that are not eaten.</b> – That he should be liable for two grains of wheat, even though there is not in them [the size of] a dried fig.",
+   "note": ""
+  },
+  "7:2:19:6": {
+   "he": "ה\"ג כל דבר שהוא וכו':",
+   "h": "002738fb",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"Anything that is,\" etc.",
+   "note": ""
+  },
+  "7:2:19:7": {
+   "he": "<b>המדייר.</b> מכניס כל בהמותיו לשדה אחת שתזדבל לשון דיר של בהמה:",
+   "h": "933139af",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who pens.</b> – He brings all his animals into one field so that it will be manured; the expression is from \"pen\" of animals.",
+   "note": ""
+  },
+  "7:2:19:8": {
+   "he": "<b>המעדר.</b> חופר במרה בקרקע במקום שאין יכולין לחרוש:",
+   "h": "09259d38",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who hoes.</b> – Digs with a hoe in the ground in a place where they cannot plough.",
+   "note": ""
+  },
+  "7:2:19:9": {
+   "he": "<b>המכבד.</b> את הבית:",
+   "h": "715d10e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who sweeps.</b> – The house.",
+   "note": ""
+  },
+  "7:2:19:10": {
+   "he": "<b>המרבץ.</b> את הבית במים להרביץ האבק שלא יעלה:",
+   "h": "b361e5f5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who sprinkles.</b> – The house with water to settle the dust so that it does not rise.",
+   "note": ""
+  },
+  "7:2:19:11": {
+   "he": "<b>המפעפע גושים.</b> משבר חתיכות עפר הדבוקים יחד כדי שיהיו רפוים לזרוע בהם:",
+   "h": "c6eec182",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who breaks up clods.</b> – Breaks pieces of earth stuck together so that they will be loose for sowing in them.",
+   "note": ""
+  },
+  "7:2:19:12": {
+   "he": "<b>המברה בחרשים.</b> חותך ביערים אילנות קטנים שיגדלו ויתעבו הגדולים א\"נ מברר ביערים האילנות איזהו ראוי לקצוץ או ליטע במקום אחר:",
+   "h": "fc97f3bf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who clears in the thickets.</b> – Cuts small trees in the forests so that the large ones will grow and become thick. Alternatively, selects among the trees in the forests which is fit to cut down or to plant in another place.",
+   "note": ""
+  },
+  "7:2:19:13": {
+   "he": "<b>המצית את האור בחישת קנים.</b> שעומדים קנים בשדהו ומעכבים את המחרישה ומצית בהן האור לבערם מן השדה:",
+   "h": "1f3d722d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who sets fire to the thicket of reeds.</b> – That reeds stand in his field and hinder the plough, and he sets fire to them to remove them from the field.",
+   "note": ""
+  },
+  "7:2:19:14": {
+   "he": "<b>ובאגם תמרים.</b> המצית את האור באגם שיש בה תמרים רעים:",
+   "h": "d6714d64",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And in a marsh of dates.</b> – One who sets fire in a marsh in which there are bad date palms.",
+   "note": ""
+  },
+  "7:2:19:15": {
+   "he": "<b>וכרבי זעירא.</b> דאמר בפ\"ג דשביעית דלכך אין עושין אמה בתחלה במועד ובשביעית מפני שהוא מכשיר צדדיה לזריעה א\"כ בשבת חייב משום חורש:",
+   "h": "d61c8dc6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And like Rabbi Ze'ira.</b> – Who said in chapter three of Shevi'it that one may not make a water channel in the first place on the intermediate days of a festival and in the Sabbatical year because he prepares its sides for sowing; if so, on Shabbat he is liable because of ploughing.",
+   "note": ""
+  },
+  "7:2:19:16": {
+   "he": "<b>המסקל.</b> שמסלק את האבנים מן השדה לשון סקלו מאבן:",
+   "h": "61628220",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who clears stones.</b> – Who removes the stones from the field; the expression is from \"clear it of stones\" (Isaiah 62:10).",
+   "note": ""
+  },
+  "7:2:19:17": {
+   "he": "<b>הבונה מדריגות.</b> מעלות על פי הגאיות שלא יחליקו בירידתן לקחת המים שנתקבצו בעמק באותן הגומות להשקות בהן השדה:",
+   "h": "a9581105",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who builds steps.</b> – Steps at the mouths of the valleys, so that they will not slip in their descent to take the water that collected in the valley in those hollows, to water the field with it.",
+   "note": ""
+  },
+  "7:2:19:18": {
+   "he": "<b>נקעים.</b> הן בקעים שבקרקע:",
+   "h": "b4c5b1b7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Cracks.</b> – They are cracks in the ground.",
+   "note": ""
+  },
+  "7:2:19:19": {
+   "he": "<b>עוגיות.</b> חופר גומא תחת הגפן ליתן בה מים:",
+   "h": "dfcc4ba2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Basins.</b> – He digs a hollow under the vine to put water in it.",
+   "note": ""
+  }
+ },
+ "review": {}
+}
