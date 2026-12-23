@@ -1,0 +1,603 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 1,
+ "teil": 6,
+ "template": {
+  "stand": "622fe052",
+  "created": "2026-12-23",
+  "halakhot": [
+   "1:4"
+  ],
+  "comments": 72,
+  "temple_notes": 1,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "1:4:1:1": {
+   "he": "מתני' <b>נמנו ורבו.</b> ונמצאו של ב\"ש מרובין:",
+   "h": "1f826982",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>They were counted and they were more numerous.</b> – And those of Beit Shammai were found to be the majority.",
+   "note": ""
+  },
+  "1:4:2:1": {
+   "he": "גמ' <b>קשה.</b> לפי שהלל נשיא וענוותן:",
+   "h": "9a0bda1e",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>It was hard.</b> – Because Hillel was the Nasi and humble.",
+   "note": ""
+  },
+  "1:4:2:2": {
+   "he": "<b>כיום שנעשה בו את העגל.</b> שבעטו במשה שהיה גבר ענותן והם אמרו עשה לנו אלקים אשר ילכו לפנינו כי זה משה האיש וכו' א\"נ לפי שהרגו בתלמידי ב\"ש כבסמוך:",
+   "h": "2bb81f6e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like the day on which the calf was made.</b> – For they kicked against Moses, who was a humble man, and they said, \"Make us a god who shall go before us, for this Moses, the man,\" etc. (Exodus 32:1). Alternatively: because they killed some of the students of Beit Shammai, as below.",
+   "note": ""
+  },
+  "1:4:2:3": {
+   "he": "<b>בו ביום גדשו סאה.</b> ביום שעלו לעליית חנניא בן חזקיה וגזרו י\"ח דבר ואחת מהן נותן כיסו לנכרי ולא יוליכנו פחות פחות מד' אמות אם יש שם נכרי אותו היום הרבו סייג לתורה במדה גדושה ויפה מדדו להרבות גדר:",
+   "h": "751a6d34",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>On that day they heaped up the <i>se'ah</i>.</b> – On the day that they went up to the upper chamber of Ḥananiah ben Ḥizkiyah and decreed eighteen things, and one of them is: he gives his purse to a gentile and does not carry it less than four cubits at a time, if there is a gentile there. That day they increased the fence for the Torah in a heaped measure, and they measured well to increase the fence.",
+   "note": ""
+  },
+  "1:4:2:4": {
+   "he": "<b>מחקו אותה.</b> במדה מחוקה מדדו בו ביום שהרבו לגזור יותר מדאי ואין יכולין לעמוד בגזירתם ומתוך כך עוברין על דברי תורה נמצאת מדתם מחוקה מטפיפתה וטוב היה להם להיות מדתם טפופה ולא תבוא לידי מחק מרוב גדושה:",
+   "h": "aa139eaf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They leveled it.</b> – They measured with a leveled measure on that day, for they increased decrees too much, and [people] could not stand by their decree, and as a result they transgress words of Torah. Their measure is found to be leveled from its heaping; and it would have been better for them that their measure be heaped and not come to leveling through too much heaping.",
+   "note": ""
+  },
+  "1:4:2:5": {
+   "he": "<b>אלו היה חסרה ומלאוה יאות.</b> יפה הדבר מה שעשו חכמים:",
+   "h": "53bd38bc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If it was lacking and they filled it, it is well.</b> – The thing that the Sages did is good.",
+   "note": ""
+  },
+  "1:4:2:6": {
+   "he": "<b>לחבית.</b> כלומר למה הדבר דומה לחבית וכו':",
+   "h": "eddaca20",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To a barrel.</b> – That is, to what is the matter comparable? To a barrel, etc.",
+   "note": ""
+  },
+  "1:4:2:7": {
+   "he": "<b>והיא מחזקת.</b> השומשמין בין האגוזים אף כאן יפה תקנו והוסיפו דבר המתקיים:",
+   "h": "bd53a959",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it holds.</b> – The sesame seeds between the nuts; so too here, they enacted well and added something that endures.",
+   "note": ""
+  },
+  "1:4:2:8": {
+   "he": "<b>אלו היה מלאה וחסרוה יאות.</b> בתמיה וכי יפה הדבר הזה אף כאן חסרוה חכמים:",
+   "h": "6e1fe908",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If it was full and they diminished it, is it well?</b> – In astonishment: is this thing good? So too here, the Sages diminished it.",
+   "note": ""
+  },
+  "1:4:2:9": {
+   "he": "<b>היא מפזרת.</b> את השמן שהיה בה מתחילה אף כאן ע\"י גזירתם גרמו לעבור דשמא לא יאמין את העכו\"ם והם לא התירו להוליכ' פחות פחות מד\"א ואדם אינו מעמיד עצמו על ממונו ואתי לאתויי ד\"א ברה\"ר:",
+   "h": "427241b6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It spills.</b> – The oil that was in it from the start. So too here, through their decree they caused [people] to transgress; for perhaps he will not trust the gentile, and they did not permit carrying it less than four cubits at a time, and a person does not restrain himself regarding his money, and he will come to carry four cubits in the public domain.",
+   "note": ""
+  },
+  "1:4:3:1": {
+   "he": "<b>והיו הורגין בתלמידי הלל.</b> אילו היו רוצין לעלו' אבל ח\"ו לא הרגו אותן נ\"ל:",
+   "h": "fef41313",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they were killing the students of Hillel.</b> – If they would want to go up; but God forbid that they killed them – so it seems to me.",
+   "note": ""
+  },
+  "1:4:3:2": {
+   "he": "<b>ששה.</b> מתלמידי הלל עלו לביה\"מ:",
+   "h": "23e3b730",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Six.</b> – Of the students of Hillel went up to the study house.",
+   "note": ""
+  },
+  "1:4:3:3": {
+   "he": "<b>והשאר עמדו.</b> תלמידי ב\"ש מלמט' בחרבו' וברמחים ולא הניחו לעלות כדי שהם יהיו הרוב:",
+   "h": "2216c374",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the rest stood.</b> – The students of Beit Shammai below, with swords and spears, and did not let them go up, so that they would be the majority.",
+   "note": ""
+  },
+  "1:4:4:1": {
+   "he": "<b>י\"ח גזרו.</b> הסכימו כולם על גזירתם:",
+   "h": "942986d9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In eighteen they decreed.</b> – All of them agreed on their decree.",
+   "note": ""
+  },
+  "1:4:4:2": {
+   "he": "<b>ובי\"ח רבו.</b> עמדו למנין והיו תלמידי שמאי רוב:",
+   "h": "1eecf58c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And in eighteen they were the majority.</b> – They stood for a count, and the students of Shammai were the majority.",
+   "note": ""
+  },
+  "1:4:4:3": {
+   "he": "<b>ובי\"ח נחלקו.</b> עדיין עמדו במחלוקת' ואלו הן שנחלקו. א' אין שורין דיו. ב' סממנים. ג' כרשינן. ד' אונין של פשתן. ה' צמר ליורה. ו' מצודות חיות. ז' מצודות עופות. ח' מצודות דגים. ט' אין מוכרין. י' אין טוענין עמו. י\"א אין מגביהין עליו. י\"ב אין נותנין עורות. י\"ג ולא לכובס עכו\"ם. י\"ד לא ישאילנו. ט\"ו ולא ימכור. ט\"ז ולא ילוהו. י\"ז לא יתן לו במתנה. י\"ח לא ישלח איגרת. רמב\"ם:",
+   "h": "95c0a18d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And in eighteen they disagreed.</b> – They still remained in their dispute. And these are the ones in which they disagreed: 1. One may not soak ink. 2. Dyes. 3. Vetch. 4. Bundles of flax. 5. Wool for the cauldron. 6. Traps for animals. 7. Traps for birds. 8. Traps for fish. 9. One may not sell. 10. One may not load with him. 11. One may not lift onto him. 12. One may not give hides. 13. Nor to a gentile launderer. 14. He may not lend it. 15. Nor sell. 16. Nor lend it [money]. 17. He may not give it to him as a gift. 18. He may not send a letter. – Rambam.",
+   "note": ""
+  },
+  "1:4:4:4": {
+   "he": "<b>על פיתן וכו'.</b> כולהו מפרש לקמן:",
+   "h": "e8802a7d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Concerning their bread, etc.</b> – All of them are explained below.",
+   "note": ""
+  },
+  "1:4:4:5": {
+   "he": "<b>תמן תנינן.</b> כלומר הני תמני' ועוד תנינן בזבין פ\"ה עוד עשרה:",
+   "h": "a9a38e61",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – That is, these eight; and we also learned in Zavim chapter five another ten.",
+   "note": ""
+  },
+  "1:4:4:6": {
+   "he": "<b>האוכל אוכל ראשון.</b> מן התורה אין אוכל מטמא אדם האוכלו חוץ מנבילת עוף טהור אבל נבלת בהמה לא דדוקא מי שאין לה טומאה אלא באכילתה יצאת זו שיש לה טומאה קודם שיאכלנה וכ\"ש אוכל ראשון שאינו אב הטומאה אבל הן גזרו באותו היום על אוכל ראשון לטומאה או שני לטומאה שיהא גופו נעשה שני לטומאה ופוסל את התרומה במגעו ששני פוסל את התרומה וכן השותה משקין טמאים נמי גזרו שיהא נעשה גופו שני לתרומה לפסול את התרומה במגעו הרי אלו ג' גזרות וטעמייהו דגזרו בהו דזמנין דאכיל אוכלין טמאין ושדי משקין דתרומה לפומיה בעוד שהאוכלים טמאים בפיו ופסיל להו וזמנין דשתי משקין טמאין ובעודן בפיו שדי אוכלין דתרומה בפיו ופסיל להו ושיעור אוכלין לפסול את הגויה בחצי פרס מיהו טומאה זו אינה חמורה כל כך דסגי לה בטבילה לתרומה ולא בעיא הערב שמש כטומאה דאורייתא:",
+   "h": "3029fa97",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who eats food of first [degree impurity].</b> – By the Torah, no food makes impure a person who eats it, except the carcass of a pure bird; but not the carcass of an animal, for [the Torah speaks] specifically of one that has impurity only through its eating, which excludes this one, which has impurity before he eats it; and all the more so food of the first degree, which is not a primary source of impurity. But they decreed on that day concerning one who eats food of the first degree of impurity or of the second degree of impurity that his body becomes second degree of impurity, and disqualifies terumah by his touch, for a second degree disqualifies terumah. And likewise one who drinks impure liquids – they also decreed that his body becomes second [degree] regarding terumah, to disqualify terumah by his touch. These are three decrees. And the reason they decreed them: for sometimes he eats impure food and puts liquids of terumah into his mouth while the impure food is still in his mouth, and disqualifies them; and sometimes he drinks impure liquids and, while they are in his mouth, puts terumah food into his mouth and disqualifies it. And the measure of food to disqualify the body is half a <i>peras</i>. However, this impurity is not so severe, for immersion suffices for it regarding terumah, and it does not require sunset like an impurity of the Torah.",
+   "note": ""
+  },
+  "1:4:4:7": {
+   "he": "<b>והבא.</b> לאחר שטבל מטומאתו במים שאובין בו ביום:",
+   "h": "ff70d3fb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one who comes.</b> – After he immersed from his impurity, in drawn water on that day.",
+   "note": ""
+  },
+  "1:4:4:8": {
+   "he": "<b>וטהור גמור שנפלו וכו'.</b> וטעמא דגזרו בהני תרי דליטמא אדם לפי שהיו טובלין בימי מערות סרוחין והיו נותנין עליהן אחר כך מים שאובים להעביר סרחון המים התחילו ועשאו קבע לומר לא מי המערות מטהרין אלא המים שאובין מטהרין עמדו וגזרו עליהן טומאה דלמא אתו לבטולי תורת מקוה וטבלי בשאובים:",
+   "h": "0d804112",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And a fully pure person on whom fell, etc.</b> – And the reason they decreed on these two, that a person becomes impure: because they used to immerse in the water of cisterns that had become foul, and afterwards they would pour drawn water on themselves to remove the foulness of the water. They began to make it fixed, saying, \"It is not the water of the cisterns that purifies, but the drawn water that purifies.\" They rose and decreed impurity on them, lest they come to nullify the law of the <i>mikveh</i> and immerse in drawn water.",
+   "note": ""
+  },
+  "1:4:4:9": {
+   "he": "<b>והספר.</b> כל כתבי הקודש תורה נביאים כתובים פוסלין תרומה במגען שבתחלה היו מצניעין אוכלין דתרומה אצל ס\"ת אמרי האי קדש והאי קדש כיון דחזו דאתו ספרים לידי פסידא שהעכברים המצויים אצל אוכלין היו מפסידים את הספרים גזרו שתהא נגיעת הספר פוסל את התרומה:",
+   "h": "96024654",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the scroll.</b> – All the holy writings – Torah, Prophets, Writings – disqualify terumah by their touch. For at first they would store terumah food next to a Torah scroll, saying, \"This is holy and that is holy.\" When they saw that the scrolls came to damage, for the mice that are found near food would ruin the scrolls, they decreed that the touch of a scroll disqualifies terumah.",
+   "note": ""
+  },
+  "1:4:4:10": {
+   "he": "<b>והידים.</b> לפי שידים עסקניות הן נוגעות בבשרו במקום הטנופת וגנאי לתרומה אם יגע בה בידים מזוהמות והיא נמאסת על אוכליה לפיכך גזרו על סתם ידים שפוסלין את התרומה אא\"כ ששמרן בטהרה:",
+   "h": "6776c0cf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the hands.</b> – Because hands are busy; they touch his body in a place of dirt, and it is disgraceful for terumah if he touches it with soiled hands, and it becomes repulsive to those who eat it. Therefore they decreed that ordinary hands disqualify terumah, unless he guarded them in purity.",
+   "note": ""
+  },
+  "1:4:4:11": {
+   "he": "<b>והאוכלין שנטמאו במשקין.</b> שאותן המשקין נטמאו מחמת ידים שנגעו בהן קודם נטילה גזרו על המשקין שיטמאו את האוכלין שכל הדברים הפוסלין את התרומה מטמאין את המשקין להיות תחלה גזירה משום משקין הבאין מחמת שרץ דאשכחן בהן ראשונים מדאורייתא והא דגזרו במשקין להיותן תחילה ולא גזרו באוכלין גזירה משום אוכלין הבאין מחמת שרץ היינו טעמא משום דמשקין עלולין לקבל טומאה שאינן צריכין תיקון הכשר להביאן לידי קבלת טומאה כמו שאוכלין צריכין נתינת המים לקבל טומאה:",
+   "h": "a4951fc1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And food that became impure through liquids.</b> – Where those liquids became impure because of hands that touched them before washing: they decreed that the liquids make the food impure. For all the things that disqualify terumah make liquids impure to be first [degree] – a decree because of liquids that come [to impurity] through a creeping creature, which we find are first [degree] by the Torah. And the reason that they decreed that liquids become first and did not decree regarding food, as a decree because of food that comes [to impurity] through a creeping creature, is this: because liquids are apt to receive impurity, for they do not need the preparation of being made susceptible to bring them to receive impurity, as food needs the putting of water [on it] to receive impurity.",
+   "note": ""
+  },
+  "1:4:4:12": {
+   "he": "<b>והכלים שנטמאו במשקין.</b> שנטמאו המשקין בשרץ אע\"פ שהם ראשון לטומאה דאורייתא אין יכולין לטמא אדם וכלים שאין אדם וכלים מקבלין טומאה אלא מאב הטומאה ולא ממשקין שנטמאו בשרץ שהן ראשונים ורבנן גזרו עליהן שיטמאו כלים גזירה משום משקין דזב וזבה שהן רוקן ומימי רגליו שהן אב הטומאה ומטמאין כלים מדאורייתא:",
+   "h": "0c1216b8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And vessels that became impure through liquids.</b> – Where the liquids became impure through a creeping creature: even though they are first degree of impurity by the Torah, they cannot make a person and vessels impure, for a person and vessels receive impurity only from a primary source of impurity, and not from liquids that became impure through a creeping creature, which are first [degree]. And the Rabbis decreed concerning them that they make vessels impure – a decree because of the liquids of a <i>zav</i> and a <i>zavah</i>, which are their spittle and urine, which are a primary source of impurity and make vessels impure by the Torah.",
+   "note": ""
+  },
+  "1:4:5:1": {
+   "he": "<b>רבנן דקיסרין.</b> פליגו על הברייתא ואמרו אלו י\"ח שאמרו שגזרו יש מהן שבעה מאותן שרבו:",
+   "h": "d2e8ce30",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Rabbis of Caesarea.</b> – Disagreed with the baraita and said: of these eighteen that they said were decreed, some are seven of those in which they were the majority.",
+   "note": ""
+  },
+  "1:4:5:2": {
+   "he": "<b>ואלו.</b> דקחשיב בסמוך. הן אחד עשר הנותרים מאותן שרבו:",
+   "h": "f3991269",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And these.</b> – That are counted just below: they are the remaining eleven of those in which they were the majority.",
+   "note": ""
+  },
+  "1:4:5:3": {
+   "he": "<b>מי שהחשיך בדרך נותן כיסו לנכרי.</b> ולא יטלטלנו פחות פחות מד\"א:",
+   "h": "ff2da077",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One for whom it became dark on the road gives his purse to a gentile.</b> – And he may not carry it less than four cubits at a time.",
+   "note": ""
+  },
+  "1:4:5:4": {
+   "he": "<b>כל המטלטלין מביאן את הטומאה כעובי המרדע.</b> והוא מלמד הבקר ויש בהקיפו טפח אבל אין בעביו טפח ואע\"פ שמן התורה אין אוהל פחות מטפח גזרו רבנן על כל המטלטלין שיש בהקיפן טפח שאם ראשן אחד האהיל על המת וראשן אחד על הכלים מביאן להן טומאת אוהל גזירה אטו מי שיש בעוביו טפח שמביא את הטומאה מדאורייתא:",
+   "h": "0a0da28a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All movable objects bring the impurity [if they are] as thick as an ox-goad.</b> – That is the tool for driving cattle, and its circumference is a handbreadth, but its thickness is not a handbreadth. And even though by the Torah there is no tent less than a handbreadth, the Rabbis decreed concerning all movable objects that have a circumference of a handbreadth that if one end of them overshadowed a corpse and one end overshadowed vessels, they bring tent-impurity to them – a decree on account of one that has a thickness of a handbreadth, which brings the impurity by the Torah.",
+   "note": ""
+  },
+  "1:4:5:5": {
+   "he": "<b>כיצד בוצרין בית הפרס.</b> ויהיו ענבים שגדלו בו טהורים ותנן ברפי\"ח דאהלות שמזין על האדם וכלים ושונים ובוצרין ומוציאן חוץ לבית הפרס ואחרים מקבלין מהן ומוליכין לגת ואם נגעו אלו באלו טמאים כדברי בית הלל. ובית שמאי אומרים אוחז את המגל בסיב או בוצר בצור ונותנין לתוך הכפישה ומוליך לגת וקסברי רבנן דקיסרין דנמנו ורבו בית שמאי על בית הלל בזה והלכה כבית שמאי שצריך לאחוז המגל בסיב דהבוצר לגת הוכשר אפילו לטומאת בית הפרס:",
+   "h": "4ce6dd55",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How does one harvest a <i>beit ha-peras</i>?</b> – So that the grapes that grew in it should be pure. And we learned at the beginning of chapter eighteen of Ohalot that one sprinkles on the person and the vessels a first and a second time, and harvests and takes them outside the <i>beit ha-peras</i>, and others receive them from them and bring them to the winepress; and if these touched those, they are impure – according to the words of Beit Hillel. And Beit Shammai say: he holds the sickle in bast, or harvests with a flint, and puts [the grapes] into a basket, and brings them to the winepress. And the Rabbis of Caesarea hold that they were counted and Beit Shammai outnumbered Beit Hillel in this, and the law is like Beit Shammai, that one must hold the sickle in bast; for one who harvests for the winepress has made [the grapes] susceptible even to the impurity of a <i>beit ha-peras</i>.",
+   "note": ""
+  },
+  "1:4:5:6": {
+   "he": "<b>המניח כלים תחת הצינור.</b> שקבעו ולבסוף חקקו להמשיך מים למקוה דשוב אינו פוסל אבל הכלים פוסלין משום שאיבה אחד מניח ואחד שוכח דברי בית שמאי ובית הלל מטהרים בשוכח ורבו ב\"ש על בית הלל דאפילו בשוכח פסול:",
+   "h": "300365de",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who places vessels under the spout.</b> – Which he fixed and afterwards hollowed out to draw water to a <i>mikveh</i>, so that it no longer disqualifies; but the vessels disqualify because of drawing: whether one places them or forgets them – the words of Beit Shammai. And Beit Hillel declare pure in the case of one who forgets. And Beit Shammai outnumbered Beit Hillel, that even in the case of one who forgets it is disqualified.",
+   "note": ""
+  },
+  "1:4:5:7": {
+   "he": "<b>על ששה ספיקות שורפין את התרומה.</b> על ספק בית הפרס ועל ספק עפר הבא מארץ העמים ועל ספק בגדי ע\"ה ועל ספק כלים הנמצאים ועל ספק הרוקין ועל ספק מי רגלי אדם שכנגד מי רגלי הבהמה והני ששה ספיקות בשית קחשיב ליה הרי י\"א:",
+   "h": "8fc86b64",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of six doubts one burns terumah.</b> – Because of a doubtful <i>beit ha-peras</i>, because of doubtful earth that comes from the land of the nations, because of doubtful garments of an unlearned person, because of doubtful vessels that are found, because of doubtful spittle, and because of doubtful human urine that is opposite animal urine. And these six doubts he counts as six; that makes eleven.",
+   "note": ""
+  },
+  "1:4:5:8": {
+   "he": "<b>אף גידולי תרומה.</b> בו ביום רבו שאפי' בדבר שזרעו כלה כגון תבואה וקטניות גזירה משום תרומה טמאה ביד כהן שאסורה באכילה ואתי לזרעה וחיישינן דלמא אדמשהי לה עד זמן זריעה אתי למיכלה בטומאתה הלכך גזרו שתהא בשמה הראשון אף לאחר הזריעה ותהי' תרומה טמאה:",
+   "h": "0d0f7a4b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even the growths of terumah.</b> – On that day they were the majority [in deciding] that even in a thing whose seed disintegrates, such as grain and legumes, [the growth is terumah] – a decree because of impure terumah in the hand of a priest, which is forbidden to eat, and he will come to sow it; and we are concerned that while he keeps it until the time of sowing he may come to eat it in its impurity. Therefore they decreed that it should keep its first name even after sowing, and it is impure terumah.",
+   "note": ""
+  },
+  "1:4:5:9": {
+   "he": "<b>אילין עשרה הראשונים.</b> דקחשיב בברייתא שלא היה אלא י\"ז אם לא חשבינן טבול יום דסובר ט\"י דאורייתא הוא וצא מהן שבעה שרבו ולא גזרו נשתיירו עשרה:",
+   "h": "6c6b2bcf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>These first ten.</b> – That he counts in the baraita, for there were only seventeen if we do not count the <i>tevul yom</i>, for he holds that [the impurity of] a <i>tevul yom</i> is from the Torah. And take out from them the seven in which they were the majority and did not decree; ten remain.",
+   "note": ""
+  },
+  "1:4:5:10": {
+   "he": "<b>והשאר.</b> פי' עוד שמנה שגזרו בו ביום:",
+   "h": "0dbc1958",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the rest.</b> – Explanation: another eight that they decreed on that day.",
+   "note": ""
+  },
+  "1:4:5:11": {
+   "he": "<b>מן מה דתני.</b> כלומר הני שמנה נכללים בתוך הנך דתני ר' שמעון ב\"י דאף רשב\"י שמנה עשרה קחשיב:",
+   "h": "11d695a4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From what is taught.</b> – That is, these eight are included in those that Rabbi Shimon ben Yoḥai taught; for Rabbi Shimon bar Yoḥai also counts eighteen.",
+   "note": ""
+  },
+  "1:4:5:12": {
+   "he": "<b>ועל חומצן.</b> ועל חומץ שלהן:",
+   "h": "e8b2da1a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And concerning their vinegar.</b> – And concerning their vinegar.",
+   "note": ""
+  },
+  "1:4:5:13": {
+   "he": "<b>ועל צירן.</b> ציר דגים דלמא מדג טמא הוא:",
+   "h": "e0018d84",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And concerning their brine.</b> – Fish brine; perhaps it is from an impure fish.",
+   "note": ""
+  },
+  "1:4:5:14": {
+   "he": "<b>ועל מורייסן.</b> שדרכן לתת בו יין:",
+   "h": "0d2d3d47",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And concerning their <i>muryas</i>.</b> – For their way is to put wine in it.",
+   "note": ""
+  },
+  "1:4:5:15": {
+   "he": "<b>כבושיהן.</b> דגים וירק הכבושין במים דחיישינן שמא נתנו בהן חומץ:",
+   "h": "b7a72187",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Their pickled foods.</b> – Fish and vegetables pickled in water, for we are concerned lest they put vinegar in them.",
+   "note": ""
+  },
+  "1:4:5:16": {
+   "he": "<b>שלוקיהן.</b> כל דבר שבישלו עכו\"ם אפי' בכלי טהור:",
+   "h": "e4ba18b5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Their boiled foods.</b> – Anything that gentiles cooked, even in a pure vessel.",
+   "note": ""
+  },
+  "1:4:5:17": {
+   "he": "<b>מלוחיהן.</b> מליח שמלחו עכו\"ם:",
+   "h": "bf5f7680",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Their salted foods.</b> – Salted fish that gentiles salted.",
+   "note": ""
+  },
+  "1:4:5:18": {
+   "he": "<b>חילקה.</b> מין דגים קטנים טהורים והיא סולתנית ואין לה סנפיר ועתיד לגדל לאחר זמן קיי\"ל דמותרת אלא שגזרו מפני שעירבונ' עולה עמה דגים טמאים הדומי' לה ל\"א חילקא חטים דמתברי באסיתא לשנים:",
+   "h": "61a1844f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Ḥilka</i>.</b> – A kind of small pure fish, which is a <i>sultanit</i>, and it has no fin [now] and will grow one later; we hold that it is permitted, but they decreed because impure fish that resemble it come up mixed with it. Another version: <i>ḥilka</i> is wheat that was broken in a mortar into two.",
+   "note": ""
+  },
+  "1:4:5:19": {
+   "he": "<b>ועל השחיקה.</b> עכו\"ם ששחק דברים המותרים ואין להכירם שאסור ליקח מהם דלמא ערבי בהו דברים אסורים ל\"א חטים דמתחלקי' לג' חלקי':",
+   "h": "b91bf853",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And concerning <i>sheḥikah</i>.</b> – A gentile who ground permitted things and they cannot be recognized: it is forbidden to take from them, lest they mixed forbidden things into them. Another version: wheat that was split into three parts.",
+   "note": ""
+  },
+  "1:4:5:20": {
+   "he": "<b>טיסני.</b> חיטי' דמתחלקים אחד לד' חלקם:",
+   "h": "e7f19073",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Tisni</i>.</b> – Wheat that was split, one into four parts.",
+   "note": ""
+  },
+  "1:4:5:21": {
+   "he": "<b>ועל לשונן.</b> שלא ירגיל אדם עצמו ובניו לדבר בלשון עכו\"ם:",
+   "h": "e86aef23",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And concerning their language.</b> – That a person should not accustom himself and his children to speak in the language of the gentiles.",
+   "note": ""
+  },
+  "1:4:5:22": {
+   "he": "<b>ועל עדותן.</b> שאין מקבלין עדות מהם אפי' במסיח לפי תומו אלא לעדות אשה בלבד:",
+   "h": "40669a49",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And concerning their testimony.</b> – That one does not accept testimony from them, even from one speaking innocently, except for testimony about a woman only.",
+   "note": ""
+  },
+  "1:4:5:23": {
+   "he": "<b>ועל מתנותיהן.</b> שלא נקבל מהן מתנות שלא יהא נגרר אבתרייהו:",
+   "h": "ebb35e08",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And concerning their gifts.</b> – That we should not accept gifts from them, so that one should not be drawn after them.",
+   "note": ""
+  },
+  "1:4:5:24": {
+   "he": "<b>על בניהן.</b> שלא יהא תינוק ישראל רגיל אצלו:",
+   "h": "ea39356d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Concerning their sons.</b> – That a Jewish child should not be accustomed to be with him.",
+   "note": ""
+  },
+  "1:4:5:25": {
+   "he": "<b>ועל בנותיהן.</b> לאסור ביאתן אפי' בזנות אף על פי שאינו מפורש בתורה:",
+   "h": "fff0c15a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And concerning their daughters.</b> – To forbid relations with them even as harlotry, even though it is not explicit in the Torah.",
+   "note": ""
+  },
+  "1:4:5:26": {
+   "he": "<b>ועל בכוריהם.</b> שהמוכר קרקע לעכו\"ם יביא בכורים מן הקרקע ההיא כי היכא דיטרח ויקנה מיד העכו\"ם וכדתנן בספ\"ד דגיטין:",
+   "h": "40db4476",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>And concerning their first fruits.</b> – That one who sells land to a gentile shall bring first fruits from that land, so that he will take the trouble to buy it back from the gentile; and as we learned at the end of chapter four of Gittin.",
+   "note": "First fruits (<i>bikkurim</i>) of the seven species with which the Land of Israel is praised were brought in a basket to the Temple in Jerusalem, set down before the altar, and handed to the priest, while the owner recited the declaration \"My father was a wandering Aramean\" (Deuteronomy 26:1–11; Mishnah Bikkurim 3:2–6). The decree mentioned here is the one in Mishnah Gittin 4:9: if a Jew sold his field in the Land of Israel to a gentile, first fruits must still be brought from its produce. Korban HaEdah explains that the seller himself is meant: since he remains bound to bring first fruits from that field to the Temple, he will make the effort to redeem the land from the gentile."
+  },
+  "1:4:6:1": {
+   "he": "<b>עמום.</b> לשון גמגום שגמגמו בה וכהה מראיתו דוהנה כהה מתרגמינן והא עמיא והיינו נמי שכהה ההלכה:",
+   "h": "cf86425f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Dimmed (<i>imum</i>).</b> – An expression of stammering, that they stammered over it, and its appearance became dim; for \"and behold, it is dim\" (Leviticus 13:6) is rendered in the Targum <i>ve-ha amya</i>. And that is also [meant here], that the law became dim.",
+   "note": ""
+  },
+  "1:4:6:2": {
+   "he": "<b>כך אנו אומרים.</b> כלומר מי אמרי' שעמעמו עליה והתירוה או שעמעמו עליה ואסרו' והחמירו בה ביותר ממה שהחמירו הראשונים:",
+   "h": "993c2500",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we say.</b> – That is, do we say that they dimmed it and permitted it, or that they dimmed it and forbade it, and were stricter about it than the earlier ones were strict?",
+   "note": ""
+  },
+  "1:4:6:3": {
+   "he": "<b>ויש עמעום לאיסור.</b> בתמיה אם החמירו בה אדרבה הנה נתנו בה יותר אור אלא ודאי להתירא עממו ומאי קמספקא ליה לר' יוסא:",
+   "h": "e0caf726",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And is there dimming toward prohibition?</b> – In astonishment: if they were stricter about it, on the contrary, they gave it more light! Rather certainly they dimmed it toward permission; and what was Rabbi Yosa in doubt about?",
+   "note": ""
+  },
+  "1:4:6:4": {
+   "he": "<b>ופריך ופת.</b> וכי לא דמי לתבשילי עכו\"ם דהא תרווייהו משום חתנות אסירי וכי אנו אומרים דבמקום שאין תבשיל ישראל שיהא תבשיל עכו\"ם מותר אלא לכ\"ע אסור א\"כ אף בפת נאמר כן דעמעמו עליו ואסרו:",
+   "h": "65b6842f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: and bread?</b> – Is it not like the cooked food of gentiles? For both are forbidden because of intermarriage. And do we say that in a place where there is no cooked food of a Jew, the cooked food of a gentile is permitted? Rather according to everyone it is forbidden. If so, we should say the same about bread, that they dimmed it and forbade it.",
+   "note": ""
+  },
+  "1:4:6:5": {
+   "he": "<b>ומשני אלא כן היא.</b> דעמעמו על הפת והתירוה במקום שאין פת ישראל מצויה ולא כדקאמרת דאפילו במקום שפת מצוי' ודקשי' לך מ\"ש מתבשיל שאני פת שהיא חיי נפש שאי אפשר לחיות בלא פת:",
+   "h": "4364b44c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: rather, so it is.</b> – That they dimmed [the law] about bread and permitted it in a place where Jewish bread is not available, and not as you said, even in a place where bread is available. And as for what is difficult for you, what is different from cooked food: bread is different, for it is the life of the soul, since one cannot live without bread.",
+   "note": ""
+  },
+  "1:4:6:6": {
+   "he": "<b>כדברי מי שהוא מתיר.</b> שעמעמו עליה והתירוה במקום שאין פת ישראל:",
+   "h": "6efe7306",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to the words of the one who permits.</b> – That they dimmed it and permitted it in a place where there is no Jewish bread.",
+   "note": ""
+  },
+  "1:4:6:7": {
+   "he": "<b>ובלבד מן הפלטר.</b> אומן לאפות פת למכור אבל לא מפת בע\"ה:",
+   "h": "a224d43e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided that it is from the baker (<i>palter</i>).</b> – A craftsman who bakes bread to sell; but not from the bread of a householder.",
+   "note": ""
+  },
+  "1:4:6:8": {
+   "he": "<b>ולא עבדין כן.</b> פי' לא נהוגין כרבנן דקיסרין אלא אוכלי' אף מפת בע\"ה במקום שפת דחוק:",
+   "h": "34e9e0bb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they do not do so.</b> – Explanation: they do not follow the practice of the Rabbis of Caesarea, but eat even from the bread of a householder in a place where bread is scarce.",
+   "note": ""
+  },
+  "1:4:7:1": {
+   "he": "<b>שלא נשתנה מברייתו.</b> מותר לקנות מהן מכאן שבישולי עכו\"ם אסורים:",
+   "h": "2d187fec",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That has not changed from its natural state.</b> – It is permitted to buy from them; from here [we learn] that the cooked food of gentiles is forbidden.",
+   "note": ""
+  },
+  "1:4:7:2": {
+   "he": "<b>התיבון.</b> ר' חייא:",
+   "h": "48bdf6a0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They objected.</b> – Rabbi Ḥiyya.",
+   "note": ""
+  },
+  "1:4:7:3": {
+   "he": "<b>מוטליי'.</b> מביא זרע כרפס וזרע פשתן וזרע שבלילתא ושורה אותן במים חמין ומניחן עד דמדקו בהדדי ומעייל לאדם לבית המרחץ וכשיוצא כבר גדל הזרע מוטליי' והוא לרפואה וקמ\"ל הברייתא דאע\"ג דתרו ליה בחמין לא הוי בשולי עכו\"ם:",
+   "h": "69992dda",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Motaliya</i>.</b> – He brings celery seed and flax seed and fenugreek seed, and soaks them in hot water, and leaves them until they stick together, and brings a person into the bathhouse; and when he comes out, the seed has already grown – <i>motaliya</i> – and it is for healing. And the baraita teaches us that even though they soaked it in hot water, it is not the cooked food of gentiles.",
+   "note": ""
+  },
+  "1:4:7:4": {
+   "he": "<b>ופנקריסין.</b> הן קפריסין שומר לפרי והן ממין צלף ודרך לאוכלן חיין ויש ששולטין אותן:",
+   "h": "e1f35215",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And <i>pankrisin</i>.</b> – They are capers, the guard of the fruit, and they are of the caper-bush species; and the way is to eat them raw, and there are some who scald them.",
+   "note": ""
+  },
+  "1:4:7:5": {
+   "he": "<b>וקיבטיות.</b> הן קלפוטות מין כרתי הוא ונאכל כמות שהוא חי:",
+   "h": "c5070462",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And <i>kivtiyot</i>.</b> – They are <i>kalputot</i>, a kind of leek, and it is eaten as it is, raw.",
+   "note": ""
+  },
+  "1:4:7:6": {
+   "he": "<b>וחמין.</b> מים חמין של עכו\"ם:",
+   "h": "dd9a7142",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And hot water.</b> – Hot water of gentiles.",
+   "note": ""
+  },
+  "1:4:7:7": {
+   "he": "<b>ניחא.</b> כלומר הניחא כל הני דקחשיב בברייתא קורא אני בהם דלא נשתנו שהרי יכולים להשרות' ולהחזירם כמו שהיו קודם הבישול:",
+   "h": "9ec44857",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is well.</b> – That is, it is well with all these that he counts in the baraita; I call them \"not changed,\" for one can soak them and return them to how they were before the cooking.",
+   "note": ""
+  },
+  "1:4:7:8": {
+   "he": "<b>קליות למה.</b> אלא קליות והן חטי' שנתהבהבו ע\"י אור הני ודאי נשתנו ואפ\"ה מותרין ובבבלי מסיק דקליות נמי לא נשתנו מברייתן:",
+   "h": "9571f985",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Roasted grain – why?</b> – But roasted grain, which is wheat singed by fire, has certainly changed, and nevertheless it is permitted. And in the Bavli it concludes that roasted grain too has not changed from its natural state.",
+   "note": ""
+  },
+  "1:4:7:9": {
+   "he": "<b>ויוצאין בו משום עירובי תבשילן.</b> אי צלאן עכו\"ם:",
+   "h": "1a2f377c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one fulfills with it the [obligation of] <i>eruv tavshilin</i>.</b> – If gentiles roasted them.",
+   "note": ""
+  },
+  "1:4:7:10": {
+   "he": "<b>באוכל תשברו.</b> שע\"י שתאכילהו ממאכלך חשבר לבו הערל כדכתיב אם רעב שונאיך האכילהו לחם:",
+   "h": "84c1b403",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"You shall buy food\" (Deuteronomy 2:6).</b> – That by your feeding him of your food, you will break his uncircumcised heart, as it is written: \"If your enemy is hungry, give him bread to eat\" (Proverbs 25:21).",
+   "note": ""
+  },
+  "1:4:7:11": {
+   "he": "ה\"ג שאם היה קשה עליך באוכל תשברו אותם או בכסף:",
+   "h": "5d912581",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"That if he was harsh with you, break them with food, or with money.\"",
+   "note": ""
+  },
+  "1:4:7:12": {
+   "he": "אמרין כך היה ר\"י עושה כשהיה רואה שר חשיב בא לעיר היה משלח ליה מתנות מאכלים:",
+   "h": "61aca2e3",
+   "temple": "",
+   "note_required": false,
+   "en": "They say that Rabbi Yoḥanan did so: when he saw that an important official came to the city, he would send him gifts of food.",
+   "note": ""
+  },
+  "1:4:7:13": {
+   "he": "<b>מאי אמר.</b> כלומר מאיזה טעם דאים יבוא לפניו דין יתום ואלמנה אמצא חן בעיניו לפייסו עבורם:",
+   "h": "a632b4f1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What did he say?</b> – That is, for what reason? For if the case of an orphan or a widow comes before him, I will find favor in his eyes to appease him on their behalf.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

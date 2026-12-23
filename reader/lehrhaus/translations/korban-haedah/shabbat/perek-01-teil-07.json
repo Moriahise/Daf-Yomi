@@ -1,0 +1,974 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 1,
+ "teil": 7,
+ "template": {
+  "stand": "79fb3da4",
+  "created": "2026-12-23",
+  "halakhot": [
+   "1:4",
+   "1:5",
+   "1:6",
+   "1:7"
+  ],
+  "comments": 118,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "1:4:8:1": {
+   "he": "<b>משום תערובת.</b> חלב בהמה טמאה:",
+   "h": "77c64451",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of mixture.</b> – With the milk of an impure animal.",
+   "note": ""
+  },
+  "1:4:8:2": {
+   "he": "<b>ופריך ותני כן.</b> וכי תנינן הכי הלא תנינן עומד הוא ישראל בצד עדרו ואפי' אינו רואה כו' ואי ס\"ד משום חלב טמאה אמאי לא ניחוש להן ל\"א ותני כן בניחותא דוקא עומד ישראל בעדרו אבל בצד עדרו לא דאיכא למיחש לדבר טמא:",
+   "h": "91903129",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: and is it taught so?</b> – And did we learn so? Did we not learn: \"A Jew stands at the side of his flock, and even if he does not see,\" etc.? And if you assume [it is] because of the milk of an impure animal, why should we not be concerned about them? Another version: \"and it is taught so\" as a statement: specifically [when] the Jew stands in his flock, but at the side of his flock, no, for there is concern about something impure.",
+   "note": ""
+  },
+  "1:4:8:3": {
+   "he": "<b>משום גילוי.</b> וחיישינן שמא נחש שתה הימנה וכשישראל יושב בצד עדרו ורואה הנכרי יוצא ממקום שחולב שם וכל שעה תופסו בידו ליכא למיחש לגילוי:",
+   "h": "81f6ab39",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of exposure.</b> – And we are concerned lest a snake drank from it. And when the Jew sits at the side of his flock and sees the gentile coming out of the place where he milks, and every moment he holds it in his hand, there is no concern about exposure.",
+   "note": ""
+  },
+  "1:4:8:4": {
+   "he": "<b>ופריך ויעמיד.</b> וכל מה ששתה נחש הימנה אינו מעמיד ל\"א כיון דארס אינו מניחו ליבש גבינה מיהו תשתרי כן פי' בתוספת:",
+   "h": "2ba6377f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: but let it curdle.</b> – And whatever a snake drank from does not curdle. Another version: since the venom does not let the cheese dry, at least let it be permitted. So it is explained in the Tosafot.",
+   "note": ""
+  },
+  "1:4:8:5": {
+   "he": "מפני ארס הנתון בין הנקבים שבגבינה ויש לחוש לסכנה:",
+   "h": "6cb18cf7",
+   "temple": "",
+   "note_required": false,
+   "en": "Because of the venom that is placed between the holes in the cheese, and there is reason to fear danger.",
+   "note": ""
+  },
+  "1:4:8:6": {
+   "he": "ג' מיני ארס הן אחד צף למעלה והוא ארס של זקן:",
+   "h": "a641f9e9",
+   "temple": "",
+   "note_required": false,
+   "en": "There are three kinds of venom: one floats on top, and that is the venom of an old [snake].",
+   "note": ""
+  },
+  "1:4:8:7": {
+   "he": "<b>ואחד משוקע למטה.</b> והוא ארס בחור ואחד מנוקב כשבכה ועומד מלמעלה ומפעפע בינתיים והוא ארס של בינוני:",
+   "h": "035bb39d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one sinks to the bottom.</b> – And that is the venom of a young one. And one is perforated like a sieve and stands on top and spreads in between, and that is the venom of a middle-aged one.",
+   "note": ""
+  },
+  "1:4:8:8": {
+   "he": "<b>גיגייתא דסדרא רבא.</b> הגיגית שבבית המדרש הגדול:",
+   "h": "69f2f0fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The vat of the great study hall.</b> – The vat that is in the great study house.",
+   "note": ""
+  },
+  "1:4:8:9": {
+   "he": "שתו הראשוני' ממנה ולא מתו והאחרוני' שתו ומתו ש\"מ שהארס הי' שוקע למטה:",
+   "h": "18f1e76c",
+   "temple": "",
+   "note_required": false,
+   "en": "The first ones drank from it and did not die, and the last ones drank and died; we learn from this that the venom was sunk at the bottom.",
+   "note": ""
+  },
+  "1:4:8:10": {
+   "he": "פועלי' הי' בהר ונתגלה כד של מימיהן שתו הראשוני' ולא מתו והאחרוני' מתו בודאי ארס שוקע הי':",
+   "h": "9f5ac955",
+   "temple": "",
+   "note_required": false,
+   "en": "Workers were on a mountain, and their jug of water was left uncovered; the first ones drank and did not die, and the last ones died. Certainly it was sinking venom.",
+   "note": ""
+  },
+  "1:4:9:1": {
+   "he": "<b>אין בהם משום גילוי.</b> דאין נחש שותה מהם:",
+   "h": "01e97918",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They are not subject to [the concern of] exposure.</b> – For a snake does not drink from them.",
+   "note": ""
+  },
+  "1:4:9:2": {
+   "he": "<b>כשראו.</b> נחש נוקר במשקין אלו שאסורין:",
+   "h": "15e79483",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When they saw.</b> – A snake pecking at these liquids, they are forbidden.",
+   "note": ""
+  },
+  "1:4:9:3": {
+   "he": "<b>שניקר.</b> וחיישינן שמא נחש ניקר בה והטיל בה ארס:",
+   "h": "1f42645b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That it pecked.</b> – And we are concerned lest a snake pecked at it and cast venom into it.",
+   "note": ""
+  },
+  "1:4:9:4": {
+   "he": "<b>אירס שוקע הי'.</b> ומי שישתה או יאכל באחרונה יגיע לארס:",
+   "h": "0026af4b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was sinking venom.</b> – And whoever drinks or eats last will reach the venom.",
+   "note": ""
+  },
+  "1:4:10:1": {
+   "he": "<b>וביין משתיו.</b> בשתי משתאו' הכתוב מדבר א' משתה יין וא' משתה שמן:",
+   "h": "9063e470",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And with the wine of his drinking\" (Daniel 1:8).</b> – Scripture speaks of two drinkings: one a drinking of wine and one a drinking of oil.",
+   "note": ""
+  },
+  "1:4:10:2": {
+   "he": "<b>שהיו חכמי' עולין על הר המלך.</b> לקיים גזיר' זו של שמן והיו נהרגין מן השונאין עלי' שהיה שעת שמד:",
+   "h": "1a1b25c8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For the Sages would go up to the King's Mountain.</b> – To uphold this decree of oil, and they were being killed by the enemies because of it, for it was a time of persecution.",
+   "note": ""
+  },
+  "1:4:11:1": {
+   "he": "<b>בגיטין.</b> דתנן זה גיטך אם לא באתי מכאן ועד י\"ב חודש ומת בתוך י\"ב חודש אינו גט ותני עלה ורבותינו התירו דס\"ל כר\"י דזמנו של שטר מוכיח עליו:",
+   "h": "6825ea38",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Regarding bills of divorce.</b> – For we learned: \"This is your bill of divorce if I do not come from now until twelve months,\" and he died within the twelve months – it is not a bill of divorce. And it is taught on it: \"And our masters permitted,\" for they hold like Rabbi Yose, that the date of a document proves about it.",
+   "note": ""
+  },
+  "1:4:11:2": {
+   "he": "<b>ובשמן.</b> הא דאמרן:",
+   "h": "c9c78e43",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And regarding oil.</b> – That which we said.",
+   "note": ""
+  },
+  "1:4:11:3": {
+   "he": "<b>ובסנדל.</b> דתנן בפ\"ג דנידה המפלת סנדל או שליא תשב לזכר ולנקיבה ורבותינו העידו סנדל צריך צורת פני' וכל שאין לו צורת פני' טהור:",
+   "h": "f083a506",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And regarding a <i>sandal</i>.</b> – For we learned in chapter three of Niddah: \"One who miscarries a <i>sandal</i> or an afterbirth sits [the days of purification] for a male and for a female.\" And our masters testified: a <i>sandal</i> requires the form of a face, and whatever has no form of a face is pure.",
+   "note": ""
+  },
+  "1:4:11:4": {
+   "he": "<b>ב\"ד חלוק עליו בגיטין.</b> וס\"ל דאינו גט ע\"כ לא נתקבל התירו:",
+   "h": "be633b2b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The court disputed him regarding bills of divorce.</b> – And they hold that it is not a bill of divorce; therefore their permission was not accepted.",
+   "note": ""
+  },
+  "1:4:11:5": {
+   "he": "<b>ה\"ג ר' יונתן בעי' וכו'.</b> וכן מוכח לקמן:",
+   "h": "6ffc82d1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Rabbi Yonatan asked,\" etc.</b> – And so it is evident below.",
+   "note": ""
+  },
+  "1:4:11:6": {
+   "he": "<b>ור' וב\"ד מתירן מה שאסר דניאל וחבורתו.</b> בתמיה:",
+   "h": "4667f9b9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi and his court permit what Daniel and his companions forbade?</b> – In astonishment.",
+   "note": ""
+  },
+  "1:4:11:7": {
+   "he": "אלא ר\"י לשטתו דאמר ר\"י וכו' ולא קיבלו עדיין לא החזיקו רוב ציבור באותו גזרה לנהוג בו איסור:",
+   "h": "a41130be",
+   "temple": "",
+   "note_required": false,
+   "en": "Rather Rabbi Yoḥanan follows his own view, for Rabbi Yoḥanan said, etc. \"And they did not accept\": the majority of the public had not yet taken on that decree to practice it as a prohibition.",
+   "note": ""
+  },
+  "1:4:12:1": {
+   "he": "<b>דלא כן.</b> אם לא תאכל אכתוב עליך שאתה ממרא על הוראות הנשיא:",
+   "h": "eea5eb9f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For if not.</b> – If you do not eat, I will write about you that you are a rebel against the rulings of the Nasi.",
+   "note": ""
+  },
+  "1:4:12:2": {
+   "he": "<b>א\"ל.</b> רב כשהייתי בא\"י ידעתי מי הוא שרוצה לערער על גזירת שמן כלומר ר' שמלאי אינו כדאי לבטל גזירת שמן:",
+   "h": "6b005c5f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – Rav: when I was in the Land of Israel, I knew who it is that wants to challenge the decree of oil; that is, Rabbi Simlai is not worthy to annul the decree of oil.",
+   "note": ""
+  },
+  "1:4:12:3": {
+   "he": "ר' שמלאי הדרומי מי הוא שיבטל גזרת שמן:",
+   "h": "f3446c88",
+   "temple": "",
+   "note_required": false,
+   "en": "Rabbi Simlai the Southerner – who is he that he should annul the decree of oil?",
+   "note": ""
+  },
+  "1:4:12:4": {
+   "he": "<b>מר ליה.</b> א\"ל שמואל וכי בשם עצמו הוא אומר הלא אינו אומר אלא בשם רבי וב\"ד וחייבין אנחנו לציית להם:",
+   "h": "8b8b9bc5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – Shmuel said to him: does he say it in his own name? He says it only in the name of Rabbi and his court, and we are obligated to obey them.",
+   "note": ""
+  },
+  "1:4:12:5": {
+   "he": "<b>ואטריח.</b> עלוי והטריח שמואל לרב בדברי' עד שאכל שמנם:",
+   "h": "1010690d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he pressed.</b> – Shmuel pressed Rav with words until he ate their oil.",
+   "note": ""
+  },
+  "1:4:13:1": {
+   "he": "<b>בשבעה מקומו' כתיב לא תתחתן בם.</b> נראה דהיינו הא דכתיב בפ' כי תשא ולקחת מבנותיו לבניך ובפ' ואתחנן לא תתחתן בם וכתיב לא יהיה קדש וגו' כתרגומו לא ישא עבד או שפחה וכתיב לא תחיה כל נשמה וכתיב לא תכרת להם ולאלהיהם ברית והיינו חתנות וכתיב ביהושע והתחתנתם בם וכתיב בעזרא ולהתחתן בעמי התועבות הרי שבעה דבקרא לא כתיב רק פעם אחת לא תתחתן בם והי\"מ כתב פסוקי' אחרים ואין נראין:",
+   "h": "9b6fff07",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In seven places it is written \"You shall not intermarry with them.\"</b> – It seems that this is what is written in the portion Ki Tissa, \"and you take of his daughters for your sons\" (Exodus 34:16); and in the portion Va-etḥanan, \"you shall not intermarry with them\" (Deuteronomy 7:3); and it is written \"there shall be no <i>kadesh</i>,\" etc. (Deuteronomy 23:18), according to its Targum: he shall not marry a slave or a maidservant; and it is written \"you shall save alive nothing that breathes\" (Deuteronomy 20:16); and it is written \"you shall make no covenant with them or with their gods\" (Exodus 23:32), and that is intermarriage; and it is written in Joshua \"and you intermarry with them\" (Joshua 23:12); and it is written in Ezra \"and intermarry with the peoples of these abominations\" (Ezra 9:14). That makes seven; for in Scripture \"you shall not intermarry with them\" is written only once. And some commentators wrote other verses, and they do not seem [correct].",
+   "note": ""
+  },
+  "1:4:13:2": {
+   "he": "<b>לאסור שבעה עממין.</b> אבל שאר אומות מותרין:",
+   "h": "78460c93",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To forbid the seven nations.</b> – But other nations are permitted.",
+   "note": ""
+  },
+  "1:4:13:3": {
+   "he": "<b>ליאסור את ביציהן.</b> בצים שצלו עכו\"ם אסורים מדתני' ר\"י:",
+   "h": "8be7e5be",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To forbid their eggs.</b> – Eggs that gentiles roasted are forbidden, from what Rabbi Yoḥanan taught.",
+   "note": ""
+  },
+  "1:4:13:4": {
+   "he": "<b>ואת בת היענה.</b> וכי בת יש ליענה אלא זו ביצת היענה יענה מתרגמינן נעמית הלכך ביציהן אסורות דחיישינן שמא עירב בהן דבר טמא:",
+   "h": "6789c813",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And the daughter of the ostrich\" (Leviticus 11:16).</b> – Does the ostrich have a daughter? Rather this is the egg of the ostrich; \"ostrich\" is rendered in the Targum <i>na'amit</i>. Therefore their eggs are forbidden, for we are concerned lest he mixed something impure in them.",
+   "note": ""
+  },
+  "1:4:14:1": {
+   "he": "<b>ולא כן אמר ר' אחא וכו'.</b> שגזרו על ש\"ז של עכו\"ם אלא אדרבה אמרו שהיא טהורה:",
+   "h": "19296db0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And did not Rabbi Aḥa say, etc.?</b> – That they decreed about the semen of a gentile? But on the contrary, they said that it is pure.",
+   "note": ""
+  },
+  "1:4:14:2": {
+   "he": "<b>לצאת בלא מימי רגלים.</b> אע\"ג דש\"ז של ישראל טמאה מ\"מ בעכו\"ם שיירי דבר להיכר' דלא לישרפו על טומאת זיבן תרומה וקדשים דטומאתן מדרבנן ושיירי ש\"ז דטהורה דבלא\"ה מעורב ביה מי רגלים:",
+   "h": "14c3e702",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To exclude without urine.</b> – Even though the semen of a Jew is impure, nevertheless with gentiles they left something for recognition, so that terumah and sacred foods (<i>kodashim</i>) should not be burned on account of their <i>zav</i>-impurity, for their impurity is rabbinic. And they left the semen pure, for otherwise urine is mixed in it.",
+   "note": "By rabbinic decree a gentile was treated like a <i>zav</i> in every respect, so that his spittle and urine made things impure. If that impurity were exactly like the Torah's, terumah and sacred food that touched it would have to be burned: impure meat from sacrifices may not be eaten and is burned (Leviticus 7:19), and impure terumah may not be eaten by priests. Korban HaEdah explains that the Sages kept a distinction for this reason. Because the gentile's semen counts as pure, everyone can see that his impurity is only rabbinic, and terumah and sacrificial food are not burned when they have only a doubt about it."
+  },
+  "1:4:14:3": {
+   "he": "<b>רוגלים.</b> במשניות השגורו' בפיו ומוציאן במרוצה וא\"צ להאריך בהן:",
+   "h": "404ca933",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Fluent.</b> – In Mishnayot that are fluent in his mouth, and he says them quickly and need not dwell on them.",
+   "note": ""
+  },
+  "1:4:15:1": {
+   "he": "<b>שלא יציע.</b> בטעמי פירושיהן:",
+   "h": "7e93adeb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That he should not spread out.</b> – The reasons of their explanations.",
+   "note": ""
+  },
+  "1:4:15:2": {
+   "he": "<b>האזכרות.</b> השמות שבמקראות הנדרשים:",
+   "h": "f2693442",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The mentions [of God].</b> – The Names that are in the verses being expounded.",
+   "note": ""
+  },
+  "1:4:16:1": {
+   "he": "<b>על ארץ העממי'.</b> משום ספק קברות שלהן דעכו\"ם מטמו במגע ובמשא ואהל לרבנן ולר\"ש נמי דאמר אין מטמאין באוהל מטמאין הן במגע ובמשא ורקב וקשיא מברייתא זו דתני' דתלמידי הלל ושמאי גזרו על ארץ העמים ויהודה בן טבאי ושמעון בן שטח קשיש מינייהו טוב' ולקמן מתרץ לה:",
+   "h": "e586da5e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Concerning the land of the nations.</b> – Because of doubtful graves of theirs, for gentiles make impure by touch, by carrying and by tent according to the Rabbis; and also according to Rabbi Shimon, who said that they do not make impure by tent, they make impure by touch, by carrying and by rot. And there is a difficulty from this baraita, which teaches that the students of Hillel and Shammai decreed concerning the land of the nations, while Yehuda ben Tabbai and Shimon ben Shetaḥ were much older than they; and below he resolves it.",
+   "note": ""
+  },
+  "1:4:16:2": {
+   "he": "<b>ועל כלי זכוכית.</b> דלא כתיב באורייתא טומאה בהו:",
+   "h": "a3d062fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And concerning glass vessels.</b> – For impurity is not written in the Torah concerning them.",
+   "note": ""
+  },
+  "1:4:16:3": {
+   "he": "רי\"א יהודא בן טבאי לבד ור\"י מוסיף אף שמעון בן שטח:",
+   "h": "bfd1c2f6",
+   "temple": "",
+   "note_required": false,
+   "en": "Rabbi Yehuda says: Yehuda ben Tabbai alone; and Rabbi Yose adds also Shimon ben Shetaḥ.",
+   "note": ""
+  },
+  "1:4:16:4": {
+   "he": "<b>על כלי מתכות.</b> שיחזרו לטומאה ישנה אם נשתברו לאחר הטומאה ותקנם משום גזירה שמא יאמרו טבילה בת יומא בלא הערב שמש סגי ליה שהרואה שנטמאו ומשתמשין בהן בו ביום ואינו יודע שנשברו וסובר שהטבילם והיא מטהרתן:",
+   "h": "ef38a956",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Concerning metal vessels.</b> – That they return to their old impurity if they were broken after the impurity and he repaired them – because of a decree, lest they say that immersion of that same day suffices without sunset. For one who sees that they became impure and they are used on that day, and does not know that they were broken, thinks that he immersed them and that it purifies them.",
+   "note": ""
+  },
+  "1:4:16:5": {
+   "he": "<b>ומשני ר' יוסי כו'.</b> כך היתה הלכה בידן מהראשונים ושכחו ועמדו תלמידי שמאי והלל ויסדם כמו שאמרו הם ובהכי מתורץ גם קושית הש\"ס דלעיל מטומאת ארץ העמים:",
+   "h": "389b3d5f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi Yose answers, etc.</b> – So was the law in their hands from the early ones, and they forgot; and the students of Shammai and Hillel rose and established them as [the early ones] had said. And with this the difficulty of the Talmud above, from the impurity of the land of the nations, is also resolved.",
+   "note": ""
+  },
+  "1:4:16:6": {
+   "he": "<b>סופו שיתקיים בידם.</b> דבר הגון כמו שנאמר למשה מסיני ולא תבא תקלה לידן:",
+   "h": "98be09fb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the end it will be upheld in their hands.</b> – A proper thing, as was said to Moses at Sinai, and no stumbling will come into their hands.",
+   "note": ""
+  },
+  "1:4:16:7": {
+   "he": "<b>ואם דבר רק הוא מכם.</b> דהאי מכם מיותר לדרשא:",
+   "h": "6ee9b910",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And if it is an empty thing, it is from you\" (Deuteronomy 32:47).</b> – For this \"from you\" is superfluous, for an exposition.",
+   "note": ""
+  },
+  "1:4:16:8": {
+   "he": "<b>שאין אתם יגעים.</b> בתורה שאין התורה מתקיימת אלא במי שממית עצמו עליה ולמי שאינו מיגע בה דבר רק הוא:",
+   "h": "5b855406",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That you do not toil.</b> – In the Torah; for the Torah is upheld only in one who kills himself over it, and for one who does not toil in it, it is an empty thing.",
+   "note": ""
+  },
+  "1:4:16:9": {
+   "he": "<b>אימתי הוא חייכם.</b> לעולם הבא כשאתם מייגעין בה בעולם הזה:",
+   "h": "bcd05dc4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When is it your life?</b> – In the World to Come, when you toil in it in this world.",
+   "note": ""
+  },
+  "1:4:17:1": {
+   "he": "<b>לא שנו.</b> שאין בית דין יכול לבטל דברי ב\"ד חבירו אלא בגזרו' י\"ח דבר אבל בשאר גזירות אפי' בית דין קטן יכול לבטל:",
+   "h": "1a883e3c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They taught only.</b> – That a court cannot annul the words of another court only regarding the decrees of the eighteen things; but other decrees even a smaller court can annul.",
+   "note": ""
+  },
+  "1:4:17:2": {
+   "he": "<b>הרי שביעית.</b> כדמפרש בסמוך שהיא אינה מגזירת י\"ח דבר ואפ\"ה תמה ר\"י איך יכול לבטל:",
+   "h": "c823f716",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But the Sabbatical year.</b> – As is explained just below, that it is not of the decrees of the eighteen things, and nevertheless Rabbi Yoḥanan wondered how he could annul it.",
+   "note": ""
+  },
+  "1:4:17:3": {
+   "he": "ה\"ג ור' יונתן מקשי לה:",
+   "h": "e0ef8369",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"And Rabbi Yonatan objects to it.\"",
+   "note": ""
+  },
+  "1:4:17:4": {
+   "he": "<b>ר' קריספדאי וכו'.</b> כלומר שביעית מה היא דאמר ר' קריספדאי:",
+   "h": "515fac45",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Krispedai, etc.</b> – That is, what is the [case of the] Sabbatical year? As Rabbi Krispedai said.",
+   "note": ""
+  },
+  "1:4:17:5": {
+   "he": "<b>באיסור שני פרקים ראשונים.</b> שגזרו לחרוש בשדי לבן עד הפסח ובשדה אילן עד העצרת בשנה ששית ובא ר\"ג וביטלם והתיר לחרוש עד ר\"ה של שביעית:",
+   "h": "254cb2a9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Regarding the prohibition of the first two periods.</b> – For they decreed [that one may] plough in a grain field until Pesaḥ and in an orchard until Atzeret in the sixth year; and Rabban Gamliel came and annulled them, and permitted ploughing until Rosh Hashanah of the seventh [year].",
+   "note": ""
+  },
+  "1:4:17:6": {
+   "he": "<b>אין ב\"ד וכו'.</b> ואיך יכול ר\"ג וב\"ד לבטל גזירות הראשונים:",
+   "h": "1f26ccb1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A court cannot, etc.</b> – And how could Rabban Gamliel and his court annul the decrees of the earlier ones?",
+   "note": ""
+  },
+  "1:4:17:7": {
+   "he": "אתא ר' אבין ואמר משמי' דשמואל ופליג:",
+   "h": "407c09cf",
+   "temple": "",
+   "note_required": false,
+   "en": "Rabbi Avin came and said in the name of Shmuel, and he disagrees.",
+   "note": ""
+  },
+  "1:4:17:8": {
+   "he": "<b>מפני שעמדו עליהן בנפשותיהם.</b> כדלעיל שעמדו עליהן בחרבות וברמחים:",
+   "h": "102d7fe5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because they stood over them with their lives.</b> – As above, that they stood over them with swords and spears.",
+   "note": ""
+  },
+  "1:4:17:9": {
+   "he": "<b>ה\"ג התיבון הרי שמן וכו' ור\"י מקשי לה אר\"מ לא מסתברא וכו'.</b> וה\"פ דלעיל מקשה ר' יונתן אשמן שהתיר ר' וב\"ד מהא דאינו יכול לבטל אלא מי שגדול כו' משמע מיהת דגדול יכול לבטל אפי' י\"ח דבר ורבי מנא משני לא מסתברא דאין מבטלין מי\"ח דבר היינו בלא שום אונס אבל במקום אונס כגון שמן שאין רוב הציבור יכולין לעמוד בה מבטלין:",
+   "h": "d9aab88d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"They objected: but oil, etc.; and Rabbi Yoḥanan objects to it; Rabbi Mana said: it is not reasonable,\" etc.</b> – And this is the explanation: above, Rabbi Yonatan objects about the oil that Rabbi and his court permitted, from this, that only one who is greater, etc., can annul. This implies at least that a greater one can annul even the eighteen things. And Rabbi Mana answers: it is not reasonable; that one does not annul [anything] of the eighteen things is where there is no compulsion at all, but in a place of compulsion – such as oil, where the majority of the public cannot stand by it – one annuls.",
+   "note": ""
+  },
+  "1:4:17:10": {
+   "he": "<b>ה\"ג מטי בה בשם ר\"י שאם ביטלו מבוטל.</b> וה\"פ מקצת תלמידים אמרו כן בשם ר\"י דלכך לא נתקיימה גזירת שמן שאם ביטול מבוטל ור\"י ובית דינו התירו:",
+   "h": "f67412a7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"It reaches it in the name of Rabbi Yoḥanan that if they annulled it, it is annulled.\"</b> – And this is the explanation: some students said so in the name of Rabbi Yoḥanan, that the reason why the decree of oil was not upheld is that if they annulled it, it is annulled; and Rabbi Yoḥanan and his court permitted it.",
+   "note": ""
+  },
+  "1:4:18:1": {
+   "he": "<b>חמש חטאות מתות.</b> והן ולד חטאת ותמורת חטת וחטאת שמתו בעליה ושעברה שנתה ושאבדה ונמצאת בעל מום לאחר שכיפרה בעליה:",
+   "h": "cc4412c2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Five sin offerings [that are left] to die.</b> – And they are: the offspring of a sin offering, the substitute of a sin offering, a sin offering whose owner died, one whose year passed, and one that was lost and found blemished after its owner had atoned [with another].",
+   "note": "These five sin offerings belong to the sacrificial order of the Temple and are listed in Mishnah Temurah 4:1 and Meilah 3:1. An animal consecrated as a sin offering could not be offered in any of these cases, nor could it be redeemed or put to ordinary use. It was confined until it died, a rule the Talmud treats as a tradition going back to Moses. According to the Yerushalmi, the court once wanted to direct such animals instead to free-will offerings, which were bought with the money in the Temple's chests for free-will gifts (compare Mishnah Shekalim 6:5–6). This could not be done, because the law is from the Torah and not a rabbinic decree that a court could annul."
+  },
+  "1:4:18:2": {
+   "he": "הדא דאת אמר שרצו לבטלן היינו שלא ימותו אלא יפלו לנדבה:",
+   "h": "b888a49e",
+   "temple": "",
+   "note_required": false,
+   "en": "What you said, that they wanted to annul them, means that they should not die but should fall to free-will offerings.",
+   "note": ""
+  },
+  "1:4:18:3": {
+   "he": "אין חטאת המתות קריבות מדין תורה ואין יכולת ביד בית דין לעקרו:",
+   "h": "d84ca507",
+   "temple": "",
+   "note_required": false,
+   "en": "Sin offerings [left] to die are not offered according to the law of the Torah, and it is not in the power of a court to uproot it.",
+   "note": ""
+  },
+  "1:5:1:1": {
+   "he": "מתני' <b>סממנין.</b> לצבוע:",
+   "h": "4fefce23",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Dyes.</b> – For dyeing.",
+   "note": ""
+  },
+  "1:5:1:2": {
+   "he": "<b>כרשינין.</b> למאכל בהמה:",
+   "h": "8a41ce86",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Vetch.</b> – For animal feed.",
+   "note": ""
+  },
+  "1:5:1:3": {
+   "he": "<b>ובית הלל מתירין.</b> משנתן המים מבעוד יום:",
+   "h": "f2e2e391",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Beit Hillel permit.</b> – Once he put the water [in] while it is still day.",
+   "note": ""
+  },
+  "1:5:2:1": {
+   "he": "גמ' <b>ועשית כל מלאכתך.</b> דרוש כל לשון כלה מעשיך שסוף מעשיך תעשה בששי ולא בשביעי והאי קרא בפרשת יתרו כתיב:",
+   "h": "3adb575d",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>\"And do all your work\" (Exodus 20:9).</b> – Expound \"all\" as an expression of completion of your deeds: that the end of your deeds you shall do on the sixth [day] and not on the seventh. And this verse is written in the portion Yitro.",
+   "note": ""
+  },
+  "1:5:2:2": {
+   "he": "<b>ששת ימים וגו' בפ' משפטים כתיב ששת ימים תעשה מעשיך וביום השביעי תשבות קרינן האי וביום השביעי.</b> גם ארישא דקרא דלפעמים יעשה מלאכה אף ביום השביעי:",
+   "h": "63eb93cc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Six days,\" etc.</b> – In the portion Mishpatim it is written: \"Six days you shall do your deeds, and on the seventh day you shall rest\" (Exodus 23:12). We read this \"and on the seventh day\" also with the beginning of the verse, that sometimes one may do work even on the seventh day.",
+   "note": ""
+  },
+  "1:5:2:3": {
+   "he": "<b>בעובדי ביידן.</b> שלא יעשה מלאכה בידים משא\"כ כשנעשית המלאכה מאיליה שרי:",
+   "h": "40fa4e9e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With the work of his hands.</b> – That he should not do work with his hands; which is not so when the work is done by itself, it is permitted.",
+   "note": ""
+  },
+  "1:5:2:4": {
+   "he": "<b>ומשני כהדא דתני פותקין וכו'.</b> להכי איצטריך ששת ימים תעשה מעשיך וביום וגו':",
+   "h": "dbaf767e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: like that which is taught, \"one opens,\" etc.</b> – For this \"six days you shall do your deeds and on the [seventh] day,\" etc., was needed.",
+   "note": ""
+  },
+  "1:5:2:5": {
+   "he": "<b>פותקין.</b> פותחין עושין נגר קטן משפת המעיין לגינה:",
+   "h": "c6beb9d9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One opens.</b> – One opens, makes a small channel from the edge of the spring to the garden.",
+   "note": ""
+  },
+  "1:5:2:6": {
+   "he": "<b>קילורית.</b> תחבושת לרפוא':",
+   "h": "becfca80",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Eye-salve.</b> – A bandage for healing.",
+   "note": ""
+  },
+  "1:5:2:7": {
+   "he": "<b>מוגמר.</b> לבונה ומיני בשמים נותנין על האש ומעשנין הבגדים שיהא נודף ריחן:",
+   "h": "bac78859",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Fumigation.</b> – Frankincense and kinds of spices are put on the fire, and they smoke the garments so that their scent wafts.",
+   "note": ""
+  },
+  "1:5:2:8": {
+   "he": "<b>גפרית.</b> תחת כלי כסף שמציירין בהם פרחים וצורות בחרט ומעשנים בגפרית והן משחירות וניכרות:",
+   "h": "3fecc99a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Sulfur.</b> – Under silver vessels on which flowers and forms are engraved with a stylus; and they smoke them with sulfur, and they blacken and become visible.",
+   "note": ""
+  },
+  "1:5:2:9": {
+   "he": "<b>לריחים של מים.</b> וכ\"ש של יד ושל חמור דאדם מצווה על שביתת בהמתו:",
+   "h": "4875b455",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For a water mill.</b> – And all the more so [a mill] of the hand or of a donkey, for a person is commanded concerning the resting of his animal.",
+   "note": ""
+  },
+  "1:5:2:10": {
+   "he": "<b>מפני שהריחים משמעת הקול.</b> ואוושא מילתא ואיכא זילות' לפיכך אסורה:",
+   "h": "e33a78cf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because the mill makes a sound.</b> – And the matter is noisy, and there is disrespect [for the Sabbath]; therefore it is forbidden.",
+   "note": ""
+  },
+  "1:5:2:11": {
+   "he": "<b>יאות רבי סבר כרבי יהודה.</b> לקמן בפ' במה מדליקין דמתיר ליקוב שפופרת של ביצה וליתן בצד הנר שתהא מנטפת מתיר נמי כאן גבי ריחים וצריך לטעמא דידך דריחים אסורה מפני שמשמעת קול:",
+   "h": "887c8ba9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Well, Rabbi holds like Rabbi Yehuda.</b> – Below in the chapter \"With what may one light,\" who permits piercing an eggshell and putting it beside the lamp so that it drips; he also permits here regarding the mill, and your reason is needed, that the mill is forbidden because it makes a sound.",
+   "note": ""
+  },
+  "1:5:2:12": {
+   "he": "<b>ברם כרבנן.</b> אבל לרבנן דפליגי עליה דר\"י ואוסרין לקמן בביצה משום שלא התחיל מבעוד יום בכל טיפה וטיפה ה\"נ אפי' בלא טעם השמעת קול אסור משום שלא התחיל במלאכ' מבעוד יום בכל חטה וחטה:",
+   "h": "6b458850",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But according to the Rabbis.</b> – But according to the Rabbis, who dispute with Rabbi Yehuda and forbid below regarding the egg[shell], because he did not begin [the work] while it was still day with each and every drop: so here too, even without the reason of making a sound, it is forbidden, because he did not begin the work while it was still day with each and every grain of wheat.",
+   "note": ""
+  },
+  "1:5:2:13": {
+   "he": "<b>משום שלא התחיל בכל טפה.</b> ה\"ל כהתחלה בפני עצמו שהרי הם דברים נפרדים כטיפי מים:",
+   "h": "a53d8b45",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because he did not begin with each drop.</b> – It is like a beginning by itself, for they are separate things, like drops of water.",
+   "note": ""
+  },
+  "1:5:2:14": {
+   "he": "<b>א\"ר יוסי בר בון.</b> טעמא אחרינא לאסור ריחים דגזרינן שמא ישכח ויתקע היתד שלא יטחנו עוד או יסיע יתד שהריחים נשענת עליו וזהו איסור דאורייתא משום בנין:",
+   "h": "7ba53f94",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose bar Bun said.</b> – Another reason to forbid the mill: for we decree lest he forget and drive in the peg so that they should not grind any more, or remove the peg on which the mill rests; and this is a Torah prohibition, because of building.",
+   "note": ""
+  },
+  "1:5:3:1": {
+   "he": "<b>אלו לא.</b> אלו לא הייתי מתיירא להכניס ראשי בין אריות כלו' בין ב\"ש וב\"ה הייתי אומר כבר נעקרו כל מה שעתיד לצאת בשבת מכל מקום בודאי כבר נעקר ממקומו לכך שרי דלא הוה מלאכ' גמורה בשבת:",
+   "h": "02df7208",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If not.</b> – If I were not afraid to put my head between lions – that is, between Beit Shammai and Beit Hillel – I would say: whatever is going to go out on Shabbat has already been uprooted; in any case it has certainly already been uprooted from its place, therefore it is permitted, for it is not a complete labor on Shabbat.",
+   "note": ""
+  },
+  "1:5:4:1": {
+   "he": "<b>הכא.</b> בדיו וסממנים וכרשינים מאי איכא למימר:",
+   "h": "ebe0c07c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here.</b> – Regarding ink and dyes and vetch, what is there to say?",
+   "note": ""
+  },
+  "1:5:4:2": {
+   "he": "<b>כל צרכן מבעוד יום.</b> אבל לא בשבת ה\"ה לאינך:",
+   "h": "c6a6edbd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All they need while it is still day.</b> – But not on Shabbat; the same applies to the others.",
+   "note": ""
+  },
+  "1:5:4:3": {
+   "he": "<b>דרכן להתהפך.</b> וגזרינן דלמא אתי לאחתויי משא\"כ בדיו וסממנים וכרשינין:",
+   "h": "ee1f43e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Their way is to be turned.</b> – And we decree lest he come to rake the coals; which is not so with ink and dyes and vetch.",
+   "note": ""
+  },
+  "1:5:4:4": {
+   "he": "<b>כאכילת ב\"ד.</b> היינו שליש בישולו:",
+   "h": "555f00bf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like the food of Ben Drosai.</b> – That is, a third of its cooking.",
+   "note": ""
+  },
+  "1:5:4:5": {
+   "he": "<b>אסרו.</b> שגם בזה גזרו שמא יחתה:",
+   "h": "2a65af44",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They forbade.</b> – For in this too they decreed lest he rake the coals.",
+   "note": ""
+  },
+  "1:5:4:6": {
+   "he": "<b>לא מסתברא.</b> אלא שהוא מותר כשנצלה שליש בישולו:",
+   "h": "9e2f28eb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is not reasonable.</b> – But that it is permitted when it has been roasted a third of its cooking.",
+   "note": ""
+  },
+  "1:5:4:7": {
+   "he": "<b>דינון.</b> כלו' דאל\"כ מאי קא מקשי להו ב\"ש מאין צולין התם דרכו לצלות כל צרכו מבע\"י וגזרי' שמא יחתה מה שא\"כ בשאר דברים שאין דרך להשרות בהן כל צרכן אלא ודאי דליכא למיגזר במאכל ב\"ד שמא יחתה וב\"ש סוברים כדי שיצולו מבע\"י כל צרכו ודייק להו דאין חילוק בין צלייה לשרייה וב\"ה סוברים דלאחר שנצלה כמאכל ב\"ד מותר דאז ליכא למגזר שמא יחתה ודמיא לשרייה לישנא אחרינא לא מסתברא אלא שהוא מותר ודקשיא לך נגזור שמא יחתה כיון שנצלה כמאכל ב\"ד לא גזרינן שמא יחתה ודקשיא לך א\"כ מאי השיבו ב\"ש לב\"ה לאו קושיא היא דהא אף לשיטתך היו יכולין להשיב דלא דמיין בשר בצל וביצה לסממנים וכרשינן דהנך דרכן לצלות מבע\"י כל צרכן ואפ\"ה לא השיבו וצ\"ל שלא חשו להשיבו א\"כ אף לדידי לא קשיא:",
+   "h": "9996caaa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Their judgment.</b> – That is, for if not, what did Beit Shammai object to them from \"one does not roast\"? There, its way is to roast all that it needs while it is still day, and we decree lest he rake the coals; which is not so with other things, where it is not the way to soak them all they need. Rather, certainly there is no [reason] to decree regarding the food of Ben Drosai lest he rake the coals; and Beit Shammai hold [it must be] so that they are roasted all they need while it is still day, and they infer for them that there is no difference between roasting and soaking. And Beit Hillel hold that after it has been roasted like the food of Ben Drosai it is permitted, for then there is no [reason] to decree lest he rake the coals, and it resembles soaking. Another version: it is not reasonable, but rather it is permitted. And as for what is difficult for you, \"let us decree lest he rake the coals\": once it has been roasted like the food of Ben Drosai we do not decree lest he rake the coals. And as for what is difficult for you, \"if so, what did Beit Shammai answer Beit Hillel?\" – that is no difficulty; for even according to your approach they could have answered that meat, onion and egg are not comparable to dyes and vetch, for the way of those is to roast all they need while it is still day; and nevertheless they did not answer, and one must say that they did not bother to answer him. If so, according to me too there is no difficulty.",
+   "note": ""
+  },
+  "1:6:1:1": {
+   "he": "מתני' <b>אונין.</b> אריש\"ש והן אגודות של פשתן מנופץ ונותנין אותו בקדירה לתנור ומתלבן:",
+   "h": "a9cb5809",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Bundles (<i>onin</i>).</b> – <i>Arishes</i> in the vernacular; they are bundles of combed flax, and one puts it in a pot in the oven and it becomes white.",
+   "note": ""
+  },
+  "1:6:1:2": {
+   "he": "<b>שיהבילו.</b> שיתחממו:",
+   "h": "99e9e26a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That they become heated.</b> – That they become warm.",
+   "note": ""
+  },
+  "1:6:1:3": {
+   "he": "<b>העין.</b> הצבע שיקלוט מבע\"י והיא קולטת כל הלילה:",
+   "h": "bdc7657a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The color (<i>ha-ayin</i>).</b> – The dye, that it should absorb while it is still day; and it absorbs all night.",
+   "note": ""
+  },
+  "1:6:2:1": {
+   "he": "גמ' <b>מאי מיתהני.</b> אם קלטו העין אם לא נצבע כל צרכו מבע\"י:",
+   "h": "18e61aae",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>What benefit is there?</b> – If they absorbed the color, if it was not dyed all it needs while it is still day.",
+   "note": ""
+  },
+  "1:6:2:2": {
+   "he": "<b>ומשני כגון אילין קורייאו.</b> קורייאו שם עיר א\"נ לשון אדנות:",
+   "h": "1f5f4fce",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: such as those <i>koryao</i>.</b> – <i>Koryao</i> is the name of a city; alternatively, an expression of lordship.",
+   "note": ""
+  },
+  "1:6:2:3": {
+   "he": "<b>דלא מקפדין.</b> אם נצבע כל צרכו או לא:",
+   "h": "45eb7695",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Who are not particular.</b> – Whether it was dyed all it needs or not.",
+   "note": ""
+  },
+  "1:6:2:4": {
+   "he": "<b>עקורה.</b> מעל האור:",
+   "h": "74d89116",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Removed.</b> – From the fire.",
+   "note": ""
+  },
+  "1:6:2:5": {
+   "he": "<b>שמא מתאכיל צבעו.</b> ע\"י האור והוא מוסיף עליהן מים וזהו אב מלאכה דאורייתא:",
+   "h": "af4460cc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Lest its dye be consumed.</b> – Through the fire, and he adds water to them, and this is a primary labor of the Torah.",
+   "note": ""
+  },
+  "1:6:2:6": {
+   "he": "<b>ילפי' מלאכת היתר וכו'.</b> כלו' כל מה שחייב עליו בשבת מותר לעשות בע\"ש סמוך לחשיכה דה\"ל כאלו כבר גמר מלאכתו מע\"ש:",
+   "h": "255f8fc6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>We learn a permitted labor, etc.</b> – That is, whatever one is liable for on Shabbat, it is permitted to do on Sabbath eve close to dark, for it is as if he had already finished his work on Sabbath eve.",
+   "note": ""
+  },
+  "1:6:2:7": {
+   "he": "<b>שמא אינו אסור.</b> בתמיה כלומר מי לא חייב עליו:",
+   "h": "2ab9d4da",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Perhaps it is not forbidden?</b> – In astonishment; that is, is he not liable for it?",
+   "note": ""
+  },
+  "1:7:1:1": {
+   "he": "מתני' <b>ובית הלל מתירין.</b> ואע\"ג דקעביד מעשה שהפח נקשר והעוף נאחז אפ\"ה לית להו לבית הלל שביתת כלים:",
+   "h": "6a66887e",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>And Beit Hillel permit.</b> – And even though he does an act, that the trap is tied and the bird is caught, nevertheless Beit Hillel do not hold of the resting of vessels.",
+   "note": ""
+  },
+  "1:7:2:1": {
+   "he": "גמ' <b>מי מודיע.</b> אם ניצודו מבעוד יום לענין י\"ט איירי ואמתני' דאין צדין קאי וכן כל הסוגיין בי\"ט ומייתי לה הכא לתרץ דלא תיקשי אב\"ש מנא ידע שיצוד מבעוד יום:",
+   "h": "57d8bb15",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Who informs?</b> – Whether they were trapped while it was still day. It speaks regarding a festival day and refers to the Mishnah \"One does not trap,\" and likewise the whole passage is about a festival day; and he brings it here to resolve [the case], so that it should not be difficult for Beit Shammai: how does one know that it will trap while it is still day?",
+   "note": ""
+  },
+  "1:7:2:2": {
+   "he": "<b>ומשני ואם נתקלקלה המצודה.</b> שדרך הציידים לפרוס מצודות באורך מיל או חצי מיל וכשהיא נופלת בראש אחד מתוך שמתפקחת ומתנתקת לצאת המצודות מתקלקלות כולן וראש השני נתק ממקום שנקבע שם וסימן הוא לו שיש חיה בראש האחר והדבר ברור שניצודו מבעוד יום:",
+   "h": "4400f6d0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: and if the trap was disturbed.</b> – For the way of hunters is to spread traps over the length of a mil or half a mil, and when [an animal] falls into one end, since it struggles and pulls free to get out, all the traps become disturbed, and the second end is torn from the place where it was fixed; and that is a sign to him that there is an animal at the other end, and the matter is clear that they were trapped while it was still day.",
+   "note": ""
+  },
+  "1:7:2:3": {
+   "he": "ופריך ואפי' נתקלקלה המצודה מנ\"ל שניצודו מבעוד יום ניחוש לומר שנתקלקלה בי\"ט וגם ניצודו בי\"ט:",
+   "h": "280e852f",
+   "temple": "",
+   "note_required": false,
+   "en": "And he objects: and even if the trap was disturbed, from where do we know that they were trapped while it was still day? Let us be concerned and say that it was disturbed on the festival day and that they were also trapped on the festival day.",
+   "note": ""
+  },
+  "1:7:2:4": {
+   "he": "<b>ומשני בפורשת בחרשין.</b> מתניתין איירי בשפירש מצודות ביערים שמצויין שם חיות ומסתמא אמרינן שניצודו מיד כשפירש המצודות דהיינו בעי\"ט הלכך פורשין גם בע\"ש לב\"ש שבודאי ניצודו בע\"ש אלא כשלא נתקלקלו אנו רואין שניצוד בי\"ט דאל\"כ היה ראוי שיהיו מקולקלים שכן דרך החיה כשהיא עומדת במצודה זמן מה היא מקלקלת אותן:",
+   "h": "fd6292b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: where he spreads [traps] in forests.</b> – Our Mishnah speaks where he spread traps in forests where animals are common; and presumably we say that they were trapped immediately when he spread the traps, that is, on the eve of the festival. Therefore one may spread [traps] also on Sabbath eve according to Beit Shammai, for certainly they were trapped on Sabbath eve. But when they were not disturbed, we see that it was trapped on the festival day; for otherwise they should have been disturbed, for such is the way of an animal: when it stands in a trap for some time, it disturbs them.",
+   "note": ""
+  },
+  "1:7:2:5": {
+   "he": "<b>תדע לך.</b> דאיירי בפורש בחורשין דתנן מצודו' חיה ועופות ודגים ובמים תמיד דגים מצויין א\"כ מצודות חיות ועופות נמי איירי במקום שהן מצויין:",
+   "h": "2c7d41bd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Know it.</b> – That it speaks of one who spreads in forests; for we learned \"traps for animals and birds and fish,\" and in water fish are always common; if so, traps for animals and birds also speak of a place where they are common.",
+   "note": ""
+  },
+  "1:7:2:6": {
+   "he": "<b>וכא.</b> והכא נמי:",
+   "h": "faf77b79",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And here.</b> – And here too.",
+   "note": ""
+  },
+  "1:7:3:1": {
+   "he": "<b>ר\"ח בשם ר' אתקין להלכה.</b> ל\"ג גם במסכת ביצה ליתא ואי גרסי' ה\"פ דברי ב\"ש תיקון להלכה בי\"ט כדתני בפ' אין צדין לישנא אחרינא רבי חייא בשם רבי אתקין להלכה דסברין מימר מותרין למחר:",
+   "h": "6c1d44cb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥiyya in the name of Rabbi: he corrected it for the law.</b> – We do not read [this]; also in tractate Beitzah it is not there. And if we read it, this is the explanation: the words of Beit Shammai are a correction for the law regarding a festival day, as is taught in the chapter \"One does not trap.\" Another version: Rabbi Ḥiyya in the name of Rabbi \"corrected it for the law,\" for they thought to say [that they are] permitted on the morrow.",
+   "note": ""
+  },
+  "1:7:3:2": {
+   "he": "<b>סברין מימר.</b> הא דאמר רשב\"ג בפ' אין צדין בעכו\"ם א' שהביא לו דגים לדורון ואמר מותרין הם סברוהו הא דמותרין היינו לקבלן בי\"ט כדי לאוכלן למחר דכולי האי לא אחמרו בספק מוכן דלאסור בטלטול אבל באכילה לכ\"ע אסורין בי\"ט:",
+   "h": "af69248b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They thought to say.</b> – What Rabban Shimon ben Gamliel said in the chapter \"One does not trap,\" regarding a gentile who brought him fish as a gift, and he said \"they are permitted\": they understood that \"they are permitted\" means to receive them on the festival day in order to eat them on the morrow, for they were not so strict with doubtfully prepared things as to forbid them in handling; but for eating, according to everyone they are forbidden on the festival day.",
+   "note": ""
+  },
+  "1:7:3:3": {
+   "he": "<b>מותרין.</b> ממש לאוכלן בי\"ט:",
+   "h": "efe765e8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They are permitted.</b> – Actually to eat them on the festival day.",
+   "note": ""
+  },
+  "1:7:3:4": {
+   "he": "<b>סברין מימר ספק מוכן.</b> התירו אפי' באכילה:",
+   "h": "95ff4272",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They thought to say: doubtfully prepared.</b> – They permitted even for eating.",
+   "note": ""
+  },
+  "1:7:4:1": {
+   "he": "<b>העכו\"ם.</b> אף מה שבידו צריך הכנה ואסור בי\"ט:",
+   "h": "8da5dd4b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The gentile.</b> – Even what is in his hand requires preparation and is forbidden on the festival day.",
+   "note": ""
+  },
+  "1:7:4:2": {
+   "he": "<b>ה\"ג מן מה דרב מיבעי מייתי קומי וכו'.</b> וה\"פ מהא שהיה לו לרב לבא בי\"ט לפני רבו ר\"ת הגדול ולא בא:",
+   "h": "11616022",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"From what Rav should have come before,\" etc.</b> – And this is the explanation: from this, that Rav should have come on the festival day before his teacher, Rabbi Ḥiyya the Great, and did not come.",
+   "note": ""
+  },
+  "1:7:4:3": {
+   "he": "<b>והוא.</b> ר\"ח א\"ל לרב כשבא היכן היית:",
+   "h": "2fa613fd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he.</b> – Rabbi Ḥiyya said to Rav when he came: where were you?",
+   "note": ""
+  },
+  "1:7:4:4": {
+   "he": "<b>ה\"ג שיירתא הוה עברה.</b> כן הגי' במס' ביצה וה\"פ א\"ל שיירא של עכו\"ם היתה עוברת במקומי והייתי אוכל מהן תאנים ש\"מ דרבי חייא הוא דאמר מה שביד עכו\"ם א\"צ הכנה דאל\"כ לא הוה רב אומר כן:",
+   "h": "b4f104ba",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"A caravan was passing.\"</b> – So is the reading in tractate Beitzah. And this is the explanation: he said to him, a caravan of gentiles was passing through my place, and I was eating figs from them. We learn from this that it is Rabbi Ḥiyya who said that what is in the hand of a gentile does not require preparation; for otherwise Rav would not have said so.",
+   "note": ""
+  },
+  "1:7:5:1": {
+   "he": "<b>לאנטויריס.</b> שם מקום:",
+   "h": "717427ff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To Antoiris.</b> – The name of a place.",
+   "note": ""
+  },
+  "1:7:5:2": {
+   "he": "<b>אייתון ליה.</b> עכו\"ם ביו\"ט:",
+   "h": "e60f5f31",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They brought him.</b> – Gentiles, on the festival day.",
+   "note": ""
+  },
+  "1:7:5:3": {
+   "he": "<b>דורמסקנא.</b> מין פרי אילן פרונ\"א בלע\"ז:",
+   "h": "788c6136",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Duramaskena</i>.</b> – A kind of tree fruit, <i>pruna</i> in the vernacular.",
+   "note": ""
+  },
+  "1:7:5:4": {
+   "he": "<b>אזל תמן.</b> לאנטויריס:",
+   "h": "39227f0f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He went there.</b> – To Antoiris.",
+   "note": ""
+  },
+  "1:7:5:5": {
+   "he": "<b>אתא.</b> האי תלמיד לפני רבו ריב\"ל ואמר דאיכא תלמיד א' באנטויריס ואוכל דרמסקנא מן העכו\"ם ביו\"ט:",
+   "h": "fac69a34",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He came.</b> – This student [came] before his teacher, Rabbi Yehoshua ben Levi, and said that there is a student in Antoiris who eats <i>duramaskena</i> from gentiles on the festival day.",
+   "note": ""
+  },
+  "1:7:5:6": {
+   "he": "<b>א\"ל.</b> ריב\"ל הוא נהיג כר' סימאי שסובר אין העכו\"ם צריך הכנה:",
+   "h": "16574450",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – Rabbi Yehoshua ben Levi: he follows the practice of Rabbi Simai, who holds that [what comes from] a gentile does not require preparation.",
+   "note": ""
+  },
+  "1:7:5:7": {
+   "he": "<b>ר\"א בשם ריב\"ל דמדמניו' וכו'.</b> נ\"ל דמייתי לי' הכא לאשמועי' דהך תלמיד דריב\"ל דלעיל ר' אבהו הוי:",
+   "h": "f348d681",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Abbahu in the name of Rabbi Yehoshua ben Levi: that Damascene [plums], etc.</b> – It seems to me that it is brought here to teach us that this student of Rabbi Yehoshua ben Levi above was Rabbi Abbahu.",
+   "note": ""
+  },
+  "1:7:5:8": {
+   "he": "<b>הרי אלו אסורים.</b> משום כלאים:",
+   "h": "038616a0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>These are forbidden.</b> – Because of mixed species (<i>kilayim</i>).",
+   "note": ""
+  },
+  "1:7:5:9": {
+   "he": "<b>שיצים.</b> הם קוצין וגדילין בהן תמרים גרועים וכיפים הם כפות תמרים והני שיצים אינן כלאים בדקלים וכן הוא בערוך ערך כף:",
+   "h": "40d1b9e1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Shitzim</i>.</b> – They are thorns on which poor dates grow, and <i>kipim</i> are date-palm fronds; and these <i>shitzim</i> are not mixed species with date palms. And so it is in the Arukh, entry <i>kaf</i>.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

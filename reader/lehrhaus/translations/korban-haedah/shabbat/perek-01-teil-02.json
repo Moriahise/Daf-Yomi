@@ -1,0 +1,515 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 1,
+ "teil": 2,
+ "template": {
+  "stand": "2104e618",
+  "created": "2026-12-23",
+  "halakhot": [
+   "1:1"
+  ],
+  "comments": 61,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "1:1:8:1": {
+   "he": "<b>תמן תנינן.</b> בכריתות פ\"ג יש אוכל אכילה אחת וחייב עליה ד' חטאות וכו' ר\"מ אומר אם היתה שבת והוציאו חייב ה' חטאות:",
+   "h": "5b63ad8e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – In Keritot chapter three: \"There is one who eats one eating and is liable for it four sin offerings,\" etc. \"Rabbi Meir says: if it was Shabbat and he carried it out, he is liable five sin offerings.\"",
+   "note": "The Mishnah (Keritot 3:4) concerns sacrificial meat: an impure person who eats <i>ḥelev</i>, the fat reserved for the altar, from an offering that has become <i>notar</i> (left beyond its permitted time), on the Day of Atonement, incurs four sin offerings – for eating sacred food in impurity, for <i>ḥelev</i>, for <i>notar</i> and for the fast – and a guilt offering for <i>me'ilah</i>, trespass against what belongs to the altar (Leviticus 5:15; 7:18–25). All of these were brought in the Temple Courtyard. Rabbi Meir adds a fifth sin offering for carrying the food out on Shabbat; the Sages reply that this liability is of a different kind, since it depends on setting down and not on eating."
+  },
+  "1:1:8:2": {
+   "he": "<b>שזה חייב משום מהלך.</b> חטאת דאכילה חייב אע\"פ שהוא מהלך וחטאת דהוצאה אינו חייב אלא כשינוח המאכל ולא באו בבת אחת:",
+   "h": "19b001ce",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For this one is liable because of walking.</b> – The sin offering of eating he is liable for even though he is walking, while the sin offering of carrying out he is liable for only when the food comes to rest; and they do not come at the same time.",
+   "note": ""
+  },
+  "1:1:8:3": {
+   "he": "<b>ופריך מנו א\"ל ר\"י.</b> וקשיא דר\"י אדר\"י דאלו התם לא עביד מהלך כמניח דאלו הוה כמניח היה לו לחייב אף על ההוצאה והכא ס\"ל דמהלך כמניח:",
+   "h": "5ceebfcd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: who \"said to him\"? Rabbi Yose.</b> – And Rabbi Yose contradicts Rabbi Yose: for there he does not treat one who walks as one who sets down – for if it were like setting down, he should have made him liable also for the carrying out – while here he holds that one who walks is like one who sets down.",
+   "note": ""
+  },
+  "1:1:8:4": {
+   "he": "<b>ומשני תיפתר שהיה האדם מוטל ע\"ג האסקופה ומקצתו בפנים ופיו לחוץ.</b> סמוך לאסקופה:",
+   "h": "5aec428a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: explain it where the person was lying on the threshold, part of him inside and his mouth outside.</b> – Close to the threshold.",
+   "note": ""
+  },
+  "1:1:8:5": {
+   "he": "<b>ופשט ידו ונטלה ואכלה.</b> נמצא שאע\"פ שהוציא אינו מהלך וההנחה היא למטה במעיו והן ברשות היחיד הלכך אמר ר\"י שאינו מן השם בלע חצי זית. חלב או דם והקיאו וחזר ובלע חצי זית אחר:",
+   "h": "518997d6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he stretched out his hand and took it and ate it.</b> – It turns out that even though he carried out, he is not walking, and the setting down is below, in his innards, and they are in the private domain; therefore Rabbi Yose said \"it is not of the [same] category.\" He swallowed half an olive's bulk of forbidden fat or blood and vomited it, and again swallowed another half olive's bulk.",
+   "note": ""
+  },
+  "1:1:9:1": {
+   "he": "<b>חייב.</b> ואע\"ג דלא בא במעיו זית שלם לא בבת אחת ולא בזה אחר זה:",
+   "h": "41ddba8a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is liable.</b> – Even though there did not come into his innards a whole olive's bulk, neither at once nor one after the other.",
+   "note": ""
+  },
+  "1:1:9:2": {
+   "he": "<b>ופריך מה בינה לבין קדמייתא.</b> כלומר מאי בינייהו:",
+   "h": "16315ad5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: what is the difference between it and the first?</b> – That is, what is the difference between them?",
+   "note": ""
+  },
+  "1:1:9:3": {
+   "he": "<b>תמן בחצי זית חלב נהנה חיכו בכזית.</b> הרי החיך אשר אוכל יטעם לו נהנה בכזית ואע\"ג דבזה אחר זה הוא לא איכפת לן הואיל ובכדי אכילת פרס הואי:",
+   "h": "308921cc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There, with half an olive's bulk of forbidden fat, his palate enjoyed an olive's bulk.</b> – For the palate tastes what it eats, and it enjoyed an olive's bulk; and even though it was one after the other, we do not care, since it was within the time of eating a half-loaf.",
+   "note": ""
+  },
+  "1:1:9:4": {
+   "he": "<b>היך עביד.</b> היכי דמי:",
+   "h": "ac9d9d6b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How is it done?</b> – What is the case?",
+   "note": ""
+  },
+  "1:1:9:5": {
+   "he": "<b>והוא פטור.</b> אפילו בהעלם אחד דבעידנא שהוציא לבתרייתא חסר שיעורא:",
+   "h": "8bd0f83b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he is exempt.</b> – Even in one lapse of awareness, for at the moment he carried out the latter, the measure was lacking.",
+   "note": ""
+  },
+  "1:1:9:6": {
+   "he": "<b>בגין וכו'.</b> הואיל והוא מדמה שיעורי שבת לאוכל חלב הוא אומר דין זה בחלב הדין כן אם כבר נתעכל חצי זית ראשון שאכל פטור על השני אפי' היו שניהם בהעלם א' כיון שכבר נתעכל דמיא לנשרף:",
+   "h": "bc0ad375",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because, etc.</b> – Since he compares the measures of Shabbat to one who eats forbidden fat, he says that the law with forbidden fat is the same: if the first half olive's bulk that he ate was already digested, he is exempt for the second, even if both were in one lapse of awareness; since it was already digested, it resembles what was burned.",
+   "note": ""
+  },
+  "1:1:10:1": {
+   "he": "<b>דרך כרמלית חייב.</b> דהוי עקירה ברה\"י והנחה ברה\"ר דמהלך לאו כעומד ולא הוה הנחה בכרמלית:",
+   "h": "0af74196",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>By way of a <i>karmelit</i>, he is liable.</b> – For there is an uprooting in the private domain and a setting down in the public domain; for one who walks is not like one who stands, and there was no setting down in the <i>karmelit</i>.",
+   "note": ""
+  },
+  "1:1:10:2": {
+   "he": "<b>מן המוציא משא לאחריו.</b> שמעינן דחייב:",
+   "h": "ebf75e6a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From one who carries a burden behind him.</b> – We learn that he is liable.",
+   "note": ""
+  },
+  "1:1:10:3": {
+   "he": "<b>מן הדא.</b> כלומר היכי שמעינן דהמוציאו לאחריו חייב מן הך מתניתין:",
+   "h": "e36490ca",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From this.</b> – That is, how do we learn that one who carries it out behind him is liable? From this Mishnah.",
+   "note": ""
+  },
+  "1:1:10:4": {
+   "he": "<b>המתכוין וכו' לאחריו ובא לו לפניו חייב.</b> ואי סלקא דעתך דאם נתנו מתחלה לאחריו פטור אף כשבא לו אח\"כ לפניו ראוי שיהא פטור שהרי לא היתה כוונתו למלאכ' גמורה ובכל מלאכת שבת מלאכת מחשבת בעינן אלא ודאי דאף אם נתנו מתחלה לאחריו חייב הלכך אף שבא לו לפניו חייב שהרי נתקיימה מחשבתו:",
+   "h": "7f706081",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who intends, etc. – behind him, and it came in front of him, he is liable.</b> – And if you should think that if he put it behind him at the start he is exempt, then even when it came in front of him afterwards it would be fitting that he be exempt, for his intention was not for a complete labor, and in every labor of Shabbat we require intentional labor (<i>melekhet maḥshevet</i>). Rather certainly even if he put it behind him at the start he is liable; therefore even when it came in front of him he is liable, for his intention was fulfilled.",
+   "note": ""
+  },
+  "1:1:10:5": {
+   "he": "<b>ואפשר שלא יעשה כו'.</b> פירו' המוציא משאו לאחוריו וכי אפשר שלא יעשה האדם המוצי' ככרמלית המפסיק בין רשות היחיד לרשות הרבים אלא ודאי אף המוציא דרך כרמלית חייב:",
+   "h": "8ced40f1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And is it possible that he does not make, etc.?</b> – Explanation: one who carries out his burden behind him – is it possible that the person carrying out does not become like a <i>karmelit</i> that interrupts between the private domain and the public domain? Rather certainly even one who carries out by way of a <i>karmelit</i> is liable.",
+   "note": ""
+  },
+  "1:1:10:6": {
+   "he": "<b>אמר רבי יוסי תיפתר וכו'.</b> מהא ליכא להוכיח דלמא לעולם אינו חייב המוציא משא מאחריו אא\"כ הפך פניו לכותל ויצא דרך אחוריו נמצא שהוציא המשא מיד מן הבית לרשות הרבים מבלי הפסקת האדם המוציא ביניהם:",
+   "h": "8a487676",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose said: explain it, etc.</b> – From this there is no proof; perhaps one who carries out a burden behind him is never liable unless he turned his face to the wall and went out backwards, so that it turns out that he carried the burden out directly from the house to the public domain, without the interruption of the person carrying out between them.",
+   "note": ""
+  },
+  "1:1:10:7": {
+   "he": "<b>בעי קומי ר' מנא.</b> הקשה לפני ר' מנא וזו כשמוציא דרך אחוריו לאו דרך הוצאה הואי ולמה יהא חייב עליה:",
+   "h": "fe3f8238",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He asked before Rabbi Mana.</b> – He objected before Rabbi Mana: and this, when he carries out backwards – is it not the way of carrying out? And why should he be liable for it?",
+   "note": ""
+  },
+  "1:1:10:8": {
+   "he": "<b>אמר ליה.</b> ודאי דרך הוצאה היא שכך נושאי משא בכתף האומני' עושים כשהמקום צר הולכים לאחוריהם כדי שתצא המשא תחלה ולא יעכבם:",
+   "h": "03bc1d4c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – Certainly it is the way of carrying out, for so do skilled porters who carry burdens on the shoulder: when the place is narrow they walk backwards so that the burden goes out first and does not hold them back.",
+   "note": ""
+  },
+  "1:1:10:9": {
+   "he": "<b>ויידא אמר דא.</b> פירוש מהיכן אמר דבר זה דהמוצי' מרשות היחיד לרה\"ר דרך כרמלי' חייב:",
+   "h": "eed29011",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And which says this?</b> – Explanation: from where did he say this, that one who carries out from the private domain to the public domain by way of a <i>karmelit</i> is liable?",
+   "note": ""
+  },
+  "1:1:10:10": {
+   "he": "ומשני דאמר ר' אחא וכו':",
+   "h": "49153c2a",
+   "temple": "",
+   "note_required": false,
+   "en": "And he answers: for Rabbi Aḥa said, etc.",
+   "note": ""
+  },
+  "1:1:10:11": {
+   "he": "המוציא אוכלין ונתנן על האסקופ' בין שחזר והוציאן בין הוציאן אחר פטור:",
+   "h": "477d7520",
+   "temple": "",
+   "note_required": false,
+   "en": "One who carries out food and puts it on the threshold – whether he again carried it out or another carried it out – is exempt.",
+   "note": ""
+  },
+  "1:1:10:12": {
+   "he": "<b>והא אסקופה לאו כרמלי' היא.</b> בתמיה דודאי באסקופת כרמלית איירי דאי באסקופת רשות הרבים אמאי פטור הא קא מפיק מרשות היחיד לרשות הרבים ואי באסקופ' רשות היחיד אמאי פטור בשחזר והוציאן אלא ודאי באסקופ' כרמלית וטעמא דנח הא לא נח חייב שמע מינה דהמוציא מרשות היחיד לרשות הרבים דרך כרמלית חייב:",
+   "h": "be4c397e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And is the threshold not a <i>karmelit</i>?</b> – In astonishment; for certainly it speaks of a threshold that is a <i>karmelit</i>. For if it speaks of a threshold that is a public domain, why is he exempt? He carries out from the private domain to the public domain. And if of a threshold that is a private domain, why is he exempt when he again carried them out? Rather certainly of a threshold that is a <i>karmelit</i>, and the reason is that it came to rest; but if it did not come to rest, he is liable. We learn from this that one who carries out from the private domain to the public domain by way of a <i>karmelit</i> is liable.",
+   "note": ""
+  },
+  "1:1:10:13": {
+   "he": "<b>ובאיש לרבי יוסי.</b> והרע לרבי יוסי שלא אמר דבר זה מעצמו דממתניתין שמעינן דחייב:",
+   "h": "0d53f0f3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it was bad for Rabbi Yose.</b> – And it displeased Rabbi Yose that he did not say this himself, for from the Mishnah we learn that he is liable.",
+   "note": ""
+  },
+  "1:1:11:1": {
+   "he": "<b>הכל מודין.</b> בזורק מרשות היחיד לרשות הרבים דרך כרמלית שהוא חייב דהא לא נח:",
+   "h": "1e1d8594",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All agree.</b> – Regarding one who throws from the private domain to the public domain by way of a <i>karmelit</i>, that he is liable, for it did not come to rest.",
+   "note": ""
+  },
+  "1:1:11:2": {
+   "he": "<b>ד\"ה היא.</b> דלכ\"ע דאין אויר כרמלית כממשה דליהוי כנתמלא וה\"ל כאילו נח על גבי קרקע:",
+   "h": "f8e7ef70",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is the opinion of all.</b> – For according to all, the air of a <i>karmelit</i> is not like its substance, that it should be as if filled and it be as though it came to rest on the ground.",
+   "note": ""
+  },
+  "1:1:11:3": {
+   "he": "<b>ומה פליגין.</b> במאי פליגי:",
+   "h": "e06940d6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And in what do they disagree?</b> – In what do they disagree?",
+   "note": ""
+  },
+  "1:1:11:4": {
+   "he": "<b>במוציא.</b> מרה\"י לרה\"ר דרך כרמלית:",
+   "h": "5eb642b4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Regarding one who carries out.</b> – From the private domain to the public domain by way of a <i>karmelit</i>.",
+   "note": ""
+  },
+  "1:1:11:5": {
+   "he": "<b>וחכמים מחייבין.</b> הואיל ולא עמד בכרמלי' אין כאן הנחה אלא ברה\"ר:",
+   "h": "daa96799",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Sages make him liable.</b> – Since he did not stand in the <i>karmelit</i>, there is no setting down here except in the public domain.",
+   "note": ""
+  },
+  "1:1:11:6": {
+   "he": "<b>מהלך כמניח.</b> ונמצא עוקר מרשות היחיד ומניח בכרמלית ועוקר מכרמלית ומניח ברשות הרבים:",
+   "h": "991073f3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who walks is like one who sets down.</b> – And it turns out that he uproots from the private domain and sets down in the <i>karmelit</i>, and uproots from the <i>karmelit</i> and sets down in the public domain.",
+   "note": ""
+  },
+  "1:1:11:7": {
+   "he": "<b>על דעתיה דבן עזאי.</b> לבן עזאי לא מצינו מעביר ד' אמות ברשות הרבים שיהא חייב שהרי נעשה כמי שהונחה על כל אמה ויפטר:",
+   "h": "08eaf9c1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to Ben Azzai.</b> – For Ben Azzai we do not find one who moves [an object] four cubits in the public domain who should be liable, for it becomes as though it were set down at every cubit, and he should be exempt.",
+   "note": ""
+  },
+  "1:1:12:1": {
+   "he": "<b>אויר כרמלית כממשה.</b> רואין את אוירו כאילו הוא ממולא כי היכי דאמרינן לענין טומאה בבית או שרץ בתנור דרואין אותן כאלו הן מליין טומאה וכן הוא בבבלי פרק הזורק ה\"ה כאן בכרמלית אמרינן כאילו הוא מלא והוה לי' כנח על גבי קרקע:",
+   "h": "3963a285",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The air of a <i>karmelit</i> is like its substance.</b> – One regards its air as though it were filled, just as we say regarding impurity in a house, or a creeping thing in an oven, that one regards them as though they were full of impurity; and so it is in the Bavli, chapter \"One who throws.\" So too here regarding a <i>karmelit</i> we say it is as if it were full, and it is as though it came to rest on the ground.",
+   "note": ""
+  },
+  "1:1:13:1": {
+   "he": "<b>מתניתין מסייע לדין.</b> כלומר תניא כוותיה דרב הונא ותניא כוותיה דר\"י:",
+   "h": "5c628acf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A Mishnah supports this one.</b> – That is, a baraita is taught according to Rav Huna and a baraita is taught according to Rav Yehuda.",
+   "note": ""
+  },
+  "1:1:13:2": {
+   "he": "ה\"ג מתני' מסייע לר\"י היה עומד וכו':",
+   "h": "6a307b31",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"A Mishnah supports Rav Yehuda: if he was standing,\" etc.",
+   "note": ""
+  },
+  "1:1:13:3": {
+   "he": "<b>לסהר.</b> הוא חצר שאין לו תקרה:",
+   "h": "890e8c58",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A corral (<i>sahar</i>).</b> – This is a courtyard that has no roof.",
+   "note": ""
+  },
+  "1:1:13:4": {
+   "he": "<b>הכי גרסינן מתניתין מסייע לרב הונא המוציא וכו'.</b> ש\"מ דבמוציא פליגי:",
+   "h": "8323a6de",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"A Mishnah supports Rav Huna: one who carries out,\" etc.</b> – We learn from it that they disagree about one who carries out.",
+   "note": ""
+  },
+  "1:1:13:5": {
+   "he": "<b>מלאכתן בבת אחת.</b> שלא הניחו על גבי האסקופה:",
+   "h": "b15c9cca",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Their labor at once.</b> – That he did not put it on the threshold.",
+   "note": ""
+  },
+  "1:1:13:6": {
+   "he": "<b>פטור.</b> דבעינן שתהא עקירה ממקום חיוב והנחה במקום חיוב והכא כשהעבירו על גבי האסקופה אף על גב דלא הניחו הוה ליה כאלו נח והוה ליה עקירה ממקום פטור והנחה במקום חיוב:",
+   "h": "c03a7aec",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is exempt.</b> – For we require that the uprooting be from a place of liability and the setting down in a place of liability; and here, when he passed it over the threshold, even though he did not put it there, it is as though it came to rest, and it is an uprooting from a place of exemption and a setting down in a place of liability.",
+   "note": ""
+  },
+  "1:1:13:7": {
+   "he": "<b>על דעתיה דר' הונא.</b> הני אמרו לו דלא כבן עזאי אלא כחכמים דפליגי על בן עזאי דמחייבין במוציא אבל לר\"י הן דלא כמאן:",
+   "h": "702d93eb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to Rav Huna.</b> – These \"they said to him\" are not according to Ben Azzai but according to the Sages, who disagree with Ben Azzai and make one who carries out liable; but according to Rav Yehuda they are according to no one.",
+   "note": ""
+  },
+  "1:1:13:8": {
+   "he": "<b>מנו אמרו ליה חכמים כשיטת בן עזאי.</b> כלומר אפילו כבן עזאי ואיירי בשהיה מוטל על האסקופה מקצתו בפנים ופיו לחוץ ופשט ידו ונטלה ואכלה שאין כאן הילוך וכדפי' לעיל אר' יוסי אי נמי סובר ר' חנינא דהא דאמרו לו אינו מן השם היינו שאין חטא' זה משום אכילה אלא משום הוצאה:",
+   "h": "2f2d6fd4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Who \"said to him\"? The Sages, who are of the method of Ben Azzai.</b> – That is, even according to Ben Azzai; and it speaks of where he was lying on the threshold, part of him inside and his mouth outside, and he stretched out his hand and took it and ate it, so that there is no walking here, as I explained above on Rabbi Yose. Alternatively, Rabbi Ḥanina holds that what \"they said to him, it is not of the [same] category\" means that this sin offering is not because of eating but because of carrying out.",
+   "note": ""
+  },
+  "1:1:14:1": {
+   "he": "<b>וקידם.</b> ועקר הוא ממקומו וחזר וקיבלה מהו:",
+   "h": "a2e41db3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And ran ahead.</b> – And he moved from his place and then received it: what is [the law]?",
+   "note": ""
+  },
+  "1:1:14:2": {
+   "he": "<b>רבי שמואל בשם רבי זעירא.</b> מסקנא דקושי' היא דרבי שמואל מוקי למתניתין בחוטף השני מאויר הוא דפטור הזורק אבל אי קלטה אחר כגון שנפלה לידו חייב הזורק דמה בין נחה וכו':",
+   "h": "7953bf51",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Shmuel in the name of Rabbi Ze'ira.</b> – It is the conclusion of the difficulty: for Rabbi Shmuel sets the Mishnah as where the second one snatched it from the air – then the thrower is exempt; but if another caught it, for example it fell into his hand, the thrower is liable, for what is the difference between where it came to rest, etc.",
+   "note": ""
+  },
+  "1:1:14:3": {
+   "he": "<b>תמן למה הוא חייב וכו'.</b> התם כשקלטה אחר הוא חייב ה\"נ כשקלט הוא עצמו ומאי קא מבעי' ליה כר' יוחנן:",
+   "h": "117d6a83",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There, why is he liable, etc.?</b> – There, when another caught it, he is liable; so too here, when he himself caught it. And what is Rabbi Yoḥanan asking?",
+   "note": ""
+  },
+  "1:1:14:4": {
+   "he": "<b>ומשני תמן.</b> שאני כיון שקבלה אחר אבל הכא הוא בעצמו קיבל מיבעי' ליה:",
+   "h": "cff323df",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: there.</b> – It is different, since another received it; but here he himself received it, and he asks about it.",
+   "note": ""
+  },
+  "1:1:14:5": {
+   "he": "<b>ה\"ג ותהא פשיטא ליה שהוא חייב.</b> קושיא היא ואפשר לקיים הגירסא שלפנינו וה\"פ דפריך ותהא פשיטא ליה לר\"י שהוא פטור כיון שהוא עצמו זרק וקיבל ומשני אלו זרק וכו' וה\"נ מספקא ליה לר\"י דלמא אפילו הוא עצמו קיבל יהא חייב:",
+   "h": "aca8d7e2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"And let it be obvious to him that he is liable.\"</b> – It is a difficulty. And one can uphold the reading before us, and this is the explanation: he objects, \"and let it be obvious to Rabbi Yoḥanan that he is exempt,\" since he himself threw and received. And he answers: \"if he threw,\" etc.; and so too here Rabbi Yoḥanan is in doubt: perhaps even if he himself received it, he should be liable.",
+   "note": ""
+  },
+  "1:1:14:6": {
+   "he": "<b>שמא אינו חייב מדין פיו.</b> כי היכא דאם נתנו לתוך פיו ובלעו הוה ליה הנחה וחייב ה\"ה הנותן מידו לחברתה יהא חייב:",
+   "h": "2c3b15ce",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Is he not liable by the law of his mouth?</b> – Just as if he put it into his mouth and swallowed it, it is a setting down and he is liable, so too one who passes from his hand to its fellow should be liable.",
+   "note": ""
+  },
+  "1:1:14:7": {
+   "he": "<b>ופיו לאו כאחר היא.</b> בתמיה ודאי אתה מודה דהוה כאחר:",
+   "h": "8414a013",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And is his mouth not like another?</b> – In astonishment; certainly you agree that it is like another.",
+   "note": ""
+  },
+  "1:1:14:8": {
+   "he": "<b>וכא שמאל וכו'.</b> וכאן שמאל נמי כאחר הוא:",
+   "h": "41b0ce66",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And here the left, etc.</b> – And here too the left is like another.",
+   "note": ""
+  },
+  "1:1:14:9": {
+   "he": "<b>ומה צריכה ליה.</b> פירש מאי קא מיבעי' ליה בזורק בימין וקולט בימין:",
+   "h": "d85581a1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And what does he need?</b> – Explanation: what is he asking? About one who throws with the right and catches with the right.",
+   "note": ""
+  },
+  "1:1:14:10": {
+   "he": "<b>צריכה ליה חייב.</b> מיבעי' ליה לר\"י אם הוא חייב:",
+   "h": "a2ec1b44",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He needs it: is he liable?</b> – Rabbi Yoḥanan asks whether he is liable.",
+   "note": ""
+  },
+  "1:1:14:11": {
+   "he": "<b>אין תימר פיו.</b> כלו' דאם תאמר דאיכא למילף מפיו:",
+   "h": "c1d2d5cd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If you say his mouth.</b> – That is, if you say that one can learn from his mouth.",
+   "note": ""
+  },
+  "1:1:14:12": {
+   "he": "<b>ופיו.</b> שאני פיו כיון שאכלם ואינו בעולם שפיר אמרינן דלאחר דמיא:",
+   "h": "140a5fe4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And his mouth.</b> – His mouth is different: since he ate them and they no longer exist, we rightly say that it resembles another.",
+   "note": ""
+  },
+  "1:1:14:13": {
+   "he": "<b>ברם הכא.</b> אבל הכא בידו אפילו מימין לשמאל כאחר הוא בתמיה וכיון דלאו כאחר הוא יש לנו לפטרו והרשב\"א גורס ברם הכא ידו היא:",
+   "h": "8cb68ed6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But here.</b> – But here, with his hand, even from the right to the left – is it like another? In astonishment; and since it is not like another, we should exempt him. And the Rashba reads: \"but here it is his hand.\"",
+   "note": ""
+  },
+  "1:1:14:14": {
+   "he": "<b>ר' מנא בעי.</b> למ\"ד הנותן מימין לשמאל חייב דידו כאחר הוא:",
+   "h": "bce342d2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Mana asked.</b> – According to the one who says that one who passes from the right to the left is liable, because his hand is like another.",
+   "note": ""
+  },
+  "1:1:14:15": {
+   "he": "<b>מעתה.</b> לדבריך אם הוציא גרוגרת בשתי ידיו יהא פטור דדמי לשנים שעשאוהו שהן פטורין:",
+   "h": "b40277c1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Then.</b> – According to your words, if he carried out [the size of] a dried fig with both his hands he should be exempt, for it resembles two who did it, who are exempt.",
+   "note": ""
+  },
+  "1:1:14:16": {
+   "he": "<b>ודא היא בעשותה.</b> זה הוא בעשותה שהרי יחיד עשה אותה וחייב. לישנא אחרינא וכי זו היא בעשותה דלהוי כשנים שעשאוהו שפטורין בתמיה דהרי מכל מקום יחיד עשאה:",
+   "h": "dd443356",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And is this \"in doing it\"?</b> – This is \"in doing it,\" for a single person did it, and he is liable. Another version: and is this \"in doing it,\" that it should be like two who did it, who are exempt? In astonishment; for at any rate a single person did it.",
+   "note": ""
+  },
+  "1:1:14:17": {
+   "he": "<b>יחיד שעשאה חייב.</b> אפי' בזה אחר זה כל שכן בשתי ידיו:",
+   "h": "46524002",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A single person who did it is liable.</b> – Even one after the other; all the more so with both his hands.",
+   "note": ""
+  },
+  "1:1:15:1": {
+   "he": "<b>בחוטף כן.</b> כשחטף הגשמים מעל גבי הכותל משופע. לישנא אחרינא שהי' הקילוח יורד והכה בידו אחת וקבלו בחברתה דעביד ליה עקירה ולשון זה עיקר:",
+   "h": "eb4f3bf6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With one who snatches, it is so.</b> – When he snatched the rain from atop a sloping wall. Another version: that the stream was coming down, and he struck it with one hand and received it with the other, so that he made an uprooting; and this version is the main one.",
+   "note": ""
+  },
+  "1:1:15:2": {
+   "he": "<b>הא אם קלט.</b> דהיינו שפשט ידו וירדו לתוכה דלא עביד מעשה פטור:",
+   "h": "d380b6d4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But if he caught it.</b> – That is, that he stretched out his hand and they came down into it, so that he did no act – he is exempt.",
+   "note": ""
+  },
+  "1:1:15:3": {
+   "he": "<b>מה בין נתנו לו אחר.</b> מכל מקום איהו לא עביד עקירה:",
+   "h": "242dab26",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is the difference between where another gave it to him?</b> – At any rate he did not make an uprooting.",
+   "note": ""
+  },
+  "1:1:15:4": {
+   "he": "<b>אתיא כר'.</b> דר' אמר המוציא מר\"ה לר\"ה ורה\"י באמצע חייב וטעמו דאמרינן ביתא כמאן דמליא דמיא ואוירו כממשה דמי ה\"ה הכי נמי כשהכניס ידו לאויר מחיצות הרי הוא כאלו עביד עקירה:",
+   "h": "e27fffaa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It comes according to Rabbi.</b> – For Rabbi said: \"One who carries out from a public domain to a public domain with a private domain in the middle is liable.\" And his reason is that we say a house is as if it were full, and its air is like its substance. So too here, when he put his hand into the air of the partitions, it is as though he made an uprooting.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

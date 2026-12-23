@@ -1,0 +1,675 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 1,
+ "teil": 4,
+ "template": {
+  "stand": "a4440fe6",
+  "created": "2026-12-23",
+  "halakhot": [
+   "1:2"
+  ],
+  "comments": 81,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "1:2:1:1": {
+   "he": "מתני' <b>לא ישב אדם לפני הספר.</b> להססתפר:",
+   "h": "bcad2945",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>A person should not sit before the barber.</b> – To have his hair cut.",
+   "note": ""
+  },
+  "1:2:1:2": {
+   "he": "<b>סמוך למנחה.</b> קודם למנחה עד שיתפלל שמא ישכח ולא יתפלל והא אף בחול נמי והא דתניא הכא משום דדמי להא דתני גבה לא יצא חייט במחטו ע\"ש עם חשיכה שמא ישכח ויצא משתחשך:",
+   "h": "e74553ca",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Close to Minḥah.</b> – Before Minḥah, until he prays, lest he forget and not pray. And this applies even on weekdays; and that it is taught here is because it resembles what is taught after it: \"The tailor should not go out with his needle on Sabbath eve close to dark, lest he forget and go out after dark.\"",
+   "note": ""
+  },
+  "1:2:1:3": {
+   "he": "<b>ולא יכנס.</b> סמוך למנחה:",
+   "h": "f216d144",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And should not enter.</b> – Close to Minḥah.",
+   "note": ""
+  },
+  "1:2:1:4": {
+   "he": "<b>לא למרחץ כו'.</b> וטעמא דכולהו משום שמא ימשוך עד שיעבור זמן תפלה:",
+   "h": "bed9731b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not to the bathhouse, etc.</b> – And the reason for all of them is lest he be drawn out until the time of prayer passes.",
+   "note": ""
+  },
+  "1:2:1:5": {
+   "he": "<b>ואם התחילו.</b> אחת מכל אלה:",
+   "h": "4ea2551b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if they began.</b> – Any one of all these.",
+   "note": ""
+  },
+  "1:2:1:6": {
+   "he": "<b>אין מפסיקין.</b> אלא יגמור ואחר כך יתפלל:",
+   "h": "ca768748",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They do not interrupt.</b> – But he finishes and afterwards prays.",
+   "note": ""
+  },
+  "1:2:1:7": {
+   "he": "<b>ומפסיקין לק\"ש.</b> דאיתא מדאורייתא:",
+   "h": "93373e1e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one interrupts for the recitation of the Shema.</b> – For it is from the Torah.",
+   "note": ""
+  },
+  "1:2:2:1": {
+   "he": "גמ' אנן תנן במתני' לא ישב אדם לפני הספר סמוך למנחה ור\"ח תנא בברייתא לא ישב אדם לפני הספר סמוך לחשיכה:",
+   "h": "170efdb0",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: We learned in the Mishnah, \"A person should not sit before the barber close to Minḥah,\" and Rabbi Ḥiyya taught in a baraita, \"A person should not sit before the barber close to dark.\"",
+   "note": ""
+  },
+  "1:2:2:2": {
+   "he": "<b>מתני' וכו'.</b> כלומר ואיצטרך דר\"ח ואיצטרך מתני' אלו וכו'. אי תנא ר\"ח לחוד ה\"א חשיכה דוקא אבל סמוך למנחה מותר:",
+   "h": "45429feb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Mishnah, etc.</b> – That is, Rabbi Ḥiyya's [baraita] was needed and the Mishnah was needed. If Rabbi Ḥiyya alone had taught it, I would have said \"dark\" specifically, but close to Minḥah it is permitted.",
+   "note": ""
+  },
+  "1:2:2:3": {
+   "he": "<b>ה\"ג או אילו תנינן אנן ולא תנא ר\"ח הוינן וכו'.</b> ואי דמתני' לחוד ולא דר\"ח היינו אומרים כל היכא דתני מנחה מנחה דוקא כהך דלא ישב:",
+   "h": "c1e8cd37",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Or if we had learned it and Rabbi Ḥiyya had not taught it, we would have,\" etc.</b> – And if [we had] the Mishnah alone and not Rabbi Ḥiyya's, we would have said that wherever Minḥah is taught, Minḥah specifically, as in \"he should not sit.\"",
+   "note": ""
+  },
+  "1:2:2:4": {
+   "he": "<b>וכלהן.</b> כל היכא דתני חשיכה כהאי דסיפא לא יצא החייט במחטו סמוך לחשיכה דוקא חשיכה אבל סמוך למנחה שרי:",
+   "h": "3f0eee76",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And all of them.</b> – Wherever \"dark\" is taught, as in the last clause, \"the tailor should not go out with his needle close to dark,\" dark specifically, but close to Minḥah it is permitted.",
+   "note": ""
+  },
+  "1:2:2:5": {
+   "he": "<b>מן מה וכו'.</b> השתא דתנן במתני' מנחה ותני ר\"ח חשיכה ש\"מ דשניהם שוים והא דתני בסיפא חשיכה ל\"ד חשיכה אלא אפילו סמוך למנחה אסור:",
+   "h": "ce92767b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From what, etc.</b> – Now that we learned in the Mishnah \"Minḥah\" and Rabbi Ḥiyya teaches \"dark,\" we learn that both are equal; and what is taught in the last clause, \"dark,\" is not specifically dark, but even close to Minḥah it is forbidden.",
+   "note": ""
+  },
+  "1:2:2:6": {
+   "he": "<b>רבי חנניא וכו'.</b> מתרץ הא דתנן במתניתן סמוך למנחה היינו בעמי הארץ שצריכים הרחקה יתירה ור\"ח איירי בחבירין בת\"ח:",
+   "h": "488f7286",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥananya, etc.</b> – He resolves: what we learned in the Mishnah, \"close to Minḥah,\" is regarding the unlearned, who need extra distancing; and Rabbi Ḥiyya speaks of colleagues, Torah scholars.",
+   "note": ""
+  },
+  "1:2:2:7": {
+   "he": "רבנן דקסרין מתרצין מתני' אתיא כרבי יהודה דסבירא ליה תפלת מנחה עד פלג המנחה ור\"ח סבר כרבנן דסברי עד הערב זמן המנחה:",
+   "h": "2e8fba4b",
+   "temple": "",
+   "note_required": false,
+   "en": "The Rabbis of Caesarea resolve: the Mishnah comes according to Rabbi Yehuda, who holds that the Minḥah prayer is until <i>pelag ha-minḥah</i>; and Rabbi Ḥiyya holds like the Rabbis, who hold that the time of Minḥah is until evening.",
+   "note": ""
+  },
+  "1:2:3:1": {
+   "he": "<b>ופריך והתני.</b> באבל רבתי:",
+   "h": "fd0ea9bc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: but it is taught.</b> – In [tractate] Evel Rabbati.",
+   "note": ""
+  },
+  "1:2:3:2": {
+   "he": "<b>אחד המגלח ואחד המתגלח.</b> המגלח הוא האומן ואע\"פ שאסור בעשיית מלאכה מותר לגמור לפי שגדול כבוד הבריות שדוחה ל\"ת שבתורה וקסבר אבילות יום ראשון דאורייתא שמעינן מהא כיון דישב לו לגלח א\"צ להפסיק א\"כ ה\"ה הכא אין צריך להפסיק:",
+   "h": "85af9e31",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Both the one who cuts and the one whose hair is cut.</b> – The one who cuts is the craftsman; and even though he is forbidden to do work [as a mourner], he is permitted to finish, because human dignity is great, for it overrides a negative commandment of the Torah. And he holds that mourning on the first day is from the Torah. We learn from this that since he sat down to have his hair cut he need not interrupt; if so, the same applies here, that he need not interrupt.",
+   "note": ""
+  },
+  "1:2:3:3": {
+   "he": "<b>ומשני אלא.</b> לא מיקרי התחלת הספר אלא משיתעטף:",
+   "h": "c1129ad6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: rather.</b> – The beginning of the haircut is called only from when he wraps himself.",
+   "note": ""
+  },
+  "1:2:3:4": {
+   "he": "<b>באלונטית.</b> סודר שנותנין על הברכיים שלא יפלו השערות על בגדיו:",
+   "h": "d2b3bdb4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the <i>alunitit</i>.</b> – A sheet that one puts on the knees so that the hairs should not fall on his clothes.",
+   "note": ""
+  },
+  "1:2:4:1": {
+   "he": "<b>הוה יליף.</b> היה רגיל לשמוע פרשה מן בן בנו בכל ע\"ש:",
+   "h": "c2eede60",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He was accustomed.</b> – He was accustomed to hear the portion from his grandson every Sabbath eve.",
+   "note": ""
+  },
+  "1:2:4:2": {
+   "he": "<b>חד זמן.</b> פעם אחד שכח ונכנס לרחוץ באחת ממרחצאות של טברייא:",
+   "h": "22b17ec2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Once.</b> – Once he forgot and went in to bathe in one of the bathhouses of Tiberias.",
+   "note": ""
+  },
+  "1:2:4:3": {
+   "he": "<b>והוה וכו'.</b> והיה נסמך על כתיפו של ר\"ח בר בא:",
+   "h": "edeeebe1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he was, etc.</b> – And he was leaning on the shoulder of Rabbi Ḥiyya bar Ba.",
+   "note": ""
+  },
+  "1:2:4:4": {
+   "he": "<b>אינהר.</b> נזכר שלא שמע פרשתו של בן בנו וחזר ויצא לו:",
+   "h": "d4b19a68",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He remembered.</b> – He remembered that he had not heard the portion from his grandson, and he turned back and went out.",
+   "note": ""
+  },
+  "1:2:4:5": {
+   "he": "<b>מה הוה.</b> כלומר איך היה עומד כשנזכר ויצא:",
+   "h": "f91e3846",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How was it?</b> – That is, how was he standing when he remembered and went out?",
+   "note": ""
+  },
+  "1:2:4:6": {
+   "he": "<b>רבי דרוסי אמר כך הוה.</b> שנכנס ולא התחיל כלל במרחץ:",
+   "h": "e8c192d3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Derosai said: so it was.</b> – That he went in and had not yet begun [to bathe] at all in the bathhouse.",
+   "note": ""
+  },
+  "1:2:4:7": {
+   "he": "<b>שליח מנוי הוה.</b> כבר היה מופשט מבגדיו כשנזכר וא\"ל ר\"ח בר בא ולא כך למדתנו רבינו אם התחילו אין מפסיקין לתפלה כ\"ש לת\"ת:",
+   "h": "283ebbec",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He was already undressed.</b> – He was already stripped of his clothes when he remembered. And Rabbi Ḥiyya bar Ba said to him: did you not teach us so, our master – \"if they began, they do not interrupt\" for prayer? All the more so for Torah study.",
+   "note": ""
+  },
+  "1:2:4:8": {
+   "he": "<b>והודעתם לבניך ולבני בניך.</b> במה שמודיע לו הרי הוא כאלו הוא יום אשר עמדת לפני ה' וגו':",
+   "h": "c8afc3d5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And make them known to your children and your children's children\" (Deuteronomy 4:9).</b> – In that he makes it known to him, it is as if it were the day \"that you stood before the Lord,\" etc.",
+   "note": ""
+  },
+  "1:2:5:1": {
+   "he": "<b>לשלשל את השמועה.</b> שלשלת שהוא חיבור חתיכות ברזל זה בזה כן יזכור בעלי השמועה כולן מי קבל ממי עד מרע\"ה והיינו והודעתם וגומר עד יום אשר עמדת בחורב:",
+   "h": "3720c1b9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To link the tradition as a chain.</b> – A chain, which is the joining of pieces of iron one into another; so he should mention all the transmitters of the tradition, who received from whom, up to Moses our teacher, peace be upon him. And this is \"and make them known,\" etc., up to \"the day that you stood at Horeb.\"",
+   "note": ""
+  },
+  "1:2:5:2": {
+   "he": "<b>ואם לאו.</b> כי יאריכו הדברים:",
+   "h": "bdb36206",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if not.</b> – Because the matter will become long.",
+   "note": ""
+  },
+  "1:2:5:3": {
+   "he": "<b>ה\"ג תפוש ראשון ראשון ואחרון אחרון.</b> פי' שיאמר הראשון והאחרון והאמצעי ידלג:",
+   "h": "b10e9968",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"take the first, first, and the last, last.\"</b> – Explanation: that he should say the first and the last, and skip the middle.",
+   "note": ""
+  },
+  "1:2:5:4": {
+   "he": "<b>כאלו הוא עומד כנגדו.</b> שעי\"ז יגיד הדבר על אופנו דעיקר הלימוד מרבו בראיי' פנים כדכתיב והיו עיניך רואות את מוריך וכיון שבעל השמועה עומד לנגדו יודע ויבין הדבר על בוריו:",
+   "h": "c4eb8345",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>As if he stands opposite him.</b> – For through this he will tell the matter as it is; for the main learning from one's teacher is by seeing his face, as it is written \"and your eyes shall see your teacher\" (Isaiah 30:20). And since the master of the tradition stands opposite him, he knows and understands the matter clearly.",
+   "note": ""
+  },
+  "1:2:5:5": {
+   "he": "<b>ומה טעמא.</b> פי' מנ\"ל:",
+   "h": "613d9cac",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And what is the reason?</b> – Explanation: from where do we know?",
+   "note": ""
+  },
+  "1:2:5:6": {
+   "he": "<b>אך בצלם.</b> שהוא עומד לנגדו יתנהג האיש:",
+   "h": "00762011",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Surely in an image\" (Psalms 39:7).</b> – That he stands opposite him, a man should conduct himself.",
+   "note": ""
+  },
+  "1:2:5:7": {
+   "he": "<b>ה\"ג זה שאר כל אדם.</b> וה\"פ דקרא רוב בני אדם יקרא איש תורתו ואינו מקפיד לאומרו בשם האומר לישנא אחרינא הרב שבאדם פי' מי שהוא גדול בתורה יקרא כל איש ואיש תורת חסד שהיה על לשונו שיאמרו שמועות משמו מפי השמועה בלבד כן פי' בי\"מ והראשון נ\"ל:",
+   "h": "948d2684",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"this is all other people.\"</b> – And this is the explanation of the verse: most people call each one his own teaching, and he is not particular to say it in the name of the one who said it. Another version: \"the master among people\" – explanation: one who is great in Torah calls every man's [teaching] a teaching of kindness that was on his tongue, so that they would say traditions in his name from the mouth of the tradition alone. So some commentators explain; and the first seems [correct] to me.",
+   "note": ""
+  },
+  "1:2:5:8": {
+   "he": "<b>זה ר\"ז.</b> שאינו אומר שמועה בשם אדם אלא א\"כ נתאמת לו ממי יצאו הדברים:",
+   "h": "8ddcd184",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This is Rabbi Ze'ira.</b> – Who does not say a tradition in a person's name unless it was verified to him from whom the words came.",
+   "note": ""
+  },
+  "1:2:5:9": {
+   "he": "<b>לית אנן צריכן לחוש לשמועות דר\"ש.</b> שאמר בשם גדולים:",
+   "h": "5814dd63",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>We need not be concerned with the traditions of Rav Sheshet.</b> – That he said in the name of the great ones.",
+   "note": ""
+  },
+  "1:2:5:10": {
+   "he": "<b>דהוא גברא מפתחא.</b> שהוא סתום עינים וכמו שקורין לסומא סגי נהור כך קורין אותו מפתחא לשון פתוח ואינו רואה האנשים ששומע מפיהם ואפשר איניש אחרינא אמרם והוא טועה בטביעת קלא י\"מ. ול\"נ כיון שאינו רואה אינו יכול לכוין הדברים שהרי א\"א לו לאמרו ויראה כאלו בעל השמועה עומד לנגדו הלכך אין סומכין עליו בזה:",
+   "h": "5711047c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For he is a <i>mefatḥa</i>.</b> – For he is blind; and just as they call a blind man \"abundant light\" (<i>sagi nahor</i>), so they call him <i>mefatḥa</i>, from the expression \"open,\" and he does not see the people from whose mouths he hears, and it is possible that another person said them and he errs in recognizing the voice. So some commentators [explain]. And it seems to me: since he does not see, he cannot get the words right, for it is impossible for him to say it and see as if the master of the tradition stands opposite him; therefore one does not rely on him in this.",
+   "note": ""
+  },
+  "1:2:5:11": {
+   "he": "<b>ה\"ג חכים ר' לבר פדי' דאת אמרת שמועתא משמיה.</b> והכי פי' וכי מכיר אתה לבר פדי' שאת אומר שמועתיה משמו שמא המגידים לך משמו משקרים כן פיר' י\"מ ול\"נ דה\"ק כיון שאין אתה מכיר אותו אין לך לומר משמי' שהרי א\"א לאמרה ולראות כאלו בעל השמועה עומד לנגדו:",
+   "h": "9d97042d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Does my master know Bar Pedaya, that you say traditions in his name?\"</b> – And so it is explained: do you know Bar Pedaya, that you say his tradition in his name? Perhaps those who tell you in his name are lying. So some commentators explained. And it seems to me that this is what it means: since you do not know him, you should not say it in his name, for it is impossible to say it and see as if the master of the tradition stands opposite him.",
+   "note": ""
+  },
+  "1:2:5:12": {
+   "he": "<b>א\"ל ר\"י אמרה משמיה.</b> והוא היה מכירו ואני הייתי מכיר לר\"י וה\"ז כאלו הייתי מכיר לבר פדי' ולל\"ק ה\"ק כיון דר\"י אמרה ודאי שאינו משקר:",
+   "h": "3cb5fdff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: Rabbi Yoḥanan said it in his name.</b> – And he knew him, and I knew Rabbi Yoḥanan, and it is as if I knew Bar Pedaya. And according to the first version this is what it means: since Rabbi Yoḥanan said it, certainly he does not lie.",
+   "note": ""
+  },
+  "1:2:6:1": {
+   "he": "אית' חמי בדילין כו' קס\"ד ולא לבורסקי היינו לעסוק בבית בורסקי וקשיא ליה בא וראה הא צריך להרחיק ממי שריחו רע ואיך יקרא או יתפלל בבית בורסקי ומשני לא אתיא מתני' אלא בשלבש בגדי אומנות בורסקי ולא התחיל כלל ואין ריחו רע:",
+   "h": "b05b32b4",
+   "temple": "",
+   "note_required": false,
+   "en": "\"Come and see: they keep away,\" etc. He assumed that \"and not to the tannery\" means to be occupied in the tannery; and it is difficult for him: come and see, one must keep away from one whose smell is bad – and how can he read or pray in the tannery? And he answers: the Mishnah comes only [for the case] where he put on the work clothes of the tannery and did not begin at all, and his smell is not bad.",
+   "note": ""
+  },
+  "1:2:7:1": {
+   "he": "<b>לקידוש אתאמרת.</b> משנטל ידיו תו לא מקדש דה\"ל כאלו התחיל בסעודה:",
+   "h": "2aecec94",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was said regarding Kiddush.</b> – Once he has washed his hands he no longer makes Kiddush, for it is as though he began the meal.",
+   "note": ""
+  },
+  "1:2:7:2": {
+   "he": "<b>לברכה אתאמרת.</b> משנטל ידיו חייב לברך מיד ואסור להפסיק בינו לברכה:",
+   "h": "7b922e1f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was said regarding the blessing.</b> – Once he has washed his hands he must bless immediately, and it is forbidden to interrupt between it and the blessing.",
+   "note": ""
+  },
+  "1:2:7:3": {
+   "he": "<b>רב נטל ידיו רמז חייא בנו.</b> לא' מהעומדי' שם שימזוג הכוס לקידוש או לשתות כדרכן שהיו שותין לפני הסעודה:",
+   "h": "2daa8501",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rav washed his hands; Ḥiyya his son signaled.</b> – To one of those standing there, to mix the cup for Kiddush, or to drink as was their way, for they would drink before the meal.",
+   "note": ""
+  },
+  "1:2:7:4": {
+   "he": "<b>בעא וכו'.</b> רצה חייא בריה להביא לו לרב כוס זה:",
+   "h": "dd9db6b8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He wanted, etc.</b> – Ḥiyya his son wanted to bring this cup to Rav.",
+   "note": ""
+  },
+  "1:2:7:5": {
+   "he": "<b>א\"ל.</b> רב:",
+   "h": "c8c3bb30",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – Rav.",
+   "note": ""
+  },
+  "1:2:7:6": {
+   "he": "<b>כבר התחלנו בסעודה.</b> שכבר נטל ידיו ואסור להפסיק בשתיה א\"נ שאסור לקדש לאחר שנטל ידיו משום היסח הדעת:",
+   "h": "7f53dab1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>We have already begun the meal.</b> – For he had already washed his hands, and it is forbidden to interrupt with drinking. Alternatively, it is forbidden to make Kiddush after he has washed his hands because of diversion of attention.",
+   "note": ""
+  },
+  "1:2:8:1": {
+   "he": "<b>דלמא וכו'.</b> מעשה שהיה רבי מיישא ור\"ש ב\"ר יצחק יושבים בסעודה:",
+   "h": "1bc1ae5f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>An illustration, etc.</b> – An incident that happened: Rabbi Maysha and Rabbi Shmuel son of Rabbi Yitzḥak were sitting at a meal.",
+   "note": ""
+  },
+  "1:2:8:2": {
+   "he": "<b>בחדא וכו'.</b> באחת מבתי כנסיות העליונים והגיע זמן תפלה:",
+   "h": "b4efaedb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In one, etc.</b> – In one of the upper synagogues, and the time of prayer arrived.",
+   "note": ""
+  },
+  "1:2:8:3": {
+   "he": "<b>קם ליה ר\"ש.</b> בתוך הסעודה להתפלל:",
+   "h": "0eba9e73",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Shmuel rose.</b> – In the middle of the meal to pray.",
+   "note": ""
+  },
+  "1:2:8:4": {
+   "he": "<b>נקרא הדיוט.</b> ואין אתה יכול להחמיר על עצמך:",
+   "h": "27726d4f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is called a commoner.</b> – And you may not be strict with yourself.",
+   "note": ""
+  },
+  "1:2:8:5": {
+   "he": "<b>א\"ל.</b> ולמה אין אני יכול להחמיר הרי תנן במתני' דחתן פטור מק\"ש ואפ\"ה תנן אם רצה להחמיר על עצמו רשאי:",
+   "h": "dd6e6465",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – And why may I not be strict? We learned in the Mishnah that a bridegroom is exempt from the recitation of the Shema, and nevertheless we learned that if he wants to be strict with himself, he may.",
+   "note": ""
+  },
+  "1:2:8:6": {
+   "he": "<b>א\"ל.</b> ר' מיישא מתני' יש לפרש כר\"ג דסבר דחתן חייב בק\"ש. לישנא אחרינא מתני' כר\"ג דאמר שאני עול מלכות שמים דמותר להחמיר על עצמו וכן עיקר:",
+   "h": "4281b709",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – Rabbi Maysha: the Mishnah can be explained according to Rabban Gamliel, who holds that a bridegroom is obligated in the recitation of the Shema. Another version: the Mishnah is according to Rabban Gamliel, who said that the yoke of the kingdom of Heaven is different, that one is permitted to be strict with himself; and this is the main one.",
+   "note": ""
+  },
+  "1:2:9:1": {
+   "he": "<b>משישבו בדין.</b> הוי התחלת הדין:",
+   "h": "8119594e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From when they sat for judgment.</b> – That is the beginning of the judgment.",
+   "note": ""
+  },
+  "1:2:9:2": {
+   "he": "<b>וחורנה.</b> פי' ואידך:",
+   "h": "0f4f334b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the other.</b> – Explanation: and the other one.",
+   "note": ""
+  },
+  "1:2:10:1": {
+   "he": "<b>ק\"ש דבר תורה היא.</b> מדאורייתא לכך מפסיק משא\"כ תפלה דהיא מדרבנן אי נמי נוסח תפלה הוא מדרבנן:",
+   "h": "8739f0a3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The recitation of the Shema is a matter of Torah.</b> – From the Torah; therefore one interrupts, which is not so with prayer, which is rabbinic. Alternatively, the formula of prayer is rabbinic.",
+   "note": ""
+  },
+  "1:2:10:2": {
+   "he": "<b>ק\"ש זמנה קבוע.</b> בשכבך ובקומך תפלה אין זמנה קבוע דהא אר\"י הלואי שיתפלל אדם כל היום. לישנא אחרינא ק\"ש זמנה קבוע מן התורה אבל תפלה אין זמנה קבוע מן התורה שאין לה שעה קבוע לומר בשעה זו נצטוינו להתפלל וכ\"ה בתוספתא כשם שק\"ש זמנה קבוע מן התורה כך נתנו חכמים זמן קבוע לתפלה וכן עיקר:",
+   "h": "328d8a22",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The recitation of the Shema – its time is fixed.</b> – \"When you lie down and when you rise\" (Deuteronomy 6:7); prayer has no fixed time, for Rabbi Yoḥanan said: \"Would that a person would pray all day.\" Another version: the recitation of the Shema – its time is fixed by the Torah, but prayer – its time is not fixed by the Torah, for it has no fixed hour, to say \"at this hour we were commanded to pray.\" And so it is in the Tosefta: \"Just as the recitation of the Shema has a time fixed by the Torah, so the Sages gave a fixed time to prayer.\" And this is the main one.",
+   "note": ""
+  },
+  "1:2:10:3": {
+   "he": "<b>ג' פסוקים הראשונים.</b> שיש בהן יחוד השם וקבלת מלכות שמים וקבלת עול מצות צריכין כוונה:",
+   "h": "87e5ed37",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The first three verses.</b> – In which there is the unity of the Name, the acceptance of the kingdom of Heaven and the acceptance of the yoke of the commandments, require intention.",
+   "note": ""
+  },
+  "1:2:10:4": {
+   "he": "<b>ומשני מן גו דאינון ציבחר.</b> מתוך שהן מועטים יכול להפסיק ולכוין מה שאין כן בתפלה:",
+   "h": "ddf90c0e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: since they are few.</b> – Since they are few, he can interrupt and concentrate, which is not so with prayer.",
+   "note": ""
+  },
+  "1:2:11:1": {
+   "he": "<b>שעסוקין בת\"ת.</b> שתורתן אומנתן:",
+   "h": "1dc144cd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Who are occupied with Torah study.</b> – Whose Torah is their occupation.",
+   "note": ""
+  },
+  "1:2:11:2": {
+   "he": "<b>על גרמיה.</b> על עצמו:",
+   "h": "bc724276",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>About himself.</b> – About himself.",
+   "note": ""
+  },
+  "1:2:11:3": {
+   "he": "<b>דין כדעתו ודין כו'.</b> כלומר לאו משום דר\"י לא היה תורתו אומנתו אמר שמותר להפסיק לתפלה אלא דלשיטתו אזיל:",
+   "h": "e2b865e8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one according to his view and that one, etc.</b> – That is, it was not because Rabbi Yoḥanan's Torah was not his occupation that he said it is permitted to interrupt for prayer; rather he follows his own reasoning.",
+   "note": ""
+  },
+  "1:2:11:4": {
+   "he": "<b>למה שאין תפלה מפסדת לד\"ת.</b> שע\"י ריבוי תפלה תורתו משתמרת כמו שאמרו על חסידי' ראשוני' לכך הפסיק לתפלה. א\"נ אין שום הפסד אם יתפלל כל היום דרך נדבה:",
+   "h": "5865ed30",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because prayer does not cause loss to words of Torah.</b> – For through much prayer his Torah is preserved, as they said of the early pious ones; therefore he interrupted for prayer. Alternatively, there is no loss at all if he prays all day as a free-will offering.",
+   "note": ""
+  },
+  "1:2:11:5": {
+   "he": "<b>אלו הוינא וכו'.</b> אלו הייתי עומד על הר סיני בשעה שניתן התורה לישראל:",
+   "h": "f4c4d83c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If I had been, etc.</b> – If I had stood on Mount Sinai at the time when the Torah was given to Israel.",
+   "note": ""
+  },
+  "1:2:11:6": {
+   "he": "<b>הוינא תובע.</b> לפני הקב\"ה שיברא לאדם שני פיות:",
+   "h": "4873b434",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I would have demanded.</b> – Before the Holy One, blessed be He, that He create for a person two mouths.",
+   "note": ""
+  },
+  "1:2:11:7": {
+   "he": "<b>חד.</b> אחד שיקרא בו בתורה תמיד ואחד שיעשה בו כל צרכו הרי שבאותו פה שהיה מבקש לת\"ת לא היה מתפלל בו:",
+   "h": "e54725db",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One.</b> – One with which to read in the Torah continually and one with which to do all his needs. Thus with the mouth that he asked for Torah study he would not pray.",
+   "note": ""
+  },
+  "1:2:11:8": {
+   "he": "וחזר ואמר ומה אם פה אחד הוא אין העולם יכול לקיים מפני לשון הרע ומלשינות שנאמר בו אלו היה שני פיות עאכ\"ו שהיו מרבין בלשון הרע:",
+   "h": "e85868d4",
+   "temple": "",
+   "note_required": false,
+   "en": "And he again said: if with one mouth the world cannot exist because of the slander and informing that are said with it, if there were two mouths, all the more so would they increase slander.",
+   "note": ""
+  },
+  "1:2:11:9": {
+   "he": "ופריך מי לא מודה ר' שמעון בן יוחי שמפסיקן לשאר מ\"ע שבתורה ומ\"ש ק\"ש:",
+   "h": "c1e4908c",
+   "temple": "",
+   "note_required": false,
+   "en": "And he objects: does Rabbi Shimon ben Yoḥai not agree that one interrupts for the other positive commandments of the Torah? And what is different about the recitation of the Shema?",
+   "note": ""
+  },
+  "1:2:11:10": {
+   "he": "<b>ולית ליה.</b> וכי לית ליה לרשב\"י וכו':",
+   "h": "bfa016fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And does he not hold?</b> – And does Rabbi Shimon ben Yoḥai not hold, etc.?",
+   "note": ""
+  },
+  "1:2:11:11": {
+   "he": "<b>הלמד לעשות.</b> אהך קרא קאי דכתיב ואתה פה עמוד עמדי ואדברה אליך את כל המצוה והחוקים והמשפטים אשר תלמדם ועשו בארץ על זה קאמר הלמד לעשות ואל תלמוד שלא לעשות ובי\"מ כתב דיליף מאת מצותי תשמרו ועשיתם אותם:",
+   "h": "f428116d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who learns in order to do.</b> – It refers to this verse, as it is written: \"But as for you, stand here by Me, and I will speak to you all the commandment and the statutes and the ordinances which you shall teach them, that they may do them in the land\" (Deuteronomy 5:28). On this it says: \"one who learns in order to do,\" and do not learn not in order to do. And some commentators wrote that he learns it from \"and you shall keep My commandments and do them\" (Leviticus 22:31).",
+   "note": ""
+  },
+  "1:2:11:12": {
+   "he": "ה\"ג הלומד שלא לעשות נוח לו שלא נברא:",
+   "h": "fc1bd741",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"One who learns not in order to do – it would be better for him not to have been created.\"",
+   "note": ""
+  },
+  "1:2:11:13": {
+   "he": "<b>נוח לו אלו נהפכה וכו'.</b> ר\"י מפרש לדברי ר\"ת דהא דקאמר נוח לו שלא נברא אין הכוונה שלא היה לו הויה בעולם שזה בכל אדם כמו שנמנו וגמרו ב\"ש וב\"ה דנוח לו לאדם שלא נברא משנברא אלא הכוונה שהיה נברא ומת בצאתו מרחם אמו שזו רעה גדולה לו לאחר שירד לעולם לא יגיע לחלק ע\"ה:",
+   "h": "4cdf5cda",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It would be better for him if it had been turned over, etc.</b> – Rabbi Y. explains, according to the words of Rabbenu Tam, that what it says, \"it would be better for him not to have been created,\" does not mean that he should not have existence in the world, for this applies to every person, as Beit Shammai and Beit Hillel voted and concluded that \"it would be better for a person not to have been created than to have been created.\" Rather the meaning is that he should have been created and died as he came out of his mother's womb; for this is a great evil for him, that after he came down to the world he will not reach a share in the World to Come.",
+   "note": ""
+  },
+  "1:2:11:14": {
+   "he": "<b>שולייתו.</b> הוא העור שהולד מונח בו:",
+   "h": "f234527e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His afterbirth (<i>shilyato</i>).</b> – This is the skin in which the fetus lies.",
+   "note": ""
+  },
+  "1:2:11:15": {
+   "he": "ומשני טעמא דרשב\"י:",
+   "h": "a64fa2f9",
+   "temple": "",
+   "note_required": false,
+   "en": "And he answers the reason of Rabbi Shimon bar Yoḥai.",
+   "note": ""
+  },
+  "1:2:11:16": {
+   "he": "<b>שזה שינון.</b> ק\"ש דכתיב ושננתם לבניך:",
+   "h": "b21bf4bc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For this is repetition.</b> – The recitation of the Shema, for it is written \"and you shall teach them diligently (<i>ve-shinnantam</i>) to your children\" (Deuteronomy 6:7).",
+   "note": ""
+  },
+  "1:2:11:17": {
+   "he": "<b>וזה שינון.</b> ד\"ת דדרשינן ושננתם לבניך שיהא ד\"ת מחודדי' בפיך לכך דוחין ק\"ש מפני ד\"ת משא\"כ בשאר מצות:",
+   "h": "a0763339",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And that is repetition.</b> – Words of Torah, for we expound \"and you shall teach them diligently to your children\": that words of Torah should be sharp in your mouth. Therefore one sets aside the recitation of the Shema for words of Torah, which is not so with other commandments.",
+   "note": ""
+  },
+  "1:2:11:18": {
+   "he": "<b>הא בעונתה.</b> ק\"ש עדיפא בזמנה מד\"ת ולמה אין מפסיקין לק\"ש:",
+   "h": "3e8e7a2b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But in its time.</b> – The recitation of the Shema in its time is preferable to words of Torah; and why does one not interrupt for the recitation of the Shema?",
+   "note": ""
+  },
+  "1:2:11:19": {
+   "he": "<b>ע\"י שהיה חדוד בד\"ת.</b> שהיו ד\"ת חדודין בפיו וחידש בהן תמיד היו חביבן יותר מק\"ש:",
+   "h": "c99e07aa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because he was sharp in words of Torah.</b> – For words of Torah were sharp in his mouth and he innovated in them continually, they were dearer [to him] than the recitation of the Shema.",
+   "note": ""
+  },
+  "1:2:11:20": {
+   "he": "<b>א\"ר אבא מרי.</b> ממתני' ל\"ק דלא שנו במתניתין אלא כאדם שהוא קורא בתורה והיינו מקרא:",
+   "h": "e6c48931",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Abba Mari said.</b> – From the Mishnah there is no difficulty, for we learned in the Mishnah only \"like a person who reads in the Torah,\" and that is Scripture.",
+   "note": ""
+  },
+  "1:2:11:21": {
+   "he": "<b>הא בעונתה עדיפא היא.</b> והרי היא כמשנה וכיון דרשב\"י עסק בגמרא לא היה צריך להפסיק:",
+   "h": "fe20db1f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But in its time it is preferable.</b> – And it is like Mishnah; and since Rabbi Shimon bar Yoḥai was occupied with Gemara, he did not need to interrupt.",
+   "note": ""
+  },
+  "1:2:11:22": {
+   "he": "רשב\"י לשיטתו אזיל:",
+   "h": "16b5f3cc",
+   "temple": "",
+   "note_required": false,
+   "en": "Rabbi Shimon bar Yoḥai follows his own reasoning.",
+   "note": ""
+  },
+  "1:2:11:23": {
+   "he": "<b>העוסק במקרא מידה.</b> היא קצת ואינה מידה שהמשנה והגמרא יפים ממנה שתלויין בגירסא ומשתכחים שבימיהם לא היה גמרא בכתב וגם לא היה ניתן ליכתב אלא לפי שנתמעט הלב התחילו לכתבו והעוסק במשנה מדה שנוטלין עליה שכר והעוסק בגמרא אין לך מדה גדולה הימנה:",
+   "h": "22b99737",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who occupies himself with Scripture – it is a measure.</b> – It is somewhat [a measure] and not a measure, for Mishnah and Gemara are finer than it, since they depend on recitation and are forgotten; for in their days the Gemara was not in writing and was not permitted to be written, but because hearts diminished they began to write it. And one who occupies himself with Mishnah – it is a measure for which one receives reward; and one who occupies himself with Gemara – there is no measure greater than it.",
+   "note": ""
+  },
+  "1:2:11:24": {
+   "he": "<b>ורבנן עבדין מקרא כמשנה.</b> דשוין הן הלכך כי היכא דחביבה שלא בזמנה כמקרא ה\"ה נמי כמשנה ובזמנה עדיפא מכולן:",
+   "h": "68d2b136",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Rabbis treat Scripture like Mishnah.</b> – That they are equal. Therefore, just as it is dear outside its time like Scripture, so too like Mishnah; and in its time it is preferable to all of them.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

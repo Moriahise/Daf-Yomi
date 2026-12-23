@@ -1,0 +1,803 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 1,
+ "teil": 5,
+ "template": {
+  "stand": "d6d4b972",
+  "created": "2026-12-23",
+  "halakhot": [
+   "1:3"
+  ],
+  "comments": 97,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "1:3:1:1": {
+   "he": "מתני'<b>.</b> שמא ישכח ויצא. משתחשך:",
+   "h": "c880167c",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Lest he forget and go out.</b> – After dark.",
+   "note": ""
+  },
+  "1:3:1:2": {
+   "he": "<b>ולא יפלה את כליו.</b> מבער כנים מבגדיו דמתרגמי' בערתי פליתי:",
+   "h": "6b6f89b2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he should not search his garments [for lice].</b> – Removing lice from his clothes; for \"I have removed\" (<i>bi'arti</i>, Deuteronomy 26:13) is rendered in the Targum \"I have searched out\" (<i>paleiti</i>).",
+   "note": ""
+  },
+  "1:3:1:3": {
+   "he": "<b>ולא יקרא לאור הנר.</b> בספר שמא יטה הנר להביא השמן לפי הפתילה שידלק יפה ונמצא מבעיר בשבת:",
+   "h": "b4a96c6f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he should not read by the light of the lamp.</b> – In a book, lest he tilt the lamp to bring the oil to the wick so that it burns well, and he turns out to be kindling on Shabbat.",
+   "note": ""
+  },
+  "1:3:1:4": {
+   "he": "<b>החזן.</b> חזן הכנסת המקרא את השבעה הקוראים בתורה ופעמים שאינו יודע היכן צריכין לקרות למחר ורואה היכן קורין תינוקות של בית רבן בשבת זו והן קורין בסדר לאור הנר בבית הכנסת ויודע שהיא פרשה של שבת זו ל\"א חזן מלמד תינוקות ורואה היכן יתחילו למחר והאיך יסיימו פרק:",
+   "h": "4c0831c9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The <i>ḥazzan</i>.</b> – The attendant of the synagogue, who calls up the seven who read in the Torah; and sometimes he does not know where they must read tomorrow, and he sees where the schoolchildren are reading on this Shabbat – and they read in order by the light of the lamp in the synagogue – and he knows that it is the portion of this Shabbat. Another version: the <i>ḥazzan</i> is the teacher of children, and he sees where they will begin tomorrow and how they will end the section.",
+   "note": ""
+  },
+  "1:3:1:5": {
+   "he": "<b>כיוצא בו.</b> לעשות הרחק לעבירה אמרו:",
+   "h": "f7046a44",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Similarly.</b> – They said [this] to make a distancing from transgression.",
+   "note": ""
+  },
+  "1:3:1:6": {
+   "he": "<b>לא יאכל כו'.</b> כ\"ש טהור עם זבה:",
+   "h": "e013e55e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He should not eat, etc.</b> – All the more so a pure man with a <i>zavah</i>.",
+   "note": ""
+  },
+  "1:3:1:7": {
+   "he": "<b>מפני הרגל עבירה.</b> מפני שמתוך שמיחדין יבא לבעול זבה שהיא בכרת:",
+   "h": "2f943af0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of habituation to transgression.</b> – For since they are alone together he may come to have relations with a <i>zavah</i>, which is [punishable] by <i>karet</i>.",
+   "note": ""
+  },
+  "1:3:2:1": {
+   "he": "גמ' <b>במחט שבכליו.</b> שבבגדיו:",
+   "h": "335053b8",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>With the needle that is in his garment.</b> – In his clothes.",
+   "note": ""
+  },
+  "1:3:2:2": {
+   "he": "<b>בדוגמא שבאזנו.</b> מעט צמר צבוע אדום או שחור וכן כל מיני צבע שמראה בהם דוגמא לאחר כזה תרצה או כזה תרצה כל השנוין כאן אינו אלא שנותנין אותו בני אומנות עליהם בצאתם לשוק כדי שיכירו מאיזה אומנות הם וישכרום למלאכה:",
+   "h": "1374e8c3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With the sample that is in his ear.</b> – A little wool dyed red or black, and likewise all kinds of dye, with which one shows a sample to another: \"Do you want this, or do you want this?\" All those taught here are only [cases] where the craftsmen put it on themselves when they go out to the market, so that people will recognize which craft they belong to and hire them for work.",
+   "note": ""
+  },
+  "1:3:2:3": {
+   "he": "<b>אומן המוציא דרך אומנתו.</b> שהוא רגיל לצאת לפרקים כן בחול חייב:",
+   "h": "fd775ed9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A craftsman who carries out in the manner of his craft.</b> – Who is accustomed to go out at times so on weekdays: he is liable.",
+   "note": ""
+  },
+  "1:3:2:4": {
+   "he": "<b>דתנינן תמן.</b> לקמן פרק במה אשה לא תצא אשה במחט הנקובה וכו' ואם יצאה חייבת חטאת דברי ר' מאיר והכא פוטר החייט במחטו:",
+   "h": "c88b32d3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For we learned there.</b> – Below in the chapter \"With what may a woman\": \"A woman may not go out with a needle that has an eye, etc., and if she went out she is liable to a sin offering\" – the words of Rabbi Meir; and here he exempts the tailor with his needle.",
+   "note": ""
+  },
+  "1:3:2:5": {
+   "he": "<b>רבי מנא אמר.</b> להך שינוי' בסתמא ולא משמיה דרבי יוחנן אבל רבי אבין אמרו בשם רבי יוחנן:",
+   "h": "de9f5908",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Mana said.</b> – This resolution anonymously, and not in the name of Rabbi Yoḥanan; but Rabbi Avin said it in the name of Rabbi Yoḥanan.",
+   "note": ""
+  },
+  "1:3:2:6": {
+   "he": "<b>תמן.</b> מחט הנקובה דרך הוצאה בכל הנשים הלכך מחייב:",
+   "h": "11ada769",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There.</b> – A needle with an eye is a way of carrying out for all women; therefore he makes her liable.",
+   "note": ""
+  },
+  "1:3:2:7": {
+   "he": "<b>ברם הכא וכו'.</b> אבל כאן טפילים הקטנים בני החייטין אי נמי כל שאינן חייטין גמורין יוצאין במחט אבל שאר החייטין אין יוצאין בהן לכך פטורין:",
+   "h": "700e473f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But here, etc.</b> – But here, the little helpers, the apprentices of the tailors – or alternatively, all who are not full tailors – go out with a needle; but the other tailors do not go out with them, therefore they are exempt.",
+   "note": ""
+  },
+  "1:3:2:8": {
+   "he": "<b>דתנינן תמן.</b> בסיפא דהך מתני' דחכמים פליגי על רבי מאיר בכובלת ובצלוחית של פלייטון משמע הא במחט הנקובה מודים חכמים לרבי מאיר דחייבת חכמים דרבי מאיר מני ר\"י ואלו הכא פוטר ר\"י בשאר כל אדם:",
+   "h": "b2919b3a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For we learned there.</b> – In the last clause of that Mishnah, the Sages dispute with Rabbi Meir about a perfume pouch and a flask of balsam oil. This implies that regarding a needle with an eye the Sages agree with Rabbi Meir that she is liable. Who are the Sages of Rabbi Meir? It is Rabbi Yehuda; and here Rabbi Yehuda exempts for all other people.",
+   "note": ""
+  },
+  "1:3:2:9": {
+   "he": "<b>תיפתר.</b> תפרש למתני' באשה המגדלת שער במחט והוי כאומן דרך אומנתו:",
+   "h": "9d8e4956",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Resolve it.</b> – Explain the Mishnah as dealing with a woman who arranges her hair with a needle, and it is like a craftsman in the manner of his craft.",
+   "note": ""
+  },
+  "1:3:3:1": {
+   "he": "<b>אפי' בחול אסור.</b> לפלה כליו בפני רבים:",
+   "h": "ebd12621",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even on a weekday it is forbidden.</b> – To search his garments before many people.",
+   "note": ""
+  },
+  "1:3:3:2": {
+   "he": "<b>מפני הכבוד.</b> של הרואים שלא ימאס להם:",
+   "h": "1d9290cb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of dignity.</b> – Of the onlookers, that it should not be repulsive to them.",
+   "note": ""
+  },
+  "1:3:3:3": {
+   "he": "<b>נוטל וזורק.</b> בשבת ובלבד שלא ימלול. אולי יהרוג אותה דסובר כל ההורג כינה כהורג גמל:",
+   "h": "e323f480",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He takes it and throws it away.</b> – On Shabbat, provided that he does not crush it, lest he kill it; for he holds that whoever kills a louse is like one who kills a camel.",
+   "note": ""
+  },
+  "1:3:3:4": {
+   "he": "<b>ובלבד שלא יהרוג.</b> דסובר הריגת כינה אינה אלא שבות:",
+   "h": "a6efcd9c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided that he does not kill it.</b> – For he holds that killing a louse is only a rabbinic prohibition (<i>shevut</i>).",
+   "note": ""
+  },
+  "1:3:3:5": {
+   "he": "<b>כהורג גמל.</b> כלו' דגדול מאוד:",
+   "h": "ff3e209a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like one who kills a camel.</b> – That is, it is very grave.",
+   "note": ""
+  },
+  "1:3:3:6": {
+   "he": "<b>מקטע.</b> מחתך:",
+   "h": "d0ce01e1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He snaps off.</b> – He cuts.",
+   "note": ""
+  },
+  "1:3:3:7": {
+   "he": "<b>קומי מניקה.</b> לפני הספל:",
+   "h": "59f188ae",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Before the basin.</b> – In front of the basin.",
+   "note": ""
+  },
+  "1:3:3:8": {
+   "he": "<b>ולא מחלזון שמענו.</b> שמותר להורגו בשבת דגרסי' בבבלי פ' כלל גדול הצד חלזון והפוצעו אינו חייב אלא אחת רי\"א חייב שתים וסבר רשב\"ח דאינו חייב אלא משום צידה אבל לא משום נטילת נשמה וה\"ק ולמה אמר ת\"ק ואבא שאול ובלבד שלא יהרוג והלא מחלזון שמענו דמותר להורגו ומ\"ש כינה מחלזון:",
+   "h": "0fc5ca7f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And have we not heard from the <i>ḥilazon</i>?</b> – That it is permitted to kill it on Shabbat. For we read in the Bavli, chapter \"A great principle\": \"One who traps a <i>ḥilazon</i> and cracks it is liable only once; Rabbi Yehuda says he is liable twice.\" And Rabbi Shimon ben Ḥalafta holds that he is liable only for trapping, but not for taking a life. And this is what it means: why did the first Tanna and Abba Shaul say \"provided that he does not kill it\"? Have we not heard from the <i>ḥilazon</i> that it is permitted to kill it? And what is the difference between a louse and a <i>ḥilazon</i>?",
+   "note": ""
+  },
+  "1:3:3:9": {
+   "he": "<b>ופריך וחלזון יש לו גידים ועצמות.</b> בתמיה דלמא שאני חלזון שאין לו גידים ועצמות:",
+   "h": "1082c7c3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: does a <i>ḥilazon</i> have sinews and bones?</b> – In astonishment; perhaps a <i>ḥilazon</i> is different, since it has no sinews and bones.",
+   "note": ""
+  },
+  "1:3:3:10": {
+   "he": "<b>ולא כן תני וכו'.</b> דכינה יש לה גידים ועצמות א\"כ דברי ת\"ק ואבא שאול קיימים:",
+   "h": "f725d2ac",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And is it not taught, etc.?</b> – That a louse has sinews and bones; if so, the words of the first Tanna and Abba Shaul stand.",
+   "note": ""
+  },
+  "1:3:3:11": {
+   "he": "<b>קמקמה.</b> מין שרץ:",
+   "h": "b110c23c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Kamkamah</i>.</b> – A kind of creeping creature.",
+   "note": ""
+  },
+  "1:3:3:12": {
+   "he": "<b>מיתעביד חו.</b> ובבלי בבב\"ק קאמר חוח ומין נחש הוא:",
+   "h": "41d15754",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Becomes a <i>ḥu</i>.</b> – And in the Bavli, in Bava Kamma, it says <i>ḥuḥ</i>, and it is a kind of snake.",
+   "note": ""
+  },
+  "1:3:3:13": {
+   "he": "ה\"ג רב פדה אמר ערפה נעשה שד וכן הוא בב\"ק:",
+   "h": "a1027fb6",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"Rav Pedat said: [the spine] becomes a demon\"; and so it is in Bava Kamma.",
+   "note": ""
+  },
+  "1:3:3:14": {
+   "he": "<b>מומיתא דרישא.</b> היינו כינה שבראש לאחר ז' שנים נעשה עקרב:",
+   "h": "f7165a94",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The <i>mumita</i> of the head.</b> – That is, the louse of the head: after seven years it becomes a scorpion.",
+   "note": ""
+  },
+  "1:3:3:15": {
+   "he": "<b>ודמניא שמו של אותו עקרב.</b> א\"כ שרץ ששמו דמניא נעשה שממית:",
+   "h": "272fca35",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And <i>demanya</i> is the name of that scorpion.</b> – If so, the creeping creature whose name is <i>demanya</i> becomes a spider.",
+   "note": ""
+  },
+  "1:3:3:16": {
+   "he": "<b>תולעת שעל סוסים.</b> כמו כינם בבני אדם נעשה שרץ ששמו אירעו:",
+   "h": "b889a6bf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The worm that is on horses.</b> – Like lice on people, becomes a creeping creature whose name is <i>ir'u</i>.",
+   "note": ""
+  },
+  "1:3:3:17": {
+   "he": "<b>דתורתא.</b> כנים שעל השוורים נעשה שרץ ששמו דברי:",
+   "h": "213eb8c0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Of the ox.</b> – The lice that are on oxen become a creeping creature whose name is <i>devari</i>.",
+   "note": ""
+  },
+  "1:3:3:18": {
+   "he": "עכברא שבהרים נעשה חזיר בר:",
+   "h": "9feb8cc6",
+   "temple": "",
+   "note_required": false,
+   "en": "The mouse of the mountains becomes a wild boar.",
+   "note": ""
+  },
+  "1:3:3:19": {
+   "he": "<b>שיזרתא.</b> שדרה של דגים:",
+   "h": "d2a42e0b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Shizrata</i>.</b> – The spine of fish.",
+   "note": ""
+  },
+  "1:3:3:20": {
+   "he": "<b>נעשה נדל.</b> שרץ ששמו מרבה רגלים:",
+   "h": "4aaee8c1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Becomes a <i>nadal</i>.</b> – A creeping creature whose name is \"many-legged.\"",
+   "note": ""
+  },
+  "1:3:3:21": {
+   "he": "<b>ודבר נשא.</b> ושדרה של אדם נעשה נחש:",
+   "h": "ebe1d138",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the spine of a man.</b> – And the spine of a man becomes a snake.",
+   "note": ""
+  },
+  "1:3:3:22": {
+   "he": "<b>בזמן שאינו כורע במודים.</b> כל קומתו עד השדרה זהו עונשו שנעשית נחש:",
+   "h": "43492d13",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he does not bow at <i>Modim</i>.</b> – His whole stature down to the spine; this is his punishment, that it becomes a snake.",
+   "note": ""
+  },
+  "1:3:4:1": {
+   "he": "אית דאמרי לכך מותר לבדוק את הכוס והקערה ולא חיישינן שמא יטה לפי שאין צריך עיון גדול:",
+   "h": "ca74e06f",
+   "temple": "",
+   "note_required": false,
+   "en": "Some say: it is therefore permitted to examine the cup and the bowl, and we are not concerned lest he tilt [the lamp], because it does not require great scrutiny.",
+   "note": ""
+  },
+  "1:3:4:2": {
+   "he": "ואית דאמרי דהיינו טעמא מפני הסכנה אולי יש בו דבר המסכן:",
+   "h": "5bb2f938",
+   "temple": "",
+   "note_required": false,
+   "en": "And some say that this is the reason: because of danger, lest there be something dangerous in it.",
+   "note": ""
+  },
+  "1:3:4:3": {
+   "he": "<b>מה נפיק וכו'.</b> כלומר מאי בינייהו:",
+   "h": "14f2c786",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What emerges, etc.?</b> – That is, what is the difference between them?",
+   "note": ""
+  },
+  "1:3:4:4": {
+   "he": "<b>לקנב חיזרין.</b> פי' לנתק העלין מן הקלחין ולהסיר את המעופשין של ירק ששמו חיזרין והוא חזרת השנוי במשנתינו:",
+   "h": "65698fa6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To trim <i>ḥizrin</i>.</b> – Explanation: to detach the leaves from the stalks and remove the moldy parts of a vegetable whose name is <i>ḥizrin</i>, which is the <i>ḥazeret</i> taught in our Mishnah.",
+   "note": ""
+  },
+  "1:3:4:5": {
+   "he": "<b>מה דמר.</b> פי' למאן דאמר לשעה אסור. שזה צריך עיון לעיין איזה מהם נקובים ויש בהם תולעים:",
+   "h": "4cc3927d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to the one who says.</b> – Explanation: according to the one who says \"for the moment,\" it is forbidden, for this requires scrutiny, to examine which of them are perforated and have worms.",
+   "note": ""
+  },
+  "1:3:4:6": {
+   "he": "<b>מותר.</b> דגם בחיזרין איכא סכנה:",
+   "h": "b03ec3a3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is permitted.</b> – For with <i>ḥizrin</i> too there is danger.",
+   "note": ""
+  },
+  "1:3:4:7": {
+   "he": "ה\"ג ר\"י עלה לגבי רב אסי הוה משקה ליה כוס:",
+   "h": "7d09a636",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"Rabbi Yoḥanan went up to Rav Assi; he was given a cup to drink.\"",
+   "note": ""
+  },
+  "1:3:4:8": {
+   "he": "<b>שרי וכו'.</b> התחיל לראות בו אם נקי הוא:",
+   "h": "90cbc28d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He began, etc.</b> – He began to look at it, whether it was clean.",
+   "note": ""
+  },
+  "1:3:4:9": {
+   "he": "א\"ל לרב אסי בני ביתו ואשתו ראה מה הוא עושה:",
+   "h": "0844855b",
+   "temple": "",
+   "note_required": false,
+   "en": "The members of Rav Assi's household and his wife said to Rav Assi: see what he is doing.",
+   "note": ""
+  },
+  "1:3:4:10": {
+   "he": "<b>דהוא נהיג כרבו.</b> ר\"ח ובבבלי איתא בענין אחר:",
+   "h": "e2186ab1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For he conducts himself like his teacher.</b> – Rabbi Ḥanina. And in the Bavli it is found in another form.",
+   "note": ""
+  },
+  "1:3:5:1": {
+   "he": "<b>מאחר שיכולין למחות.</b> אם יבא להטות יזכירנו חבירו:",
+   "h": "648892f7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Since they can protest.</b> – If he comes to tilt [the lamp], his fellow will remind him.",
+   "note": ""
+  },
+  "1:3:5:2": {
+   "he": "<b>ואחד הנר שאינו יכול להטותו.</b> נמי אסור משום דלא פליג רבנן א\"כ מאי מהני ההזכרה שמזכירו חבירו:",
+   "h": "8105340b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And also a lamp that he cannot tilt.</b> – Is also forbidden, because the Rabbis did not distinguish; if so, what does the reminding by his fellow help?",
+   "note": ""
+  },
+  "1:3:5:3": {
+   "he": "<b>אפי' כמה.</b> בני אדם אסורין:",
+   "h": "87d8c25c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even several.</b> – People are forbidden.",
+   "note": ""
+  },
+  "1:3:5:4": {
+   "he": "<b>על דעתיה דר\"ל.</b> דאומר אפילו כמה בני אדם היינו משום דלא פלוג אוסר נמי אפילו גבוה כמה וכדפרישת בסמוך:",
+   "h": "0144ed41",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to the view of Resh Lakish.</b> – Who says \"even several people,\" that is because the Rabbis did not distinguish; he also forbids even [a lamp] that is very high, as explained just above.",
+   "note": ""
+  },
+  "1:3:5:5": {
+   "he": "<b>בספיקלה.</b> בעששית מלשון אספקלריא:",
+   "h": "df88fdad",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In a <i>speklah</i>.</b> – In a lantern, from the word <i>aspaklarya</i>.",
+   "note": ""
+  },
+  "1:3:7:1": {
+   "he": "תמן תנינן בפ\"ב דאבות:",
+   "h": "e58420b3",
+   "temple": "",
+   "note_required": false,
+   "en": "There we learned, in chapter two of Avot.",
+   "note": ""
+  },
+  "1:3:7:2": {
+   "he": "<b>כגון אני.</b> לפי שהיה בטוח בעצמו שלא ישלוט בו יצה\"ר אמר שאין לשנות עד יום מותך אלא עד יום זקנתך מאחר שהזקין יש להאמין בעצמו שלא יחטא:",
+   "h": "1e7db74a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Such as I.</b> – Because he was confident in himself that the evil inclination would not rule over him, he said that one should not teach \"until the day of your death,\" but rather \"until the day of your old age\": once he has grown old, he can trust himself that he will not sin.",
+   "note": ""
+  },
+  "1:3:7:3": {
+   "he": "<b>אחת.</b> באה רוח אחת ונעשה כאשה יפה ועברה לפניו:",
+   "h": "6bccb0da",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One.</b> – A spirit came and became like a beautiful woman and passed before him.",
+   "note": ""
+  },
+  "1:3:7:4": {
+   "he": "<b>ונסיתי'.</b> להתחיל לתבעה:",
+   "h": "065208ce",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he tested it.</b> – He began to solicit her.",
+   "note": ""
+  },
+  "1:3:7:5": {
+   "he": "<b>ושרי תהי ביה.</b> כלומר התחיל להתחרט לחזור בו מחטאתו:",
+   "h": "9e32ebd1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he began to regret it.</b> – That is, he began to regret and turn back from his sin.",
+   "note": ""
+  },
+  "1:3:7:6": {
+   "he": "<b>אמרה ליה.</b> לא תצער שרוח היא ולא נכשלת באשה:",
+   "h": "aced5055",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She said to him.</b> – Do not be distressed, for it is a spirit, and you have not stumbled with a woman.",
+   "note": ""
+  },
+  "1:3:7:7": {
+   "he": "<b>אזיל.</b> לך והשוה עצמך לחבירך ולא תתגאה יותר מאחרים שאתה שוה לאחרים ואמור עד יום מותך:",
+   "h": "a6586f39",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Go.</b> – Go and make yourself equal to your fellow, and do not be more proud than others, for you are equal to others; and say \"until the day of your death.\"",
+   "note": ""
+  },
+  "1:3:8:1": {
+   "he": "<b>פסקין.</b> איזה תיבות מראש הפרשה ומתוך כך הוא נזכר בכולה למחר ומסייע את שבעה הקורין בנקודה וטעמים בלחש:",
+   "h": "c654e1c0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Portions.</b> – Some words from the beginning of the portion, and through this he remembers all of it tomorrow, and he helps the seven readers with the vowels and the cantillation in a whisper.",
+   "note": ""
+  },
+  "1:3:8:2": {
+   "he": "<b>מתקינין להן ראשי פסוקיהן.</b> והן קורין כולה לאור הנר:",
+   "h": "ba916889",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They prepare for them the beginnings of their verses.</b> – And they read all of it by the light of the lamp.",
+   "note": ""
+  },
+  "1:3:8:3": {
+   "he": "<b>מאי כדון.</b> כלו' מ\"ט:",
+   "h": "4960955c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What then?</b> – That is, what is the reason?",
+   "note": ""
+  },
+  "1:3:8:4": {
+   "he": "<b>אילין.</b> התינוקות רוצין שיכבה הנר ולא אתי לאטויי שידליק:",
+   "h": "85fe0e5c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>These.</b> – The children want the lamp to go out, and will not come to tilt it so that it burns.",
+   "note": ""
+  },
+  "1:3:8:5": {
+   "he": "<b>ואילין.</b> החזנים רוצים שלא יכבה הנר וחיישי' דלמא אתי לאטויי:",
+   "h": "31a1b4f2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And those.</b> – The attendants want the lamp not to go out, and we are concerned that they may come to tilt it.",
+   "note": ""
+  },
+  "1:3:9:1": {
+   "he": "<b>ויפרוץ לרוב.</b> זהו ע\"י טהרתו של יעקב ובתוספתא ובבבלי ל\"ג שני פסוקים אלו בדברי רשב\"א:",
+   "h": "5138a173",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And it has increased abundantly\" (Genesis 30:30).</b> – This was through the purity of Jacob. And in the Tosefta and in the Bavli these two verses are not read in the words of Rabbi Shimon ben Elazar.",
+   "note": ""
+  },
+  "1:3:9:2": {
+   "he": "<b>שלא גזרו לומר לא יאכל הטהור עם הטמאה.</b> מפני הערוה שלא הוצרכו לכך שכולן אוכלין חוליהן בטהרה היו ולא היו אוכלין עם נשותיהם טמאות:",
+   "h": "4e8be44d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That they did not decree to say \"the pure man should not eat with the impure woman.\"</b> – Because of forbidden relations; for they did not need this, since all of them were eating their ordinary food in purity, and they would not eat with their wives when they were impure.",
+   "note": ""
+  },
+  "1:3:9:3": {
+   "he": "<b>וישב מחוץ לאהלו.</b> ואין אהלו אלא אשתו ולא הזהיר הכתוב אלא המצורע שאסו' בתשמי' ולא את המצורעת:",
+   "h": "0c2fc75c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And he shall dwell outside his tent\" (Leviticus 14:8).</b> – And \"his tent\" means only his wife; and Scripture warned only the male <i>metzora</i>, who is forbidden in marital relations, and not the female <i>metzora</i>.",
+   "note": ""
+  },
+  "1:3:9:4": {
+   "he": "<b>מצורע עם זבה אסור.</b> מפני הרגל עבירה וגם הוא אסור באשתו כדין מצורע:",
+   "h": "f06d660c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A <i>metzora</i> with a <i>zavah</i> is forbidden.</b> – Because of habituation to transgression; and he too is forbidden with his wife, by the law of a <i>metzora</i>.",
+   "note": ""
+  },
+  "1:3:9:5": {
+   "he": "<b>מצורע עם מצורעת אסור.</b> מפני הרגל עבירה שמצורע אסור בתשמיש:",
+   "h": "4cd967b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A <i>metzora</i> with a female <i>metzora</i> is forbidden.</b> – Because of habituation to transgression, for a <i>metzora</i> is forbidden in marital relations.",
+   "note": ""
+  },
+  "1:3:10:1": {
+   "he": "<b>שהוא מתרגל וכו'.</b> פי' מתוך שהוא מתרגל בימי טומאה חיישינן שמא יתרגל נמי בימי טהרה עמו ויאכל בימי טהרתו דברים טמאים:",
+   "h": "a14e9f0c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For he becomes accustomed, etc.</b> – Explanation: since he becomes accustomed [to her] in the days of impurity, we are concerned that he may also become accustomed to her in the days of purity, and eat impure things in his days of purity.",
+   "note": ""
+  },
+  "1:3:10:2": {
+   "he": "<b>אין את וכו'.</b> אם אתה יכול לאכול חולין בטהרה כל השנה אכול:",
+   "h": "0afeef5b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If you, etc.</b> – If you can eat ordinary food in purity all year, eat.",
+   "note": ""
+  },
+  "1:3:10:3": {
+   "he": "<b>ואם לאו.</b> עכ\"פ בשבע ימים בשנה דהיינו שבעה ימים שבין ר\"ה לי\"כ תהא זהיר בעצמך לאכול חולין בטהרה ועל ר\"ה לא היה נריך להזהיר לאכול שפשיטא שיאכל בטהרה שחייב אדם לטהר את עצמו ברגל:",
+   "h": "86b3c722",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if not.</b> – At least for seven days in the year, namely the seven days between Rosh Hashanah and Yom Kippur, be careful yourself to eat ordinary food in purity. And regarding Rosh Hashanah he did not need to warn to eat in purity, for it is obvious that he eats in purity, since a person is obligated to purify himself for the festival.",
+   "note": "The rule that \"a person is obligated to purify himself for the festival\" comes from the time of the Temple: pilgrims who came up to Jerusalem on the three pilgrimage festivals had to be ritually pure in order to enter the Temple courtyard and to eat from the festival offerings and the peace offerings. The Bavli derives it from Leviticus 11:8 (Rosh Hashanah 16b). Korban HaEdah applies this to every festival day, so that on Rosh Hashanah no extra warning was needed, and the advice to eat ordinary food in purity concerns only the days up to Yom Kippur."
+  },
+  "1:3:11:1": {
+   "he": "<b>מיכן.</b> מדתנן לא יאכל הזב עם הזבה מפני הרגל עבירה דילפינן מיני' דע\"י זהירות מתרחקי' מן העבירה:",
+   "h": "04395654",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From here.</b> – From what we learned, \"the <i>zav</i> should not eat with the <i>zavah</i> because of habituation to transgression,\" we learn from it that through watchfulness one keeps far from transgression.",
+   "note": ""
+  },
+  "1:3:11:2": {
+   "he": "<b>זריזות.</b> הזריז במצוה לעשות כהוגן ומרחיק מעצמו כל דבר שיכול לבוא על ידו עבירה מביא את האדם שהוא נקי בעשיותיו גם נקי מעבירות שבידו:",
+   "h": "3b06b15e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Alacrity.</b> – One who is quick in a commandment to do it properly, and keeps away from himself anything through which transgression could come, brings a person to be clean in his deeds, and also clean of the transgressions in his hand.",
+   "note": ""
+  },
+  "1:3:11:3": {
+   "he": "<b>טהרה.</b> שאף עונותיו הראשונים יתלבנו ויוטהר נשמתו:",
+   "h": "d13fccbe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Purity.</b> – That even his earlier sins will be whitened and his soul will be purified.",
+   "note": ""
+  },
+  "1:3:11:4": {
+   "he": "<b>קדושה.</b> קדושת הלב והמחשבה:",
+   "h": "0676e341",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Holiness.</b> – Holiness of the heart and of thought.",
+   "note": ""
+  },
+  "1:3:11:5": {
+   "he": "<b>לידי ענוה.</b> שכל מי שיש בו רוח קדושה חפץ להיות יותר קדוש גם כי יפלס מעגלי צדק של שאר בני אדם ושאין דרכיו מבוררים כל הצורך וזהו עיקר ענוה שמכיר פחיתת ערכו:",
+   "h": "8c7552ad",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To humility.</b> – For whoever has a spirit of holiness wishes to be more holy; also because he weighs the paths of righteousness of other people, and [sees] that his ways are not as clear as they should be. And this is the essence of humility, that he recognizes his own lesser worth.",
+   "note": ""
+  },
+  "1:3:11:6": {
+   "he": "<b>לידי יראת חטא.</b> שאל יאמר אני אלך בשוק של זונות ולא אחטא וכמו שאמר שע\"ה שכיון שהוא עניו ויאמר שהוא שפל אנשים יהיה ירא חטא:",
+   "h": "a67734ed",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To fear of sin.</b> – That he should not say, \"I will walk in the market of harlots and not sin.\" And as Solomon, peace be upon him, said: since he is humble and says that he is the lowliest of men, he will be one who fears sin.",
+   "note": ""
+  },
+  "1:3:11:7": {
+   "he": "<b>לידי רוח הקודש.</b> שכיון שהוא ירא חטא צריך שיתבודד מחברת אנשים וישב במדבר או במערת צורים כמו שעשו ראשונים ועי\"ז עיקר שריית רה\"ק:",
+   "h": "62b9e896",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To the holy spirit.</b> – For since he fears sin, he must withdraw from the company of people and dwell in the wilderness or in a cave of rocks, as the early ones did; and through this is the main resting of the holy spirit.",
+   "note": ""
+  },
+  "1:3:11:8": {
+   "he": "<b>לידי חסידות.</b> שחסיד נקרא האיש שכבר זכה למעלת רה\"ק הרי הוא פורש עצמו מכל תאוות הגופניו' וממילא יבא לידי חסידות:",
+   "h": "7222700c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To saintliness.</b> – For a \"saint\" (<i>ḥasid</i>) is the name of a man who has already merited the level of the holy spirit; he separates himself from all bodily desires, and of itself he comes to saintliness.",
+   "note": ""
+  },
+  "1:3:11:9": {
+   "he": "<b>לידי תחיית המתים.</b> שאין זה אלא בשכר גדול וביסורין כחסידי עליון:",
+   "h": "51c901f5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To the resurrection of the dead.</b> – For this comes only as a great reward, and through sufferings, like the saints of the Most High.",
+   "note": ""
+  },
+  "1:3:11:10": {
+   "he": "<b>לידי אליהו.</b> שקודם התחיה האחרונה יבוא אליהו:",
+   "h": "a6b86a04",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To Elijah.</b> – For before the final resurrection Elijah will come.",
+   "note": ""
+  },
+  "1:3:11:11": {
+   "he": "<b>וכל המכפר את הקודש.</b> ולשון וכלה משמע זריזות מלשון כלוי משמע מהירות דהיינו זריזות וכתיב קרא אחרינא וכפר בעדו ובעד העם הוא הכפרה הכוללת לכולם אלמא ע\"י זריזות באה הנקיה הגמורה:",
+   "h": "c48d4048",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And when he has made an end of atoning for the holy place\" (Leviticus 16:20).</b> – And the expression \"when he has made an end\" (<i>ve-khilah</i>) implies alacrity, from the word <i>kilui</i>, which implies speed, that is, alacrity. And another verse is written: \"and he shall atone for himself and for the people\" (Leviticus 16:24) – this is the atonement that includes all of them. Hence through alacrity comes complete cleanness.",
+   "note": "The verses come from the Yom Kippur service of the High Priest in the Tabernacle and the Temple (Leviticus 16). After he had sprinkled the blood of the bull and the goat inside the Holy of Holies, on the curtain and on the golden altar, and then on the outer altar, \"he made an end of atoning for the holy place, the Tent of Meeting and the altar\" (Leviticus 16:20). Only then was the scapegoat sent away, and after he changed his garments he offered his own burnt offering and that of the people, \"and atoned for himself and for the people\" (Leviticus 16:24). Korban HaEdah reads <i>ve-khilah</i> as speed: the High Priest performed the long, ordered service with alacrity, and so alacrity is the first step on the ladder that ends in complete purification."
+  },
+  "1:3:11:12": {
+   "he": "<b>וכפר עליה הכהן וטהרה.</b> מן השבועה שנשבעה כשכרעה לילד ואף ששוגגת היא צריכה טהרה:",
+   "h": "55770177",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And the priest shall atone for her, and she shall be pure\" (Leviticus 12:8).</b> – For the oath she swore when she knelt to give birth; and even though she [swore] unwittingly, she needs purification.",
+   "note": "The verse concerns the woman after childbirth. When her days of purification were complete, she brought to the entrance of the Tent of Meeting – later to the Temple – a yearling lamb as a burnt offering and a young pigeon or turtledove as a sin offering; a poor woman brought two birds (Leviticus 12:6–8). Only after the priest offered them could she again eat of sacrificial food and enter the Temple. Following the Bavli (Niddah 31b), Korban HaEdah explains why a sin offering is needed: in her labor pains she swore never again to be with her husband, and that rash oath needs atonement."
+  },
+  "1:3:11:13": {
+   "he": "<b>וטהרו וקידשו.</b> לבתר טהרה אתיא קדושה. כי כה אמר רם ונשא. מדכתיב מרום וקדוש אשכון דהיינו שעם היותו מרום ישכון עם הקדוש והדר קאמר שישכון את דכא ושפל רוח שהוא העניו משמע דמקדושה יבוא האיש להיות עניו ולהכי קאמר שיהיה ה' עם הקדוש ויהיה עם דכא ושפל רוח. עקב ענוה. בעבור ובשכר ענוה יבוא לידי יראת ה':",
+   "h": "f19b54b1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And he shall purify it and sanctify it\" (Leviticus 16:19).</b> – After purity comes holiness. <b>\"For thus says the High and Lofty One\" (Isaiah 57:15).</b> – Since it is written \"I dwell on high and in holiness,\" that is, although He is on high He dwells with the holy one; and then it says that He dwells \"with the contrite and humble of spirit,\" who is the humble one. This implies that from holiness a man comes to be humble; and therefore it says that God will be with the holy one and will be with the contrite and humble of spirit. <b>\"The reward of humility\" (Proverbs 22:4).</b> – Because of and as a reward for humility he will come to the fear of the Lord.",
+   "note": ""
+  },
+  "1:3:11:14": {
+   "he": "<b>שעשתה חכמה עטרה לראשה.</b> דלא חשיבא החכמה בלעדה דהיכא דליכא יראת חטא אין חפץ בחכמה:",
+   "h": "4d534442",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What wisdom made a crown for its head.</b> – That wisdom is not esteemed without it; for where there is no fear of sin, there is no desire for wisdom.",
+   "note": ""
+  },
+  "1:3:11:15": {
+   "he": "<b>עשתה ענוה עקב לסוליסא.</b> פי' תחתית המנעל שהוא טפל אצלה דענוה מדה חשובה מאוד שע\"י יזכה ליראת חטא וחבל דלית ליה דרתא ותרעא לדרתא עביד שכולן צריכין לענוה:",
+   "h": "e688ad44",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Humility made a heel for its sole.</b> – Explanation: the bottom of the shoe, which is subordinate to it; for humility is a very esteemed quality, since through it one merits fear of sin. \"Woe to him who has no courtyard and makes a gate for the courtyard\" – for all of them need humility.",
+   "note": ""
+  },
+  "1:3:11:16": {
+   "he": "<b>אז תבין יראת ה'.</b> ואם תבין יראת ה' תזכה למצוא דעת אלקים והיינו מדרגת רוח הקודש לדבר דברי חכמים וידיעות רמות כענין דוד ושלמה:",
+   "h": "6e250f8d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Then you will understand the fear of the Lord\" (Proverbs 2:5).</b> – And if you understand the fear of the Lord, you will merit to find the knowledge of God; and that is the level of the holy spirit, to speak words of the wise and lofty knowledge, as with David and Solomon.",
+   "note": ""
+  },
+  "1:3:11:17": {
+   "he": "<b>אז דברת.</b> כשהקב\"ה מדבר בחזון אז יבוא לידי חסידות כמו שפירשתי למעלה:",
+   "h": "96b08d2d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Then You spoke\" (Psalms 89:20).</b> – When the Holy One, blessed be He, speaks in a vision, then one comes to saintliness, as I explained above.",
+   "note": ""
+  },
+  "1:3:11:18": {
+   "he": "ה\"ג במסכת שקלים חסידות לידי רה\"ק רה\"ק לידי תחיית המתים וכן נ\"ל לגרוס כאן ומייתי ראיה דחסידות מביא לידי רה\"ק דכתיב אז דברת בחזון לחסידיך כשהי' כבר חסיד זוכה לחזון והוא הרה\"ק:",
+   "h": "f3b04ead",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read in tractate Shekalim: \"Saintliness to the holy spirit, the holy spirit to the resurrection of the dead\"; and so it seems to me that one should read here. And he brings proof that saintliness brings to the holy spirit, for it is written \"Then You spoke in a vision to Your saints\": when he was already a saint, he merits a vision, and that is the holy spirit.",
+   "note": ""
+  },
+  "1:3:11:19": {
+   "he": "<b>רה\"ק מביא לידי תחיית המתים.</b> דכתיב ונתתי רוחי והוא רה\"ק וחייתם אח\"כ:",
+   "h": "ad206b4b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The holy spirit brings to the resurrection of the dead.</b> – For it is written \"And I will put My spirit [in you]\" – that is the holy spirit – \"and you shall live\" (Ezekiel 37:14) afterwards.",
+   "note": ""
+  },
+  "1:3:11:20": {
+   "he": "מי שהוא דר בקביעו' בא\"י שהיא מכפרת עון כדכתיב העם היושב בה נשאו עון:",
+   "h": "f4817662",
+   "temple": "",
+   "note_required": false,
+   "en": "One who dwells permanently in the Land of Israel, which atones for sin, as it is written: \"the people that dwell therein shall be forgiven their iniquity\" (Isaiah 33:24).",
+   "note": ""
+  },
+  "1:3:11:21": {
+   "he": "<b>ואוכל חוליו בטהרה.</b> שגורם טהרת הגוף:",
+   "h": "d216b745",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And eats his ordinary food in purity.</b> – For this brings about purity of the body.",
+   "note": ""
+  },
+  "1:3:11:22": {
+   "he": "<b>ומדבר בלשון הקודש.</b> שגורם טהרת הנפש:",
+   "h": "194e0acd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And speaks in the holy tongue.</b> – For this brings about purity of the soul.",
+   "note": ""
+  },
+  "1:3:11:23": {
+   "he": "<b>וקורא ק\"ש בבוקר ובערב.</b> שקיים והגית בו יומם ולילה שהתורה עיקר טהרת נשמה:",
+   "h": "9dbb48d5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And recites the Shema morning and evening.</b> – For he fulfills \"and you shall meditate therein day and night\" (Joshua 1:8); for the Torah is the essence of the purity of the soul.",
+   "note": ""
+  },
+  "1:3:11:24": {
+   "he": "<b>מובטח לו שהוא בן עולם הבא.</b> אפילו גופו יזדכך ויזכה לחיים נצחיים והם חיי עולם הבא. א\"נ בלא דין ויסורין:",
+   "h": "16dfb89e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is assured to him that he is a son of the World to Come.</b> – Even his body will be refined and he will merit eternal life, which is the life of the World to Come. Alternatively: without judgment and sufferings.",
+   "note": ""
+  }
+ },
+ "review": {}
+}
