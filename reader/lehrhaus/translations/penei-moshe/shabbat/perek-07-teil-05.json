@@ -1,0 +1,507 @@
+{
+ "work": "penei-moshe",
+ "masechet": "shabbat",
+ "perek": 7,
+ "teil": 5,
+ "template": {
+  "stand": "c9277a1d",
+  "created": "2026-12-23",
+  "halakhot": [
+   "7:2"
+  ],
+  "comments": 60,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "7:2:30:1": {
+   "he": "<b>בצל שריסקו.</b> אם נתכוין כדי ליתן טעם שמתוך כך הוא ממתקן אסור לכתחלה לפי שהוא מתקנו לאוכל ואם כדי להוציא השרף ממנו שלא יזיק לו מותר:",
+   "h": "7f6147f9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>An onion that one crushed.</b> – If he intended to give flavor, for through this he sweetens it, it is forbidden in the first place, because he prepares it as food; and if in order to bring out the sap from it so that it will not harm him, it is permitted.",
+   "note": ""
+  },
+  "7:2:30:2": {
+   "he": "<b>צנון טומנו במלח ובלבד שלא ישהא.</b> בו דהוי כבונה שמתוך כך הוא מתקשה:",
+   "h": "23242271",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A radish – one may bury it in salt, provided he does not leave it.</b> – In it [long], for it is like building, for through this it hardens.",
+   "note": ""
+  },
+  "7:2:30:3": {
+   "he": "<b>כליו מבית האומן.</b> שהביאו לו ועדיין לא לבשן ואינו יודע אם יהיו מכוונין למדתו אעפ\"כ מותר ללבשן בשבת ואם יתקרע יתקרע שהרי אינו מכוין אלא ללבשן:",
+   "h": "e7992375",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His garments from the craftsman's house.</b> – That they brought to him and he has not yet worn them, and he does not know whether they will fit his measure: even so, it is permitted to put them on on Shabbat; and if it tears, it tears, for he intends only to put them on.",
+   "note": ""
+  },
+  "7:2:30:4": {
+   "he": "<b>נסתבכי בגדיו בקוצים.</b> שהלך בין הקוצים ונסתבכו מהן על בגדיו ה\"ז מפשרן ומסירן במקום צינעא כלו' אם הן מבפנים שלא יכאיבו אותו ובלבד שלא יקרע בגדו כשמסירן:",
+   "h": "d80142de",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His garments became entangled in thorns.</b> – That he walked among thorns and some of them became entangled in his garments: this one loosens them and removes them in a private place; that is, if they are on the inside, so that they will not hurt him; provided he does not tear his garment when he removes them.",
+   "note": ""
+  },
+  "7:2:30:5": {
+   "he": "<b>נטל טיט.</b> שהוא על בגדו ה\"ז ממרחו בידו אחת כלומר כשנוטל הטיט מעל בגדו עושה ע\"י שינוי וממרח ממנו בידו אחת ובלבד שלא יכסכס את הבגד הרבה כשמסיר הטיט:",
+   "h": "c1753cd7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He took mud.</b> – That is on his garment: this one rubs it with one hand. That is, when he takes the mud off his garment, he does it with a variation and rubs it off with one hand, provided that he does not rub the garment much when he removes the mud.",
+   "note": ""
+  },
+  "7:2:30:6": {
+   "he": "<b>ההן ננעה.</b> מלשון נענוע וניעור המנער והמנענע מן האבק והעפר שעליו:",
+   "h": "47c24ada",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who shakes.</b> – From the expression of shaking and beating: one who shakes and beats off the dust and the earth that is on it.",
+   "note": ""
+  },
+  "7:2:30:7": {
+   "he": "<b>בחדא שרי.</b> בפעם אחת מותר ובתלתא פעמים אסור לפי שכשמנענעו הרבה מיחזי כמלבנו ובתרתי פעמים צריכה דמספקא היא לן אי שרי או אסור:",
+   "h": "bea40cca",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Once is permitted.</b> – One time is permitted, and three times is forbidden, because when he shakes it much it looks as if he whitens it; and two times is a question, for it is doubtful to us whether it is permitted or forbidden.",
+   "note": ""
+  },
+  "7:2:30:8": {
+   "he": "<b>ההן דסחי.</b> זה שהוא רוחץ עצמו בנהר:",
+   "h": "482a18ea",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who bathes.</b> – This one who washes himself in a river.",
+   "note": ""
+  },
+  "7:2:30:9": {
+   "he": "<b>הכין שרי אם רוצה להסיר ממנו המים בסדין או באיזה דבר הכין.</b> והיינו פעם אחת שרי:",
+   "h": "149afb3f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"So\" is permitted, if he wants to remove the water from himself with a sheet or with some thing \"so.\"</b> – That is, once is permitted.",
+   "note": ""
+  },
+  "7:2:30:10": {
+   "he": "ואם הכין והכין כלומר שמסיר מצד אחד וחוזר ועושה בהיפך כן אסור משום סחיטה ואידך אמר בין הכין ובין הכין כלומר בין כך ובין כך אסור ואפי' בפעם אחד:",
+   "h": "bbd099b8",
+   "temple": "",
+   "note_required": false,
+   "en": "And if \"so and so\" – that is, that he removes from one side and again does the reverse so – it is forbidden because of squeezing. And the other said: whether \"so\" or \"so\" – that is, either way it is forbidden, even once.",
+   "note": ""
+  },
+  "7:2:30:11": {
+   "he": "ר' אבא בר זמינא וכו' ולא שבקיה רבי זעירא למיעבד לנגב ממנו המים כלל וכלל דחייש משום סחיטה:",
+   "h": "acfd52d0",
+   "temple": "",
+   "note_required": false,
+   "en": "Rabbi Abba bar Zemina, etc. – And Rabbi Ze'ira did not let him dry off the water from himself at all, for he was concerned because of squeezing.",
+   "note": ""
+  },
+  "7:2:31:1": {
+   "he": "<b>מנערה.</b> לנער בבגדו שיפלו המים מעצמו שרי ולא מחק בידו אסור דמשום דהוי כמכבס ואידך מחליף דמיחוק ביד שרי שאינו אלא דבר מיעוט אבל כשהוא מנערו עד שיפלו המים מיחזי טפי כמלבן ומכבס:",
+   "h": "6b53362a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He shakes it.</b> – To shake his garment so that the water falls by itself is permitted; and to rub with his hand is forbidden, because it is like laundering. And the other reverses: rubbing with the hand is permitted, for it is only a small thing; but when he shakes it until the water falls, it looks more like whitening and laundering.",
+   "note": ""
+  },
+  "7:2:32:1": {
+   "he": "<b>זה שרוקק.</b> ואינו רוצה שיונח על הקרקע מבליעו בכסותו ואינו חושש משום כיבוס דדבר מיעוט הוא:",
+   "h": "cf2f1e26",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who spits.</b> – And does not want it to lie on the ground: he absorbs it in his garment and is not concerned because of laundering, for it is a small thing.",
+   "note": ""
+  },
+  "7:2:32:2": {
+   "he": "<b>איתפלגון.</b> ברוקק על הארץ:",
+   "h": "e345aa1f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They disagreed.</b> – About one who spits on the ground.",
+   "note": ""
+  },
+  "7:2:32:3": {
+   "he": "<b>חד אמר רוקק ושף.</b> ברגלו ואידך אמר כשרוקק אינו שף ובמה פליגין כשאין שם פסיפס והוא רצפה של אבנים דמר חייש משום אשווי גומות ומר לא חייש דכדרכו הוא עושה ולא מתכוין לכך אבל אם יש שם פסיפס לד\"ה רוקק ושף ולא חיישינן לזה שמחליק הרצפה ע\"י כך:",
+   "h": "aaa25553",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One said: he spits and rubs.</b> – With his foot; and the other said: when he spits he does not rub. And about what do they disagree? When there is no mosaic, that is, a floor of stones: for one master is concerned because of levelling holes, and the other master is not concerned, for he does it in his normal manner and does not intend this. But if there is a mosaic there, according to everyone he spits and rubs, and we are not concerned about this, that he smooths the floor through this.",
+   "note": ""
+  },
+  "7:2:32:4": {
+   "he": "<b>רקק.</b> כנגד הרוח והפריחתו הרוח להרוק חייב משום זורה:",
+   "h": "46cb2d9c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He spat.</b> – Against the wind, and the wind blew away the spittle: he is liable because of winnowing.",
+   "note": ""
+  },
+  "7:2:32:5": {
+   "he": "<b>וכל דבר שהוא מחוסר לרוח.</b> כלומר שע\"י הרוח הוא נעשה ובלתי הרוח לא היה נעשה ה\"ז חייב משום זורה:",
+   "h": "01fdabe1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And anything that depends on the wind.</b> – That is, that it is done through the wind, and without the wind it would not be done: this one is liable because of winnowing.",
+   "note": ""
+  },
+  "7:2:33:1": {
+   "he": "<b>יש שהוא בורר וכו'.</b> כדמפרש ואזיל היך עבידה שאם היה יושב ע\"ג כרי של תבואה אפי' בורר ממנו צרורות כל היום אינו מתחייב שהרי אינו מתקנו כלום שא\"א לו לברור כל הצרורות שבכרי אבל אם נטל לתוך ידו כשיעור גרוגרת ובירר הצרורות ממנו חייב שזה הוא מתקנו לגמרי והוי בורר ומתחייב בכגרוגרות:",
+   "h": "c24d4caa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There is one who selects, etc.</b> – As he goes on to explain how it is done: if he was sitting on a heap of grain, even if he selects pebbles from it all day, he is not liable, for he does not improve it at all, for it is impossible for him to select all the pebbles in the heap. But if he took into his hand the size of a dried fig and selected the pebbles from it, he is liable, for this one improves it completely; and it is selecting, and he becomes liable at the size of a dried fig.",
+   "note": ""
+  },
+  "7:2:34:1": {
+   "he": "<b>רבי יונה בעי וכו'.</b> הך בעי קאי על מתני' דפרק קמא דביצה הבורר קטנית ביום טוב דפליגי בית שמאי ובית הלל דבית שמאי סברי בורר אוכל ואוכל ובית הלל אומרים בורר כדרכו בחיקו ובקנון ובתמחוי אבל לא בטבלא ולא בנפה ולא בכברה וגרסי' להסוגיא לקמן שם עד מהו לשנות את הקמח לאחורי הנפה כרבנן:",
+   "h": "3e47047b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yonah asked, etc.</b> – This question refers to the Mishnah of the first chapter of Beitzah: \"One who selects legumes on a festival,\" where Beit Shammai and Beit Hillel disagree. For Beit Shammai hold: he selects food [from the refuse] and eats; and Beit Hillel say: he selects in his usual manner, in his lap, in a basket and in a dish, but not on a board, nor with a sieve, nor with a riddle. And we read the passage further on there up to \"What is [the law] about repeating [the sifting of] the flour on the back of the sieve, according to the Rabbis?\"",
+   "note": ""
+  },
+  "7:2:34:2": {
+   "he": "<b>עשה כן בשבת על דעתיה דבית שמאי.</b> לבית שמאי דסברי ביום טוב בורר אוכל מתוך הפסולת הוא דמותר אבל לא הפסולת מתוך האוכל ואם בורר פסולת מתוך האוכל בשבת מהו שיהא חייב לדברי בית שמאי:",
+   "h": "b80d87c4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If he did so on Shabbat, according to the opinion of Beit Shammai.</b> – According to Beit Shammai, who hold that on a festival selecting food from the refuse is permitted, but not the refuse from the food: if he selects refuse from the food on Shabbat, what is [the law], is he liable according to the words of Beit Shammai?",
+   "note": ""
+  },
+  "7:2:34:3": {
+   "he": "<b>אמר ליה ר' יוסי.</b> מאי תיבעי לך ולמה לא יתחייב שהרי אילו עשה כן בשבת לדעתייהו דבית הלל והיינו מה דאסרו ב\"ה בי\"ט בטבלא ובנפה ובכברה ואם עשה כן לדידהו בשבת שמא אינו חייב וא\"כ הכא נמי לב\"ש מה שאוסרין בי\"ט אם עשה כן בשבת חייב:",
+   "h": "dfeb2527",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose said to him.</b> – What is your question? And why should he not be liable? For if he did so on Shabbat according to the opinion of Beit Hillel – that is, what Beit Hillel forbade on a festival, with a board, a sieve and a riddle – and if he did so according to them on Shabbat, is he perhaps not liable? And if so, here too according to Beit Shammai, what they forbid on a festival, if he did so on Shabbat, he is liable.",
+   "note": ""
+  },
+  "7:2:34:4": {
+   "he": "<b>א\"ר מנא יאות א\"ר יונה אבא.</b> שפיר היא דקא מיבעיא ליה אליבא דב\"ש משום דלא אתיא הך ספיקא אלא אליבא דידהו ולמה לפי שמצינו דלב\"ש יש ברירה שהוא מותר כגון ברירת אוכל מתוך הפסולת ויש שהוא אסור כגון ברירת פסילת מתוך האוכל. והשתא איכא למיבעי אי נימא שהותר מכלל ברירה בי\"ט דוקא אבל לא הותר מכלל ברירה בשבת וא\"כ לדידהו אפי' בבורר אוכל מתוך הפסולת איכא לספוקי שאם עשה כן בשבת יתחייב או דילמא מכיון שהותרה בכה\"ג בי\"ט א\"כ בשבת אסור הוא אבל לא יתחייב עליה. והיינו דבעי ר' יונה ולא כס\"ד דר' יוסי שעל פסולת מתוך האוכל הוא דקא מיבעיא ליה אליבא דבית שמאי בשבת והשתא ליכא למיפרך כדפריך תיפשוט מהא דבית הלל להא דבית שמאי דהא ליתא דאי בנפה ובכברה בודאי לכ\"ע מתחייב בשבת ואם הוא בורר כדרכו ולאכול מיד אפי' בשבת מותר כי קא מיבעיא ליה לבית שמאי ואהך גוונא דהתירא לבית שמאי ביום טוב מיבעיא ליה אם עשה כן בשבת וכדאמרן:",
+   "h": "56d83fc1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Mana said: my father Rabbi Yonah said well.</b> – It is well that he asks it according to Beit Shammai, because this doubt arises only according to them. And why? Because we find that according to Beit Shammai there is selecting that is permitted, such as selecting food from the refuse, and there is that which is forbidden, such as selecting refuse from the food. And now one may ask: shall we say that it was permitted from the general category of selecting specifically on a festival, but not permitted from the general category of selecting on Shabbat; and if so, according to them, even with one who selects food from the refuse, one may doubt whether if he did so on Shabbat he would be liable? Or perhaps, since it was permitted in such a manner on a festival, then on Shabbat it is forbidden but he would not be liable for it? And this is what Rabbi Yonah asked; and not as Rabbi Yose thought, that he asks about refuse from the food according to Beit Shammai on Shabbat. And now one cannot object as he objected, \"resolve this of Beit Shammai from that of Beit Hillel,\" for it is not so; for with a sieve and a riddle certainly according to everyone he is liable on Shabbat, and if he selects in his usual manner and to eat at once, even on Shabbat it is permitted. When he asks, it is according to Beit Shammai, and about this manner that Beit Shammai permitted on a festival he asks, if he did so on Shabbat, as we said.",
+   "note": ""
+  },
+  "7:2:35:1": {
+   "he": "<b>בורר אוכלין מתוך אוכלין.</b> שיש לפניו שני מיני אוכלין ובירר זה מתוך זה:",
+   "h": "09cb9b03",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who selects foods from among foods.</b> – That there are before him two kinds of food and he selected this from that.",
+   "note": ""
+  },
+  "7:2:35:2": {
+   "he": "חזקיה אמר חייב דזה הוי כבורר ור' יוחנן אמר פטור אבל אסור:",
+   "h": "6f3e0c06",
+   "temple": "",
+   "note_required": false,
+   "en": "Ḥizkiyah said: he is liable, for this is like selecting; and Rabbi Yoḥanan said: he is exempt but it is forbidden.",
+   "note": ""
+  },
+  "7:2:35:3": {
+   "he": "<b>מתניתא.</b> ברייתא פליגי על דחזקיה דתני בורר ואוכל ובורר ומניח על השולחן וא\"כ משמע דאוכל מתוך אחר לאו כבורר הוא דהא קאמר ומניח על השולחן דבשלמא לר' יוחנן ל\"ק דקתני בורר לכתחלה משום דמצינן לשנויי דכי קאמר רבי יוחנן אוכל מתוך אוכל פטור אבל אסור בבורר ומניח הכל ואינו אוכל מיד וברייתא דקתני בורר ואוכל הלכך מותר ומה שנשאר מניח על השולחן ולאכלו אח\"כ אלא לחזקיה דסבירא ליה כל בורר הוא חייב ואפי' באוכל מתוך אוכל וא\"כ משמע דאף לאכול הוא מחייב דקס\"ד דאף אוכל מתוך אוכל כדי לאכול מיד הוא מחייב והשתא היכי מוקי להאי ברייתא דמתיר אפי' לכתחלה:",
+   "h": "67447ada",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A teaching.</b> – A baraita disagrees with Ḥizkiyah, for it is taught: \"he selects and eats, and selects and places on the table.\" And if so, it implies that food from among other [food] is not like selecting, since it says \"and places on the table.\" Granted, according to Rabbi Yoḥanan there is no difficulty that it teaches \"he selects\" in the first place, because we can answer that when Rabbi Yoḥanan says \"food from among food is exempt but forbidden,\" it is with one who selects and puts everything aside and does not eat at once; and the baraita teaches \"he selects and eats,\" therefore it is permitted, and what remains he places on the table to eat it afterwards. But according to Ḥizkiyah, who holds that every one who selects is liable, even food from among food – and if so, it implies that even to eat he is liable, for it occurred to him that even food from among food in order to eat at once he makes liable – now how does he establish this baraita, which permits even in the first place?",
+   "note": ""
+  },
+  "7:2:35:4": {
+   "he": "<b>תיפתר וכו'.</b> כלומר אמר לך חזקיה לדידי נמי בבורר ואוכל מיד מותר וכי קאמינא דכל בורר חייב הוא בבורר ומניח וברייתא דקתני בורר ומניח על השלחן לאו להניחו לאח\"כ הוא דקאמר אלא כגון שהיו אורחין אצלו ומה שמניח על השלחן הן אוכלין ראשונה ראשונה ובכה\"ג הכל כבורר ואוכל מיד הוא ומודינ' בזה דמותר:",
+   "h": "7b843345",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Resolve it, etc.</b> – That is, Ḥizkiyah would say to you: according to me too, one who selects and eats at once is permitted; and when I say that every one who selects is liable, it is with one who selects and puts aside. And the baraita that teaches \"he selects and places on the table\" does not mean to put it aside for afterwards; rather, such as where there were guests with him, and what he places on the table they eat one after another; and in such a case everything is like selecting and eating at once, and we agree in this that it is permitted.",
+   "note": ""
+  },
+  "7:2:35:5": {
+   "he": "<b>והתני.</b> כלומר והך ברייתא דתני ובלבד שלא יבור את כל המין ממין אחר ואם עשה כן בשבת חייב הכי מתרצית לה תרווייהו. וקאמר הש\"ס דעל דעתיה דחזקיה בפשיטות מיתרצא שכן הבורר כדרכו בשבת מין זה ממין אחר ואינו אוכלו מיד חייב ולדעתיה דר' יוחנן הכי מתרצינן להא דקתני ואם עשה כן בשבת חייב שכן הבורר כדרכו במקום אחר וכלומר שבורר הוא ומניחו במקום אחר לגמרי ואינו אוכל כלום היום ממנו חייב הוא וכי קאמר ר' יוחנן פטור באוכל ממנו אבל לא את הכל וברייתא מיירי במניח הכל במקום אחר:",
+   "h": "e72ce36d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But it is taught.</b> – That is, and this baraita that teaches, \"provided that he does not select the whole kind from another kind; and if he did so on Shabbat, he is liable\" – how do both of them resolve it? And the Talmud says: according to the opinion of Ḥizkiyah it is resolved simply, for one who selects in his usual manner on Shabbat this kind from another kind and does not eat it at once is liable. And according to the opinion of Rabbi Yoḥanan we resolve so what it teaches, \"and if he did so on Shabbat he is liable\": for one who selects in his usual manner to another place, that is, that he selects and puts it in another place entirely and eats nothing of it today, he is liable. And when Rabbi Yoḥanan says \"exempt,\" it is when he eats of it, but not all of it; and the baraita speaks of where he puts all of it in another place.",
+   "note": ""
+  },
+  "7:2:35:6": {
+   "he": "<b>על דעתיה דחזקיה אפי' עיגולי.</b> דבילה הלבנים מתוך השחורים ואפילו רמונים מתוך רמונים וכלומר אפי' באלו שהן גדולים וניכרין מיד הוי כבורר:",
+   "h": "98487961",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to the opinion of Ḥizkiyah, even rounds.</b> – Of pressed figs, the white from among the black, and even pomegranates from among pomegranates; that is, even with these, which are large and recognizable at once, it is like selecting.",
+   "note": ""
+  },
+  "7:2:35:7": {
+   "he": "<b>או כיני.</b> אם כן אפי' בני נש מן גו בני נש יהיה אסור לברר ולקרוא אותם בתמיה ודרך גוזמא קאמר:",
+   "h": "e350a05f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Or so.</b> – If so, even people from among people it would be forbidden to select and call them! – in wonder; and he says it by way of exaggeration.",
+   "note": ""
+  },
+  "7:2:35:8": {
+   "he": "<b>מאי כדון.</b> ומאי הוי עלה דברירה וקאמר דכ\"ע מודים להדא דר' אימי דלקמיה שהיו לו אורחין והוציא לפניהם תורמוסין עם הפסולת שלהן ואמר להם הבו דעתיכון שלא תאכלו הקונדסין והמקלות שלהן בסוף וכלומר מפני שראה אותן מדקדקין על עצמו ובוררין הכל אוכל אוכל מתוך הפסולת אמר להן כך שא\"כ לא ישאר לכם בסוף אלא הקונדסין שלהן ומשום שלא היו צריכין לכך אלא בורר כדרכו והיינו שנוטל האוכל עם הפסולת ובורר ואוכל מיד ואפי' בשבת:",
+   "h": "2e97e40f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What then?</b> – And what is [the conclusion] about selecting? And he says that everyone agrees with this [case] of Rabbi Immi that follows: that he had guests and brought out before them lupines with their refuse, and said to them: pay attention that you do not eat their stalks and sticks at the end. That is, because he saw them being particular with themselves and selecting everything, food by food, from among the refuse, he said so to them: for if so, there will remain for you at the end only their stalks. And because they did not need this; rather, one selects in his usual manner, that is, he takes the food with the refuse and selects and eats at once, and even on Shabbat.",
+   "note": ""
+  },
+  "7:2:36:1": {
+   "he": "<b>והא תנינן בורר כדרכו וכו'.</b> בי\"ט לב\"ה והלכתא כוותייהו:",
+   "h": "57f33106",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But we learned: he selects in his usual manner, etc.</b> – On a festival, according to Beit Hillel, and the law is like them.",
+   "note": ""
+  },
+  "7:2:36:2": {
+   "he": "<b>דר\"ג היא.</b> הך ברייתא דקתני בי\"ט סופג את הארבעים כר\"ג דאמר בפ\"ב דביצה אף מדיח ושולה כלומר דכך הוא שיעשה שנותן מים ע\"ג הקטניות בי\"ט והפסולת צף מלמעלה ושולה אותן ולא התיר לברור אותן כדרכן:",
+   "h": "71106082",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is Rabban Gamliel's.</b> – This baraita that teaches [that one who selects] on a festival receives the forty [lashes] is like Rabban Gamliel, who says in the second chapter of Beitzah, \"he may even rinse and skim\"; that is, that so he should do: he puts water on the legumes on a festival, and the refuse floats on top and he skims it off; and he did not permit selecting them in their usual manner.",
+   "note": ""
+  },
+  "7:2:36:3": {
+   "he": "<b>והא תנינן.</b> בתוספתא פ\"ב דביצה של בית ר\"ג היו שוחקין פלפלין בי\"ט ברחיים שלהן א\"כ לדידיה מותר לטחון ואסור לבור בתמיה דהא ודאי טחינה חמירא שלא היתרה לגמרי בי\"ט וברירה מיהת לברור אוכל לכ\"ע שרי:",
+   "h": "04d52609",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But we learned.</b> – In the Tosefta, chapter two of Beitzah: \"Those of the house of Rabban Gamliel used to grind pepper on a festival in their mill.\" If so, according to him it is permitted to grind and forbidden to select? – in wonder; for certainly grinding is more severe, for it was not entirely permitted on a festival, while selecting, at least selecting food, is permitted according to everyone.",
+   "note": ""
+  },
+  "7:2:36:4": {
+   "he": "<b>ר' יוסי בשם ר' הילא.</b> קאמר דאי משום הא ל\"ק שלא הותרה טחינה כדרכה בי\"ט וכן לא ברירה לדידיה בכדרכה אבל לטחון שלא כדרכה וע\"י שינוי ס\"ל לר\"ג מותר:",
+   "h": "8d016a03",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose in the name of Rabbi Hila.</b> – Says that because of this there is no difficulty: for grinding in its usual manner was not permitted on a festival, and likewise not selecting according to him in its usual manner; but to grind not in its usual manner and with a variation, Rabban Gamliel holds it is permitted.",
+   "note": ""
+  },
+  "7:2:36:5": {
+   "he": "<b>ומנין שאין בוררין וכו'.</b> דאמאי לא נימא דכל מלאכה שהיא לאוכל נפש התירה התורה בי\"ט:",
+   "h": "52903707",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And from where [do we learn] that one does not select, etc.?</b> – For why should we not say that every labor that is for food the Torah permitted on a festival?",
+   "note": ""
+  },
+  "7:2:36:6": {
+   "he": "<b>ר' אחא בשם ר\"ש בן לקיש כל מלאכה וכו'.</b> כך הוא בביצה שם ור' יוסי הכתוב כאן ט\"ס היא דהא ר' יוסי מקשה עלה:",
+   "h": "6965a63b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Aḥa in the name of Rabbi Shimon ben Lakish: every labor, etc.</b> – So it is in Beitzah there; and \"Rabbi Yose\" written here is a scribal error, for Rabbi Yose objects to it.",
+   "note": ""
+  },
+  "7:2:36:7": {
+   "he": "כל מלאכה לא יעשה בהם עד ושמרתם את המצות כלו' מדסמכה התורה להאי קרא ושמרתם את המצות לקרא דכל מלאכה לא יעשה בהם ש\"מ למידרש דה\"ק כל מלאכה שהיא מקודם עד שבא לידי ושמרתם והיינו לישה דמלישה ואילך בעי שמירה אותן מלאכות לא יעשה בהם:",
+   "h": "75723c68",
+   "temple": "",
+   "note_required": false,
+   "en": "\"No manner of labor shall be done in them\" (Exodus 12:16), up to \"And you shall guard the unleavened bread\" (Exodus 12:17). That is, since the Torah placed this verse, \"And you shall guard the unleavened bread,\" next to the verse \"no manner of labor shall be done in them,\" we learn from it to expound that it says thus: every labor that comes before, until it comes to \"and you shall guard,\" that is, kneading – for from kneading onward it requires guarding – those labors shall not be done in them.",
+   "note": ""
+  },
+  "7:2:36:8": {
+   "he": "<b>ר' יוסי בעי על זה.</b> כלום למדו לתבשיל אלא מכאן. כלומר הרי לא למדו לומר שאינו יוצא במצה של תבשיל אלא מדכתיב ושמרתם כדאמרי' לקמן בפ' כל שעה בהלכה ד' יכול יצא ידי חובתו ברביכה ת\"ל ושמרתם את המצות מצה שצריכה שימור יצאת זו שאינה צריכה שימור דכשהיא מבושלת אינה באה לידי חימוץ והשתא לדידך דדרשת האי ושמרתם ללמד שכל המלאכות שהן קודם מלאכות הלישה שהיא הצריכה שמירה שהן אסורין א\"כ מנא לן למידרש למעוטי מצה מבושלת שאינו יוצא בה דהא איצטריך ושמרתם לדרשא דלך וליכא למימר דתרתי ש\"מ ומדכתב לישנא דשמירה דהא ליתא דאי לא הוה כתיב ושמרתם אלא ועשיתם לא הוה ידעינן לאסור כל המלאכות הקודמים דה\"א דכל מלאכה הצריכה לעשיית המצות התירה התורה ומלאכו' הקודמים ג\"כ בכלל:",
+   "h": "f204acbf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose asked about this.</b> – \"Did they learn [the exclusion of] a cooked [matzah] from anywhere but here?\" That is, they learned to say that one does not fulfil [the obligation] with a cooked matzah only from what is written, \"and you shall guard,\" as we say further on in the chapter \"All the time,\" in halakhah four: \"One might think he fulfils his obligation with a scalded [dough]; Scripture says, 'and you shall guard the unleavened bread': unleavened bread that requires guarding; excluded is this, which does not require guarding,\" for when it is cooked it does not come to leavening. And now, according to you, who expound this \"and you shall guard\" to teach that all the labors that come before the labor of kneading, which requires guarding, are forbidden – if so, from where do we have to expound to exclude cooked matzah, that one does not fulfil [the obligation] with it? For \"and you shall guard\" is needed for your exposition. And one cannot say that we learn two [things] from it, since it wrote the expression of guarding; for it is not so: for if it had not written \"and you shall guard\" but \"and you shall make,\" we would not know to forbid all the preceding labors, for I would have said that every labor needed for making the unleavened bread the Torah permitted, and the preceding labors too are included.",
+   "note": ""
+  },
+  "7:2:36:9": {
+   "he": "<b>ר' יוסה לא אמר כן.</b> כלומר לפיכך לא אמר ר' יוסי כהאי דר' אחא אלא כך אמר רבי שמעון בן לקיש מדכתיב אך אשר יאכל לכל נפש הוא לבדו יעשה לכם עד ושמרתם את המצות וכלומר מסיפיה דקרא דלהיתירא אתא וסמיך ליה ושמרתם את המצות הוא דדרשינן והשתא שפיר אמרינן דתרתי ש\"מ דאפי' הוה כתיבא ועשיתם את המצות הוה ידעינן דהיתירא דאוכל נפש אינה אלא במלאכות שהן גורמים שתהא ראויה לאכילה וזהו מלישה ואילך דאי לאו הכי אלא דאמרת שכל מלאכה שהן שייכין לעשייה של אוכל נפש התירה התורה הוי קשיא אמאי שני קרא בדבוריה דכתיב אשר יאכל לכל נפש הוא לבדו יעשה לכם ואמאי לא כתיב אשר יעשה לכל נפש דהוה כולא עניינא בלשון עשייה וכדהוה נמי כתיבא אבתרה ועשיתם את המצות דהכל בלשון עשייה אלא מדכתיב אשר יאכל והוה סמיך אבתרה ועשיתם את המצות ממילא הוה שמעינן דאותן מלאכות שהן שייכין להעשיה שתהא ראוייה לאכילה אותן הוא שהתירה התורה בדוקא ולאפוקי מלאכות הקודמים והשתא שפיר איכא נמי למידרש מדכתיב ושמרתם ולא כתיב ועשיתם אלא למעוטי מצה מבושלת שאינה צריכה שמירה:",
+   "h": "111fced6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose did not say so.</b> – That is, therefore Rabbi Yose did not say like this of Rabbi Aḥa; rather, so said Rabbi Shimon ben Lakish: since it is written, \"save that which every person must eat, that only may be done by you\" (Exodus 12:16), up to \"and you shall guard the unleavened bread.\" That is, from the end of the verse, which comes for permission, and \"and you shall guard the unleavened bread\" is placed next to it, we expound. And now we well say that we learn two [things] from it: for even if \"and you shall make the unleavened bread\" were written, we would know that the permission of food is only for the labors that cause it to be fit for eating, and that is from kneading onward. For if not so, but you said that every labor that belongs to the making of food the Torah permitted, it would be difficult: why did Scripture change its language, as it is written, \"that which every person must eat, that only may be done by you\"? And why is it not written, \"that which may be done for every person,\" so that the whole matter would be in the expression of making, as it would also be written after it, \"and you shall make the unleavened bread,\" all in the expression of making? Rather, since it is written \"that which must be eaten,\" and next to it \"and you shall make the unleavened bread,\" we would hear of ourselves that those labors that belong to the making so that it should be fit for eating – those the Torah permitted specifically, excluding the preceding labors. And now one can well also expound from what is written \"and you shall guard\" and not \"and you shall make\": only to exclude cooked matzah, which does not require guarding.",
+   "note": ""
+  },
+  "7:2:36:10": {
+   "he": "<b>תני חזקיה ופליג.</b> כלומר דלהך דרשא דתני חזקיה למעוטי למלאכות הקודמים פליגא לדינא אהא דר\"ש בן לקיש בין לר' אחא ובין לר' יוסי דאלו לדידהו מלאכת הברירה ג\"כ בכלל לאסור אותה בי\"ט כדקאמרי בהדיא ומנין שאין בוררין ולא טוחנין ולא מרקידין וא\"כ לא אזלא מילתייהו אליבא דב\"ה שהתירו להיות בורר כדרכו בחיקו בקנון ובתמחוי ובלבד שלא יעשה כדרך חול בטבלא בנפה ובכברה הלכך פליג חזקיה וקאמר דמהכא נפקא לן מדכתיב אך הוא לבדו הרי אלו מיעוטין. וכך הוא בביצה וכאן חסר בהעתקה תיבת לבדו. כלומר מדכתיב שלש מיעוטין דרשינן שלא לקצור ולא לטחון ולא לרקד בי\"ט אבל ברירה לית לן למעוטי אלא בורר כדרכו וכב\"ה:",
+   "h": "3f5906af",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Ḥizkiyah taught and disagrees.</b> – That is, with this exposition that Ḥizkiyah taught, to exclude the preceding labors, he disagrees in law with this of Rabbi Shimon ben Lakish, both according to Rabbi Aḥa and according to Rabbi Yose. For according to them the labor of selecting is also included, to forbid it on a festival, as they say explicitly, \"And from where [do we learn] that one does not select, nor grind, nor sift?\" And if so, their words do not go according to Beit Hillel, who permitted one to select in his usual manner, in his lap, in a basket and in a dish, provided that he does not do it in the weekday manner, on a board, with a sieve and with a riddle. Therefore Ḥizkiyah disagrees and says that we derive it from here, from what is written, \"save,\" \"that,\" \"only\" (Exodus 12:16) – these are restrictions. And so it is in Beitzah, and here the word \"only\" is missing in the copying. That is, since three restrictions are written, we expound: not to reap, nor to grind, nor to sift on a festival; but selecting we have no [ground] to exclude; rather, he selects in his usual manner, and like Beit Hillel.",
+   "note": ""
+  },
+  "7:2:37:1": {
+   "he": "<b>המשמר.</b> שנתן שמרים במשמרת לסננן בשבת חייב משום בורר:",
+   "h": "f00d1f50",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who strains.</b> – Who put lees into a strainer to filter them on Shabbat: he is liable because of selecting.",
+   "note": ""
+  },
+  "7:2:37:2": {
+   "he": "<b>ר' זעירא.</b> משמיה דנפשיה לא אמר כן אלא מסתברא דאלא משום מרקד הוא שחייב:",
+   "h": "7d8ac753",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ze'ira.</b> – In his own name he did not say so; rather, it is reasonable that he is liable only because of sifting.",
+   "note": ""
+  },
+  "7:2:37:3": {
+   "he": "<b>בקדמיתא.</b> בראשונה היינו אומרים דיאות אמר ר' זעירא דמשמר דומה למרקד הוא דמה מרקד קמח מלמעלן וסולת מלמטן. כצ\"ל אף המשמר היין הוא מלמטן והשמרים נשארו מלמעלה אבל לא הוינן אמרינן כלום דעל כרחך משמר משום בורר הוא למה. לפי שמצינו שהותר מכלל ברירה בי\"ט וכב\"ה דאמרי בורר כדרכו וכו' וכן נמי מצינו שהותר מכלל שמירה בי\"ט כדתנן בריש פ' תולין וחכמים אומרים אין תולין את המשמרת בי\"ט ואין נותנין לתלויה בשבת. אבל נותנין לתלויה ביו\"ט ולא מצינו שהותר מכלל הרקדה בי\"ט להיות מותר לרקד כדרכו דהא אמר ר\"ח וכו' אין שונין את הקמח לחזור ולהרקיד אף מה שכבר הורקד אבל מרקידין ע\"י שינוי לאחורי הנפה ואי אמרת דמשמר משום מרקד יהא אסור בי\"ט כמו דמרקיד אסור כדרכו ואפי' לחזור ולשנות מה שנרקד:",
+   "h": "49dfd736",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>At first.</b> – At first we used to say that Rabbi Ze'ira said well that straining resembles sifting: for just as with sifting the flour is above and the fine flour below – so it should read – so too with one who strains wine, it is below, and the lees remain above. But we did not say anything, for perforce straining is because of selecting. Why? Because we find that it was permitted from the general category of selecting on a festival, according to Beit Hillel, who say \"he selects in his usual manner,\" etc.; and likewise we find that it was permitted from the general category of straining on a festival, as we learned at the beginning of the chapter \"One may hang\": \"And the Sages say: one may not hang up the strainer on a festival, and one may not put [wine] into a hanging one on Shabbat; but one may put [wine] into a hanging one on a festival.\" And we do not find that it was permitted from the general category of sifting on a festival, to be permitted to sift in its usual manner; for Rabbi Ḥiyya said, etc.: one may not repeat [the sifting of] the flour, to sift again even what was already sifted; but one may sift with a variation, on the back of the sieve. And if you say that straining is because of sifting, it should be forbidden on a festival, just as sifting in its usual manner is forbidden, and even to repeat [the sifting of] what was sifted.",
+   "note": ""
+  },
+  "7:2:37:4": {
+   "he": "<b>אמר ר' יוסי בר' בון די לא כר' יהודה.</b> כך היא הגי' בביצה. ואמרקידין לאחורי הנפה קאי וכלומר דלא מסתברא כי דלא אתיא אלא כר' יהודה דתני בברייתא בשם ר' יהודה אף מכשירי אוכל נפש התירו וכך הוא שם ומיהת ע\"י שינוי דכל מה דאפשר למיעבד בשינוי עבדינן:",
+   "h": "639a2d62",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose son of Rabbi Bun said: if not like Rabbi Yehuda.</b> – So is the reading in Beitzah. And it refers to \"one may sift on the back of the sieve\"; that is, it is not reasonable, for it comes only according to Rabbi Yehuda, who teaches in a baraita in the name of Rabbi Yehuda: \"they permitted even the preparations for food\" – and so it is there – and at least with a variation; for whatever can be done with a variation, we do [so].",
+   "note": ""
+  },
+  "7:2:37:5": {
+   "he": "<b>בעיא דא מילתא מהו.</b> לשנות את הקמח לאחורי הנפה כרבנן. כלומר אבל אליבא דרבנן דר' יהודה דפליגי דלא התורה התורה אלא מלאכת אוכל נפש אבל לא במכשירין שאפשר לעשות מערב י\"ט א\"כ מיבעיא לן הדא מילתא דאימא לדידהו אסור לחזור ולשנות ולהרקיד הקמח ואפי' לאחורי הנפה:",
+   "h": "168022f1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This matter is a question: what is [the law]?</b> – To repeat [the sifting of] the flour on the back of the sieve according to the Rabbis. That is, but according to the Rabbis [who disagree with] Rabbi Yehuda, who hold that the Torah permitted only the labor of food, but not with preparations that can be done on the eve of the festival – if so, this matter is a question for us, for perhaps according to them it is forbidden to repeat and sift the flour again, even on the back of the sieve.",
+   "note": ""
+  },
+  "7:2:38:1": {
+   "he": "<b>ההן דשחיק.</b> זה שהוא שוחק מלח או חסף חרס או פלפלין חייב משום טוחן:",
+   "h": "69c089ad",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who grinds.</b> – This one who grinds salt or a potsherd or pepper is liable because of grinding.",
+   "note": ""
+  },
+  "7:2:38:2": {
+   "he": "<b>ההן דחשר.</b> זה שהוא מרקיד גירגבסין. והוא מין גרתיקין המוזכר בפ' במה טומנין בכל חפין את הכלים חוץ מכלי כסף בגרתיקון ושורין אותו עם מוץ חול ועפר או המרקד את המוץ והחול והעפר חייב בו משום מרקד וקמ\"ל שאף שאין דרכן של אלו להרקיד אם הרקיד חייב:",
+   "h": "3582c8f3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who sifts.</b> – This one who sifts <i>girgavsin</i>; and it is a kind of <i>gartikin</i> mentioned in the chapter \"With what may one insulate\": \"With everything one may scour vessels, except silver vessels with <i>gartikon</i>\"; and one soaks it with chaff, sand and earth. Or one who sifts the chaff, the sand and the earth is liable for it because of sifting. And he teaches us that even though it is not the way of these to be sifted, if he sifted, he is liable.",
+   "note": ""
+  },
+  "7:2:38:3": {
+   "he": "<b>ההן דגבל.</b> זה שמגבל הגירגבסין שאמרנו או עפר או קילורין או למלוגמא או לסממנין חייב משום לש:",
+   "h": "f0b56090",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who mixes.</b> – This one who mixes the <i>girgavsin</i> that we mentioned, or earth, or eye-salves, or for a poultice, or for medicines, is liable because of kneading.",
+   "note": ""
+  },
+  "7:2:38:4": {
+   "he": "<b>הלש.</b> וקאמר דהמקטף את העיסה והעורך אותה כולן משום לש ומעין מלאכה אחת הן:",
+   "h": "af09ed1e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who kneads.</b> – And he says that one who rolls the dough and one who shapes it – all of them are because of kneading, and of the type of one labor.",
+   "note": ""
+  },
+  "7:2:38:5": {
+   "he": "<b>תמן אתה אומר.</b> בפ\"ה דמנחות כל המנחות נלושות בפושרין ומשמרין אותן שלא יחמיצו ואם החמיצו שיריה עובר בל\"ת וחייב על לישתה ועל עריכתה ועל אפייתה על כל אחת ואחת בפני עצמה אלמא דלישה ועריכה כשתי מלאכות הן והכא את אומר הכין בתמיה:",
+   "h": "fa7edbe8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There you say.</b> – In chapter five of Menaḥot: \"All meal offerings are kneaded with lukewarm [water], and one guards them so that they will not become leavened; and if its remainders became leavened, he transgresses a negative commandment.\" And he is liable for its kneading, for its shaping and for its baking, for each one by itself. Evidently kneading and shaping are like two labors; and here you say so? – in wonder.",
+   "note": "Almost all meal offerings brought in the Temple had to be unleavened: \"No meal offering that you bring to the Lord shall be made leavened\" (Leviticus 2:11). The thank offering's loaves and the two loaves of Shavuot were the exceptions (Menaḥot 5:1). The priests therefore kneaded them with lukewarm water and watched them carefully so that they would not rise. The prohibition applies even to the remainders eaten by the priests after the handful had been burned, as Leviticus 6:10 says, \"it shall not be baked leavened.\" Mishnah Menaḥot 5:2 rules that whoever prepares a meal offering leavened is liable for each stage separately: kneading, shaping and baking. The Yerushalmi asks why the same stages count as one labor for Shabbat but as several transgressions in the Temple kitchen."
+  },
+  "7:2:38:6": {
+   "he": "<b>אלא תמן יש לו לחלוק.</b> כלומר שאני תמן דיש לו מן המקרא ללמד לחלק מדכתיב לא תעשה חמץ וכתיב לא תאפה חמץ אפייה בכלל היתה ויצאת להקיש אליה מה אפייה מעשה יחידית וחייבין עליה בפני עצמה אף כל מעשה יחידי והלכך חייב על כל אחת ואחת אבל לענין שבת מכיון שכולן מעין מלאכה אחת הן אינו חייב אלא אחת:",
+   "h": "dfeeb5b8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rather, there he has [ground] to divide.</b> – That is, it is different there, for he has from Scripture to teach to divide; since it is written, \"shall not be made leavened\" (Leviticus 2:11), and it is written, \"it shall not be baked leavened\" (Leviticus 6:10): baking was included and went out to compare to it: just as baking is a single act and one is liable for it by itself, so every single act; and therefore he is liable for each and every one. But regarding Shabbat, since all of them are of the type of one labor, he is liable only once.",
+   "note": ""
+  },
+  "7:2:38:7": {
+   "he": "<b>אית חמי.</b> על המתני' מתמה דקתני האופה בא וראה הרי האופה לא היה במשכן אלא מבשל בסממנין וא\"כ מבשל הוא האב והאופה תולדה דמבשל ואת אמר הכין בתמיה. דאמאי לא קחשיב התנא להמבשל אלא בשביל דתנינן בשארי מלאכות שהן מסדר העיסה החורש והזורע תנינתה להאופה עמהן דסידורא דהעיסה נקיט ואתא:",
+   "h": "afdac868",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Come and see.</b> – He wonders about the Mishnah, which teaches \"one who bakes.\" Come and see: one who bakes was not in the Tabernacle, but one who cooks the dyes; and if so, cooking is the primary and baking a derivative of cooking; and you say so? – in wonder. For why did the Tanna not count \"one who cooks\"? Rather, because we learned among the other labors that are of the order of the dough, \"one who ploughs, one who sows,\" we learned \"one who bakes\" with them; for he took the order of the dough and came.",
+   "note": ""
+  },
+  "7:2:39:1": {
+   "he": "<b>ההן דאזין.</b> אזין כמו אסין מלשון אסיא כלומר שעושה לרפואה מהגירקררין והוא מלשון גוהרקי כדמצינו בפ' כל שעה הוה שייף ליה לברתיה בגוהרקי דערלה והן גרגרין שלא בישלו כל צרכן ומושחין בהן לרפואה:",
+   "h": "2e5a5667",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who heals.</b> – <i>Azin</i> like <i>asin</i>, from the expression <i>asya</i>, \"healing\"; that is, who makes a remedy from <i>girqararin</i>; and it is from the expression <i>guharqei</i>, as we find in the chapter \"All the time\": \"he used to anoint his daughter with <i>guharqei</i> of <i>orlah</i>.\" And they are grains that did not ripen as much as needed, and one anoints with them for healing.",
+   "note": ""
+  },
+  "7:2:39:2": {
+   "he": "<b>משיח בילוס שרי.</b> אם הן כמשיחה מעורבת מלשון עיסה בלוסה מותר:",
+   "h": "236de374",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Anointing with a mixture is permitted.</b> – If they are like a mixed ointment, from the expression \"a mixed (<i>belusah</i>) dough,\" it is permitted.",
+   "note": ""
+  },
+  "7:2:39:3": {
+   "he": "<b>זיפות מוסרין.</b> וכן מדבש הזיפות או משמן הבא ממוסק וקמ\"ל דכל הני לא מיחזי כרפואה למיגזר משום שחיקת סממנין:",
+   "h": "649bab63",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Pitch, <i>musarin</i>.</b> – And likewise from the honey of pitch or from oil that comes from olive-gathering. And he teaches us that all these do not look like healing, to decree because of grinding medicines.",
+   "note": ""
+  },
+  "7:2:39:4": {
+   "he": "<b>המתיך.</b> על האש את האבר חייב משום מבשל:",
+   "h": "053b05f7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who melts.</b> – Lead on the fire is liable because of cooking.",
+   "note": ""
+  },
+  "7:2:39:5": {
+   "he": "<b>הצולה וכו'.</b> ואם בישל בחמי טבריה מהו:",
+   "h": "7ba19167",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who roasts, etc.</b> – And if he cooked in the hot springs of Tiberias, what is [the law]?",
+   "note": ""
+  },
+  "7:2:39:6": {
+   "he": "<b>אמר ר' מנא.</b> אני לא שמעתי בשם חזקיה בהדיא לאיסור אלא כדאזלית לקיסרין שמעתי שר' זריקא אמר בשם חזקיה דלחזקי' צריכא ומספקא ליה וחושש הוא לאיסור:",
+   "h": "1afeb8a4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Mana said.</b> – I did not hear in the name of Ḥizkiyah explicitly for prohibition; but when I went to Caesarea I heard that Rabbi Zerika said in the name of Ḥizkiyah that for Ḥizkiyah it is a question and doubtful, and he is concerned for prohibition.",
+   "note": ""
+  },
+  "7:2:39:7": {
+   "he": "<b>מאן דאמר אסור.</b> מדכתיב ובשל מבושל מכל מקום ואפי' בחמי טבריה ומ\"ד מותר מדכתיב כי אם צלי אש ואש מיותר הוא אלא למידרש לדיוקא דמה שהיא מבושל על האש ולא צלי היא דאסרה התורה ולאפוקי המבשל בחמי טבריה דלא נקרא בישול:",
+   "h": "c814bc74",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The one who says it is forbidden.</b> – Since it is written, \"nor boiled at all with water\" (Exodus 12:9): in any manner, even in the hot springs of Tiberias. And the one who says it is permitted, since it is written, \"but roasted with fire,\" and \"fire\" is superfluous: only to expound the inference that what is cooked on the fire and not roasted, that is what the Torah forbade, excluding one who cooks in the hot springs of Tiberias, which is not called cooking.",
+   "note": ""
+  },
+  "7:2:40:1": {
+   "he": "כל אילין שיעורייא שאמרו חכמים כדתנן לקמן אם לאוכלין וכו' וכלומר ובגוזז ג\"כ אם לארוג שיעורו כאורג כמלא רוחב הסיט. ול\"ג כפול וכדתנן בפ' האורג ואם לטוות שיעורו כטווה כמלא רחב הסיט כפול דכמו שצריך לו כך הוא בהגוזז את הצמר לכך:",
+   "h": "e97fe02a",
+   "temple": "",
+   "note_required": false,
+   "en": "All these measures that the Sages stated, as we learned further on: \"If for food,\" etc. That is, and with one who shears too: if to weave, its measure is like one who weaves, the full width of the <i>sit</i>. And we do not read \"doubled,\" as we learned in the chapter \"One who weaves.\" And if to spin, its measure is like one who spins, the full width of the <i>sit</i> doubled; for as he needs it, so it is with one who shears the wool for this.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

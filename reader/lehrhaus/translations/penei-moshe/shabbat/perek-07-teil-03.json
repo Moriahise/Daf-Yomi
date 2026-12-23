@@ -1,0 +1,555 @@
+{
+ "work": "penei-moshe",
+ "masechet": "shabbat",
+ "perek": 7,
+ "teil": 3,
+ "template": {
+  "stand": "0a9a71ce",
+  "created": "2026-12-23",
+  "halakhot": [
+   "7:2"
+  ],
+  "comments": 66,
+  "temple_notes": 7,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "7:2:11:1": {
+   "he": "<b>ר\"א וכו'.</b> כלומר ואיתמר עלה דרבי אליעזר שאל לר' יוחנן אי נימא יצאו שתי הלחם וילמדו על הכבש והיינו משום דבתריה דהאי קרא כל המנחה אשר תקריבו לה' לא תעשה חמץ כי כל שאור וגו' כתיב קרבן ראשית תקריבו אותם לה' ואל המזבח לא יעלו לריח ניחוח וקרבן ראשית היינו שתי הלחם שבאו מן החמץ אבל על המזבח לא יעלו ומדכתיב המזבח מרבינן דאפי' על הכבש של המזבח לא יעלו וזהו ששאל ר\"א לר' יוחנן דהאי דרשא לרבות הכבש ילפינן מקרא דשתי הלחם אם נאמר דמלמדין הן על כל אלו מהקדשים דלעיל דאמרינן שעובר עליהן בבל תקטירו שהכבש כמזבח הוא ואם עלה מהן על הכבש ג\"כ הוא עובר:",
+   "h": "f30aacba",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Rabbi Eliezer, etc.</b> – That is, and it was said about it that Rabbi Eliezer asked Rabbi Yoḥanan: shall we say that the two loaves went out and teach about the ramp? And that is because after this verse, \"No meal offering that you bring to the Lord shall be made leavened, for any leaven,\" etc., it is written, \"As an offering of first fruits you shall bring them to the Lord, but they shall not go up on the altar for a pleasing odor\" (Leviticus 2:11–12). And \"an offering of first fruits\" is the two loaves, which come of leavened [bread]; but they shall not go up on the altar. And since it is written \"the altar,\" we include that they shall not go up even on the ramp of the altar. And this is what Rabbi Eliezer asked Rabbi Yoḥanan: this exposition, to include the ramp, which we learn from the verse of the two loaves – shall we say that they teach about all those holy things above, about which we said that one transgresses \"you shall not burn\" because of them, that the ramp is like the altar, and if he brought [any] of them up onto the ramp he also transgresses?",
+   "note": "The two loaves of Shavuot were baked leavened (Leviticus 23:17), and so, unlike almost every other meal offering, no part of them was placed on the altar; they were waved with the two lambs and eaten by the priests. Leviticus 2:12 says of such \"first fruits\" that \"they shall not go up on the altar.\" The ramp (<i>kevesh</i>) was the sloping stone ramp, thirty-two cubits long and sixteen wide, by which the priests climbed to the top of the altar on its south side (Middot 3:3). The question is whether the ramp has the altar's status, so that bringing forbidden material onto it is already \"offering up.\" It is also whether that rule, stated for the two loaves, extends to every holy thing whose portion has gone to the altar fire."
+  },
+  "7:2:11:2": {
+   "he": "<b>א\"ל ר' יוחנן אין כהדא דתני בהדיא המזבח אין לי אלא המזבח וכו'.</b> ומה\"א דהמזבח דריש לרבות הכבש שהוא כמזבח ומדכתיב לא יעלו לרבות לכל שהוא מן הקדשים שעלה מהן לאישים עובר על הכבש כמו על המזבח:",
+   "h": "29d6e77d",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Rabbi Yoḥanan said to him: yes, like what is taught explicitly: \"'The altar' – I have only the altar,\" etc.</b> – And from the <i>he</i> of <i>ha-mizbe'aḥ</i> he expounds to include the ramp, which is like the altar; and since it is written \"they shall not go up,\" to include everything of the holy things from which [a portion] went up to the fires: one transgresses on the ramp as on the altar.",
+   "note": "The baraita derives the ramp from the definite article: \"the altar\" rather than \"an altar\" extends the prohibition to the ramp, which is treated as part of the altar. This fits other Temple rules: the limbs of the daily offering were laid on the lower half of the ramp and salted there before being taken up (Tamid 4:3). The ramp also needed the same holiness and the same dimensions of unhewn stone as the altar itself (Exodus 20:22–23; Middot 3:4). On Rabbi Yoḥanan's reading, whoever brings forbidden holy portions onto the ramp transgresses as if he had placed them on the altar fire."
+  },
+  "7:2:11:3": {
+   "he": "<b>יכול וכו'.</b> סיומא דברייתא היא דיכול אפי' מעלה אותן שלא לעבודה אלא לשם עצים בעלמא ת\"ל לריח ניחוח לא אמרתי אלא לעבודה לא יעלו:",
+   "h": "e6c76b7a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One might think, etc.</b> – It is the end of the baraita: one might think, even if he brings them up not for service but merely as wood; Scripture says, \"for a pleasing odor\": I said only that for service they shall not go up.",
+   "note": ""
+  },
+  "7:2:11:4": {
+   "he": "<b>א\"ל.</b> ואמר ר\"א לר\"י דאפ\"ה נימא דלא מרבינן בשאר הקדשים שיהא הכבש כמזבח ואי מהאי קרא הא כתיב אותם מיעוט הוא דאלו שתי הלחם חייבין עליהן על הכבש כעל המזבח ואין שאר כל הקדשים בכלל הריבוי לכבש:",
+   "h": "35cbdfe3",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>He said to him.</b> – And Rabbi Eliezer said to Rabbi Yoḥanan that even so, let us say that we do not include the other holy things, that the ramp should be like the altar [for them]. And if from this verse – but it is written \"them\" (<i>otam</i>), a restriction: that [only] these two loaves one is liable for on the ramp as on the altar, and all the other holy things are not in the inclusion of the ramp.",
+   "note": "The word \"them\" (<i>otam</i>) in \"you shall bring them to the Lord\" is read as a restriction. Only the two loaves make one liable on the ramp as on the altar; the other holy things, such as the meat of a sin offering or the remainders of meal offerings, are forbidden only on the altar itself. The two loaves are singular among Temple offerings: they are leavened, they are offered only on Shavuot, and they \"permit\" the new grain for use in the sanctuary (Menaḥot 10:6). Rabbi Eliezer's restriction keeps the extended ramp rule to the offering for which Scripture stated it."
+  },
+  "7:2:11:5": {
+   "he": "<b>מפני וכו'.</b> השתא פשיט לה להבעיא אם שני דברים שיצאו מן הכלל מלמדין דטעמא מפני שכתב אותם למיעוטא הא אם לא כתוב אותם היו שתי הלחם מלמדין על כל הקדשים אפי' לר\"א א\"כ הדא אמרה שני דברים שיצאו מן הכלל אינן חולקין כלומר לא אמרינן שיצאו ללמד על הכלל לענין לחלוק אלא שיצאו ללמד על הכלל שיהא נוהג בו כדרך שנוהגין בהן כהאי דשתי הלחם דכשני דברים הן וא\"נ דהאי הדא אמרה וכו' בדרך שאלה מיתפרשא וכלומר ואי נימא דג\"כ יוצאין לחלק הן או אינן חולקין ושייך שפיר הא דר' חנניה בריה דר' הילל עלה דלחלק אינן חולקין אבל ללמד מלמדין וכדפרישית. והיותר נכון דגרסינן הדא אמרה שני דברים שיצאו מן הכלל חולקין דקס\"ד דכשם שהן מלמדין כדמוכח מהאי דשתי הלחם כך נאמר בעלמא במקום דשייך לומר לחלק ששני דברים היוצאין מן הכלל חולקין והיינו ללמד על הכלל כולו לענין לחלק ודחי לה רבי חנניה בריה דרבי הילל דלעולם לחלוק אינן חולקין דמדה זו לא נאמרה אלא בדבר אחד שיצא מן הכלל לענין לחלק אבל ללמד על הכלל לענין שנוהג בהכלל כדרך שנוהג בהן מלמדין הן וטעמא דבשלמא ללמד אמרינן כהאי דר' יהודה דסבירא ליה בפ\"ז דסנהדרין דב' כתובים הבאים כאחד מלמדין וכן בב' דברים שיצאו מן הכלל אבל לענין ללמד לחלק אילו לכך יצאו למה לי שנים בדבר אחד שיצא בו הוה גמרינן לה:",
+   "h": "34adbeeb",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Because, etc.</b> – Now he resolves the question whether two things that went out of the general category teach: for the reason is that it wrote \"them\" as a restriction; hence if \"them\" were not written, the two loaves would teach about all the holy things, even according to Rabbi Eliezer. If so, this says that two things that went out of the general category do not divide; that is, we do not say that they went out to teach about the general category regarding division, but that they went out to teach about the general category, that it should be applied in it the way it is applied in them – like this case of the two loaves, which are like two things. Alternatively, this \"this says,\" etc., is explained as a question; that is, shall we say that they also go out to divide, or do they not divide? And what Rabbi Ḥananiah son of Rabbi Hillel says about it fits well: to divide they do not divide, but to teach they do teach, as I explained. And it is more correct that we read: \"This says that two things that went out of the general category divide\"; for it occurred to him that just as they teach, as is proven from this case of the two loaves, so we should say in general, where it fits to say \"to divide,\" that two things that go out of the general category divide, that is, teach about the whole general category regarding division. And Rabbi Ḥananiah son of Rabbi Hillel rejects it: in truth, to divide they do not divide; for this rule was stated only about one thing that went out of the general category regarding division; but to teach about the general category, that it should be applied in the general category the way it is applied in them, they do teach. And the reason: granted, to teach we say like Rabbi Yehuda, who holds in chapter seven of Sanhedrin that two verses that come as one do teach, and likewise with two things that went out of the general category; but regarding teaching to divide, if they went out for this, why do I need two? From one thing that went out with it we would have learned it.",
+   "note": "Behind the hermeneutical discussion stands a concrete Temple case: why does Scripture single out the two loaves, two leavened loaves, for the prohibition of going up on the altar, rather than stating one rule for all holy things? Pnei Moshe's conclusion is that a case singled out from a general category can show how the category is to be applied, here by extending \"the altar\" to include its ramp. It cannot split one transgression into many sin offerings. The \"two things\" are apparently the two loaves themselves, which count as a pair in the Temple service: they were waved together and divided among the priests of the serving watch (Menaḥot 5:6; Sukkah 5:7)."
+  },
+  "7:2:12:1": {
+   "he": "<b>לא אמר כן.</b> בהא דמייתי לעיל דר' יוחנן פשיט ליה לר' אליעזר דשתי הלחם מלמדין על כל הקדשים לכבש ור\"א פריך עלה מקרא דאותם אלא כך הוא שמע דר\"א שאל לר' יוחנן אי נימא דיצאו שתי הלחם וכו' ופשיט ליה ר' יוחנן מקרא דאותם דאין מלמדין על כל הקדשים:",
+   "h": "98d7bc3d",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>He did not say so.</b> – In what he brought above, that Rabbi Yoḥanan resolved for Rabbi Eliezer that the two loaves teach about all the holy things for the ramp, and Rabbi Eliezer objected to it from the verse of \"them.\" Rather, so he heard: that Rabbi Eliezer asked Rabbi Yoḥanan, shall we say that the two loaves went out, etc.; and Rabbi Yoḥanan resolved it for him from the verse of \"them,\" that they do not teach about all the holy things.",
+   "note": "In this second version, the restriction from \"them\" is Rabbi Yoḥanan's own answer rather than Rabbi Eliezer's objection. The practical result for the Temple is the same in both versions: only for the two loaves does bringing them onto the ramp of the altar count as a transgression of \"they shall not go up.\" For the other holy things whose portions have already been burned, the prohibition of \"you shall not burn\" applies on the altar itself. The two versions differ only in who drew the restriction from Scripture."
+  },
+  "7:2:12:2": {
+   "he": "הדא אמרה וכו' מהדר אהא דאמרן דהשתא שמעינן דדבר אחד וכו' כדלעיל ושני דברים שיצאו מן הכלל אינן חולקין כהאי דר' חנניה בריה דר' הילל דמהאי דשתי הלחם לא גמרינן אלא לענין מלמדין וכדפרישית:",
+   "h": "d17a9a60",
+   "temple": "",
+   "note_required": false,
+   "en": "This says, etc. – He returns to what we said: now we learn that one thing, etc., as above; and two things that went out of the general category do not divide, like what Rabbi Ḥananiah son of Rabbi Hillel [said]; for from this case of the two loaves we learn only regarding teaching, as I explained.",
+   "note": ""
+  },
+  "7:2:12:3": {
+   "he": "<b>וכר' ישמעאל.</b> אבל אליבא דר' ישמעאל שמעינן דסבירא ליה חולקין דאמר רבי בון וכו' בפ\"ז דסנהדרין בהלכה ה' וגרסינן התם נמי להסוגיא דלקמן:",
+   "h": "e2c371a4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And like Rabbi Yishmael.</b> – But according to Rabbi Yishmael we learn that he holds they divide, for Rabbi Bun said, etc., in chapter seven of Sanhedrin in halakhah five; and there too we read the passage that follows.",
+   "note": ""
+  },
+  "7:2:12:4": {
+   "he": "<b>לא תנחשו ולא תעוננו.</b> והלא הנחוש והעינון בכלל כל המכשפים היו ולמה יצאו מן הכלל:",
+   "h": "dcfa4fa2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"You shall not divine nor practice soothsaying\" (Leviticus 19:26).</b> – But were divining and soothsaying not included in \"all sorcerers\"? And why did they go out of the general category?",
+   "note": ""
+  },
+  "7:2:12:5": {
+   "he": "<b>לחילוק.</b> ללמד חילוקי לאוין על הכלל כולו דקחשיב בקרא קוסם קסמים וגו' ולחייב על כל אחת ואחת בפני עצמו:",
+   "h": "cc47bb73",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To divide.</b> – To teach the division of prohibitions about the whole general category, which Scripture lists, \"a diviner of divinations,\" etc. (Deuteronomy 18:10), and to make liable for each and every one by itself.",
+   "note": ""
+  },
+  "7:2:13:1": {
+   "he": "<b>כלל בהיכרת ופרט בהיכרת.</b> מילתא באנפי נפשה היא מקום שנאמר כרת על הכלל ויצא דבר אחד בפרט ונאמר בו כרת כגון בפרשת עריות דכתיב כל אשר יעשה מכל התועבות האלה ונכרתו וגו' ופרט לך הכתוב באחותו דכתיב בפ' קדושים ואיש אשר יקח את אחותו וגו' ונכרתו לעיני בני עמם ופליגי בהאי מילתא לקמיה:",
+   "h": "7374b2e8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A general category with <i>karet</i> and a specification with <i>karet</i>.</b> – It is a matter by itself: a place where <i>karet</i> is stated on the general category, and one thing went out in the specification and <i>karet</i> is stated about it. Such as in the section of forbidden relations, where it is written, \"For whoever shall do any of these abominations … shall be cut off,\" etc. (Leviticus 18:29); and Scripture specified for you regarding his sister, as it is written in the section \"Kedoshim,\" \"And if a man shall take his sister,\" etc., \"and they shall be cut off in the sight of the children of their people\" (Leviticus 20:17). And they disagree about this matter further on.",
+   "note": ""
+  },
+  "7:2:13:2": {
+   "he": "<b>מילתא דר' יוחנן אמרה.</b> שמענו בשם ר' דאמר כלל ופרט היא כלומר להאי עניינא דא ירינן בה לידון אותה במדה דדבר שיצא מן הכלל וכו' דאלו במדה דאין בכלל אלא מה שבפרט לא שייכא הכא ועוד לאו כלל ופרט הסמוכין הן אלא כדאמרן דהפרט באחותו יצא ללמד על הכלל כולו לחלק דמה אחותו חייבין עליה כרת בפני עצמה אף כל העריות כולן ואם עשאן בהעלם אחד חייב על כל אחת ואחת:",
+   "h": "b10a5b1b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A statement of Rabbi Yoḥanan says.</b> – We heard in the name of Rabbi [Yoḥanan] that he said: it is a general category and a specification; that is, for this matter we take it to judge it with the rule of \"a thing that went out of the general category,\" etc. For with the rule \"the general category includes only what is in the specification,\" it does not apply here; and further, they are not an adjacent general category and specification. Rather, as we said, the specification regarding his sister went out to teach about the whole general category, to divide: just as for his sister one is liable to <i>karet</i> by itself, so too for all the forbidden relations; and if he did them in one lapse of awareness, he is liable for each and every one.",
+   "note": ""
+  },
+  "7:2:13:3": {
+   "he": "התיב ר\"א והכתיב ערות אחות אמך וגו' ולמה יצאת הלא כבר נאמר בפרשת עריות ומה מלמד זה על הכלל:",
+   "h": "d1571dd6",
+   "temple": "",
+   "note_required": false,
+   "en": "Rabbi Eliezer objected: but it is written, \"the nakedness of your mother's sister,\" etc. (Leviticus 20:19); and why did it go out? Was it not already stated in the section of forbidden relations? And what does this teach about the general category?",
+   "note": ""
+  },
+  "7:2:13:4": {
+   "he": "<b>לידון בערייה.</b> ללמד שחייב בהעראה כגומר דכתיב התם כי את שארו הערו וגו':",
+   "h": "75ebc8b7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To judge it with initial contact.</b> – To teach that he is liable for initial contact as for completion, for it is written there, \"for he has made naked his near kin,\" etc.",
+   "note": ""
+  },
+  "7:2:13:5": {
+   "he": "<b>והכתיב ואיש אשר ישכב את אשה דוה וגו' ולמה יצאת.</b> ופרט בה העראה תיפוק ליה מקרא דערות אחות אמך דהא אמרת דכה\"ג אמרי' ללמד על הכלל כולו יצאה:",
+   "h": "6d6232ed",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But it is written, \"And if a man shall lie with a woman having her sickness,\" etc. (Leviticus 20:18); and why did it go out?</b> – And initial contact is specified in it. Let it be derived from the verse \"the nakedness of your mother's sister,\" for you said that in such a case we say it went out to teach about the whole general category!",
+   "note": ""
+  },
+  "7:2:13:6": {
+   "he": "<b>לידון בה את המערה כגומר.</b> כלומר לעולם ללמד ג\"כ על העראה ומשום שלא תאמר דאין למדין נדה משאר עריות. דמהו דתימא דהואיל ואין חייבין עליה אלא משום טומאה לא נעשה בה את המערה כגומר:",
+   "h": "0f24b8d5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To judge with it one who makes initial contact as one who completes.</b> – That is, in truth it is also to teach about initial contact; and so that you should not say that one does not learn the menstruant from the other forbidden relations. For you might have said: since one is liable for her only because of impurity, one who makes initial contact with her is not considered as one who completes.",
+   "note": ""
+  },
+  "7:2:13:7": {
+   "he": "<b>לפום כן צריך מימר.</b> כך היא בסנהדרין ותו לא בהאי דנדה. ומה שכתוב כאן בספרי הדפוס חייב על כל אחת ואחת ט\"ס היא. כלומר שצריך הכתוב להשמיענו העראה גבי נדה:",
+   "h": "515a974a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Accordingly it needs to be said.</b> – So it is in Sanhedrin, and no more in this matter of the menstruant. And what is written here in the printed books, \"he is liable for each and every one,\" is a scribal error. That is, Scripture needs to let us hear initial contact regarding the menstruant.",
+   "note": ""
+  },
+  "7:2:13:8": {
+   "he": "<b>והכתיב איש אשר ישכב את דודתו.</b> וכבר כתיבא בפרשת עריות דודתך היא:",
+   "h": "3d728842",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But it is written, \"And if a man shall lie with his uncle's wife\" (Leviticus 20:20).</b> – And it is already written in the section of forbidden relations, \"she is your aunt\" (Leviticus 18:14).",
+   "note": ""
+  },
+  "7:2:13:9": {
+   "he": "<b>לידון בערירי.</b> דכתיב בהאי קרא דפרשת קדושים חטאם ישאו ערירים ימותו:",
+   "h": "a9f10c4c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To judge with childlessness.</b> – For it is written in this verse of the section \"Kedoshim,\" \"they shall bear their sin; they shall die childless.\"",
+   "note": ""
+  },
+  "7:2:13:10": {
+   "he": "והכתיב ואיש אשר יקח וגו' ג\"כ לידון בערירי וכדאמר ר' יודן כל מקום דכתיב ערירים יהיו הוון בלא בנים כלל והיכא דכתיב ערירים ימותו אם יהיו להן קוברין את בניהם ולכך נאמרו שתיהן ללמד מזה ע\"ז:",
+   "h": "b3eedc0d",
+   "temple": "",
+   "note_required": false,
+   "en": "But it is written, \"And if a man shall take,\" etc. (Leviticus 20:21) – also to judge with childlessness; and as Rabbi Yudan said: wherever it is written \"they shall be childless,\" they will be entirely without children; and where it is written \"they shall die childless,\" if they have [children], they will bury their children. And therefore both were stated, to learn one from the other.",
+   "note": ""
+  },
+  "7:2:14:1": {
+   "he": "<b>ר\"י אמר דודתו.</b> לצורך יצאת למעט אשת אחיו מאמו מערירי:",
+   "h": "7df5bce6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yoḥanan said: his aunt.</b> – It went out for a need: to exclude the wife of his maternal brother from childlessness.",
+   "note": ""
+  },
+  "7:2:14:2": {
+   "he": "<b>ונאמר להלן וכו'.</b> בגאולת קרובים ובאחי אביו מאביו הכתוב מדבר דמשפחת האב הם הקרובים לגאולה:",
+   "h": "9d5ba856",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is said there, etc.</b> – Scripture speaks of the redemption [of land] by relatives and of his father's paternal brothers, for the father's family are the relatives for redemption.",
+   "note": ""
+  },
+  "7:2:14:3": {
+   "he": "<b>אף את אשת אחיו למידה מדודתו.</b> כלומר דמעיקרא ילפינן דודתו מדודו בג\"ש דבאשת אחי אביו מן האב הכתוב מדבר והדר ילפינן אשת אחיו דכתיב בתרה ואיש אשר יקח את אשת אחיו וגו' דג\"כ באשת אחיו מאביו הכתוב מדבר והלכך ממעטינן אשת אחיו מאמו מערירי:",
+   "h": "78abd5b1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So too his brother's wife is learned from his aunt.</b> – That is, at first we learn \"his aunt\" from \"his uncle\" by a verbal analogy, that Scripture speaks of the wife of his father's paternal brother; and then we learn \"his brother's wife,\" which is written after it, \"And if a man shall take his brother's wife,\" etc., that Scripture also speaks of the wife of his paternal brother. And therefore we exclude the wife of his maternal brother from childlessness.",
+   "note": ""
+  },
+  "7:2:14:4": {
+   "he": "<b>עד כדון כר\"ע.</b> זו דברי ר\"ע דלמדין דודתו מג\"ש ואשת אחיו מדודתו כר' ישמעאל. אבל לר' ישמעאל אשכחן דדריש מקרא אחרינא למעוטי אשת אחיו מאמו:",
+   "h": "17b1301c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So far according to Rabbi Akiva.</b> – These are the words of Rabbi Akiva, who learns \"his aunt\" by a verbal analogy and \"his brother's wife\" from \"his aunt.\" What about Rabbi Yishmael? But according to Rabbi Yishmael we find that he expounds another verse to exclude the wife of his maternal brother.",
+   "note": ""
+  },
+  "7:2:14:5": {
+   "he": "<b>כדקתני ר' ישמעאל וכו' דכתיב נדה היא מה נדה וכו' אף אשת אחיו.</b> דמיירי בהאי קרא בגוונא דלפעמים יש לה היתר לאחר איסורה וזהו באשת אחיו מן האב שאם מת בלא בנים מתי יבמת היא. לא יצאת וכו' שאין לה היתר לעולם:",
+   "h": "edd6aec2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>As Rabbi Yishmael taught, etc., for it is written, \"it is impurity (<i>niddah</i>)\"; just as a menstruant, etc., so too his brother's wife.</b> – That this verse speaks of a case where sometimes she has permission after her prohibition; and that is the wife of his paternal brother, for if he died without children, she is [then] his <i>yevamah</i>. Excluded, etc., [is one] who never has permission.",
+   "note": ""
+  },
+  "7:2:15:1": {
+   "he": "<b>ה\"ג בסנהדרין שם.</b> הא ר' יוחנן מקשי לה מנן תיתי לה וכך היא העיקר והכתוב כאן בספרי הדפוס הא ר' ישמעאל טעות הוא שהיה כתוב ר\"י בר\"ת ודימו דר' ישמעאל הוא. ועל ר' יוחנן דלעיל קאי דקאמר דיצאת כרת באחותו לחלק ועלה קאמר הש\"ס דהא דר' יוחנן. קשיא עלה דלא איצטרך להא כדלקמן:",
+   "h": "c19c1bda",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read in Sanhedrin there.</b> – \"Here, Rabbi Yoḥanan – he objects: from where does he bring it?\" And this is the main [version]; and what is written here in the printed books, \"Here, Rabbi Yishmael,\" is an error, for \"R. Y.\" was written in abbreviation and they thought that it is Rabbi Yishmael. And it refers to Rabbi Yoḥanan above, who says that <i>karet</i> for his sister went out to divide; and about it the Talmud says that this [view] of Rabbi Yoḥanan is difficult, for it is not needed for this, as follows.",
+   "note": ""
+  },
+  "7:2:15:2": {
+   "he": "<b>מנן תיתי ליה.</b> להמקשה ומפרש ואזיל כההוא דר' אבהו וכו':",
+   "h": "6316d3fd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From where does he bring it?</b> – [According] to the objector; and he goes on to explain: like that [teaching] of Rabbi Abbahu, etc.",
+   "note": ""
+  },
+  "7:2:15:3": {
+   "he": "<b>שני לאוין וכרת אחד.</b> שיש בהכתוב שני לאוון וכרת אחד כהאי דלקמיה:",
+   "h": "765d8207",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Two prohibitions and one <i>karet</i>.</b> – That there are in Scripture two prohibitions and one <i>karet</i>, like what follows.",
+   "note": ""
+  },
+  "7:2:15:4": {
+   "he": "<b>הלאוין חולקין את הכרת.</b> ליתן לכל לאו ולאו כרת בפ\"ע:",
+   "h": "b3e8105c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The prohibitions divide the <i>karet</i>.</b> – To give each and every prohibition a <i>karet</i> by itself.",
+   "note": ""
+  },
+  "7:2:15:5": {
+   "he": "<b>וחילוק חטאת ביניהן.</b> שאם עשה שתיהן חייב על כל א' וא':",
+   "h": "ee140894",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the division of sin offerings between them.</b> – That if he did both of them, he is liable for each and every one.",
+   "note": ""
+  },
+  "7:2:15:6": {
+   "he": "<b>ומה טעמו.</b> והיכן מצינו לזה דכתיב על בשר אדם לא ייסך וכו' על הסך בשמן המשחה והמפטם כמוהו הרי יש כאן שני לאוין וכרת אחת והלאוין חולקין את הכריתות:",
+   "h": "274f33b5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And what is its reason?</b> – And where do we find this? For it is written, \"Upon the flesh of man it shall not be poured,\" etc. (Exodus 30:32), about one who anoints with the anointing oil, and \"whoever compounds any like it\" (Exodus 30:33). Here there are two prohibitions and one <i>karet</i>, and the prohibitions divide the <i>karetot</i>.",
+   "note": ""
+  },
+  "7:2:15:7": {
+   "he": "<b>מה עבד לה ר' יוחנן.</b> השתא קשיא ליה דלמה לי כרת באחותו לחלק הרי יש בעריות חלוקי לאוין הרבה וכל מקום שיש חילוקי לאוין אפי' אין כאן אלא כרת אחת חילוק חטאות ביניהן:",
+   "h": "c6f48080",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What does Rabbi Yoḥanan do with it?</b> – Now it is difficult for him: why do I need <i>karet</i> for his sister to divide? For among the forbidden relations there are many distinct prohibitions, and wherever there are distinct prohibitions, even if there is here only one <i>karet</i>, there is a division of sin offerings between them.",
+   "note": ""
+  },
+  "7:2:15:8": {
+   "he": "<b>באנשים הכתוב מדבר.</b> כלומר אי מהאי קרא דסך ומפטם לא הוה ידעינן אלא באנשי' ולכך יצאת כרת באחותו ללמד אף על הנשים לחלק:",
+   "h": "152b8768",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Scripture speaks of men.</b> – That is, from this verse of anointing and compounding we would know [it] only of men; and therefore <i>karet</i> for his sister went out to teach also about women, to divide.",
+   "note": ""
+  },
+  "7:2:15:9": {
+   "he": "<b>ולית לר' אלעזר כן.</b> לר\"א דמקשי ליה לר' יוחנן ולית ליה דאיצטריך לחלק אף בנשים:",
+   "h": "94e2b9ae",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And does Rabbi Elazar not hold so?</b> – According to Rabbi Elazar, who objects to Rabbi Yoḥanan and does not hold that it is needed to divide also with women.",
+   "note": ""
+  },
+  "7:2:15:10": {
+   "he": "<b>אית ליה.</b> דיליף מלא תקרבו לגלות ערוה אחד האיש ואחד האשה במשמע:",
+   "h": "4f82ffc0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He holds.</b> – For he learns from \"you shall not approach to uncover nakedness\" (Leviticus 18:6): both the man and the woman are implied.",
+   "note": ""
+  },
+  "7:2:15:11": {
+   "he": "<b>ומה עביד לה ר' יוחנן.</b> להאי קרא דלא תקרבו:",
+   "h": "c4632010",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And what does Rabbi Yoḥanan do with it?</b> – With this verse \"you shall not approach.\"",
+   "note": ""
+  },
+  "7:2:15:12": {
+   "he": "<b>פתר לה.</b> אבל אינו מחוור ולא רצה הש\"ס להביאו:",
+   "h": "16b993d5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He explained it.</b> – But it is not clear, and the Talmud did not want to bring it.",
+   "note": ""
+  },
+  "7:2:15:13": {
+   "he": "<b>ועוד.</b> דבלאו הכי קשיא לדברי ר' יוחנן מן הדא דבעי עלי' שמואל בר אבא קמיה דר' זעירא ויצאו שלמים ויחלוקו וכו'. דגבי שלמים כתיב בפ' צו והנפש אשר תאכל מזבח השלמים אשר לה' וטומאתו עליו ונכרתה והלא שלמים בכלל כל הקדשים היו דכתיב בפ' אמור אליהם לדורותיכם כל איש אשר יקרב וגו' וטומאתו עליו ונכרתה ודרשינן דהאי אשר יקרב אשר יאכל הוא דאי לנגיעה לא מצינו כרת בנגיעה וכתבה התורה בלשון יקרב לומר שאין חייבין עליו משום טומאה עד אשר יוכשר ליקרב ולמה יצאו שלמים מן הכלל אלא ללמד על הכלל כולי מה שלמים קדשי מזבח אף כל קדשי מזבח והשתא קשיא לר' יוחנן דקאמר דיצאת כרת באחותו לחלק אי הכי נימא נמי בשלמים כן דמכיון שיצאו ללמד על הכלל ילמדו על הכלל גם לענין לחלק ויחלוקו לאוין על כל הקדשים לטומאה שאם אכלן בטומאה בשוגג שחייב על כל אחת ואחת:",
+   "h": "2dfbcace",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>And further.</b> – For even without this, there is a difficulty against the words of Rabbi Yoḥanan from what Shmuel bar Abba asked before Rabbi Ze'ira: \"And let the peace offerings go out and divide,\" etc. For regarding peace offerings it is written in the section \"Tzav\": \"But the soul that eats of the flesh of the sacrifice of peace offerings that belong to the Lord, having his impurity upon him, shall be cut off\" (Leviticus 7:20). And were the peace offerings not included in all the holy things? For it is written in the section \"Emor\": \"Say to them: throughout your generations, whoever of all your seed approaches,\" etc., \"having his impurity upon him, shall be cut off\" (Leviticus 22:3). And we expound that this \"who approaches\" is \"who eats,\" for with touching we do not find <i>karet</i>; and the Torah wrote it in the expression \"approaches\" to say that one is not liable for it because of impurity until it is fit to be offered. And why did the peace offerings go out of the general category? Only to teach about the whole general category: just as peace offerings are holy things of the altar, so too all holy things of the altar. And now it is difficult for Rabbi Yoḥanan, who says that <i>karet</i> for his sister went out to divide: if so, let us say so also with peace offerings; since they went out to teach about the general category, let them teach about the general category also regarding division, and let the prohibitions divide for all the holy things regarding impurity, so that if he ate them in impurity in error he is liable for each and every one.",
+   "note": "Eating sacrificial meat while ritually impure is punished with <i>karet</i>. The Torah states it once in a general form for \"all the holy things\" (Leviticus 22:3) and once specifically for peace offerings (Leviticus 7:20–21). The Sages explain the general verse's \"approaches\" as \"eats,\" since mere touching carries no <i>karet</i>. They also infer that the liability begins only once the offering has become fit, that is, after its blood has been sprinkled and the parts for the altar are permitted (Zevaḥim 4:5; Me'ilah 2). The peace offering is singled out to define the category: the rule covers \"holy things of the altar,\" not property dedicated to Temple upkeep. If singling it out also served to divide, someone who in one lapse ate several kinds of sacrificial meat while impure would owe a separate sin offering for each."
+  },
+  "7:2:15:14": {
+   "he": "<b>אמר ליה רבי זעירא לצורך יצאו למעט את קדשי בדק הבית שלא יהיו חייבין עליהן משום פיגול ונותר וטמא.</b> כך היא בסנהדרין שם ותיבת ומעילה הנדפס כאן ט\"ס הוא. וכדאמרינן לעיל דדבר שיצא לצורך אינו מלמד על הכלל לחלק:",
+   "h": "9b50e04a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ze'ira said to him: they went out for a need, to exclude holy things of Temple maintenance, that one should not be liable for them because of <i>piggul</i>, <i>notar</i> and impurity.</b> – So it is in Sanhedrin there; and the word \"and misappropriation\" printed here is a scribal error. And as we said above, a thing that went out for a need does not teach about the general category to divide.",
+   "note": "Holy things of Temple maintenance (<i>kodshei bedek ha-bayit</i>) are property dedicated to the upkeep of the sanctuary: money, building materials, vessels or animals assigned to the Temple treasury rather than to the altar. The three severe prohibitions of the sacrificial order apply only to offerings of the altar. <i>Piggul</i> is an offering spoiled by an intention to eat it outside its time, <i>notar</i> is meat left over beyond its time, and impurity is eating while impure. Temple-maintenance property is protected by the law of misappropriation (<i>me'ilah</i>) instead. This is why Pnei Moshe calls the word \"and misappropriation\" in the printed text a scribal error: misappropriation does apply to Temple-maintenance property, and the parallel in Sanhedrin omits the word. The peace offering was singled out precisely to draw this boundary, so it \"went out for a need.\""
+  },
+  "7:2:15:15": {
+   "he": "<b>ולא מתניתא היא.</b> סיומא דמילתא דר' זעירא הוא להשיב לשמואל בר אבא חדא דלצורך יצאו ועוד וכי לא מתני' היא דשמעינן בהדיא אין חילוק חטאות באוכל מהרבה קדשים בטומאת הגוף דאנן בריש פ\"ד דמעילה קדשי מזבח מצטרפין זה וכו' וטמא משא\"כ בקדשי בדק הבית מכיון שהן מצטרפין אינן חולקין. הכי איתא בסנהדרין. כלומר ואי ס\"ד דיש חילוק חטאות ביניהן א\"כ לא היה להן להצטרף זה עם זה אלא דמכיון שהן מצטרפין אינן חולקין:",
+   "h": "c60e5d47",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>And is it not a Mishnah?</b> – It is the end of Rabbi Ze'ira's statement, to answer Shmuel bar Abba, first, that they went out for a need; and further, is it not a Mishnah, from which we learn explicitly that there is no division of sin offerings for one who eats from many holy things in bodily impurity? For we learned at the beginning of chapter four of Me'ilah: \"Holy things of the altar combine with one another,\" etc., \"and for impurity\"; which is not so with holy things of Temple maintenance. Since they combine, they do not divide. So it is in Sanhedrin. That is, if it occurred to you that there is a division of sin offerings between them, then they should not have combined with one another; but since they combine, they do not divide.",
+   "note": "Mishnah Me'ilah 4:1 teaches that all holy things of the altar combine with one another toward the minimum measure, an olive's bulk, for liability for <i>piggul</i>, <i>notar</i> and eating in impurity. So half an olive of a sin offering and half an olive of a peace offering together make one liable. Pnei Moshe draws the logical consequence: what combines into one measure cannot at the same time count as separate transgressions for separate sin offerings. For the priests who ate sacrificial meat in the courtyard and in Jerusalem, this meant the various offerings were treated as one category of \"holy things\" with respect to impurity."
+  },
+  "7:2:15:16": {
+   "he": "<b>ולפי הגי' חולקין יש לפרש בתמיה דאם הך מצטרפין איך חולקין.</b> ותיבות אמר ליה הכתוב כאן מיותר הוא וכן ל\"ג לה בסנהדרין:",
+   "h": "294b2cf2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And according to the reading \"they divide,\" one must explain it in wonder: if they combine, how can they divide?</b> – And the words \"he said to him\" written here are superfluous, and likewise we do not read them in Sanhedrin.",
+   "note": ""
+  },
+  "7:2:15:17": {
+   "he": "<b>א\"ר חנינא וכיני ויחלוקו ולא יצטרפו.</b> כלומר מאי ראיה ממתני' דהתם להשיב לשמואל בר אבא דכן הוא מקשה דלר' יוחנן יחלוקו ולא יצטרפו והיא גופה קשיא אלא מדקתני דמצטרפין ש\"מ דאינן חולקין ודלא כר' יוחנן:",
+   "h": "ddac4fad",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥanina said: and so – \"let them divide and not combine.\"</b> – That is, what proof is there from the Mishnah there to answer Shmuel bar Abba? For this is what he objects: according to Rabbi Yoḥanan let them divide and not combine, and that [Mishnah] itself is difficult. Rather, since it teaches that they combine, we learn from it that they do not divide, and not like Rabbi Yoḥanan.",
+   "note": ""
+  },
+  "7:2:16:1": {
+   "he": "<b>כלל בעשה ופרט בלא תעשה.</b> מקום שאתה מוצא שהכלל נאמר בעשה ופרט הכתוב את הפרט בלא תעשה כדלקמן פליגי בה אם אמרינן בכה\"ג. כלל ופרט הוא כדמפרש ואזיל ולענין מאי:",
+   "h": "13e4f75f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A general category in a positive commandment and a specification in a negative commandment.</b> – A place where you find that the general category is stated in a positive commandment and Scripture specified the specification in a negative commandment, as follows: they disagree about it whether we say in such a case \"it is a general category and a specification,\" as he goes on to explain, and for what matter.",
+   "note": ""
+  },
+  "7:2:16:2": {
+   "he": "<b>מילתיה דר' אלעזר אמרה.</b> מדברי ר\"א שמעי' דאית ליה כלל ופרט הוא לענין דדיינינן ליה במדה דבר שיצא מן הכלל ללמד על הכלל כולו דר\"א ס\"ל דלוקין על חרישה בשביעית כדקאמר טעמא דושבתה הארץ כלל היא וכתיב שדך לא תזרע וכרמך לא תזמור והוא פרט ויצאו הזורע והזומר מן הכלל להקיש וללמד על הכלל כולו דעל דבר שהיא עבודה בארץ או באילן לוקין עליהן:",
+   "h": "6e86510f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A statement of Rabbi Elazar says.</b> – From the words of Rabbi Elazar we learn that he holds it is a general category and a specification, as regards judging it with the rule of \"a thing that went out of the general category to teach about the whole general category.\" For Rabbi Elazar holds that one is lashed for ploughing in the Sabbatical year, as he says the reason: \"and the land shall rest\" (Leviticus 25:2) is a general category, and it is written, \"you shall not sow your field nor prune your vineyard\" (Leviticus 25:4), and that is a specification; and sowing and pruning went out of the general category to compare and to teach about the whole general category, that for anything that is work on the land or on a tree one is lashed.",
+   "note": ""
+  },
+  "7:2:16:3": {
+   "he": "<b>מה עבד לה ר' יוחנן.</b> ומ\"ט ס\"ל אין לוקין על החרישה:",
+   "h": "eeb0d2fc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What does Rabbi Yoḥanan do with it?</b> – And what is the reason that he holds one is not lashed for ploughing?",
+   "note": ""
+  },
+  "7:2:16:4": {
+   "he": "<b>שני דברים הן.</b> לא תזרע ולא תזמור ושני דברים שיצאו מן הכלל אמרינן לעיל דאינן חולקין שאין מלמדין על הכלל לענין לחלק. ואכתי לא מסיק לטעמייהו דהכא עד לקמן:",
+   "h": "4a1d0127",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They are two things.</b> – \"You shall not sow\" and \"you shall not prune\"; and two things that went out of the general category, we said above, do not divide, for they do not teach about the general category regarding division. And still he does not conclude their reason here until further on.",
+   "note": ""
+  },
+  "7:2:16:5": {
+   "he": "<b>ולית ליה לר\"א חולקין.</b> כלו' ואם לית ליה להאי מילתא בענין חולקין דאמרי' לעיל שאינן חולקין ואי ס\"ל כתני ר' ישמעאל דלעיל דס\"ל דאף חולקין הן:",
+   "h": "17889391",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And does Rabbi Elazar not hold \"they divide\"?</b> – That is, and if he does not hold this matter in the matter of dividing, that we said above that they do not divide; and if he holds like what Rabbi Yishmael taught above, who holds that they do divide.",
+   "note": ""
+  },
+  "7:2:16:6": {
+   "he": "ובסנהדרין גריס בדברי ר' יוחנן חולקין ובתמיה מיתפרשא ובדברי ר\"א גריס דשואל הש\"ס על דעתי' דר\"א אינן חולקין כלומר אי מודה ר\"א בהא או דפליג גם בזה וס\"ל כר' ישמעאל והיינו הך:",
+   "h": "cdf0d351",
+   "temple": "",
+   "note_required": false,
+   "en": "And in Sanhedrin it reads in the words of Rabbi Yoḥanan \"they divide,\" and it is explained in wonder; and in the words of Rabbi Elazar it reads that the Talmud asks about the opinion of Rabbi Elazar, \"they do not divide\": that is, whether Rabbi Elazar agrees in this or disagrees also in this and holds like Rabbi Yishmael; and that is the same thing.",
+   "note": ""
+  },
+  "7:2:16:7": {
+   "he": "<b>אית ליה.</b> כת\"ק דר' ישמעאל וס\"ל דלחלוק אינן חולקין לענין לחלק אין מלמדין על הכלל הא ללמד לענין להקיש להפרט מלמדין הן:",
+   "h": "8e98c56d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He holds.</b> – Like the first Tanna [disputing] Rabbi Yishmael, and holds that to divide they do not divide – regarding division they do not teach about the general category; but to teach regarding comparison to the specification, they do teach.",
+   "note": ""
+  },
+  "7:2:16:8": {
+   "he": "<b>ולית לר' יוחנן מלמדין.</b> אם לדידיה אפי' בעלמא אין מלמדין אף לענין להקיש להפרט:",
+   "h": "a40d6668",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And does Rabbi Yoḥanan not hold \"they teach\"?</b> – Whether according to him even in general they do not teach, even regarding comparison to the specification.",
+   "note": ""
+  },
+  "7:2:16:9": {
+   "he": "<b>שניא היא.</b> הכא שהכלל הוא בעשה ושבתה הארץ והפרט בלא תעשה ואין עשה מלמד על ל\"ת ואין ל\"ת מלמד על עשה אבל בעלמא אימא לך דס\"ל מלמדין:",
+   "h": "eb8315ea",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is different.</b> – Here, where the general category is in a positive commandment, \"and the land shall rest,\" and the specification in a negative commandment; and a positive commandment does not teach about a negative commandment, and a negative commandment does not teach about a positive commandment. But in general I would say to you that he holds they teach.",
+   "note": ""
+  },
+  "7:2:16:10": {
+   "he": "<b>אמר ר' אלעזר.</b> ובסנהדרין גריס ע\"ד דר' אלעזר וכו' והיינו הך כלומר אמר לך ר\"א וכי עשה מלמד כאן על ל\"ת דבשלמא אם היה הפרט בעשה והכלל בל\"ת שפיר קאמרת דאין העשה דקילא מלמד על ל\"ת דחמירא ואין ל\"ת מלמד על עשה בתמיה דהיאך תאמר כאן שהפרט שהוא בל\"ת דחמירא ולא ילמד על הכלל שהוא בעשה וקילא מיניה:",
+   "h": "e61513f1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Elazar said.</b> – And in Sanhedrin it reads \"according to the opinion of Rabbi Elazar,\" etc., and that is the same thing. That is, Rabbi Elazar would say to you: does a positive commandment teach here about a negative commandment? Granted, if the specification were in a positive commandment and the general category in a negative commandment, you would say well that the positive commandment, which is lighter, does not teach about the negative commandment, which is more severe. But does a negative commandment not teach about a positive commandment? – in wonder. How can you say here that the specification, which is in a negative commandment and is more severe, should not teach about the general category, which is in a positive commandment and lighter than it?",
+   "note": ""
+  },
+  "7:2:16:11": {
+   "he": "<b>על דעתיה דר' יוחנן ניחא וכו'.</b> כלומר לדידיה ודאי ניחא ופשיטא לן דמותר לחפור בשדהו בשביעית בורות שיחין ומערות דאפי' חרישה שהוא לצורך הקרקע ס\"ל דאינה אסורה מן התורה שהרי אין לוקין עליה:",
+   "h": "7f4418d2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to the opinion of Rabbi Yoḥanan it is well, etc.</b> – That is, according to him it is certainly well and obvious to us that it is permitted to dig pits, ditches and caves in his field in the Sabbatical year; for even ploughing, which is for the need of the ground, he holds is not forbidden by the Torah, for one is not lashed for it.",
+   "note": ""
+  },
+  "7:2:16:12": {
+   "he": "<b>ע\"ד דר\"א.</b> אלא לר\"א דקסבר חרישה אסורה מן התורה מהו לחפור בה בורות שיחין ומערות מי אמרי' דלדידי' כל עבודות שבקרקע אסור או דילמא דלמדין אנו מן הפרט דדוקא דומיא דהני שהן עבודה לצורך הקרקע הוא שאסור:",
+   "h": "08f98050",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to the opinion of Rabbi Elazar.</b> – But according to Rabbi Elazar, who holds that ploughing is forbidden by the Torah, what is [the law] about digging pits, ditches and caves in it? Do we say that according to him all work on the ground is forbidden, or perhaps we learn from the specification that specifically what resembles these, which are work for the need of the ground, is forbidden?",
+   "note": ""
+  },
+  "7:2:16:13": {
+   "he": "<b>כשם שאין מלמדין וכו'.</b> כלו' דמהדר הש\"ס וקאמר מאי תיבעי לך אליבא דר\"א אדרבה לדידיה טפי פשיטא לן דמותר דאלו לר' יוחנן איכא למיפרך דכשם שאין מן הפרט לענין איסור דלא קאי בל\"ת על החרישה כך לא ילמדו לענין היתר חפירות בורות דאימא דהקפידה התורה בקרא דושבתה הארץ על כל שהוא עושה בארץ דמיהת עובר בעשה הוא ואפ\"ה אמרת לר\"י דמותר ומכ\"ש לר' אלעזר דכשם שמלמדין לענין איסור כך ילמדו לענין היתר:",
+   "h": "4299601a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Just as they do not teach, etc.</b> – That is, the Talmud replies and says: what is your question according to Rabbi Elazar? On the contrary, according to him it is even more obvious to us that it is permitted. For according to Rabbi Yoḥanan one could object: just as they do not [teach] from the specification regarding prohibition, for there is no negative commandment on ploughing, so they should not teach regarding the permission of digging pits; for one could say that the Torah was particular in the verse \"and the land shall rest\" about everything that one does in the land, for at least he transgresses a positive commandment; and even so you said according to Rabbi Yoḥanan that it is permitted. And all the more so according to Rabbi Elazar: just as they teach regarding prohibition, so they should teach regarding permission.",
+   "note": ""
+  },
+  "7:2:16:14": {
+   "he": "<b>א\"ר בא קרטיגנאה וכו'.</b> ר' בא פליג על הא דקאמר דטעמיה דר' יוחנן דאין לוקין על החרישה משום דהכלל בעשה והפרט בל\"ת דלא הוא אלא דהיינו טעמיה דבהדיא גילתא לנו התורה במקומו דעל שאר עבודות הקרקע בעשה הוא דעובר ואינן בל\"ת דכתיב שש שנים תזרע וכן שש שנים תזמור ומשמע ולא בשביעית וא\"כ הוי ל\"ת הבא מכח עשה וכלל הוא דל\"ת הבא מכח עשה דהוי עשה והאי קרא לגופיה לא איצטריך דהא כתיב שדך לא תזרע וגו' וא\"ת לעבור בעשה ול\"ת להא נמי לא איצטריך דהא כבר כתיב עשה ושבתה הארץ אלא ע\"כ דבא ללמדך שעל שאר עבודות קרקע אינו עובר עליהן אלא בעשה וכן אמר ר' ירמיה עובר בעשה:",
+   "h": "fa0b6123",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ba of Carthage said, etc.</b> – Rabbi Ba disagrees with what was said, that the reason of Rabbi Yoḥanan that one is not lashed for ploughing is that the general category is in a positive commandment and the specification in a negative commandment. It is not so; rather, this is his reason: the Torah revealed to us explicitly in its place that for the other works of the ground one transgresses a positive commandment and they are not under a negative commandment, for it is written, \"Six years you shall sow,\" and likewise \"six years you shall prune\" (Leviticus 25:3), which implies: and not in the seventh. And if so, it is a negative commandment that comes by implication of a positive commandment; and the rule is that a negative commandment that comes by implication of a positive commandment is a positive commandment. And this verse is not needed for itself, for it is written, \"you shall not sow your field,\" etc. And if you say, to transgress a positive and a negative commandment – this too is not needed, for the positive commandment \"and the land shall rest\" is already written. Rather, perforce it comes to teach you that for the other works of the ground one transgresses only a positive commandment. And so Rabbi Yirmeyah said: he transgresses a positive commandment.",
+   "note": ""
+  },
+  "7:2:16:15": {
+   "he": "וגרסי' דברי ר' ירמיה קודם דברי ר' יוסי וכך הוא בכלאים ריש פ\"ח ובסנהדרין שם:",
+   "h": "be0b9d4c",
+   "temple": "",
+   "note_required": false,
+   "en": "And we read the words of Rabbi Yirmeyah before the words of Rabbi Yose; and so it is in Kilayim at the beginning of chapter eight and in Sanhedrin there.",
+   "note": ""
+  },
+  "7:2:16:16": {
+   "he": "<b>ר' יוסי אומר אפי' עשה אין בו.</b> לחרישה ולשאר עבודות הקרקע ואין איסורן אלא מדבריהם:",
+   "h": "0e76bb20",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose says: there is not even a positive commandment in it.</b> – For ploughing and for the other works of the ground; and their prohibition is only rabbinic.",
+   "note": ""
+  },
+  "7:2:16:17": {
+   "he": "<b>וליידא מילה.</b> ואם תאמר לאיזה דבר כתיב ושבתה הארץ לענין ל\"ת שבו המפורש בקרא לא תזרע ולא תזמור ולעבור עליהן בעשה ובל\"ת:",
+   "h": "b3d8c502",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And for what matter?</b> – And if you say: for what matter is \"and the land shall rest\" written? For the matter of the negative commandments in it that are explicit in the verse, \"you shall not sow\" and \"you shall not prune,\" to transgress them with a positive and a negative commandment.",
+   "note": ""
+  },
+  "7:2:17:1": {
+   "he": "<b>יכול יהיו לוקין על התוספות.</b> כך היא הברייתא שנויה ופליגי בה בפירושה דר' יוחנן מפרש לפי שיטתיה דה\"ק יכול יהו לוקין על החרישה בשביעית וקרי לה תוספת לפי שאינה מפורשת בתורה תוספת על המפורש בכתוב הוא ואסיקו לה בברייתא לפטורא:",
+   "h": "3d8ae96c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One might think one is lashed for the additions.</b> – So the baraita is taught, and they disagree about its explanation. Rabbi Yoḥanan explains [it] according to his method, that it says thus: one might think one is lashed for ploughing in the Sabbatical year; and he calls it an \"addition\" because it is not explicit in the Torah, an addition to what is explicit in Scripture; and they concluded it in the baraita as exempt.",
+   "note": ""
+  },
+  "7:2:17:2": {
+   "he": "ור' אלעזר מפרש להאי ברייתא דעל איסור שני פרקים הראשונים שנשנו במסכת שביעית קאי ובתוספת שביעית הוא דאיירי שם ושנו בברייתא דאין לוקין על תוספות שביעית הואיל ואין נלמד מן הכתוב בתורה:",
+   "h": "4ce7694e",
+   "temple": "",
+   "note_required": false,
+   "en": "And Rabbi Elazar explains this baraita as referring to the prohibition of the first two chapters taught in tractate Shevi'it, which speak of the addition to the Sabbatical year; and they taught in the baraita that one is not lashed for the additions to the Sabbatical year, since it is not learned from Scripture in the Torah.",
+   "note": ""
+  },
+  "7:2:17:3": {
+   "he": "<b>אית תניי תני וכו'.</b> כלומר דאית תנא דמדייק האי קרא דשש שנים תזרע ולא בשביעית וללמד דעל שאר עבודות הקרקע אינו עובר אלא בעשה ומסייע לר' יוחנן וכדלעיל ואית תנא דמדייק קרא דשדך לא תזרע וגו' דללמד על הכלל כולו ודוקא בשביעית ולאפוקי תוספת שביעית ומסייע לר\"א:",
+   "h": "afe40f8a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There are Tannaim who teach, etc.</b> – That is, there is a Tanna who infers from this verse, \"Six years you shall sow,\" and not in the seventh, and to teach that for the other works of the ground one transgresses only a positive commandment; and it supports Rabbi Yoḥanan, as above. And there is a Tanna who infers from the verse \"you shall not sow your field,\" etc., that it teaches about the whole general category, and specifically in the Sabbatical year, excluding the addition to the Sabbatical year; and it supports Rabbi Elazar.",
+   "note": ""
+  },
+  "7:2:17:4": {
+   "he": "<b>מתניתא פליגא על ר\"א.</b> ברייתא היא בספרי פ' ראה בקרא דהשמר לך פן תעלה עולותיך וגו' ודריש השמר בל\"ת ופן הוא בל\"ת וכתיב בתריה כי אם במקום אשר יבחר ה' שם תעלה ושם תעשה. ושם תעלה זו העלייה ושם תעשה דרשינן זו שחיטה וזריקה והרי למדין מן הכתוב הזה לעבור עליהן בחוץ בעשה דשם כתיב ולא במקום אחר והוי לאו הבא מכלל עשה ועשה הוא ומדהקישן הכתוב במקרא אחד ללמדינו מה העלייה שהוא בעשה והרי הוא גם בל\"ת דהא כתיב השמר פן תעלה אף שחיטה וזריקה שהן בעשה יהו עוברין עליהן גם כן בל\"ת:",
+   "h": "e1fb341e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A teaching disagrees with Rabbi Elazar.</b> – It is a baraita in the Sifrei, section \"Re'eh,\" on the verse \"Take heed to yourself that you do not offer your burnt offerings,\" etc. (Deuteronomy 12:13). And it expounds \"take heed\" as a negative commandment, and \"lest\" is a negative commandment; and after it is written, \"but in the place which the Lord shall choose … there you shall offer, and there you shall do\" (Deuteronomy 12:14). \"There you shall offer\" – this is offering up; \"and there you shall do\" – we expound: this is slaughtering and sprinkling. And here we learn from this verse to transgress them outside with a positive commandment, for \"there\" is written and not in another place; and it is a negative commandment that comes by implication of a positive commandment, and it is a positive commandment. And since Scripture compared them in one verse, to teach us: just as offering up, which is in a positive commandment, is also under a negative commandment, for it is written, \"take heed … lest you offer,\" so too slaughtering and sprinkling, which are in a positive commandment, one should transgress also with a negative commandment.",
+   "note": "Deuteronomy 12:13–14 forbids bringing burnt offerings \"in every place that you see\" and requires them in \"the place which the Lord shall choose,\" that is, in the Temple. The Sages divide the sacrificial acts outside the sanctuary into two: offering up (<i>ha'alaah</i>, Leviticus 17:8–9) and slaughtering (<i>sheḥitah</i>, Leviticus 17:3–4). Both are punished with <i>karet</i> and both are taught at length in Zevaḥim, chapters 13–14. The baraita in the Sifrei reads \"there you shall offer and there you shall do\" as one comparison. It places slaughtering and sprinkling of the blood outside the Temple under the same negative commandment as offering up. This exclusivity of the one chosen place stood from the building of the Temple in Jerusalem and remains in force after the destruction: no offering may be made anywhere else (Zevaḥim 14:8)."
+  },
+  "7:2:17:5": {
+   "he": "<b>בגין דכתיב.</b> השתא מסיק להקושיא אלא טעמא דבשביל דכתיב האי קרא שם תעלה וגו' והקישן הכתוב הא אילו לא היה כתיב האי קרא להיקישא לא הוה ידעינן שעובר על שחיטה וזריקה בלא תעשה כי אם בעשה ואמאי לא נימא נמי הכא דבא פרט העשה ומלמד על הלא תעשה דמה בהעשה שחיטה וזריקה בכלל אף בהל\"ת כן אלא לאו ש\"מ שאין העשה מלמד על הל\"ת ואין הל\"ת מלמד על העשה וקשיא לר\"א:",
+   "h": "9e695ac6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because it is written.</b> – Now he concludes the difficulty: but the reason is because this verse is written, \"there you shall offer,\" etc., and Scripture compared them; hence if this verse had not been written for the comparison, we would not know that one transgresses slaughtering and sprinkling with a negative commandment, only with a positive commandment. And why should we not say here too that the specification of the positive commandment comes and teaches about the negative commandment: just as in the positive commandment slaughtering and sprinkling are included, so too in the negative commandment? Rather, do we not learn from it that a positive commandment does not teach about a negative commandment and a negative commandment does not teach about a positive commandment? And it is difficult for Rabbi Elazar.",
+   "note": ""
+  },
+  "7:2:17:6": {
+   "he": "<b>מה עבד לה ר' יוחנן.</b> בכלאים שם לא גריס להא כלל דהא לר' יוחנן לא קשיא מידי ול\"ג אלא שלא תאמר וכו' דהאי שינויא לר\"א היא דאיצטריך. ולגי' דהכא וכך היא בסנהדרין אפשר לומר דר' יוחנן אליבא דר\"א הוא דמשני לה הכי:",
+   "h": "5b2d9013",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What does Rabbi Yoḥanan do with it?</b> – In Kilayim there he does not read this at all, for according to Rabbi Yoḥanan there is no difficulty at all; and we read only \"so that you should not say,\" etc., for this answer is needed for Rabbi Elazar. And according to the reading here, and so it is in Sanhedrin, it is possible to say that Rabbi Yoḥanan answers so according to Rabbi Elazar.",
+   "note": ""
+  },
+  "7:2:17:7": {
+   "he": "<b>שלא תאמר וכו'.</b> כלומר ודאי אי לא הוה כתיב האי היקשא שפיר היינו למדין מעשה על הל\"ת והאי קרא להכי הוא דאיצטריך שלא תאמר גבי שחיטה והעלאה כמה דתימר גבי שבת שאם חפר וחרץ ונעץ אינו חייב אלא אחת לפי שכולן מעין מלאכה אחת הן וה\"נ הוי אמינא ודכוותה שחט וזרק והעלה בחוץ אינו חייב אלא אחת לפי שכולן משום העלאה הוא דהזהיר הכתיב כדכתיב בקרא דהשמר לפום כן צריך מימר האי קרא שם תעלה ושם תעשה לחייב על כל אחת ואחת על השחיטה בפני עצמה ועל העלאה בפני עצמה ואזהרה הוא דילפינן מזה על זה ולעולם אימא לך בעלמא שהפרט שהוא בעשה מלמד על הכלל שהוא בלא תעשה:",
+   "h": "80495c5f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So that you should not say, etc.</b> – That is, certainly, had this comparison not been written, we would well learn from the positive commandment about the negative commandment; and this verse is needed for this: so that you should not say regarding slaughtering and offering up as you say regarding Shabbat, that if he dug, ditched and stuck [into the ground] he is liable only once, because all of them are of the type of one labor. And here too I would have said: similarly, [if] he slaughtered, sprinkled and offered up outside, he is liable only once, because Scripture warned about all of them because of offering up, as it is written in the verse \"take heed.\" Accordingly, this verse needs to be said, \"there you shall offer and there you shall do,\" to make liable for each and every one, for the slaughtering by itself and for the offering up by itself. And it is the warning that we learn from one to the other; and in truth I would say to you that in general the specification that is in a positive commandment teaches about the general category that is in a negative commandment.",
+   "note": ""
+  }
+ },
+ "review": {}
+}
