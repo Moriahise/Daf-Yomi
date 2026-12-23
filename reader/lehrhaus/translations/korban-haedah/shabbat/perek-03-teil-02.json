@@ -1,0 +1,867 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 3,
+ "teil": 2,
+ "template": {
+  "stand": "72efa250",
+  "created": "2026-12-23",
+  "halakhot": [
+   "3:3"
+  ],
+  "comments": 105,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "3:3:1:1": {
+   "he": "מתני' <b>אין נותנין ביצה בצד המיחם.</b> קומקומס של נחושת:",
+   "h": "6edd35fb",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One may not put an egg beside the kettle.</b> – A copper kettle.",
+   "note": ""
+  },
+  "3:3:1:2": {
+   "he": "<b>בשביל שתתגלגל.</b> שתצלה קצת עד שתהא מגולגלת:",
+   "h": "f27dadfa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So that it will roll.</b> – That it will be roasted a little until it is rolled.",
+   "note": ""
+  },
+  "3:3:1:3": {
+   "he": "<b>ולא יפקיענה בסודרין.</b> לא ישברנה על סודר שהוחם בחמה כדי שתצלה מחומו של סודר:",
+   "h": "254d8ea5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he may not crack it in cloths.</b> – He may not break it on a cloth that was heated in the sun, so that it is roasted by the heat of the cloth.",
+   "note": ""
+  },
+  "3:3:1:4": {
+   "he": "<b>בחול ובאבק דרכים.</b> שהוחמו מכח החמה:",
+   "h": "37f98a28",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In sand and in the dust of the roads.</b> – That were heated by the force of the sun.",
+   "note": ""
+  },
+  "3:3:1:5": {
+   "he": "<b>והביאו סילון של צונן.</b> מבעוד יום והמים נמשכין ובאין כל השבת לתוך האמה של חמי טבריא:",
+   "h": "03b76702",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they brought a pipe of cold [water].</b> – While it was still day, and the water flows and comes all Shabbat into the channel of the hot springs of Tiberias.",
+   "note": ""
+  },
+  "3:3:1:6": {
+   "he": "<b>אם בשבת.</b> אותן שבאו בשבת:",
+   "h": "4d43534a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If on Shabbat.</b> – Those that came on Shabbat.",
+   "note": ""
+  },
+  "3:3:1:7": {
+   "he": "מתני' <b>המיחם.</b> קומקמין של חמין:",
+   "h": "37d310ff",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>The kettle.</b> – Kettles of hot water.",
+   "note": ""
+  },
+  "3:3:2:1": {
+   "he": "גמ' <b>תמן תנינן.</b> במסכת תרומות פ\"י:",
+   "h": "c3d4a12b",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>There we learned.</b> – In tractate Terumot, chapter ten.",
+   "note": ""
+  },
+  "3:3:2:2": {
+   "he": "<b>תפוח.</b> של תרומה:",
+   "h": "f0ed20c7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>An apple.</b> – Of terumah.",
+   "note": ""
+  },
+  "3:3:2:3": {
+   "he": "<b>שרסקו ונתנו.</b> כשהוא מרוסק לתוך העיסה של חולין וחמצה הואיל ומחמת תרומה נתחמצה העיסה אסורה לזרים:",
+   "h": "1d952a8f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That one crushed and put.</b> – When it is crushed, into the dough of ordinary [grain], and it leavened [it]: since the dough was leavened because of the terumah, it is forbidden to non-priests.",
+   "note": ""
+  },
+  "3:3:2:4": {
+   "he": "<b>ר' יוסי מתיר.</b> דמי פירות אין מחמיצין:",
+   "h": "561c85cd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose permits.</b> – For fruit juice does not leaven.",
+   "note": ""
+  },
+  "3:3:2:5": {
+   "he": "<b>מה פליגון.</b> כי פליגי:",
+   "h": "fea37880",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What do they disagree about?</b> – When do they disagree?",
+   "note": ""
+  },
+  "3:3:2:6": {
+   "he": "<b>במחמץ במימיו.</b> של התפוח הוא דקאמרו רבנן דה\"ל כמים ומחמיצין:",
+   "h": "74bee3f1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With one that leavens with its juice.</b> – Of the apple: it is that which the Rabbis say is like water and leavens.",
+   "note": ""
+  },
+  "3:3:2:7": {
+   "he": "<b>ד\"ה מותר.</b> שאינו מחמץ כלל אלא סרחון הוא:",
+   "h": "625fcf11",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to everyone it is permitted.</b> – For it does not leaven at all, but it is spoilage.",
+   "note": ""
+  },
+  "3:3:2:8": {
+   "he": "<b>כדעתו.</b> לשיטתו:",
+   "h": "2923a646",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to his view.</b> – According to his approach.",
+   "note": ""
+  },
+  "3:3:2:9": {
+   "he": "<b>כמה שהוא אומר התם אין חימוצו ברור.</b> הלכך לא מיקרי חימוץ ושרי:",
+   "h": "26301bc8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Just as he says there, its leavening is not clear.</b> – Therefore it is not called leavening, and it is permitted.",
+   "note": ""
+  },
+  "3:3:2:10": {
+   "he": "<b>כן הוא.</b> סובר כאן במתניתין הואיל ואין תבשיל של סודרין בישול גמור שרי:",
+   "h": "3d4c9a3c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So he.</b> – Holds here in the Mishnah: since cooking in cloths is not complete cooking, it is permitted.",
+   "note": ""
+  },
+  "3:3:3:1": {
+   "he": "<b>בשלא העביר ידו.</b> מן הביצה בשעה שנתנה בסודר הוא דשרי ר' יוסי דכיון שבידו היא לאו תבשיל ברור הוא:",
+   "h": "c97189d4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Where he did not take his hand off.</b> – The egg at the time he put it in the cloth: that Rabbi Yose permits; for since it is in his hand, it is not clear cooking.",
+   "note": ""
+  },
+  "3:3:3:2": {
+   "he": "<b>אבל העביר.</b> ידו ממנה נראה כמבשל ואף ר\"י מודה דאסור:",
+   "h": "0da43981",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But [if] he took off.</b> – His hand from it, it looks like cooking, and even Rabbi Yose agrees that it is forbidden.",
+   "note": ""
+  },
+  "3:3:3:3": {
+   "he": "<b>פגה.</b> תאנה בוסר שטומנין בתבן להתבשל ותבן מוקצה הוא ואסור לטלטלו כגון שהקצהו לבנין:",
+   "h": "13720043",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>An unripe fig.</b> – An unripe fig that one buries in straw to ripen; and straw is <i>muktzeh</i> and it is forbidden to move it, for example where he set it aside for building.",
+   "note": ""
+  },
+  "3:3:3:4": {
+   "he": "<b>וחררה.</b> שהטמינה אתמול בגחלים ועכשיו כבו ומ\"מ מוקצין הן אבל לא כבו לא דמתוך שנהפכי' מכבה את התחתונות ומבעיר את העליונות כדאמרי' לעיל פ' במה מדליקין:",
+   "h": "0443f603",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And a cake.</b> – That he buried yesterday in coals, and now they have gone out; and nevertheless they are <i>muktzeh</i>. But [if] they have not gone out, no; for since they are turned over, he extinguishes the lower ones and kindles the upper ones, as we said above in the chapter \"With what may one light.\"",
+   "note": ""
+  },
+  "3:3:3:5": {
+   "he": "<b>אם היו מקצתן מגולין.</b> דאפי' טלטול מן הצד ליכא שאוחזה במקום המגולה ואין מגביה התבן אלא מקום המגולה:",
+   "h": "c602de93",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If part of them was uncovered.</b> – For there is not even indirect moving, for he holds it at the uncovered place and does not lift the straw, only the uncovered place.",
+   "note": ""
+  },
+  "3:3:3:6": {
+   "he": "<b>בין כך ובין כך.</b> אפי' אינם מגולים:",
+   "h": "02886fd8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Either way.</b> – Even if they are not uncovered.",
+   "note": ""
+  },
+  "3:3:3:7": {
+   "he": "<b>תוחב.</b> התאנה או החררה בשפוד או בסכין דה\"ל טלטול מן הצד ושרי:",
+   "h": "547e8056",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He sticks.</b> – The fig or the cake on a spit or a knife; for it is indirect moving, and it is permitted.",
+   "note": ""
+  },
+  "3:3:3:8": {
+   "he": "<b>קתדרה.</b> מין ספסל:",
+   "h": "ef09623b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A <i>katedra</i>.</b> – A kind of bench.",
+   "note": ""
+  },
+  "3:3:3:9": {
+   "he": "<b>ור\"ש מתיר.</b> כיון שאינו מתכוין לעשות חריץ ודבר שאינו מתכוין שרי א\"כ ה\"ה כאן מותר לתחוב בשפוד כיון דאינו מתכוין:",
+   "h": "0364ebd6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi Shimon permits.</b> – Since he does not intend to make a furrow, and something unintended is permitted; if so, the same applies here: it is permitted to stick it on a spit, since he does not intend.",
+   "note": ""
+  },
+  "3:3:4:1": {
+   "he": "<b>משוקעות בטיט שמותר לטלטלו.</b> שהגומא שבטיט עומדת ואינו מזיז העפר שבצד הגומא ואינו סותם הגומא:",
+   "h": "da1745fb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Sunk in mud, that it is permitted to move it.</b> – For the hole in the mud remains, and he does not move the dirt at the side of the hole and does not close the hole.",
+   "note": ""
+  },
+  "3:3:4:2": {
+   "he": "<b>ודכוותה מותר להחזירו.</b> שאינו כמו חופר גומא שהרי עומדת היא:",
+   "h": "7a44c33f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And similarly it is permitted to return it.</b> – For it is not like digging a hole, since it remains.",
+   "note": ""
+  },
+  "3:3:4:3": {
+   "he": "<b>אף אנן תנינן.</b> במתני' דכלאי' הטומן לפת וצנונות תחת הגפן בזמן שמקצת עליו מגולין אינו חושש לא משום שביעית וכו' וניטלין בשבת משמע אפי' לרבנן דסבירא להו דבר שאינו מתכוין אסור הכא שרי וה\"ד שיהו ניטלין בשבת אפי' לרבנן. אלא במשוקעות בטיט איירי דשרי אפי' לרבנן וכר' אילא:",
+   "h": "9ded46a0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>We too learned.</b> – In the Mishnah of Kilayim: \"One who buries turnips and radishes under the vine, when part of its leaves are uncovered, need not be concerned, neither because of the Sabbatical year,\" etc., \"and they may be taken on Shabbat.\" This implies that even according to the Rabbis, who hold that something unintended is forbidden, here it is permitted. And how is it that they may be taken on Shabbat even according to the Rabbis? Rather it speaks of [where they are] sunk in mud, which is permitted even according to the Rabbis, and like Rabbi Ila.",
+   "note": ""
+  },
+  "3:3:5:1": {
+   "he": "<b>דרבי שמעון היא.</b> מתניתין דכלאים דמתרת בשבת כרבי שמעון אתי' ולא כרבנן וליכא לסייע. לר' אילא:",
+   "h": "06cebbb9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is Rabbi Shimon's.</b> – The Mishnah of Kilayim, which permits on Shabbat, comes like Rabbi Shimon and not like the Rabbis, and there is no support for Rabbi Ila.",
+   "note": ""
+  },
+  "3:3:5:2": {
+   "he": "<b>מתני'.</b> דפ\"ב דביצה מוכחת כן:",
+   "h": "f2ea4b29",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A Mishnah.</b> – Of chapter two of Beitzah proves so.",
+   "note": ""
+  },
+  "3:3:5:3": {
+   "he": "<b>מפני שכובשת.</b> חריץ הנראה בהילוכו לא על ידי חפירה הוא אלא כובשת ודורסת הקרקע ונדוש תחתיה ונעשית מקומו נמוך אבל אינו זז עפר ממקומו ולא הוי מלאכ' דלאו תולדות דחופר הי' הרי שלא הוציא ר\"י במתני' אלא עגלה של קטן מפני שכובשת אבל בור ממש אסור ור' יהודה דמתני' היינו רבנן דרבי שמעון:",
+   "h": "4f0d49e6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because it presses down.</b> – The furrow that is visible as it goes is not through digging; rather it presses and treads the ground, and it is trampled under it and its place becomes low; but it does not move dirt from its place, and it is not a labor, for it is not a derivative of digging. So Rabbi Yehuda in the Mishnah excepted only a child's wagon, because it presses down; but an actual pit is forbidden. And Rabbi Yehuda of the Mishnah is the Rabbis [who disagree with] Rabbi Shimon.",
+   "note": ""
+  },
+  "3:3:5:4": {
+   "he": "<b>והא תנן.</b> במתני' דכלאי' ואינו חושש לא משום שביעית והא ודאי לאו ר' שמעון היא ומדרישא לאו ר' שמעון סיפא נמי לאו ר\"ש:",
+   "h": "153cadc2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But we learned.</b> – In the Mishnah of Kilayim: \"and he need not be concerned because of the Sabbatical year\"; and this is certainly not Rabbi Shimon; and since the first clause is not Rabbi Shimon, the last clause too is not Rabbi Shimon.",
+   "note": ""
+  },
+  "3:3:5:5": {
+   "he": "<b>דפתר לה בשביעית כר' שמעון.</b> דאיך אפשר לפרש כר' שמעון:",
+   "h": "a7b55ab4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For he explains it, regarding the Sabbatical year, like Rabbi Shimon.</b> – How is it possible to explain it like Rabbi Shimon?",
+   "note": ""
+  },
+  "3:3:5:6": {
+   "he": "<b>דרבי שמעון מתיר.</b> דהא ר\"ש מתיר ספיחים בשביעית א\"כ אפי' מכוסים העלים נמי שרי דאם הוסיף אינו אלא ספיחים ושרי:",
+   "h": "cfa59e35",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For Rabbi Shimon permits.</b> – For Rabbi Shimon permits aftergrowths in the Sabbatical year; if so, even if the leaves are covered it is also permitted, for if it grew more, it is only aftergrowth, and it is permitted.",
+   "note": ""
+  },
+  "3:3:5:7": {
+   "he": "<b>ואת אומר הכין.</b> וכי תוכל לומר כן דרבי שמעון אוסר בעלי' מכוסים בשביעית:",
+   "h": "92e5d2a5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And you say so?</b> – And can you say so, that Rabbi Shimon forbids covered leaves in the Sabbatical year?",
+   "note": ""
+  },
+  "3:3:5:8": {
+   "he": "<b>ומשני אף על גב דר' שמעון מתיר ספיחים בשביעית.</b> ליקח אותן מכל אדם שחזקתן שאינן מן המשומר:",
+   "h": "4d3708ba",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: even though Rabbi Shimon permits aftergrowths in the Sabbatical year.</b> – To take them from any person, for their presumption is that they are not from what was guarded.",
+   "note": ""
+  },
+  "3:3:5:9": {
+   "he": "<b>ה\"ג אית ליה משום קדושת שביעית.</b> וה\"פ מודה הוא אם ידוע שהן מן המשומר שנוהג בהן קדושת שביעית ל\"א מודה הוא שצריך לבערן בשביעי' והני כשהן מגולין אינו נוהג בהן קדושת שביעית כלל:",
+   "h": "aaffb216",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"He holds of the holiness of the Sabbatical year.\"</b> – And this is the explanation: he agrees that if it is known that they are from what was guarded, the holiness of the Sabbatical year applies to them. Another version: he agrees that one must remove them in the Sabbatical year. And these, when they are uncovered, the holiness of the Sabbatical year does not apply to them at all.",
+   "note": ""
+  },
+  "3:3:5:10": {
+   "he": "<b>ותנינן.</b> בברייתא עלה מתני' דרבי שמעון:",
+   "h": "ecec796c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And we learned.</b> – In a baraita on it, the Mishnah of Rabbi Shimon.",
+   "note": ""
+  },
+  "3:3:5:11": {
+   "he": "<b>טהרו מלטמא.</b> הטומן לפת וצנונות אם מקצת עליו מגולין הרי הם כנטועים וטהרו מלטמא וכן תנינן בפ\"ד דמעשרות:",
+   "h": "666afbf3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They have become pure from conveying impurity.</b> – One who buries turnips and radishes, if part of its leaves are uncovered, they are like planted ones and have become pure from conveying impurity. And so we learned in chapter four of Ma'asrot.",
+   "note": ""
+  },
+  "3:3:5:12": {
+   "he": "<b>אינו חושש וכו'.</b> אף על גב דלענין טומאה כנטועים הן לענין שביעית כתלושים ואינו חושש לא משום שביעית דבלא\"ה ספיחים הם ולא משום קדושת שביעית א\"נ שביעית נקט ברייתא משום כרוב דמודה רבי שמעון בספיחי כרוב דאסור וכדתנן בפ\"ח דשביעית ל\"א דפריך ותנינן בברייתא דספיחים מטהרים הירקות כאלו נטען ואפ\"ה אינו חושש לא משום שביעית א\"כ ע\"כ דמתני' לאו ר\"ש היא ואיכא סייעתא לדר' אילא:",
+   "h": "766798ee",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He need not be concerned, etc.</b> – Even though regarding impurity they are like planted ones, regarding the Sabbatical year they are like detached ones, and he need not be concerned, neither because of the Sabbatical year – for without this they are aftergrowths – nor because of the holiness of the Sabbatical year. Alternatively, the baraita mentions the Sabbatical year because of cabbage, for Rabbi Shimon agrees that aftergrowths of cabbage are forbidden, as we learned in chapter eight of Shevi'it. Another version: he objects, and we learned in a baraita that aftergrowths make the vegetables pure as if he planted them, and nevertheless he need not be concerned because of the Sabbatical year; if so, perforce the Mishnah is not Rabbi Shimon, and there is support for Rabbi Ila.",
+   "note": ""
+  },
+  "3:3:6:1": {
+   "he": "<b>חמה.</b> לחמם דבר בשמש עצמה:",
+   "h": "1fce127d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The sun.</b> – To heat something in the sun itself.",
+   "note": ""
+  },
+  "3:3:6:2": {
+   "he": "<b>מותרת.</b> דאין דרך בשולו בכך וחמה באור לא מיחלפא דליגזור הא אטו הא:",
+   "h": "b15bf887",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is permitted.</b> – For it is not the way of cooking so, and the sun is not mistaken for fire, that we should decree one on account of the other.",
+   "note": ""
+  },
+  "3:3:6:3": {
+   "he": "<b>תולדת חמה אסורה.</b> תולדת החמה היינו סודר שהוחם בחמה אסור דגזרינן אטו האור דמאן דחזי סבר דתולדת האור נינהו:",
+   "h": "a8ee5e63",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A derivative of the sun is forbidden.</b> – A derivative of the sun is a cloth that was heated in the sun: it is forbidden, for we decree on account of fire, for whoever sees it thinks that they are derivatives of fire.",
+   "note": ""
+  },
+  "3:3:6:4": {
+   "he": "<b>בחול ובאבק דרכים.</b> שהוחמו מכח חמה ואסור לכ\"ע ואפי' לר\"י ורישא בסודרין דמתיר ר\"י טעמא אחרינא אית ביה משום דאין תבשילו ברור מיהו לרבנן דהכא קשיא הא לא הוה אלא תולדה דחמה:",
+   "h": "baa7d49a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In sand and in the dust of the roads.</b> – That were heated by the force of the sun, and it is forbidden according to everyone, even according to Rabbi Yose. And the first clause, regarding cloths, where Rabbi Yose permits, has another reason: because its cooking is not clear. However, according to the Rabbis here it is difficult, for this is only a derivative of the sun.",
+   "note": ""
+  },
+  "3:3:6:5": {
+   "he": "<b>שנייא.</b> שאני התם בחול ובאבק דרכים דאסור לאו משום איסור בישול אלא מפני שהוא עושה חריץ בחול כשנוטל הביצה ממנו:",
+   "h": "70b1b842",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is different.</b> – There it is different, with sand and the dust of the roads, that it is forbidden not because of the prohibition of cooking, but because he makes a furrow in the sand when he takes the egg from it.",
+   "note": ""
+  },
+  "3:3:6:6": {
+   "he": "<b>אלו אמר.</b> במתני' ולא בקמח:",
+   "h": "7e3963b3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If he had said.</b> – In the Mishnah, \"and not in flour.\"",
+   "note": ""
+  },
+  "3:3:6:7": {
+   "he": "<b>יאות.</b> שפיר הוה מקשה דליכא למימר טעם איסורא משום חריץ דבקמח לא שייך חריץ דאינו מתקיים כי דופני הגומא יפלו ולא יוכלו להתקיים משא\"כ בחול ובאבק דרכים שפיר י\"ל דאסור משום חריץ א\"נ דבפירות וקמח לא שייך גומא כ\"כ הר\"ן:",
+   "h": "3e71d0b7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Well.</b> – He would have objected well, for one could not say that the reason for the prohibition is because of a furrow, for with flour a furrow does not apply, since it does not remain, for the walls of the hole will fall and cannot remain. Which is not so with sand and road dust: one can well say that it is forbidden because of a furrow. Alternatively, with produce and flour a hole does not apply. So wrote the Ran.",
+   "note": ""
+  },
+  "3:3:6:8": {
+   "he": "<b>סיד רותח.</b> שרתחו חמה:",
+   "h": "ab1a881b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Hot plaster.</b> – That the sun heated.",
+   "note": ""
+  },
+  "3:3:6:9": {
+   "he": "<b>ע\"ג עפר רותח.</b> מפני שמזיז אבל על גבי סיד רותח אף על גב דתולדה דחמה הוא שרי וקשיא על רבנן דתמן דאסרו:",
+   "h": "d3da5128",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>On hot earth.</b> – Because he moves [it]. But on hot plaster, even though it is a derivative of the sun, it is permitted; and it is difficult for the Rabbis there, who forbade.",
+   "note": ""
+  },
+  "3:3:6:10": {
+   "he": "<b>חולקין על רבן שמעון בן גמליאל.</b> רבנן פליגי על רבן שמעון בן גמליאל והלכתא כוותייהו:",
+   "h": "9c7e923e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They disagree with Rabban Shimon ben Gamliel.</b> – The Rabbis disagree with Rabban Shimon ben Gamliel, and the law is like them.",
+   "note": ""
+  },
+  "3:3:6:11": {
+   "he": "<b>על דעתין דרבנן דתמן ניחא מעשה שעשו אנשי טבריא.</b> בחמי טבריא שה\"ל תולדה דחמה ואסרו חכמים:",
+   "h": "2f84b39b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to the view of the Rabbis there, the incident that the people of Tiberias did is well.</b> – With the hot springs of Tiberias, which are a derivative of the sun, and the Sages forbade.",
+   "note": ""
+  },
+  "3:3:6:12": {
+   "he": "<b>סלקת מתני' וכו'.</b> פסק הלכה כאנשי טבריא וחכמים דאסרו להו טעמא אחרינא הוה להו ומשום גדר אבל הלכה כאנשי טבריא:",
+   "h": "4358e471",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Mishnah comes out, etc.</b> – He rules the law like the people of Tiberias; and the Sages who forbade them had another reason, because of a fence; but the law is like the people of Tiberias.",
+   "note": ""
+  },
+  "3:3:7:1": {
+   "he": "<b>הקמין.</b> הוא החלון שבו יוצא העשן:",
+   "h": "7d5f1a43",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The <i>kamin</i>.</b> – It is the window through which the smoke goes out.",
+   "note": ""
+  },
+  "3:3:7:2": {
+   "he": "<b>להיות ממלאין.</b> את התנור עצים מע\"ש ודולק בשבת:",
+   "h": "8fc504a0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Of filling.</b> – The oven with wood from Sabbath eve, and it burns on Shabbat.",
+   "note": ""
+  },
+  "3:3:7:3": {
+   "he": "<b>ואסרו להן רחיצה.</b> בחמין לגמרי:",
+   "h": "ebb04fda",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they forbade them washing.</b> – In hot water entirely.",
+   "note": ""
+  },
+  "3:3:7:4": {
+   "he": "<b>והתירו להן זיעה.</b> והיינו שהוא עומד או יושב בבית המרחץ ואינו נותן מים על גביו והוא מתחמם ומזיע:",
+   "h": "032eed18",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they permitted them sweating.</b> – And that is that he stands or sits in the bathhouse and does not put water on himself, and he warms himself and sweats.",
+   "note": ""
+  },
+  "3:3:7:5": {
+   "he": "<b>להיות נכנסין ורוחצין.</b> ובחמין שהוחמן מבעוד יום:",
+   "h": "68d137c2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Of entering and washing.</b> – And in hot water that was heated while it was still day.",
+   "note": ""
+  },
+  "3:3:7:6": {
+   "he": "<b>ואסרו להן רחיצה וזיעה.</b> והתירו להן חמי טבריא:",
+   "h": "d4871048",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they forbade them washing and sweating.</b> – And they permitted them the hot springs of Tiberias.",
+   "note": ""
+  },
+  "3:3:7:7": {
+   "he": "<b>אמבטיות.</b> כלים גדולים שנותנים בהם מים לרחוץ בו:",
+   "h": "6379ca2e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Bathtubs.</b> – Large vessels in which they put water to bathe in.",
+   "note": ""
+  },
+  "3:3:7:8": {
+   "he": "<b>אחת של מתוקין.</b> הם מים שנתחממו על האור והיו מחופין בנסרים לשמור חומן:",
+   "h": "3285d8d4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One of sweet [water].</b> – That is water that was heated on the fire and was covered with boards to keep its heat.",
+   "note": ""
+  },
+  "3:3:7:9": {
+   "he": "<b>ואחת של מלוחין.</b> הם חמי טבריא:",
+   "h": "e8f6ade9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one of salty [water].</b> – That is the hot springs of Tiberias.",
+   "note": ""
+  },
+  "3:3:7:10": {
+   "he": "<b>כיון שנתגדרו.</b> ולא פרצו לטבול במרחצאות:",
+   "h": "142d9e05",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Since they were fenced in.</b> – And did not break out to immerse in the bathhouses.",
+   "note": ""
+  },
+  "3:3:7:11": {
+   "he": "<b>הבאת לונטיות.</b> הוא בגד שמסתפגין בו לאחר הרחיצה:",
+   "h": "d7a67b9a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Bringing towels.</b> – It is a cloth with which one dries oneself after bathing.",
+   "note": ""
+  },
+  "3:3:7:12": {
+   "he": "<b>התיר.</b> לאנשי טבריא:",
+   "h": "23dc40c3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He permitted.</b> – To the people of Tiberias.",
+   "note": ""
+  },
+  "3:3:7:13": {
+   "he": "<b>עצה שבים.</b> להיות טומנין פירותיהן בעצה והיא פסולת של קטניות ואע\"פ שלקטו מן השדה בהשכמה והטל עליו אין מכשירין את הפירות דתניא השכים קודם היום להביא פסולת תבואה מן השדה להטמין בו פירות אם לכך נתכוין להשכים שרוצה ונוח לו בטל שעליו והשכים עד שלא ייבש הרי הוא בכי יותן ואם בשביל שלא יבטל ממלאכתו אינו בכי יותן ואנשי טבריא בעלי מלאכה היו וה\"ל כמי שלא יבטל ממלאכתו:",
+   "h": "612b7ff9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The <i>etzah</i> on the sea.</b> – That they may bury their fruits in <i>etzah</i>, which is the residue of legumes; and even though they gathered it from the field early in the morning with the dew on it, it does not make the fruits susceptible. For it is taught: \"One who rose before the day to bring the residue of grain from the field to bury fruits in it – if he intended for this, to rise early because he wants and is pleased with the dew on it, and he rose before it dried, it is [in the category of] 'if [water] is put' (Leviticus 11:38); and if [he rose early] so as not to be idle from his work, it is not 'if it is put.'\" And the people of Tiberias were craftsmen, and it is like one [who rose] so as not to be idle from his work.",
+   "note": ""
+  },
+  "3:3:7:14": {
+   "he": "<b>והתיר להו כצוצרה שבים.</b> להוציא מן ביתו על הנהר שתי קורות ומקרה עליהן והוא שתהא ד' אמות על ד\"א וחוקק באמצעיתו נקב שהוא ד' על ד\"ט וממלא אע\"פ שאין לו מחיצות סביב רואין אותן עשרה טפחים שסביב הנקב לכל צד כאלו הן כפופין למטה והויין לה כעין מחיצה תלויה על המים ואמרי' נמי גוד אחית כאלו יורדין וסותמין עד המים והויין המים שכנגד הנקב רה\"י ובציר מהכי לא סגי דאין מחיצה פחות מעשרה בגובה ולא פחות מד' טפחים חלל שביניהם לכך בעינן שתהא הכצוצרה ד' אמות על ד\"א:",
+   "h": "c4744a77",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he permitted them the balcony over the sea.</b> – To extend from his house over the river two beams and to roof over them; and that it be four cubits by four cubits, and he cuts out in its middle a hole that is four by four handbreadths, and draws [water]. Even though it has no partitions around, we regard the ten handbreadths around the hole on every side as if they were bent downward, and they are like a kind of partition hanging over the water. And we also say \"extend downward\" (<i>gud aḥit</i>), as if they go down and close up to the water, and the water opposite the hole is a private domain. And less than this does not suffice, for there is no partition less than ten in height, nor less than four handbreadths of space between them; therefore we require that the balcony be four cubits by four cubits.",
+   "note": ""
+  },
+  "3:3:7:15": {
+   "he": "<b>הבאת אלונטיות.</b> להביאם בידו אחר הרחיצה ואין חוששין שמא יסחוט:",
+   "h": "d8724af1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Bringing towels.</b> – To bring them in his hand after bathing, and we are not concerned lest he wring them.",
+   "note": ""
+  },
+  "3:3:8:1": {
+   "he": "<b>תמן תנינן.</b> לקמן בפ' חבית:",
+   "h": "cabb634c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – Below in the chapter \"A barrel.\"",
+   "note": ""
+  },
+  "3:3:8:2": {
+   "he": "<b>במערה.</b> מי מקוה מקורה שהוא חם ואין חומו יוצא:",
+   "h": "5703adf1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In a cave.</b> – Water of a covered pool that is warm and its heat does not go out.",
+   "note": ""
+  },
+  "3:3:8:3": {
+   "he": "<b>מסתפג אפי' בעשר אלונטיות ולא יביאם בידו.</b> וסתמא קתני משמע ככ\"ע אתיא מתני' וקשיא למ\"ד דחנניא התיר להבי' אלונטיות בידו:",
+   "h": "2f5201b9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He dries himself even with ten towels, and should not bring them in his hand.</b> – And it is taught without qualification, implying that the Mishnah comes according to everyone; and it is difficult for the one who says that Ḥananya permitted bringing towels in his hand.",
+   "note": ""
+  },
+  "3:3:8:4": {
+   "he": "<b>מה יעביד וכו'.</b> מה יעשה התלמיד הזה שמקשה ממתני' שגמר משניות ולא למד גמרא ולא שימוש ת\"ח כלומר שלא שימש כל צרכו דלא קשיא מידי:",
+   "h": "78a817de",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What will he do, etc.?</b> – What will this student do, who objects from the Mishnah, who completed Mishnayot and did not learn Gemara nor attend upon Torah scholars? That is, he did not attend as much as needed; for there is no difficulty at all.",
+   "note": ""
+  },
+  "3:3:8:5": {
+   "he": "<b>והדא מתני'.</b> דאסרה הבאת לונטיות ביד נשנית קודם שהתיר ר' חנניא בן עקביא:",
+   "h": "957aff61",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And this Mishnah.</b> – Which forbade bringing towels in the hand was taught before Rabbi Ḥananya ben Akavya permitted.",
+   "note": ""
+  },
+  "3:3:8:6": {
+   "he": "<b>משתטפין.</b> שופכין על כל גופו:",
+   "h": "9ba002e7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rinse.</b> – Pour over the whole body.",
+   "note": ""
+  },
+  "3:3:8:7": {
+   "he": "<b>לא בחמין.</b> שהוחמו מע\"ש:",
+   "h": "d107d155",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not with hot water.</b> – That was heated on Sabbath eve.",
+   "note": ""
+  },
+  "3:3:8:8": {
+   "he": "<b>ודא מתניתא.</b> הך ברייתא שאוסרת שטיפה נשנית קודם שחזרו חכמים להתיר רחיצה בחמי טבריא:",
+   "h": "60a1780a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And this baraita.</b> – This baraita, which forbids rinsing, was taught before the Sages went back to permit bathing in the hot springs of Tiberias.",
+   "note": ""
+  },
+  "3:3:8:9": {
+   "he": "<b>הוא מזלף על עצמו.</b> היינו להשתטף:",
+   "h": "f0409af0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He sprinkles on himself.</b> – That is, to rinse.",
+   "note": ""
+  },
+  "3:3:8:10": {
+   "he": "<b>מפני שמרבה את ההבל.</b> שיוצא מן החמין ונראה כמחמם:",
+   "h": "163336d5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because he increases the steam.</b> – That comes out of the hot water, and he looks like one who heats.",
+   "note": ""
+  },
+  "3:3:8:11": {
+   "he": "<b>ומכבד את הקרקע.</b> פי' שמרביץ את הקרקע שמתוך שהוא מזלף על עצמו המים נופלים ע\"ג קרקע ביתו:",
+   "h": "55b2b102",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he sweeps the floor.</b> – Explanation: that he sprinkles the floor, for since he sprinkles on himself, the water falls on the floor of his house.",
+   "note": ""
+  },
+  "3:3:9:1": {
+   "he": "<b>עאל מיסחי.</b> נכנס לרחוץ עם בא בר ממל במרחץ של בטרים בר יטסס:",
+   "h": "86ce0a0f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He went in to bathe.</b> – He went in to bathe with Ba bar Mamal in the bathhouse of Betarim bar Yatsas.",
+   "note": ""
+  },
+  "3:3:9:2": {
+   "he": "<b>חמא חד בר נש.</b> ראה אחד שהוא מזלף על עצמו ואסר לו כר\"ש בן מנסיא:",
+   "h": "42532a6f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He saw a certain man.</b> – He saw one who was sprinkling on himself and forbade it to him, like Rabbi Shimon ben Menasya.",
+   "note": ""
+  },
+  "3:3:9:3": {
+   "he": "<b>ר' אבהו.</b> אמר לא כך הוה המעשה אלא אחרים היו מזלפין ונפל על ר' בא וא\"ל ר\"א בר' יצחק שאסור לעשות כן וכת\"ק הורה:",
+   "h": "130d09ee",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Abbahu.</b> – Said: the incident was not so; but others were sprinkling, and it fell on Rabbi Ba, and Rabbi Elazar son of Rabbi Yitzḥak said to him that it is forbidden to do so; and he ruled like the first Tanna.",
+   "note": ""
+  },
+  "3:3:9:4": {
+   "he": "<b>והוא אמר.</b> ור' בא בר ממל אמר ליה לר' אחא והרי ר' לוונטי לא אמר דבר כשראה שמזלפין:",
+   "h": "b527d4fa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he said.</b> – And Rabbi Ba bar Mamal said to Rabbi Aḥa: but Rabbi Levanti said nothing when he saw that they were sprinkling.",
+   "note": ""
+  },
+  "3:3:9:5": {
+   "he": "<b>לית אנן צריכין.</b> אין אנו צריכין לחוש לר\"ש בן מנסיא דאוסר דיחידאי הוא וחכמים פליגי עליו אבל שאחרים יזלפו עליו אסור לכ\"ע:",
+   "h": "38f4fee2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>We do not need.</b> – We need not be concerned for Rabbi Shimon ben Menasya, who forbids, for he is an individual and the Sages disagree with him; but that others should sprinkle on him is forbidden according to everyone.",
+   "note": ""
+  },
+  "3:3:10:1": {
+   "he": "<b>עאל מיסח עם ר\"י.</b> נכנס בשבת בחמי טבריא שלא נאסרו כדאמרי' לעיל חזרו והתירו להן חמי טבריא:",
+   "h": "c4a32611",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He went in to bathe with Rabbi Yose.</b> – He went in on Shabbat into the hot springs of Tiberias, which were not forbidden, as we said above, that they went back and permitted them the hot springs of Tiberias.",
+   "note": ""
+  },
+  "3:3:10:2": {
+   "he": "<b>מהו להניח.</b> פך של שמן בתוך העיגול שהמים בתוכו כדי להפשיר השמן לסוך ממנו קודם רחיצה והעיגול כמו בריכה עשוייה בקרקע שהמים נכנסים שם ונאספים:",
+   "h": "f7435d2e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>May one put?</b> – A flask of oil into the basin in which there is water, in order to take the chill off the oil, to anoint with it before bathing. And the basin is like a pool made in the ground, where the water enters and is gathered.",
+   "note": ""
+  },
+  "3:3:10:3": {
+   "he": "<b>הבא גו נטלא.</b> שיטול המים בתוך כלי אחר וה\"ל כלי שני ומותר ליתן בתוכו פך של שמן דכלי שני אינו מבשל דהעיגול חשיב ככלי ראשון שנרתחו שאע\"פ שהעבירו מעל האור מבשל כדתנן האלפס וכו':",
+   "h": "1640d783",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Bring it into a ewer.</b> – That he should take the water into another vessel, and it is a second vessel, and it is permitted to put a flask of oil into it, for a second vessel does not cook. For the basin is considered like a first vessel that boiled, which even though he removed it from the fire, cooks, as we learned: \"The pan,\" etc.",
+   "note": ""
+  },
+  "3:3:11:1": {
+   "he": "<b>ופריך ולא כן.</b> סובר רב דאפי' הלכות המרחץ אסור בבית המרחץ:",
+   "h": "ba680ff8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: and is it not so?</b> – Rav holds that even the laws of the bathhouse are forbidden in the bathhouse.",
+   "note": ""
+  },
+  "3:3:11:2": {
+   "he": "<b>ואסור דאמרית לך.</b> שפסקתי הלכה במקום מטונף אסור לי לעשות כן אלא שאמרתי לך כדי לאפרושך מאיסורא. ל\"א ואסור דאמרתי לך אסור כלו' דהאי אסור דאמרית לך אלו שאלתני על כך במקום המטונף היה אסור לי לאמרו כן פי' הר\"ן והראשון נ\"ל:",
+   "h": "9dd13dc6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the \"forbidden\" that I said to you.</b> – That I ruled a law in a filthy place – it is forbidden for me to do so; but I told you in order to keep you away from a prohibition. Another version: \"and the 'forbidden' that I said to you is forbidden\" – that is, this \"forbidden\" that I said to you, if you had asked me about it in a filthy place, it would have been forbidden for me to say it so. So the Ran explained; and the first seems [correct] to me.",
+   "note": ""
+  },
+  "3:3:11:3": {
+   "he": "<b>אשכח תנא דתני.</b> כרב דאפי' הלכות המרחץ אסורים:",
+   "h": "5584d23b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He found a Tanna who teaches.</b> – Like Rav, that even the laws of the bathhouse are forbidden.",
+   "note": ""
+  },
+  "3:3:12:1": {
+   "he": "<b>מרחיץ כל גופו איברים איברים.</b> כלומר כל גופו מותר לרחוץ אבל לא בבת אחת אלא איברים איברים:",
+   "h": "2b895a9e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He washes his whole body limb by limb.</b> – That is, it is permitted to wash his whole body, but not at once, but limb by limb.",
+   "note": ""
+  },
+  "3:3:12:2": {
+   "he": "<b>הוי רב.</b> הוא דאסר איברים:",
+   "h": "c75bd811",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So it is Rav.</b> – Who forbade [washing] limbs.",
+   "note": ""
+  },
+  "3:3:13:1": {
+   "he": "<b>אבלט וכו'.</b> כלומר וכן אבלט שאל ללוי סריסא:",
+   "h": "e15cbf13",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Avlat, etc.</b> – That is, and likewise Avlat asked Levi the eunuch.",
+   "note": ""
+  },
+  "3:3:13:2": {
+   "he": "<b>לוי סריסא.</b> כך שמו:",
+   "h": "4994b5ac",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Levi the eunuch.</b> – So was his name.",
+   "note": ""
+  },
+  "3:3:13:3": {
+   "he": "<b>מותר לשתות.</b> חמין שהוחמו בי\"ט ולמה אסורין לרחוץ בהן:",
+   "h": "5beaa1a2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is permitted to drink.</b> – Hot water that was heated on a festival day; and why is it forbidden to wash in it?",
+   "note": ""
+  },
+  "3:3:13:4": {
+   "he": "<b>א\"ל ומכי הוא לה כלום.</b> וכי משפיל הוא אשתך בעיניך הלא אף אם יזנה עמה לא לו יהיה הזרע. ל\"א בסריס שאין לו זכרות כלום מיהו היינו טומטום לכן פי' הראשון עיקר:",
+   "h": "6c7be164",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: and does he do anything to her?</b> – Does he lower your wife in your eyes? For even if he were to be intimate with her, the seed would not be his. Another version: [it speaks of] a eunuch who has no male organ at all; however, that is a <i>tumtum</i>; therefore the first explanation is the main one.",
+   "note": ""
+  },
+  "3:3:13:5": {
+   "he": "<b>א\"ל.</b> שלא תרגיל עצמה בפריצות:",
+   "h": "51d43656",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – That she should not accustom herself to licentiousness.",
+   "note": ""
+  },
+  "3:3:13:6": {
+   "he": "<b>א\"ל וה\"נ.</b> לגבי רחיצה חששו חכמים שירגילו עצמם לחמם אף שלא לצורך כלל אבל לשתי' לא חששו דדבר מועט הוא וגם הוא לצורך מזונו משא\"כ ברחיצה:",
+   "h": "641d5b79",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: and so here.</b> – Regarding washing, the Sages were concerned that they will accustom themselves to heat [water] even without any need; but for drinking they were not concerned, for it is a small thing, and it is also for the need of his food, which is not so with washing.",
+   "note": ""
+  },
+  "3:3:13:7": {
+   "he": "<b>אך אשר יאכל לכל נפש וגו'.</b> ורחיצה אינה שוה לכל נפש אלא למפונקים והא דשרי לפניו ידיו ורגליו דזהו שוה לכל נפש:",
+   "h": "0c61c5b2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Only what every soul eats,\" etc. (Exodus 12:16).</b> – And washing is not equal for every soul, but for the pampered; and that he is permitted his face, hands and feet is because this is equal for every soul.",
+   "note": ""
+  },
+  "3:3:14:1": {
+   "he": "<b>הא אם אינו גרוף אסור.</b> מ\"ט מ\"ש מכירה שאינה גרופה דמותר להחזיר:",
+   "h": "f6f8bb74",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But if it is not swept, it is forbidden.</b> – What is the reason? What is the difference from a <i>kirah</i> that is not swept, where it is permitted to return?",
+   "note": ""
+  },
+  "3:3:14:2": {
+   "he": "<b>מפני שהגחלים נוגעת בגופה.</b> דמוליאר היינו כלי שיש לו שני שוליים והתחתון חלל כעין מחתות שלנו ונותנין הגחלים בתחתון ובעליון המים ולא התירו בכירה אא\"כ אינה נוגעת בגחלים כדאמרינן לעיל בריש פרקין דעליה תנן אבל תוכה אסור דהיינו עד ג' או עד מקום שנעשה חריץ:",
+   "h": "4f7499f7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because the coals touch its body.</b> – For a <i>muliar</i> is a vessel that has two bottoms, and the lower one is hollow like our coal-pans; and they put the coals in the lower and the water in the upper. And with a <i>kirah</i> they permitted only if it does not touch the coals, as we said above at the beginning of our chapter, that we learned \"on it,\" but \"into it\" is forbidden, that is, up to three or up to the place where a groove is made.",
+   "note": ""
+  },
+  "3:3:14:3": {
+   "he": "<b>מפני שהרוח נכנס.</b> בתוך המוליאר דרך נקבים והגחלים. בוערים וה\"ל כמבשל בשבת וגזרינן דלמא אתי איהו גופי' לחתויי ואפי' קטומה אסור':",
+   "h": "450f4519",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because the wind enters.</b> – Into the <i>muliar</i> through holes, and the coals burn, and it is like cooking on Shabbat; and we decree lest he himself come to rake; and even banked it is forbidden.",
+   "note": ""
+  },
+  "3:3:14:4": {
+   "he": "<b>מפני שהוא עשוי פרקים פרקים.</b> שהמוליאר נעשה מחתיכות נחושת ומחובר בבדיל ועופרת חיישינן שמא יתן מים בתוכו אף בשבת כדי שלא יתאכל ויותך הדבר המדבקו ע\"י האש:",
+   "h": "f1f60319",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because it is made of sections.</b> – For the <i>muliar</i> is made of pieces of copper joined with tin and lead; we are concerned lest he put water in it even on Shabbat, so that the thing that attaches it should not be consumed and melted by the fire.",
+   "note": ""
+  },
+  "3:3:15:1": {
+   "he": "<b>מפני שהיא מתחממת מכתליה.</b> שאנטיכי היינו כלי שיש לו בית קיבול באמצע לגחלים וסביב לו בית קיבול מים נמצא שהכותלים הם מחממין אותו מכל צד ומתבשל מהרה:",
+   "h": "5f3da468",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because it is heated by its walls.</b> – For an <i>antikhi</i> is a vessel that has a receptacle in the middle for coals, and around it a receptacle for water; it turns out that the walls heat it from every side, and it cooks quickly.",
+   "note": ""
+  },
+  "3:3:15:2": {
+   "he": "<b>ופתוחה.</b> מלמעלה או מלמטה שהחים יוצא ממנה שרי:",
+   "h": "0db1088b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And open.</b> – Above or below, so that the heat goes out of it: it is permitted.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

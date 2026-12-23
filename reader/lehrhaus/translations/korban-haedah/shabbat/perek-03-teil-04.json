@@ -1,0 +1,916 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 3,
+ "teil": 4,
+ "template": {
+  "stand": "7e173a00",
+  "created": "2026-12-23",
+  "halakhot": [
+   "3:7",
+   "3:8"
+  ],
+  "comments": 111,
+  "temple_notes": 7,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "3:7:1:1": {
+   "he": "מתני' <b>מטלטלין נר חדש.</b> שאינו מאוס וחזי לאשתמושי להדיא שלא דלק בו נר מעולם:",
+   "h": "2558b09b",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One may move a new lamp.</b> – For it is not repulsive and is fit to be used directly, since no lamp was ever lit in it.",
+   "note": ""
+  },
+  "3:7:1:2": {
+   "he": "<b>אבל לא ישן.</b> דמוקצה מחמת מיאוס הוא דבנר של חרס עסקינן דמאוס:",
+   "h": "8592a7cd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But not an old one.</b> – For it is <i>muktzeh</i> because of repulsiveness; for we are dealing with an earthenware lamp, which is repulsive.",
+   "note": ""
+  },
+  "3:7:1:3": {
+   "he": "<b>כל הנרות מטלטלין.</b> דלית ליה לר\"ש מוקצה מחמת מיאוס ולא מוקצה מחמת איסור:",
+   "h": "70771a4e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>All lamps may be moved.</b> – For Rabbi Shimon does not hold of <i>muktzeh</i> because of repulsiveness nor of <i>muktzeh</i> because of prohibition.",
+   "note": ""
+  },
+  "3:7:1:4": {
+   "he": "<b>חוץ מן הנר הדולק בשבת.</b> בעוד שהוא דולק דאסור משום דנעשה בסיס לדבר האסור דהיינו שלהבת שבו:",
+   "h": "b0709491",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Except the lamp that is burning on Shabbat.</b> – While it is burning, for it is forbidden because it has become a base for a forbidden thing, that is, the flame in it.",
+   "note": ""
+  },
+  "3:7:2:1": {
+   "he": "גמ' <b>כופין את הסל וכו'.</b> ואי ס\"ד שאסור לטלטלו לאחר שנשתמש בו דבר מוקצה כמו נר היה לנו לאסור לכפותו לפניהם דה\"ל כמבטל כלי מהיכנו וסובר רבי חייא דטעמא דמתני' דישן אסור לפי שכבר נעשה בו פעם אחת בסיס לדבר אסור ל\"א הא גם ר\"ש מודה דנר הדולק אסור וקס\"ד אפילו לאחר שכבה א\"כ גם הסל אסור:",
+   "h": "75b5fb34",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>One may turn the basket over, etc.</b> – And if you assume that it is forbidden to move it after a <i>muktzeh</i> thing has used it, like a lamp, we should forbid turning it over before them, for it is like nullifying a vessel from its readiness. And Rabbi Ḥiyya holds that the reason of the Mishnah, that an old one is forbidden, is because it has already once become a base for a forbidden thing. Another version: Rabbi Shimon too agrees that a burning lamp is forbidden, and he assumed even after it went out; if so, the basket too is forbidden.",
+   "note": ""
+  },
+  "3:7:2:2": {
+   "he": "<b>הדא דר\"י.</b> מתני' דאין מטלטלין נר ישן כר\"י וכופין את הסל כר\"ש דמתיר לטלטל אפילו הנר עצמו לאחר שכבה:",
+   "h": "bc5ae579",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This is Rabbi Yehuda's.</b> – The Mishnah \"one may not move an old lamp\" is like Rabbi Yehuda, and \"one may turn the basket over\" is like Rabbi Shimon, who permits moving even the lamp itself after it went out.",
+   "note": ""
+  },
+  "3:7:3:1": {
+   "he": "<b>חוץ מן הנר הדולק בשבת.</b> פי' שהדליקו בו בשבת ובסמוך פליגי אמוראי בדר\"מ מיהו לכ\"ע אפי' לאחר שכבה אסור לר\"מ:",
+   "h": "3eb88775",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Except the lamp that is burning on Shabbat.</b> – Explanation: in which one lit on Shabbat. And just below Amoraim disagree about [the view of] Rabbi Meir; however, according to everyone, even after it went out it is forbidden according to Rabbi Meir.",
+   "note": ""
+  },
+  "3:7:3:2": {
+   "he": "<b>חוץ מן הנר הדולק בשבת.</b> בעוד שהוא דולק אבל לאחר שכבה שרי:",
+   "h": "888d7949",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Except the lamp that is burning on Shabbat.</b> – While it is burning; but after it went out it is permitted.",
+   "note": ""
+  },
+  "3:7:4:1": {
+   "he": "<b>כל המיוחד לאיסור.</b> שהנר הזה מיוחד להדליק עליו בשבת אסור ואע\"פ שלא הדליק עליו עדיין בשבת:",
+   "h": "9865c63b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whatever is designated for a prohibition.</b> – That this lamp is designated to light on it on Shabbat: it is forbidden, even though one has not yet lit on it on Shabbat.",
+   "note": ""
+  },
+  "3:7:4:2": {
+   "he": "<b>כל שייחדו לאיסור.</b> כגון שהדליק עליו בשבת אסור אפילו לאחר שכבה:",
+   "h": "2d745c68",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whatever he designated for a prohibition.</b> – For example, that he lit on it on Shabbat: it is forbidden even after it went out.",
+   "note": ""
+  },
+  "3:7:4:3": {
+   "he": "<b>ההן ליבנה.</b> הנך לבנים שעומדות לבנין וכי אינן כמיוחדין לאיסור ולמה לא יהיו אסורין לטלטל ש\"מ דר\"י הוא דאמר כל המיוחד וכו':",
+   "h": "07f881a4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This brick.</b> – These bricks that stand for building – are they not like things designated for a prohibition? And why should they not be forbidden to move? We learn from it that it is Rabbi Yoḥanan who said: whatever is designated, etc.",
+   "note": ""
+  },
+  "3:7:4:4": {
+   "he": "<b>הא מיוחד.</b> שלא נעשה בו איסור שרי לטלטל:",
+   "h": "38f5c8a8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But designated.</b> – On which no prohibition was done: it is permitted to move.",
+   "note": ""
+  },
+  "3:7:5:1": {
+   "he": "<b>דתנינן תמן.</b> בכלים פי\"ח:",
+   "h": "e83caa26",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For we learned there.</b> – In Kelim, chapter eighteen.",
+   "note": ""
+  },
+  "3:7:5:2": {
+   "he": "<b>מוכני שלה.</b> גבי שידה דהיינו עגלה שלי עץ מוקפת מחיצות למרכבת אנשים ונשים תנן. שידה עשוייה לכלים ולא לאדם:",
+   "h": "bf94551f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Its <i>mukhni</i>.</b> – Regarding a chest (<i>shidah</i>), which is a wooden wagon surrounded by partitions for carrying men and women, we learned. A chest is made for vessels and not for a person.",
+   "note": ""
+  },
+  "3:7:5:3": {
+   "he": "<b>מוכני שלה.</b> פי' האופן שבה:",
+   "h": "5f0e39bc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Its <i>mukhni</i>.</b> – Explanation: its wheel.",
+   "note": ""
+  },
+  "3:7:5:4": {
+   "he": "<b>בזמן שהיא נשמט'.</b> כעין אופני עגלה שלנו שאדם יכול לסלקו מן העגלה:",
+   "h": "a8e638f1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When it can be detached.</b> – Like the wheels of our wagons, which a person can remove from the wagon.",
+   "note": ""
+  },
+  "3:7:5:5": {
+   "he": "<b>אינו חיבור לה.</b> דחשובה היא כלי לעצמה דאי שידה בת קבולי טומאה היא כגון שאינה מחזקת ארבעים סאה בלח ונטמאה השידה לא נטמאה המוכני ואי לאו בת קבולי טומאה היא ונגעה טומאה במוכני המוכני טמאה לעצמה דלא חשיבה משידה והיא מיטלטלת מליאה ורקנית דיש לה בית קיבול:",
+   "h": "23b5e80c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is not connected to it.</b> – For it is considered a vessel by itself. For if the chest is susceptible to impurity – for example, it does not hold forty <i>se'ah</i> of liquid – and the chest became impure, the <i>mukhni</i> did not become impure. And if it is not susceptible to impurity, and impurity touched the <i>mukhni</i>, the <i>mukhni</i> is impure by itself, for it is not considered part of the chest; and it is moved full and empty, for it has a receptacle.",
+   "note": ""
+  },
+  "3:7:5:6": {
+   "he": "<b>ואינה נמדדת עמה.</b> לענין טומאה כדפרישית דכלי עץ המחזיק מ' סאה בלח שהן כוריים ביבש טהור דכלי עץ איתקש לשק שיהא מיטלטל מלא וריקן וזו אינו מטלטל מלא ותנן במסכת כלים השידה ב\"ה אומרים נמדדת מבחוץ דרואין אותה כאלו עומדת בתוך כלי גדול ואם מחזיק אותו כלי ארבעים סאה טהורה השידה ואע\"פ שהיא אינה מחזקת מ' סאה דקא סבר אף עובי' נמדד עמה והמוכני אינה נמדדת עמה להשלים דרואין כאלו ניטל המוכני ואח\"כ תינתן השידה לתוך הכלי:",
+   "h": "8d9a6f87",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is not measured with it.</b> – Regarding impurity, as I explained; for a wooden vessel that holds forty <i>se'ah</i> of liquid, which is two <i>kor</i> of dry [measure], is pure, for a wooden vessel is compared to a sack, that it should be moved full and empty, and this is not moved full. And we learned in tractate Kelim: \"The chest – Beit Hillel say: it is measured from the outside,\" for we regard it as if it stood inside a large vessel, and if that vessel holds forty <i>se'ah</i>, the chest is pure, even though it itself does not hold forty <i>se'ah</i>, for he holds that its thickness too is measured with it. \"And the <i>mukhni</i> is not measured with it\" to complete [the measure], for we regard it as if the <i>mukhni</i> were removed, and afterwards the chest is put into the vessel.",
+   "note": ""
+  },
+  "3:7:5:7": {
+   "he": "<b>ואינה מצלת עמה באהל המת.</b> דאם השידה מחזקת ארבעים סאה דאינה מקבלת טומאה מצלת באוהל המת והוי אהל לעצמה ולא שנכנס' לבית שהמת בו דא\"כ אין כאן הצלה שהרי הגג מאהיל על הטהרות מלמעלה אלא כגון שנכנסה לבית הקברות ואהל המיטלטל שמיה אוהל ומפסיק כלפי הטומאה והמוכני אם הוא גבוה מדופני השידה והכלי' בולטין מלמעלה מדופני השידה וגובה המוכני מגין עליהם אינו מצילן דמוכני כלי הוא לעצמו ומקבל טומאה ואינו חוצץ בפני הטומאה ל\"א דקיימא השידה באוהל המת ומוקפת צמיד פתיל ואף על גב דכלי עץ אינו מציל בצמיד פתיל היכא דמקבל ארבעים סאה מציל כיון דלא מקבל טומאה:",
+   "h": "5388d5df",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it does not protect with it in the tent of a corpse.</b> – For if the chest holds forty <i>se'ah</i>, so that it does not receive impurity, it protects in the tent of a corpse and is a tent by itself. And [this is] not where it entered a house in which the corpse is, for then there is no protection here, since the roof overshadows the pure things from above; but for example where it entered a graveyard; and a movable tent is called a tent and separates from the impurity. And the <i>mukhni</i>, if it is higher than the walls of the chest, and the vessels protrude above the walls of the chest, and the height of the <i>mukhni</i> shields them – it does not protect them, for the <i>mukhni</i> is a vessel by itself and receives impurity, and does not interpose against the impurity. Another version: where the chest stands in the tent of a corpse and is surrounded by a tight-fitting cover; and even though a wooden vessel does not protect with a tight-fitting cover, where it holds forty <i>se'ah</i> it protects, since it does not receive impurity.",
+   "note": ""
+  },
+  "3:7:5:8": {
+   "he": "<b>ואין גוררין אותה בשבת וכו'.</b> דכשהיא נשמטת היא כלי בפני עצמה אבל כשאינה נשמטת מותר לגוררה אף על פי שיש עליה מעות דכיון שאינם על גבי השידה שהוא עיקר הכלי שרי:",
+   "h": "9fa9a28a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one may not drag it on Shabbat, etc.</b> – For when it can be detached it is a vessel by itself; but when it cannot be detached, it is permitted to drag it even though there are coins on it, for since they are not on the chest, which is the main vessel, it is permitted.",
+   "note": ""
+  },
+  "3:7:5:9": {
+   "he": "<b>היו עליה מעות.</b> בין השמשות:",
+   "h": "c5f99a72",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There were coins on it.</b> – At twilight.",
+   "note": ""
+  },
+  "3:7:5:10": {
+   "he": "<b>ונפלו.</b> בשבת נגררת והרי המוכני מיוחד להניח עליו מעות אפ\"ה שרי:",
+   "h": "a5a6e7d9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they fell.</b> – On Shabbat: it may be dragged. And the <i>mukhni</i> is designated to put coins on it, and nevertheless it is permitted.",
+   "note": ""
+  },
+  "3:7:5:11": {
+   "he": "<b>דר' שמעון היא.</b> ומיהו מעות לא חזו מידי ומודה ר' שמעון בעודן עליו דאסור:",
+   "h": "cdae1ce9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is Rabbi Shimon's.</b> – However, coins are not fit for anything, and Rabbi Shimon agrees that while they are on it, it is forbidden.",
+   "note": ""
+  },
+  "3:7:5:12": {
+   "he": "<b>אמרין.</b> הקשו למה לא מוקמי' ככ\"ע ובשוכח עליו המעות בין השמשות דאפי' ר\"י מודה דמותר:",
+   "h": "20b50af1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They said.</b> – They objected: why do we not establish it according to everyone, and where he forgot the coins on it at twilight, where even Rabbi Yehuda agrees that it is permitted?",
+   "note": ""
+  },
+  "3:7:5:13": {
+   "he": "<b>ומשני לית את יכול.</b> אי אפשר לומר כן:",
+   "h": "519995f1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: you cannot.</b> – It is impossible to say so.",
+   "note": ""
+  },
+  "3:7:5:14": {
+   "he": "<b>דתנינן תמן.</b> בסיפא דמתני' דכלים:",
+   "h": "d00bc1e5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For we learned there.</b> – In the last clause of the Mishnah of Kelim.",
+   "note": ""
+  },
+  "3:7:5:15": {
+   "he": "<b>אית מימר הכי וכו'.</b> וכי אפשר לומר דאיירי בשוכח דהא עדיין המעות בתוכו ושוכח לא מהני לרבנן אלא שמותר לטלטל לאחר שניער מעליו ולמה לא ינער המעות אלא ודאי מתני' כר\"ש:",
+   "h": "b0968057",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Can one say so, etc.?</b> – Is it possible to say that it speaks of where he forgot, when the coins are still in it? And forgetting helps according to the Rabbis only that it is permitted to move it after he has shaken [them] off it; and why should he not shake off the coins? Rather certainly the Mishnah is like Rabbi Shimon.",
+   "note": ""
+  },
+  "3:7:5:16": {
+   "he": "<b>דתנינן.</b> לקמן במכילתין פ' הנוטל:",
+   "h": "50fe1645",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For we learned.</b> – Below in our tractate, chapter \"One may take.\"",
+   "note": ""
+  },
+  "3:7:6:1": {
+   "he": "<b>מטה חבית על צדה.</b> אם צריך ליטול מן היין והאבן נופלת ולא יטלנה בידים מ\"מ מותר לטלטל החבית אע\"ג שהיא מיוחד לאיסור:",
+   "h": "1f535c9b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He tilts the barrel on its side.</b> – If he needs to take some of the wine, and the stone falls; and he should not take it with his hands. Nevertheless it is permitted to move the barrel, even though it is designated for a prohibition.",
+   "note": ""
+  },
+  "3:7:6:2": {
+   "he": "<b>בשוכח.</b> ששכח האבן בין השמשות שלא מדעת:",
+   "h": "4e1bc77e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Where he forgot.</b> – That he forgot the stone at twilight, without intention.",
+   "note": ""
+  },
+  "3:7:6:3": {
+   "he": "<b>ומן דבתרה.</b> פי' וקשיא מן סיפא דהך מתני' היתה בין החביות. ומתיירא שמא תפול האבן על החביות וישברם:",
+   "h": "97fbe6e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And from what follows it.</b> – Explanation: and it is difficult from the last clause of this Mishnah: \"it was among the barrels,\" and he is afraid that the stone will fall on the barrels and break them.",
+   "note": ""
+  },
+  "3:7:6:4": {
+   "he": "<b>מגביה.</b> לחבית כולה ומסלקה מבין החביות ושם מטה על צדה:",
+   "h": "8c817938",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He lifts.</b> – The whole barrel and removes it from among the barrels, and there tilts it on its side.",
+   "note": ""
+  },
+  "3:7:6:5": {
+   "he": "<b>ומשני עוד הוא וכו'.</b> אף סיפא מוקי לה רב בשוכח:",
+   "h": "ef10e7c1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: also, etc.</b> – Rav establishes the last clause too as where he forgot.",
+   "note": ""
+  },
+  "3:7:7:1": {
+   "he": "<b>עלו מאליהן אסור לטלטלן.</b> הרי שהסל מיוחד לכך דאל\"כ אם עלו מאליהן אפי' בעודן עליו יהא מותר לטלטל ואפי' הכי מותר לכפות סל וקשיא למ\"ד כל המיוחד לאיסור אסור ויותר נראה דה\"ג ותני עלה עלו מאיליהן מותר לטלטלו וקשה למ\"ד כל המיוחד לאיסור אסור:",
+   "h": "3530e2b9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If they went up by themselves, it is forbidden to move them.</b> – So the basket is designated for this; for otherwise, if they went up by themselves, even while they are on it, it should be permitted to move it. And nevertheless it is permitted to turn the basket over, and it is difficult for the one who says that whatever is designated for a prohibition is forbidden. And it seems more [correct] that so we read: \"And it is taught on it: if they went up by themselves, it is permitted to move it\"; and it is difficult for the one who says that whatever is designated for a prohibition is forbidden.",
+   "note": ""
+  },
+  "3:7:7:2": {
+   "he": "<b>במאוס.</b> שהיה הסל מאוס לכך מותר לטלטלו וליתנו לפני האפרוחים דה\"ל כגרף של רעי וללישנא בתרא לכך מותר לטלטלו לאחר שירדו אם עלו מאיליהן:",
+   "h": "76571318",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With a repulsive one.</b> – That the basket was repulsive; therefore it is permitted to move it and put it before the chicks, for it is like a chamber pot. And according to the last version, therefore it is permitted to move it after they went down, if they went up by themselves.",
+   "note": ""
+  },
+  "3:7:7:3": {
+   "he": "<b>אפי' סאה אפי' תרקב.</b> מותר לכפות לפני האפרוחים והא סאה ותרקב אינן מאוסין וקשיא למ\"ד כל המיוחד לאיסור אסר ולא משני מידי:",
+   "h": "7aa70d86",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even a <i>se'ah</i>, even a <i>tarkav</i>.</b> – It is permitted to turn [it] over before the chicks; and a <i>se'ah</i> and a <i>tarkav</i> are not repulsive. And it is difficult for the one who says that whatever is designated for a prohibition is forbidden; and he does not answer anything.",
+   "note": ""
+  },
+  "3:7:8:1": {
+   "he": "<b>באטרבולים.</b> שם מקום:",
+   "h": "3a62c548",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In Atrabolis.</b> – The name of a place.",
+   "note": ""
+  },
+  "3:7:8:2": {
+   "he": "<b>במנורה קטנה.</b> שאין לה חוליות:",
+   "h": "6aa13932",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>With a small lampstand (<i>menorah</i>).</b> – That has no sections.",
+   "note": "The household lampstands of the Mishnah were often assembled from sections fitted one into another, which could be taken apart (compare Mishnah Kelim 11:7). The golden Menorah of the Sanctuary was the opposite: Moses was commanded to make it \"of beaten work,\" hammered out of a single talent of pure gold, base, shaft, branches, cups and flowers all of one piece (Exodus 25:31–39). Korban HaEdah explains that the small lampstand which Resh Lakish permits moving is one made in a single piece. A large lampstand of sections is given a fixed place and treated as <i>muktzeh</i>."
+  },
+  "3:7:8:3": {
+   "he": "<b>קומוי ר' חלבו לא מעברין.</b> מלפני רבי חלבו לא העבירו המנורה מעל השלחן בשבת:",
+   "h": "d651a1d3",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Before Rabbi Ḥelbo they did not remove.</b> – From before Rabbi Ḥelbo they did not remove the lampstand from the table on Shabbat.",
+   "note": "In a house of that time the lampstand stood beside or on the table during the Sabbath meal. In the Sanctuary of the Tabernacle and the Temple, the Menorah and the Table of showbread also stood facing each other, the Table on the north side and the Menorah on the south (Exodus 26:35; 40:22–24). They stayed in their places and were not moved during the service. Rabbi Ḥelbo, following Rav and Rabbi Yoḥanan, treated a lampstand in which a lamp had been lit for Shabbat as <i>muktzeh</i>, so it was not removed from the table for the whole day."
+  },
+  "3:7:8:4": {
+   "he": "<b>ר' יסא.</b> אזל גבי ר\"ת ב\"ח בשבת רצה להעביר המנורה מלפניו:",
+   "h": "6e1303c2",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Rabbi Yasa.</b> – Went to Rabbi Tanḥum bar Ḥiyya on Shabbat, and he wanted to remove the lampstand from before him.",
+   "note": "The question whether a lampstand may be carried off on the Sabbath has a background in the Temple vessels. The Menorah of the Tabernacle was moved only when the camp set out: the priests wrapped it and its lamps and tongs in a blue cloth and a covering of taḥash skin, and only then did the Levites of the family of Kohath carry it on a pole (Numbers 4:9–10, 15). The household lampstand is an ordinary vessel, and the Yerushalmi's question is only whether it became <i>muktzeh</i> because a lamp was lit in it on Shabbat."
+  },
+  "3:7:8:5": {
+   "he": "<b>א\"ל בפנינו.</b> בפני אתה רוצה לעשות כן בתמיה שהוא היה תלמיד רבי חלבו:",
+   "h": "20d3fafe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: in our presence?</b> – In my presence you want to do so? In astonishment; for he was a student of Rabbi Ḥelbo.",
+   "note": ""
+  },
+  "3:7:8:6": {
+   "he": "<b>מאן שרי לך.</b> מי התיר לך דהרי רב ור\"י אוסרין ור' יהושע בן לוי ורשב\"ל מתירין הרי שנים כנגד שנים והדבר בספיקו עומד:",
+   "h": "e7a0890e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Who permitted you?</b> – Who permitted you? For Rav and Rabbi Yoḥanan forbid, and Rabbi Yehoshua ben Levi and Rabbi Shimon ben Lakish permit; that is two against two, and the matter stands in its doubt.",
+   "note": ""
+  },
+  "3:7:8:7": {
+   "he": "<b>רלב\"ח.</b> אומר מעשה היה וכו':",
+   "h": "4c64e0ff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Elazar ben Ḥanina.</b> – Says: an incident happened, etc.",
+   "note": ""
+  },
+  "3:7:8:8": {
+   "he": "<b>פומט.</b> כלי מתכות ונר של חרס נתון עליו:",
+   "h": "2dd63b08",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Pomet</i>.</b> – A metal vessel, and an earthenware lamp is placed on it.",
+   "note": ""
+  },
+  "3:7:8:9": {
+   "he": "<b>וטלטלו הפומט מתחת הנר.</b> והנר נשאר עומד ע\"ג השלחן:",
+   "h": "7fc4a008",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they moved the <i>pomet</i> from under the lamp.</b> – And the lamp remained standing on the table.",
+   "note": ""
+  },
+  "3:7:8:10": {
+   "he": "<b>מה אנן קיימין.</b> אליבא דמאן עבדו כן:",
+   "h": "37936cdb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What are we dealing with?</b> – According to whom did they do so?",
+   "note": ""
+  },
+  "3:7:8:11": {
+   "he": "<b>אפי' פומט יהא אסור.</b> דהא כל שהדליקו עליו אוסר ר\"מ:",
+   "h": "1bf0ce8a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even the <i>pomet</i> should be forbidden.</b> – For anything on which one lit, Rabbi Meir forbids.",
+   "note": ""
+  },
+  "3:7:9:1": {
+   "he": "<b>אפי' נר.</b> שהוא של חרס ומאוס מתיר רבי שמעון דלית ליה מוקצה מחמת מיאוס:",
+   "h": "6d3b6bd8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even a lamp.</b> – That is of earthenware and repulsive, Rabbi Shimon permits, for he does not hold of <i>muktzeh</i> because of repulsiveness.",
+   "note": ""
+  },
+  "3:7:9:2": {
+   "he": "<b>נר.</b> של חרס:",
+   "h": "7a90ac7d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A lamp.</b> – Of earthenware.",
+   "note": ""
+  },
+  "3:7:9:3": {
+   "he": "<b>מאוס.</b> ואסור לטלטלו:",
+   "h": "178749c6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Repulsive.</b> – And it is forbidden to move it.",
+   "note": ""
+  },
+  "3:7:9:4": {
+   "he": "<b>לפניו.</b> אם מטה השמן שבנר לפניו הרי הוא מבעיר ואם מטהו לאחריו הרי הוא מכבה:",
+   "h": "c390ddc2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Toward him.</b> – If he tilts the oil in the lamp toward him, he kindles; and if he tilts it behind him, he extinguishes.",
+   "note": ""
+  },
+  "3:7:9:5": {
+   "he": "<b>בכבה.</b> בנר שכבה איירי ברייתא:",
+   "h": "3c7d5240",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Where it went out.</b> – The baraita speaks of a lamp that went out.",
+   "note": ""
+  },
+  "3:7:9:6": {
+   "he": "<b>במה אנן קיימין.</b> האי ברייתא אליבא דמאן:",
+   "h": "d5cd5812",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With what are we dealing?</b> – This baraita, according to whom?",
+   "note": ""
+  },
+  "3:7:9:7": {
+   "he": "<b>אפילו טבלה תהא אסורה.</b> דה\"ל בסיס לדבר האסור:",
+   "h": "1e936af5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even the tray should be forbidden.</b> – For it is a base for a forbidden thing.",
+   "note": ""
+  },
+  "3:7:9:8": {
+   "he": "<b>נר מאוס.</b> נר של חרס לכך אסור לטלטלה לפי שהוא מאוס:",
+   "h": "99ac5029",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A lamp is repulsive.</b> – An earthenware lamp; therefore it is forbidden to move it, because it is repulsive.",
+   "note": ""
+  },
+  "3:7:10:1": {
+   "he": "<b>ה\"ג תני אם התנה עליו מותר.</b> וה\"פ אם התנה על הנר לטלטלו מותר אפי' דלק הנר בשבת:",
+   "h": "bf63c4bc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"It is taught: if he stipulated about it, it is permitted.\"</b> – And this is the explanation: if he stipulated about the lamp to move it, it is permitted, even if the lamp burned on Shabbat.",
+   "note": ""
+  },
+  "3:7:10:2": {
+   "he": "<b>אפי' התנה עליו אסור.</b> דמוקצה מחמת איסור הוא ור\"מ סובר כל המיוחד לאיסור אסור ואין התנאי מועיל בו:",
+   "h": "f2221cfa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even if he stipulated about it, it is forbidden.</b> – For it is <i>muktzeh</i> because of prohibition, and Rabbi Meir holds that whatever is designated for a prohibition is forbidden, and the stipulation does not help with it.",
+   "note": ""
+  },
+  "3:7:10:3": {
+   "he": "<b>ה\"ג דרי\"א נר מאוס.</b> וכיון שהתנה עליו להשתמש בו לאחר שכבה אינו מאוס:",
+   "h": "3392f3ca",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"For Rabbi Yehuda says: a lamp is repulsive.\"</b> – And since he stipulated about it to use it after it went out, it is not repulsive.",
+   "note": ""
+  },
+  "3:7:10:4": {
+   "he": "ל\"ג טבלה אינה מאוסה:",
+   "h": "e4782730",
+   "temple": "",
+   "note_required": false,
+   "en": "We do not read \"a tray is not repulsive.\"",
+   "note": ""
+  },
+  "3:7:10:5": {
+   "he": "<b>מה חמות מימר וכו'.</b> מה ראית לומר דהא דתני ואם התנה עליו מותר כר\"י דלמא כר\"מ נמי אתיא ובתנאי מודה:",
+   "h": "dc7cc121",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What did you see to say, etc.?</b> – What did you see to say that what is taught, \"and if he stipulated about it, it is permitted,\" is like Rabbi Yehuda? Perhaps it also comes like Rabbi Meir, and he agrees in the case of a stipulation.",
+   "note": ""
+  },
+  "3:7:10:6": {
+   "he": "<b>דתני.</b> בסיפא דהך ברייתא דנר שמונח ע\"ג טבלה וכו':",
+   "h": "9454aa1f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For it is taught.</b> – In the last clause of this baraita: \"A lamp that is placed on a tray,\" etc.",
+   "note": ""
+  },
+  "3:7:10:7": {
+   "he": "<b>פתרין ליה.</b> מפרשן הא דמותר לפתוח ולנעול דוקא בשוכח איירי ששכח הנר על הדלת מבע\"י שלא מדעת לכך מותר לטלטל אבל במניח נעשה הדלת כבסיס לדבר האסור ואסור לפתוח ולנעול:",
+   "h": "733a4743",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They explain it.</b> – They explain that what is permitted, to open and close, speaks specifically of where he forgot, that he forgot the lamp on the door while it was still day, without intention; therefore it is permitted to move. But where he put it, the door becomes like a base for a forbidden thing, and it is forbidden to open and close.",
+   "note": ""
+  },
+  "3:7:10:8": {
+   "he": "<b>ומקללין.</b> רב ושמואל על מי שעושה כן לפתוח ולנעול דלת כשהנר עליו דאף ר\"ש מודה דאסור דה\"ל פסיק רישיה:",
+   "h": "6c41ef30",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they curse.</b> – Rav and Shmuel [curse] whoever does so, to open and close a door when the lamp is on it; for even Rabbi Shimon agrees that it is forbidden, for it is an inevitable consequence.",
+   "note": ""
+  },
+  "3:7:11:1": {
+   "he": "<b>לא ר\"מ.</b> וא\"כ אף בשוכח אסור לר\"מ וע\"כ דהך סיפא לאו ר\"מ ה\"ה רישא נמי לאו ר\"מ היא:",
+   "h": "c88dea1f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not Rabbi Meir.</b> – And if so, even where he forgot it is forbidden according to Rabbi Meir; and perforce this last clause is not Rabbi Meir, and likewise the first clause is not Rabbi Meir.",
+   "note": ""
+  },
+  "3:7:11:2": {
+   "he": "<b>ה\"ג הוי מאן תנא אם התנה עליו מותר ר\"י.</b> והיינו כדפרישית לעיל:",
+   "h": "da144377",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"So who taught 'if he stipulated about it, it is permitted'? Rabbi Yehuda.\"</b> – And that is as I explained above.",
+   "note": ""
+  },
+  "3:7:11:3": {
+   "he": "<b>אבל כוס וכו'.</b> בסיפא דהך ברייתא דמייתי לעיל בריש הסוגיא והכי תניא התם ר\"ש אומר כל הנרות מטלטלין חוץ מן הנר הדולק בשבת כבה מותר לטלטלו אבל כוס וקערה ועששית אסור ליגע בהן וכן הוא בבבלי דף מ\"ד:",
+   "h": "b9087c0e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But a cup, etc.</b> – In the last clause of this baraita that he brings above at the beginning of the passage. And so it is taught there: \"Rabbi Shimon says: all lamps may be moved, except the lamp that is burning on Shabbat; if it went out, it is permitted to move it. But a cup, a bowl and a lantern – it is forbidden to touch them.\" And so it is in the Bavli, folio 44.",
+   "note": ""
+  },
+  "3:7:11:4": {
+   "he": "<b>אפי' כר\"ש.</b> הך סיפא אבל כוס וכו' אפי' כר\"ש אתיא ודקשיא דהוא מתיר בנותר השמן לאחר שכבה מ\"מ מודה כאן בכוס וכו' לפי שיש בהן שמן הרבה והוא דולק כל הלילה וכל היום וחיישינן שמא יכבה משא\"כ בנר קטן דלא חשיב ליה גם צריך ליה בלילה ולא גזר שמא יכבה:",
+   "h": "dbcce894",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even like Rabbi Shimon.</b> – This last clause, \"but a cup,\" etc., comes even like Rabbi Shimon. And as for the difficulty, that he permits [the lamp] with the remaining oil after it went out – nevertheless he agrees here with a cup, etc., because there is much oil in them and it burns all night and all day, and we are concerned lest he extinguish it; which is not so with a small lamp, which he does not consider important, and he also needs it at night; and he did not decree lest he extinguish it.",
+   "note": ""
+  },
+  "3:7:11:5": {
+   "he": "<b>ועששית.</b> כום גדול של זכוכית שקורין לנפ\"א:",
+   "h": "04ee0aa8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And a lantern.</b> – A large glass vessel that they call <i>lanpa</i>.",
+   "note": ""
+  },
+  "3:7:11:6": {
+   "he": "<b>ומשתמש בהן.</b> שכלים אלו ראויין לתשמיש אדם או שנהנה משמן שבתוכם:",
+   "h": "1cd96a74",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And uses them.</b> – For these vessels are fit for a person's use, or he benefits from the oil in them.",
+   "note": ""
+  },
+  "3:7:12:1": {
+   "he": "<b>בקדמיתא וכו'.</b> מריש הוה אמינא הא דפליגי בנר שכבה דוקא:",
+   "h": "8dfd15fd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>At first, etc.</b> – At the beginning I would say that they disagree specifically about a lamp that went out.",
+   "note": ""
+  },
+  "3:7:12:2": {
+   "he": "<b>בשגררו עכברים.</b> את הפתילה ממנו שאין הפתילה בתוך הנר:",
+   "h": "8725865f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Where mice dragged off.</b> – The wick from it, so that the wick is not in the lamp.",
+   "note": ""
+  },
+  "3:7:12:3": {
+   "he": "<b>באפוצה.</b> וגם הנר סתום מכל צד שראוי לתשמיש דבלא\"ה אסור לטלטלו שתשמישו לאיסור ל\"א או באפוצה שהפתילה דחוקה בתוך הנר וסותמת הנקב שבנר וה\"ל הפתילה כלי לעצמו דאי לאו הכי ה\"ל בסיס לדבר אסור וכן תירוץ בבבלי ר\"פ נוטל ד' קמ\"ב ולשון זה עיקר:",
+   "h": "fcb121d4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With a crumbled one.</b> – And also the lamp is closed on every side, so that it is fit for use; for without this it is forbidden to move it, since its use is for a forbidden thing. Another version: or \"with a pressed one\" – that the wick is pressed inside the lamp and closes the hole in the lamp, and the wick is a vessel by itself; for otherwise it would be a base for a forbidden thing. And so it is answered in the Bavli at the beginning of the chapter \"One may take,\" folio 142; and this version is the main one.",
+   "note": ""
+  },
+  "3:7:12:4": {
+   "he": "<b>אפילו תימא וכו'.</b> השתא מוקמינן אפי' לא גררו וכו' ואינה אפוצה והא דמותר לטלטלו לר\"ש דהא עדיין מונח הפתילה בתוכו והרי הוא בסיס לדבר האסור:",
+   "h": "59c55d98",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even if you say, etc.</b> – Now we establish it even where they did not drag off, etc., and it is not pressed. And how is it permitted to move it according to Rabbi Shimon, since the wick still lies in it and it is a base for a forbidden thing?",
+   "note": ""
+  },
+  "3:7:12:5": {
+   "he": "<b>כשיש בתוכו שמן.</b> ומותר לטלטלו אגב השמן:",
+   "h": "69152547",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When there is oil in it.</b> – And it is permitted to move it by means of the oil.",
+   "note": ""
+  },
+  "3:7:13:1": {
+   "he": "<b>תמן תנינן.</b> לקמן בר\"פ נוטל:",
+   "h": "1f42b917",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – Below at the beginning of the chapter \"One may take.\"",
+   "note": ""
+  },
+  "3:7:13:2": {
+   "he": "<b>האבן והאוכלין בתוכו.</b> דבכלכלה מליאה פירות עסקינן דעיקר נעשית בסיס לפירות הלכך אבן מיטלטלת אגב פירי:",
+   "h": "15e232c6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The stone and the food in it.</b> – For we are dealing with a basket full of fruit, which is mainly a base for the fruit; therefore the stone is moved by means of the fruit.",
+   "note": ""
+  },
+  "3:7:13:3": {
+   "he": "<b>ולא הוינן אמרין כלום.</b> דאפי' אין בה פירות לעולם מותר:",
+   "h": "69b89c94",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And we would not have said anything.</b> – For even if there is no fruit in it, it is always permitted.",
+   "note": ""
+  },
+  "3:7:13:4": {
+   "he": "<b>מליאה גחלים בשבת.</b> ולא היו צריכין לגחלים אלא אגב מחתה דאיכא תורת כלי עליה טלטלה עם הגחלים ש\"מ דלעולם מותר:",
+   "h": "6d18b063",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Full of coals on Shabbat.</b> – And they did not need the coals; but by means of the coal-pan, which has the status of a vessel, he moved it with the coals. We learn from this that it is always permitted.",
+   "note": ""
+  },
+  "3:7:13:5": {
+   "he": "<b>אית לך מימר.</b> וכי אפשר לומר דהגחלים סותמים את הנקב שהרי בערו תחלה וגם א\"א לומר שהיה שמן בתוכו דשמן במחתה מה בעי:",
+   "h": "12b5f973",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Can you say?</b> – Is it possible to say that the coals close the hole, for they burned first? And also it is impossible to say that there was oil in it, for what is oil doing in a coal-pan?",
+   "note": ""
+  },
+  "3:7:13:6": {
+   "he": "אר\"א לעולם בעינן שיהא שמן בתוכה או אפוצה וה\"ה בכלכלה שהיו בה פירות והכא במחתה זו נמי איירי כשהיו קורטין שנשתיירו מן הלבונה דחזיא להריח ואגב לבונה מטלטל המחתה:",
+   "h": "9b4f493d",
+   "temple": "",
+   "note_required": false,
+   "en": "Rabbi Abbahu said: always we require that there be oil in it, or [that it be] pressed; and likewise with a basket that had fruit in it. And here too, with this coal-pan, it speaks of where there were pieces left of the frankincense, which are fit for smelling, and by means of the frankincense he moves the coal-pan.",
+   "note": ""
+  },
+  "3:7:14:1": {
+   "he": "<b>תרכום.</b> מן ארגז של עץ:",
+   "h": "fdbfaf4b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Tarkhos</i>.</b> – A kind of wooden chest.",
+   "note": ""
+  },
+  "3:7:14:2": {
+   "he": "<b>גו סדרא רובא.</b> בבה\"מ הגדול ולא מיחה בידן דהוה מסופק הלכתא כמאן או דסובר כר' אמי:",
+   "h": "95d1544e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the great study house.</b> – In the great study house; and he did not protest against them, for he was in doubt like whom the law is, or he held like Rabbi Ammi.",
+   "note": ""
+  },
+  "3:7:14:3": {
+   "he": "<b>עד ג'.</b> שיש בתרכוס שלשה מעלות זו למעלה מזו דינו ככסא ומותר לטלטלו:",
+   "h": "ae8ae07d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Up to three.</b> – Where the <i>tarkhos</i> has three steps one above the other, its law is like a chair, and it is permitted to move it.",
+   "note": ""
+  },
+  "3:7:14:4": {
+   "he": "<b>ומיכן ואילך.</b> דהיינו יותר משלשה מעלות הרי הוא כסולם ואסר לטלטלו:",
+   "h": "5eb64c66",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And from there on.</b> – That is, more than three steps, it is like a ladder and it is forbidden to move it.",
+   "note": ""
+  },
+  "3:7:14:5": {
+   "he": "<b>מאן דשרי.</b> לטלטל תרכוס כר\"ש אתיא:",
+   "h": "ca95b5d7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The one who permits.</b> – To move a <i>tarkhos</i> comes like Rabbi Shimon.",
+   "note": ""
+  },
+  "3:7:14:6": {
+   "he": "<b>משוקעת בטיט.</b> שמותר לטלטלו שהגומא שבטיט עומדת ואינו מזיז העפר שבצד הגומא ואינו סותם הגומא:",
+   "h": "9e7282fa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Sunk in mud.</b> – That it is permitted to move it, for the hole in the mud remains, and he does not move the dirt at the side of the hole and does not close the hole.",
+   "note": ""
+  },
+  "3:7:14:7": {
+   "he": "<b>ודכוותה מותר להחזירו.</b> שאינו כמו חופר גומא שהרי עומדת היא:",
+   "h": "7a44c33f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And similarly it is permitted to return it.</b> – For it is not like digging a hole, since it remains.",
+   "note": ""
+  },
+  "3:7:14:8": {
+   "he": "<b>אף אנן תנינן.</b> במתני' דפ\"ק דכלאים הטומן לפת וצנונות תחת הגפן בזמן שמקצת עליו מגולין אינו חושש לא משום שביעית וכו' וניטלין בשבת משמע אפילו לרבנן והיכי דמי אלא ודאי במשוקעת בטיט איירי דשרי אפי' לרבנן וכר' אילא:",
+   "h": "63af57fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>We too learned.</b> – In the Mishnah of the first chapter of Kilayim: \"One who buries turnips and radishes under the vine, when part of its leaves are uncovered, need not be concerned, neither because of the Sabbatical year,\" etc., \"and they may be taken on Shabbat.\" This implies even according to the Rabbis. And how is it? Rather certainly it speaks of [where they are] sunk in mud, which is permitted even according to the Rabbis, and like Rabbi Ila.",
+   "note": ""
+  },
+  "3:7:14:9": {
+   "he": "<b>דר\"ש היא.</b> מתני' דכלאים דמותרת ליטול בשבת כר\"ש אתיא ולא כרבנן וליכא לסייע לר' אילא:",
+   "h": "b8ce9ccd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is Rabbi Shimon's.</b> – The Mishnah of Kilayim, which permits taking on Shabbat, comes like Rabbi Shimon and not like the Rabbis, and there is no support for Rabbi Ila.",
+   "note": ""
+  },
+  "3:7:14:10": {
+   "he": "<b>מפני שכובשת.</b> חריץ הנראה בהילוכו לא ע\"י חפירה הוא אלא כובשת ודורסת הקרקע ונדוש תחתיה ונעשה מקומה נמוך אבל אינו זז עפר ממקומו הרי שלא הוציא ר\"י במתני' אלא עגלה של קטן ולא כסא שמשוקע בטיט:",
+   "h": "38a327e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because it presses down.</b> – The furrow that is visible as it goes is not through digging, but it presses and treads the ground, and it is trampled under it and its place becomes low; but it does not move dirt from its place. So Rabbi Yehuda in the Mishnah excepted only a child's wagon, and not a chair that is sunk in mud.",
+   "note": ""
+  },
+  "3:7:15:1": {
+   "he": "<b>לענין שבת איתאמ'.</b> הא דאמרי' עד ג' ככסא כדפרישית:",
+   "h": "254b81e4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was said regarding Shabbat.</b> – What we say, \"up to three, like a chair,\" as I explained.",
+   "note": ""
+  },
+  "3:7:15:2": {
+   "he": "<b>לענין חזק' איתאמ'.</b> דעד ג' לא הוה חזקה לסולם יותר מכן הוה חזקה לסולם:",
+   "h": "9627ae7f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was said regarding presumption [of ownership].</b> – That up to three there is no presumption for the ladder; more than that, there is a presumption for the ladder.",
+   "note": ""
+  },
+  "3:7:15:3": {
+   "he": "<b>לענין טומאה איתאמרת.</b> דעד ג' הרי הוא ככסא ומקבל טומאה במדרס הזב:",
+   "h": "de979c7c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was said regarding impurity.</b> – That up to three it is like a chair and receives impurity by the treading of a <i>zav</i>.",
+   "note": ""
+  },
+  "3:7:15:4": {
+   "he": "<b>מנורה קטנה.</b> אבל גדולה לא מפני שאדם קובע לה מקום מפני כובדה:",
+   "h": "02637cee",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>A small lampstand.</b> – But not a large one, because a person fixes a place for it because of its weight.",
+   "note": "A heavy lampstand that stays in one place in the house is treated like a fixture and is <i>muktzeh</i>. Its model is the golden Menorah of the Sanctuary, which was made from a full talent of gold (Exodus 25:39) and had a fixed place on the south side of the Holy, opposite the Table (Exodus 26:35). In the Second Temple a stone with three steps stood before it, on which the priest climbed to trim and light its lamps (Mishnah Tamid 3:9). A small lampstand, by contrast, is carried about the house and keeps the status of an ordinary vessel."
+  },
+  "3:7:15:5": {
+   "he": "<b>ופריך ולא כלי הוא.</b> המנורה ופשיטא שמותר לטלטלו שהרי כל הכלים שבבית מוכנין הם:",
+   "h": "c4000834",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>And he objects: is it not a vessel?</b> – The lampstand; and it is obvious that it is permitted to move it, for all the vessels in the house are prepared.",
+   "note": "The objection rests on the rule that every vessel in the house is \"prepared\" for use on Shabbat, so why should a lampstand need a special ruling? The vessels of the Sanctuary were different: Moses anointed the Tabernacle and all its vessels, and from then on they were holy and set apart for the service alone (Exodus 40:9–10; Numbers 7:1). The household lampstand has no such status. The Yerushalmi therefore looks for a special circumstance that might make it <i>muktzeh</i>, as explained next."
+  },
+  "3:7:15:6": {
+   "he": "<b>תיפתר.</b> דברי ר\"י:",
+   "h": "f0071dc1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Resolve.</b> – The words of Rabbi Yoḥanan.",
+   "note": ""
+  },
+  "3:7:15:7": {
+   "he": "<b>שלקחה.</b> להמנורה לסחורה למכרה ולא לשמש בה בתוך ביתו:",
+   "h": "6c557fad",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>That he took it.</b> – The lampstand, as merchandise, to sell it, and not to use it in his house.",
+   "note": "A lampstand that a merchant keeps for sale is usually <i>muktzeh</i>, since he does not want it used. Rabbi Yoḥanan teaches that a small lampstand is permitted even then, because its owner has it in mind for use. Craftsmen who made such lampstands had to remember the rule that one may not make a copy of the Temple Menorah with seven branches for ordinary use. The Sages derived from Exodus 20:20, \"you shall not make with Me,\" that the forms of the Sanctuary may not be reproduced exactly (Bavli Rosh Hashanah 24a; Avodah Zarah 43a)."
+  },
+  "3:7:15:8": {
+   "he": "<b>או שבאת.</b> המנורה בתוך ביתו ע\"ש עם חשיכה ולא היתה מבע\"י:",
+   "h": "b313a29c",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Or that it came.</b> – The lampstand into his house on Sabbath eve close to dark, and it was not there while it was still day.",
+   "note": "The case is a lampstand that reached the house only as the Sabbath was beginning, when the Sabbath lamps are lit. In the Sanctuary too the lighting took place at dusk: \"when Aaron lights the lamps at twilight, he shall burn incense\" (Exodus 30:8), and the lamps burned \"from evening to morning before the Lord\" (Exodus 27:21). Rabbi Yoḥanan rules that a small lampstand that arrived only at dusk is not <i>muktzeh</i>, because it is from the start the kind of vessel a person intends to use."
+  },
+  "3:7:15:9": {
+   "he": "<b>ולא ש\"מ כלום.</b> שמותר לטלטלו לכך איצטריך דר\"י:",
+   "h": "682793da",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And nothing is learned from it.</b> – That it is permitted to move it; therefore that of Rabbi Yoḥanan was needed.",
+   "note": ""
+  },
+  "3:8:1:1": {
+   "he": "מתני' <b>לקבל ניצוצות.</b> מפרש בגמ' טעמא מאי:",
+   "h": "ab79a6cd",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>To catch sparks.</b> – The Gemara explains what the reason is.",
+   "note": ""
+  },
+  "3:8:1:2": {
+   "he": "<b>ולא יתן לתוכו מים מפני שהוא מכבה.</b> ואי שרית ליה מע\"ש אתי למעבד הכי בשבת והא דלא חיישי' הכי בשאר דברים כגון מצודות חיה ועוף ודומיהן שאני הכא כיון דממילא הוא לא חשיבא להו מלאכה:",
+   "h": "ac7017ed",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he should not put water into it, because he extinguishes.</b> – And if you permit it to him on Sabbath eve, he will come to do so on Shabbat. And that we are not so concerned with other things, such as traps for animals and birds and the like – here it is different: since it happens by itself, they do not consider it a labor.",
+   "note": ""
+  },
+  "3:8:2:1": {
+   "he": "גמ' <b>ה\"ג הכא אמר נותנין כלי וכו' והכא את אמר אין נותנין.</b> וקשיין אהדדי מ\"ש שמן מ\"ש ניצוצות:",
+   "h": "ca35ad7a",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>So we read: \"Here it says one may put a vessel, etc., and here you say one may not put.\"</b> – And they contradict each other: what is different about oil, what is different about sparks?",
+   "note": ""
+  },
+  "3:8:2:2": {
+   "he": "<b>ומשני כאן שיש לו צורך בשמן.</b> ואי אפשר לנערו מהכלי נמצא שמתבטל מהיכנו:",
+   "h": "365cd8c9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: here, where he has a need for the oil.</b> – And it is impossible to shake it out of the vessel; it turns out that it is nullified from its readiness.",
+   "note": ""
+  },
+  "3:8:2:3": {
+   "he": "<b>וכאן אין לו צורך בניצוצות.</b> שיכול לנערן מן הכלי ולא מבטלו מהיכנו:",
+   "h": "3759d1dc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And here he has no need for the sparks.</b> – For he can shake them out of the vessel, and he does not nullify it from its readiness.",
+   "note": ""
+  },
+  "3:8:3:1": {
+   "he": "<b>דר\"י היא.</b> בפ' כל כתבי הקודש תני עושה מחיצה בכל הכלים בין מלאים בין ריקנים בשביל שלא תעבור הדליקה ר\"י אוסר בכלי חרס חדשים מלאין מים שאין יכולים לקבל האור והן מתבקעין ומכבין הדליקה הרי דס\"ל גרם כיבוי אסור:",
+   "h": "bedf93df",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is Rabbi Yose's.</b> – In the chapter \"All the holy writings\" it is taught: \"One makes a partition with all vessels, whether full or empty, so that the fire should not pass. Rabbi Yose forbids with new earthenware vessels full of water, which cannot receive the fire, and they burst and extinguish the fire.\" So he holds that causing extinguishing is forbidden.",
+   "note": ""
+  },
+  "3:8:3:2": {
+   "he": "<b>ה\"ג אר\"י הוינן וכו' מה פליגון רבי יוסי ורבנן.</b> וה\"פ סברוהו למימר הא דפליגו ר\"י ורבנן בפ' כל כתבי:",
+   "h": "5401d852",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Rabbi Yose said: we would [think to say], etc., what do Rabbi Yose and the Rabbis disagree about?\"</b> – And this is the explanation: they thought to say that what Rabbi Yose and the Rabbis disagree about in the chapter \"All the writings\" –",
+   "note": ""
+  },
+  "3:8:3:3": {
+   "he": "<b>בשעשה מחיצה מכלים.</b> שיש בתוכן מים שאינו מכבה עד שיבקעו הכלים:",
+   "h": "40db2bd6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Where he made a partition of vessels.</b> – That have water in them, which does not extinguish until the vessels burst.",
+   "note": ""
+  },
+  "3:8:3:4": {
+   "he": "<b>אבל עם עשה מחיצה של מים.</b> כגון מחיצות שלג וברד דכ\"ע לא פליגו דאסור:",
+   "h": "43235676",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But if he made a partition of water.</b> – For example, partitions of snow and hail, everyone agrees that it is forbidden.",
+   "note": ""
+  },
+  "3:8:3:5": {
+   "he": "<b>מן מה דמר.</b> מהא דאר\"ש וכו':",
+   "h": "5b05d12c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From what was said.</b> – From what Rabbi Shmuel said, etc.",
+   "note": ""
+  },
+  "3:8:3:6": {
+   "he": "<b>הדא אמרה.</b> מכאן מוכח אפי' עשה מחיצה של מים מחלוקת דהא כשנותנין כלי של מים לקבל ניצוצות למחיצה של מים דמי ואפ\"ה מוקם לה כר\"י ולא כרבנן:",
+   "h": "f1ba87a4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This says.</b> – From here it is proven that even where he made a partition of water there is a dispute; for when one puts a vessel of water to catch sparks, it is like a partition of water, and nevertheless he establishes it like Rabbi Yose and not like the Rabbis.",
+   "note": ""
+  },
+  "3:8:3:7": {
+   "he": "הדרן עלך פרק כירה",
+   "h": "1b855ec2",
+   "temple": "",
+   "note_required": false,
+   "en": "We shall return to you, chapter \"A <i>kirah</i>.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}

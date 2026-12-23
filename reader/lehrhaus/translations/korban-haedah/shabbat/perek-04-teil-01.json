@@ -1,0 +1,611 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 4,
+ "teil": 1,
+ "template": {
+  "stand": "6559c824",
+  "created": "2026-12-23",
+  "halakhot": [
+   "4:1"
+  ],
+  "comments": 73,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "4:1:1:1": {
+   "he": "מתני' <b>במה טומנין.</b> הבא לסלק קדרה מע\"ג הכירה ולטומנה בדבר אחר ואמרו חכמים אין טומנין בדבר המוסיף הבל אלא בדבר המעמיד הבל מה הוא הדבר המוסיף ואסר:",
+   "h": "c67e360b",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>With what may one cover up?</b> – One who comes to remove a pot from the <i>kirah</i> and to cover it up in something else. And the Sages said that one may not cover up with something that adds heat, but [only] with something that maintains heat. What is the thing that adds [heat] and is forbidden?",
+   "note": ""
+  },
+  "4:1:1:2": {
+   "he": "<b>גפת.</b> פסולת של בית הבד של שמן או של שומשין שהוא כנוס יחד וחם מאוד:",
+   "h": "d20e6693",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Gefet</i>.</b> – The residue of the press, of oil or of sesame, which is gathered together and very hot.",
+   "note": ""
+  },
+  "4:1:1:3": {
+   "he": "<b>ולא בחול.</b> מפר' בגמ' לחין. יש בהן הבל הרבה יותר מיבשין:",
+   "h": "d1648978",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Nor with sand.</b> – It is explained in the Gemara. Moist ones have much more heat than dry ones.",
+   "note": ""
+  },
+  "4:1:1:4": {
+   "he": "<b>זגין.</b> פסולת של יקב יין:",
+   "h": "d53c530e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Zagin</i>.</b> – The residue of the wine vat.",
+   "note": ""
+  },
+  "4:1:1:5": {
+   "he": "<b>מוכין.</b> כל דבר רך קרוי מוכין כגון צמר גפן ותלישי צמר רך של בהמה וגרירת בגדים בלואים:",
+   "h": "0cbe01a1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Wool waste (<i>mokhin</i>).</b> – Anything soft is called <i>mokhin</i>, such as cotton, and plucked soft wool of an animal, and scrapings of worn-out clothes.",
+   "note": ""
+  },
+  "4:1:2:1": {
+   "he": "גמ' <b>לפי שהדברים הללו.</b> דאוסר במשנתינו לטמון בהם:",
+   "h": "524980f5",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Because these things.</b> – That our Mishnah forbids covering up with.",
+   "note": ""
+  },
+  "4:1:2:2": {
+   "he": "<b>רותחין ומרתיחין.</b> דברים הנטמנים בהם:",
+   "h": "59cb7198",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Are hot and heat.</b> – The things that are covered up in them.",
+   "note": ""
+  },
+  "4:1:2:3": {
+   "he": "<b>והוא נוטלן.</b> וחיישינן שמא יטול אותן מתוכן ויתנם בתוך ידו שיצטננו עד שתנוח הרתיחה:",
+   "h": "e5aa340d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he takes them.</b> – And we are concerned lest he take them out of them and put them in his hand so that they cool, until the boiling subsides.",
+   "note": ""
+  },
+  "4:1:2:4": {
+   "he": "<b>ומחזירן.</b> שכל זמן שלא נתן ע\"ג קרקע מותר להחזיר בדבר שהיה טמון בתוכו א\"נ יחזור ויכסה אותן:",
+   "h": "230a5ce4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he returns them.</b> – For as long as he did not put it on the ground, it is permitted to return [it] into the thing in which it was covered up. Alternatively: he will again cover them.",
+   "note": ""
+  },
+  "4:1:2:5": {
+   "he": "<b>והן מוסיפן רתיחה בשבת.</b> הלכך אסרו חכמים לטמון בהן בע\"ש:",
+   "h": "66cb7871",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they add heat on Shabbat.</b> – Therefore the Sages forbade covering up with them on Sabbath eve.",
+   "note": ""
+  },
+  "4:1:2:6": {
+   "he": "<b>קופה מטה על צידה ונוטל.</b> שמא יטול ואינו יכול להחזיר הרי דעשו חכמים תקנה כדי שיוכל להחזיר ה\"נ עשו חכמים תקנה שלא יטמין בדבר המוסיף הבל כדי שיוכל להחזיר:",
+   "h": "33d53877",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He tilts the basket on its side and takes.</b> – Lest he take and cannot return. So the Sages made an enactment so that he can return; so too the Sages made an enactment that he should not cover up with something that adds heat, so that he can return.",
+   "note": ""
+  },
+  "4:1:2:7": {
+   "he": "<b>ופריך וכרבנן דתמן דאמרין אם היתה יורה.</b> אפי' בדבר המוסיף הבל מותר להחזיר מ\"ט אסרו בדבר המוסיף הבל ל\"א דסברי דביורה אפי' ר\"א בן עזריה מודה דמותר להחזיר למה אסרו בדבר המוסיף הבל:",
+   "h": "ec7fd8db",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: and like the Rabbis there, who say: if it was a cauldron.</b> – Even with something that adds heat it is permitted to return; what is the reason they forbade with something that adds heat? Another version: for they hold that with a cauldron even Rabbi Elazar ben Azaryah agrees that it is permitted to return; why did they forbid with something that adds heat?",
+   "note": ""
+  },
+  "4:1:2:8": {
+   "he": "<b>ותמן תנינן.</b> בס\"פ במה מדליקין:",
+   "h": "5ed25f20",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And there we learned.</b> – At the end of the chapter \"With what may one light.\"",
+   "note": ""
+  },
+  "4:1:2:9": {
+   "he": "<b>הא אם חשיכה אסור לטמון.</b> אפי' בדבר שאינו מוסיף הבל וטעמא מאי כי היכא דמותר להחזיר יהא מותר להטמין בו בתחלה א\"נ כיון שחשיכה ליכא למגזר שסתם קדרות בין השמשות רותחות הן ונחו מבעבוען. וכיון שנחו שוב אינן רותחין:",
+   "h": "d149ebaa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But if it is dark, it is forbidden to cover up.</b> – Even with something that does not add heat. And what is the reason? Just as it is permitted to return, it should be permitted to cover up in it in the first place. Alternatively: since it is dark, there is no [reason] to decree, for ordinary pots at twilight are boiling and have settled from their bubbling; and once they have settled, they no longer boil.",
+   "note": ""
+  },
+  "4:1:2:10": {
+   "he": "<b>מפני ביטל בית המדר'.</b> אסרו לטמון עם חשיכה שכך היה מנהגם לכנוס לבית המדרש ע\"ש עם חשיכה וכן הוא בפ\"ק דסוטה שדרשו בלילי שבת:",
+   "h": "e8bbcf3e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of neglect of the study house.</b> – They forbade covering up close to dark; for such was their custom, to enter the study house on Sabbath eve close to dark. And so it is in the first chapter of Sotah, that they expounded on Sabbath nights.",
+   "note": ""
+  },
+  "4:1:2:11": {
+   "he": "<b>א\"ר בא.</b> לכך אסרו לטמון עם חשיכה:",
+   "h": "01fa72e3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ba said.</b> – Therefore they forbade covering up close to dark.",
+   "note": ""
+  },
+  "4:1:2:12": {
+   "he": "<b>מפני החשד.</b> שיאמרו שבישל הקדרה עם חשיכה:",
+   "h": "e73b8b32",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of suspicion.</b> – That they will say that he cooked the pot close to dark.",
+   "note": ""
+  },
+  "4:1:2:13": {
+   "he": "<b>לטמון שלג וצונן.</b> שלא יתחממו מחום השמש מפני חשד ליכא ומפני ביטול בית המדרש איכא:",
+   "h": "1b2276e6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To cover up snow and cold things.</b> – So that they should not be warmed by the heat of the sun: [the concern] because of suspicion does not apply; [the concern] because of neglect of the study house applies.",
+   "note": ""
+  },
+  "4:1:2:14": {
+   "he": "<b>אסרו טמינה.</b> להטמין בדבר המוסיף הבל אפי' מבעוד יום אסרו א\"נ בדבר שאינו מוסיף הבל בשבת עצמה משום כירה והיינו שמא יטמין בכירה שיש בה רמץ ויחתה בגחלים:",
+   "h": "83b7067d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They forbade covering up.</b> – To cover up with something that adds heat, even while it is still day, they forbade. Alternatively, with something that does not add heat on Shabbat itself, because of the <i>kirah</i>; that is, lest he cover up in a <i>kirah</i> that has embers and rake the coals.",
+   "note": ""
+  },
+  "4:1:2:15": {
+   "he": "<b>מפני כירה.</b> גזירה שמא יטמין בכירה ופליג אהא דאמר לעיל שאסור מפני חזרה:",
+   "h": "0e45f361",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of the <i>kirah</i>.</b> – A decree lest he cover up in a <i>kirah</i>; and he disagrees with what was said above, that it is forbidden because of returning.",
+   "note": ""
+  },
+  "4:1:2:16": {
+   "he": "<b>אסרו כירה.</b> גרופה וקטומה:",
+   "h": "2952c93d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They forbade the <i>kirah</i>.</b> – Swept and banked.",
+   "note": ""
+  },
+  "4:1:2:17": {
+   "he": "<b>מפני טמינה.</b> שמא יטמין בכירה שיש בה רמץ וגחלת ויחתה בגחלים בשבת:",
+   "h": "cecd9207",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of covering up.</b> – Lest he cover up in a <i>kirah</i> that has embers and a coal, and rake the coals on Shabbat.",
+   "note": ""
+  },
+  "4:1:2:18": {
+   "he": "<b>שהבלה ממועט.</b> שהיה הסיקו מעט כמו תנור שהסיקו מועט:",
+   "h": "33cfbd40",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whose heat is little.</b> – That its heating was little, like an oven whose heating was little.",
+   "note": ""
+  },
+  "4:1:2:19": {
+   "he": "<b>אסרו תבשיל שמבשל כל צרכו.</b> להטמין לשהות דלא שייך למגזר בי' שמא יחתה:",
+   "h": "eca8d61d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They forbade a dish that is fully cooked.</b> – To cover up, to leave it; for it does not apply to decree about it lest he rake.",
+   "note": ""
+  },
+  "4:1:2:20": {
+   "he": "<b>חזרו והתירו חמין.</b> בין לטמון בין לשהות:",
+   "h": "6274ab0d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They went back and permitted hot water.</b> – Both to cover up and to leave.",
+   "note": ""
+  },
+  "4:1:3:1": {
+   "he": "<b>אין טומנין ברמץ.</b> היינו אפר חם וחיישינן שמא יהיה בו גחלת ויחתה בהם בשבת:",
+   "h": "5e8a91c4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One may not cover up with embers.</b> – That is, hot ash; and we are concerned lest there be a coal in it and he rake them on Shabbat.",
+   "note": ""
+  },
+  "4:1:3:2": {
+   "he": "<b>אפר שצנן.</b> דלא שייך ביה שמא יחתה מותר להטמין בו ואינו מוסיף הבל:",
+   "h": "adf1e333",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Ash that cooled.</b> – Where \"lest he rake\" does not apply: it is permitted to cover up with it, and it does not add heat.",
+   "note": ""
+  },
+  "4:1:3:3": {
+   "he": "<b>והוות מעלה.</b> לפניו על שלחנו:",
+   "h": "ac429988",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And she would bring up.</b> – Before him on his table.",
+   "note": ""
+  },
+  "4:1:3:4": {
+   "he": "<b>היך איתעבידא.</b> במה טמנת את התבשיל:",
+   "h": "f1e3442b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How was it done?</b> – With what did you cover up the dish?",
+   "note": ""
+  },
+  "4:1:3:5": {
+   "he": "<b>ה\"ג כמרא בגיפתא.</b> וה\"פ טמנתי אותו בגפת:",
+   "h": "e7217610",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"<i>Kamra be-gifta</i>.\"</b> – And this is the explanation: I covered it up in <i>gefet</i>.",
+   "note": ""
+  },
+  "4:1:3:6": {
+   "he": "<b>כמרא.</b> ל' מכמר ול' חימום כמו בישלי כומרא:",
+   "h": "b504dd7d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Kamra</i>.</b> – An expression of <i>mikhmar</i>, an expression of heating, as \"I cooked a <i>kumra</i>.\"",
+   "note": ""
+  },
+  "4:1:3:7": {
+   "he": "<b>לא תהא עבדת כן.</b> דהא תנן ולא בגפת:",
+   "h": "e19a30b2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Do not do so.</b> – For we learned, \"nor with <i>gefet</i>.\"",
+   "note": ""
+  },
+  "4:1:3:8": {
+   "he": "<b>אלא.</b> הטמן המאכל בתוך הקופה ותן הקופה על הגפת דה\"ל דבר המפסיק ושרי:",
+   "h": "9f9a3adc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But.</b> – Cover up the food inside the basket, and put the basket on the <i>gefet</i>; for it is a separating thing, and it is permitted.",
+   "note": ""
+  },
+  "4:1:3:9": {
+   "he": "<b>בהדא.</b> בדבר זה פליג ר\"ח:",
+   "h": "966c005a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In this.</b> – In this matter Rabbi Ḥanina disagrees.",
+   "note": ""
+  },
+  "4:1:3:10": {
+   "he": "<b>הגפת מלמטן.</b> תחת הקופה והתבן בתוך הקופה א\"נ שהתבן מפסיק מכל צידי הקדרה:",
+   "h": "62637a94",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The <i>gefet</i> below.</b> – Under the basket, and the straw inside the basket; alternatively, that the straw separates on all sides of the pot.",
+   "note": ""
+  },
+  "4:1:3:11": {
+   "he": "<b>אסור ומודה בה ר' ינאי.</b> דאסור הרי שר' ינאי אוסר אפי' בגפת תחת הקופה:",
+   "h": "51815086",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is forbidden, and Rabbi Yannai agrees with it.</b> – That it is forbidden; so Rabbi Yannai forbids even with <i>gefet</i> under the basket.",
+   "note": ""
+  },
+  "4:1:4:1": {
+   "he": "<b>אכן בעי.</b> אלא הא קמיבעיא לן:",
+   "h": "2f10aa15",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But he asked.</b> – But this is what is asked by us.",
+   "note": ""
+  },
+  "4:1:4:2": {
+   "he": "<b>בללן מה הן.</b> כשבלל דבר שאין טומנין בו בדבר שטומנין בו מהו אם הוא מותר או אסור דכשהן נבללין ומעורבין מעכב טפי החום משמפסיק התבן או הקופה במקום אחד בפני עצמו:",
+   "h": "218a929b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If he mixed them, what are they?</b> – When he mixed something in which one may not cover up with something in which one may cover up, what [is the law]? Is it permitted or forbidden? For when they are mixed and blended together, it retains the heat more than when the straw or the basket separates in one place by itself.",
+   "note": ""
+  },
+  "4:1:4:3": {
+   "he": "<b>בשלא רבת רקבוביתן.</b> שלא נתרבה הרקבון דמה שנרקב מוסיף הבל:",
+   "h": "43c0a55f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Where their rot did not increase.</b> – That the rot did not increase; for what has rotted adds heat.",
+   "note": ""
+  },
+  "4:1:4:4": {
+   "he": "<b>אבל אם רבת רקבוביתן אסור לטמון בהן.</b> ודוקא שהנרק' הוא הרוב אבל אם שאינו נרקב ונרקב שוין שרי שמעינן אם בלל דבר המוסיף עם שאינו מוסיף אזלינן בתר רובא ואם דבר שאינו מוסיף הוא הרוב שרי:",
+   "h": "0b907944",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But if their rot increased, it is forbidden to cover up with them.</b> – And specifically where the rotted part is the majority; but if what is not rotted and what is rotted are equal, it is permitted. We learn that if he mixed something that adds with something that does not add, we go according to the majority; and if what does not add is the majority, it is permitted.",
+   "note": ""
+  },
+  "4:1:5:1": {
+   "he": "<b>תמן תנינן.</b> לקמן פ' השואל:",
+   "h": "5b38c267",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – Below in the chapter \"One who borrows.\"",
+   "note": ""
+  },
+  "4:1:5:2": {
+   "he": "<b>מטילין.</b> את המת על החול:",
+   "h": "3ce16234",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They put.</b> – The corpse on the sand.",
+   "note": ""
+  },
+  "4:1:5:3": {
+   "he": "<b>בשביל שימתין.</b> שיצטנן ולא יסריח מחמת החום שמעינן שהחול מקרר וקשיין אהדדי דבמתני' תנן ולא בחול אסור להטמין ש\"מ דחול מוסיף הבל:",
+   "h": "957ded6b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So that it will wait.</b> – That it should cool and not putrefy because of the heat. We learn that sand cools; and they contradict each other, for in the Mishnah we learned \"nor with sand\" – it is forbidden to cover up; we learn that sand adds heat.",
+   "note": ""
+  },
+  "4:1:5:4": {
+   "he": "<b>ומשני ההן חלא.</b> החול הזה:",
+   "h": "f21b09fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: this sand.</b> – This sand.",
+   "note": ""
+  },
+  "4:1:5:5": {
+   "he": "<b>מירתח.</b> דבר שהוא רותח מחממו:",
+   "h": "1fcbb333",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Heats.</b> – A thing that is hot, it heats.",
+   "note": ""
+  },
+  "4:1:5:6": {
+   "he": "<b>ומיצן.</b> ודבר שהוא קר מקררו יותר:",
+   "h": "a8b48de0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And cools.</b> – And a thing that is cold, it cools more.",
+   "note": ""
+  },
+  "4:1:5:7": {
+   "he": "<b>ההן תבן.</b> התבן הזה בעל פקדון הוא כמו שנותנים לתוכו מחזירו ואינו מוסיף לא חמימות ולא קרירות:",
+   "h": "67da5773",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This straw.</b> – This straw is a depositary: as one puts into it, it returns, and it adds neither warmth nor coolness.",
+   "note": ""
+  },
+  "4:1:6:1": {
+   "he": "<b>כל דבר שמרחיקין מכותל חבירו.</b> כמו ששנינו בפ' לא יחפור:",
+   "h": "994c427a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Anything that one keeps away from his fellow's wall.</b> – As we learned in the chapter \"One may not dig.\"",
+   "note": ""
+  },
+  "4:1:6:2": {
+   "he": "<b>אסור לטמון בו.</b> דמוסיף הבל:",
+   "h": "154bd53a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is forbidden to cover up with it.</b> – For it adds heat.",
+   "note": ""
+  },
+  "4:1:6:3": {
+   "he": "<b>מן מה וכו'.</b> כלומר גם בהיפך איכא למילף ממה ששנינו כאן דמותר לטמון בו שאינו מוסיף הבל א\"צ להרחיק מן הכותל:",
+   "h": "ac9866c0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From what, etc.</b> – That is, in the reverse too one can learn from what we learned here, that it is permitted to cover up with it, that it does not add heat: one need not keep it away from the wall.",
+   "note": ""
+  },
+  "4:1:6:4": {
+   "he": "<b>ליידא מילה.</b> לאיזה טעם אסרו:",
+   "h": "864c68b6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For what thing?</b> – For what reason did they forbid?",
+   "note": ""
+  },
+  "4:1:6:5": {
+   "he": "<b>לא מפני המוץ.</b> ודאי מפני המוץ שבתבואה מקלקלת הכותל מפני החום והכא אמרינן דטומנין בפירות וקשיא אדר' יוסי:",
+   "h": "d4e91c22",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Is it not because of the chaff?</b> – Certainly because of the chaff in the grain, [which] damages the wall because of the heat; and here we say that one covers up with produce. And it is difficult for Rabbi Yose.",
+   "note": ""
+  },
+  "4:1:6:6": {
+   "he": "<b>אר\"ח.</b> אין הטעם מפני שמקלקל הכותל אלא לכך לא יעשה אוצר תבואה מפני שמרגיל העכברים לבית:",
+   "h": "ff0039a8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥanina said.</b> – The reason is not because it damages the wall; but therefore he should not make a storehouse of grain, because it accustoms mice to the house.",
+   "note": ""
+  },
+  "4:1:6:7": {
+   "he": "<b>ניתני לא יעשה שום אוצר.</b> דתחת כל האוצרין דרך עכברים לבוא:",
+   "h": "851e5bd7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let it teach: he should not make any storehouse.</b> – For under all storehouses the way of mice is to come.",
+   "note": ""
+  },
+  "4:1:6:8": {
+   "he": "<b>הוי יאות קש ר\"ח.</b> פי' הרי שפיר הקשה רבי חגיי לרבי יוסי:",
+   "h": "12ccda2c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So Rabbi Ḥaggai objected well.</b> – Explanation: so Rabbi Ḥaggai objected well to Rabbi Yose.",
+   "note": ""
+  },
+  "4:1:6:9": {
+   "he": "<b>אלא שהן עושין חלודה.</b> מעלין עפר תיחוח ומקלקלין יסודות הכותל אבל אין מרתיחין הלכך מותר להטמין בהן:",
+   "h": "6130a6c9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But that they make rust.</b> – They raise loose dirt and damage the foundations of the wall; but they do not heat. Therefore it is permitted to cover up with them.",
+   "note": ""
+  },
+  "4:1:6:10": {
+   "he": "<b>תיפתר.</b> תפרש הא דתני אין טומנין בסלעים היינו סלעים של כסף שהן מחממין:",
+   "h": "3e81b2f0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Resolve it.</b> – Explain what is taught, \"one may not cover up with coins\": that is, coins of silver, which heat.",
+   "note": ""
+  },
+  "4:1:6:11": {
+   "he": "<b>מאן דמר טומנין בשל זהב ושל נחושת.</b> שהן אינן מוסיפין הבל:",
+   "h": "f0aee11f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The one who says one covers up with [coins] of gold and of copper.</b> – For they do not add heat.",
+   "note": ""
+  },
+  "4:1:7:1": {
+   "he": "<b>לא סוף דבר לחין.</b> הא דקתני במתני' בזמן שהן לחין אין הכוונה לחין מחמת עצמן:",
+   "h": "5b64cabf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not only moist.</b> – What is taught in the Mishnah, \"when they are moist,\" does not mean moist of themselves.",
+   "note": ""
+  },
+  "4:1:7:2": {
+   "he": "<b>אלא אפי'.</b> היו מתחלה יבישים ונתלחלחו במים הרי הם לחין ואסורין:",
+   "h": "9311c5fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But even.</b> – If they were dry at first and became damp with water, they are moist and forbidden.",
+   "note": ""
+  },
+  "4:1:7:3": {
+   "he": "<b>מן אילין מוכין.</b> כלו' ממוכין מוכח דאפי' לחין מחמת דבר אחר אסור:",
+   "h": "7aaa6c97",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From these wool wastes.</b> – That is, from wool waste it is proven that even moist because of something else is forbidden.",
+   "note": ""
+  },
+  "4:1:7:4": {
+   "he": "<b>ומוכין לא כיבישין הן.</b> דלחין מחמת עצמן היכי משכחת להן אלא ודאי אפילו לחין מחמת דבר אחר הרי הן כלחין:",
+   "h": "7ed06db7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And are wool wastes not like dry ones?</b> – For how would you find them moist of themselves? Rather certainly, even moist because of something else, they are like moist ones.",
+   "note": ""
+  },
+  "4:1:7:5": {
+   "he": "<b>ההן דכמר איידה.</b> האי מאן דמטמין בהדה כלומר בהנך דתני במתני' דמטמין בהן יבשין ולא לחין:",
+   "h": "baf673a8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one that heaps up with it.</b> – This one who covers up with it, that is, with those taught in the Mishnah, that one covers up with them dry and not moist.",
+   "note": ""
+  },
+  "4:1:7:6": {
+   "he": "<b>צריך מחסרתי' ציבחר.</b> צריך שיראה שלא יהא הכוס או הקדירה מלאה:",
+   "h": "a2e8a0c6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He must leave it a little short.</b> – He must see that the cup or the pot should not be full.",
+   "note": ""
+  },
+  "4:1:7:7": {
+   "he": "<b>דהוא אתי וכו'.</b> שאם יבא ליתנה לתוכה ישפוך מעט על הצמר ויהיו לחין ומרתיחין להמאכל:",
+   "h": "b4b8ee7e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For he comes, etc.</b> – For if he comes to put it into it, he will spill a little on the wool, and they will be moist and heat the food.",
+   "note": ""
+  },
+  "4:1:7:8": {
+   "he": "<b>תמן תנינן.</b> בכלים פרק תשיעי:",
+   "h": "b0ad9929",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – In Kelim, chapter nine.",
+   "note": ""
+  },
+  "4:1:7:9": {
+   "he": "<b>וכן בגפת.</b> פסולת של זיתים לאחר שהוציאו שמנן:",
+   "h": "4ca7fb31",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And likewise with <i>gefet</i>.</b> – The residue of olives after they extracted their oil.",
+   "note": ""
+  },
+  "4:1:7:10": {
+   "he": "<b>חדשה.</b> תוך י\"ב חודש:",
+   "h": "d451959c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>New.</b> – Within twelve months.",
+   "note": ""
+  },
+  "4:1:7:11": {
+   "he": "<b>ישנה.</b> לאחר י\"ב חודש:",
+   "h": "8279d0d6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Old.</b> – After twelve months.",
+   "note": ""
+  },
+  "4:1:7:12": {
+   "he": "<b>טהור.</b> שכבר כלה הלחות שבו והרי הם כעצים א\"כ בגפת לאחר י\"ב חודש מותר לטמון:",
+   "h": "ce8fa989",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Pure.</b> – For the moisture in it is already used up, and they are like wood. If so, with <i>gefet</i> after twelve months it is permitted to cover up.",
+   "note": ""
+  },
+  "4:1:8:1": {
+   "he": "<b>אבל רבת רקבוביתן.</b> שמה שנרקב הוא יותר ממה שאינו נרקב אסור:",
+   "h": "15b7a8b2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But [if] their rot increased.</b> – That what is rotted is more than what is not rotted: it is forbidden.",
+   "note": ""
+  },
+  "4:1:9:1": {
+   "he": "<b>תניי דבית רבי.</b> התנאים שבבית רבי תנו נעורת:",
+   "h": "cf1e67f3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Tannaim of the school of Rabbi.</b> – The Tannaim in the school of Rabbi taught \"tow.\"",
+   "note": ""
+  },
+  "4:1:9:2": {
+   "he": "<b>היא הדא היא הדא.</b> פי' ש\"מ דנסורת ונעורת מין א' הן:",
+   "h": "0d50225e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is this one, it is that one.</b> – Explanation: we learn that sawdust and tow are one kind.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

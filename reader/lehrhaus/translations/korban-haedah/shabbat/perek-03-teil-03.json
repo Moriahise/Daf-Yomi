@@ -1,0 +1,501 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 3,
+ "teil": 3,
+ "template": {
+  "stand": "cf1644a4",
+  "created": "2026-12-23",
+  "halakhot": [
+   "3:4",
+   "3:5",
+   "3:6"
+  ],
+  "comments": 59,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "3:4:2:1": {
+   "he": "גמ' <b>אלא לתוך הכוס.</b> הוא דמותר ליתן להפשי':",
+   "h": "d0fa4065",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>But only into the cup.</b> – That is where it is permitted to put [water] to take the chill off.",
+   "note": ""
+  },
+  "3:4:2:2": {
+   "he": "<b>אבל לתוכו.</b> אפי' להפשיר אסור:",
+   "h": "2247df74",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But into it.</b> – Even to take the chill off is forbidden.",
+   "note": ""
+  },
+  "3:4:2:3": {
+   "he": "<b>לא תני ר\"י על סיפא כו'.</b> כלומר בין סיפא ובין רישא קשיא לר\"י דבסיפא תני בפירוש אבל נותן הוא לתוכו וכו' וברישא תני לא יתן לתוכו בשביל שיחמו אבל להפשיר מותר אפי' לתוכו:",
+   "h": "d6f2dda4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yoḥanan does not teach about the last clause, etc.</b> – That is, both the last clause and the first clause are difficult for Rabbi Yoḥanan; for in the last clause it is taught explicitly, \"but he may put into it,\" etc.; and in the first clause it is taught, \"he should not put into it so that they get hot,\" but to take the chill off is permitted, even into it.",
+   "note": ""
+  },
+  "3:4:2:4": {
+   "he": "<b>בשם רב אם להפשירן מותר.</b> אפי' בתוכו וכמתני' חמין לתוך צונן. תתאה גבר ואין החמין מרתיחין את הצונן אלא מפשירן:",
+   "h": "9e25fd5e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the name of Rav: if to take the chill off them, it is permitted.</b> – Even into it; and like the Mishnah, hot into cold: the lower one prevails, and the hot water does not boil the cold but takes the chill off it.",
+   "note": ""
+  },
+  "3:4:3:1": {
+   "he": "<b>ולא צונן לתוך חמין.</b> שהתחתוני' מרתיחין את העליונים דתתאה גבר ל\"א חמין לתוך צונן היינו חמין מועטים לתוך צונן מרובין ולכך אין מבשלין ולא צונן לתוך חמין היינו צונן מועטים לחמין מרובים:",
+   "h": "97ec468d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And not cold into hot.</b> – For the lower ones boil the upper ones, for the lower one prevails. Another version: \"hot into cold\" means a little hot [water] into much cold, and therefore they do not cook; \"and not cold into hot\" means a little cold into much hot.",
+   "note": ""
+  },
+  "3:4:3:2": {
+   "he": "<b>בכוס.</b> דלשתי' קבעי להו ולא ניחא ליה שיחומו הרבה ועוד דכלי שני הוא:",
+   "h": "997a0401",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In a cup.</b> – For he wants them for drinking and does not want them to be very hot; and moreover, it is a second vessel.",
+   "note": ""
+  },
+  "3:4:3:3": {
+   "he": "<b>ה\"ג ור' שמעון בן מנסיא מתיר אתיא דרב כר' שמעון בן מנסיא.</b> וה\"פ ור' שמעון בן מנסיא סובר אע\"ג דתתאה גבר כיון שאינו יכול לבשל שרי ורב דמתיר אף ליתן צונן לתוך חמין לתוך המיחם דדמיא לאמבטי כדי להפשירן כר\"ש בן מנסיא:",
+   "h": "d5a7b976",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"And Rabbi Shimon ben Menasya permits; that of Rav comes like Rabbi Shimon ben Menasya.\"</b> – And this is the explanation: Rabbi Shimon ben Menasya holds that even though the lower one prevails, since it cannot cook, it is permitted. And Rav, who permits even to put cold into hot, into the kettle, which is like a bathtub, in order to take the chill off them, is like Rabbi Shimon ben Menasya.",
+   "note": ""
+  },
+  "3:4:3:4": {
+   "he": "<b>לא בשביל שתיחם.</b> לא שיהיה אפשר שיחמו שם:",
+   "h": "c51ae897",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not so that it gets hot.</b> – Not that it should be possible for them to get hot there.",
+   "note": ""
+  },
+  "3:4:3:5": {
+   "he": "<b>אלא בשביל שתפיג צינתה.</b> במקצתן שתפוג שתתחלף כמו וריחו לא נמר מתרגמינן וריחיה לא פג:",
+   "h": "73d6d519",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But so that its chill dissipates.</b> – In part of them, that it dissipates, that it changes; as \"and its scent is not changed\" (Jeremiah 48:11) is rendered in the Targum \"and its scent did not dissipate.\"",
+   "note": ""
+  },
+  "3:4:3:6": {
+   "he": "<b>ומתחמם כנגד המדורה.</b> אף על פי שמפשיר המים שעליו:",
+   "h": "868e9b52",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And warms himself opposite the fire.</b> – Even though he takes the chill off the water on him.",
+   "note": ""
+  },
+  "3:4:3:7": {
+   "he": "<b>יאות אמר ר' מאיר.</b> שפיר קאמר ר\"מ דהרי אין איסור בהפשר מ\"ט דחכמים דאסרו:",
+   "h": "00db6c94",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Meir said well.</b> – Rabbi Meir speaks well, for there is no prohibition in taking the chill off; what is the reason of the Sages who forbade?",
+   "note": ""
+  },
+  "3:4:3:8": {
+   "he": "<b>ומשני ייבא כיי.</b> אתיא כי האי דאמר רבי זעירא:",
+   "h": "2446b1c5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: it is brought like this.</b> – It comes like what Rabbi Ze'ira said.",
+   "note": ""
+  },
+  "3:4:3:9": {
+   "he": "<b>ה\"ג ואפילו במקום שהיד שולטת עד איכן.</b> ר\"ן:",
+   "h": "69842448",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"And even in a place where the hand can rest – up to where?\"</b> – Ran.",
+   "note": ""
+  },
+  "3:4:3:10": {
+   "he": "<b>עד כדי שהוא נותן ידו.</b> לתוך דבר העומד ומתחמם ונכוית היד:",
+   "h": "3896b276",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Until he puts his hand.</b> – Into the thing that stands and is heated, and the hand is burned.",
+   "note": ""
+  },
+  "3:4:4:1": {
+   "he": "<b>כאן בכלי שני.</b> היד שולטת בו מסתמא:",
+   "h": "9b2bdbd0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here in a second vessel.</b> – The hand can presumably rest in it.",
+   "note": ""
+  },
+  "3:4:4:2": {
+   "he": "<b>כאן וכאן.</b> בין בכלי ראשון בין בכלי שני מן הסתם אין היד שולטת בו:",
+   "h": "fa8f8745",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here and here.</b> – Both in a first vessel and in a second vessel, presumably the hand cannot rest in it.",
+   "note": ""
+  },
+  "3:4:4:3": {
+   "he": "<b>אלא עשו הרחק.</b> רבנן גזרו בכלי ראשון אם היד שולטת בו אטו חמין שעל האור ממש:",
+   "h": "b0e3cf68",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But they made a distancing.</b> – The Rabbis decreed regarding a first vessel, if the hand can rest in it, on account of hot water that is actually on the fire.",
+   "note": ""
+  },
+  "3:4:4:4": {
+   "he": "<b>ולא עשו הרחק לכלי שני.</b> ואפי' אין היד שולטת בו שרי:",
+   "h": "36b1e106",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they did not make a distancing for a second vessel.</b> – And even if the hand cannot rest in it, it is permitted.",
+   "note": ""
+  },
+  "3:4:4:5": {
+   "he": "<b>ההן פינכא דאורזא.</b> האי קערה שיש בה אורז וכן קערה שיש בה גריסין רותחין:",
+   "h": "3748d422",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This dish of rice.</b> – This bowl that has rice in it, and likewise a bowl that has boiling groats in it.",
+   "note": ""
+  },
+  "3:4:4:6": {
+   "he": "<b>מסייע לאבא.</b> פי' לר' יונה שר' מני בריה דר' יונה הוה וקאמר דמאורז וגריסין איכא לסייע לאבא שהיס\"ב אף בכלי שני כיון שהדבר גוש משמרין חומן לעולם וצ\"ל הטעם דלא עשו הרחק לכלי שני:",
+   "h": "a16e8c76",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Supports my father.</b> – Explanation: Rabbi Yonah; for Rabbi Mani was the son of Rabbi Yonah. And he says that from rice and groats there is support for my father, that the hand is burned even in a second vessel; since the thing is dense, it always preserves its heat. And one must say the reason is that they did not make a distancing for a second vessel.",
+   "note": ""
+  },
+  "3:5:1:1": {
+   "he": "מתני' <b>שהעבי'.</b> מן האור:",
+   "h": "951223aa",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>That he removed.</b> – From the fire.",
+   "note": ""
+  },
+  "3:5:1:2": {
+   "he": "<b>מרותחין.</b> בין השמשות:",
+   "h": "fad47ff5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Boiling.</b> – At twilight.",
+   "note": ""
+  },
+  "3:5:1:3": {
+   "he": "<b>לא יתן לתוכו תבלין.</b> משתחשך דכלי ראשון כל זמן שרותח מבשל:",
+   "h": "f35937bb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He should not put spices into it.</b> – After dark; for a first vessel, as long as it is boiling, cooks.",
+   "note": ""
+  },
+  "3:5:1:4": {
+   "he": "<b>אבל נותן הוא לתוך הקערה.</b> דכלי שני אינו מבשל:",
+   "h": "12f6372a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But he may put into the bowl.</b> – For a second vessel does not cook.",
+   "note": ""
+  },
+  "3:5:1:5": {
+   "he": "<b>תמחוי.</b> כעין קערה גדולה שמערה כל האילפס לתוכה ומשם מערה לקערות:",
+   "h": "3408a94c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A platter.</b> – Like a kind of large bowl into which he pours the whole pan, and from there pours into the bowls.",
+   "note": ""
+  },
+  "3:5:1:6": {
+   "he": "<b>חוץ מדבר שיש בו ציר או חומץ.</b> שהן מבשלין את התבלין כשהן רותחין:",
+   "h": "c01e2554",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Except something that has brine or vinegar.</b> – For they cook the spices when they are boiling.",
+   "note": ""
+  },
+  "3:5:1:7": {
+   "he": "<b>ציר.</b> הנוטף מן הדגים כשכובשים אותן במכבש:",
+   "h": "4c81090f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Brine.</b> – What drips from the fish when they press them in a press.",
+   "note": ""
+  },
+  "3:5:2:1": {
+   "he": "גמ' <b>ולערות עליהן מלמעלה.</b> אם נאמר דעירוי הוא ככלי ראשון או לא:",
+   "h": "a3ec8c72",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>And to pour on them from above.</b> – Do we say that pouring is like a first vessel or not?",
+   "note": ""
+  },
+  "3:5:2:2": {
+   "he": "<b>חייליה דר\"י מן הדא.</b> כלומר כחו וראייתו של ר\"י מהכא:",
+   "h": "2f50a303",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The strength of Rabbi Yonah is from this.</b> – That is, the strength and proof of Rabbi Yonah is from here.",
+   "note": ""
+  },
+  "3:5:2:3": {
+   "he": "<b>אחד שבישל בו וכו'.</b> מתני' היא בזבחים פרק דם חטאת אחד כלי חרס שבישל בה קדשים וא' קדרה שעירה לתוכה רותח טעונין שבירה דכתיב וכלי חרס אשר תבושל בו ישבר דסמוך ישבר אצל בו ולא כתיב ואם בכלי חרש תבושל ישבר למידרש אם נבלע בו מ\"מ ישבר שמעי' מהא דעירוי ככלי ראשון הוא דהרי בקרא כתיב בישול ואפ\"ה אסרינן עירוי:",
+   "h": "32e40e4e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whether he cooked in it, etc.</b> – It is a Mishnah in Zevaḥim, chapter \"The blood of a sin offering\": \"Both an earthenware vessel in which he cooked sacred things, and a pot into which he poured boiling, require breaking,\" for it is written, \"and an earthenware vessel in which it is boiled shall be broken\" (Leviticus 6:21). For \"shall be broken\" is adjacent to \"in which,\" and it is not written \"and if it is boiled in an earthenware vessel, it shall be broken,\" to expound that if it was absorbed in it in any way, it shall be broken. We learn from this that pouring is like a first vessel; for in the verse cooking is written, and nevertheless we forbid pouring.",
+   "note": "The law concerns vessels in which the meat of a sin offering was cooked in the Temple courtyard. Because sacrificial meat may be eaten only for a limited time, what was absorbed in the vessel's walls would become <i>notar</i> (left beyond its time). So the Torah commands that an earthenware vessel be broken and a copper one scoured and rinsed (Leviticus 6:21). The Mishnah (Zevaḥim 11:7) applies this to all most holy offerings and rules that pouring boiling sacrificial liquid into a vessel counts like cooking in it. Rabbi Yonah takes this as proof that pouring from a first vessel cooks; Rabbi Yose limits the rule to earthenware, which absorbs a great deal."
+  },
+  "3:5:2:4": {
+   "he": "<b>תמן בכלי חרס.</b> קרא איירי בכלי חרס שבולע הרבה הלכך צריך שבירה אפי' בעירוי:",
+   "h": "c94d73f5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There, with an earthenware vessel.</b> – The verse speaks of an earthenware vessel, which absorbs a great deal; therefore it requires breaking even with pouring.",
+   "note": ""
+  },
+  "3:5:2:5": {
+   "he": "<b>והתני אף בכלי נחשת.</b> שצריכין מריקה ושטיפה בבישול אם עירה לתוכן נמי צריכין מריקה ושטיפה כבבישול:",
+   "h": "9ad899bb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But it is taught: even with a copper vessel.</b> – That they require scouring and rinsing with cooking; if he poured into them, they also require scouring and rinsing, as with cooking.",
+   "note": ""
+  },
+  "3:5:2:6": {
+   "he": "<b>אית לך מימר.</b> וכי תוכל לומר שכלי נחשת בולעין אלא ודאי שעירוי כבישול הוא וכדר' יונה וקשיא אר' יוסי:",
+   "h": "9da6c790",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Can you say?</b> – Can you say that copper vessels absorb? Rather certainly pouring is like cooking, and like Rabbi Yonah; and it is difficult for Rabbi Yose.",
+   "note": ""
+  },
+  "3:5:3:1": {
+   "he": "<b>מהו לערות מן קילוח.</b> מיבעיא ליה אם העירוי ע\"י קילוח נמי כעירוי או לא:",
+   "h": "9d87a487",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>May one pour from the stream?</b> – He asks whether pouring by means of a stream is also like pouring or not.",
+   "note": ""
+  },
+  "3:5:3:2": {
+   "he": "<b>מחלוקת ר' יונה ורבי יוסי.</b> כי היכא דפליגי בסתם עירוי כך פליגי בעירוי ע\"י קילוח:",
+   "h": "041986e2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A dispute of Rabbi Yonah and Rabbi Yose.</b> – Just as they disagree about ordinary pouring, so they disagree about pouring by means of a stream.",
+   "note": ""
+  },
+  "3:5:3:3": {
+   "he": "<b>עשה כן בשבת.</b> אם עירה בשבת מי חייב משום מבשל דאפילו מדאורייתא חשוב בשול או לא וכן מיבעיא ליה בבשר בחלב:",
+   "h": "43237dfd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He did so on Shabbat.</b> – If he poured on Shabbat, is he liable for cooking, that even by Torah law it is considered cooking, or not? And likewise he asks regarding meat in milk.",
+   "note": ""
+  },
+  "3:5:3:4": {
+   "he": "<b>א\"ל.</b> כי האי דאמר ר\"ז איזהו חלוט גמור דלא מחמיץ:",
+   "h": "83cc480e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – Like what Rabbi Ze'ira said: what is complete scalded [dough], which does not leaven?",
+   "note": ""
+  },
+  "3:5:3:5": {
+   "he": "<b>כל שהאור מהלך תחתיו.</b> שעדיין הוא על האש:",
+   "h": "182c5bd1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whatever the fire goes beneath it.</b> – That it is still on the fire.",
+   "note": ""
+  },
+  "3:5:3:6": {
+   "he": "<b>וכאן.</b> בשבת ובבב\"ח לא מיקרי מבשל לחייבו עליו אלא כל שהאור מהלך תחתיו:",
+   "h": "14c803fc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And here.</b> – On Shabbat and with meat in milk, it is not called cooking, to make him liable for it, except whatever the fire goes beneath it.",
+   "note": ""
+  },
+  "3:5:4:1": {
+   "he": "<b>ה\"ג מלח כציר יין כחומץ.</b> וה\"פ דבר מליח דינו כציר ויין אע\"פ שאינו חזק דינו כחומץ:",
+   "h": "b36d726b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Salt like brine, wine like vinegar.\"</b> – And this is the explanation: a salty thing has the law of brine; and wine, even though it is not strong, has the law of vinegar.",
+   "note": ""
+  },
+  "3:6:1:1": {
+   "he": "מתני' <b>אין נותנין.</b> בשבת:",
+   "h": "034ffdf4",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One may not put.</b> – On Shabbat.",
+   "note": ""
+  },
+  "3:6:1:2": {
+   "he": "<b>כלי תחת הנר לקבל בו שמן.</b> המטפטף משום דשמן מוקצה הוא וקסבר אין כלי ניטל אלא לצורך דבר הניטל א\"נ קסבר אסור לבטל כלי מהיכנו להושיב כלי במקום שלא יוכל ליטלו עוד משם דה\"ל כמחברו בטיט ודמי למלאכה וכלי זה משיפול בו השמן המוקצה יהא אסור לטלטלו שהרי שמן שבנר מוקצה מחמת איסור הוא דהמסתפק ממנו חייב משום מכבה ואפי' ר\"ש מודה דאסור:",
+   "h": "e34cd16b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A vessel under the lamp to catch the oil in it.</b> – That drips, because the oil is <i>muktzeh</i>; and he holds that a vessel may be taken only for the need of a thing that may be taken. Alternatively, he holds that it is forbidden to nullify a vessel from its readiness, to set a vessel in a place from which he will no longer be able to take it, for it is as if he joined it with mortar, and it resembles a labor. And this vessel, once the <i>muktzeh</i> oil falls into it, will be forbidden to move; for the oil in the lamp is <i>muktzeh</i> because of prohibition, since one who takes from it is liable for extinguishing; and even Rabbi Shimon agrees that it is forbidden.",
+   "note": ""
+  },
+  "3:6:1:3": {
+   "he": "<b>מותר.</b> להניח שם:",
+   "h": "d4f3d4a2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is permitted.</b> – To leave it there.",
+   "note": ""
+  },
+  "3:6:1:4": {
+   "he": "<b>נאותין.</b> נהנין:",
+   "h": "532b2542",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Benefit.</b> – Benefit.",
+   "note": ""
+  },
+  "3:6:1:5": {
+   "he": "<b>לפי שאינו מן המוכן.</b> שהרי הוקצה לאיסורו:",
+   "h": "e8d71ca4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because it is not among what is prepared.</b> – For it was set aside for its prohibition.",
+   "note": ""
+  },
+  "3:6:2:1": {
+   "he": "גמ' <b>כבה.</b> הנר מבעוד יום ולא נודע לו עד שחשיכה נמצא שנתקצה מדעתו שהרי סבר שלא כבה מהו מי אמרינן כיון שהוא לא ידע ה\"ל מוקצה או דלמא כיון דאלו ידע לא הקצהו שרי:",
+   "h": "9d93e55e",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>It went out.</b> – The lamp, while it was still day, and it did not become known to him until after dark; it turns out that it was set aside in his mind, for he thought it had not gone out. What [is the law]? Do we say that since he did not know, it is <i>muktzeh</i>? Or perhaps, since if he had known he would not have set it aside, it is permitted?",
+   "note": ""
+  },
+  "3:6:2:2": {
+   "he": "<b>כבה בשבת זו וכו'.</b> את\"ל כבה בע\"ש דשרי דמעולם לא חל עליו איסור מוקצה כבה בשבת זו ונתיידע לו בשבת אחר שכבר נאסר בשבת ראשון מהו:",
+   "h": "f1b07ce4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It went out on this Shabbat, etc.</b> – If you say that if it went out on Sabbath eve it is permitted, since the prohibition of <i>muktzeh</i> never took effect on it – if it went out on this Shabbat and it became known to him on the next Shabbat, after it was already forbidden on the first Shabbat, what [is the law]?",
+   "note": ""
+  },
+  "3:6:2:3": {
+   "he": "<b>אין לך דבר.</b> שהוא ראוי כמות שהוא ונגמר מלאכתו שאין צריך שום הכשר לאפוקי פירות טבל שצריכין תקון:",
+   "h": "06061316",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There is no thing.</b> – That is fit as it is and whose work is completed, that it needs no preparation, excluding untithed produce, which needs rectifying.",
+   "note": ""
+  },
+  "3:6:2:4": {
+   "he": "<b>ואינו בהכנה.</b> שלא יהא בהכנתו כלומר שיהא מוקצה אע\"ג שהוא לא ידע ולא הוה דעתיה עליו:",
+   "h": "709bf2da",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is not in readiness.</b> – That it should not be in its readiness, that is, that it should be <i>muktzeh</i> even though he did not know and his mind was not on it.",
+   "note": ""
+  },
+  "3:6:2:5": {
+   "he": "<b>אלא דבר אחד בלבד.</b> והם גרוגרות וצמוקין שהעלן לראש הגג ולא יבשו כל צרכן דאיכא אינשי דאכלי אי אזמין גלי דעתיה לא אזמין לא גלי דעתיה ואסור א\"נ מוקצה מחמת איסור וזה נראה מקושית דר' נסא בסמוך וכ\"ה בבבלי:",
+   "h": "fe38cb40",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But only one thing.</b> – And they are dried figs and raisins that he brought up to the roof and they did not dry fully; for there are people who eat [them]. If he designated [them], he revealed his mind; if he did not designate [them], he did not reveal his mind, and it is forbidden. Alternatively, <i>muktzeh</i> because of prohibition. And this appears from the objection of Rabbi Nasa just below, and so it is in the Bavli.",
+   "note": ""
+  },
+  "3:6:2:6": {
+   "he": "<b>הרי שמן בנר.</b> של שבת שהוא ראוי לאכול כמות שהוא ואפילו הכי משכבה אסור:",
+   "h": "37bdf0a9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But oil in the lamp.</b> – Of Shabbat, which is fit to eat as it is, and even so, once it went out, it is forbidden.",
+   "note": ""
+  },
+  "3:6:2:7": {
+   "he": "<b>ומשני לכך נתנו.</b> מתחלה בנר שיהא כלה בתוכו וה\"ל כאלו אקצייה בפירוש והלכך אף כשניתותר אסור משום מוקצה:",
+   "h": "b3439f79",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: for this he put it.</b> – At first in the lamp, that it should be consumed in it; and it is as if he set it aside explicitly. And therefore even when it remains, it is forbidden because of <i>muktzeh</i>.",
+   "note": ""
+  },
+  "3:6:2:8": {
+   "he": "<b>חטין.</b> שזרען בקרקע ועדיין לא השרישו ונתגלו אסורין לאכול בשבת ואע\"פ שהן בעין וצ\"ל דפשיטא ליה דמודה רבי יוחנן בהני דאסורים הם:",
+   "h": "d78adbde",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Wheat.</b> – That he sowed in the ground and they did not yet take root and became uncovered: they are forbidden to eat on Shabbat, even though they are in substance. And one must say that it was obvious to him that Rabbi Yoḥanan agrees with these, that they are forbidden.",
+   "note": ""
+  },
+  "3:6:2:9": {
+   "he": "<b>הרי בצים.</b> שהושיב עליהם תרנגולת שהם מוקצין אע\"ג שראויין לאכול כמות שהן ואיירי שלא ישבה עליהם שלשה ימים שעדיין ראויין לאכילה:",
+   "h": "16adc0b9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But eggs.</b> – On which he set a hen, which are <i>muktzeh</i> even though they are fit to eat as they are; and it speaks of where she did not sit on them three days, so that they are still fit for eating.",
+   "note": ""
+  },
+  "3:6:2:10": {
+   "he": "<b>שיעשו אפרוחין.</b> ולא יהיו לאכילה:",
+   "h": "03d89b72",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That they should make chicks.</b> – And not be for eating.",
+   "note": ""
+  },
+  "3:6:2:11": {
+   "he": "<b>עיטורי סוכה.</b> והם מוקצים אם לא גלי דעתיה בפירוש לצורך דבר הניטל בשבת:",
+   "h": "3f3616ad",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Decorations of a sukkah.</b> – And they are <i>muktzeh</i> unless he revealed his mind explicitly for the need of a thing that may be taken on Shabbat.",
+   "note": ""
+  },
+  "3:6:2:12": {
+   "he": "<b>ומה דאמר.</b> ר' יוחנן אין לך דבר וכו' באוכלים הוא דאמר הכי:",
+   "h": "ea165849",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And what he said.</b> – Rabbi Yoḥanan, \"there is no thing,\" etc. – regarding foods he said so.",
+   "note": ""
+  },
+  "3:6:2:13": {
+   "he": "<b>מוקצה.</b> של גרוגרת וצימוקין שיבש מבעוד יום. ולא נגעו בו. הבעלים ולא ידעו אם הוא יבש ואינו בהיכנו שהן אסורים:",
+   "h": "a30fac40",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Muktzeh</i>.</b> – Of dried figs and raisins that dried while it was still day, \"and he did not touch it\" – the owners – and did not know whether it is dry, \"and it is not in its readiness\": they are forbidden.",
+   "note": ""
+  },
+  "3:6:2:14": {
+   "he": "<b>ה\"ג הכא במקצתן ומה דאת אמר תמן בכולן.</b> וה\"פ מוקצה שיבש בשבת לא היה ראוי לשום אדם שהן מסריחין קודם שיתייבשו ורבי יוחנן איירי כשכבר נתייבשו וראויין לכולם והיינו דקאמר דבר א' בלבד בשנתייבשו ולא נתייבשו כל צרכן דראויין למקצת בני אדם ואפ\"ה אסורין:",
+   "h": "38c5a1db",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Here with part of them, and what you say there with all of them.\"</b> – And this is the explanation: <i>muktzeh</i> that dried on Shabbat was not fit for any person, for they become foul before they dry; and Rabbi Yoḥanan speaks of where they had already dried and are fit for everyone. And that is what he says, \"only one thing\": where they dried but did not dry fully, so that they are fit for some people; and even so they are forbidden.",
+   "note": ""
+  }
+ },
+ "review": {}
+}
