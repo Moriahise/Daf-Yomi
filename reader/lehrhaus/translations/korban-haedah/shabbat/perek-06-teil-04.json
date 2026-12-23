@@ -1,0 +1,325 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 6,
+ "teil": 4,
+ "template": {
+  "stand": "ded9367b",
+  "created": "2026-12-23",
+  "halakhot": [
+   "6:6",
+   "6:7",
+   "6:8"
+  ],
+  "comments": 37,
+  "temple_notes": 6,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "6:6:1:1": {
+   "he": "מתני' <b>סלע.</b> מטבע:",
+   "h": "8faa789d",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>A <i>sela</i>.</b> – A coin.",
+   "note": ""
+  },
+  "6:6:1:2": {
+   "he": "<b>צינית.</b> מכה שהיא תחת פרסת הרגל וקושר בה סלע לרפוא':",
+   "h": "6aa5a5f8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Tzinit</i>.</b> – A wound that is under the sole of the foot, and he ties a <i>sela</i> on it for healing.",
+   "note": ""
+  },
+  "6:6:1:3": {
+   "he": "<b>הבנות.</b> קטנות מפרש בגמרא:",
+   "h": "0574803c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The girls.</b> – Small ones; it is explained in the Gemara.",
+   "note": ""
+  },
+  "6:6:1:4": {
+   "he": "<b>ואפי'.</b> רבותא קאמר דאע\"ג דלאו תכשיט נוי הוא אורחיה בהכי ולאו משאוי הוא:",
+   "h": "3685b4ff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And even.</b> – He states a novelty: even though it is not an ornament of beauty, its way is so, and it is not a burden.",
+   "note": ""
+  },
+  "6:6:1:5": {
+   "he": "<b>ערביות.</b> נשים ישראלית שבערביא:",
+   "h": "d7a54748",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Arabian [women].</b> – Jewish women who are in Arabia.",
+   "note": ""
+  },
+  "6:6:2:1": {
+   "he": "גמ' <b>פודגרה.</b> שם חולי:",
+   "h": "03793157",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b><i>Podagra</i>.</b> – The name of an illness.",
+   "note": ""
+  },
+  "6:6:2:2": {
+   "he": "<b>אפי' טס.</b> וסלע דתני במתני' לאו דוקא:",
+   "h": "a99361e4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even a plate.</b> – And the <i>sela</i> taught in the Mishnah is not specific.",
+   "note": ""
+  },
+  "6:6:3:1": {
+   "he": "<b>יוצאות רעולות.</b> דרך ערביות להיות מעוטפות ראשן ופניהם חוץ מן העינים וקרי לה בלשון ערבי רעולות:",
+   "h": "e34cdd0b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They go out veiled.</b> – It is the way of Arabian [women] to have their heads and faces wrapped except for the eyes, and in the Arabic language it is called <i>re'ulot</i>, \"veiled.\"",
+   "note": ""
+  },
+  "6:6:3:2": {
+   "he": "<b>מדיות.</b> נשים ישראלית שבמדי:",
+   "h": "20587621",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Median [women].</b> – Jewish women who are in Media.",
+   "note": ""
+  },
+  "6:6:3:3": {
+   "he": "<b>פרופות.</b> שמעטפות בטלית ותולה הרצועה בשפתה האחד כנגד צוארה ובשפתה השני כורכת אבן או אגוז וקושרת:",
+   "h": "a596f40d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Fastened (<i>perufot</i>).</b> – That they wrap themselves in a cloak and hang the strap on its one edge opposite her neck, and on its second edge she wraps a stone or a nut and ties it.",
+   "note": ""
+  },
+  "6:6:3:4": {
+   "he": "לא גרסינן והא תנינן ואגב שיטפא דלישנא דלעיל בפירקין כתבוהו לכאן:",
+   "h": "e00293a1",
+   "temple": "",
+   "note_required": false,
+   "en": "We do not read \"and did we not learn\"; and because of the flow of the language above in our chapter, they wrote it here.",
+   "note": ""
+  },
+  "6:6:3:5": {
+   "he": "<b>ואפילו כרוך על צוארה.</b> יוצאה בהן ובלבד שלא יהיו צבועין כי אם הם צבועין חיישינן דלמא שלפא ומחויא ובטבילה נמי אינן חוצצין שהמים באים בהן שעל צוארה אינה מהדקת שלא תחנוק:",
+   "h": "010d0904",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And even if wound around her neck.</b> – She goes out with them, provided they are not dyed; for if they are dyed, we are concerned lest she take them off to show them. And in immersion too they do not interpose, for the water comes into them; for on her neck she does not tighten [them], so that she should not choke.",
+   "note": ""
+  },
+  "6:6:3:6": {
+   "he": "<b>לא תקבל עליך מתני'.</b> כפי שהיא שנויה שיוצאות בקיסמין שבאזניהם אלא תני אבל לא בקיסמין שבאזניהם דכיון דלאו תכשיט נוי הן משוי הן:",
+   "h": "a724e5bb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Do not accept the Mishnah.</b> – As it is taught, that they go out with the chips in their ears; rather teach, \"but not with the chips in their ears,\" for since they are not an ornament of beauty, they are a burden.",
+   "note": ""
+  },
+  "6:6:3:7": {
+   "he": "<b>כיני מתני'.</b> כן היא מתני' מדיות פרופות. ולא תיתני ומדיות שנפרש דמדיות יוצאות רעולות ופרופות אלא דמדיות יוצאות פרופות ולא רעולות:",
+   "h": "50cebb10",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So is the Mishnah.</b> – So is the Mishnah: \"Median [women], fastened.\" And do not teach \"and Median [women],\" so that we would explain that Median [women] go out veiled and fastened; rather, that Median [women] go out fastened and not veiled.",
+   "note": ""
+  },
+  "6:7:1:1": {
+   "he": "מתני' <b>פורפות.</b> כמו קרסים דמתרגמינן פורפין כל המחבר בגד לחבירו קרי פריפה:",
+   "h": "ae3fa9c1",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>She fastens (<i>porefet</i>).</b> – Like \"clasps\" (Exodus 26:6), which we render <i>purpin</i>; anything that joins one garment to another is called <i>perifah</i>.",
+   "note": ""
+  },
+  "6:7:2:1": {
+   "he": "גמ' <b>לא שנו.</b> שאין פורפין לכתחלה דוקא אבן ומטבע אבל אגוז פורפין אפילו לכתחלה והא דקתני רישא פורפת דמשמע לכתחלה קאי על האגוז והא דתני בסיפא ובלבד שלא תפרוף לכתחלה קאי אאבן ומטבע:",
+   "h": "1ce4b4a3",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>They taught only.</b> – That one may not fasten in the first place specifically a stone and a coin; but with a nut one fastens even in the first place. And what the first clause teaches, \"she fastens,\" which implies in the first place, refers to the nut; and what the last clause teaches, \"provided that she does not fasten in the first place,\" refers to the stone and the coin.",
+   "note": ""
+  },
+  "6:7:2:2": {
+   "he": "<b>כל דבר שהוא.</b> בר טלטול לעצמו הוא דמותר לטלטל לצורך גופו ומקומו כמו אגוז אבל אבן אפי' הקצהו לכך אסור דלאו בר טלטול לעצמו הוא:",
+   "h": "5e48f6c0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Anything that is.</b> – Movable in itself, it is permitted to move for the need of its body and its place, like a nut; but a stone, even if he set it aside for this, is forbidden, for it is not movable in itself.",
+   "note": ""
+  },
+  "6:8:1:1": {
+   "he": "מתני' <b>הקיטע.</b> שנקטעה רגלו:",
+   "h": "9198d2c6",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Mishnah: <b>The amputee.</b> – Whose leg was cut off.",
+   "note": ""
+  },
+  "6:8:1:2": {
+   "he": "<b>יוצא בקב שלו.</b> שעושין לו כמין רגל וחוקק בו מעט לשום ראש שוקו בתוכו דמנעל דידיה הוא ולא חיישינן דלמא משתליף ואתי לאתויי:",
+   "h": "342b4e38",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Goes out with his wooden leg (<i>kav</i>).</b> – That they make for him a kind of leg, and he hollows out in it a little to put the top of his shin inside it; for it is his shoe, and we are not concerned lest it slip off and he come to carry it.",
+   "note": ""
+  },
+  "6:8:1:3": {
+   "he": "<b>ורבי יוסי אוסר.</b> דחייש דלמא אתי לאתויי שכבר יכול לילך ד' אמות בלא הקב דהיינו על ידי מקלות שבידו:",
+   "h": "955f638c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And Rabbi Yose forbids.</b> – For he is concerned lest he come to carry it, for he can already walk four cubits without the wooden leg, that is, by means of the sticks in his hand.",
+   "note": ""
+  },
+  "6:8:1:4": {
+   "he": "<b>ואם יש לו בית קבול כתותין.</b> שנחקק בו כדי קבול כתיתין של בגדים רכים ומוכין להניח ראש שוקו עליהם:",
+   "h": "4c5490d6",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And if it has a receptacle for pads.</b> – That a hollow is carved in it, enough to receive pads of soft cloths and fluff, to place the top of his shin on them.",
+   "note": ""
+  },
+  "6:8:1:5": {
+   "he": "<b>טמא.</b> מקבל טומאת מגע אבל אם אין לו אלא בית קיבול ראש שוקו ואינו מניח שם כתיתין לאו בית קיבול לטומאה הוא והוה ליה כפשוטי כלי עץ דדומיא דשק בעינן שקיבול שלו עשוי לטלטל על ידו מה שנותנין לתוכו אבל שוקו אינו מיטלטל ע\"ג הכלי:",
+   "h": "0b782cf2",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Impure.</b> – It receives impurity of contact. But if it has only a receptacle for the top of his shin, and he does not place pads there, it is not a receptacle for impurity, and it is like flat wooden vessels; for we require [something] similar to a sack, whose receptacle is made to carry by it what is put inside it; but his shin is not carried upon the vessel.",
+   "note": ""
+  },
+  "6:8:1:6": {
+   "he": "<b>סמוכות שלו.</b> סמוכות של קיטע יש קיטע בשתי רגליו מהלך על שוקיו ועל ארכבותיו ועושה סמוכות של עור לשוקיו:",
+   "h": "822586a0",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>His supports.</b> – The supports of an amputee: there is an amputee in both his legs who walks on his shins and on his knees, and he makes supports of leather for his shins.",
+   "note": ""
+  },
+  "6:8:1:7": {
+   "he": "<b>טמאים מדרס.</b> אם זב הוא דהא לסמיכת גופו עביד ומדרס הזב עושה אב הטומאה:",
+   "h": "16d03355",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Are impure with <i>midras</i>.</b> – If he is a <i>zav</i>; for it is made for the support of his body, and the <i>midras</i> of the <i>zav</i> makes a primary source of impurity.",
+   "note": ""
+  },
+  "6:8:1:8": {
+   "he": "<b>ויוצאין בהן בשבת.</b> דתכשיט דידיה הוא:",
+   "h": "700c74eb",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And one goes out with them on Shabbat.</b> – For it is his ornament.",
+   "note": ""
+  },
+  "6:8:1:9": {
+   "he": "<b>ונכנסין בהן בעזרה.</b> דאע\"ג דתנן לא יכנס אדם להר הבית במנעלו הני לאו מנעל נינהו דלאו בראש רגלו הן:",
+   "h": "8f948980",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>And one enters with them into the Temple courtyard (<i>azarah</i>).</b> – For even though we learned, \"A person may not enter the Temple Mount with his shoe,\" these are not a shoe, for they are not on the end of his foot.",
+   "note": "The rule cited is Mishnah Berakhot 9:5: one may not enter the Temple Mount with one's staff, one's shoes or one's money belt, nor with dust on one's feet. It extends to the whole Temple Mount the reverence commanded at the burning bush, \"remove your shoes from your feet\" (Exodus 3:5), and the priests indeed served barefoot in the courtyard. Korban HaEdah explains why the amputee's leather supports are exempt: a shoe is defined by covering the end of the foot, and these sit on the shins and knees. Since they are not a shoe at all, nothing of the reverence owed to the holy place is violated, and the disabled person may enter the inner courtyard like anyone else."
+  },
+  "6:8:1:10": {
+   "he": "<b>כסא.</b> יש קיטע שיבשו וכווצו גידי שוקיו ואפילו על ארכבותיו אינו יכול לילך ועושין כמין כסא נמוך ויושב עליו וכשהוא מהלך נסמך על ידיו בספסלים קטנים ועוקר גופו מן הארץ ונדחף לפניו וחוזר ובא על אחוריו והכסא קשור לו מאחריו:",
+   "h": "96981f07",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>A chair.</b> – There is an amputee whose shin sinews have dried and shrunk, and he cannot walk even on his knees; and they make a kind of low chair, and he sits on it; and when he walks, he supports himself on his hands with small benches, lifts his body from the ground, pushes himself forward and comes back down on his rear; and the chair is tied to him behind.",
+   "note": ""
+  },
+  "6:8:1:11": {
+   "he": "<b>סמוכות.</b> של אותו קיטע עושה לו סמוכות של עור או של עץ לראשי שוקיו או רגליו התלויין וכשהוא נשען על ידיו ועוקר עצמו נשען גם על רגליו קצת:",
+   "h": "3b967e4e",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Supports.</b> – Of that amputee: he makes for himself supports of leather or of wood for the ends of his shins or his dangling legs; and when he leans on his hands and lifts himself, he leans also on his legs a little.",
+   "note": ""
+  },
+  "6:8:1:12": {
+   "he": "<b>ואין יוצאין בהן בשבת.</b> דאיידי דתלו ולא מנחו אארעא זימנין דמשתלפי א\"נ לרוב התפרקם מן הרגל נראה כאילו הוא מוליכן או גוררן:",
+   "h": "0eab5166",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And one does not go out with them on Shabbat.</b> – For since they dangle and do not rest on the ground, sometimes they slip off. Alternatively, because they are largely detached from the leg, it looks as if he is carrying or dragging them.",
+   "note": ""
+  },
+  "6:8:1:13": {
+   "he": "<b>ואין נכנסין בהן לעזרה.</b> דמנעל נינהו:",
+   "h": "68a9b041",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>And one does not enter with them into the Temple courtyard.</b> – For they are a shoe.",
+   "note": "Here the ruling is the reverse of the previous case. The supports of the amputee who moves on a low chair are fitted to the ends of his shins or his dangling feet, the place a shoe would cover, and so they count as shoes. Wearing them into the azarah would breach the rule of Mishnah Berakhot 9:5 against entering the Temple Mount shod. The difference between the two kinds of support is therefore not how firmly they are attached but where on the body they sit: a covering on the end of the foot is a shoe, and a shoe may not be brought into the holy precinct."
+  },
+  "6:8:1:14": {
+   "he": "<b>אנקטמין.</b> מפרש בגמ' טהורים. מקבל טומאה דאינו לא כלי תשמיש ולא תכשיט:",
+   "h": "cae39048",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b><i>Anqatmin</i>.</b> – It is explained in the Gemara. \"Pure\": it does not receive impurity, for it is neither a vessel of use nor an ornament.",
+   "note": ""
+  },
+  "6:8:2:1": {
+   "he": "גמ' <b>יוצאין בו.</b> הקיטע יוצא בקב שלו בשבת דסנדל הוא ואפ\"ה נכנס בו לעזרה:",
+   "h": "5fc1a643",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "Gemara: <b>One goes out with it.</b> – The amputee goes out with his wooden leg on Shabbat, for it is a sandal; and even so he enters with it into the Temple courtyard.",
+   "note": "This is the view the Gemara attributes to Shmuel, and it creates an apparent contradiction. For Shabbat the wooden leg counts as the amputee's sandal, which is why he may go out with it without it being a \"burden\". Yet the same statement allows him to enter the azarah with it, although shoes are excluded from the Temple Mount (Mishnah Berakhot 9:5). The next comments set out the difficulty and two attempts to resolve it, which show how the Yerushalmi defines the \"shoe\" that the holy place excludes."
+  },
+  "6:8:2:2": {
+   "he": "<b>נכנסין בו לעזרה ואינו סנדל.</b> בתמיה אם הוא סנדל אסור לכנוס בו לעזרה:",
+   "h": "46cd4ddb",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>One enters with it into the Temple courtyard, and it is not a sandal?</b> – In wonder: if it is a sandal, it is forbidden to enter with it into the Temple courtyard!",
+   "note": "The question exposes the tension in Shmuel's ruling: one and the same object cannot be a sandal for Shabbat and not a sandal for the Temple. The prohibition on shoes in the sanctuary is treated as absolute: whatever has the status of footwear is left outside, as the priests served barefoot. The Gemara must therefore either find a reason why this particular \"sandal\" does not fall under the Temple rule, or concede that Shmuel's two rulings cannot stand together."
+  },
+  "6:8:2:3": {
+   "he": "<b>עד די וכו'.</b> עד שאתה מקשה כן אדשמואל תקשי לך מתניתין דתנן סמוכות שלו וכו' יוצאין בהן בשבת ונכנסין בהן לעזרה אלא ודאי דאף על גב דהוא מנעל אינו דרך בזיון כמו שאר מנעל וסנדל דכל שאינו כמנעלים של כל אדם נכנסין בהן לעזרה א\"כ ה\"ה לקב של קיטע:",
+   "h": "cf340403",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>Until, etc.</b> – Before you raise this difficulty against Shmuel, let our Mishnah be difficult for you, for we learned: \"his supports, etc. – one goes out with them on Shabbat and one enters with them into the Temple courtyard.\" Rather, certainly, even though it is a shoe, it is not a way of disrespect like other shoes and sandals; for whatever is not like the shoes of every person, one enters with them into the Temple courtyard. If so, the same applies to the amputee's wooden leg.",
+   "note": "This first resolution grounds the Temple prohibition in disrespect: an ordinary shoe brings the ways of the street into the sanctuary, which is why it is excluded. Footwear that no ordinary person wears, a prosthesis made for one disabled man, does not carry that disrespect and so does not offend the holiness of the place. On this view the Mishnah's supports and the wooden leg are alike, and Shmuel's ruling stands. The reasoning recalls the general principle that the Temple Mount is not to be treated with lightness (Berakhot 9:5, \"one may not make it a shortcut\")."
+  },
+  "6:8:2:4": {
+   "he": "<b>אומר סופה וכו'.</b> פי' מסיפא מיהא קשיא אדשמואל דתני בה כסא וסמוכות שלו וכו' אין יוצאין בהן בשבת ואין נכנסין בהן לעזרה ואמאי אין נכנסין בהן לעזרה הא לא דמיא לשאר מנעלים אלא ודאי כיון דמנעל דידיה הוא אסור א\"כ ה\"ה קב של קיטע אין נכנסין בה וסמוכות דנכנסין בהן שאני דלאו מנעל נינהו לפי שאינן בראש רגלו:",
+   "h": "bc561f9e",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>Say its end, etc.</b> – Explanation: from the last clause, at least, there is a difficulty against Shmuel, for it teaches in it: \"the chair and his supports, etc. – one does not go out with them on Shabbat and one does not enter with them into the Temple courtyard.\" And why may one not enter with them into the Temple courtyard? Are they not unlike other shoes? Rather, certainly, since it is his own shoe, it is forbidden. If so, the same applies to the amputee's wooden leg: one does not enter with it. And the supports with which one enters are different, for they are not a shoe, because they are not on the end of his foot.",
+   "note": "The last clause of the Mishnah refutes the first resolution. The supports of the amputee on a low chair are not ordinary shoes either, yet they may not be brought into the azarah. So it is not public disrespect that decides but function: whatever serves this person as his shoe, on the end of his foot, is a shoe for the Temple too. The wooden leg, which serves the amputee as his shoe, is then excluded from the sanctuary, against what was attributed to Shmuel. Only the knee supports of the first clause remain permitted, because they do not sit where a shoe sits. Korban HaEdah thereby reaches a clear criterion for the rule of the sanctuary."
+  },
+  "6:8:2:5": {
+   "he": "<b>הונום קטמון.</b> היינו אנקטמון דמתני' אלא שבמקום ר' אבהו היו קורין אותו הונם קטמון:",
+   "h": "1d5fce0b",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b><i>Honom qatmon</i>.</b> – That is the <i>anqatmon</i> of the Mishnah; only in the place of Rabbi Abbahu they used to call it <i>honom qatmon</i>.",
+   "note": ""
+  },
+  "6:8:2:6": {
+   "he": "<b>חמרא דיידא.</b> הוא חמור שהליצנים עושים ונושאין אותו על כתפות ידיהם:",
+   "h": "6afe6015",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>A donkey of the <i>yayda</i>.</b> – It is a donkey that the jesters make, and they carry it on the shoulders of their arms.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

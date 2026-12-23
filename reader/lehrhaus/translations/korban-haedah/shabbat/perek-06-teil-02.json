@@ -1,0 +1,939 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 6,
+ "teil": 2,
+ "template": {
+  "stand": "0c0c6a24",
+  "created": "2026-12-23",
+  "halakhot": [
+   "6:2"
+  ],
+  "comments": 114,
+  "temple_notes": 1,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "6:2:1:1": {
+   "he": "מתני' <b>סנדל המסומר.</b> של עץ הוא ותוחבין מסמרות למעלה לחזק התחתון עם העליון:",
+   "h": "ab7cecdb",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>A nailed sandal.</b> – It is of wood, and they insert nails above to strengthen the lower [part] with the upper.",
+   "note": ""
+  },
+  "6:2:1:2": {
+   "he": "<b>ולא ביחיד.</b> בסנדל יחיד וטעמא מפרש בגמ' ולא בתפילין. אפי' למ\"ד שבת זמן תפילין גזרי' שמא צריך לפנות ואתי לאתויי ד\"א ברה\"ר:",
+   "h": "b148f614",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Nor with a single one.</b> – With a single sandal; and the Gemara explains the reason. \"Nor with tefillin\": even according to the one who says that Shabbat is a time for tefillin, we decree lest he need to relieve himself and come to carry them four cubits in the public domain.",
+   "note": ""
+  },
+  "6:2:1:3": {
+   "he": "<b>ולא בקמיע.</b> שכותבין וטוענין לרפואה:",
+   "h": "55a2a57a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Nor with an amulet.</b> – Which they write and carry for healing.",
+   "note": ""
+  },
+  "6:2:1:4": {
+   "he": "<b>שאינו מן המומחה.</b> אבל בקמיע מומחה שרי דתכשיט הוא לחולה כאחד ממלבושיו:",
+   "h": "be442f27",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That is not from an expert.</b> – But with an expert amulet it is permitted, for it is an ornament for the sick person, like one of his garments.",
+   "note": ""
+  },
+  "6:2:1:5": {
+   "he": "<b>קסדא.</b> כובע של עור שתחת כובע של נחושת:",
+   "h": "eed17e22",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Helmet (<i>kasda</i>).</b> – A leather hat that is under a copper hat.",
+   "note": ""
+  },
+  "6:2:1:6": {
+   "he": "<b>מגפיים.</b> אנפלאות של ברזל במלחמה:",
+   "h": "8e877e35",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Greaves (<i>megafayim</i>).</b> – Iron leggings in war.",
+   "note": ""
+  },
+  "6:2:1:7": {
+   "he": "<b>אינו חייב חטאת.</b> דכולהו מלבושין נינהו בחול למלחמה:",
+   "h": "ba935cb1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He is not liable to a sin offering.</b> – For all of them are garments on a weekday, for war.",
+   "note": ""
+  },
+  "6:2:2:1": {
+   "he": "גמ' <b>שהיו רואות את ראשו.</b> שהיה שנון כחרב ברוקה ולטושה והיו נרתעות ומפילות:",
+   "h": "94c8348b",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>That they saw its top.</b> – That it was sharp like a polished and whetted sword, and they recoiled and miscarried.",
+   "note": ""
+  },
+  "6:2:2:2": {
+   "he": "<b>שהיו שומעות את קולו.</b> שהמהלך בו משמיע קול גדול ונרתעות ומפילו':",
+   "h": "17c110c6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That they heard its sound.</b> – For one who walks in it makes a loud sound, and they recoiled and miscarried.",
+   "note": ""
+  },
+  "6:2:2:3": {
+   "he": "<b>ע\"י שהיו נדחקין זה בזה.</b> שהיה שעת השמד ונכנסו למערה ושמעו קול האויבים וסברו שעליהם הם באים ודחקו זה את זה והרגו זה את זה בברזל השנון ובמסמרות הנתונין בסנדל:",
+   "h": "3b250413",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Through their pressing against one another.</b> – For it was a time of persecution, and they entered a cave and heard the sound of the enemies and thought that they were coming upon them; and they pressed against one another and killed one another with the sharp iron and with the nails placed in the sandal.",
+   "note": ""
+  },
+  "6:2:2:4": {
+   "he": "<b>מה נפיק מביניהון.</b> מה איכא בין הנך תלתא טעמים:",
+   "h": "7bab8fa6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What emerges between them?</b> – What is [the difference] between these three reasons?",
+   "note": ""
+  },
+  "6:2:2:5": {
+   "he": "<b>הדוסטא.</b> סנדל המסומר שאין הברזל השנון יוצא מראשו אלא הוא תחת הרגל:",
+   "h": "f91b76e6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The <i>dusta</i>.</b> – A nailed sandal in which the sharp iron does not come out at its top but is under the foot.",
+   "note": ""
+  },
+  "6:2:2:6": {
+   "he": "<b>מותר.</b> שהרי אינן יכולין לראות ראשו:",
+   "h": "ba5aadcc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is permitted.</b> – For they cannot see its top.",
+   "note": ""
+  },
+  "6:2:2:7": {
+   "he": "<b>ולא בשעת השמד גזרו.</b> למ\"ד שגזרו עליו לפי שהיו נדחקין והרגו זה את זה א\"כ לא גזרו אלא בשעת השמד עכשיו שעבר השמד למה יהא אסור:",
+   "h": "f01589d1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And was it not at the time of persecution that they decreed?</b> – According to the one who says that they decreed about it because they pressed and killed one another, if so they decreed only at the time of persecution; now that the persecution has passed, why should it be forbidden?",
+   "note": ""
+  },
+  "6:2:2:8": {
+   "he": "<b>לא עמד ב\"ד.</b> שבאותו דור ובטלו ועכשיו אין כח ביד ב\"ד לבטלו שהיו הראשוני' גדולים בחכמה ובמנין ואע\"פ שנתבטל הטעם אפ\"ה צריך ב\"ד הגדול בחכמה ובמניין לבטל:",
+   "h": "41edba7c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>No court arose.</b> – In that generation and annulled it; and now the court has no power to annul it, for the earlier ones were great in wisdom and in number. And even though the reason has been annulled, nevertheless a court great in wisdom and in number is needed to annul [it].",
+   "note": ""
+  },
+  "6:2:2:9": {
+   "he": "<b>מעתה.</b> להנך טעמי דלעיל:",
+   "h": "9ce0a0f4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Now then.</b> – According to these reasons above.",
+   "note": ""
+  },
+  "6:2:2:10": {
+   "he": "<b>אפי' בחול.</b> יהא אסור להלך בסנדל המסומר:",
+   "h": "18b32bdb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even on a weekday.</b> – It should be forbidden to walk in a nailed sandal.",
+   "note": ""
+  },
+  "6:2:2:11": {
+   "he": "<b>ומשני לאו אורחי' דבר נש.</b> שיתקין לו שני זוגות מנעלים אחד לחול וא' לשבת וכיון שכן במה שגזרו שלא לצאת בו בשבת ממילא אף בחול לא יצא בו והטעם שגזרו בשבת דמעשה כי הוה בשבת הוה:",
+   "h": "73128005",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: it is not the way of a person.</b> – To prepare for himself two pairs of shoes, one for weekdays and one for Shabbat; and since so, by their decreeing not to go out with it on Shabbat, of itself he will not go out with it on a weekday either. And the reason they decreed on Shabbat is that the incident happened on Shabbat.",
+   "note": ""
+  },
+  "6:2:2:12": {
+   "he": "<b>טלה.</b> על המסמרים שבו מטלית שלא יהיו נראים מבחוץ:",
+   "h": "7e92a829",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He patched.</b> – A cloth over the nails in it, so that they should not be seen from outside.",
+   "note": ""
+  },
+  "6:2:2:13": {
+   "he": "<b>מותר.</b> לצאת בו שאז נתבטלו כל הני טעמים דלעיל:",
+   "h": "774bfa4c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is permitted.</b> – To go out with it, for then all these reasons above are annulled.",
+   "note": ""
+  },
+  "6:2:2:14": {
+   "he": "<b>הוות רגליה שחקה.</b> נשחק רגלו מחמת מכה ולא היה יכול לצאת בסנדל אחר ויצא בסנדל המסומר שטלה עליו מטלית:",
+   "h": "3940e575",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His foot was worn.</b> – His foot was worn because of a wound, and he could not go out with another sandal, and he went out with a nailed sandal on which he had patched a cloth.",
+   "note": ""
+  },
+  "6:2:3:1": {
+   "he": "<b>כמה מסמרין יהו בו.</b> ויהא מותר לצאת בו דאינן אלא לנוי ל\"א כמה מסמרין יהיו בו ויהא מותר לטלות עליו מטלית כדי לצאת וכן פי' בי\"מ והראשון נ\"ל וכ\"מ ברבה קהלת וכן מפורש בתוספתא פ\"ה:",
+   "h": "6121161b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How many nails may be in it?</b> – And it be permitted to go out with it, for they are only for adornment. Another version: how many nails may be in it, and it be permitted to patch a cloth on it in order to go out? And so it is explained in Yefeh Mar'eh; and the first seems [correct] to me, and so it is implied in Kohelet Rabbah, and so it is explicit in the Tosefta, chapter five.",
+   "note": ""
+  },
+  "6:2:3:2": {
+   "he": "<b>וכימיך דבאך.</b> דכתיב ברזל ונחושת מנעליך וכימיך ודרש הכי ברזל שבמנעליך יהיה כימיך שהם ימי השבוע:",
+   "h": "08669540",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And as your days, so shall your strength be.\"</b> – For it is written, \"Iron and copper shall be your shoes, and as your days,\" etc. (Deuteronomy 33:25); and he expounds so: the iron in your shoes shall be as your days, which are the days of the week.",
+   "note": ""
+  },
+  "6:2:3:3": {
+   "he": "<b>תשעה.</b> כנגד תשעה ירחי לידה:",
+   "h": "4f1e5823",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Nine.</b> – Corresponding to the nine months of birth.",
+   "note": ""
+  },
+  "6:2:3:4": {
+   "he": "<b>כמנין משמרות.</b> כהונה ולוייה דהוה כ\"ד כי כן חלקם דוד ויהונתן:",
+   "h": "07c41286",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Like the number of the watches.</b> – Of the priesthood and the Levites, which were twenty-four; for so David and Jonathan divided them.",
+   "note": "The Temple service was carried out by twenty-four watches of priests, each serving one week in turn, with the Levites divided into a matching number of courses (1 Chronicles 24:1–19; 25:8–31). Scripture attributes the arrangement to David, with Samuel the seer (1 Chronicles 9:22), and Korban HaEdah names David and Jonathan. The watches changed over on the Sabbath, so the image of twenty-four nails ties the Sabbath shoe to the rhythm of the Temple service. Even after the destruction the twenty-four watches were remembered: they were recited, and lists of their towns were set up in synagogues in the Land of Israel."
+  },
+  "6:2:3:5": {
+   "he": "<b>י\"ג באחד וי\"א באחרת.</b> ומפני זוגות לא נתן כאן י\"ב וכאן י\"ב:",
+   "h": "4535ca9c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Thirteen in one and eleven in the other.</b> – And because of [the danger of] pairs he did not put twelve here and twelve there.",
+   "note": ""
+  },
+  "6:2:3:6": {
+   "he": "<b>כליבי'.</b> כמו כלבוס השנוי בבבלי מסמר ששני ראשיו חדין וכפופין ונועץ שני ראשיו בעץ:",
+   "h": "7d5c57b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Kelivei</i>.</b> – Like <i>kelivus</i> taught in the Bavli: a nail whose two ends are sharp and bent, and he sticks its two ends into the wood.",
+   "note": ""
+  },
+  "6:2:3:7": {
+   "he": "<b>מהו ליתנם.</b> למסמורות ע\"ג סנדל אחד והשני בלי מסמרים:",
+   "h": "6c6b2f83",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>May one put them?</b> – The nails on one sandal, and the second without nails?",
+   "note": ""
+  },
+  "6:2:3:8": {
+   "he": "<b>א\"ל שרי.</b> דבשני סנדלים גזרו ולא בסנדל אחד:",
+   "h": "d7b90d83",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: it is permitted.</b> – For they decreed about two sandals and not about one sandal.",
+   "note": ""
+  },
+  "6:2:3:9": {
+   "he": "ה\"ג מאי ליתנם ע\"ג מנעל:",
+   "h": "5f3653fa",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"What about putting them on a shoe?\"",
+   "note": ""
+  },
+  "6:2:3:10": {
+   "he": "<b>א\"ל שרי.</b> דבסנדל גזרו ולא במנעל:",
+   "h": "41d10775",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: it is permitted.</b> – For they decreed about a sandal and not about a shoe.",
+   "note": ""
+  },
+  "6:2:3:11": {
+   "he": "<b>אבל סכין ומדיחן אותן.</b> במים:",
+   "h": "2e7e8983",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But one anoints and rinses them.</b> – With water.",
+   "note": ""
+  },
+  "6:2:3:12": {
+   "he": "<b>הראשונים.</b> תלמידיו הראשונים שהיו לו בילדותו אמרו משמו מגרדין:",
+   "h": "bcf0d6af",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The early ones.</b> – His first students, whom he had in his youth, said in his name that one scrapes.",
+   "note": ""
+  },
+  "6:2:3:13": {
+   "he": "<b>ה\"ג ואיתשלת לרב.</b> ושאלו לרב איך שמע מר\"ח:",
+   "h": "8a6f36cb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"And it was asked of Rav.\"</b> – And they asked Rav how he heard from Rabbi Ḥiyya.",
+   "note": ""
+  },
+  "6:2:3:14": {
+   "he": "<b>הא אזילא וכו'.</b> כלומר הא רב דהוא מתלמידי ר\"ת הראשונים ואמר אין מגרדין:",
+   "h": "03a25a1f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here goes, etc.</b> – That is, here Rav, who is among the first students of Rabbi Ḥiyya, said that one does not scrape.",
+   "note": ""
+  },
+  "6:2:3:15": {
+   "he": "<b>ובלבד באחורי הסכין.</b> שלא יקלוף העור:",
+   "h": "e0b7fb26",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided that with the back of the knife.</b> – So that he should not peel the leather.",
+   "note": ""
+  },
+  "6:2:3:16": {
+   "he": "<b>ומשזגין.</b> רחץ במים מתרגמינן שזג מיא וה\"נ רחיצה במים הוא:",
+   "h": "394197b5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they rinse (<i>meshazgin</i>).</b> – \"And he shall bathe in water\" (Leviticus 15:5 and often) we render with <i>shazag</i>; and here too it is washing with water.",
+   "note": ""
+  },
+  "6:2:3:17": {
+   "he": "<b>והוא בתוך המנעל.</b> שהמנעל כהנה ממנו ונמצא מעבדו:",
+   "h": "c3cc6b60",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is inside the shoe.</b> – For the shoe benefits from it, and it turns out that he processes it.",
+   "note": ""
+  },
+  "6:2:3:18": {
+   "he": "<b>ומתעגל.</b> ומתגלגל:",
+   "h": "cab1227a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he rolls.</b> – And he rolls about.",
+   "note": ""
+  },
+  "6:2:3:19": {
+   "he": "<b>קטיבלייא.</b> עור שלוק שעושין ממנו משטחות לשלחן ולמטה:",
+   "h": "8117cc96",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Katavalya</i>.</b> – Boiled leather from which they make spreads for the table and for the bed.",
+   "note": ""
+  },
+  "6:2:3:20": {
+   "he": "<b>ומתעגל עליה.</b> שנראה שעושה לעבד העור שהשיש אינו בולע דבר ונכנס כולו בעור:",
+   "h": "93be4849",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And rolls on it.</b> – For it looks as if he does it to process the leather; for marble absorbs nothing, and all of it enters the leather.",
+   "note": ""
+  },
+  "6:2:4:1": {
+   "he": "<b>אין לובשין.</b> נשים:",
+   "h": "69fa0a6e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One may not put on.</b> – Women.",
+   "note": ""
+  },
+  "6:2:4:2": {
+   "he": "<b>מנעלים וסנדלים חדשים.</b> שלא יצאו בהן מבע\"י דאשה מקפדת אם אינו מכוון למדת רגלה אבל אם יצאה בהן כבר יודעת אם הוא ראוי לה:",
+   "h": "2144af22",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>New shoes and sandals.</b> – In which they did not go out while it was still day; for a woman is particular if it does not fit the measure of her foot. But if she already went out in them, she knows whether it is fit for her.",
+   "note": ""
+  },
+  "6:2:4:3": {
+   "he": "<b>כמה יהא בהלוכן.</b> ויהא נקרא מנעל ישן:",
+   "h": "769a1aa9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How much must he walk in them?</b> – So that it be called an old shoe.",
+   "note": ""
+  },
+  "6:2:4:4": {
+   "he": "<b>מבית רבא דבר קפרא.</b> מבית המדרש של ב\"ק עד ב\"ה של ר' הושעיא:",
+   "h": "9f756d54",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From the house of the master Bar Kappara.</b> – From the study house of Bar Kappara to the study house of Rabbi Hoshaya.",
+   "note": ""
+  },
+  "6:2:4:5": {
+   "he": "<b>מן כנישתא דבבלאי.</b> מן ביהכ\"נ של בבליים עד מקום דירתו של רבי חמא ב\"ח וכל א' נתן סימן במקומו:",
+   "h": "445d8db5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From the synagogue of the Babylonians.</b> – From the synagogue of the Babylonians to the place of the residence of Rabbi Ḥama bar Ḥanina; and each gave a sign in his own place.",
+   "note": ""
+  },
+  "6:2:4:6": {
+   "he": "<b>סדרא רובא.</b> בית המדרש הגדול:",
+   "h": "671ea14a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The great <i>sidra</i>.</b> – The great study house.",
+   "note": ""
+  },
+  "6:2:5:1": {
+   "he": "<b>אזניו.</b> מקום קביעת הרצועות אחת מבחוץ ואחת מבפנים כעין שיש למנעלים שלנו:",
+   "h": "1a8a4f66",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Its ears.</b> – The place where the straps are fixed, one outside and one inside, like what our shoes have.",
+   "note": ""
+  },
+  "6:2:5:2": {
+   "he": "<b>תבטיו.</b> הוא העור שע\"ג הרגל ועשויין לאחוז בהן ללבוש המנעול ולפי שהן חובטין ומדלדלין ע\"ג הרגל נקרא חבטיו מלשון חבטה וכן בל\"א נקרא קלפי\"ן:",
+   "h": "3514ee6d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Its <i>ḥavatav</i>.</b> – It is the leather over the foot, and they are made to hold on to in putting on the shoe; and because they strike (<i>ḥovtin</i>) and dangle over the foot, they are called <i>ḥavatav</i>, from the expression <i>ḥavatah</i>; and likewise in a foreign language they are called <i>klapin</i>.",
+   "note": ""
+  },
+  "6:2:5:3": {
+   "he": "<b>תרסיותיו.</b> הרצועות של הסנדל כ\"פ בערוך:",
+   "h": "1574f0bc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Its <i>tarsiyotav</i>.</b> – The straps of the sandal; so the Arukh explained.",
+   "note": ""
+  },
+  "6:2:5:4": {
+   "he": "<b>ה\"ג או שפירשה אחת מכפיו.</b> וכפיו הוא מה שתחת פרסת הרגל וקורין אותו זול\"א בלע\"ז:",
+   "h": "ee3a0295",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"or if one of its soles came apart.\"</b> – And its sole is what is under the sole of the foot, and they call it <i>sole</i> in the vernacular.",
+   "note": ""
+  },
+  "6:2:5:5": {
+   "he": "<b>טהור.</b> דתו לא מתקני ליה ואי נמי מתקני ליה חידוש הוא והשתא מיהא בטיל ליה:",
+   "h": "a698274f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Pure.</b> – For they no longer repair it; and even if they repair it, it is a new thing, and now at least it is nullified.",
+   "note": ""
+  },
+  "6:2:5:6": {
+   "he": "<b>טמא.</b> לא פרחה טומאה מעליו דאכתי מנא הוא ואפי' נפסקה החיצונה דאי בעי מפיך ליה מימין לשמאל ונמצא חיצונה נעשית פנימית:",
+   "h": "a270e1b5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Impure.</b> – The impurity has not departed from it, for it is still a vessel; and even if the outer one was torn, for if he wants he turns it from right to left, and the outer one becomes the inner one.",
+   "note": ""
+  },
+  "6:2:5:7": {
+   "he": "<b>הלכה כר\"י לענין שבת.</b> וכדמסי' דאף לענין שבת פליגי:",
+   "h": "0d88106a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The law is like Rabbi Yehuda regarding Shabbat.</b> – And as he concludes, that even regarding Shabbat they disagree.",
+   "note": ""
+  },
+  "6:2:6:1": {
+   "he": "<b>הוה ליה עובדא.</b> שנפסקה לו החיצונה ושאל לר' יעקב בר אחא אם מותר לצאת בו בשבת:",
+   "h": "cb034c2a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He had an incident.</b> – That the outer one was torn for him, and he asked Rabbi Ya'akov bar Aḥa whether it is permitted to go out with it on Shabbat.",
+   "note": ""
+  },
+  "6:2:6:2": {
+   "he": "ה\"ג כשם שהן חלוקים בטומאה כך הן חלוקים בשבת:",
+   "h": "b7c5e9ea",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"Just as they disagree about impurity, so they disagree about Shabbat.\"",
+   "note": ""
+  },
+  "6:2:6:3": {
+   "he": "<b>והורי ליה כרבנן.</b> דמותר לצאת בו דכלי הוא:",
+   "h": "010c79d3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he ruled for him like the Rabbis.</b> – That it is permitted to go out with it, for it is a vessel.",
+   "note": ""
+  },
+  "6:2:6:4": {
+   "he": "<b>ושמע מימר וכו'.</b> היה מתמיה על ר\"י בר אחא דאמר בשם רב הלכה כר\"י ושמע מר\"ח בר בא דפסק כרבנן ושתק א\"נ אר\"ח בר בא היה מתמה שלא פסק כר\"י:",
+   "h": "3935a7ed",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he heard it said, etc.</b> – He was wondering about Rabbi Ya'akov bar Aḥa, who said in the name of Rav that the law is like Rabbi Yehuda, and heard from Rabbi Ḥiyya bar Ba that he ruled like the Rabbis, and was silent. Alternatively, Rabbi Ḥiyya bar Ba was wondering that he did not rule like Rabbi Yehuda.",
+   "note": ""
+  },
+  "6:2:7:1": {
+   "he": "<b>ה\"ג כדברי מי שהוא מטמא מותר לצאת בו וכדברי מי שהוא מטהר אסור לצאת בו.</b> וכן הוא ביבמות:",
+   "h": "cf0c6f7d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"According to the words of the one who declares it impure, it is permitted to go out with it; and according to the words of the one who declares it pure, it is forbidden to go out with it.\"</b> – And so it is in Yevamot.",
+   "note": ""
+  },
+  "6:2:7:2": {
+   "he": "<b>ולא אפיק גביה כלום.</b> ולא הוציא ממנו הלכה ברורה כמאן מורינן בי מדרשא:",
+   "h": "ddccaf44",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he did not bring out anything from him.</b> – And did not bring out from him a clear law, like whom we rule in the study house.",
+   "note": ""
+  },
+  "6:2:8:1": {
+   "he": "<b>אבל מטייל הוא.</b> בסנדל שנפסק בשבת עד שמגיע לפתח חצירו אע\"פ שאסור לצאת בו לרה\"ר:",
+   "h": "c6da90de",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But he may walk.</b> – In a sandal that was torn on Shabbat until he reaches the entrance of his courtyard, even though it is forbidden to go out with it into the public domain.",
+   "note": ""
+  },
+  "6:2:8:2": {
+   "he": "<b>באיסטרטן.</b> רחבות קטנות והן בתוך החצר:",
+   "h": "1937d0e8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>On the <i>istraton</i>.</b> – Small squares, and they are inside the courtyard.",
+   "note": ""
+  },
+  "6:2:8:3": {
+   "he": "<b>מן דמטון לפילי.</b> כשהגיעו לפתח הרחבה:",
+   "h": "302a4b86",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When they reached the gate.</b> – When they reached the entrance of the square.",
+   "note": ""
+  },
+  "6:2:8:4": {
+   "he": "<b>א\"ל.</b> ר\"ז:",
+   "h": "5a215d87",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – Rabbi Ze'ira.",
+   "note": ""
+  },
+  "6:2:8:5": {
+   "he": "<b>זהו פתח חצירך.</b> ואסור לך לצאת יותר:",
+   "h": "41f02e0b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This is the entrance of your courtyard.</b> – And it is forbidden for you to go out further.",
+   "note": ""
+  },
+  "6:2:8:6": {
+   "he": "<b>כרך סובנה.</b> כרך סיב של דקל ע\"ג סנדל שנפסק בשבת ויצא בו:",
+   "h": "4128ce30",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He wound fiber.</b> – He wound palm fiber over a sandal that was torn on Shabbat and went out with it.",
+   "note": ""
+  },
+  "6:2:8:7": {
+   "he": "<b>אגוד מלבניקי.</b> אגודה של ירק ששמו מלבניקי:",
+   "h": "690dd853",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A bundle of <i>malbeniki</i>.</b> – A bundle of a vegetable whose name is <i>malbeniki</i>.",
+   "note": ""
+  },
+  "6:2:8:8": {
+   "he": "<b>מן המוכן הוא.</b> דחזי למאכל בהמה ומותר לטלטלו:",
+   "h": "cc51118c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is among what is prepared.</b> – For it is fit for animal feed, and it is permitted to move it.",
+   "note": ""
+  },
+  "6:2:8:9": {
+   "he": "<b>ה\"ג טלקיה לחנותא דחליטרא ויקר אוף ציבחר הזה סרד יקר.</b> כן הגירסא ביבמות וה\"פ היה זורק לסנדל שנפסק לו בשבת לחנות של תכשיטים ומרגליות ושאר דברים יקרים ואמר אף שנפסק המעט הזה מ\"מ כבגד שרד היקר הוא חשוב כלומר מותר להביאו לרה\"י:",
+   "h": "212f3a84",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"He threw it into the shop of the <i>ḥalitra</i>, and it was precious; even this little is [like] a precious <i>serad</i>.\"</b> – So is the reading in Yevamot. And this is the explanation: he would throw the sandal that was torn on Shabbat into a shop of ornaments and pearls and other precious things, and said: even though this little [thing] was torn, nevertheless it is valuable like a precious woven garment (<i>serad</i>); that is, it is permitted to bring it into a private domain.",
+   "note": ""
+  },
+  "6:2:8:10": {
+   "he": "<b>טלקיה.</b> השליך ותשלך את הילד מתרגמינן וטלקת ית טליא:",
+   "h": "ebfd5c41",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He threw it.</b> – \"And she cast (<i>va-tashlekh</i>) the child\" (Genesis 21:15) we render \"and she threw (<i>u-telakat</i>) the child.\"",
+   "note": ""
+  },
+  "6:2:8:11": {
+   "he": "<b>דחליטרא.</b> תכשיט ותעד נזמה וחלייתה מתרגמינן ואיתקנת בקדשהא ובחליטא מרגליתא:",
+   "h": "ce267ac6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Of the <i>ḥalitra</i>.</b> – An ornament; \"and she decked herself with her rings and her jewels (<i>ḥelyatah</i>)\" (Hosea 2:15) we render \"and she adorned herself with her nose-rings and with a <i>ḥalita</i> of pearls.\"",
+   "note": ""
+  },
+  "6:2:8:12": {
+   "he": "<b>מטלק ליה.</b> היה זורקו ברה\"ר במקום שנפסק:",
+   "h": "90d6452f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He would throw it.</b> – He would throw it in the public domain in the place where it was torn.",
+   "note": ""
+  },
+  "6:2:8:13": {
+   "he": "<b>מהו להחליף.</b> שהסנדיל יש לו שתי תרסיות והן של עור מקום קביעות הרצועות אחת מבחוץ ואחת מבפנים לבין שני הרגלים כעין שיש למנעלים שלנו וכשנפסקה החיצונה ראוי להפוך המנעלים וליתן של שמאל בימין וקמבעיא ליה אם מותר להחליף ולא גזרי' דלמא מחייכא עליה ואתי לאתויי ד' אמות ברשות הרבים:",
+   "h": "101fb004",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>May one exchange?</b> – For the sandal has two <i>tarsiyot</i>, and they are of leather, the place where the straps are fixed, one outside and one inside between the two feet, like what our shoes have. And when the outer one is torn, it is fit to reverse the shoes and put the left on the right. And he asks whether it is permitted to exchange, and we do not decree lest they laugh at him and he come to carry it four cubits in the public domain.",
+   "note": ""
+  },
+  "6:2:8:14": {
+   "he": "<b>אפילו כן.</b> אע\"פ שאני מתיר צא וראה אם יש זקן ות\"ח אחד ויסכים עמי להתיר אז תסמוך עלינו לעשות מעשה להיתירא:",
+   "h": "b3b44e98",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even so.</b> – Even though I permit, go out and see if there is an elder and Torah scholar who will agree with me to permit; then rely on us to do an act permitting it.",
+   "note": ""
+  },
+  "6:2:8:15": {
+   "he": "<b>שהוא מין מלבוש.</b> אע\"פ שמהפך המנעלים:",
+   "h": "65fd87c4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For it is a kind of garment.</b> – Even though he reverses the shoes.",
+   "note": ""
+  },
+  "6:2:8:16": {
+   "he": "<b>דתנינן.</b> בפרק מצות חליצה:",
+   "h": "7639710b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For we learned.</b> – In the chapter \"The commandment of ḥalitzah.\"",
+   "note": ""
+  },
+  "6:2:8:17": {
+   "he": "<b>חליצתה כשרה.</b> ש\"מ דמלבוש הוא אפי' בהפוך:",
+   "h": "c453c5ee",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Her ḥalitzah is valid.</b> – We learn from it that it is a garment even reversed.",
+   "note": ""
+  },
+  "6:2:8:18": {
+   "he": "<b>הדא דתימר.</b> הא דאמרן דבשל שמאל בימין חליצת' כשרה ויוצאין בו בשבת בשנתנו לאורך רגלו אבל כשנתנו ברוחב רגלו צריך שיחפה הסנדל רוב רגלו:",
+   "h": "35cf8485",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This that you say.</b> – That which we said, that with a left on the right her ḥalitzah is valid and one goes out with it on Shabbat, is where he put it along the length of his foot; but when he put it across the width of his foot, the sandal must cover most of his foot.",
+   "note": ""
+  },
+  "6:2:9:1": {
+   "he": "<b>מפני החשד.</b> שיאמרו דטעין ליה לסנדל השני תחת בית השחי כלומר אצילי ידיו שאינו ניכר:",
+   "h": "57eab0bb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of suspicion.</b> – That they will say that he carries the second sandal under his armpit, that is, under his arms, where it is not recognizable.",
+   "note": ""
+  },
+  "6:2:10:1": {
+   "he": "<b>מאן צייר ליה.</b> מי יודע שיש בו מכה שהרי הסנדל מכסהו והרואה יחשדהו שהוא טוען השני בידו א\"נ מי מעכבו שלא יתן על השני שאין בו מכה בשלמא על אותו שיש בו מכה י\"ל דלכך אינו נועלו משום שכואב למכתו אבל על השני למה אינו נותן:",
+   "h": "e1b5b9e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Who pictures it for him?</b> – Who knows that he has a wound, for the sandal covers it; and the onlooker will suspect him of carrying the second in his hand. Alternatively, who prevents him from putting [it] on the second, which has no wound? It is well with the one that has a wound – one can say that he does not put it on because it hurts his wound; but on the second, why does he not put it?",
+   "note": ""
+  },
+  "6:2:10:2": {
+   "he": "<b>על אותו שיש בו מכה הוא נותן.</b> שמכתו מוכחת עליו שרואין אותו צולע על ירכו ואין חושדין אותו שטוען את השני בידו אלא מכירין בו לפי מעשיו שפרסותיו קשות ואינו מצטער ביתדות הדרכים ולא נועלו אלא משום מכה ודי לו בזה שיש בו מכה לבדו:",
+   "h": "62c349c5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>On the one that has a wound he puts it.</b> – For his wound shows clearly on him, for they see him limping on his thigh, and they do not suspect him of carrying the second in his hand; but they recognize him by his conduct, that his soles are hard and he does not suffer from the pegs of the roads, and he puts it on only because of the wound; and it is enough for him in this that he has a wound alone.",
+   "note": ""
+  },
+  "6:2:10:3": {
+   "he": "כהדא דתני במס' דרך ארץ:",
+   "h": "f3f3ad90",
+   "temple": "",
+   "note_required": false,
+   "en": "Like what is taught in tractate Derekh Eretz.",
+   "note": ""
+  },
+  "6:2:10:4": {
+   "he": "<b>חולץ של שמאל.</b> שזה כבודה של ימין:",
+   "h": "60775f56",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He takes off the left.</b> – For this is the honor of the right.",
+   "note": ""
+  },
+  "6:2:10:5": {
+   "he": "<b>שלא תהא נראית של ימין פגומה.</b> כאלו יש בה מכה הואיל ואינו נועל אלא בה:",
+   "h": "0a169fc5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So that the right should not look defective.</b> – As if it had a wound, since he puts on [a shoe] only on it.",
+   "note": ""
+  },
+  "6:2:10:6": {
+   "he": "<b>ה\"ג א\"ל הדא אמרה וכו'.</b> וה\"פ א\"ל שמעון בר בא לר\"י מדבריך מוכח כשיש בה מכה ויוצא בשבת בסנדל יחידי נועל על אותו שיש בו מכה ולכך כל זמן שלא נעל השמאל נראה הימין כאלו יש בה מכה:",
+   "h": "cfc48201",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"He said to him: this says, etc.\"</b> – And this is the explanation: Shimon bar Ba said to Rabbi Yoḥanan: from your words it is proven that when it has a wound and he goes out on Shabbat with a single sandal, he puts it on the one that has a wound; and therefore, as long as he has not put on the left, the right looks as if it has a wound.",
+   "note": ""
+  },
+  "6:2:10:7": {
+   "he": "<b>א\"ל אין בבליא דקמתיה עליה.</b> שמעון בר בא בבלי היה וא\"ל ר\"י שפיר קאמרת וקמת על אמת הדבר להבין משנתינו:",
+   "h": "2c51e3b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: yes, Babylonian, for you have understood it.</b> – Shimon bar Ba was Babylonian, and Rabbi Yoḥanan said to him: you say well, and you have arrived at the truth of the matter, to understand our Mishnah.",
+   "note": ""
+  },
+  "6:2:11:1": {
+   "he": "<b>עם חשיכה.</b> סמוך לחשיכה:",
+   "h": "3baba1db",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Close to dark.</b> – Near dark.",
+   "note": ""
+  },
+  "6:2:11:2": {
+   "he": "<b>זה.</b> תפילין:",
+   "h": "9e6a2ce1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This.</b> – Tefillin.",
+   "note": ""
+  },
+  "6:2:11:3": {
+   "he": "<b>דרכו לחלוץ.</b> בלילה אפי' בחול וכשיבא סמוך לחשיכה יזכיר בו לחלוץ:",
+   "h": "294c832c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Its way is to take off.</b> – At night, even on a weekday; and when it comes close to dark he will remember to take [them] off.",
+   "note": ""
+  },
+  "6:2:11:4": {
+   "he": "<b>וזה.</b> סנדל המסומר בשאר ימות השבוע:",
+   "h": "9598b62a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And this.</b> – A nailed sandal on the other days of the week.",
+   "note": ""
+  },
+  "6:2:11:5": {
+   "he": "<b>אין דרכו לחלוץ.</b> בלילה וחיישינן שמא יצא בהן בשבת:",
+   "h": "ca352995",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Its way is not to take off.</b> – At night, and we are concerned lest he go out with them on Shabbat.",
+   "note": ""
+  },
+  "6:2:12:1": {
+   "he": "<b>נאמן לאדם אחד.</b> אותו אדם מותר לצאת בקמיעיו אבל שאר בני אדם לא אע\"פ שריפא להאי גברא בתלתא קמיע אפ\"ה לא מהני לשאר בני אדם דאמרינן מזלא דהאי גברא גרם דהוא מקבל כתבא:",
+   "h": "8f5ad768",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Trusted for one person.</b> – That person is permitted to go out with his amulets, but other people are not; even though it healed this man with three amulets, nevertheless it does not help for other people, for we say that this man's fortune caused it, that he receives the writing.",
+   "note": ""
+  },
+  "6:2:12:2": {
+   "he": "<b>נאמן לכל אדם.</b> שכבר אתחזק:",
+   "h": "b3157458",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Trusted for every person.</b> – For it has already been established.",
+   "note": ""
+  },
+  "6:2:13:1": {
+   "he": "<b>בין בעשבים.</b> דקמיע לשון קשר ושל עשבים נמי קרוי קמיע:",
+   "h": "66e10cbb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whether with plants.</b> – For <i>kamea</i> is an expression of tying, and one of plants is also called <i>kamea</i>.",
+   "note": ""
+  },
+  "6:2:13:2": {
+   "he": "<b>בשיר.</b> אצעדה:",
+   "h": "36154b50",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With a <i>shir</i>.</b> – A bracelet.",
+   "note": ""
+  },
+  "6:2:13:3": {
+   "he": "<b>מהו.</b> ליתן הקמיע לתוך קנה חלול ולצאת בו:",
+   "h": "86b25faf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What [is the law]?</b> – To put the amulet into a hollow reed and go out with it.",
+   "note": ""
+  },
+  "6:2:13:4": {
+   "he": "<b>מומייקה.</b> שם תכשיט הניתן על הצואר ומחובר לכסותו:",
+   "h": "2ee60049",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Mumeika</i>.</b> – The name of an ornament that is placed on the neck and attached to his garment.",
+   "note": ""
+  },
+  "6:2:13:5": {
+   "he": "<b>משום תכשיט.</b> פי' דאסרו לצאת בו לאחר החורבן ואפי' בחול:",
+   "h": "f4a7bd1d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of an ornament.</b> – Explanation: that they forbade going out with it after the destruction, and even on a weekday.",
+   "note": ""
+  },
+  "6:2:13:6": {
+   "he": "<b>ה\"ג אי משום תכשי' הוא לו.</b> וה\"פ אם משום תכשיט אתה בא לאסור לו:",
+   "h": "e16b241c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"If because of an ornament for him.\"</b> – And this is the explanation: if you come to forbid it for him because of an ornament –",
+   "note": ""
+  },
+  "6:2:13:7": {
+   "he": "<b>ודניאל ליסר.</b> היה לו לדניאל לאסור על עצמו וכתיב והלבישו לדניאל ארגונא והמניכא די דהבא על צואריה:",
+   "h": "1da21b92",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Then Daniel should be forbidden.</b> – Daniel should have forbidden it to himself; but it is written, \"and they clothed Daniel with purple, and [put] a chain (<i>hamnikha</i>) of gold about his neck\" (Daniel 5:29).",
+   "note": ""
+  },
+  "6:2:13:8": {
+   "he": "<b>והמניכא.</b> היינו מומייקא:",
+   "h": "b7f27ad2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And <i>hamnikha</i>.</b> – That is the <i>mumeika</i>.",
+   "note": ""
+  },
+  "6:2:13:9": {
+   "he": "<b>אי משום משוי בשבת.</b> נמי אין לאסרו דהא מחובר לכסות וכבר אמרנו לעיל כל המחובר לכסות ככסות ויוצאין בו:",
+   "h": "436c9fb8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If because of a burden on Shabbat.</b> – There is also no [reason] to forbid it, for it is attached to the garment, and we have already said above that whatever is attached to a garment is like the garment, and one goes out with it.",
+   "note": ""
+  },
+  "6:2:14:1": {
+   "he": "<b>שאינה אלא כמשמרה.</b> שלא תתקלקל ולא גזרו בו חכמים שאינו בהול כל כך שיבוא לידי שחיקת סממנים ולמירוח:",
+   "h": "dca02b7f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For it is only like a guard.</b> – That it should not be spoiled; and the Sages did not decree about it, for he is not so hurried that he would come to grinding medicines and to smearing.",
+   "note": ""
+  },
+  "6:2:14:2": {
+   "he": "<b>ה\"ג נותנין רטייה ע\"ג מכה בשבת.</b> כ\"ה בעירובין פ\"י והסמ\"ג גורס נותנין עלה ע\"ג מכה:",
+   "h": "8db5ed00",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"One may put a plaster on a wound on Shabbat.\"</b> – So it is in Eruvin, chapter ten; and the Semag reads, \"one may put a leaf on a wound.\"",
+   "note": ""
+  },
+  "6:2:14:3": {
+   "he": "<b>חוץ מעלי גפנים.</b> וה\"ה שאר עלים שמרפאים אסורים:",
+   "h": "743df821",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Except grape leaves.</b> – And the same applies to other leaves that heal, [which] are forbidden.",
+   "note": ""
+  },
+  "6:2:15:1": {
+   "he": "<b>ה\"ג הדא פיאה עיקר טב הוא סגין כד אית ביה וכו' או תשעה קטרין ובלחוד וכו'.</b> וה\"פ האי פיאה והוא מין זרעונים הוא שורש וסם טוב כשיש בו ה' או ז' או ט' קשרים:",
+   "h": "76c6a595",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"This madder is a very good root when it has, etc., or nine knots, and only,\" etc.</b> – And this is the explanation: this madder, which is a kind of seed, is a good root and medicine when it has five or seven or nine knots.",
+   "note": ""
+  },
+  "6:2:15:2": {
+   "he": "<b>ובלחוד דלא יתן מוי.</b> ובלבד שלא יצא ממנו מים:",
+   "h": "4ef0c2d1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And only that he should not put water.</b> – And provided that water should not come out of it.",
+   "note": ""
+  },
+  "6:2:16:1": {
+   "he": "<b>יברוחה.</b> מין חולי ל\"א לפי שיש סכנה למי שעוקר היברוחים והם הדודאים המוזכרים בראובן ולכן אמר שאסור לקרות פסוקים עליו כדי לעקרן:",
+   "h": "97511f6e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Yavruḥa</i>.</b> – A kind of illness. Another version: because there is danger for one who uproots the <i>yavruḥim</i>, and they are the mandrakes mentioned with Reuben; and therefore he said that it is forbidden to recite verses over it in order to uproot them.",
+   "note": ""
+  },
+  "6:2:16:2": {
+   "he": "<b>שהוא מתבע'.</b> שהוא נבעת בשינה:",
+   "h": "7045cb86",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That he is frightened.</b> – That he is frightened in sleep.",
+   "note": ""
+  },
+  "6:2:16:3": {
+   "he": "<b>כאן.</b> הא דאסור:",
+   "h": "e7744745",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here.</b> – This, that it is forbidden –",
+   "note": ""
+  },
+  "6:2:16:4": {
+   "he": "<b>משנפגע.</b> שניזק כבר ולכך הוא מיתבעית ואינו יכול לישן מפני שהוא נפגע:",
+   "h": "3037567d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>After he has been afflicted.</b> – That he has already been harmed, and therefore he is frightened and cannot sleep, because he has been afflicted.",
+   "note": ""
+  },
+  "6:2:16:5": {
+   "he": "<b>עד שלא נפגע.</b> אינו אלא להגין ושרי:",
+   "h": "76d120b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Before he has been afflicted.</b> – It is only to protect, and it is permitted.",
+   "note": ""
+  },
+  "6:2:16:6": {
+   "he": "<b>ה' מה רבו צרי.</b> דכתיב ביה ואתה ה' מגן בעדי ויענני יסמיכני הושיעני:",
+   "h": "2b004d6e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Lord, how many are my foes\" (Psalms 3:2).</b> – For it is written in it, \"But You, O Lord, are a shield about me\" (Psalms 3:4), \"and He answered me,\" \"He sustains me,\" \"save me\" (Psalms 3:5–8).",
+   "note": ""
+  },
+  "6:2:16:7": {
+   "he": "<b>עד כי אתה ה' מחסי.</b> דכתיב ביה מדבר הוות ומפחד לילה מחץ יעוף יומם דהיינו מזיק שטס כחץ וכן יפול מצדך אלף ורבבה מימינך:",
+   "h": "029cb5ee",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Up to \"For You, O Lord, are my refuge\" (Psalms 91:9).</b> – For it is written in it, \"of the pestilence that walks in darkness,\" and \"of the terror by night, the arrow that flies by day\" (Psalms 91:5–6) – that is a harmful spirit that flies like an arrow – and likewise \"a thousand shall fall at your side, and ten thousand at your right hand\" (Psalms 91:7).",
+   "note": ""
+  }
+ },
+ "review": {}
+}

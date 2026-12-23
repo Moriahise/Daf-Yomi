@@ -1,0 +1,835 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 6,
+ "teil": 5,
+ "template": {
+  "stand": "752281f5",
+  "created": "2026-12-23",
+  "halakhot": [
+   "6:9"
+  ],
+  "comments": 101,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "6:9:1:1": {
+   "he": "מתני' <b>בקשרים.</b> מפרש בגמרא:",
+   "h": "3062d6a1",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>With knots.</b> – It is explained in the Gemara.",
+   "note": ""
+  },
+  "6:9:1:2": {
+   "he": "<b>בזוגין.</b> של זהב לנוי:",
+   "h": "065e75e9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With bells.</b> – Of gold, for adornment.",
+   "note": ""
+  },
+  "6:9:1:3": {
+   "he": "<b>דרכי האמורי.</b> ניחוש הוא וכתיב ובחוקותיהם לא תלכו:",
+   "h": "5306a0c3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The ways of the Amorite.</b> – It is divination, and it is written, \"and in their statutes you shall not walk\" (Leviticus 18:3).",
+   "note": ""
+  },
+  "6:9:2:1": {
+   "he": "גמ' <b>בקשרי פואה.</b> גרנצ\"א קושרים בקשרים ותולין בצואר לרפואה ולא ידעתי לאיזה חולי רש\"י ול\"נ שהוא טוב לכל החלאי' כדאמרי' לעיל הדה פואה עיקר טב סגין הוא:",
+   "h": "64b39bef",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>With knots of madder.</b> – <i>Garantza</i>: they tie [it] in knots and hang [it] on the neck for healing, \"and I do not know for which illness\" – Rashi. And it seems to me that it is good for all illnesses, as we said above, \"this madder is a very good root.\"",
+   "note": ""
+  },
+  "6:9:2:2": {
+   "he": "<b>מהו וכל אדם.</b> דקתני במתניתין דודאי גדול אסור לצאת בזוגין שבצוארו ומשני בין קטנים וכו':",
+   "h": "e51606b9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is \"and every person\"?</b> – Which is taught in our Mishnah; for certainly an adult is forbidden to go out with bells that are on his neck. And he answers: \"whether minors,\" etc.",
+   "note": ""
+  },
+  "6:9:2:3": {
+   "he": "<b>בזוגין שבכסותו.</b> שהן. ארוגין כסותו דליכא למיחש דלמא אתי לאתויי ולא שליף ומחוי:",
+   "h": "9fae9f4c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With bells that are on his garment.</b> – That are woven into his garment; for there is no concern lest he come to carry [them], and he will not take [them] off to show [them].",
+   "note": ""
+  },
+  "6:9:2:4": {
+   "he": "<b>ואינו יוצא בזוגין שבצוארו.</b> ואיך קאמר ר\"ז שיוצאין בזוגין שבצוארו:",
+   "h": "ec8f35a0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he does not go out with bells that are on his neck.</b> – And how does Rabbi Ze'ira say that one goes out with bells that are on his neck?",
+   "note": ""
+  },
+  "6:9:2:5": {
+   "he": "<b>ומשני אלא כאן.</b> ברייתא דתני אין יוצאין בזוגין שבצוארו בגדולים דחיישינן דלמא מיפסיק ואתי לאתויי:",
+   "h": "992856b1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: rather, here.</b> – The baraita that teaches that one does not go out with bells that are on his neck [speaks] of adults, for we are concerned lest it break and he come to carry it.",
+   "note": ""
+  },
+  "6:9:2:6": {
+   "he": "<b>וכאן.</b> מתני' בקטנים דאפילו אי פסיק ומייתי ליה ליכא איסורא:",
+   "h": "876bbf13",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And here.</b> – Our Mishnah [speaks] of minors; for even if it breaks and he carries it, there is no prohibition.",
+   "note": ""
+  },
+  "6:9:3:1": {
+   "he": "<b>טב לאודנא.</b> טוב לכאב שבאזן אם הוא תולה אותו באזנו:",
+   "h": "ea20b456",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Good for the ear.</b> – Good for pain in the ear, if he hangs it on his ear.",
+   "note": ""
+  },
+  "6:9:3:2": {
+   "he": "<b>טב לשינתא.</b> יש שעושהו כדי שיישן ויש שעושהו שלא יישן שן של שועל חי הוא טוב שלא יישן ושל מת הוא טוב שיישן:",
+   "h": "7475252a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Good for sleep.</b> – There is one who makes it so that he will sleep, and there is one who makes it so that he will not sleep. The tooth of a live fox is good so that he will not sleep, and of a dead one is good so that he will sleep.",
+   "note": ""
+  },
+  "6:9:3:3": {
+   "he": "<b>לעכבית.</b> למכת קוץ:",
+   "h": "21b230f7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For <i>akavit</i>.</b> – For a thorn wound.",
+   "note": ""
+  },
+  "6:9:4:1": {
+   "he": "<b>ומחליף.</b> של שועל לעכבייתא ומסמר הצלוב לשינתא א\"נ ומחליף דר' מאיר אוסר וחכמים מתירין ופי' זה נראה עיקר:",
+   "h": "46f4c42a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And reverses.</b> – That of the fox for the <i>akavita</i> and the nail of the crucified for sleep. Alternatively, \"and reverses\": that Rabbi Meir forbids and the Sages permit; and this explanation seems the main one.",
+   "note": ""
+  },
+  "6:9:4:2": {
+   "he": "<b>כמתני'.</b> דר\"מ מתיר וחכמים אוסרין אפילו לרפואה משום דרכי האמורי:",
+   "h": "f28474bd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like our Mishnah.</b> – For Rabbi Meir permits and the Sages forbid even for healing, because of the ways of the Amorite.",
+   "note": ""
+  },
+  "6:9:4:3": {
+   "he": "<b>כל שהוא מרפא.</b> שנראי' רפואתו כגון שתיית כוס ותחבושת מכה:",
+   "h": "ecdb42d4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whatever heals.</b> – Whose healing is visible, such as drinking a cup and bandaging a wound.",
+   "note": ""
+  },
+  "6:9:4:4": {
+   "he": "<b>דרגי דרגיבות.</b> שיעלה מעלות ובתוספתא הגירסא האומר דגון קררון ה\"ז מדרכי האמורי וכ\"נ דשפיר קאי עלה פלוגתא דר\"י:",
+   "h": "4a0c0fd0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Dargei dargivut</i>.</b> – That he should go up steps. And in the Tosefta the reading is, \"One who says '<i>dagon qararon</i>' – this is among the ways of the Amorite\"; and so it seems [correct], for the dispute of Rabbi Yehuda fits well on it.",
+   "note": ""
+  },
+  "6:9:4:5": {
+   "he": "<b>דגון עכו\"ם.</b> ואינו משום חק האמוריים לחוד אלא עכו\"ם ממש ועובר על לאו דשם אלהים אחרים לא תזכירו:",
+   "h": "ada0f415",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Dagon is idolatry.</b> – And it is not only because of the statute of the Amorites, but actual idolatry, and he transgresses the prohibition, \"and make no mention of the name of other gods\" (Exodus 23:13).",
+   "note": ""
+  },
+  "6:9:4:6": {
+   "he": "<b>ה\"ג דגון עכו\"ם שנאמר וראש דגון וכו'.</b> ומייתי ראיה דדגון שם עכו\"ם:",
+   "h": "29068ed3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Dagon is idolatry, as it is said, 'and the head of Dagon,'\" etc. (1 Samuel 5:4).</b> – And he brings a proof that Dagon is the name of an idol.",
+   "note": ""
+  },
+  "6:9:4:7": {
+   "he": "<b>דוני דני.</b> התחזקו החביות:",
+   "h": "6b50a9e5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Doni dani</i>.</b> – \"Be strong, O barrels.\"",
+   "note": ""
+  },
+  "6:9:4:8": {
+   "he": "<b>לאו לאו.</b> שאינו עושה הדבר ששואלין ממנו ואיירי שאומר כן אפילו שאין שואלין ממנו בהפצרה:",
+   "h": "0e91bd59",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>No, no.</b> – That he does not do the thing they ask of him; and it speaks of where he says so even when they do not ask of him with insistence.",
+   "note": ""
+  },
+  "6:9:4:9": {
+   "he": "<b>לאל סור ממנו.</b> הרי לאו אחד ודעת דרכיך לא חפצנו הרי לאו השני:",
+   "h": "a7576f8b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"To God: depart from us.\"</b> – Here is one \"no\"; \"and we do not desire the knowledge of Your ways\" (Job 21:14) – here is the second \"no.\"",
+   "note": ""
+  },
+  "6:9:5:1": {
+   "he": "<b>יש סימן.</b> לחזור בענין ההוא כי יצליח:",
+   "h": "8da81475",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There is a sign.</b> – To return to that matter, for it will succeed.",
+   "note": ""
+  },
+  "6:9:5:2": {
+   "he": "<b>ובלבד לאחר ג' סימנין.</b> כגון שהצליח שלשה פעמים בענין ההוא או לא הצליח:",
+   "h": "1bafb3a1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And only after three signs.</b> – Such as that he succeeded three times in that matter, or did not succeed.",
+   "note": ""
+  },
+  "6:9:5:3": {
+   "he": "<b>מתה עלי רחל.</b> הרי אחד יוסף איננו שתים שמעון איננו תלתא אם את בנימן תקחו עלי היו כלנה כאלו מזלא דהאי גברא בישא הוא:",
+   "h": "ada1fe98",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Rachel died upon me.\"</b> – Here is one; \"Joseph is not\" – two; \"Simeon is not\" – three; \"and you would take Benjamin; upon me are all these\" (Genesis 42:36) – as if the fortune of this man is bad.",
+   "note": ""
+  },
+  "6:9:6:1": {
+   "he": "<b>הולכין אחר שמיעת בת קול.</b> כגון שבלבו להתחיל דבר ושמע קול או הן או לאו הולכין אחריו ואין בו משום ניחוש:",
+   "h": "5123d589",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One follows the hearing of a heavenly voice.</b> – Such as that he has in his heart to begin a matter, and he heard a voice, either \"yes\" or \"no\": one follows it, and there is no [prohibition] of divination in it.",
+   "note": ""
+  },
+  "6:9:6:2": {
+   "he": "<b>לפונייה.</b> שם מקום:",
+   "h": "03b62afd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To Ponaya.</b> – The name of a place.",
+   "note": ""
+  },
+  "6:9:6:3": {
+   "he": "<b>אבטיונס דרומאי.</b> שר אחד מן הרומיים:",
+   "h": "328f4611",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Avtiones the Roman.</b> – A prince, one of the Romans.",
+   "note": ""
+  },
+  "6:9:6:4": {
+   "he": "<b>ואקומי' מאחוריו.</b> הקים אותו ממקומו:",
+   "h": "daf278cd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he made him rise from behind him.</b> – He raised him from his place.",
+   "note": ""
+  },
+  "6:9:6:5": {
+   "he": "אר\"א הנה מכל העם לא הקים אדם כי אם אותי הלא דבר הוא:",
+   "h": "4c9843ec",
+   "temple": "",
+   "note_required": false,
+   "en": "Rabbi Eliezer said: behold, of all the people he raised no one but me; is it not a matter [of significance]?",
+   "note": ""
+  },
+  "6:9:6:6": {
+   "he": "<b>לית אפשר.</b> שאני אצא מזה עד שאדע מה יהיה בסופו של דבר הזה:",
+   "h": "a6fb9978",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is not possible.</b> – That I go out from here until I know what will be in the end of this matter.",
+   "note": ""
+  },
+  "6:9:6:7": {
+   "he": "<b>והוה התם.</b> חד נחש במקום שהיה ר\"א יושב שם תחלה והתחיל הנחש לצאת:",
+   "h": "fce5ff62",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And there was there.</b> – A snake, in the place where Rabbi Eliezer had first been sitting, and the snake began to come out.",
+   "note": ""
+  },
+  "6:9:6:8": {
+   "he": "<b>ה\"ג ויתיב ליה עד דו תמן אחת דריבוי.</b> יושב שם אחד מן השומרים:",
+   "h": "62242dd0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"And he sat until there was there one of the guards (<i>de-rivui</i>).\"</b> – One of the guards was sitting there.",
+   "note": ""
+  },
+  "6:9:6:9": {
+   "he": "<b>דריבוי.</b> כמו דרבונין שבמסכת בכורות ועיין בערוך:",
+   "h": "de183919",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>De-rivui</i>.</b> – Like <i>de-ravunin</i> in tractate Bekhorot; and see the Arukh.",
+   "note": ""
+  },
+  "6:9:6:10": {
+   "he": "<b>וקרא עלוי.</b> ר\"א ואתן אדם תחתיך כלומר במקומך ממש שנהרג במקומו ועל מקומו:",
+   "h": "2efd843c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he read over him.</b> – Rabbi Eliezer [read]: \"and I will give a man in your place (<i>taḥtekha</i>)\" (Isaiah 43:4), that is, in your very place; for he was killed in his place and on his spot.",
+   "note": ""
+  },
+  "6:9:7:1": {
+   "he": "הוה נפיק יצא לקצוץ עצים ראה אותו אחד מהקייצים שעושים תאנים קיץ בשדה:",
+   "h": "c687f427",
+   "temple": "",
+   "note_required": false,
+   "en": "He was going out – he went out to cut wood; one of the fig-harvesters, who make summer figs in the field, saw him.",
+   "note": ""
+  },
+  "6:9:7:2": {
+   "he": "<b>חיויא.</b> הנחש רץ אחר התלמיד:",
+   "h": "9a6e4673",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The snake.</b> – The snake was running after the student.",
+   "note": ""
+  },
+  "6:9:7:3": {
+   "he": "<b>א\"ל.</b> להתלמיד ראה הנחש רץ אחריך:",
+   "h": "e00041b2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – To the student: see, the snake is running after you.",
+   "note": ""
+  },
+  "6:9:7:4": {
+   "he": "<b>שבקיה.</b> הנחש לאותו תלמיד ואזל אחר הקייץ:",
+   "h": "b46ed564",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It left him.</b> – The snake [left] that student and went after the fig-harvester.",
+   "note": ""
+  },
+  "6:9:8:1": {
+   "he": "<b>גרמניא.</b> אחד מבני אשכנז שהיה עבד לר\"י הנשיא:",
+   "h": "0b20548d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Germania.</b> – One of the people of Ashkenaz, who was a slave of Rabbi Yehuda the Prince.",
+   "note": ""
+  },
+  "6:9:8:2": {
+   "he": "<b>נפק.</b> יצא ללות לרבי הילא:",
+   "h": "311c88b8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He went out.</b> – He went out to accompany Rabbi Hila.",
+   "note": ""
+  },
+  "6:9:8:3": {
+   "he": "<b>בעא איתגרייא.</b> רצה להתגרות ולישך לרבי הילא:",
+   "h": "bd2ea94a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He wanted to provoke.</b> – It wanted to attack and bite Rabbi Hila.",
+   "note": ""
+  },
+  "6:9:8:4": {
+   "he": "<b>גער.</b> הגרמני בכלב:",
+   "h": "bdb98c27",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He rebuked.</b> – The German [rebuked] the dog.",
+   "note": ""
+  },
+  "6:9:9:1": {
+   "he": "<b>הוה איעלל.</b> הוה נכנס לכפר אחד:",
+   "h": "d10c1366",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He was entering.</b> – He was entering a certain village.",
+   "note": ""
+  },
+  "6:9:9:2": {
+   "he": "<b>מי עלל.</b> כשנכנס נכשל באצבעו:",
+   "h": "b321cad2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>As he entered.</b> – When he entered, he stumbled on his toe.",
+   "note": ""
+  },
+  "6:9:9:3": {
+   "he": "<b>עאל.</b> נכנס ושמע קול התינוקות קורין אם בגפו וכו':",
+   "h": "09e3b4b3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He entered.</b> – He entered and heard the voice of the children reading, \"If he comes in by himself (<i>be-gapo</i>)\" (Exodus 21:3), etc.",
+   "note": ""
+  },
+  "6:9:9:4": {
+   "he": "<b>הטחה זו.</b> רק מכה זו לבדה:",
+   "h": "76ddd8f2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This blow.</b> – Only this blow alone.",
+   "note": ""
+  },
+  "6:9:10:1": {
+   "he": "<b>הוי מתחמדין.</b> חשקה נפשם לראות לשמואל בבבל לשאול ממנו ספיקות שהיו להם:",
+   "h": "ac060e56",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They were longing.</b> – Their soul desired to see Shmuel in Babylonia, to ask him doubts that they had.",
+   "note": ""
+  },
+  "6:9:10:2": {
+   "he": "<b>וסיימון.</b> נטלו הדבר ההוא לסימן ולא ירדו לבבל לשמואל:",
+   "h": "6e78f459",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they took [it] as a sign.</b> – They took that thing as a sign and did not go down to Babylonia to Shmuel.",
+   "note": ""
+  },
+  "6:9:11:1": {
+   "he": "<b>סלקין לבקרא.</b> עלו לבקר את רבי אחא שהיה חולה:",
+   "h": "d81cc3c1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They went up to visit.</b> – They went up to visit Rabbi Aḥa, who was sick.",
+   "note": ""
+  },
+  "6:9:11:2": {
+   "he": "<b>איטפי בוצינא.</b> דרך שאלה אמרה לחברתה אם כבה נרה:",
+   "h": "76fa85e4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Has the lamp gone out?</b> – By way of a question, she said to her companion whether her lamp had gone out.",
+   "note": ""
+  },
+  "6:9:11:3": {
+   "he": "<b>לא יתטפי.</b> דרך צחות אמרה לא נתכבה ולא יתכבה נרן של ישראל:",
+   "h": "eb21606e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It will not go out.</b> – By way of wit she said: it has not gone out, and the lamp of Israel will not go out.",
+   "note": ""
+  },
+  "6:9:12:1": {
+   "he": "<b>חמא חד וכו'.</b> ראה אחד מוכר מאלה מיני מתיקה:",
+   "h": "94d09d23",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He saw one, etc.</b> – He saw one selling of these kinds of sweets.",
+   "note": ""
+  },
+  "6:9:12:2": {
+   "he": "<b>א\"ל.</b> מאלה אתה מתפרנס כלומר מדבר קל כזה:",
+   "h": "648d66cd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – From these you make a living? That is, from such a trifling thing?",
+   "note": ""
+  },
+  "6:9:12:3": {
+   "he": "<b>שבקיה.</b> ר\"י ואזל ליה לדרכו:",
+   "h": "8520d8c7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He left him.</b> – Rabbi Yoḥanan [left him] and went on his way.",
+   "note": ""
+  },
+  "6:9:12:4": {
+   "he": "<b>א\"ל.</b> האי גברא לר\"י רבי התפלל עלי שתהא חוזרת עלי פרנסתי שע\"י דיבורו איתרע מזליה שלא מכר עוד:",
+   "h": "ac76df3c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – This man [said] to Rabbi Yoḥanan: Rabbi, pray for me that my livelihood should return to me; for through his speech his fortune was damaged, so that he sold no more.",
+   "note": ""
+  },
+  "6:9:12:5": {
+   "he": "<b>שני אחריך.</b> החלף מקומך כי פעמים שינוי השם גורם לבטל הגזרה ופעמים שינוי המקום:",
+   "h": "e5f7fb73",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Change your place.</b> – Move your place; for sometimes a change of name causes the decree to be annulled, and sometimes a change of place.",
+   "note": ""
+  },
+  "6:9:13:1": {
+   "he": "<b>תרין תלמידין.</b> איידי דאיירי בלא תנחשו מייתי להו הכא:",
+   "h": "3c5ba3a7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Two students.</b> – Since he is speaking of \"you shall not divine\" (Leviticus 19:26), he brings them here.",
+   "note": ""
+  },
+  "6:9:13:2": {
+   "he": "<b>הוון נפקין.</b> היו יוצאין לקצוץ עצים:",
+   "h": "3f7bb555",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They were going out.</b> – They were going out to cut wood.",
+   "note": ""
+  },
+  "6:9:13:3": {
+   "he": "<b>חמתון.</b> ראה אותן:",
+   "h": "dddb8bb3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He saw them.</b> – He saw them.",
+   "note": ""
+  },
+  "6:9:13:4": {
+   "he": "<b>אסטרלוגוס.</b> חוזה כוכבים:",
+   "h": "7b9a5648",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>An astrologer.</b> – A stargazer.",
+   "note": ""
+  },
+  "6:9:13:5": {
+   "he": "<b>אמר אלו שנים הן יוצאין ואינן חוזרין.</b> כלומר שימותו בדרך:",
+   "h": "ab2a13b8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said: these two are going out and will not return.</b> – That is, that they will die on the way.",
+   "note": ""
+  },
+  "6:9:13:6": {
+   "he": "<b>מן נפקין.</b> כשיצאו פגע בהם זקן אחד:",
+   "h": "ffc7280c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When they went out.</b> – When they went out, an old man met them.",
+   "note": ""
+  },
+  "6:9:13:7": {
+   "he": "<b>אמר להם זכו עמי.</b> פי' עשו עמי צדקה ותן לי לאכול כי זה שלשה ימים שלא אכלתי דבר:",
+   "h": "85c4f951",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to them: acquire merit with me.</b> – Explanation: do charity with me and give me to eat, for it is three days that I have not eaten anything.",
+   "note": ""
+  },
+  "6:9:13:8": {
+   "he": "<b>והוה עמון וכו'.</b> והיה עמהן חד ככר לחם וחתכו חציה ונתנו לו ואכל:",
+   "h": "fac1b518",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they had, etc.</b> – And they had with them one loaf of bread, and they cut half of it and gave it to him, and he ate.",
+   "note": ""
+  },
+  "6:9:13:9": {
+   "he": "<b>וצלי עליהן.</b> והתפלל עליהם ואמר להו תחיו נפשכם ביום הזה כאשר החייתם נפשי ביום הזה יצאו בשלום וחזרו בשלום:",
+   "h": "68e934ca",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he prayed for them.</b> – And he prayed for them and said to them: may your souls live on this day as you kept my soul alive on this day. They went out in peace and returned in peace.",
+   "note": ""
+  },
+  "6:9:13:10": {
+   "he": "<b>והוון תמן.</b> והיו שם בני אדם ששמטו מחוזה כוכבים שאמר שלא יחזרו בשלום:",
+   "h": "dca6cc95",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And there were there.</b> – And there were there people who had heard from the stargazer who said that they would not return in peace.",
+   "note": ""
+  },
+  "6:9:13:11": {
+   "he": "<b>אמרון.</b> להאסטרולוגוס לא כך אמרת שלא יחזרו אלו בני אדם והרי חזרו אמר יש כאן איש שקרן שאצטגנינות שלו שקר כלומר על כרחי צריך אני להודות שאין ממש באצטגנינות שלי:",
+   "h": "14e6bb09",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They said.</b> – To the astrologer: did you not say so, that these people would not return? And behold they returned! He said: there is here a lying man whose astrology is a lie; that is, against my will I must admit that there is no substance in my astrology.",
+   "note": ""
+  },
+  "6:9:13:12": {
+   "he": "<b>אפילו כן.</b> אע\"פ שהודה שאצטגנינות שלו שקר:",
+   "h": "04f3282c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even so.</b> – Even though he admitted that his astrology was a lie.",
+   "note": ""
+  },
+  "6:9:13:13": {
+   "he": "<b>אזלון ופשפשין.</b> הלכו וחקרו איך נהיתה הדבר זה דאצטגנינות דרכן להיות מקצת דבריהם אמת:",
+   "h": "68e13415",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They went and searched.</b> – They went and investigated how this thing came about; for [with] astrology, it is their way that part of their words are true.",
+   "note": ""
+  },
+  "6:9:13:14": {
+   "he": "<b>ואשכחין.</b> ומצאו נחש חציה בצד המשא הזו וחצי' בצד השני והן כרתו אותה בלא ראות:",
+   "h": "212b4678",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they found.</b> – And they found a snake, half of it on one side of this load and half of it on the other side; and they had cut it without seeing.",
+   "note": ""
+  },
+  "6:9:13:15": {
+   "he": "<b>אמרו.</b> להני תרי תלמידים מה מצוה באה לידכם יום הזה שניצלתם ממות:",
+   "h": "6f74bca2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They said.</b> – To these two students: what commandment came into your hands this day, that you were saved from death?",
+   "note": ""
+  },
+  "6:9:13:16": {
+   "he": "<b>ותניין וכו'.</b> וסיפרו להם המעשה שבשכר הצדקה ניצולו:",
+   "h": "0e8a3ee5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they told, etc.</b> – And they told them the incident, that through the reward of the charity they were saved.",
+   "note": ""
+  },
+  "6:9:14:1": {
+   "he": "<b>אמר האסטרולוגוס ומה יכול אני לעשות שאלקי ישראל מתפייס בחצי ככר לחם.</b> שעי\"ז נעתר להם והצילם:",
+   "h": "63845c51",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The astrologer said: and what can I do, when the God of Israel is appeased with half a loaf of bread?</b> – That through this He was entreated for them and saved them.",
+   "note": ""
+  },
+  "6:9:14:2": {
+   "he": "<b>רבי חונא משתעי.</b> מספר מעשה זה:",
+   "h": "b645a3d4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥuna relates.</b> – He tells this incident.",
+   "note": ""
+  },
+  "6:9:14:3": {
+   "he": "<b>חד גיור.</b> גר אחד היה אסטרולוגוס:",
+   "h": "f4163c9e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A certain proselyte.</b> – A certain convert was an astrologer.",
+   "note": ""
+  },
+  "6:9:14:4": {
+   "he": "<b>חד זמן.</b> פעם אחד רצה לצאת אמר בלבו וכי עכשיו יוצאין הלא סכנה היא לפי אצטגניניו:",
+   "h": "414c5263",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One time.</b> – Once he wanted to go out; he said in his heart: and is one to go out now? Is it not a danger, according to his astrology?",
+   "note": ""
+  },
+  "6:9:14:5": {
+   "he": "<b>חזר ואמר.</b> כלום נתדבקתי באומה הקדושה הזאת אלא להיות פרוש מן דברים כאלה כדכתיב ואתה לא כן נתן לך ה' שלא תשמע אל מעוננים ואל קוסמים:",
+   "h": "df81197a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He went back and said.</b> – Did I cleave to this holy nation for anything but to be separated from such things? As it is written, \"But as for you, the Lord your God has not suffered you so\" (Deuteronomy 18:14), that you should not listen to soothsayers and to diviners.",
+   "note": ""
+  },
+  "6:9:14:6": {
+   "he": "<b>ניפוק.</b> נצא בשם בוראנו:",
+   "h": "832e280c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us go out.</b> – Let us go out in the name of our Creator.",
+   "note": ""
+  },
+  "6:9:14:7": {
+   "he": "<b>קרוב למכסח.</b> כשנקרב למקום סכנת חיה רעה:",
+   "h": "47eb4f28",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he came near the <i>mikhsaḥ</i>.</b> – When we came near the place of danger from a wild beast.",
+   "note": ""
+  },
+  "6:9:14:8": {
+   "he": "<b>מכסח.</b> לשון כריתה:",
+   "h": "5b0ab1d8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Mikhsaḥ</i>.</b> – An expression of cutting.",
+   "note": ""
+  },
+  "6:9:14:9": {
+   "he": "<b>ויהיב ליה חמריה.</b> לאכול וניצול הוא:",
+   "h": "4dc36585",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he gave it his donkey.</b> – To eat, and he was saved.",
+   "note": ""
+  },
+  "6:9:14:10": {
+   "he": "<b>מאן גרם ליה שיפול.</b> במקום סכנה משום דהרהר תחלה שלא לצאת בשעה ההיא:",
+   "h": "5901dc9c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Who caused him to fall?</b> – Into a place of danger: because he had first thought not to go out at that hour.",
+   "note": ""
+  },
+  "6:9:14:11": {
+   "he": "<b>מאן גרם ליה שניצול.</b> אח\"כ מפני שלבסוף בטח בבוראו:",
+   "h": "2d2bffbc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Who caused him to be saved?</b> – Afterwards: because in the end he trusted in his Creator.",
+   "note": ""
+  },
+  "6:9:15:1": {
+   "he": "<b>סופו לבא.</b> סוף שנכשל על ידיהם:",
+   "h": "13023521",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the end it comes.</b> – In the end he stumbles through them.",
+   "note": ""
+  },
+  "6:9:15:2": {
+   "he": "<b>כי לא נחש.</b> דריש לא באל\"ף כאלו כתיב בוי\"ו:",
+   "h": "af7a7648",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"For there is no divination (<i>lo naḥash</i>)\" (Numbers 23:23).</b> – He expounds <i>lo</i> with an <i>alef</i> as if it were written with a <i>vav</i>, \"for him.\"",
+   "note": ""
+  },
+  "6:9:15:3": {
+   "he": "ה\"ג לפנים ממלאכי השרת:",
+   "h": "0c0c79d4",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"within [the place] of the ministering angels.\"",
+   "note": ""
+  },
+  "6:9:15:4": {
+   "he": "<b>ולישראל מה פעל אל.</b> שמלאכי שרת ישאלו לישראל מה פעל אל לפי שמתוך שאינם מנחשים מכניסים אותם למחוצה שאין מלאכי השרת יכולים ליכנס לה:",
+   "h": "068c2af8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And to Israel, what God has wrought.\"</b> – That the ministering angels will ask Israel what God has wrought; because, since they do not divine, they bring them into a partition that the ministering angels cannot enter.",
+   "note": ""
+  },
+  "6:9:15:5": {
+   "he": "<b>כבחצי ימיו של עולם היה אותו רשע עומד.</b> דהיינו בשנת ב' אלפים תפ\"ו לבריאת העולם ולאחר זמן כזה דהיינו ד\"א ותתקע\"ב תשיב הנבואה לישראל כלומר כי אז עת קץ אם ישובו ישראל ובעונינו שרבו עברו מה שעברו:",
+   "h": "51539fee",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That wicked one stood as at half the days of the world.</b> – That is, in the year 2486 from the creation of the world; and after such a time, that is, 4972, prophecy will return to Israel. That is, for then is a time of the end, if Israel repent; but through our sins, which have multiplied, what has passed has passed.",
+   "note": ""
+  },
+  "6:9:15:6": {
+   "he": "<b>כל מי שפעל עם אל.</b> כלומר שעסק בתורתו ובמצותיו שהרי הוא כאלו בורא עולמות א\"כ כל העוסק בתורה שכינה עמו לכך קאמר מי שפעל עם אל:",
+   "h": "f2ffe175",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whoever has wrought with God.</b> – That is, who has occupied himself with His Torah and His commandments; for he is as if he creates worlds. If so, whoever occupies himself with Torah, the Shekhinah is with him; therefore he says, \"whoever has wrought with God.\"",
+   "note": ""
+  },
+  "6:9:15:7": {
+   "he": "<b>מה הורה לכם הקב\"ה.</b> כן יאמרו מלאכי השרת כמו שאומרי' בעת הזאת למשה שנכנס לפנים ממחיצתן:",
+   "h": "a3c88788",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What did the Holy One, blessed be He, teach you?</b> – So the ministering angels will say, as they say at this time to Moses, who entered within their partition.",
+   "note": ""
+  },
+  "6:9:15:8": {
+   "he": "<b>ולא כבר עשה כן בעה\"ז.</b> כלומר ואל תתמה איך יהיו הצדיקים גדולים ממה\"ש דהא אפי' בעה\"ז עשה כן:",
+   "h": "81c66410",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And has He not already done so in this world?</b> – That is, and do not wonder how the righteous will be greater than the ministering angels; for even in this world He did so.",
+   "note": ""
+  },
+  "6:9:15:9": {
+   "he": "<b>ומה ת\"ל וחבל לא איתי בהון.</b> דהרי כבר כתיב וריח נור לא עדת בהון שלא שלט אש אפי' בבגדיהם וכ\"ש שלא שלט בגופן:",
+   "h": "064976e8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And what does Scripture teach [with] \"and there was no hurt in them\" (Daniel 3:25)?</b> – For it is already written, \"nor had the smell of fire passed on them\" (Daniel 3:27): the fire did not have power even over their garments, and all the more so it did not have power over their bodies.",
+   "note": ""
+  },
+  "6:9:15:10": {
+   "he": "<b>וריויה די רביעאה.</b> הוא המלאך שירד להצילם הוא הלך באחרונה והצדיקים לפניו:",
+   "h": "6448dcdf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And the appearance of the fourth.\"</b> – That is the angel who came down to save them; he walked last, and the righteous before him.",
+   "note": ""
+  },
+  "6:9:15:11": {
+   "he": "<b>הן היו מכבשין.</b> ודורסין האש לפניו:",
+   "h": "42d0c1da",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They were treading.</b> – And trampling the fire before him.",
+   "note": ""
+  },
+  "6:9:15:12": {
+   "he": "<b>דמי לבר אלהין.</b> כלומר כתיב וריויה די רביעאה דמי לבר אלהין:",
+   "h": "c216d73e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Is like a son of God.\"</b> – That is, it is written, \"and the appearance of the fourth is like a son of God\" (Daniel 3:25).",
+   "note": ""
+  },
+  "6:9:15:13": {
+   "he": "ה\"ג אמר ר' ראובן:",
+   "h": "08aea41e",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"Rabbi Reuven said.\"",
+   "note": ""
+  },
+  "6:9:15:14": {
+   "he": "<b>סטרו.</b> הכה ביד על פיו:",
+   "h": "ae4b2bd9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He struck him.</b> – He struck him with the hand on his mouth.",
+   "note": ""
+  },
+  "6:9:15:15": {
+   "he": "<b>א\"ל תקין מיליך.</b> שיתקן דבריו:",
+   "h": "09f0e6b4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: correct your words.</b> – That he should correct his words.",
+   "note": ""
+  },
+  "6:9:15:16": {
+   "he": "<b>ובר אית ליה.</b> לקב\"ה בתמיה:",
+   "h": "dad57db3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And does He have a son?</b> – The Holy One, blessed be He – in wonder!",
+   "note": ""
+  },
+  "6:9:15:17": {
+   "he": "<b>חזר ואמר.</b> כשיצאו מן האש כתיב מלאכי'. ולא כתיב בר אלהין ומינה שמעינן דהדר ביה:",
+   "h": "f1798603",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He went back and said.</b> – When they came out of the fire, it is written \"His angel\" (Daniel 3:28), and it is not written \"son of God\"; and from this we learn that he retracted.",
+   "note": ""
+  },
+  "6:9:15:18": {
+   "he": "הדרן עלך פ' במה אשה",
+   "h": "ededd39a",
+   "temple": "",
+   "note_required": false,
+   "en": "We have finished the chapter \"With what may a woman.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}
