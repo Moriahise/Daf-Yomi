@@ -1,0 +1,950 @@
+{
+ "work": "penei-moshe",
+ "masechet": "shabbat",
+ "perek": 5,
+ "teil": 1,
+ "template": {
+  "stand": "d1178a58",
+  "created": "2026-12-23",
+  "halakhot": [
+   "5:1",
+   "5:2",
+   "5:3",
+   "5:4"
+  ],
+  "comments": 115,
+  "temple_notes": 1,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-23",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "5:1:1:1": {
+   "he": "מתני' <b>במה בהמה יוצאה.</b> לפי שאדם מצווה על שביתת בהמתו בשבת ומידי דאורח' בהכי ומינטרא ביה לא הוי משאוי ושרי אבל מידי דלא מינטרא ביה הוי משאוי וכן מידי דנטירתא יתירתא היא שאינה צריכה אלא לשמירה פחותה מזו מסקינן דנמי הוי משאוי ואסור:",
+   "h": "5b7c5f42",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>With what may an animal go out?</b> – Because a person is commanded about the resting of his animal on Shabbat. And something that is customary for it, by which it is guarded, is not a burden and is permitted; but something by which it is not guarded is a burden. And likewise something that is extra guarding, where it needs only a lesser guarding than this – we conclude that it too is a burden and is forbidden.",
+   "note": ""
+  },
+  "5:1:1:2": {
+   "he": "<b>יוצא הגמל באפסר.</b> קבישטר\"א בלע\"ז:",
+   "h": "f649b188",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The camel goes out with a halter (<i>afsar</i>).</b> – <i>Capistro</i> in the vernacular.",
+   "note": ""
+  },
+  "5:1:1:3": {
+   "he": "<b>והאנקה.</b> מין ממיני הגמלים ויש פותרין גמלא נקבה כשהיא לבנה והיא חזקה ביותר וצריכה שמירה מעולה:",
+   "h": "880ed205",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the <i>naqah</i>.</b> – One of the kinds of camels; and some explain: a female camel when it is white, and it is very strong and needs excellent guarding.",
+   "note": ""
+  },
+  "5:1:1:4": {
+   "he": "<b>בחטם.</b> זממא דפרזלא. יש שנוקבין את חוטמו ומכניסין בתוכו כמין טבעת ויש שעושין כמין טס של ברזל וקושרין אותו על הלחיים:",
+   "h": "59d03d95",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With a nose-ring (<i>ḥotem</i>).</b> – An iron muzzle. There are those who pierce its nose and insert into it a kind of ring, and there are those who make a kind of iron plate and tie it on the cheeks.",
+   "note": ""
+  },
+  "5:1:1:5": {
+   "he": "<b>והלובדקם.</b> הוא לובדיקום חמור הבא ממדינת לוב כמו הכושים והלובים בד\"ה. ומין חמורים של אלו אינן למודים:",
+   "h": "cba1d727",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the <i>luvdekim</i>.</b> – It is the <i>luvdikom</i>, a donkey that comes from the country of Luv, as \"the Kushites and the Luvim\" in Chronicles (2 Chronicles 16:8); and the donkeys of this kind are not trained.",
+   "note": ""
+  },
+  "5:1:1:6": {
+   "he": "<b>בפרומביא.</b> הוא רסן של ברזל:",
+   "h": "64f3eb04",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With a bridle (<i>perumbiya</i>).</b> – It is an iron bit.",
+   "note": ""
+  },
+  "5:1:1:7": {
+   "he": "<b>בשיר.</b> שעושין כמין אצעדה סביב צוארו וטבעת קבוע בה ומכניסין בו רצועה או חבל ומושכין אותו. והרמב\"ם קורא לשיר מתג והוא רסן אבל אינו של ברזל:",
+   "h": "0fc7752b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With a collar (<i>shir</i>).</b> – That they make a kind of bracelet around its neck, with a ring fixed in it, and they insert into it a strap or a rope and lead it. And Rambam calls the <i>shir</i> a <i>meteg</i>, and it is a bridle, but it is not of iron.",
+   "note": ""
+  },
+  "5:1:1:8": {
+   "he": "<b>וכל בעלי השיר.</b> שדרכן לצאת בחול בשיר יוצאין בשבת בשיר וכן נמשכין הן בשבת בשיר:",
+   "h": "1710a4b9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And all that wear a collar.</b> – Whose way is to go out on a weekday with a collar, go out on Shabbat with a collar; and likewise they are led on Shabbat by the collar.",
+   "note": ""
+  },
+  "5:1:1:9": {
+   "he": "<b>ומזין עליהן וטובלין במקומן.</b> כמו שהם בצואר הבהמה וא\"צ להסירן בשעת הזאה וכן בטבילה אלא שמכניסין את הבהמה במים להטביל את השיר. והאי שיר בר קבולי טומאה הוא דאע\"ג דכלי בהמה אינן מקבלין טומאה זה שהוא עשוי לצורך האדם להמשיך בו את הבהמה מקבל הוא טומאה דכתשמיש אדם הוא:",
+   "h": "92e75ae8",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>And one sprinkles on them and immerses them in their place.</b> – As they are on the neck of the animal, and one need not remove them at the time of sprinkling, and likewise with immersion; but they bring the animal into the water to immerse the collar. And this collar is susceptible to impurity; for even though an animal's vessels do not receive impurity, this one, which is made for the need of a person, to lead the animal with it, receives impurity, for it is like a person's utensil.",
+   "note": "\"Sprinkling\" here is the purification from corpse-impurity with the water of purification, spring water mixed with the ashes of the red heifer, sprinkled on the third and seventh days on everyone and every vessel that had become impure through a corpse (Numbers 19:17–19). Only something susceptible to impurity needs this purification. The Mishnah teaches that a metal collar by which a person leads his animal counts as a human utensil, since metal ornaments and rings are included in the purification after the war with Midian (Numbers 31:20–23, 50). So it must be sprinkled and immersed, and this may be done while it stays on the animal's neck. The red heifer itself was prepared on the Mount of Olives facing the Temple, and its ashes were kept so that all Israel could become pure before entering the Temple and eating sacred food (Mishnah Parah 3:11)."
+  },
+  "5:1:2:1": {
+   "he": "גמ' <b>תני.</b> בתוספתא ריש פ\"ה והתם גריס והלובדים והגמל:",
+   "h": "0a48c8c9",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>It is taught.</b> – In the Tosefta, at the beginning of chapter five; and there the reading is \"and the <i>luvdim</i> and the camel.\"",
+   "note": ""
+  },
+  "5:1:2:2": {
+   "he": "<b>וסימנא.</b> לנוסחא זו כמ\"ש בזכריה וכן תהיה וגו':",
+   "h": "f024a972",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the mnemonic.</b> – For this version, as is written in Zechariah: \"And so shall be [the plague of the horse, the mule, the camel and the donkey]\" (Zechariah 14:15).",
+   "note": ""
+  },
+  "5:1:3:1": {
+   "he": "<b>ליבדקס וכו'.</b> גרסי' להא לעיל בפ\"ח דכלאים בהלכה ד':",
+   "h": "929cd266",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Livdeks</i>, etc.</b> – We read this above in chapter eight of Kilayim, in halakhah 4.",
+   "note": ""
+  },
+  "5:1:3:2": {
+   "he": "<b>על שם.</b> הפסוק ביחזקאל לובים וגו' ולובים על מצרים נאמר:",
+   "h": "02cf9e1c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>On account of.</b> – The verse in Ezekiel, \"<i>Luvim</i>,\" etc. (compare Ezekiel 30:5); and <i>Luvim</i> is said regarding Egypt.",
+   "note": ""
+  },
+  "5:1:3:3": {
+   "he": "<b>חמור סלק.</b> חמור הבא מארץ אשור כדאמרי' בפ\"ק דיומא אשור זו סילק:",
+   "h": "a1ebbc07",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A donkey of <i>Silak</i>.</b> – A donkey that comes from the land of Ashur, as we say in the first chapter of Yoma: \"Ashur – this is <i>Silak</i>.\"",
+   "note": ""
+  },
+  "5:1:4:1": {
+   "he": "<b>גרים הבאים מלובי.</b> מהו שחוששין להם שהם ממצרים ולהמתין להם שלשה דורות עד שיבאו בקהל:",
+   "h": "7bd66c80",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Converts who come from Luvi.</b> – What [is the law]? Must we be concerned that they are from Egypt, and wait for them three generations until they may enter the congregation?",
+   "note": ""
+  },
+  "5:1:4:2": {
+   "he": "<b>א\"ר יונה בן צרדא.</b> דפשיטא דלוב מצרים הוא שהרי אנו רואין לזה פול המצרי כשהוא לח קורין אותו לובי וכשנתייבש קורין אותו פול מצרי א\"כ היא לוב הוא מצרים וצריך להמתין ג' דורות:",
+   "h": "61e35da1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yonah ben Tzarda said.</b> – That it is obvious that Luv is Egypt; for we see this Egyptian bean: when it is moist they call it <i>luvi</i>, and when it has dried they call it Egyptian bean. If so, Luv is Egypt, and one must wait three generations.",
+   "note": ""
+  },
+  "5:1:4:3": {
+   "he": "<b>הלכה כדברי התלמוד.</b> התם בכלאים שייכא ואגב גררא נסבה הכא דהתם תני במתני' ר' יהודה אומר כל הנולדים מן הסוס וכו'. וקורא אותו תלמיד שרבים חולקין עליו ובכללם גם ר\"ע רבו דברי חכמים. אבל לדברי חכמים כל מין פרדות אחד ומותרין זה עם זה:",
+   "h": "daf46be1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The law is like the words of the student.</b> – This belongs there in Kilayim, and it is brought here incidentally; for there it is taught in the Mishnah: \"Rabbi Yehuda says: all those born of a horse,\" etc. And he calls him a \"student\" because many disagree with him, and among them also Rabbi Akiva his teacher – the words of the Sages. But according to the words of the Sages all kinds of mules are one, and they are permitted with one another.",
+   "note": ""
+  },
+  "5:1:5:1": {
+   "he": "<b>כמה דתימר לענין איסור וכו'.</b> כלו' דמדייק בלשון מיותר דתני במתני' והסוס בשיר וכל בעלי השיר יוצאין בשיר לא ה\"ל למיתני אלא וכל בעלי השיר יוצאין בשיר וממילא הסוס בכלל הלכך קאמר שכן דרך התנא לשנות ונקט אחד והדר תני וכן כל כיוצא בו. וכמה דתימר לקמן במתני' לענין איסור דקתני לא יצא הגמל במטולטלת לא עקוד ולא רגול וכן שאר כל הבהמה וה\"נ הוה מצי למיתני כל הבהמה לא תצא וכו' והגמל בכלל אלא שכך דרך התנא לשנות וה\"ה הכא לענין היתר דכן הוא שונה הסוס בשיר וכל בעלי השיר יוצאין בשיר:",
+   "h": "f308a920",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>As you say regarding prohibition, etc.</b> – That is, he infers from the superfluous language taught in the Mishnah, \"and the horse with a collar, and all that wear a collar go out with a collar\": it should only have taught \"and all that wear a collar go out with a collar,\" and the horse would be included. Therefore he says that such is the way of the Tanna to teach: he takes one, and then teaches \"and likewise all that are similar to it.\" And as you say below in the Mishnah regarding prohibition, which teaches \"the camel should not go out with a pad, nor bound, nor hobbled, and likewise all other animals\" – and here too it could have taught \"all animals should not go out,\" etc., and the camel would be included; but such is the way of the Tanna to teach. And the same applies here regarding permission, that so he teaches: \"the horse with a collar, and all that wear a collar go out with a collar.\"",
+   "note": ""
+  },
+  "5:1:6:1": {
+   "he": "<b>ולא כן תני וכו'.</b> אהא דקתני ומזין וטובלין פריך וכי בני קבולי טומאה נינהו ולא כן תנינן בריש פי\"ב דכלים טבעת אדם טמאה דאיתרבו תכשיטי אדם לטומאה כדכתיב בכלי מדין אצעדה וצמיד וטבעת וכו' וטבעת בהמה וכלים ושאר כל הטבעות טהורות:",
+   "h": "233bb68e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And is it not so taught, etc.?</b> – On what is taught, \"and one sprinkles and immerses,\" he objects: are they susceptible to impurity? But is it not taught at the beginning of chapter twelve of Kelim: \"A person's ring is impure\"? For a person's ornaments were included for impurity, as it is written of the vessels of Midian, \"anklet and bracelet, ring,\" etc. (Numbers 31:50). \"And an animal's ring, and vessels, and all other rings are pure.\"",
+   "note": ""
+  },
+  "5:1:6:2": {
+   "he": "<b>תיפתר בעשויין להנותן.</b> דמיירי שעשוין בתחלה לנוי האדם ואחר כך חשב אותו לבהמה דמקבלת טומאה וצריך לטהרו מטומאתו:",
+   "h": "67018c67",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Resolve it as made for adornment.</b> – That it speaks of where they were made at first for a person's adornment, and afterwards he intended it for the animal; it receives impurity, and one must purify it from its impurity.",
+   "note": ""
+  },
+  "5:1:6:3": {
+   "he": "<b>ואינו עושה חריץ.</b> אנמשכין בשיר הוא דפריך דדרך השיר להעשות טבעות טבעות וכל אחת קבוע' בחברתה ומכיון שהוא ארוך שהרי עשוי למשוך בו הבהמה נגרר הוא על הארץ הלכך מדייק הרי כשמושך בו וכי אינו עושה חריץ על הקרקע במשיכתו:",
+   "h": "302ca42d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And does it not make a furrow?</b> – He objects regarding \"they are led by the collar\"; for the way of the collar is to be made of rings upon rings, each one fixed in its fellow; and since it is long, for it is made to lead the animal with it, it is dragged on the ground. Therefore he infers: when he leads with it, does it not make a furrow in the ground by his leading?",
+   "note": ""
+  },
+  "5:1:6:4": {
+   "he": "<b>אלא כר\"ש.</b> דמתיר בדבר שאינו מתכוין כדתני בתוספתא סוף פ\"ב דביצה לא יגרר אדם וכו':",
+   "h": "a74a4dea",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But like Rabbi Shimon.</b> – Who permits something unintended, as it is taught in the Tosefta at the end of chapter two of Beitzah: \"A person may not drag,\" etc.",
+   "note": ""
+  },
+  "5:1:6:5": {
+   "he": "<b>אמר ר' חיננא.</b> דלא צריכין לאוקמי כר\"ש דוקא משום דבכה\"ג דתלוי בצואר בהמה כ\"ע מודו דמותר כהדא דתני בתוספתא דעירובין פ\"ח דלת שהיא תלויה ונגררת על הארץ וכן מחצלת וכן קנקילין והוא כלי מנוקב שמשימין תחתיו אש וגפרית לעשן הבגדים אשר עליו כהאי דתנן בסוף פ\"ב דכלים קנקילין שיש בה בית קבלת כסות טמאה והעשויה ככוורת טהורה וכשהיא מפולשת ככוורת תולין אותה ונגררת על הארץ מותר לפתוח ולנעול בהן בשבת וכו' ותני בהדיא כן במחצלת שהיא קשורה ותלויה בעמוד פותח ונועל כדרכו ואינו חושש וד\"ה היא:",
+   "h": "16da380e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥinena said.</b> – That we need not establish it specifically like Rabbi Shimon, because in such a case, where it hangs on the neck of the animal, everyone agrees that it is permitted; like what is taught in the Tosefta of Eruvin, chapter eight: \"A door that is hanging and drags on the ground, and likewise a mat, and likewise a <i>kankilin</i>\" – which is a perforated vessel under which they put fire and sulfur to fumigate the garments on it, as we learned at the end of chapter two of Kelim: \"A <i>kankilin</i> that has a receptacle for clothing is impure, and one made like a beehive is pure\" – \"and when it is open like a beehive, they hang it and it drags on the ground: it is permitted to open and close with them on Shabbat,\" etc. And it is taught explicitly so regarding a mat that is tied and hanging on a post: he opens and closes in his usual way and need not be concerned; and it is according to everyone.",
+   "note": ""
+  },
+  "5:1:7:1": {
+   "he": "<b>ומזין וכו' תמן תנינן.</b> לקמן בריש הפרק:",
+   "h": "e9d28865",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one sprinkles, etc. – there we learned.</b> – Below at the beginning of the chapter.",
+   "note": ""
+  },
+  "5:1:7:2": {
+   "he": "<b>לא תצא אשה בחיטי צמר וכי' ולא תטבול בהן עד שתרפם משום חציצה והכא הוא אמר הכין.</b> בתמיה דטובלין במקימן והא הוי חציצה:",
+   "h": "525bf483",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"A woman may not go out with threads of wool, etc., and she may not immerse in them until she loosens them, because of interposition\"; and here he says so?</b> – In astonishment: \"they immerse in their place\" – but it is an interposition!",
+   "note": ""
+  },
+  "5:1:7:3": {
+   "he": "<b>כאן.</b> במתני' ברפים הן שאין הטבעות קבועים בחוזק אלא שהן רפין ויש ריוח ביניהן וכאן בפרק דלקמן באפוצים ודחוקים החוטין בצואר האשה והלכך לא תטבול בהן עד שתרפם:",
+   "h": "04ec39f4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here.</b> – In the Mishnah, with loose ones, where the rings are not fixed firmly but are loose and there is space between them; and here in the following chapter, with tight ones, where the threads are pressed tightly on the woman's neck. And therefore she may not immerse in them until she loosens them.",
+   "note": ""
+  },
+  "5:2:1:1": {
+   "he": "מתני' <b>חמור יוצא במרדעת.</b> שמשימין אותו תחת האוכף כדי לחממו דאמרי אינשי חמרא בתקופת תמוז קרורה ליה ומותר לצאת בזמן שהיא קשורה לו מע\"ש:",
+   "h": "382e70c2",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>A donkey goes out with a saddle-cloth (<i>marda'at</i>).</b> – Which they put under the saddle in order to warm it; for people say, \"A donkey is cold even in the season of Tammuz.\" And it is permitted to go out when it is tied on it from Sabbath eve.",
+   "note": ""
+  },
+  "5:2:1:2": {
+   "he": "<b>אבל לא באוכף.</b> אפי' קשורה לו מע\"ש דכמשוי הוא:",
+   "h": "daaeebc0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But not with a saddle (<i>ukaf</i>).</b> – Even if it is tied on it from Sabbath eve, for it is like a burden.",
+   "note": ""
+  },
+  "5:2:1:3": {
+   "he": "<b>הזכרים יוצאין לבובין.</b> בעור שקשור על לביהם כדי שלא יפלו עליהם זאבים וכן בעור הקשור להן על זכרותן כדי שלא יעלו על הנקיבות:",
+   "h": "01ec9cdc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The males go out with <i>levuvin</i>.</b> – With a hide that is tied over their heart so that wolves should not fall on them; and likewise with a hide that is tied for them over their male organ so that they should not mount the females.",
+   "note": ""
+  },
+  "5:2:1:4": {
+   "he": "<b>רחלות יוצאות שחוזות.</b> שאוחזין באליה שלהן וקושרין אותו למעלה על גבן כדי שיעלו עליהן הזכרים:",
+   "h": "97209549",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Ewes go out <i>sheḥuzot</i>.</b> – That they hold their fat tail and tie it up on their back so that the males may mount them.",
+   "note": ""
+  },
+  "5:2:1:5": {
+   "he": "<b>או כבולות.</b> שלפעמים קושרין האליה שלהן למטה כדי שלא יעלו עליהן הזכרים:",
+   "h": "c1999f66",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Or <i>kevulot</i>.</b> – For sometimes they tie their fat tail down so that the males should not mount them.",
+   "note": ""
+  },
+  "5:2:1:6": {
+   "he": "<b>או כבונות.</b> שמלפפין בגד או מטלניות עליהן כדי שלא יטנף הצמר שלהן וישאר נקי דכל אלו לא חשיבי משאוי:",
+   "h": "f41af84c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Or <i>kevunot</i>.</b> – That they wrap a cloth or rags on them so that their wool should not be soiled and remain clean; for all these are not considered a burden.",
+   "note": ""
+  },
+  "5:2:1:7": {
+   "he": "<b>העזים יוצאות צרורות.</b> שקושרין דדיהן לפעמים כדי לייבש החלב שבהן ולפעמים קושרין אותן כדי לחלב כל מר שלא יצא החלב שלהן עד שיחלב אותן לערב:",
+   "h": "277c665d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The goats go out <i>tzerurot</i>.</b> – That they tie their udders, sometimes in order to dry up the milk in them, and sometimes they tie them in order to milk [them later], so that their milk should not come out until he milks them in the evening.",
+   "note": ""
+  },
+  "5:2:1:8": {
+   "he": "<b>ר' יוסי אוסר בכולן.</b> דס\"ל דחשיבי משאוי:",
+   "h": "87ec4134",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose forbids in all of them.</b> – For he holds that they are considered a burden.",
+   "note": ""
+  },
+  "5:2:1:9": {
+   "he": "<b>חוץ מן הרחלים הכבונות.</b> שעשוי לשמר צמרן דהוי כתכשיט:",
+   "h": "9e15a203",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Except the ewes that are <i>kevunot</i>.</b> – For it is made to guard their wool, and it is like an ornament.",
+   "note": ""
+  },
+  "5:2:1:10": {
+   "he": "<b>ליבש.</b> בזמן שהוא עשוי ליבש כגון דמהדק אותן בחוזק דניכר שהוא ליבש מותר דליכא למיגזר דילמא נפיל ואתו לאתויי בר\"ה אבל לא בזמן שעשוי לחלב דלא מהדר שפיר וזימנין דנפיל ואתי לאתויי והלכה כר' יהודה:",
+   "h": "b9dd5229",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To dry up.</b> – When it is made to dry up, for example where he presses them tightly, so that it is recognizable that it is for drying up, it is permitted; for there is no [reason] to decree lest it fall and he come to carry it in the public domain. But not when it is made for milking, for he does not fasten it well, and sometimes it falls and he will come to carry it. And the law is like Rabbi Yehuda.",
+   "note": ""
+  },
+  "5:2:2:1": {
+   "he": "גמ' <b>שמואל אמר בקשורה לו מע\"ש.</b> מיירי דאלו בשבת אינו יכול לקושרה דמיחזי כמתכוין להוליך הבהמ' למקום רחוק אבל ליתן המרדעת על החמור בשבת בלא קשורה ס\"ל לשמואל דמותר. והכי מוכח מדקאמר חלין לפני שמואל רב חייא בר אשי לא נהיג כן ואי איוצא בקשורה לו הוא דקאמר היאך פליג אמתני':",
+   "h": "5e9268c0",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Shmuel said: where it is tied on it from Sabbath eve.</b> – It speaks [of this]; for on Shabbat he cannot tie it, for it looks as if he intends to lead the animal to a distant place. But to put the saddle-cloth on the donkey on Shabbat without tying, Shmuel holds that it is permitted. And so it is proven from what it says, that Ḥanin [said] before Shmuel that Rav Ḥiyya bar Ashi did not practice so; for if it refers to going out when it is tied on it, how would he disagree with the Mishnah?",
+   "note": ""
+  },
+  "5:2:2:2": {
+   "he": "<b>מגופתייה.</b> שם מקום:",
+   "h": "60e82c02",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Magufta.</b> – The name of a place.",
+   "note": ""
+  },
+  "5:2:2:3": {
+   "he": "<b>א\"ל שמואל נהיג בקלסטירין.</b> הוא טרסקל כלו' והלא רב חייא בר אשי היה נוהג להתיר טרסקל שבפיו שתולין בו מלא שעורין לאכול ואי טרסקל שרי שאינו אלא לתעניג מרדעת שהוא מפני הצער לשמרו מן הצינה לכ\"ש:",
+   "h": "0a7be44e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Shmuel said to him: he practices with <i>kalastirin</i>.</b> – It is a feed-bag. That is: but did not Rav Ḥiyya bar Ashi practice to permit the feed-bag in its mouth, in which they hang [a bag] full of barley for it to eat? And if a feed-bag is permitted, which is only for enjoyment, a saddle-cloth, which is because of suffering, to guard it from the cold, all the more so.",
+   "note": ""
+  },
+  "5:2:2:4": {
+   "he": "<b>דתני.</b> הכי בברייתא זכרים יוצאין בקלסטירין שתולין בהן. א\"נ דדרך שאלה אמר לו שמואל לחנין אם נהיג היתר בטרסקל וכדתני בברייתא:",
+   "h": "58f33d55",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For it is taught.</b> – So in a baraita: males go out with <i>kalastirin</i> in which they are hung. Alternatively, Shmuel said to Ḥanin by way of a question: does he practice permission with a feed-bag? And as it is taught in a baraita.",
+   "note": ""
+  },
+  "5:2:2:5": {
+   "he": "<b>התיב ר' אחא וכו'.</b> על הא דתני בתוספתא פי\"ג חבל שהוא קשור בפרה וכו' ניחא הא דאם סבר קשור הוא בפרה קושרין ראש השני בהאבוס בשבת אלא אם קשור באבוס קושרין אותו בפרה קשיא ולא נמצא משתמש הוא בצידדי הבהמה בשבת והרי אסור:",
+   "h": "7bce90a2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Aḥa objected, etc.</b> – On what is taught in the Tosefta, chapter thirteen: \"A rope that is tied to a cow,\" etc. It is well if [it means that] when it is tied to the cow, one ties the second end to the trough on Shabbat. But if it is tied to the trough, [and] one ties it to the cow, it is difficult: is he not found using the sides of the animal on Shabbat? And it is forbidden.",
+   "note": ""
+  },
+  "5:2:2:6": {
+   "he": "<b>תיפתר.</b> שקושר בה בקשר שאינו של קיימא דקס\"ד דמכיון דבקשירה כל דהו הוא קושר לא שהו ולא הוי כמשתמש בצדדי בהמה:",
+   "h": "a9ecc05a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Resolve it.</b> – That he ties it with a knot that is not permanent; for he assumed that since he ties with any tying at all, it does not stay, and it is not like using the sides of the animal.",
+   "note": ""
+  },
+  "5:2:2:7": {
+   "he": "<b>א\"ר יוסי.</b> בתמיה וכי שניא הוא לענין משתמש בצדדי הבהמה בין קשר של קיימא או לא הא מיהת משתמש בצדדה הוא:",
+   "h": "29339afa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose said.</b> – In astonishment: is there a difference regarding using the sides of the animal between a permanent knot or not? At least he uses its side.",
+   "note": ""
+  },
+  "5:2:2:8": {
+   "he": "<b>תיפתר כרשב\"א.</b> דמתיר להשתמש בצדדי הבהמה בשבת היא צדדי בהמה היא צדדי אילן מסקנא דמילתא היא אליבא דרשב\"א כדאמר לקמן בפ\"ג דעירובין בהלכה ג' דדין אחד להם דבתרווייהו למאן דאסר משום דאין עולין באילן ואין רוכבין על גבי בהמה ולר' שמעון בן אלעזר צדדין מותרין:",
+   "h": "385d6bae",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Resolve it like Rabbi Shimon ben Elazar.</b> – Who permits using the sides of the animal on Shabbat. The sides of an animal are [like] the sides of a tree; the conclusion of the matter is according to Rabbi Shimon ben Elazar, as it says below in chapter three of Eruvin, in halakhah 3, that they have one law. For in both, according to the one who forbids, it is because one may not climb a tree and one may not ride on an animal; and according to Rabbi Shimon ben Elazar, the sides are permitted.",
+   "note": ""
+  },
+  "5:2:2:9": {
+   "he": "<b>קיימתיה.</b> להאי ברייתא דהא דקתני חבל שהוא קשור באבוס קושרין אותו בפרה לאו דקושרין בפרה עצמה קאמר אלא במספק החבל שהוא קשור באבוס על החבל שהוא קשור בפרה וקושרו זה לזה ונמצא לאו משתמש בצדדי הבהמה הוא וקמ\"ל דקשר דכה\"ג לא מיקרי קשר של קיימא לאוסרו משום קושר:",
+   "h": "7744efce",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I established it.</b> – This baraita: what is taught, \"a rope that is tied to the trough – one ties it to the cow,\" does not say that one ties it to the cow itself, but to the end of the rope that is tied to the trough, onto the rope that is tied to the cow, and he ties them to each other; and it turns out that he does not use the sides of the animal. And it teaches us that a knot like this is not called a permanent knot, to forbid it because of tying.",
+   "note": ""
+  },
+  "5:2:3:1": {
+   "he": "<b>עור מבורסינין.</b> עור קשה שנוטל מן הבורסקי ונותנו כנגד לבו והוא מתריס כנגד החיה שרוצה ליפול עליו:",
+   "h": "f7b6dec1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Hide of tanners.</b> – A hard hide that he takes from the tannery and puts opposite its heart, and it shields against the wild beast that wants to fall on it.",
+   "note": ""
+  },
+  "5:2:4:1": {
+   "he": "<b>מ\"ד שוזות מעתדן.</b> כלו' דתרווייהו מפרשי שעושין זה כדי שיעלו עליהן הזכרים ומתקנין אותן לכך ושוזות מלישנא שית זונה היא ומ\"ד שחוזות מפרש נמי הכי ושחוזות מלישנא דאין משחיזין הוא שמחדדין אותן לכך ובלישנא בעלמא פליגי:",
+   "h": "13cd7656",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The one who says <i>shozot</i> – they prepare them.</b> – That is, both explain that this is done so that the males may mount them, and they prepare them for this; and <i>shozot</i> is from the expression \"the attire of a harlot\" (<i>shit zonah</i>, Proverbs 7:10). And the one who says <i>sheḥuzot</i> also explains so, and <i>sheḥuzot</i> is from the expression \"one may not sharpen,\" that they sharpen them for this; and they disagree only about the wording.",
+   "note": ""
+  },
+  "5:2:4:2": {
+   "he": "<b>כבולות וכו'.</b> מלישנא דקרא הוא שמצינו בחירם ויקרא להן ארץ כבול שהיתה ארץ שאינה עושה פירות:",
+   "h": "b0e17174",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Kevulot</i>, etc.</b> – Is from the language of Scripture, as we find with Hiram, \"and he called them the land of Kavul\" (1 Kings 9:13), for it was a land that did not produce fruit.",
+   "note": ""
+  },
+  "5:2:5:1": {
+   "he": "<b>יאות אמר ר' יהודה בן בתירה.</b> כדמפרש טעמא לקמיה ומה טעמון דרבנן דמחלקי ומתירין אם הוא לייבש:",
+   "h": "6b2b4312",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yehuda ben Beteira said well.</b> – As he explains the reason below; and what is the reason of the Rabbis, who distinguish and permit if it is for drying up?",
+   "note": ""
+  },
+  "5:2:5:2": {
+   "he": "<b>משום מי מפיס.</b> מי מטיל גורל ומבחין אם עשוי לייבש או לחלב והלכך תרווייהו אסור:",
+   "h": "c90da02e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because who casts lots?</b> – Who casts a lot and distinguishes whether it is made for drying up or for milking? And therefore both are forbidden.",
+   "note": ""
+  },
+  "5:3:1:1": {
+   "he": "מתני' <b>לא יצא הגמל במטולטלת.</b> היא מטלית שתולין בה. ומפרש בגמרא שהיא עשויה כמין כיפה ונותנין אותה בין החטוטרת שלו בין גופו שהיא לצד זנבו להשוות ויהא נוח להשים או לישב עליו ואם המטולטלת קשורה בחטוטרתו ובזנבו מותר לצאת בו:",
+   "h": "a8035541",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>The camel should not go out with a <i>metultelet</i>.</b> – It is a cloth that they hang on it. And it explains in the Gemara that it is made like a kind of dome, and they put it between its hump and its body, toward its tail, to even it out, so that it is comfortable to place [a load] or to sit on it. And if the <i>metultelet</i> is tied to its hump and to its tail, it is permitted to go out with it.",
+   "note": ""
+  },
+  "5:3:1:2": {
+   "he": "<b>לא עקוד.</b> שקושרין ידו על זרועו וזהו עקוד יד:",
+   "h": "b3665ca3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not bound (<i>akud</i>).</b> – That they tie its foreleg to its upper leg; and this is binding of the foreleg.",
+   "note": ""
+  },
+  "5:3:1:3": {
+   "he": "<b>ולא רגול.</b> שקושרין רגל אחד שלו או הרגל עם היד כעקידת יצחק בן אברהם וכן שאר כל הבהמה לא תצא בכך:",
+   "h": "8b26fd81",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And not hobbled (<i>ragul</i>).</b> – That they tie one of its legs, or the leg with the foreleg, like the binding of Isaac son of Abraham; and likewise all other animals should not go out so.",
+   "note": ""
+  },
+  "5:3:1:4": {
+   "he": "<b>לא יקשור גמלים זה בזה וימשוך.</b> אותן בשבת משום שנראה כמי שמוליכין לשוק ולמכרן:",
+   "h": "9f8ebad9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He should not tie camels to one another and lead.</b> – Them on Shabbat, because it looks as if he is leading them to the market to sell them.",
+   "note": ""
+  },
+  "5:3:1:5": {
+   "he": "<b>אבל מכניס.</b> הוא החבלים לתוך ידו והוא שלא יצא חבל מתוך ידו טפח דנראה כמי שרוצה לישא את החבל וכן צריך שיהיה החבל שיוצא ממקום הקשור בבהמה עד ידו גבוה מן הארץ טפח או יותר שלא יהיה נראה כנגרר על הארץ:",
+   "h": "3b62b288",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But he may take.</b> – The ropes into his hand, provided that no rope comes out of his hand a handbreadth, for it looks as if he wants to carry the rope. And likewise the rope that comes out from the place where it is tied to the animal up to his hand must be a handbreadth or more above the ground, so that it should not look as though it is dragged on the ground.",
+   "note": ""
+  },
+  "5:3:1:6": {
+   "he": "<b>ובלבד שלא יכרוך.</b> האי דינא לאו משום שבת בלחוד הוא דמיתני אלא שאם יש שם חבלים מקצתן מצמר ומקצתן מפשתן צריך שיהא נזהר שלא יכרוך אותן סביבות ידיו שלא יתחמם מהכלאים וקסבר האי תנא דדבר שאינו מתכוין אסור:",
+   "h": "4abb06dd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided that he does not wind.</b> – This law is not taught because of Shabbat alone, but [to teach] that if there are ropes there, some of them of wool and some of them of linen, he must be careful not to wind them around his hands, so that he should not be warmed by <i>kilayim</i>. And this Tanna holds that something unintended is forbidden.",
+   "note": ""
+  },
+  "5:3:2:1": {
+   "he": "גמ' <b>לא יצא הגמל במטולטלת.</b> ומפרש למאי היא עשויה:",
+   "h": "413db060",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>The camel should not go out with a <i>metultelet</i>.</b> – And it explains what it is made for.",
+   "note": ""
+  },
+  "5:3:2:2": {
+   "he": "<b>כהדא כיפה דהיא משויא גבינתא.</b> כדפרישית במתניתין וגבינתא היא החטוטרת שעל גבו:",
+   "h": "e9cfc9b7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like this dome that evens out the hump.</b> – As I explained in the Mishnah; and <i>gevinta</i> is the hump that is on its back.",
+   "note": ""
+  },
+  "5:3:2:3": {
+   "he": "<b>עקוד.</b> אם הוא בידו אחת נקרא עקוד והוא קשור על זרועו כדפרישית במתניתין שלפעמים עושין כך לגמל:",
+   "h": "cd03ade5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Bound.</b> – If it is in its one foreleg it is called \"bound,\" and it is tied to its upper leg, as I explained in the Mishnah, that sometimes they do so to a camel.",
+   "note": ""
+  },
+  "5:3:3:1": {
+   "he": "<b>מפני החשד.</b> לא ימשוך אותן כשהן קשורין זה בזה:",
+   "h": "df3299fa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of suspicion.</b> – He should not lead them when they are tied to one another.",
+   "note": ""
+  },
+  "5:3:3:2": {
+   "he": "<b>שלא יהו אומרים וכו'.</b> כדפרישית במתני' שזה נראה כמוליכין למלאכתו לסחור בהן:",
+   "h": "fe301d20",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So that they should not say, etc.</b> – As I explained in the Mishnah, that this looks as if he is leading them to his work, to trade with them.",
+   "note": ""
+  },
+  "5:3:3:3": {
+   "he": "<b>לכלאים נצרכה.</b> אהא דקתני ובלבד שלא יכרוך קאי וכדפרישית במתני':",
+   "h": "dff7c35b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was needed for <i>kilayim</i>.</b> – It refers to what is taught, \"provided that he does not wind,\" and as I explained in the Mishnah.",
+   "note": ""
+  },
+  "5:3:3:4": {
+   "he": "<b>מידו.</b> אם החבל יוצא מידו אסור ואם מצואר בהמה מותר:",
+   "h": "1ff783fc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From his hand.</b> – If the rope comes out of his hand, it is forbidden; and if from the neck of the animal, it is permitted.",
+   "note": ""
+  },
+  "5:3:3:5": {
+   "he": "<b>שאין לבהמה כמו וכו'.</b> הוא כדקאמר לקמן שאין לבהמה משוי בשבת כלו' שאין זה נקרא משוי לבהמה בשבת אבל לאדם משאוי כל דהו משאוי הוא והרי אם החבל יוצא מידו כשיעור שאמרו בהוצאת חבל נראה כנושא משאוי הוא:",
+   "h": "8697ea4a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For an animal has no, etc.</b> – It is as it says below, that an animal has no burden on Shabbat; that is, this is not called a burden for an animal on Shabbat; but for a person, any burden at all is a burden. And if the rope comes out of his hand the measure that they said regarding carrying out a rope, he looks as if he is carrying a burden.",
+   "note": ""
+  },
+  "5:3:3:6": {
+   "he": "<b>כרוך.</b> אם החבל כרוך על צואר הבהמה אסור דנראה שכורכה עליה למשאוי ואם מטולטל הוא מצואר בהמה ותלוי למטה מותר דזה לא נקרא משאוי:",
+   "h": "2ab2dd39",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Wound.</b> – If the rope is wound on the neck of the animal, it is forbidden, for it looks as if he winds it on it as a burden; and if it is dangling from the neck of the animal and hangs down, it is permitted, for this is not called a burden.",
+   "note": ""
+  },
+  "5:3:3:7": {
+   "he": "<b>חד אמר מידו אסור וכו' מ\"ד מיד אסור וכו' כדלעיל.</b> ומ\"ד אחרינא דמחליף וס\"ל מידו מותר מפני שאי אפשר שלא יצא מעט חבל מתוך ידו ומצואר בהמה אסור דס\"ל דהוי כמשוי ואדם מצווה הוא על שביתת בהמתו וכו':",
+   "h": "ee12d280",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One said: from his hand it is forbidden, etc.; the one who says from his hand it is forbidden, etc., as above.</b> – So one should read. And another one, who reverses and holds that from his hand it is permitted, because it is impossible that a little rope should not come out of his hand; and from the neck of the animal it is forbidden, for he holds that it is like a burden, and a person is commanded about the resting of his animal, etc.",
+   "note": ""
+  },
+  "5:3:4:1": {
+   "he": "<b>תני.</b> בברייתא אם האבל הוא טפת סמוך לארץ מידו לצואר בהמה אסור. א\"נ אם הוא כל כך בין ידו לצואר בהמה אסור והיינו דמתמה ר' זעירא וקאמר מידו אסור ומצואר בהמה אסור כלו' להאי מ\"ד מידו אסור ולהאי מ\"ד מצואר בהמה אסור וכן טפת מידו לצואר הבהמה אסור וא\"כ איזה היא שהוא מותר:",
+   "h": "6517806b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – In a baraita: if the rope is a handbreadth near the ground from his hand to the neck of the animal, it is forbidden. Alternatively: if it is so much between his hand and the neck of the animal, it is forbidden. And that is why Rabbi Ze'ira wonders and says: \"from his hand it is forbidden, and from the neck of the animal it is forbidden\" – that is, according to this one, from his hand it is forbidden, and according to that one, from the neck of the animal it is forbidden, and likewise a handbreadth from his hand to the neck of the animal is forbidden – if so, which is it that is permitted?",
+   "note": ""
+  },
+  "5:3:4:2": {
+   "he": "<b>מאן דעביד טבאות.</b> מי שרוצה לעשות על צד היותר טוב ולצאת י\"ח לכל הני אמוראי דפליגי בהא:",
+   "h": "55c4b8c8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who does good things.</b> – One who wants to act in the best way and to fulfill the obligation according to all these Amoraim who disagree about this.",
+   "note": ""
+  },
+  "5:3:4:3": {
+   "he": "<b>נגיד לה.</b> לבהמה בידו. א\"נ שהוא נותר לה בקולו ונמשכת אחריו:",
+   "h": "9553a1d0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He leads it.</b> – The animal in his hand. Alternatively: he calls to it with his voice, and it follows after him.",
+   "note": ""
+  },
+  "5:3:4:4": {
+   "he": "<b>כהדין סוסיא סרקיא.</b> של הישמעאלים שהן מלומדין בכך להיות נמשכין אחר קול הבעלים:",
+   "h": "4bd12c2f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like this Saracen horse.</b> – Of the Ishmaelites, which are trained in this, to follow the voice of their owners.",
+   "note": ""
+  },
+  "5:4:1:1": {
+   "he": "מתני' <b>בזמן שאינה קשורה לו מע\"ש.</b> וכדאמרינן לעיל דדוקא בקשור' לו מע\"ש והא דהדר תני לה הכא אע\"ג דשמעינן לה מרישא הא קמ\"ל דאין קושרין איתו בשבת כדאמר הכא לעיל בהלכה ב' ומפני שא\"א לו לקושרן דהוי כמשתמש בצדדי בהמה בשבת:",
+   "h": "0f564436",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>When it is not tied on it from Sabbath eve.</b> – And as we said above, that specifically when it is tied on it from Sabbath eve. And that it teaches it again here, even though we hear it from the first clause, is to teach us that one may not tie it on Shabbat, as it says here above in halakhah 2; and because it is impossible for him to tie them, for it is like using the sides of an animal on Shabbat.",
+   "note": ""
+  },
+  "5:4:1:2": {
+   "he": "<b>ולא בזוג.</b> פעמון שתולין בבהמה כדי שישמע קולי במרוצתה ואע\"פ שהוא פקוק במוכין שלא ישמע העינבל קול אפ\"ה אסור שנראה כמי שמוליכה לשוק למכור:",
+   "h": "a73d5dc6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Nor with a bell.</b> – A bell that they hang on an animal so that its sound will be heard when it runs; and even though it is stopped up with wool waste so that the clapper should not make a sound, nevertheless it is forbidden, for it looks as if he is leading it to the market to sell.",
+   "note": ""
+  },
+  "5:4:1:3": {
+   "he": "<b>ולא בסולם שבצוארו.</b> כשיש לו מכה עושין כעין סולם מן עצים בצוארו שלא יחזור ראשו לחכך וישחית החבורה:",
+   "h": "dd367dbe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Nor with the ladder that is on its neck.</b> – When it has a wound, they make a kind of ladder of wood on its neck so that it should not turn its head to scratch and spoil the wound.",
+   "note": ""
+  },
+  "5:4:1:4": {
+   "he": "<b>ולא ברציעה שברגלו.</b> בהמה שפסיעותיה קצרות ומכה רגליה זו בז' עושין לה כמין טבעות של עקלים או רצועית עבות וקושרין אותה במקום שמנקשות רגליה זו בזו:",
+   "h": "9c82208c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Nor with the strap that is on its leg.</b> – An animal whose steps are short and its legs strike each other – they make for it a kind of rings of twisted reeds or thick straps, and tie them in the place where its legs knock against each other.",
+   "note": ""
+  },
+  "5:4:1:5": {
+   "he": "<b>אין התרנגולים יוצאין בחוטין.</b> שעושין להן לסימן שלא יתחלפו באחרים:",
+   "h": "43fd990b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Roosters do not go out with threads.</b> – That they make for them as a sign, so that they should not be exchanged with others.",
+   "note": ""
+  },
+  "5:4:1:6": {
+   "he": "<b>ולא ברצועה שברגליהן.</b> שקושרין רגליהן ברצועה קצרה שלא ידלגו וישברו את הכלים:",
+   "h": "bc0e7f19",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Nor with the strap that is on their legs.</b> – That they tie their legs with a short strap so that they should not jump and break the vessels.",
+   "note": ""
+  },
+  "5:4:1:7": {
+   "he": "<b>בעגלים שתחת האליה שלהן.</b> יש כבשים במדינות האלו שהאליה שלהן רחבה ושמינה הרבה ועושין להן עגלה קטנה שהאליה מונחת עליה כדי שלא יתחככו על הארץ ותלקה העור שלה:",
+   "h": "ba4c155d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With the wagons that are under their fat tail.</b> – There are sheep in those countries whose fat tail is very wide and fat, and they make for them a small wagon on which the fat tail rests, so that they should not rub on the ground and its skin be injured.",
+   "note": ""
+  },
+  "5:4:1:8": {
+   "he": "<b>חנונות.</b> עץ יש בכרכי הים ויחנון שמו ומשימין אותו בחוטמין שלהן כדי שיתעטשו ויפלו התולעים שבמוחן והזכרים אינן צריכין לכך מפני שמנגחין זה עם זה ונופלין התולעים מעצמן:",
+   "h": "f5671668",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Ḥanunot</i>.</b> – There is a tree in the coastal cities whose name is <i>yaḥanun</i>, and they put it in their nostrils so that they sneeze and the worms that are in their brain fall out. And the males do not need this, because they butt one another and the worms fall out by themselves.",
+   "note": ""
+  },
+  "5:4:1:9": {
+   "he": "<b>בגימון.</b> הוא כמין עול קטן שמשימין על העגל להתלמד לחרישה לכשיתגדל:",
+   "h": "75f8a7d2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With a <i>gimon</i>.</b> – It is a kind of small yoke that they put on the calf to train it for ploughing when it grows up.",
+   "note": ""
+  },
+  "5:4:1:10": {
+   "he": "<b>ולא פרה בעור הקופד.</b> הוא שרץ שמלא קוצין כמין מחטין ומשימין עור הזה בדדיה של פרה שלא ינקו השרצים והנחשים ממנה כשהיא ישנה:",
+   "h": "4d60f946",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Nor a cow with the hide of a hedgehog.</b> – It is a creature full of thorns like needles; and they put this hide on the udders of a cow so that the reptiles and snakes should not suck from it when it sleeps.",
+   "note": ""
+  },
+  "5:4:1:11": {
+   "he": "<b>ולא ברצועה שבין קרניה.</b> בין שהיא עשוי לנוי בין לשמר. וטעמא של אלו דמחזי כמשוי ועוד דלמא נפיל ואתי לאתוי:",
+   "h": "bba8f80e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Nor with the strap that is between its horns.</b> – Whether it is made for adornment or for guarding. And the reason for these is because it looks like a burden; and moreover, perhaps it will fall and he will come to carry it.",
+   "note": ""
+  },
+  "5:4:1:12": {
+   "he": "<b>פרתו וכו'.</b> אמרינן בגמרא דלא שלו היתה אלא של שכנתו ומתוך שלא מיחה בה נקראת על שמו:",
+   "h": "ee17fcc9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His cow, etc.</b> – We say in the Gemara that it was not his, but his neighbor's, and because he did not protest against her it is called by his name.",
+   "note": ""
+  },
+  "5:4:2:1": {
+   "he": "גמ' <b>תני.</b> בברייתא אבל מטייל הוא בה בחצר דלא אסור אלא לצאת לרשות הרבים:",
+   "h": "7f504441",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>It is taught.</b> – In a baraita: but he may walk it in the courtyard; for it is forbidden only to go out into the public domain.",
+   "note": ""
+  },
+  "5:4:2:2": {
+   "he": "<b>אף לענין אוכף.</b> הדין כן כמו ששנינו במרדעת. בשביל לחממו אם הוא בשביל לחממו מותר אבל לא יקשור בשבת את המסרוכי הן רצועות קטנות שקושרין באוכף ומחזיקין אותו מלפני הבהמה וכן לא יפשיל את הרצועה שתחת זנבו המחזיק האוכף מלאחריה:",
+   "h": "df35a3c0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Also regarding the saddle.</b> – The law is so, as we learned regarding the saddle-cloth: in order to warm it – if it is in order to warm it, it is permitted; but he should not tie on Shabbat the <i>masrukhei</i>, which are small straps that they tie to the saddle and hold it in front of the animal; and likewise he should not lift the strap that is under its tail, which holds the saddle from behind it.",
+   "note": ""
+  },
+  "5:4:2:3": {
+   "he": "<b>מנן אילין מילייא.</b> מנין לאלו הדברים מחלוקי דינין שנאמרו בפרקין במתני' דתנינן בסוף פ\"ק דחגיגה הלכות שבת כההרים התלוים בשערה של ראש כלו' ברמז מיעוט מן המקרא ומיהת רמז כל דהו איכא ואת אמר הכין בתמיה דמה רמז יש לנו לחלוק בין מרדעת לאוכף דבמרדעת קתני לא יצא בזמן שאינה קשורה לו ובאוכף יוצא ואע\"פ שאינו קשור לו:",
+   "h": "49816cab",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From where are these matters?</b> – From where [do we know] these matters, the distinctions of law that were said in our chapter in the Mishnah? For we learned at the end of chapter one of Ḥagigah: \"The laws of Shabbat are like mountains hanging by a hair\" – that is, by a slight hint from Scripture; and at least there is some hint. And you say so? In astonishment: what hint do we have to distinguish between a saddle-cloth and a saddle? For regarding the saddle-cloth it is taught that it should not go out when it is not tied on it, and with a saddle-cloth [tied] it goes out even though [the saddle] is not tied on it.",
+   "note": ""
+  },
+  "5:4:2:4": {
+   "he": "<b>ויתביניה מה בין סולם לקישושות.</b> ולמה לא מותיב ליה נמי מהא דתנינן במתני' ולא בסולם שבצוארו ובקשישות יוצא הוא כדתנינן בתוספתא פ\"ה יוצאת היא באגד שע\"ג המכה ובקשישין שע\"ג שבר בהמה שנשבר רגלה עושין לה דפין מכאן ומכאן וקושרין אותן על מקום השבר והן מעמידין העצם שלא ינוד עד שיתחבר:",
+   "h": "a0b1c9e4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And let him object: what is the difference between a ladder and splints?</b> – And why does he not also object from what we learned in the Mishnah, \"nor with the ladder that is on its neck,\" while it goes out with splints, as we learned in the Tosefta, chapter five: \"It goes out with the bandage that is on the wound, and with splints that are on a fracture\"? An animal whose leg was broken – they make for it boards on this side and that side and tie them on the place of the fracture, and they hold the bone so that it should not move until it is joined.",
+   "note": ""
+  },
+  "5:4:2:5": {
+   "he": "<b>סולם יש בו ממש.</b> כלומר בזה יש סברא לחלק לפי שהסולם שבצוארו ניכר הוא מלמעלה הממשות שבו וחשיב משאוי אבל דפי קשישות שעל הרגל אין בהן ממשות שקצרים הן ולא חשיבי משאוי:",
+   "h": "8aaea54a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A ladder has substance.</b> – That is, in this there is reasoning to distinguish, because the ladder on its neck is recognizable from above in its substance, and it is considered a burden; but the boards of the splints on the leg have no substance, for they are short, and they are not considered a burden.",
+   "note": ""
+  },
+  "5:4:2:6": {
+   "he": "ויתביניה מה בין קישושות לקמיע מומחת דתני התם ברישא דתוספתא אסור וכו' והרי תרוייהו לרפואה הן:",
+   "h": "3592fe2f",
+   "temple": "",
+   "note_required": false,
+   "en": "And let him object: what is the difference between splints and an approved amulet, which is taught there at the beginning of the Tosefta as forbidden, etc.? And both are for healing.",
+   "note": ""
+  },
+  "5:4:2:7": {
+   "he": "ויתביניה מה בין קישושות וכו' דאית תניי תני אין יוצאין בקישושות ובאגד שע\"ג המכה לא תני דפליג ומה בין זה לזה:",
+   "h": "356d6ba1",
+   "temple": "",
+   "note_required": false,
+   "en": "And let him object: what is the difference between splints, etc.? For there are Tannaim who teach that one may not go out with splints; and regarding a bandage on the wound it does not teach that he disagrees. And what is the difference between this and that?",
+   "note": ""
+  },
+  "5:4:2:8": {
+   "he": "<b>תניין אינון.</b> גם באגד שע\"ג המכה תליא בפלוגתא דהני תנאי דמ\"ד יוצאין בקישושות יוצאין נמי בקישושות כהאי תנא דתוספתא ולאידך תנא אין יוצאין בשניהם:",
+   "h": "a32be31b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They are Tannaim.</b> – A bandage on the wound too depends on the dispute of these Tannaim. For according to the one who says one goes out with splints, one also goes out with [a bandage], like this Tanna of the Tosefta; and according to the other Tanna, one does not go out with either.",
+   "note": ""
+  },
+  "5:4:3:1": {
+   "he": "<b>אין הזכרים וכו'.</b> ומפרש דטעמא מפני שהעגלה קטנה עושה חריץ כשנגררת אחריהן וקסבר האי תנא דדבר שאין מתכוין אסור:",
+   "h": "a323e9a4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The males do not, etc.</b> – And he explains that the reason is because the small wagon makes a furrow when it is dragged behind them; and this Tanna holds that something unintended is forbidden.",
+   "note": ""
+  },
+  "5:4:4:1": {
+   "he": "חנונות ומפרש רב יהודה כיפה של צמר שמניחין על מצחה כשגוזזין איתה שלא תצטנן:",
+   "h": "ba8e9afb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Ḥanunot</i></b> – and Rav Yehuda explains: a cap of wool that they put on its forehead when they shear it, so that it should not catch cold.",
+   "note": ""
+  },
+  "5:4:4:2": {
+   "he": "<b>עיקר.</b> של עשב הוא ושמיה יחנונה וכדפרישית במתני':",
+   "h": "1e8267bc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A root.</b> – Of a plant, and its name is <i>yaḥanunah</i>, as I explained in the Mishnah.",
+   "note": ""
+  },
+  "5:4:4:3": {
+   "he": "<b>לית הדא אמרה.</b> וכי לא ש\"מ דהאי תנא ס\"ל כתנא דתוספתא דלעיל שאסור לבהמה לצאת בקמיע אע\"פ שהקמיע מומחה דהא האי עשב ג\"כ מומחה לרפואה הוא:",
+   "h": "cdd42598",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Does this not say?</b> – Do we not learn from it that this Tanna holds like the Tanna of the Tosefta above, that it is forbidden for an animal to go out with an amulet even though the amulet is approved? For this plant too is approved for healing.",
+   "note": ""
+  },
+  "5:4:4:4": {
+   "he": "<b>א\"ל אין בבלייה.</b> ודאי הכי הוא אתהבבלייא. דר\"ז מבבל היה. דקמתמה עלה דהאי מילתא:",
+   "h": "dd3bea2c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: yes, Babylonian.</b> – Certainly so, O Babylonian; for Rabbi Ze'ira was from Babylonia, who wondered about this matter.",
+   "note": ""
+  },
+  "5:4:5:1": {
+   "he": "<b>בר נירא.</b> עול קטן שמשימין עליו שיהא מלומד לניר ולחרישה:",
+   "h": "91a50252",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Bar nira</i>.</b> – A small yoke that they put on it so that it should be trained for the yoke and for ploughing.",
+   "note": ""
+  },
+  "5:4:5:2": {
+   "he": "<b>פינקסה.</b> מלשון פינקולין המוזכר בסוף ב\"ק אין לוקחן מן הגרדי לא אירין ולא פנקולין. וי\"ג פינקורין והוא שאורגין בשפת היריעה וכעין זה קושרין לעגל סביבות פיו כשגומלין אותו שלא יינק מן הפרה. א\"נ מלשון ופוקס את פיה דפרק מי שהחשיך:",
+   "h": "3485d1bb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Pinqesa</i>.</b> – From the expression <i>pinkulin</i> mentioned at the end of Bava Kamma: \"One may not buy from the weaver either <i>irin</i> or <i>pinkulin</i>.\" And some read <i>pinkurin</i>, and it is what is woven at the edge of the sheet; and like this they tie [something] for the calf around its mouth when they wean it, so that it should not suck from the cow. Alternatively, from the expression \"and he presses her mouth (<i>pokes et pihah</i>)\" in the chapter \"One for whom it became dark.\"",
+   "note": ""
+  },
+  "5:4:5:3": {
+   "he": "<b>שרתיעה.</b> כמין שפוד שתוקעין בפיו וג\"כ שלא יינק. ובב\"ר פ' וישב עד שנתנה שרתוע של ברזל תחת צוארו:",
+   "h": "42cb53cd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Sharte'ah</i>.</b> – A kind of spit that they stick in its mouth, also so that it should not suck. And in Bereshit Rabbah, portion Vayeshev: \"until she put an iron <i>sharte'a</i> under his neck.\"",
+   "note": ""
+  },
+  "5:4:5:4": {
+   "he": "<b>אית תניי תני גימון.</b> במתני' ואיכא דתני גימול ולמ\"ד גימון לישנא דמיכף הוא לעול כדכתיב הלכוף כאגמון ראשו ולמ\"ד גימול כדכתיב כאשר גמלתו:",
+   "h": "86b20875",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Some Tannaim teach <i>gimon</i>.</b> – In the Mishnah, and some teach <i>gimul</i>. According to the one who says <i>gimon</i>, it is an expression of bending to the yoke, as it is written, \"to bow his head like a bulrush (<i>ke-agmon</i>)\" (Isaiah 58:5); and according to the one who says <i>gimul</i>, as it is written, \"when she had weaned him (<i>gemalatu</i>)\" (1 Samuel 1:24).",
+   "note": ""
+  },
+  "5:4:5:5": {
+   "he": "מ\"ד גימון מסייע לרב הונא ולמ\"ד גימול מסייע לר\"ח ולאבא בר רב הונא כצ\"ל:",
+   "h": "462d3d03",
+   "temple": "",
+   "note_required": false,
+   "en": "The one who says <i>gimon</i> supports Rav Huna, and the one who says <i>gimul</i> supports Rabbi Ḥanina and Abba bar Rav Huna – so one should read.",
+   "note": ""
+  },
+  "5:4:6:1": {
+   "he": "<b>בשביל שלא תינק את בנה.</b> אם רוצין לשמור החלב:",
+   "h": "c9548f4d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So that it should not suckle its young.</b> – If they want to keep the milk.",
+   "note": ""
+  },
+  "5:4:7:1": {
+   "he": "פרתו וכו' דברי חכמים אפי' היתה הרצועה שבין קרניה עשויה להמשך בה אסור ולפיכך קאמר שלא ברצון חכמים דלדבריהם אפילו בכה\"ג אסור:",
+   "h": "06ea497a",
+   "temple": "",
+   "note_required": false,
+   "en": "His cow, etc. According to the words of the Sages, even if the strap between its horns was made to lead it by, it is forbidden; and therefore it says \"not with the consent of the Sages,\" for according to their words even in such a case it is forbidden.",
+   "note": ""
+  },
+  "5:4:7:2": {
+   "he": "<b>אם היתה קרנה קדוחה.</b> ונקובה והרצועה תחובה בתוכה מותר:",
+   "h": "86fa51b2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If its horn was drilled.</b> – And pierced, and the strap inserted into it, it is permitted.",
+   "note": ""
+  },
+  "5:4:7:3": {
+   "he": "<b>קשייתה.</b> הקשיתי על זה לפני ר' בא מ\"ט הא הוי נטירותא יתירתא והודה לדברי ואמר לא תנינן אלא האנקה בחטם שעושין לה דדרך שמירתה היא אבל שאר כל הבהמות כל נטירותא יתירתא משאוי הויא:",
+   "h": "7eb8838d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I objected to it.</b> – I objected to this before Rabbi Ba: what is the reason? But it is extra guarding! And he agreed with my words and said: we learned only \"the <i>naqah</i> with a nose-ring,\" which they make for it, for that is the way of guarding it; but [with] all other animals, any extra guarding is a burden.",
+   "note": ""
+  },
+  "5:4:7:4": {
+   "he": "<b>שור שעיסקו רע.</b> ואינו נשתמר אלא בפרומביא כדרך הלובדקים יוצא בפרומביא שלו שזהו דרך שמירתו:",
+   "h": "4843d16b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>An ox whose nature is bad.</b> – And it is not guarded except with a bridle, like the way of the <i>luvdekim</i>: it goes out with its bridle, for this is the way of guarding it.",
+   "note": ""
+  },
+  "5:4:7:5": {
+   "he": "<b>כלב היוצא בסוגר שלו.</b> כדרך שעושין סוגר סביב פי הכלב אם עשוי כדי לחכות בו לפיו אסור דאין זה דרך שמירה ואם שלא לאכול אפסרו שקשור בו ולא ישחיתנו מותר דדרך שמירה היא:",
+   "h": "5a7e1bf8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A dog that goes out with its muzzle.</b> – As they make a muzzle around the mouth of a dog: if it is made to keep its mouth from [biting], it is forbidden, for this is not the way of guarding; and if so that it should not eat its halter that it is tied with and destroy it, it is permitted, for it is the way of guarding.",
+   "note": ""
+  },
+  "5:4:8:1": {
+   "he": "<b>הלכה היא היה מלמד ובא.</b> על ר\"א בן עזריה קאמר לא שעשה מעשה אלא שהיה בא ללמד הלכה להתיר ברצועה שבין קרניה ובדא הוא דתנינן שלא ברצון חכמים שלא הסכימו עמו להלכה:",
+   "h": "94f40e8a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was a law that he came to teach.</b> – He says about Rabbi Elazar ben Azaryah: not that he did an act, but that he came to teach a law permitting the strap between its horns; and in this we learned \"not with the consent of the Sages,\" for they did not agree with him on the law.",
+   "note": ""
+  },
+  "5:4:8:2": {
+   "he": "<b>תני וכו' אמרו לו וכו'.</b> ר' יודה בר פזי ס\"ל שעשה מעשה ואמרו לו חכמים או עמוד מבינותינו שלא ילמדו אחרים ממך או וכו' וכדקאמר ר' יוסי בר' בון לפי שהיה מתריס כנגדן לפיכך אמרו לו כן:",
+   "h": "d90a5c1a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught, etc.; they said to him, etc.</b> – Rabbi Yuda bar Pazi holds that he did an act, and the Sages said to him: \"Either stand from among us, so that others should not learn from you, or,\" etc. And as Rabbi Yose son of Rabbi Bun says: because he was defying them, therefore they said so to him.",
+   "note": ""
+  },
+  "5:4:8:3": {
+   "he": "<b>אמר ר' חנניה.</b> לא היה מתריס כנגדן ולא פעם אחת אירע כך שיצאת פרתו ברצועה ועשה תשובה על זה והושחרו וכו':",
+   "h": "38e3d40f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥananya said.</b> – He was not defying them; rather, only once it happened so, that his cow went out with a strap, and he repented for this, and [his teeth] were blackened, etc.",
+   "note": ""
+  },
+  "5:4:8:4": {
+   "he": "<b>דחוטריה.</b> משם מקום שהוא כך:",
+   "h": "ca68a160",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Of Ḥutreih.</b> – The name of a place that is so.",
+   "note": ""
+  },
+  "5:4:8:5": {
+   "he": "<b>אשתו היתה.</b> שיצאת במה שאסרו חכמים לאשה לצאת ברצועה שבראשה ומשום כבודו כינו חכמים ואמרו פרתו יצאת ברצועה שבין קרניה ומנין שאשתו קרויה עגלה שכן מצינו בשמשון שאמר להפותרים לולא וכו' שהיא גילתה להם:",
+   "h": "7d6088a6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was his wife.</b> – Who went out with what the Sages forbade a woman to go out with, the strap on her head; and because of his honor the Sages used a euphemism and said, \"his cow went out with the strap between its horns.\" And from where [do we know] that his wife is called a heifer? For so we find with Samson, who said to those who explained [his riddle], \"Had you not ploughed with my heifer\" (Judges 14:18), for she revealed it to them.",
+   "note": ""
+  },
+  "5:4:8:6": {
+   "he": "<b>תמן בבבל אמרין פרה של שכינתו היתה.</b> ויש אדם וכו'. ומפני מה תלו הקלקלה בפרתו:",
+   "h": "4bffce9c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There in Babylonia they say: it was the cow of his neighbor.</b> – \"And is there a person,\" etc. And why did they attribute the fault to his cow?",
+   "note": ""
+  },
+  "5:4:8:7": {
+   "he": "<b>דידמא.</b> שם מקום:",
+   "h": "a464ad02",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Of Dimma.</b> – The name of a place.",
+   "note": ""
+  },
+  "5:4:8:8": {
+   "he": "ללמדך וכו' והיה סיפוק בידו למחות בשכינתו:",
+   "h": "2a88cd7b",
+   "temple": "",
+   "note_required": false,
+   "en": "To teach you, etc., and he had the ability to protest against his neighbor.",
+   "note": ""
+  },
+  "5:4:8:9": {
+   "he": "הדרן עלך במה בהמה",
+   "h": "c0b72750",
+   "temple": "",
+   "note_required": false,
+   "en": "We shall return to you, \"With what may an animal.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}
