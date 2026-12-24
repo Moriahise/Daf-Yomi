@@ -1,84 +1,8 @@
 {
   "schema": 1,
-  "calculated_at": "2026-12-22T18:51:09.410490+02:00",
+  "calculated_at": "2026-12-24T13:36:56.867439+02:00",
   "timezone": "Asia/Jerusalem",
   "days": [
-    {
-      "date": "2026-12-22",
-      "cycle": 14,
-      "day_in_cycle": 2544,
-      "tractate_id": "temurah",
-      "tractate": {
-        "en": "Temurah",
-        "he": "תמורה"
-      },
-      "daf": 2,
-      "label": {
-        "en": "Temurah 2",
-        "he": "תמורה דף 2"
-      },
-      "references": [
-        "Temurah 2a",
-        "Temurah 2b"
-      ],
-      "source_links": [
-        "https://www.sefaria.org/Temurah_2a",
-        "https://www.sefaria.org/Temurah_2b"
-      ],
-      "id": "cycle-14-temurah-2",
-      "target_shabbat": "2026-12-22",
-      "hebrew_date": "י״ב טבת תשפ״ז",
-      "israel": {
-        "en": "Temurah 2",
-        "he": "תמורה דף 2"
-      },
-      "diaspora": {
-        "en": "Temurah 2",
-        "he": "תמורה דף 2"
-      },
-      "different_readings": false,
-      "festival": null,
-      "festival_he": null,
-      "has_weekly_parashah": false
-    },
-    {
-      "date": "2026-12-23",
-      "cycle": 14,
-      "day_in_cycle": 2545,
-      "tractate_id": "temurah",
-      "tractate": {
-        "en": "Temurah",
-        "he": "תמורה"
-      },
-      "daf": 3,
-      "label": {
-        "en": "Temurah 3",
-        "he": "תמורה דף 3"
-      },
-      "references": [
-        "Temurah 3a",
-        "Temurah 3b"
-      ],
-      "source_links": [
-        "https://www.sefaria.org/Temurah_3a",
-        "https://www.sefaria.org/Temurah_3b"
-      ],
-      "id": "cycle-14-temurah-3",
-      "target_shabbat": "2026-12-23",
-      "hebrew_date": "י״ג טבת תשפ״ז",
-      "israel": {
-        "en": "Temurah 3",
-        "he": "תמורה דף 3"
-      },
-      "diaspora": {
-        "en": "Temurah 3",
-        "he": "תמורה דף 3"
-      },
-      "different_readings": false,
-      "festival": null,
-      "festival_he": null,
-      "has_weekly_parashah": false
-    },
     {
       "date": "2026-12-24",
       "cycle": 14,
@@ -3408,6 +3332,82 @@
       "diaspora": {
         "en": "Tamid 31",
         "he": "תמיד דף 31"
+      },
+      "different_readings": false,
+      "festival": null,
+      "festival_he": null,
+      "has_weekly_parashah": false
+    },
+    {
+      "date": "2027-03-22",
+      "cycle": 14,
+      "day_in_cycle": 2634,
+      "tractate_id": "tamid",
+      "tractate": {
+        "en": "Tamid",
+        "he": "תמיד"
+      },
+      "daf": 32,
+      "label": {
+        "en": "Tamid 32",
+        "he": "תמיד דף 32"
+      },
+      "references": [
+        "Tamid 32a",
+        "Tamid 32b"
+      ],
+      "source_links": [
+        "https://www.sefaria.org/Tamid_32a",
+        "https://www.sefaria.org/Tamid_32b"
+      ],
+      "id": "cycle-14-tamid-32",
+      "target_shabbat": "2027-03-22",
+      "hebrew_date": "י״ג אדר ב׳ תשפ״ז",
+      "israel": {
+        "en": "Tamid 32",
+        "he": "תמיד דף 32"
+      },
+      "diaspora": {
+        "en": "Tamid 32",
+        "he": "תמיד דף 32"
+      },
+      "different_readings": false,
+      "festival": null,
+      "festival_he": null,
+      "has_weekly_parashah": false
+    },
+    {
+      "date": "2027-03-23",
+      "cycle": 14,
+      "day_in_cycle": 2635,
+      "tractate_id": "tamid",
+      "tractate": {
+        "en": "Tamid",
+        "he": "תמיד"
+      },
+      "daf": 33,
+      "label": {
+        "en": "Tamid 33",
+        "he": "תמיד דף 33"
+      },
+      "references": [
+        "Tamid 33a",
+        "Tamid 33b"
+      ],
+      "source_links": [
+        "https://www.sefaria.org/Tamid_33a",
+        "https://www.sefaria.org/Tamid_33b"
+      ],
+      "id": "cycle-14-tamid-33",
+      "target_shabbat": "2027-03-23",
+      "hebrew_date": "י״ד אדר ב׳ תשפ״ז",
+      "israel": {
+        "en": "Tamid 33",
+        "he": "תמיד דף 33"
+      },
+      "diaspora": {
+        "en": "Tamid 33",
+        "he": "תמיד דף 33"
       },
       "different_readings": false,
       "festival": null,
