@@ -1,0 +1,989 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 14,
+ "teil": 1,
+ "template": {
+  "stand": "d8939ecb",
+  "created": "2026-12-24",
+  "halakhot": [
+   "14:1",
+   "14:2",
+   "14:3"
+  ],
+  "comments": 120,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-24",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "14:1:1:1": {
+   "he": "מתני' <b>שמונה שרצים.</b> החולד והעכבר וגומר:",
+   "h": "b3523da6",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Eight creeping things.</b> – The weasel and the mouse, and so on.",
+   "note": ""
+  },
+  "14:1:1:2": {
+   "he": "<b>הצדן חייב.</b> שבמינו ניצוד:",
+   "h": "411cd81e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who traps them is liable.</b> – For its kind is trapped.",
+   "note": ""
+  },
+  "14:1:1:3": {
+   "he": "<b>והחובל בהן.</b> עד שנצרר הדם חייב דכיון דיש להן עור נצבע העור בדם הנצרר בו דחייב משום צובע:",
+   "h": "13e5d09e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one who wounds them.</b> – Until the blood is bruised, he is liable. For since they have a skin, the skin is coloured by the blood bruised in it, and he is liable because of dyeing.",
+   "note": ""
+  },
+  "14:1:1:4": {
+   "he": "<b>ושאר שקצים ורמשים.</b> כגון תולעת נחשים ועקרבים:",
+   "h": "96790827",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And other detestable things and creeping things.</b> – Such as worms, snakes and scorpions.",
+   "note": ""
+  },
+  "14:1:1:5": {
+   "he": "<b>החובל בהן פטור.</b> שאין להם עור:",
+   "h": "1549e74b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who wounds them is exempt.</b> – For they have no skin.",
+   "note": ""
+  },
+  "14:1:1:6": {
+   "he": "<b>שלא לצורך פטור.</b> שאין במינו ניצוד ומלאכה שא\"צ לגופה ור\"ש היא ואפי' אין במינו ניצוד חייב:",
+   "h": "48b853d9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not for a need, he is exempt.</b> – For its kind is not trapped, and it is a labor not needed for its own sake; and it is Rabbi Shimon['s view]. And [according to Rabbi Yehuda,] even [if] its kind is not trapped, he is liable.",
+   "note": ""
+  },
+  "14:1:1:7": {
+   "he": "<b>חיה ועוף שברשותו.</b> פטור אם צדן שהרי ניצודין ועומדין:",
+   "h": "3c0293b6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Animals and birds that are in his domain.</b> – He is exempt if he trapped them, for they are trapped and standing.",
+   "note": ""
+  },
+  "14:1:1:8": {
+   "he": "<b>והחובל בהן חייב.</b> דיש להן עור:",
+   "h": "34a04174",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one who wounds them is liable.</b> – For they have a skin.",
+   "note": ""
+  },
+  "14:1:2:1": {
+   "he": "גמ' <b>איתפלגון ר\"י ורשב\"ל.</b> פליגו בה ר\"י ורשב\"ל:",
+   "h": "8a3c706c",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Rabbi Yoḥanan and Resh Laqish disagreed.</b> – Rabbi Yoḥanan and Resh Laqish disagreed about it:",
+   "note": ""
+  },
+  "14:1:2:2": {
+   "he": "<b>חד אמר ד\"ה.</b> מתני' אתיא אפי' כרבנן דפליגו אריב\"ן:",
+   "h": "6520ec33",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One said: it is the words of all.</b> – The Mishnah comes even like the Rabbis who disagreed with Rabbi Yoḥanan ben Nuri.",
+   "note": ""
+  },
+  "14:1:2:3": {
+   "he": "<b>וחורנא אמר.</b> ואידך אמר דמתני' כריב\"ן ולא כרבנן:",
+   "h": "76ab6a9f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the other said.</b> – And the other said that the Mishnah is like Rabbi Yoḥanan ben Nuri and not like the Rabbis.",
+   "note": ""
+  },
+  "14:1:2:4": {
+   "he": "<b>נפרש מיליהון דרבנן וכו'.</b> נפרש דברי ר\"י ורשב\"ל מי האומר מתני' ד\"ה ומי האומר דמתני' מן פלוגתייהו דפליגי התם:",
+   "h": "73f9fdd5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us explain the words of the Rabbis, etc.</b> – Let us explain the words of Rabbi Yoḥanan and Resh Laqish – who is the one who says the Mishnah is the words of all, and who is the one who says [otherwise] – from their dispute where they disagree there.",
+   "note": ""
+  },
+  "14:1:2:5": {
+   "he": "<b>דתנינן תמן.</b> בפרק העור והרוטב:",
+   "h": "7bebb316",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For we learned there.</b> – In the chapter \"The skin and the gravy\":",
+   "note": ""
+  },
+  "14:1:2:6": {
+   "he": "<b>אלו שעורותיהן.</b> מטמאין כבשרן:",
+   "h": "46c24d74",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>These [are the ones] whose skins.</b> – Convey impurity like their flesh.",
+   "note": ""
+  },
+  "14:1:2:7": {
+   "he": "<b>ועור חזיר של ישוב.</b> מפני שהיא רך ואוכלין אותה:",
+   "h": "14164d35",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the skin of a domesticated pig.</b> – Because it is soft and they eat it.",
+   "note": ""
+  },
+  "14:1:2:8": {
+   "he": "<b>אף עור של חזיר בר.</b> ותנן בסיפא ועור האנקה והכח והלטאה והחומט ר' יוחנן בן נורי אומר שמנה שרצים יש להן עורות:",
+   "h": "7daaba2a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even the skin of a wild pig.</b> – And we learned in the last clause: \"and the skin of the gecko, the land crocodile, the lizard and the sand lizard. Rabbi Yoḥanan ben Nuri says: the eight creeping things have skins.\"",
+   "note": ""
+  },
+  "14:1:2:9": {
+   "he": "<b>לא שנו.</b> בכל אלו שאמרו עורותיהן כבשרן דוקא לאיסור שאסור לאכול העור:",
+   "h": "2dcf0959",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They taught only.</b> – With all these of which they said that their skins are like their flesh, specifically for prohibition, that it is forbidden to eat the skin;",
+   "note": ""
+  },
+  "14:1:2:10": {
+   "he": "<b>ולטומאה.</b> דמטמאין כבשר דכתיב אלה הטמאים לכם לרבות שעורותיהן כבשרן:",
+   "h": "56c685b7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And for impurity.</b> – That they convey impurity like flesh; for it is written, \"these are the impure for you\" (Leviticus 11:29), to include that their skins are like their flesh.",
+   "note": "The impurity of the eight creeping things, learned from Leviticus 11:29–31, was one of the most common sources of impurity in daily life. Anyone who touched a dead one was impure until evening, and vessels it fell into had to be immersed or broken (Leviticus 11:32–33). An impure person could not enter the Temple courts or eat sacrificial meat, and a priest could not eat terumah. The Sages extended the impurity to the soft skins of four of these animals, which were treated as flesh. This rule mattered most where the Temple was concerned, since even the smallest impurity barred a person from the holy place."
+  },
+  "14:1:2:11": {
+   "he": "<b>אבל ללקות.</b> אבל לענין מלקות אם אכל לעורן אין לוקין עליהן דהא סופן להתקשות:",
+   "h": "1ad1e6d4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But for lashes.</b> – But regarding lashes, if he ate their skin, one is not lashed for them, for their end is to harden.",
+   "note": ""
+  },
+  "14:1:2:12": {
+   "he": "<b>משנה תמימה שנה ר'.</b> כלומר ר' שנה סתם ולא חילק משמע דלכל מילי בשר הוא שמעינן מהכא דלרבי יוחנן דאמר דללקות לכולי עלמא הוה עור אם כן הוא הדין לענין שבת ומתני' דהכא ככולי עלמא ולרבי שמעון בן לקיש דאמר אף לענין מלקות פליגי א\"כ אף לענין שבת. פליגי ומתני' דהכא כריב\"ן ולא כרבנן:",
+   "h": "5fefc072",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi taught a complete Mishnah.</b> – That is, Rabbi taught without specification and did not distinguish; [this] implies that for all matters it is flesh. We hear from here that according to Rabbi Yoḥanan, who said that regarding lashes according to everyone it is skin, so too regarding Shabbat; and the Mishnah here is according to everyone. And according to Rabbi Shimon ben Laqish, who said that even regarding lashes they disagree, if so, even regarding Shabbat they disagree; and the Mishnah here is like Rabbi Yoḥanan ben Nuri and not like the Rabbis.",
+   "note": ""
+  },
+  "14:1:2:13": {
+   "he": "<b>מתני' מסייע לדין וכו'.</b> תניא כוותיה דר\"י ות\"כ דרשב\"ל:",
+   "h": "c795f620",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A baraita supports this one, etc.</b> – It is taught like Rabbi Yoḥanan, and it is taught like Resh Laqish.",
+   "note": ""
+  },
+  "14:1:2:14": {
+   "he": "<b>שמנה שרצים יש להן עורות.</b> והחובל בהן בשבת חייב:",
+   "h": "f42f42fa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The eight creeping things have skins.</b> – And one who wounds them on Shabbat is liable.",
+   "note": ""
+  },
+  "14:1:2:15": {
+   "he": "<b>לפיכך אומר אני.</b> אף לאיסור ולטומאה:",
+   "h": "d3c9699f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Therefore I say.</b> – Even for prohibition and for impurity:",
+   "note": ""
+  },
+  "14:1:2:16": {
+   "he": "<b>שמנה שרצים יש להן עורות.</b> כי היכי דאתם מודים לענין שבת שמעינן מהכא דלא פליגי רבנן לענין שבת ומלקות דעורות הן:",
+   "h": "83cb2369",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The eight creeping things have skins.</b> – Just as you agree regarding Shabbat. We hear from here that the Rabbis do not disagree regarding Shabbat and lashes, that they are skins.",
+   "note": ""
+  },
+  "14:1:2:17": {
+   "he": "<b>ה\"ג רבי יוחנן בן נורי אומר לפיכך אומר אני כל השרצים יש להן עורות.</b> וה\"פ ריב\"ן אומר שאין לחלק בח' שרצים דלכולן יש להן עורות ש\"מ דרבנן אפילו לענין שבת פליגי:",
+   "h": "c6146337",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Rabbi Yoḥanan ben Nuri says: therefore I say all the creeping things have skins.\"</b> – And this is the explanation: Rabbi Yoḥanan ben Nuri says that one should not distinguish among the eight creeping things, for all of them have skins. Learn from it that the Rabbis disagree even regarding Shabbat.",
+   "note": ""
+  },
+  "14:1:2:18": {
+   "he": "<b>עור היא.</b> לרבנן קאמר דכל ח' שרצים עורותיהן היא עור ואין לוקין עליה משום איסור נבילה ולא אמרו אלא לענין טומאה:",
+   "h": "3f2253ff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is skin.</b> – He says it according to the Rabbis: that [for] all eight creeping things, their skin is skin, and one is not lashed for it because of the prohibition of carrion; and they said [it] only regarding impurity.",
+   "note": ""
+  },
+  "14:1:2:19": {
+   "he": "<b>ואתיא.</b> הא דרב כההיא דא\"ר יוחנן לעיל דלא פליגי לענין מלקות:",
+   "h": "f2a8322a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it comes.</b> – This [statement] of Rav comes like what Rabbi Yoḥanan said above, that they do not disagree regarding lashes.",
+   "note": ""
+  },
+  "14:1:2:20": {
+   "he": "<b>הצד זיזין.</b> והן מין תולעים:",
+   "h": "56f51231",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who traps <i>zizin</i>.</b> – And they are a kind of worm.",
+   "note": ""
+  },
+  "14:1:2:21": {
+   "he": "<b>הגיזין.</b> מין דבורים וצרעים:",
+   "h": "bda13c02",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The <i>gizin</i>.</b> – A kind of bees and wasps.",
+   "note": ""
+  },
+  "14:1:2:22": {
+   "he": "<b>שדרכו ליצוד.</b> כגון חגבים טהורים:",
+   "h": "dc277d87",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whose way is to be trapped.</b> – Such as pure locusts.",
+   "note": ""
+  },
+  "14:1:2:23": {
+   "he": "<b>הצד חגבים.</b> בשעת הטל שעיניהם מתעוורות והרי הן ניצודין ועומדין פטור:",
+   "h": "3da25f4b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who traps locusts.</b> – At the time of dew, when their eyes are blinded and they are trapped and standing, he is exempt.",
+   "note": ""
+  },
+  "14:1:2:24": {
+   "he": "<b>בשעה שמקלחין.</b> הרבה ביחד שמזומנות ליקח:",
+   "h": "fe0fac23",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>At the time when they swarm.</b> – Many together, for they are ready to take.",
+   "note": ""
+  },
+  "14:1:2:25": {
+   "he": "דו קמיץ חדא ופתח חדא שהוא סותם עין א' ופותח א' בשעה שהוא ישן ולא שייך בו לומר שהוא ניצוד ועומד מחמת השינה:",
+   "h": "8a0a367a",
+   "temple": "",
+   "note_required": false,
+   "en": "\"For it closes one and opens one\": that it shuts one eye and opens one at the time it sleeps; and one cannot say of it that it is trapped and standing because of sleep.",
+   "note": ""
+  },
+  "14:1:3:1": {
+   "he": "<b>חמשה נהרגין בשבת.</b> אם רצין אחריו כדמסיק:",
+   "h": "0fac9f78",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Five are killed on Shabbat.</b> – If they run after him, as he concludes.",
+   "note": ""
+  },
+  "14:1:3:2": {
+   "he": "ה\"ג ועקרב שבחדייב:",
+   "h": "428c1c6c",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"and a scorpion in Adiabene.\"",
+   "note": ""
+  },
+  "14:1:3:3": {
+   "he": "<b>נפתי.</b> ישראל היה וקוראו על שם מקומו:",
+   "h": "c94349d6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A Naftian.</b> – He was an Israelite, and he is called by the name of his place.",
+   "note": ""
+  },
+  "14:1:3:4": {
+   "he": "<b>פגע בו.</b> בנחש רשע כיוצא בו לפי שהרגו בשבת אמר כן:",
+   "h": "6e84ffe7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One like it struck him.</b> – A wicked snake like it; because he killed it on Shabbat, he said so.",
+   "note": ""
+  },
+  "14:1:3:5": {
+   "he": "<b>ופריך ולא נחש מן הדברים שמותר להרגן בשבת.</b> כדתני בסמוך ולמה הקפיד רבי על זה שהרגו:",
+   "h": "bb99b2fb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: and is not the snake among the things that it is permitted to kill on Shabbat?</b> – As is taught nearby; and why was Rabbi strict about his killing it?",
+   "note": ""
+  },
+  "14:1:3:6": {
+   "he": "<b>פתר לה.</b> הא דתני חמשה נהרגין בשבת דוקא בבאין להזיק ורצין אחריו אבל בלא\"ה אסור ומעשה דנפתי היתה שלא רץ אחריו:",
+   "h": "ed0d91ac",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He explained it.</b> – What is taught, \"five are killed on Shabbat,\" is specifically with those coming to harm and running after him; but otherwise it is forbidden. And the incident of the Naftian was that it did not run after him.",
+   "note": ""
+  },
+  "14:1:3:7": {
+   "he": "<b>בתוך ד' אמות.</b> שהן רשותו של אדם:",
+   "h": "1f87af25",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Within four cubits.</b> – Which are a person's domain.",
+   "note": ""
+  },
+  "14:1:3:8": {
+   "he": "<b>ראוי היה שימות בהם.</b> והראה לו הקב\"ה שחטא:",
+   "h": "f5dcb779",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He was fit to die through them.</b> – And the Holy One, blessed be He, showed him that he sinned.",
+   "note": ""
+  },
+  "14:1:3:9": {
+   "he": "<b>אלא שרחמים של מקום מרובים.</b> ונפקא מיניה שצריך לעשות תשובה על חטאיו:",
+   "h": "275a0029",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But the mercy of the Omnipresent is abundant.</b> – And the practical consequence is that he must repent of his sins.",
+   "note": ""
+  },
+  "14:1:3:10": {
+   "he": "<b>לא נראו לו אלא שיהרגם.</b> לכך זימנם המקום לכאן כדי שיאבדן הוא לפי שהיו עתידות להזיק וגילגלו זכות ע\"י זכאי:",
+   "h": "3fefb960",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They appeared to him only that he should kill them.</b> – Therefore the Omnipresent summoned them here, so that he should destroy them; for they were destined to harm, and merit is brought about through the meritorious.",
+   "note": ""
+  },
+  "14:1:3:11": {
+   "he": "<b>אלא בזכות.</b> שאם ניצול מהם מסתמא יש לו זכות ואם הרגן יש לו זכות שזכה לסלק מזיק מן העולם:",
+   "h": "bf10d73c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But through merit.</b> – For if he was saved from them, presumably he has merit; and if he killed them, he has merit, for he merited to remove a harmful thing from the world.",
+   "note": ""
+  },
+  "14:1:4:1": {
+   "he": "<b>הרבה מינים בים וכו'.</b> כלומר ועוד יש בים הרבה מינין שאינן ביבשה חוץ מחולדה שהיא ביבשה ואינה בים:",
+   "h": "ec7fad75",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Many kinds in the sea, etc.</b> – That is, and further there are in the sea many kinds that are not on dry land, except for the weasel, which is on dry land and is not in the sea.",
+   "note": ""
+  },
+  "14:1:4:2": {
+   "he": "<b>גוררת ומנחת.</b> אע\"פ שיש לה הרבה עם כל זה אינה עוזבת מלגרור כך הם באי עולם כדאמרי' אין אדם מת וחצי תאותו בידו:",
+   "h": "23bb743f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It drags and leaves.</b> – Even though it has much, with all this it does not cease from dragging. So are those who come into the world, as we say: a person does not die with half of his desire in his hand.",
+   "note": ""
+  },
+  "14:1:4:3": {
+   "he": "<b>יצבור ולא ידע מי אוספם.</b> לעיל מיניה וחלדי כאין נגדך וה\"פ דקרא וחלדי אותה מדה חולדית שיש בי שאני אוסף בלי שיעור כאין נגדך כי מקרה אחד לבני אדם ולחולדה כי יצבור ולא ידע מי אוספם וניחא שברישא דקרא מדבר בעדו ובסופו בלשון נסתר דאחולדה קאי:",
+   "h": "079cd0e5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"He heaps up and does not know who will gather them.\"</b> – Before it: \"and my lifetime (<i>ḥeldi</i>) is as nothing before You\" (Psalms 39:6). And this is the explanation of the verse: \"and my <i>ḥeled</i>\" – that weasel-like trait that is in me, that I gather without measure – is as nothing before You; for one fate is for people and for the weasel, for \"he heaps up and does not know who will gather them\" (Psalms 39:7). And it is well that at the beginning of the verse it speaks of himself and at its end in the language of the third person, for it refers to the weasel.",
+   "note": ""
+  },
+  "14:1:5:1": {
+   "he": "<b>הא אם אינן ברשות האדם.</b> שאינו יכול לכבשן אע\"פ שהן בביתו וברשותו חייב עליהן משום צידה:",
+   "h": "b812d792",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But if they are not in a person's domain.</b> – That he cannot subdue them, even though they are in his house and in his domain, he is liable for them because of trapping.",
+   "note": ""
+  },
+  "14:1:5:2": {
+   "he": "<b>שור שמרד.</b> שאינו מקבל מרות:",
+   "h": "5efb3dd6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>An ox that rebelled.</b> – That does not accept authority.",
+   "note": ""
+  },
+  "14:1:5:3": {
+   "he": "<b>מותר לכתוב עליו מזוזה.</b> ולא אמרי' כיון דאית ביה נקבים אסור אלא כיון דדיו עוברת עליו שרי:",
+   "h": "e53c0888",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is permitted to write a mezuzah on it.</b> – And we do not say that since there are holes in it, it is forbidden; but since the ink passes over it, it is permitted.",
+   "note": ""
+  },
+  "14:2:1:1": {
+   "he": "מתני' <b>הילמי.</b> מי מלח מרובין:",
+   "h": "286704d3",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Brine.</b> – A large amount of salt water.",
+   "note": ""
+  },
+  "14:2:1:2": {
+   "he": "<b>והלא הילמי בין מרובין בין מועטין.</b> אם המרובים אסורים אף המועטים אסורים ואם אלו מותרין אף אלו מותרים וסובר ר' יוסי דכולן אסורים מפני שהוא כמעבד ומתקן את המאכל הניתן לתוכו כדי שיתקיים:",
+   "h": "0dc1f28b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But is that not brine, whether much or little?</b> – If the large amount is forbidden, the small amount too is forbidden; and if these are permitted, those too are permitted. And Rabbi Yose holds that all of them are forbidden, because it is like processing and preparing the food that is put into it so that it should last.",
+   "note": ""
+  },
+  "14:2:1:3": {
+   "he": "<b>ואלו הן המותרין נותן שמן.</b> לתוך המים בתחלה קודם שיתן המלח או השמן בתחלה ואח\"כ המים דהשמן מעכבו שלא יתערב יפה ומתיש כחו שלא יהיה המי מלח עזין אבל לא יתן מלח תחלה ואפי' נותן שמן לבסוף דמשעה שנותן מים ומלח יחד נראה כמעבד:",
+   "h": "aade3a10",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And these are the permitted: he puts oil.</b> – Into the water first, before he puts the salt; or the oil first and afterwards the water. For the oil prevents it from mixing well and weakens its strength, so that the salt water should not be strong. But he should not put the salt first, even [if] he puts the oil at the end; for from the moment he puts water and salt together, it looks like processing.",
+   "note": ""
+  },
+  "14:2:2:1": {
+   "he": "גמ' <b>הילמי צריכה אומן.</b> שאין כל אדם יכול לעשותו:",
+   "h": "7a82c61f",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Brine needs a craftsman.</b> – For not every person can make it.",
+   "note": ""
+  },
+  "14:2:2:2": {
+   "he": "<b>והיא נשרית.</b> והמלח נימוח בתוכו:",
+   "h": "280502dc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it dissolves.</b> – And the salt melts in it.",
+   "note": ""
+  },
+  "14:2:2:3": {
+   "he": "<b>והיא שוקעת.</b> אין המים חריפים כל כך:",
+   "h": "39572dc5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it sinks.</b> – The water is not so sharp.",
+   "note": ""
+  },
+  "14:2:2:4": {
+   "he": "<b>ושאינה שוקעת.</b> שכח המלח מעכבה לשקוע זו היא הילמי שמימיו עזין:",
+   "h": "bf02fe04",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And [where] it does not sink.</b> – For the strength of the salt prevents it from sinking: this is brine, whose water is strong.",
+   "note": ""
+  },
+  "14:2:3:1": {
+   "he": "<b>יין דבש ופלפלין.</b> זו היא יינומלין:",
+   "h": "01a9b86d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Wine, honey and peppers.</b> – This is <i>yeinomelin</i>.",
+   "note": ""
+  },
+  "14:2:3:2": {
+   "he": "<b>מותר לערב.</b> ביד. ואסור לשחוק בכלי ל\"א מותר לערב אבל לא יטרוף בכח והראשון נראה:",
+   "h": "99db5654",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is permitted to mix.</b> – By hand; and it is forbidden to grind in a vessel. Another version: it is permitted to mix, but he should not beat [it] forcefully. And the first seems [right].",
+   "note": ""
+  },
+  "14:2:3:3": {
+   "he": "את שהוא משום גזירה שמא יערב ולא שייך בו שחיקה שרי ואיכא בין רבי יסא ורבי יוסי דלר' יסא מותר לערב ולר' יוסי אסור לערב לכתחלה:",
+   "h": "4e3ea38a",
+   "temple": "",
+   "note_required": false,
+   "en": "What is because of a decree lest he mix, and grinding does not apply to it, is permitted. And there is [a difference] between Rabbi Yasa and Rabbi Yose: according to Rabbi Yasa it is permitted to mix, and according to Rabbi Yose it is forbidden to mix in the first place.",
+   "note": ""
+  },
+  "14:2:3:4": {
+   "he": "<b>ופריך והכא.</b> הילמי אינו אלא משום תערובת. ואפ\"ה תנן במתני' אין עושין הילמי:",
+   "h": "53762758",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: and here.</b> – Brine is only because of mixing; and even so we learned in the Mishnah, \"one may not make brine.\"",
+   "note": ""
+  },
+  "14:2:3:5": {
+   "he": "<b>שנייא היא.</b> שאני הכא שעשיית הילמי הוא גמר מלאכה לתקון האוכל הניתן לתוכו ולכך אסור הוא:",
+   "h": "103a4b5f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is different.</b> – It is different here, for the making of brine is the completion of the work for the preparation of the food that is put into it; and therefore it is forbidden.",
+   "note": ""
+  },
+  "14:2:3:6": {
+   "he": "<b>מותר לשבר.</b> הפלפלין שבתוכו אבל לקבץ אסור משום דמיחזי כמנומר:",
+   "h": "4eccba71",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is permitted to break.</b> – The peppers that are in it; but to gather is forbidden, because it looks speckled.",
+   "note": ""
+  },
+  "14:2:3:7": {
+   "he": "<b>שום ששחקו.</b> מע\"ש ויותר נ\"ל דגרסי' שום שריסקו וכן הוא בבבלי פרק תולין:",
+   "h": "e90bdce1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Garlic that he ground.</b> – From the eve of Shabbat. And it seems more [correct] to me that we read \"garlic that he crushed,\" and so it is in the Bavli, chapter \"One may hang.\"",
+   "note": ""
+  },
+  "14:2:3:8": {
+   "he": "<b>אם היה מחוסר שחיקה.</b> שלא נשחק כל צרכו:",
+   "h": "f5951ee1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If it still needed grinding.</b> – That it was not ground as much as needed.",
+   "note": ""
+  },
+  "14:2:3:9": {
+   "he": "<b>תמן תנינן.</b> עדיות פ\"ב:",
+   "h": "23436392",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – Eduyot, chapter two.",
+   "note": ""
+  },
+  "14:2:3:10": {
+   "he": "<b>בוסר.</b> ענבים בתחלתן כשהן דקין מוציא מהן משקין לטבל בו בשר לפי שהוא חזק וקרוב להחמיץ:",
+   "h": "9e45d1d9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Unripe grapes.</b> – Grapes at their beginning, when they are small: he extracts liquid from them to dip meat in it, because it is strong and close to souring.",
+   "note": ""
+  },
+  "14:2:3:11": {
+   "he": "<b>מלילות.</b> שבולין שלא בשלו כל צרכן מרסקן וטוענן באבנים ומשקה זב מהן ומטבל בו:",
+   "h": "5f02c2ea",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Ears of grain.</b> – Ears that have not fully ripened: he crushes them and loads them with stones, and liquid flows from them, and he dips in it.",
+   "note": ""
+  },
+  "14:2:3:12": {
+   "he": "<b>יגמור.</b> מאחר שרסקן וצברם בכובד יניחם בכלי ויצאו מעצמן ומותר לכתחילה:",
+   "h": "b9c50f88",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He may finish.</b> – Since he crushed them and heaped them under weight, he may leave them in a vessel and they come out by themselves; and it is permitted in the first place.",
+   "note": ""
+  },
+  "14:2:3:13": {
+   "he": "ה\"ג שריסקן מבע\"י רי\"א יגמור:",
+   "h": "0de29204",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"that he crushed them while it was still day; Rabbi Yishmael says: he may finish.\"",
+   "note": ""
+  },
+  "14:2:3:14": {
+   "he": "<b>לא יגמור.</b> אסור להניחם מבע\"י תחת כובדן כדי לגמור משתחשך:",
+   "h": "c48b40b5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He may not finish.</b> – It is forbidden to leave them while it is still day under their weight in order to finish after dark.",
+   "note": ""
+  },
+  "14:2:3:15": {
+   "he": "<b>הכהנים נהגו בתרומה כר\"י.</b> דהכהנים זריזין הם ל\"א בתרומה אם התחיל בהן במקום פטור כגון בגנה ואח\"כ הכניסן לחצר שפטורה מן התרומה וכה\"ג איתא בתרומות פ\"ח:",
+   "h": "4d6b5129",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The priests were accustomed with terumah [to act] like Rabbi Yishmael.</b> – For the priests are diligent. Another version: with terumah, if he began with them in an exempt place, such as in a garden, and afterwards brought them into a courtyard, which is exempt from terumah; and something similar is in Terumot, chapter eight.",
+   "note": "\"The priests are diligent\" (<i>kohanim zerizin hem</i>) is a fixed rule of the Sages about the priests' service in the Temple. Because the priests were trusted to be careful, some rabbinic decrees were not applied to them in the Mikdash, and they could handle holy things with fewer safeguards. Korban HaEdah extends this trust to the priests' handling of terumah outside the Temple. The same trait that marked their service at the altar also shaped their customs at home."
+  },
+  "14:3:1:1": {
+   "he": "מתני' <b>אזוב יון.</b> מין אזוב הידוע להם ואינו מאכל בריאים ומוכחא מילתא דלרפואה אכיל ליה:",
+   "h": "f14d790b",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Greek hyssop.</b> – A kind of hyssop known to them, and it is not the food of the healthy; and the matter is evident that he eats it for healing.",
+   "note": ""
+  },
+  "14:3:1:2": {
+   "he": "<b>אבל אוכל את יועזר.</b> שהרבה אוכלין אותם כשהן בריאין:",
+   "h": "50aa827e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But he may eat <i>yo'ezer</i>.</b> – For many eat them when they are healthy.",
+   "note": ""
+  },
+  "14:3:1:3": {
+   "he": "<b>מי דקרים.</b> מפרש בגמ' וכוס העיקרין. משקה שכותשין לתוכו עיקרי ירקות ובשמים:",
+   "h": "c4ef89ff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Water of <i>deqarim</i>.</b> – He explains in the Gemara. \"And the cup of roots\": a drink into which they pound roots of vegetables and spices.",
+   "note": ""
+  },
+  "14:3:1:4": {
+   "he": "<b>מפני שהן לירוקה.</b> לחולי של ירקון ואינו מאכל בריאים:",
+   "h": "fc5191aa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because they are for jaundice.</b> – For the disease of jaundice, and it is not the food of the healthy.",
+   "note": ""
+  },
+  "14:3:1:5": {
+   "he": "<b>לצמאו.</b> אם אינו חולה:",
+   "h": "6076616f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For his thirst.</b> – If he is not sick.",
+   "note": ""
+  },
+  "14:3:2:1": {
+   "he": "גמ' <b>קרורטין.</b> משקה העשוי מעשבים המקררי' את הגוף:",
+   "h": "7341eeab",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b><i>Qarurtin</i>.</b> – A drink made of herbs that cool the body.",
+   "note": ""
+  },
+  "14:3:2:2": {
+   "he": "<b>אם לרפואה אסור.</b> שכל דבר שהוא לרפואה אסור בשבת משום גזרה שמא ישחוק סממנים:",
+   "h": "32387603",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If for healing, it is forbidden.</b> – For anything that is for healing is forbidden on Shabbat, because of a decree lest he grind herbs.",
+   "note": ""
+  },
+  "14:3:2:3": {
+   "he": "<b>ופריך ולא מן השפה ולפנים הוא.</b> חולי זה שעושין לי קרורטין הוא בגוף וקיי\"ל כל שהוא מן השפה ולפנים מחללין עליו את השבת:",
+   "h": "00f113e2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: and is it not from the lip inward?</b> – This disease for which they make <i>qarurtin</i> is in the body; and we hold that for whatever is from the lip inward one desecrates Shabbat.",
+   "note": ""
+  },
+  "14:3:2:4": {
+   "he": "<b>פתר לה.</b> הא דמן השפה ולפנים מחללין עליו את השבת דוקא בחולי ששייך בו סכנה משא\"כ בחולי זה אין בו סכנה אלא מיחוש הוא:",
+   "h": "8f290a6f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He explained it.</b> – That from the lip inward one desecrates Shabbat for it is specifically with a disease in which there is danger; which is not so with this disease, in which there is no danger, but it is a pain.",
+   "note": ""
+  },
+  "14:3:3:1": {
+   "he": "<b>פוליטרכוין.</b> מין עשב ששמו כך:",
+   "h": "36fc5a49",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Politrakhin</i>.</b> – A kind of herb whose name is so.",
+   "note": ""
+  },
+  "14:3:3:2": {
+   "he": "<b>כשמוע.</b> כמשמעו אבוב שהרוע אוכל אותו נותן עליו מים ושותהו:",
+   "h": "a29d4ce6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>As it sounds.</b> – As its meaning: <i>abuv</i> that the shepherd eats; he puts water on it and drinks it.",
+   "note": ""
+  },
+  "14:3:4:1": {
+   "he": "<b>מה ניתני.</b> איך שנינו במתני' דקרין או דקלין:",
+   "h": "34fda27a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What shall we teach?</b> – How did we learn in the Mishnah, <i>deqarin</i> or <i>deqalin</i>?",
+   "note": ""
+  },
+  "14:3:4:2": {
+   "he": "<b>שהן דוקרין את המרה.</b> מרוב חריפותן:",
+   "h": "25ab0393",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For they pierce the gall.</b> – Because of their great sharpness.",
+   "note": ""
+  },
+  "14:3:4:3": {
+   "he": "<b>לא מסתברא.</b> לשנות אלא דקלין:",
+   "h": "c1b15584",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is not reasonable.</b> – To teach [anything] but <i>deqalin</i>.",
+   "note": ""
+  },
+  "14:3:4:4": {
+   "he": "<b>שהן יוצאין.</b> שהמים יוצאין מבין שני דקלין:",
+   "h": "db24e29b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For they come out.</b> – For the water comes out from between two palms.",
+   "note": ""
+  },
+  "14:3:5:1": {
+   "he": "<b>בלבד שלא יתן.</b> השמן ביד ובכלי וילחוש עליו ואח\"כ יסוך בו שלא יעשה כדרך שהוא עושה בחול:",
+   "h": "ac539fc1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided that he does not put.</b> – The oil in the hand and in a vessel and whisper over it, and afterwards anoint with it; so that he should not do [it] in the way that he does on a weekday.",
+   "note": ""
+  },
+  "14:3:5:2": {
+   "he": "<b>נותן בין ביד וכו'.</b> אבל לא בראשו שניכר שהוא עושה לרפואה ואסור בשבת אבל אם הוא נותן תחילה ביד או בכלי ולוחש אין כאן איסור כלל שהרי לא קעביד מידי ואם הוא סך בו אח\"כ ליכא היכירא דלרפואה קעביד משא\"כ כשהוא נותן שמן הרבה על ראשו ולוחש עליו ודאי ניכר דלרפואה קעביד:",
+   "h": "2232ed80",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He puts, whether in the hand, etc.</b> – But not on his head, for it is recognizable that he does it for healing, and it is forbidden on Shabbat. But if he puts [it] first in the hand or in a vessel and whispers, there is here no prohibition at all, for he does not do anything; and if he anoints with it afterwards, there is no recognition that he does it for healing. Which is not so when he puts much oil on his head and whispers over it: it is certainly recognizable that he does it for healing.",
+   "note": ""
+  },
+  "14:3:5:3": {
+   "he": "<b>מה ביניהון.</b> כלומר במאי פליגי:",
+   "h": "cbb8e5b8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is between them?</b> – That is, about what do they disagree?",
+   "note": ""
+  },
+  "14:3:5:4": {
+   "he": "<b>מאיסה.</b> אם השמן שנותן ע\"ג ראשו מאוס הוא:",
+   "h": "db4f5dba",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Loathsomeness.</b> – Whether the oil that he puts on his head is loathsome.",
+   "note": ""
+  },
+  "14:3:5:5": {
+   "he": "<b>מאוס הוא.</b> השמן שנותן על גבי ראשו וניכר שהוא לרפואה ואסור:",
+   "h": "7498634c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is loathsome.</b> – The oil that he puts on his head; and it is recognizable that it is for healing, and it is forbidden.",
+   "note": ""
+  },
+  "14:3:5:6": {
+   "he": "<b>אינו מאוס.</b> שהרי קודם הרקיקה כבר סך בו ראשו הלכך עושה בראשו ולא ביד ובכלי שלא יעשה כעובדין בחול:",
+   "h": "fcda5dfb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is not loathsome.</b> – For before the spitting he already anointed his head with it; therefore he does [it] on his head and not in the hand or in a vessel, so that he should not do as one does on a weekday.",
+   "note": ""
+  },
+  "14:3:5:7": {
+   "he": "<b>מע\"ש א\"ב.</b> אם מותר לעשות כן בשמן של מע\"ש:",
+   "h": "38830430",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Second tithe is between them.</b> – Whether it is permitted to do so with oil of second tithe.",
+   "note": ""
+  },
+  "14:3:5:8": {
+   "he": "<b>מעשר שני אסור.</b> ליתן על גבי ראשו שהרי ניכר דלרפואה קעביד ומעשר שני אסור לעשות ממנו רפואה דלא ניתן אלא לאכילה ולשתייה ולסיכה אבל לא לרפואה:",
+   "h": "bc47b31e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Second tithe is forbidden.</b> – To put [it] on his head; for it is recognizable that he does it for healing, and it is forbidden to make a remedy from second tithe, for it was given only for eating, drinking and anointing, but not for healing.",
+   "note": ""
+  },
+  "14:3:5:9": {
+   "he": "<b>מעשר שני מותר.</b> דלא ניכר דקעביד לרפואה וכ\"ש דבמע\"ש מותר ליתן ביד או בכלי ל\"א ה\"ג מ\"ד נותן בין ביד וכו' אינו מאוס ומ\"ד נותן שמן וכו' מאוס הוא וכו' מ\"ד נותן בין ביד וכו' מותר ומ\"ד נותן שמן וכו' אסור וה\"פ מאיסה א\"ב אם נמאס בלחישה מ\"ד נותן בין ביד וכו' סובר דאינו מאוס שאין השמן נמאס בלחישה. מאוס הוא שרוקקין אחר הלחישה על מקום הלחישה כדאיתא בפ\"ק דסוטה נמצא שממאס אוכלין אבל אם לוחש ע\"ג ראשו לית לן בה שהרי כבר סך עצמו בו. מ\"ד נותן ביד וכו' מע\"ש מותר דכיון דאינו ממאס אותו למה לא יהא מותר בשמן של מע\"ש ומ\"ד דממאס אותו במע\"ש אסור ביד ובכלי אבל ע\"ג ראשו מותר אפי' במע\"ש דלא יהא אלא סיכה:",
+   "h": "bcb62759",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Second tithe is permitted.</b> – For it is not recognizable that he does it for healing; and all the more so with second tithe it is permitted to put [it] in the hand or in a vessel. Another version: so we read: \"the one who says he puts whether in the hand, etc. – it is not loathsome; and the one who says he puts oil, etc. – it is loathsome, etc.; the one who says he puts whether in the hand, etc. – permitted; and the one who says he puts oil, etc. – forbidden.\" And this is the explanation: loathsomeness is between them, whether it becomes loathsome through whispering. The one who says he puts whether in the hand, etc., holds that it is not loathsome, for the oil does not become loathsome through whispering. \"It is loathsome\": for they spit after the whispering on the place of the whispering, as is found in chapter one of Sotah; it turns out that he makes food loathsome. But if he whispers on his head, we have no [problem] with it, for he has already anointed himself with it. The one who says he puts in the hand, etc. – second tithe is permitted; for since he does not make it loathsome, why should it not be permitted with oil of second tithe? And the one who says he makes it loathsome – with second tithe it is forbidden in the hand and in a vessel; but on his head it is permitted even with second tithe, for it is no more than anointing.",
+   "note": ""
+  },
+  "14:3:5:10": {
+   "he": "<b>וכי כל שמותר בשבת וכו'.</b> שאתה מדמה הנאת מע\"ש לאיסורי שבת:",
+   "h": "affc7569",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And is everything that is permitted on Shabbat, etc.?</b> – That you compare the enjoyment of second tithe to the prohibitions of Shabbat?",
+   "note": ""
+  },
+  "14:3:5:11": {
+   "he": "<b>מפני הזיעה.</b> כדי שתזיע או כדי להסיר הזיעה המרוב' שעליה:",
+   "h": "70e67246",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of sweat.</b> – So that she should sweat, or in order to remove the much sweat that is on her.",
+   "note": ""
+  },
+  "14:3:5:12": {
+   "he": "<b>ובתרומה אסור.</b> דה\"ל כמפסיד תרומה:",
+   "h": "d4b2beed",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And with terumah it is forbidden.</b> – For it is like causing loss to terumah.",
+   "note": ""
+  },
+  "14:3:5:13": {
+   "he": "<b>היא תרומה היא מע\"ש.</b> כלומר חד דינא אית להו כדתנן בפ\"ח דשביעית שמעי' מכאן אע\"ג דבשבת שרי במע\"ש אסור:",
+   "h": "93a7fdea",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Terumah is second tithe.</b> – That is, they have one law, as we learned in Shevi'it, chapter eight. We hear from here that even though on Shabbat it is permitted, with second tithe it is forbidden.",
+   "note": ""
+  },
+  "14:3:5:14": {
+   "he": "<b>מהו כדון.</b> מאי הוה עלה אם מותר ללחוש על שמן שביד ושבכלי:",
+   "h": "a8b79657",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What then?</b> – What is the conclusion about it: is it permitted to whisper over oil that is in the hand and in a vessel?",
+   "note": ""
+  },
+  "14:3:5:15": {
+   "he": "<b>שלא יעשה בשבת כדרך שהוא עושה בחול.</b> ואז שרי:",
+   "h": "e1e48636",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That he should not do on Shabbat in the way that he does on a weekday.</b> – And then it is permitted.",
+   "note": ""
+  },
+  "14:3:6:1": {
+   "he": "<b>ומעבירין על העין.</b> שמרדה כלים בשבת שכן דרך ליתן כלי מתכות על העין כדי לקרר העין א\"נ כגון שעושין לאדם שחש בעיניו מקיפין עינו בטבעת:",
+   "h": "4557283a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one may pass over the eye.</b> – That rebelled, vessels on Shabbat; for so is the way, to put metal vessels on the eye in order to cool the eye. Alternatively, such as what they do for a person who has pain in his eyes: they surround his eye with a ring.",
+   "note": ""
+  },
+  "14:3:7:1": {
+   "he": "<b>מתים בעין.</b> רעה וא' בדרך ארץ:",
+   "h": "ffdbac71",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They die through the eye.</b> – The evil [eye], and one in the way of the world.",
+   "note": ""
+  },
+  "14:3:7:2": {
+   "he": "<b>בצינה.</b> בקור:",
+   "h": "1f4e912f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Through cold.</b> – Through cold.",
+   "note": ""
+  },
+  "14:3:7:3": {
+   "he": "רב על ידי שהיה שוכן בבבל דעין הרע שכיח שם מפני שהם שחצנים אמר צ\"ט מתים בעין:",
+   "h": "061d3e8d",
+   "temple": "",
+   "note_required": false,
+   "en": "Rav, because he dwelt in Babylonia, where the evil eye is common because they are boastful, said: ninety-nine die through the eye.",
+   "note": ""
+  },
+  "14:3:7:4": {
+   "he": "<b>ר\"ח.</b> ע\"י שהיה יושב בציפורי שהיא יושבת על ההרים והרוחות שולטים שם ומקררים האויר:",
+   "h": "5e890258",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥanina.</b> – Because he lived in Tzippori, which sits on the mountains, and the winds rule there and cool the air.",
+   "note": ""
+  },
+  "14:3:7:5": {
+   "he": "<b>בשרב.</b> היא החמימות:",
+   "h": "b9e8f7ca",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Through heat.</b> – That is the heat.",
+   "note": ""
+  },
+  "14:3:7:6": {
+   "he": "<b>בפשיעה.</b> שאינן נזהרים מקור ומחום ורבוי המאכלות והמשגלות והכעס ודומיהן:",
+   "h": "747689f8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Through negligence.</b> – That they do not guard against cold and heat, and excess of food and of intercourse, and anger, and the like.",
+   "note": ""
+  },
+  "14:3:8:1": {
+   "he": "<b>זו שרפה.</b> והיא הקדחת ששולטת בכל החלאים:",
+   "h": "4230b1bb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This is burning.</b> – And it is the fever that rules over all diseases.",
+   "note": ""
+  },
+  "14:3:8:2": {
+   "he": "<b>זה רעיון.</b> שכל החלאים תלויים בהרהורים רעים כפחד האויב וכיוצא מהניזקין שלא יצאו ממנו עד מותו:",
+   "h": "6ca25c75",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This is thought.</b> – For all diseases depend on evil thoughts, such as fear of the enemy and similar harms, that will not leave him until his death.",
+   "note": ""
+  },
+  "14:3:8:3": {
+   "he": "<b>ונתן עול ברזל וגו' זהו הרעיון.</b> דאלו עבודה ממש הרי כבר נאמר ועבדת את אויבך אלא ודאי ברעיון והוא העול אשר תמיד על צוארו:",
+   "h": "902c620d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And He will put a yoke of iron,\" etc. – this is thought.</b> – For if [it meant] actual servitude, it was already said, \"and you shall serve your enemy\" (Deuteronomy 28:48). Rather, certainly [it means] in thought; and that is the yoke that is always on his neck.",
+   "note": ""
+  },
+  "14:3:8:4": {
+   "he": "<b>זה יצר הרע שראשו מתוק.</b> ומפרש חלי לשון מתיקות וכמאמר שהע\"ה נפת תטופנה שפתי זרה ואחריתה מרה כלענה:",
+   "h": "5e2e7324",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This is the evil inclination, whose beginning is sweet.</b> – And he explains <i>ḥoli</i> as the language of sweetness, as the saying of Solomon, peace be upon him: \"the lips of a strange woman drip honey ... and her end is bitter as wormwood\" (Proverbs 5:3–4).",
+   "note": ""
+  },
+  "14:3:8:5": {
+   "he": "<b>זה המרה.</b> שהמרירות שבה גדולה ונובעת ומתפשטת בגידין ועצמות גם כי היא ניכרת יותר משאר החלאים והוא הירקון:",
+   "h": "e0ec40d8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This is the gall.</b> – For the bitterness in it is great, and it flows and spreads in the sinews and bones; also because it is more recognizable than other diseases, and it is jaundice.",
+   "note": ""
+  },
+  "14:3:9:1": {
+   "he": "<b>אף על פי שהוא מתכוין לרפואה.</b> כיון שגם בחול רוחץ בהם לתענוג:",
+   "h": "8559f6b4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even though he intends healing.</b> – Since also on a weekday he bathes in them for pleasure.",
+   "note": ""
+  },
+  "14:3:9:2": {
+   "he": "<b>אבל לא במי משרה.</b> ששורין בהם פשתן ואין דרך רחיצה בהן אלא לרפואה דמסי וכן בימה של סדום דמליח טובא ואין רוחצין בו אלא לרפואה ומוכחא מילתא:",
+   "h": "1909b58d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But not in soaking water.</b> – In which they soak flax; and it is not the way to bathe in it except for healing, for it heals. And likewise in the Sea of Sodom, which is very salty, and they bathe in it only for healing; and the matter is evident.",
+   "note": ""
+  },
+  "14:3:9:3": {
+   "he": "<b>הא לעלות מטומאה לטהרה מותר.</b> אפי' בימה של סדום:",
+   "h": "918c55f1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But to go up from impurity to purity is permitted.</b> – Even in the Sea of Sodom.",
+   "note": "Immersion \"to go up from impurity to purity\" was the step that made a person fit again for holy things. Only after it could he enter the Temple courts, eat sacrifices, or, for a priest, eat terumah (Leviticus 15:13; 22:6–7). The Sages allowed this immersion on Shabbat even in water normally used only for healing, such as the Dead Sea. Purification is a commandment and not a medical act. Since most impurities ended with immersion and nightfall, this rule could decide whether someone could take part in the next day's service or festival offering."
+  },
+  "14:3:9:4": {
+   "he": "<b>ובלבד שלא ישהא.</b> דנראה דעושה לרפואה:",
+   "h": "fda13a26",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided that he does not linger.</b> – For it looks as if he does it for healing.",
+   "note": ""
+  },
+  "14:3:10:1": {
+   "he": "<b>אלינתון.</b> היינו יין ישן ומים צלולים ואפרסמון:",
+   "h": "e03c9308",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Alontin</i>.</b> – That is old wine and clear water and balsam.",
+   "note": ""
+  },
+  "14:3:10:2": {
+   "he": "<b>וכבר חלה.</b> רבי מאיר וביקשנו לטרוף לו יין ושמן לסוך לו ולא הניח אותנו לעשות כן:",
+   "h": "06329f00",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And once [he] fell ill.</b> – Rabbi Meir, and we wanted to beat for him wine and oil to anoint him, and he did not let us do so.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

@@ -1,0 +1,944 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 13,
+ "teil": 1,
+ "template": {
+  "stand": "e96de343",
+  "created": "2026-12-24",
+  "halakhot": [
+   "13:1",
+   "13:2",
+   "13:3",
+   "13:4",
+   "13:5",
+   "13:6"
+  ],
+  "comments": 114,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-24",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "13:1:1:1": {
+   "he": "מתני' ר\"א אתיא לפרושי שיעור אורג שמנו באבות מלאכות דתנן התם שני חוטין:",
+   "h": "e758d9e5",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: Rabbi Eliezer comes to explain the measure of one who weaves, which they counted among the primary labors; for we learned there \"two threads.\"",
+   "note": ""
+  },
+  "13:1:1:2": {
+   "he": "<b>בתחלה.</b> אם זו תחילת אריגתו של בגד:",
+   "h": "d72a7956",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>At the beginning.</b> – If this is the beginning of the weaving of a garment.",
+   "note": ""
+  },
+  "13:1:1:3": {
+   "he": "<b>ואחת על האריג.</b> אם מוסיף הוא על האריג שיעורו באחת דמצטרף עם השאר:",
+   "h": "c98d8f9f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one on the woven [piece].</b> – If he adds to the woven [piece], its measure is one, for it combines with the rest.",
+   "note": ""
+  },
+  "13:1:2:1": {
+   "he": "גמ' <b>מ\"ט דר\"א.</b> דמצריך דוקא ג' חוטין בתחלה:",
+   "h": "2aef4572",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>What is the reason of Rabbi Eliezer?</b> – That he requires specifically three threads at the beginning.",
+   "note": ""
+  },
+  "13:1:2:2": {
+   "he": "<b>ע\"י שלישי מלאכתו מתקיימת.</b> שאין להוסיף עליו וכל שאין מלאכתו מתקיימת פטור כדתנן לעיל בריש הבונה:",
+   "h": "b61381e1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>By means of the third his work lasts.</b> – So that one does not need to add to it; and whatever does not last, he is exempt, as we learned above at the beginning of \"One who builds.\"",
+   "note": ""
+  },
+  "13:1:2:3": {
+   "he": "<b>ופריך מה ר\"א כר' יהודה.</b> מי נאמר דר\"א כר\"י ס\"ל וכן ר\"י כר\"א:",
+   "h": "cda11f41",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: is Rabbi Eliezer like Rabbi Yehuda?</b> – Shall we say that Rabbi Eliezer holds like Rabbi Yehuda, and likewise Rabbi Yehuda like Rabbi Eliezer?",
+   "note": ""
+  },
+  "13:1:2:4": {
+   "he": "<b>דתנינן תמן.</b> סוף כלאים:",
+   "h": "e1864476",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For we learned there.</b> – At the end of Kilayim.",
+   "note": ""
+  },
+  "13:1:2:5": {
+   "he": "<b>רי\"א עד שישלש.</b> אינו חיבור לכלאים עד שיכניס ויוציא ויחזיר ויכניס ג' פעמים:",
+   "h": "d50b3ca9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yehuda says: until he makes it three.</b> – It is not a joining for Kilayim until he inserts and brings out, and again inserts, three times.",
+   "note": ""
+  },
+  "13:1:2:6": {
+   "he": "<b>והשק והקופה מצטרפין לכלאים.</b> סיפא דמתני' דכלאים היא ואגב רישא מייתי לה הכא:",
+   "h": "36815090",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the sack and the basket combine for Kilayim.</b> – It is the last clause of the Mishnah of Kilayim, and incidentally to the first clause he brings it here.",
+   "note": ""
+  },
+  "13:1:2:7": {
+   "he": "<b>ע\"י שלישי מלאכתו מתקיימת.</b> ה\"ל מלאכה גמורה:",
+   "h": "89ee3185",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>By means of the third his work lasts.</b> – It is a complete labor.",
+   "note": ""
+  },
+  "13:1:2:8": {
+   "he": "<b>ברם הכא.</b> אבל כאן:",
+   "h": "0787b03a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But here.</b> – But here:",
+   "note": ""
+  },
+  "13:1:2:9": {
+   "he": "<b>פחות מכאן מסתתר.</b> בתמיה הלא אף בשני תפירות יכול להתקיים:",
+   "h": "6caad9fa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With less than this it comes apart.</b> – In wonder: can it not last even with two stitches?",
+   "note": ""
+  },
+  "13:1:2:10": {
+   "he": "<b>אשכחת אמר.</b> נמצאת אומר לדברי ר\"א:",
+   "h": "2c4cc9a5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>You find [him] saying.</b> – You find yourself saying according to the words of Rabbi Eliezer:",
+   "note": ""
+  },
+  "13:1:2:11": {
+   "he": "<b>פעמים צריך שלשה.</b> פעמים צריך שיארג שלשה חוטין דהיינו כשהוא בתחלת אריגת הבגד:",
+   "h": "f656eeac",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Sometimes three are needed.</b> – Sometimes he must weave three threads, that is, when he is at the beginning of the weaving of the garment.",
+   "note": ""
+  },
+  "13:1:2:12": {
+   "he": "<b>פעמים שנים.</b> כשאחד ארוג מאתמול:",
+   "h": "e2ef6ccd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Sometimes two.</b> – When one was woven yesterday.",
+   "note": ""
+  },
+  "13:1:3:1": {
+   "he": "<b>ה\"ג פעמים אחד ע\"ג שנים ארוגים מאתמול.</b> אחד ע\"ג שנים נמי מחייב ר\"א דשנים ארוג הוה או דלמא אחד ע\"ג ג' הוא דמיקרי אחד על האריג:",
+   "h": "9695a0fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Sometimes one on top of two woven yesterday.\"</b> – Does Rabbi Eliezer also make liable for one on top of two, since two is a woven [piece]; or perhaps [only] one on top of three is called \"one on the woven [piece]\"?",
+   "note": ""
+  },
+  "13:1:3:2": {
+   "he": "<b>רבנן דהכא.</b> שבארץ ישראל אמרי דאחד ע\"ג שנים נמי מיקרי ע\"ג האריג:",
+   "h": "f0061bba",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Rabbis here.</b> – Who are in the Land of Israel, say that one on top of two is also called \"on top of the woven [piece].\"",
+   "note": ""
+  },
+  "13:1:3:3": {
+   "he": "<b>היתה טלית וכו'.</b> לרבנן קאמר אפילו טלית גדולה בעי לרבנן שנים:",
+   "h": "4d0dca97",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If it was a cloak, etc.</b> – He says it according to the Rabbis: even a large cloak requires two according to the Rabbis.",
+   "note": ""
+  },
+  "13:1:3:4": {
+   "he": "<b>ובסוף.</b> אם הוא בגמר הבגד אפילו בגד גדול חייב בכל שהוא משום מכה בפטיש:",
+   "h": "a9cf30d6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And at the end.</b> – If it is at the completion of the garment, even a large garment, he is liable for any amount because of striking with a hammer.",
+   "note": ""
+  },
+  "13:1:3:5": {
+   "he": "<b>ה\"ג ט\"ג הגס.</b> וה\"פ ע\"ג אריג הרבה:",
+   "h": "ffda9d5e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"on top of the coarse [weave].\"</b> – And this is the explanation: on top of much woven [material].",
+   "note": ""
+  },
+  "13:1:3:6": {
+   "he": "<b>ע\"ג אימרא.</b> תחלת הבגד שאורגין בו ערב ממין אחר לאימר':",
+   "h": "d749d6ec",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>On top of the hem.</b> – The beginning of the garment, that they weave in it a weft of another kind for the hem.",
+   "note": ""
+  },
+  "13:1:3:7": {
+   "he": "ה\"ג ע\"ג אימרא חייב ול\"ג כל שהוא:",
+   "h": "d6e42fd4",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"on top of the hem he is liable,\" and we do not read \"any amount.\"",
+   "note": ""
+  },
+  "13:1:3:8": {
+   "he": "<b>לצלצל קטן.</b> חגורה קצרה שאינה רחבה יותר מג' בתי נירין:",
+   "h": "e0f98b3b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To a small belt.</b> – A short sash that is not wider than three heddle-loops.",
+   "note": ""
+  },
+  "13:1:3:9": {
+   "he": "<b>ובנפש המסכת.</b> חוטי הערב שהולכים בתוך המסכת כנפש בתוך הגוף:",
+   "h": "a387b68e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And in the soul of the web.</b> – The threads of the weft that go within the web like the soul within the body.",
+   "note": ""
+  },
+  "13:1:3:10": {
+   "he": "<b>כמאן דהוא בתחלה.</b> וצריך ג' חוטין לר\"א:",
+   "h": "9c13c09c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like one who is at the beginning.</b> – And three threads are needed according to Rabbi Eliezer.",
+   "note": ""
+  },
+  "13:1:3:11": {
+   "he": "<b>ה\"ג בההן לבדא.</b> פי' אלו לבדים העושה אותן אפילו בסוף כאריג בתחלה הוא וצריך ג' חוטין:",
+   "h": "ee379edf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"in this felt.\"</b> – Explanation: these felts – one who makes them, even at the end, it is like a woven [piece] at the beginning, and three threads are needed.",
+   "note": ""
+  },
+  "13:1:3:12": {
+   "he": "<b>וההן לסוטה.</b> והעושה רדידי' נמי לעולם בעי ג' חוטין אפילו על האריג:",
+   "h": "cb407f09",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And this <i>sotah</i>.</b> – And one who makes shawls also always needs three threads, even on the woven [piece].",
+   "note": ""
+  },
+  "13:1:4:1": {
+   "he": "<b>הכל מודין בכותב את השם.</b> אע\"פ שכתב שתים או ג' אותיות ממנו אינו חייב עד שישלים כולו:",
+   "h": "4c1af44b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Everyone agrees regarding one who writes the Name.</b> – That even though he wrote two or three letters of it, he is liable only when he completes all of it.",
+   "note": ""
+  },
+  "13:1:4:2": {
+   "he": "<b>להשלים את הספר.</b> אות אחרונה של א' מכ\"ד ספרים:",
+   "h": "7b624791",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To complete the book.</b> – The last letter of one of the twenty-four books.",
+   "note": ""
+  },
+  "13:1:4:3": {
+   "he": "<b>רבי אליעזר מחייב חטאת.</b> דה\"ל כאחת על האריג דמחייב ר\"א:",
+   "h": "01345695",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Eliezer makes [him] liable to a sin offering.</b> – For it is like \"one on the woven [piece],\" for which Rabbi Eliezer makes liable.",
+   "note": ""
+  },
+  "13:1:4:4": {
+   "he": "<b>למה.</b> פוטר ר\"י:",
+   "h": "6cea50f4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Why?</b> – Does Rabbi Yehoshua exempt:",
+   "note": ""
+  },
+  "13:1:4:5": {
+   "he": "<b>או משום קיום מלאכה.</b> שצריך שיעשה דבר שמלאכתו מתקיימת במקום אחר:",
+   "h": "96ae4167",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Or because of the lasting of the labor?</b> – That he must do a thing whose work lasts elsewhere.",
+   "note": ""
+  },
+  "13:1:4:6": {
+   "he": "<b>או משום שאינו ראוי להצטרף עמו.</b> דכתב ישן עם כתב חדש אינו מתחבר יפה ומיחזי כמנומר:",
+   "h": "8284fb84",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Or because it is not fit to combine with it?</b> – For old writing with new writing does not join nicely and looks speckled.",
+   "note": ""
+  },
+  "13:1:4:7": {
+   "he": "<b>איתא חמי.</b> בא וראה:",
+   "h": "08ceaa99",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Come and see.</b> – Come and see:",
+   "note": ""
+  },
+  "13:1:4:8": {
+   "he": "<b>שמא אינו פטור.</b> לחכמים דמתני' דפליגי על ר\"א והיינו ר\"י דבעי דוקא ב' חוטין אפילו באמצע:",
+   "h": "335ef3a1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Is he not exempt?</b> – According to the Sages of the Mishnah, who disagree with Rabbi Eliezer; and that is Rabbi Yehoshua, who requires specifically two threads even in the middle.",
+   "note": ""
+  },
+  "13:1:4:9": {
+   "he": "<b>שמא אינו ראוי להצטרף עמו.</b> בתמיה וכי אינו ראוי להצטרף חוט א' שאורג היום עם חוט שנארג מאתמול ולמה מצריך שתים אלא ודאי הטעם דפוטר ר\"י בכתיבה משום דקיום מלאכה בעינן שתהא מתקיימת כיוצא בה במקום אחר:",
+   "h": "09511b32",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Is it not fit to combine with it?</b> – In wonder: is one thread that he weaves today not fit to combine with a thread that was woven yesterday? And why does he require two? Rather, certainly the reason that Rabbi Yehoshua exempts with writing is because we require the lasting of the labor, that its like should last elsewhere.",
+   "note": ""
+  },
+  "13:1:4:10": {
+   "he": "<b>כהיא דאר\"י וכו'.</b> הא דאמרת טעמא דר\"י משום קיום מלאכה היא אתיא כהאי דאר\"י וכו':",
+   "h": "b2b6df4a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like what Rabbi Ya'akov said, etc.</b> – What you said, that the reason of Rabbi Yehoshua is because of the lasting of the labor, comes like what Rabbi Ya'akov said, etc.",
+   "note": ""
+  },
+  "13:1:4:11": {
+   "he": "<b>דלא כן כר\"א.</b> דאל\"כ אלא שהטעם מפני שאינו ראוי להצטרף אף זו אינו ראוי להצטרף והיה ראוי שיהיה פטור אם לא שנא' דכר\"א א\"ר יעקב למלתיה אבל אי אמרינן דטעמא של ר\"י מפני שמלאכתן מתקיימת כיוצא בה במקום אחר ה\"נ חייב דהא אלו כתבן במקום אחר חייב השתא נמי חייב:",
+   "h": "da17e2c4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For if not so, [it is] like Rabbi Eliezer.</b> – For if not so, but [rather] the reason is because it is not fit to combine, this too is not fit to combine, and it would be fitting that he be exempt; unless we say that Rabbi Ya'akov said his statement like Rabbi Eliezer. But if we say that the reason of Rabbi Yehoshua is because their work lasts in its like elsewhere, here too he is liable; for if he had written them in another place he would be liable, now too he is liable.",
+   "note": ""
+  },
+  "13:1:4:12": {
+   "he": "<b>ר\"א מחייב חטאת.</b> דס\"ל אפילו אות א' סמוך לכתב חייב:",
+   "h": "8de9f748",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Eliezer makes [him] liable to a sin offering.</b> – For he holds that even [for] one letter next to writing he is liable.",
+   "note": ""
+  },
+  "13:1:4:13": {
+   "he": "ר\"י דס\"ל שבתות אינן מצטרפת אלא מחלקות:",
+   "h": "57d6de2c",
+   "temple": "",
+   "note_required": false,
+   "en": "Rabbi Yehoshua, who holds that Shabbatot do not combine but divide.",
+   "note": ""
+  },
+  "13:1:4:14": {
+   "he": "<b>ופריך איתא חמי.</b> בא וראה הך פלוגתא דר\"א ור\"י משנה יתירה היא דהשתא כשכותב אות אחת בחול ואות אחת בשבת מחייב ר\"א אע\"ג שלא נכתבו שניהם בשבת ולא נכתבו בבת אחת כ\"ש כשנכתבו שניהם בשבת אע\"ג שלא נכתבו בבת אחת דמחייב ר\"א:",
+   "h": "9cb8fc2c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: come and see.</b> – Come and see: this dispute of Rabbi Eliezer and Rabbi Yehoshua is a superfluous Mishnah. For now, when he writes one letter on a weekday and one letter on Shabbat, Rabbi Eliezer makes [him] liable, even though both of them were not written on Shabbat and were not written at once; all the more so when both of them were written on Shabbat, even though they were not written at once, Rabbi Eliezer makes [him] liable.",
+   "note": ""
+  },
+  "13:1:4:15": {
+   "he": "<b>ומשני מפני חכמים וכו'.</b> איצטריך למיתני להודיעך כחה דהיתרא דחכמים דאפילו בכה\"ג פטרו:",
+   "h": "6bc6686a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: because of the Sages, etc.</b> – It was necessary to teach [it] to inform you of the strength of the permission of the Sages, that even in such a case they exempted.",
+   "note": ""
+  },
+  "13:2:1:1": {
+   "he": "מתני' <b>בתי נירין.</b> שנתן שתי חוטין של שתי בנירה שקורין ליצי\"ש והיינו שמרכיב כל חוט ב\"פ בבת נירה וחד' אניר' ופעם שלישי' מרכיב על חוט הניר המורכב על קנה:",
+   "h": "d461e7e9",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Heddle-loops.</b> – That he put two threads of the warp in the heddle, which they call <i>lices</i>; and that is, that he fits each thread twice in the loop of the heddle and once on the heddle, and a third time he fits [it] on the heddle thread that is fitted on the rod.",
+   "note": ""
+  },
+  "13:2:1:2": {
+   "he": "<b>בקירוס.</b> מפרש בגמרא:",
+   "h": "ca0dbb29",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With <i>qiros</i>.</b> – He explains in the Gemara.",
+   "note": ""
+  },
+  "13:2:1:3": {
+   "he": "<b>בנפה ובכברה.</b> הנך לאו נירין ממש הן אלא משרשר ומרכיב חוט אחד של ערב בשתי מלמטה ואחד מלמעלה ומעלה בהם השתי כתקונו אחד מלמעלה ואחד מלמטה:",
+   "h": "ed92d79e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In a sifter and in a sieve.</b> – These are not actual heddles; but he chains and fits one thread of the weft in the warp, below, and one above, and raises the warp in them properly, one above and one below.",
+   "note": ""
+  },
+  "13:2:2:1": {
+   "he": "גמ' <b>קירומה.</b> ביריעה גרדין האורגין ברגל הוא והוא במקום הקנה העולה ויורד ביריעת אריגת נשים ל\"א כלי שאורגים אותן מן הסיב או זולתו ומסננין בו כ\"פ הערוך:",
+   "h": "20c322b7",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b><i>Qiroma</i>.</b> – In the sheet of the weavers who weave with the foot; and it is in place of the rod that goes up and down in the sheet of women's weaving. Another version: a vessel that they weave from bast or other [material], and they sift with it; so the <i>Arukh</i> explains.",
+   "note": ""
+  },
+  "13:2:2:2": {
+   "he": "<b>הממתת צדדיו בשבת.</b> אם נתפרקו חוטי התפירה והוא מותת בקצות הבגד כדי להדקם חייב משום תופר:",
+   "h": "068acde5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who stretches its sides on Shabbat.</b> – If the threads of the sewing came apart, and he stretches at the ends of the garment in order to tighten them, he is liable because of sewing.",
+   "note": ""
+  },
+  "13:2:2:3": {
+   "he": "<b>נימר משום תופר ומשום קוצר.</b> לא שייך הכא מידי אלא אגב שיטפא דלישנא דפרק כלל גדול מייתי לה הכא:",
+   "h": "ccda8a06",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us say: because of sewing and because of reaping.</b> – Nothing belongs here; but through the flow of the language of the chapter \"A great principle\" he brings it here.",
+   "note": ""
+  },
+  "13:3:1:1": {
+   "he": "מתני' <b>הקורע בחמתו ועל מתו פטור.</b> דמקלקל הוא:",
+   "h": "187a7bf6",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One who tears in his anger and for his dead is exempt.</b> – For he is damaging.",
+   "note": ""
+  },
+  "13:3:1:2": {
+   "he": "<b>והמקלקל ע\"מ לתקן.</b> כגון קורע ע\"מ לתפור חייב ושיעורו כמתקן:",
+   "h": "b029c30c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one who damages in order to improve.</b> – Such as one who tears in order to sew, is liable; and its measure is like one who improves.",
+   "note": ""
+  },
+  "13:3:2:1": {
+   "he": "גמ' האיך מה דאת אמר תמן תוספת' בפסחים פ\"ה:",
+   "h": "e6f6d324",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: \"Just as you say there\": a Tosefta in Pesaḥim, chapter five.",
+   "note": ""
+  },
+  "13:3:2:2": {
+   "he": "<b>כיפר.</b> אם זרק הדם אבל אם לא זרק הדם מביא אחרת א\"נ כיפר אם מחוסר כיפורי' מותר לאכול בקדשים ומביא אחרת משום קנס:",
+   "h": "e198f757",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He has atoned.</b> – If he sprinkled the blood; but if he did not sprinkle the blood, he brings another. Alternatively: he has atoned – if he lacks atonement, it is permitted [for him] to eat holy things; and he brings another as a penalty.",
+   "note": "The atonement of a <i>chatat</i> is completed by the sprinkling of its blood on the altar. For an animal sin offering the priest put the blood with his finger on the four horns of the outer altar and poured the rest at its base (Leviticus 4:30). Korban HaEdah distinguishes: if the blood was already sprinkled, the offering atoned despite being slaughtered on Shabbat; if not, a new animal is needed. His second explanation concerns someone who still lacks atonement, such as a <i>zav</i> or a woman after childbirth, who may eat sacrificial food again only after his offering has been brought. The passage shows how precisely the effect of a sacrifice was tied to the individual stages of the Temple service."
+  },
+  "13:3:2:3": {
+   "he": "<b>ואמר וכו'.</b> כלומר אמאי תנן בברייתא עלה דמתני' ואע\"פ שחילל שבת יצא ידי קריעה נימא נמי דלא יצא ידי קריעה כי היכא דצריך חטאת אחרת:",
+   "h": "12eaba6b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he said, etc.</b> – That is, why do we learn in the baraita on the Mishnah, \"and even though he desecrated Shabbat, he fulfilled [the obligation of] tearing\"? Let us say also that he did not fulfil [the obligation of] tearing, just as he needs another sin offering.",
+   "note": ""
+  },
+  "13:3:2:4": {
+   "he": "<b>אלא מתני' כר\"ש דאר\"ש דלעולם אינו חייב עד שיהא צורך בגופו של דבר.</b> וה\"נ אין צריך לגוף הקריעה דברצונו לא באה לו ולא היה צריך לה הלכך לאו מלאכת מחשבת היא לר\"ש כמוציא מת לקברו דפוטר רבי שמעון:",
+   "h": "bf6937ed",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rather, the Mishnah is like Rabbi Shimon, for Rabbi Shimon said that he is never liable until there is a need for the thing itself.</b> – And here too there is no need for the tearing itself, for it did not come to him by his will and he did not need it. Therefore it is not intentional labor according to Rabbi Shimon, like one who carries out a dead person to bury him, whom Rabbi Shimon exempts.",
+   "note": ""
+  },
+  "13:3:2:5": {
+   "he": "<b>אמר להו ר' בא לעולם אף כר\"י אתיא מתני' תמן.</b> התם גבי חטאת הוא גרם לעצמו שחטא וצריך להביא חטאת הלכך מתקן הוא במה שמביאה ויש לו כפרה ודין שיהא חייב להביא אחרת:",
+   "h": "8e637e6c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ba said to them: in truth the Mishnah comes even like Rabbi Yehuda. There.</b> – There, regarding the sin offering, he caused it to himself, that he sinned and must bring a sin offering. Therefore he is improving by bringing it, and he has atonement; and it is right that he be obligated to bring another.",
+   "note": ""
+  },
+  "13:3:2:6": {
+   "he": "<b>ברם הכא.</b> אבל כאן גבי קריעה:",
+   "h": "86b582f3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But here.</b> – But here, regarding tearing:",
+   "note": ""
+  },
+  "13:3:2:7": {
+   "he": "<b>את גרמת לו.</b> כלומר מן השמים באה לו שיהא חייב לקרוע הלכך יוצא ידי קריעה וא\"צ לקרוע שנית:",
+   "h": "7f1f4911",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>You caused it to him.</b> – That is, from Heaven it came to him that he should be obligated to tear; therefore he fulfils [the obligation of] tearing and does not need to tear a second time.",
+   "note": ""
+  },
+  "13:3:2:8": {
+   "he": "<b>אף תמן.</b> גבי חטאת:",
+   "h": "c113ae1b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even there.</b> – Regarding the sin offering:",
+   "note": ""
+  },
+  "13:3:2:9": {
+   "he": "<b>את גרמת לו.</b> מן השמים גרמו לו שיביא קרבן אף שהחטא ממנו נעשה מ\"מ על מה שאנו מחייבים אותו דהיינו על שהביא קרבן בשבת זהו שלא ברצונו הוא אלא שהתורה חייבו בכך א\"כ אף הכא לא יביא קרבן אחר:",
+   "h": "503e765e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>You caused it to him.</b> – From Heaven they caused him to bring an offering. Even though the sin was done by him, nevertheless for what we obligate him – that is, for having brought an offering on Shabbat – this is not by his will, but the Torah obligated him in this. If so, here too he should not bring another offering.",
+   "note": ""
+  },
+  "13:3:2:10": {
+   "he": "<b>הוה צורך מימר.</b> הרי שצריכין לומר דמתני' דר\"ש היא וכאן גבי קריעה פטור משום דה\"ל מלאכה שא\"צ לגופה:",
+   "h": "ae099387",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is necessary to say.</b> – Behold, we must say that the Mishnah is Rabbi Shimon's; and here, regarding tearing, he is exempt because it is a labor not needed for its own sake.",
+   "note": ""
+  },
+  "13:3:3:1": {
+   "he": "<b>מצה גזולה אינו יוצא ידי חובתו בפסח.</b> לפי שבעבירה באה א\"כ ה\"ה בקריעה בשבת לא יהא יוצא ידי חובתו לפי שבעבירה באה:",
+   "h": "6fb35edb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With stolen matzah one does not fulfil his obligation on Pesaḥ.</b> – Because it comes by means of a transgression. If so, the same applies to tearing on Shabbat: he should not fulfil his obligation, because it comes by means of a transgression.",
+   "note": ""
+  },
+  "13:3:3:2": {
+   "he": "<b>תמן.</b> גבי גזל:",
+   "h": "a189d3c5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There.</b> – Regarding robbery:",
+   "note": ""
+  },
+  "13:3:3:3": {
+   "he": "<b>גופה עבירה.</b> המצוה עצמה היא עבירה שאלמלא לא גזלה לא היה יכול לברך עליה ולקיים המצוה ובמה שאכלה נעשית עיקר עבירה שאינו יכול לקיים מצות והשיב את הגזלה אשר גזל:",
+   "h": "a03e55ef",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It itself is a transgression.</b> – The commandment itself is a transgression. For had he not stolen it, he could not have blessed over it and fulfilled the commandment; and by eating it, it became the essence of a transgression, that he cannot fulfil the commandment \"and he shall restore the stolen object that he stole\" (Leviticus 5:23).",
+   "note": ""
+  },
+  "13:3:3:4": {
+   "he": "<b>ברם הכא.</b> אבל כאן הוא עבר עבירה שקרע בשבת אבל אין בקריעה עבירה אלו קרע בבגד זה בחול הלכך יוצא ידי קריעה:",
+   "h": "c06b0c94",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But here.</b> – But here he committed a transgression in that he tore on Shabbat; but there is no transgression in the tearing, if he had torn this garment on a weekday. Therefore he fulfils [the obligation of] tearing.",
+   "note": ""
+  },
+  "13:3:3:5": {
+   "he": "<b>כך אני אומר וכו'.</b> בתמיה וכי כך אני אומר שאם הוציא מצה מרשות היחיד לרשות הרבים שלא יצא בה ידי חובתו בפסח אלא דוקא במצה גזולה אמרו כן ועל כרחך לחלק כמו שאמרתי דהתם אין עביר' בגופה ובגזלה עבירה בגופה:",
+   "h": "d3630b61",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Do I say so, etc.?</b> – In wonder: and do I say so, that if he carried out matzah from the private domain to the public domain he does not fulfil his obligation with it on Pesaḥ? Rather, specifically with stolen matzah they said so. And perforce one must distinguish as I said: there [with carrying out] there is no transgression in itself, and with robbery it is a transgression in itself.",
+   "note": ""
+  },
+  "13:3:4:1": {
+   "he": "<b>מצה גזולה אסור לברך עליה.</b> אע\"ג דיוצאין בה י\"ח מצה מ\"מ אסור לברך עליה על אכילת מצה ודוקא ברכת אכילה מצה אין מברכין עליה אבל ברכת נהנין חייב לברך אפילו על גזלה שהרי מ\"מ נהנה ואסור ליהנות מהעה\"ז בלא ברכה:",
+   "h": "b922c5a9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Stolen matzah: it is forbidden to bless over it.</b> – Even though one fulfils with it the obligation of matzah, nevertheless it is forbidden to bless over it [the blessing] \"on the eating of matzah.\" And specifically the blessing over the eating of matzah one does not say over it; but the blessing of enjoyment he is obligated to say even over a stolen [thing], for at any rate he enjoys [it], and it is forbidden to enjoy this world without a blessing.",
+   "note": ""
+  },
+  "13:3:4:2": {
+   "he": "<b>ע\"ש ובוצע ברך נאץ ה'.</b> וע\"כ קרא איירי בכה\"ג כגון מצה אבל בברכת נהנין חייב וכדפרישית:",
+   "h": "7d3f0d5b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>On account of \"and the robber who blesses blasphemes the Lord.\"</b> – And perforce the verse speaks of such a case, such as matzah; but with the blessing of enjoyment he is obligated, as I explained.",
+   "note": ""
+  },
+  "13:3:4:3": {
+   "he": "<b>אבל בסוף.</b> לאחר אכילה חייב לברך דדמים הוא חייב לו וקנאן ואינן בגזלה:",
+   "h": "2b834e68",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But at the end.</b> – After eating he is obligated to bless, for he owes him money, and he acquired them, and they are not robbery.",
+   "note": ""
+  },
+  "13:3:4:4": {
+   "he": "<b>רבי יונה אמר.</b> פירש רבי יונה דידיה אמר:",
+   "h": "05028df5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yonah said.</b> – Rabbi Yonah explained his own [view]:",
+   "note": ""
+  },
+  "13:3:4:5": {
+   "he": "<b>אין עבירה מצוה.</b> ופליג אהא דמשמע מדברי ר' הושעיה דבסוף מברך כיון דלא אמר טעמא משום דה\"ל מצוה הבאה בעבירה אלא סבירא ליה טעמא דאין מברכין משום דה\"ל מצוה הבאה בעבירה והלכך אפילו לבסוף אין מברכין:",
+   "h": "a9b1da2e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A transgression is not a commandment.</b> – And he disagrees with what is implied from the words of Rabbi Hoshaya, that at the end he blesses, since he did not say the reason because it is a commandment that comes by means of a transgression. But he holds that the reason one does not bless is because it is a commandment that comes by means of a transgression; and therefore even at the end one does not bless.",
+   "note": ""
+  },
+  "13:3:4:6": {
+   "he": "<b>אין מצוה עבירה.</b> פליג על רבי יונה וסובר דאפילו מצוה הבאה בעבירה יוצאין בה דמצות לאו ליהנות ניתנו וכיון שאינה נהנה מהעבירה יוצא בה:",
+   "h": "91c14d4c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A commandment is not a transgression.</b> – He disagrees with Rabbi Yonah and holds that even [with] a commandment that comes by means of a transgression one fulfils [the obligation]; for commandments were not given for enjoyment, and since he does not enjoy the transgression, he fulfils [the obligation] with it.",
+   "note": ""
+  },
+  "13:3:4:7": {
+   "he": "<b>אלה המצות.</b> אלה למעוטי אתא:",
+   "h": "4e085804",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"These are the commandments.\"</b> – \"These\" comes to exclude.",
+   "note": ""
+  },
+  "13:4:1:1": {
+   "he": "מתני' <b>הסיט כפול.</b> סיט הוא הפסק שבין אצבע לאמה כמו שאדם יכול להרחיבו ואם טוה וליבן וניפץ וצבע שהן כולן אבות מלאכות חוט אחד ארוך כשיעור הזה חייב:",
+   "h": "7593783e",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>The <i>sit</i> doubled.</b> – A <i>sit</i> is the gap between the index finger and the middle finger, as far as a person can spread it. And if he spun, bleached, combed and dyed – which are all primary labors – one thread as long as this measure, he is liable.",
+   "note": ""
+  },
+  "13:4:1:2": {
+   "he": "<b>האורג שני חוטין שיעורו.</b> ברוחב הבגד כמלא הסיט אף על פי שלא ארג על פני כל רוחב הבגד חייב:",
+   "h": "a625259d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who weaves two threads, its measure.</b> – In the width of the garment, the full <i>sit</i>; even though he did not weave across the whole width of the garment, he is liable.",
+   "note": ""
+  },
+  "13:4:2:1": {
+   "he": "גמ' <b>תמן תנינן.</b> בפרק רבי עקיבא:",
+   "h": "9508aa48",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>There we learned.</b> – In the chapter \"Rabbi Akiva.\"",
+   "note": ""
+  },
+  "13:4:2:2": {
+   "he": "<b>המוציא עצים וכו'.</b> מסיפא דמתני' פריך דתנן התם קליפי אגוזים קליפי רמונים כדי לצבוע בהן בגד קטן בסבכה:",
+   "h": "ec43f027",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who carries out wood, etc.</b> – He objects from the last clause of the Mishnah, for we learned there: \"nut shells, pomegranate shells, enough to dye with them a small garment, a hairnet.\"",
+   "note": ""
+  },
+  "13:4:2:3": {
+   "he": "<b>והכא את אמר הכין.</b> דשיעורו כמלא רוחב הסיט כפול:",
+   "h": "0db40d9f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And here you say so?</b> – That its measure is the full double width of the <i>sit</i>.",
+   "note": ""
+  },
+  "13:4:2:4": {
+   "he": "<b>ומשני תמן במוציא לצבוע.</b> במוציא סממנים לצבוע צריך יותר שאין אדם טורח לשרות סממנים אם לא שיש בהן לצבוע בגד קטן:",
+   "h": "1d70a567",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: there with one who carries out to dye.</b> – With one who carries out dyes in order to dye, more is needed; for a person does not trouble himself to soak dyes unless there is in them [enough] to dye a small garment.",
+   "note": ""
+  },
+  "13:4:2:5": {
+   "he": "<b>ברם הכא.</b> אבל כאן איירי בשיש לו סממנים מע\"ש והוא רוצה לצבוע כשצבע רוחב הסיט כפול חייב:",
+   "h": "52857842",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But here.</b> – But here it speaks of where he has dyes from the eve of Shabbat and wants to dye: when he dyed the double width of the <i>sit</i>, he is liable.",
+   "note": ""
+  },
+  "13:5:1:1": {
+   "he": "מתני' <b>הצד צפור.</b> עד שהכניסו למגדל חייב דזו היא צידתו אבל אם הכניסו לבית אינו ניצוד בכך שיוצא לו דרך חלונות:",
+   "h": "deec8d57",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One who traps a bird.</b> – [He is liable only] when he has brought it into the tower; for this is its trapping. But if he brought it into the house, it is not trapped by this, for it escapes from him by way of the windows.",
+   "note": ""
+  },
+  "13:5:1:2": {
+   "he": "<b>וצבי לבית.</b> נמי הוה צידה אבל הכניס לגינה או לחצר אין זו צידה:",
+   "h": "422512d0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And a deer into the house.</b> – That too is trapping; but [if] he brought [it] into a garden or into a courtyard, this is not trapping.",
+   "note": ""
+  },
+  "13:5:1:3": {
+   "he": "<b>ביברין.</b> קרפיפות מוקפין:",
+   "h": "26c507b2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Enclosures.</b> – Fenced pens.",
+   "note": ""
+  },
+  "13:5:1:4": {
+   "he": "<b>המחוסר צידה.</b> שקשה לתופסו שם:",
+   "h": "ccee90a1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whatever still needs trapping.</b> – That it is difficult to seize it there.",
+   "note": ""
+  },
+  "13:5:2:1": {
+   "he": "גמ' <b>א\"ר חיננא מתני' וכו'.</b> עיקרה של סוגיא זו בר\"פ אין צדין אמתני' דאין צדין דגים מן הביברין בי\"ט אבל צדין חיה ועוף מן הביברין בי\"ט קאר\"ח דמתני' דהתם דלא כר\"י דמתני' דהכא:",
+   "h": "2a5447c3",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Rabbi Ḥinena said: the Mishnah, etc.</b> – The main [place] of this discussion is at the beginning of \"One may not trap,\" on the Mishnah: \"One may not trap fish from the enclosures on a festival; but one may trap animals and birds from the enclosures on a festival.\" Rabbi Ḥinena says that the Mishnah there is not like Rabbi Yehuda of the Mishnah here.",
+   "note": ""
+  },
+  "13:5:2:2": {
+   "he": "<b>הא לגינה ולביברין פטור.</b> וכיון דלביבר לא חשיב צידה א\"כ הצד מן הביבר צידה ממש היא ואסור בי\"ט וע\"כ מתני' דביצה דלא כר\"י:",
+   "h": "fc48e365",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But into a garden and into enclosures he is exempt.</b> – And since [bringing it] into an enclosure is not considered trapping, if so, one who traps from the enclosure is actual trapping and it is forbidden on a festival. And perforce the Mishnah of Beitzah is not like Rabbi Yehuda.",
+   "note": ""
+  },
+  "13:5:2:3": {
+   "he": "ה\"ג דלא כר\"י דתנינן הצד וכו' הא לגינה ולביברין פטור ותנינן תמן אבל צדין חיה ועוף מן הביברין בי\"ט מחלפא שיטתין דרבנן וכו':",
+   "h": "de1cc434",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"Not like Rabbi Yehuda, for we learned: one who traps, etc.; but into a garden and into enclosures he is exempt. And we learned there: but one may trap animals and birds from the enclosures on a festival. The view of the Rabbis is reversed,\" etc.",
+   "note": ""
+  },
+  "13:5:2:4": {
+   "he": "<b>ופריך מחלפא שיטתין דרבנן.</b> כלו' מתני' כרבנן נמי לא אתיא:",
+   "h": "ed2c614c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: the view of the Rabbis is reversed.</b> – That is, the Mishnah does not come like the Rabbis either.",
+   "note": ""
+  },
+  "13:5:2:5": {
+   "he": "<b>ה\"ג וצבי לגינה ולחצר ולביברין ותנינן תמן אבל צדין חיה ועוף מן הביברין בי\"ט הא מגינה ומחצר לא.</b> וה\"פ ממתני' דהכא שמעינן דלרבנן הצד חיה ועוף בגינה ובחצר חייב דהוה צידה א\"כ קשיא למה אינו מתיר התם לצוד גם מגינה וחצר חיה ועוף בי\"ט:",
+   "h": "de224476",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"and a deer into a garden and into a courtyard and into enclosures; and we learned there: but one may trap animals and birds from the enclosures on a festival – but from a garden and from a courtyard, not.\"</b> – And this is the explanation: from the Mishnah here we hear that according to the Rabbis one who traps an animal or a bird into a garden or into a courtyard is liable, for it is trapping. If so, it is difficult: why does he not permit there to trap also from a garden and a courtyard animals and birds on a festival?",
+   "note": ""
+  },
+  "13:5:2:6": {
+   "he": "<b>ומשני כאן בשבת איירי בחצר מקורה.</b> הלכך הוה צידה והתם באין צדין איירי בסתם חצר שאינו מקורה לכך לא קאמר אלא ביברין ולא חצר:",
+   "h": "1b3da4b5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: here, regarding Shabbat, it speaks of a roofed courtyard.</b> – Therefore it is trapping. And there, in \"One may not trap,\" it speaks of an ordinary courtyard that is not roofed; therefore he says only \"enclosures\" and not \"courtyard.\"",
+   "note": ""
+  },
+  "13:5:2:7": {
+   "he": "<b>ופריך והא תנינן גינה.</b> בדברי חכמים במתני' וגינה ודאי אינו מקורה:",
+   "h": "1baeb7b6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: but we learned \"garden\".</b> – In the words of the Sages in the Mishnah; and a garden is certainly not roofed.",
+   "note": ""
+  },
+  "13:5:2:8": {
+   "he": "<b>אית לך מימר גינה מקורה.</b> בתמיה שהרי צריך הוא לגשמים:",
+   "h": "aa3ad9ee",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Can you say a garden is roofed?</b> – In wonder: for it needs rain.",
+   "note": ""
+  },
+  "13:5:2:9": {
+   "he": "כאן במתני' דשבת איירי בחצר קטן והתם איירי בגדולה אפי' בביבר גדול ולכך לא תני חצר בהדייהו:",
+   "h": "2b1d4fea",
+   "temple": "",
+   "note_required": false,
+   "en": "Here, in the Mishnah of Shabbat, it speaks of a small courtyard; and there it speaks of a large one, even with a large enclosure; and therefore he did not teach \"courtyard\" together with them.",
+   "note": ""
+  },
+  "13:5:2:10": {
+   "he": "<b>מה ניתני.</b> אם תנינן במתני' באין צדין בדברי רשב\"ג זה הכלל כל המחוסר צידה חייב וכו' כמו ששנינו במתני' בשבת כל המחוסר צידה פטור וכו':",
+   "h": "4901b461",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What shall we teach?</b> – If we teach in the Mishnah of \"One may not trap,\" in the words of Rabban Shimon ben Gamliel, \"this is the principle: whatever still needs trapping, he is liable,\" etc., as we learned in the Mishnah of Shabbat, \"whatever still needs trapping, he is exempt,\" etc.",
+   "note": ""
+  },
+  "13:5:2:11": {
+   "he": "<b>ה\"ג ולא בנעל לתוכה אנן קיימין.</b> וה\"פ א\"ל ודאי שאין לשנות כן שהרי מתני' די\"ט איירי כשחיה ועוף כבר נעולים בביבר והוא רוצה ליטלן ממנו ואיך שייך למתני חייב ופטור אלא כך תיתני במתני' די\"ט אסור ומותר ובשבת חייב ופטור:",
+   "h": "555d80b3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"And do we not deal with [one] locked inside it?\"</b> – And this is the explanation: he said to him: certainly one should not teach so. For the Mishnah of the festival speaks of where the animals and birds are already locked in the enclosure and he wants to take them from it; and how does it apply to teach \"liable\" and \"exempt\"? Rather, so shall one teach in the Mishnah of the festival, \"forbidden\" and \"permitted\"; and regarding Shabbat, \"liable\" and \"exempt.\"",
+   "note": ""
+  },
+  "13:5:2:12": {
+   "he": "<b>כל שהוא מחוסר נשבים.</b> שצריך לבקש תחבולות ע\"י מצידות לתפשו היינו מחוסר צידה:",
+   "h": "eb5db556",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whatever still needs nets.</b> – That he must seek devices by means of traps to seize it: that is \"still needs trapping.\"",
+   "note": ""
+  },
+  "13:5:3:1": {
+   "he": "<b>מן הנגרים.</b> הוא מקום יאורי מים שהעשב גדל שם ובהמות רועות שם:",
+   "h": "e3be563a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From the meadows.</b> – It is a place of water channels where grass grows and animals graze there.",
+   "note": ""
+  },
+  "13:5:3:2": {
+   "he": "<b>לא מן המכמרות.</b> מצא חיה במצודה ספק ניצודה היום ספק מאתמול:",
+   "h": "12259c16",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not from the snares.</b> – [If] he found an animal in a trap, [it is] doubtful whether it was trapped today, doubtful [whether] yesterday.",
+   "note": ""
+  },
+  "13:5:3:3": {
+   "he": "<b>מכמורות.</b> מערות שצדין בתוכן:",
+   "h": "4db2d688",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Snares.</b> – Caves in which they trap.",
+   "note": ""
+  },
+  "13:5:3:4": {
+   "he": "<b>מצדתא דשיתא.</b> מצודה העשויה מן השתי בלא ערב אין שוחטין ממנה דלאו כניצוד הוא מערב יום טוב וה\"ל כצד בי\"ט ואסור:",
+   "h": "de88a5f0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A trap of warp (<i>shita</i>).</b> – A trap made of warp without weft: one may not slaughter from it, for it is not as if trapped from the eve of the festival, and it is like trapping on a festival, and it is forbidden.",
+   "note": ""
+  },
+  "13:5:3:5": {
+   "he": "<b>בפיתם.</b> הוא כמין דף המחזיק הנדבק בו. ל\"א הוא מקום שמפטמין בו העופו' והבהמות ובביצה הגירסא בפיטם:",
+   "h": "f609f063",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In a <i>pitam</i>.</b> – It is like a kind of board that holds what sticks to it. Another version: it is a place where they fatten birds and animals. And in Beitzah the reading is <i>pitam</i>.",
+   "note": ""
+  },
+  "13:5:3:6": {
+   "he": "<b>סכרא דנהרא שרי.</b> דף שסוכרין בו הנהר שלא ישטוף שדהו. ל\"א אם סכר אמת המים בעי\"ט בכניסה וביציאה מותר ליקח דגים שבתוכו דה\"ל כניצודין ועומדין מאחר שאמת המים צרה ואינה יכולה להשמט וה\"ל כמזומן ע\"י מעשה זה כנ\"ל והראשון מצאתי:",
+   "h": "056eaff5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The dam of a river is permitted.</b> – A board with which they dam the river so that it should not flood his field. Another version: if he dammed a water channel on the eve of the festival at the entrance and at the exit, it is permitted to take the fish that are in it, for they are as if trapped and standing, since the water channel is narrow and they cannot slip away; and it is as if prepared by means of this act. So it seems to me; and the first I found.",
+   "note": ""
+  },
+  "13:5:3:7": {
+   "he": "<b>כההיא דטסים.</b> הא דמתיר רב ליקח מסוכרא דנהרא דוקא שעשוי כעין שני טסין שהוא צר ואי אפשר להשמט:",
+   "h": "41ee2a73",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like that of plates.</b> – What Rav permits, to take from the dam of a river, is specifically [one] that is made like two plates, which is narrow, and it is impossible to slip away.",
+   "note": ""
+  },
+  "13:6:1:1": {
+   "he": "מתני' <b>צבי שנכנס.</b> מאיליו:",
+   "h": "69d04256",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>A deer that entered.</b> – By itself.",
+   "note": ""
+  },
+  "13:6:1:2": {
+   "he": "<b>ונעל אחד בפניו.</b> זו היא צידתו:",
+   "h": "6d5302f2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one locked [the door] before it.</b> – This is its trapping.",
+   "note": ""
+  },
+  "13:6:1:3": {
+   "he": "<b>נעלו שנים פטורין.</b> מפרש בגמרא:",
+   "h": "810fa429",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Two locked it, they are exempt.</b> – He explains in the Gemara.",
+   "note": ""
+  },
+  "13:6:1:4": {
+   "he": "<b>לא יכול אחד לנעול.</b> אורחיה הוא לנעול בשנים והרי לכל א' מלאכה דבלא איהו לא מתעבד':",
+   "h": "5387fb95",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One could not lock.</b> – Its way is to lock with two, and each one has a labor, for without him it would not be done.",
+   "note": ""
+  },
+  "13:6:1:5": {
+   "he": "<b>ור\"ש פוטר.</b> לטעמיה דדריש קראי למיפטר בזה אינו יכול וזה אינו יכול:",
+   "h": "41684138",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi Shimon exempts.</b> – According to his reasoning, for he expounds verses to exempt where this one cannot and that one cannot.",
+   "note": ""
+  },
+  "13:6:2:1": {
+   "he": "גמ' <b>בעשותה.</b> כלו' לכך אם נעלו שנים פטורין לפי שנאמר בעשותה דדרשי' מיניה יחיד העושה חייב אבל שנים או שלשה שעשאו מלאכה אחת פטורין:",
+   "h": "bdf40e9c",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>\"In doing it.\"</b> – That is, therefore, if two locked it, they are exempt; for it is said \"in doing it\" (Leviticus 4:27), from which we expound: an individual who does it is liable, but two or three who did one labor are exempt.",
+   "note": ""
+  },
+  "13:6:2:2": {
+   "he": "<b>היה אחד בריא ואחד תש.</b> פי' שאין כוחו חזק והבריא יכול לנעול לבד והחולה אפי' בכל כחו אינו יכול לנעול לבד:",
+   "h": "d3496b6a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If one was healthy and one weak.</b> – Explanation: that his strength is not strong; and the healthy one can lock alone, and the sick one, even with all his strength, cannot lock alone.",
+   "note": ""
+  },
+  "13:6:2:3": {
+   "he": "<b>החולה חייב.</b> דה\"ל זה אינו יכול והבריא פטור דה\"ל כשנים שעשאו:",
+   "h": "9d9c522e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The sick one is liable.</b> – For it is \"this one cannot\"; and the healthy one is exempt, for it is like two who did it.",
+   "note": ""
+  },
+  "13:6:2:4": {
+   "he": "<b>ונתכוין לנעול בעדו.</b> בעד עצמו וע\"י כן נעל גם בעד הצבי אעפ\"י שידע שינעול גם בעד הצבי שהרי ראהו רץ כדרכו אפ\"ה פטור כ\"פ הרמב\"ן והרשב\"א פי' ונתכוין לנעול בעדו בעד הצבי כיון שצריך לנעול הבית גם בעד עצמו לשמירת ביתו פטור:",
+   "h": "28efdb5f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he intended to lock [it] behind him.</b> – Behind himself; and by this he also locked [it] behind the deer. Even though he knew that he would also lock [it] behind the deer, for he saw it running in its way, even so he is exempt. So Ramban explains. And Rashba explains: \"and he intended to lock [it] behind him\" – behind the deer; since he must lock the house also for himself, for the guarding of his house, he is exempt.",
+   "note": ""
+  },
+  "13:6:2:5": {
+   "he": "<b>מבעבע בנהר.</b> משוטט בנהר ומייתי להך דינא להכא לפי שדמיא להא דבסמוך שנעשה מלאכת איסור עם מלאכת היתר:",
+   "h": "c1d030a3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Swimming in the river.</b> – Wandering in the river. And he brings this law here because it resembles that [case] nearby, where a forbidden labor is done together with a permitted labor.",
+   "note": ""
+  },
+  "13:6:2:6": {
+   "he": "<b>נחיל של דגים.</b> כוורת של דגים:",
+   "h": "93441778",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A swarm of fish.</b> – A shoal of fish.",
+   "note": ""
+  },
+  "13:6:2:7": {
+   "he": "<b>ולהעלות צרור של זהובים.</b> שמונח תחת הגל מותר:",
+   "h": "0c736baf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And to bring up a purse of gold coins.</b> – That lies under the heap: it is permitted.",
+   "note": ""
+  }
+ },
+ "review": {}
+}
