@@ -1,0 +1,983 @@
+{
+ "work": "penei-moshe",
+ "masechet": "shabbat",
+ "perek": 19,
+ "teil": 1,
+ "template": {
+  "stand": "466f3771",
+  "created": "2026-12-24",
+  "halakhot": [
+   "19:1",
+   "19:2",
+   "19:3",
+   "19:4",
+   "19:5"
+  ],
+  "comments": 119,
+  "temple_notes": 11,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-24",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "19:1:1:1": {
+   "he": "מתני' <b>רבי אליעזר אומר אם לא הביא כלי מע\"ש.</b> האיזמל למול את התינוק מביאו בשבת דקסבר כל מכשירי מילה דוחין את השבת ואפי' לעשות איזמל בשבת למול כדקתני בסיפא לר\"א והבאה דקתני משום דקבעי למימר ובסכנה מכסהו ע\"פ עדים:",
+   "h": "76543fbd",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Mishnah: <b>Rabbi Eliezer says: if he did not bring the implement on the eve of Shabbat.</b> – The scalpel to circumcise the child: he brings it on Shabbat. For he holds that all the preparations of circumcision override Shabbat, and even making a scalpel on Shabbat to circumcise, as it teaches in the last clause according to Rabbi Eliezer. And \"bringing\" that it teaches is because it wants to say \"and in danger he covers it in the presence of witnesses.\"",
+   "note": ""
+  },
+  "19:1:1:2": {
+   "he": "<b>מגולה.</b> להודיעו שחביבה מצוה זו שמחללין עליה את השבת ובשעת הסכנה שגזרו שמד על המילה מכסהו וצריך שיהיה על פי עדים שיעידו שאיזמל של מילה הוא מביא כדי שלא יחשדוהו שהוא נושא חפציו בשבת. ועוד אמר ר\"א שאף כורתין עצים לעשות פחמין כדי לעשות כלי ברזל למילה. וקמ\"ל שאפי' רבוי המלאכות של מכשירי מילה דוחין את השבת:",
+   "h": "dfa17edc",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Uncovered.</b> – To make known that this commandment is beloved, for one desecrates Shabbat for it. And at a time of danger, when they decreed persecution against circumcision, he covers it; and it must be in the presence of witnesses who testify that he is bringing a scalpel of circumcision, so that they should not suspect him of carrying his belongings on Shabbat. And further Rabbi Eliezer said that one may even cut wood to make charcoal in order to make an iron implement for circumcision. And it teaches us that even many labors of the preparations of circumcision override Shabbat.",
+   "note": ""
+  },
+  "19:1:1:3": {
+   "he": "<b>כלל אמר ר' עקיבא.</b> ר\"ע פליג עליה דר\"א וקאמר שזה הוא הכלל שכל מלאכה שאפשר לעשותה מערב שבת כמו המכשירין של המילה אינה דוחה את השבת אלא מילה עצמה שא\"א לעשותה מע\"ש היא שדוחה את השבת והלכה כר\"ע:",
+   "h": "7a46daa8",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>A principle said Rabbi Akiva.</b> – Rabbi Akiva disagrees with Rabbi Eliezer and says that this is the principle: every labor that can be done on the eve of Shabbat, such as the preparations of circumcision, does not override Shabbat; but circumcision itself, which cannot be done on the eve of Shabbat, overrides Shabbat. And the law is like Rabbi Akiva.",
+   "note": ""
+  },
+  "19:1:2:1": {
+   "he": "גמ' <b>אמר ר' יוחנן הוינן סברין מימר.</b> מעיקרא שבכל הדברים של מצוה חילק ר\"א וס\"ל דהמכשירין של המצוה דוחין את השבת כמו המצוה עצמה אלא מדחזינן ממה שצריך ר\"א להביא ראיה שמכשירי שתי הלחם של עצרת דוחין את השבת ודריש ג\"ש בכורים בכורים נאמר בעומר מנחת בכורים ונאמר בשתי הלחם בכורים תהיינה מה בכורים שנאמר בעומר דוחין את השבת המכשירין שלו כמו ההקרבה עצמה כגון הקצירה והטחינה ושארי מלאכות דדרשינן מבחריש ובקציר תשבות מה החריש רשות אפי' לגבי העומר אף הקציר של רשות הוא שתשבות בו יצא קציר העומר שהיא מצוה דכתיב ביה וקצרתם והבאתם שצריך לקצור לשם העומר דוחה הוא את השבת אף בכורים שנאמר בשתי הלחם דוחין המכשירין את השבת וא\"כ הדא אמרה שלא בכל מכשירי מצוה חלוק ר\"א דאל\"כ הך ג\"ש למה לי:",
+   "h": "dd20fd6b",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "Gemara: <b>Rabbi Yoḥanan said: we used to think to say.</b> – At first, that in all matters of commandment Rabbi Eliezer disagreed and held that the preparations of the commandment override Shabbat like the commandment itself. But since we see that Rabbi Eliezer needs to bring a proof that the preparations of the two loaves of Shavuot override Shabbat, and he expounds a <i>gezerah shavah</i> of \"first fruits\" [and] \"first fruits\": it is said regarding the Omer, \"an offering of first fruits\" (Leviticus 2:14), and it is said regarding the two loaves, \"they shall be first fruits\" (Leviticus 23:17). Just as the first fruits said regarding the Omer – its preparations override Shabbat like the offering itself, such as the reaping and the grinding and other labors, as we expound from \"in ploughing and in harvest you shall rest\" (Exodus 34:21): just as ploughing is optional, even regarding the Omer, so too the reaping that is optional is what you shall rest from; excluded is the reaping of the Omer, which is a commandment, for it is written of it \"and you shall reap and bring\" (Leviticus 23:10), that one must reap for the sake of the Omer – it overrides Shabbat; so too the first fruits said regarding the two loaves: the preparations override Shabbat. And if so, this says that Rabbi Eliezer does not disagree regarding all preparations of a commandment; for if not, why do I need this <i>gezerah shavah</i>?",
+   "note": "The Omer was a measure of new barley offered in the Temple on the 16th of Nisan; only after it could the new grain be eaten (Leviticus 23:10–14). The reaping for it was done at night with great ceremony, and it overrode Shabbat (Mishnah Menachot 10:3). The two loaves were the first offering of the new wheat at Shavuot, baked of leavened fine flour (Leviticus 23:17). Rabbi Eliezer learns by a <i>gezerah shavah</i> that, as with the Omer, their preparations too override Shabbat. The Yerushalmi infers from this that he did not apply his principle automatically to every commandment."
+  },
+  "19:1:2:2": {
+   "he": "<b>אמר ר' שמואל בר רב יצחק.</b> לעולם אימא לך שאף בכל מכשירי מצוה חלוק הוא ר\"א ולמה הוא צריך לדרוש הך ג\"ש אלא מפני שעל ידי שעיקר דחייתן שבת ומכשיריהן מלאכה כלומר שהעיקר דחיית שבת של מכשיריהן הכל מלאכה גמורה הן כגון טחונן והרקדתן ולישתן ואפייתן דלר\"א דוחין הכל את השבת ואי לאו ג\"ש מעומר ה\"א דלא ניתנה שבת לדחות אצל כל אלו המלאכות אלא אפייתן בלבד היא שדוחה את השבת והלכך יליף מעומר דמה העומר הקצירה וכל המלאכות שאחריה דוחין את השבת אף בשתי הלחם כן ולאשמועינן שאפי' יש במכשירי מצוה הרבה מלאכות גמורות אפילו הכי דוחין כולן את השבת התיבון והתני לולב ומכשירין דוחין את השבת לר\"א כדמסיים בברייתא דלקמן ולדידך דאמרת דר\"א קמ\"ל בהך ג\"ש דעומר דאף שיש מלאכות הרבה של מכשירי מצוה דוחין כולן את השבת והשתא מאי מכשירין מהרבה מלאכות איכא גבי לולב דאיצטריך ליה לאשמועינן גם בלולב כן:",
+   "h": "b91976f4",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>Rabbi Shmuel bar Rav Yitzḥak said.</b> – In truth I will tell you that Rabbi Eliezer disagrees even regarding all preparations of a commandment. And why does he need to expound this <i>gezerah shavah</i>? But because the main overriding of Shabbat and their preparations are [each] a labor; that is, the main overriding of Shabbat by their preparations are all complete labors, such as grinding them, sifting them, kneading them and baking them, which according to Rabbi Eliezer all override Shabbat. And were it not for the <i>gezerah shavah</i> from the Omer, I would have said that Shabbat was not given to be overridden for all these labors, but only their baking overrides Shabbat. And therefore he learns from the Omer: just as [with] the Omer, the reaping and all the labors after it override Shabbat, so too with the two loaves; and to teach us that even [if] there are in the preparations of a commandment many complete labors, even so all of them override Shabbat. They objected: but it is taught, \"the <i>lulav</i> and its preparations override Shabbat\" according to Rabbi Eliezer, as it concludes in the following baraita. And according to you, who said that Rabbi Eliezer teaches us by this <i>gezerah shavah</i> of the Omer that even though there are many labors of preparations of a commandment, all of them override Shabbat – now, what preparations of many labors are there with the <i>lulav</i>, that he needed to teach us so also with the <i>lulav</i>?",
+   "note": "The preparation of the two loaves required a chain of full labors: the wheat was reaped, ground, sifted through twelve sieves, kneaded, shaped and baked (Mishnah Menachot 6:6–7). According to Rabbi Eliezer, every one of these steps overrides Shabbat when Shavuot falls on it. Without the derivation from the Omer one might have thought that only the last step, the baking, was permitted. The comparison with the Omer, whose reaping, threshing and roasting were done in the Temple court, shows that all the stages count. The detailed knowledge of the Temple process for preparing meal offerings forms the background to the discussion."
+  },
+  "19:1:2:3": {
+   "he": "<b>אמר ר' יונה להביאו מראש הדקל.</b> ולחתכו ואיכא כמה מלאכות ג\"כ אחר החתיכה כגון לגררו ולתקנו וליפותו כדמייתי מהברייתא לקמן אלא דאפסקיה בהפירכא משופר דלקמיה:",
+   "h": "5bebca74",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Yonah said: to bring it from the top of the palm.</b> – And to cut it; and there are also several labors after the cutting, such as to scrape it and repair it and beautify it, as he brings from the baraita further on; only that he interrupted it with the objection from the shofar that follows.",
+   "note": ""
+  },
+  "19:1:2:4": {
+   "he": "והתני שופר ומכשיריו דוחין את השבת לר\"א ומאי איכא מכמה מלאכות של מכשירין דשופר ומשני לאתויי נמי להביאו מחוץ לתחום וכמ\"ד תחומין דאורייתא:",
+   "h": "27dff53d",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "But is it not taught: \"the shofar and its preparations override Shabbat\" according to Rabbi Eliezer? And what is there of several labors of the preparations of the shofar? And he answers: to include also bringing it from outside the Shabbat boundary, and like the one who says the boundaries are of Torah law.",
+   "note": ""
+  },
+  "19:1:2:5": {
+   "he": "<b>ותני כן אין מגררין ולא מגרדין במגרדת ולא מפרכין.</b> כמו מפרכסין וכלומר דאשכחן גבי לולב וכן גבי שופר נמי מלאכות הרבה במכשיריהן כגון לגררן ולגרדן כדי להחליקו ולפרכסו ליפותו וכל אלו מלאכות הן:",
+   "h": "b29ac471",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And it is taught so: one does not scrape and does not scrape with a scraper and does not polish.</b> – Like \"beautify\"; that is, we find with the <i>lulav</i> and likewise with the shofar many labors in their preparations, such as to scrape them and to plane them in order to smooth them, and to polish them to beautify them; and all these are labors.",
+   "note": ""
+  },
+  "19:1:2:6": {
+   "he": "תני בשם ר\"א לולב וכו' ואמר ר' יונה עלה דהשתא סלקת מתניתא שמסויימת היא הברייתא דקתני בהדיא בשם ר\"א ולא כההיא דלעיל דקתני סתמא ועל כרחין הוה בעינן לאוקמא כר\"א וטפי ניחא הך ברייתא דקתני בהדיא כן:",
+   "h": "f174b957",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "It is taught in the name of Rabbi Eliezer: \"<i>lulav</i>,\" etc. And Rabbi Yonah said about it: now the baraita comes out clearly; that the baraita is specified, for it teaches explicitly in the name of Rabbi Eliezer; and not like that above, which teaches without specification, and perforce we needed to establish it like Rabbi Eliezer. And this baraita, which teaches so explicitly, is more fitting.",
+   "note": ""
+  },
+  "19:1:2:7": {
+   "he": "<b>תני מעשה היה.</b> ששכחו להביא איזמל מע\"ש והורה רבי כר\"א להביאו בשבת:",
+   "h": "204614a4",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>It is taught: there was an incident.</b> – That they forgot to bring a scalpel on the eve of Shabbat, and Rabbi ruled like Rabbi Eliezer to bring it on Shabbat.",
+   "note": ""
+  },
+  "19:1:2:8": {
+   "he": "<b>חבורה היתה מקשה.</b> היה קשה לבני החבורה מה ראה רבי וכו':",
+   "h": "ba7e7f2d",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>The group found it difficult.</b> – It was difficult for the members of the group: what did Rabbi see, etc.?",
+   "note": ""
+  },
+  "19:1:2:9": {
+   "he": "שאלנו את ר' יהודה הגוזר שהיה מל את התינוקות היאך היתה המעשה ואמר לנו במבוי שאינו מפולש היה ופריך והא בהדיא תנינן לקמן בפ\"ו דעירובין שהמבוי שלא נשתתפו בו אסור לטלטל מתוכו לבתים ומהבתים לתוכו והך מבוי שלא נשתתפו בו הוה שאם נשתתפו לא היה צריך הוראה להתיר:",
+   "h": "2640e5e8",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "We asked Rabbi Yehuda the circumciser, who would circumcise the children, how the incident was. And he told us: it was in an alley that is not open through. And he objects: but we explicitly learn further on in chapter six of Eruvin that [in] an alley in which they did not join in a partnership it is forbidden to move from it to the houses and from the houses into it; and this was an alley in which they did not join in a partnership, for if they had joined, a ruling to permit would not have been needed.",
+   "note": ""
+  },
+  "19:1:2:10": {
+   "he": "<b>אמר ר' אבהו קיימתיה.</b> להא דכך היה בתינוק ובאיזמל ששבתו בתוך המבוי וטלטלו האיזמל בהמבוי עצמו ולא ממנו להבית ופריך ואכתי ואינו אסור לטלטלו בכל המבוי וכן בעון קומי ר' יוסי דמי נימא דכמה דאת אמר בכלים ששבתו בכל החצר שמטלטלין אותן בכל החצר שאע\"פ שלא עירבו החצרות ואסור לטלטל מחצר לחצר מכל מקום באותו החצר ששבתו הכלים מותר לטלטל בכולה ולא גזרינן שמא יוציא אותן לחצר אחרת ואם נאמר ודכותה גבי מבוי שלא נשתתפו בו שמותר לטלטל הכלים ששבתו במבוי ואף בכל המבוי כולו:",
+   "h": "e79a15cc",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Abbahu said: I established it.</b> – That so it was: the child and the scalpel rested inside the alley, and they moved the scalpel in the alley itself, and not from it to the house. And he objects: but still, is it not forbidden to move it in the whole alley? And likewise they asked before Rabbi Yose: shall we say that just as you say with vessels that rested in the whole courtyard, that one moves them in the whole courtyard – that even though the courtyards did not make an <i>eruv</i>, and it is forbidden to move from courtyard to courtyard, nevertheless in that courtyard where the vessels rested it is permitted to move in all of it, and we do not decree lest he take them out to another courtyard – and if we say, likewise regarding an alley in which they did not join in a partnership, that it is permitted to move the vessels that rested in the alley, even in the whole alley?",
+   "note": ""
+  },
+  "19:1:3:1": {
+   "he": "<b>שאלון ליה.</b> והדר שאלו זה ממנו פעם אחרת. ולא השיבם כלום שכך היה מנהגו של ר' יוסי שלא אמר דבר אלא במקומו וכשהגיעו ללמוד מסכת עירובין אז פשט להן ואמר בשם רבי יוחנן כלים ששבתו במבוי וכו' ודכותה וכו' כלומר כדין כלים שבחצר כך דין כלים שבמבוי:",
+   "h": "edc8166a",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>They asked him.</b> – And they asked this from him again another time, and he did not answer them anything; for so was the custom of Rabbi Yose, that he did not say a thing except in its place. And when they came to learn tractate Eruvin, then he resolved [it] for them and said in the name of Rabbi Yoḥanan: vessels that rested in an alley, etc., and likewise, etc. That is, like the law of vessels in a courtyard, so is the law of vessels in an alley.",
+   "note": ""
+  },
+  "19:1:3:2": {
+   "he": "<b>רב אמר.</b> שבמבוי שלא נשתתפו בו אין מטלטלין אותן הכלים ששבתו בתוכו אלא בד' אמות שהחמירו בו לעשותו ככרמלית:",
+   "h": "3a256ae9",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rav said.</b> – That in an alley in which they did not join in a partnership, one moves the vessels that rested in it only within four cubits; for they were stringent with it to make it like a <i>karmelit</i>.",
+   "note": ""
+  },
+  "19:1:3:3": {
+   "he": "<b>רב כדעתיה ור' יוחנן כדעתיה.</b> כל חד וחד לשיטתיה אזיל דפליגי לקמן בעירובין ור' יוחנן דהוא אמר הקורה של המבוי מתרת היא אפי' בלא שיתוף לאותן הכלים ששבתו במבוי ולרב אין הקורה מתרת כלל בלא שיתוף:",
+   "h": "09685770",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rav according to his view and Rabbi Yoḥanan according to his view.</b> – Each one goes according to his reasoning; for they disagree further on in Eruvin. And Rabbi Yoḥanan, who says that the beam of the alley permits even without a partnership for those vessels that rested in the alley; and according to Rav the beam does not permit at all without a partnership.",
+   "note": ""
+  },
+  "19:1:3:4": {
+   "he": "<b>על דעתיה דר' יוחנן.</b> א\"כ לאיזה דבר משתתפין בכל המבוי:",
+   "h": "83aa7ec1",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>According to the view of Rabbi Yoḥanan.</b> – If so, for what thing does one join in a partnership in the whole alley?",
+   "note": ""
+  },
+  "19:1:3:5": {
+   "he": "<b>כדי לעשות כל הרשויות א'.</b> שיהא מותר לטלטל אף הכלים ששבתו בתוך הבתים להמבוי ומהמבוי להבתים:",
+   "h": "0e034a76",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>In order to make all the domains one.</b> – So that it should be permitted to move even the vessels that rested in the houses to the alley and from the alley to the houses.",
+   "note": ""
+  },
+  "19:1:4:1": {
+   "he": "<b>סכין של מילה.</b> שלא הביאו מע\"ש עושה לה חולה. מלשון מחול הוא כלומר מחיצה של הרבה בני אדם מכאן ומכאן כדרך שעומדין במחול ומביאה דרך מחיצה זו:",
+   "h": "be00a689",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>A knife of circumcision.</b> – That he did not bring on the eve of Shabbat: he makes a circle (<i>ḥolah</i>) for it. From the language of \"dance\" (<i>maḥol</i>); that is, a partition of many people on this side and on that side, in the way that they stand in a dance, and he brings it by way of this partition.",
+   "note": ""
+  },
+  "19:1:4:2": {
+   "he": "<b>ושאל לר' סימון.</b> אם להביא ע\"י מחיצה של בני אדם ושרא ליה כמו שקיבל מריב\"ל וחזר ושאל לרבי אמי ואסר ליה:",
+   "h": "36f27624",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And he asked Rabbi Simon.</b> – Whether to bring [it] by means of a partition of people, and he permitted it to him, as he received from Rabbi Yehoshua ben Levi. And he asked again Rabbi Ammi, and he forbade it to him.",
+   "note": ""
+  },
+  "19:1:4:3": {
+   "he": "<b>ואיקפד ר' סימון.</b> על בר מרינה ואמר ולא כן תני נשאל לחכם והתיר לו אלא ישאל לחכם אחר שמא יאסור לו ויבא לידי מחלוקת. אמר ר' יודן לא כך היה אלא הכין הוה עובדא שבתחלה שאל לר' אמי ואסרו ואח\"כ שאל לר' סימון והתיר ור' אמי הוא שהקפיד כהדא דתני וכו':",
+   "h": "1e51247c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And Rabbi Simon was angry.</b> – At Bar Marina, and said: is it not taught, \"[if] one asked a sage and he permitted to him, he should not ask another sage,\" lest he forbid it to him and it come to dispute? Rabbi Yudan said: it was not so; but so was the incident: at first he asked Rabbi Ammi and he forbade it, and afterwards he asked Rabbi Simon and he permitted [it]; and it was Rabbi Ammi who was angry, like what is taught, etc.",
+   "note": ""
+  },
+  "19:1:5:1": {
+   "he": "<b>אנשין.</b> שכחו את המפתח של בית המדרש הגדול ובאו ושאלו את ר' ירמיה ואמר להן כשתראו שטף של בני אדם הרבה. עובר תביאו המפתח דרך המחיצה של המחיל:",
+   "h": "550d97bc",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>People.</b> – They forgot the key of the great study house, and they came and asked Rabbi Yirmeyah. And he said to them: when you see a stream of many people passing, bring the key by way of the partition of the circle.",
+   "note": ""
+  },
+  "19:1:5:2": {
+   "he": "<b>חייליה דר' ירמיה.</b> שהתיר אפי' אומר להם שיעמדו כדי להביא שהרי שטף זה עובר היה וכשירצה להביא היה צריך לומר להם שיעמדו ויעשו כמחיצה וסייעתיה מהדא ברייתא כל חולה במחיצה בין נעשית לדעת בין שלא לדעת ה\"ז מחיצה:",
+   "h": "42d2038a",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>The strength of Rabbi Yirmeyah.</b> – That he permitted even to tell them to stand in order to bring [it]; for this stream was passing, and when he wanted to bring [it], he would need to tell them to stand and make a kind of partition. And he supported him from this baraita: \"every circle [of people] as a partition, whether made knowingly or not knowingly, is a partition.\"",
+   "note": ""
+  },
+  "19:1:6:1": {
+   "he": "<b>להביא דרך מנעלין.</b> כלומר דרך חצרות הנעולין ומזה לזה ור\"ש דאמר אחד גגות ואחד חצרות ואחד קרפיפות רשות אחת הן לכלים ששבתו בתוכן:",
+   "h": "65fbe242",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>To bring by way of locked [areas].</b> – That is, by way of locked courtyards, from one to another; and [according to] Rabbi Shimon, who said: roofs, courtyards and enclosures are all one domain for vessels that rested in them.",
+   "note": ""
+  },
+  "19:1:6:2": {
+   "he": "<b>ר' חיננא בר פפא.</b> לא רצה לסמוך לא על המחיצה של בני אדם בלבד ולא על דרך חצרות בלבד והורה לעשות מחיצה ולהביא דרך החצרות הנעולות:",
+   "h": "60361dbe",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Ḥinena bar Pappa.</b> – Did not want to rely either on the partition of people alone or on the way of courtyards alone, and ruled to make a partition and to bring [it] by way of the locked courtyards.",
+   "note": ""
+  },
+  "19:1:6:3": {
+   "he": "<b>למיגזר.</b> למול לרב שעשעה בריה ושכחו להביא האיזמל:",
+   "h": "d83b841b",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>To circumcise.</b> – To circumcise for Rav Sha'sha his son, and they forgot to bring the scalpel.",
+   "note": ""
+  },
+  "19:1:6:4": {
+   "he": "<b>ידחה למחר.</b> המילה וחזר ושאל לר' יצחק בר' אלעזר והשיב בדרך כעס מישחוק הקונדיטין הבשמים של היין כדי לשתות לא שכחתם ולהביא האיזמל של מילה שכחתם וידחה המילה למחר ולא רצו להתיר דרך מחיצה של בני אדם:",
+   "h": "3bf794d1",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>It shall be deferred to tomorrow.</b> – The circumcision. And he asked again Rabbi Yitzḥak son of Rabbi Elazar, and he answered in a way of anger: to grind the <i>conditon</i> – the spices of wine – in order to drink, you did not forget; and to bring the scalpel of circumcision you forgot? Let the circumcision be deferred to tomorrow. And they did not want to permit [it] by way of a partition of people.",
+   "note": ""
+  },
+  "19:1:7:1": {
+   "he": "<b>מתני' אמרה כן.</b> שאסור לעשות מחיצה של בני אדם כדי להביאו דהא דתנינן רבי אלעזר אומר וכו' וכלומר מהא דפליג רבי עקיבא ואוסר מביא ראיה שאם אומר את כן שמותר לכתחילה לעשות מחיל של בני אדם ולהביאו א\"כ אף הוא אינו מוצא לעשות חולה ומביאו בתמיה וכי אינו מוצא לעשות כן ואמאי לא קאמר רבי עקיבא לא שיביאו כך כדר\"א אלא יעשה מחיצה של בני אדם ויביאו אלא ודאי שאסור לעשות כן דכל מחיצה שנעשית לדעת לאו מחיצה היא:",
+   "h": "8e6f3e5f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>The Mishnah said so.</b> – That it is forbidden to make a partition of people in order to bring it. For what we learned, \"Rabbi Eliezer says,\" etc. – that is, from what Rabbi Akiva disagrees and forbids, he brings a proof: for if you say so, that it is permitted in the first place to make a circle of people and to bring it, then can he too not find [a way] to make a circle and bring it? In wonder. And can he not find [a way] to do so? And why does Rabbi Akiva not say: not that he should bring it so, like Rabbi Eliezer, but he should make a partition of people and bring it? Rather, certainly it is forbidden to do so; for any partition that is made knowingly is not a partition.",
+   "note": ""
+  },
+  "19:1:8:1": {
+   "he": "<b>שאלו להלל הזקן מה לעשות לעם וכו'.</b> סוגיא זו כתובה בריש פ\"ו דפסחים גבי הא דקאמר התם זו הלכה נעלמה מזקני בתירה פעם אחת חל ארבעה עשר להיות בשבת ולא היו יודעין אם פסח דוחה את השבת אם לאו אמרו יש כאן בבלי אחד והלל שמו ששימש את שמעי' ואבטליון יודע וכו' עד אע\"פ שהיה יושב ודורש להן כל היום כולו לא קיבלו ממנו עד שאמר להן יבא עלי כך שמעתי משמעיה ואבטליון כיון ששמע ממנו כן עמדו ומינו אותן נשיא עליהן כיון שמינו אותן נשיא עליהן התחיל מקנטרן בדברים ואומר מי גרם לכם לצורך לבבלי הזה לא על שלא שימשתם לשני גדולי הדור שמעיה ואבטליון שהיו יושבין אצליכם כיון שקינתרן בדברים נעלמה הלכה ממנו אמרו לו מה לעשות לעם ולא הביאו סכיניהם וכו':",
+   "h": "7ceb5422",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>They asked Hillel the Elder: what shall the people do, etc.?</b> – This discussion is written at the beginning of chapter six of Pesaḥim, regarding what it says there: \"This law was hidden from the elders of Beteira. Once the fourteenth fell on Shabbat, and they did not know whether the Passover offering overrides Shabbat or not. They said: there is here a Babylonian whose name is Hillel, who served Shemaiah and Avtalion; he knows,\" etc., up to: \"even though he sat and expounded to them the whole day, they did not accept [it] from him, until he said to them: may [evil] come upon me if I did not hear so from Shemaiah and Avtalion. When they heard so from him, they arose and appointed him Nasi over them. When they appointed him Nasi over them, he began to rebuke them with words and said: who caused you to need this Babylonian? Was it not that you did not serve the two great ones of the generation, Shemaiah and Avtalion, who were sitting near you? When he rebuked them with words, the law was hidden from him. They said to him: what shall the people do, who did not bring their knives?\" etc.",
+   "note": "The Passover offering had to be slaughtered on the 14th of Nisan in the Temple court, and it overrides Shabbat (Numbers 9:2–3). The story tells how the sons of Beteira, who led the Sanhedrin, did not know this law one year when the 14th fell on Shabbat. Hillel, a student of Shemaiah and Avtalion, proved it from Scripture and from tradition, and was appointed Nasi. When he could not remember how the knives were to be brought to the Temple, he said: \"leave it to Israel\". The people tucked the knives into the wool of the lambs and goats they were bringing as offerings. Hillel recognized the practice he had heard from his teachers."
+  },
+  "19:1:9:1": {
+   "he": "<b>כל תורה שאין לה בית אב.</b> שאינו מקובל איש מפי איש אינה תורה לסמוך עליה שהרי לא רצו לסמוך על כל הראיות והוכחות שדרש להם עד שאמר כך שמעתי משמעיה ואבטליון:",
+   "h": "a263c043",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Any Torah that has no \"house of the father\".</b> – That is not received from person to person: it is not Torah to rely on. For they did not want to rely on all the proofs and demonstrations that he expounded to them, until he said \"so I heard from Shemaiah and Avtalion.\"",
+   "note": ""
+  },
+  "19:1:9:2": {
+   "he": "<b>תמן תנינן.</b> בפ\"ב דפרה רכב עליה וכו' פסולה שכל דבר שהוא לצורכו נפסלה מחמת עבודה שעבד בה וקתני בסיפא אבל קשרה במוסירה וכו' כשירה זה הכלל כל שהוא לצורכה כשירה לצורך אחר פסולה:",
+   "h": "af1ca3d2",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – In chapter two of Parah: \"[if] he rode on it,\" etc., \"it is disqualified\"; for anything that is for his [own] need, it is disqualified because of the work that he worked with it. And it teaches in the last clause: \"but [if] he tied it with its halter,\" etc., \"it is fit. This is the principle: whatever is for its [own] need, it is fit; for another need, it is disqualified.\"",
+   "note": "The red heifer had to be one \"upon which no yoke has come\" (Numbers 19:2). Any work done with it disqualified it for the purification ritual (Mishnah Parah 2:3). The Mishnah distinguishes: what is done for the heifer's own sake, such as tying it so that it does not run away, does not count as work. What is done for another purpose, such as riding on it, disqualifies it. The ash of this heifer, burned on the Mount of Olives, was the basis of the purity system of the Mikdash."
+  },
+  "19:1:9:3": {
+   "he": "<b>הדא ילפא מההיא.</b> ההיא דפרה ילפא מן ההיא דלעיל וההיא דלעיל ילפא מן הדא דפרה כדמפרש ואזיל:",
+   "h": "d732f151",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>This learns from that.</b> – That [law] of the heifer learns from that above, and that above learns from this of the heifer, as he goes on explaining.",
+   "note": ""
+  },
+  "19:1:9:4": {
+   "he": "<b>הדא ילפא מההיא שאם תלה בה.</b> בפרה הסכין לשחטה כשירה כדאמרינן גבי פסח מי שפסחו טלה היה תוחבה בגיזתה ואין כאן עבודה בקדשים וילפינן נמי לגבי פרה דכה\"ג לאו עבודה הוא והרי זה בכלל לצורכה. וההיא דלעיל ילפינן בה מפרה שכל עבודה שהיא לשם צורך הקדשים אינה עבודה וכעין דתנינן שם עשה לה סנדל בשביל שלא תחליק או שפורס טליתו עליה מפני הזבובים כשרה וה\"ה לכל הקדשים אע\"פ שאין זה אלא לצורכן כשהן עדיין חיים ולא לשם שחיטתן אינה עבודה הוא:",
+   "h": "73a0c43a",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>This learns from that: that if he hung on it.</b> – On the heifer the knife to slaughter it, it is fit; as we say regarding the Passover offering: one whose Passover offering was a lamb would stick it in its wool, and there is here no work with holy things. And we also learn regarding the heifer that in such a case it is not work, and this is included in \"for its need.\" And that above we learn from the heifer: that any work that is for the sake of the need of the holy things is not work; and like what we learned there: \"[if] he made a sandal for it so that it should not slip, or spread his cloak on it because of the flies, it is fit.\" And the same applies to all holy things: even though this is only for their need while they are still alive, and not for the sake of their slaughter, it is not work.",
+   "note": "Hillel's solution was for each owner to tuck the knife into the fleece of his lamb or between the horns of his goat. The animal then carried it to the Temple, and the owner himself did not carry it on Shabbat. The Gemara asks whether this counts as forbidden \"work\" with a consecrated animal. It answers from the law of the red heifer: whatever is done for the sake of the holy animal itself is not work. A sandal against slipping or a cloak against flies does not disqualify the heifer. Likewise the knife that is needed for the slaughter of the offering does not desecrate it."
+  },
+  "19:1:9:5": {
+   "he": "<b>והלא א\"א לשני שבועות.</b> שמיטות שעברו ולא יהא חל י\"ד ניסן להיות בשבת והיאך נעלמה מהן הלכה זו אלא מן השמים היה כך כדי ליתן גדולה להלל:",
+   "h": "da18e907",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>But is it not impossible for two septennial cycles?</b> – Sabbatical cycles that passed, that the fourteenth of Nisan should not fall on Shabbat; and how was this law hidden from them? Rather, it was so from Heaven, in order to give greatness to Hillel.",
+   "note": ""
+  },
+  "19:1:10:1": {
+   "he": "<b>תני ר\"א אומר כשם וכו'.</b> כדתנינן לפליגתא דר\"א ור\"ע בפ\"ו דפסחים והאי הוא ג\"כ בתוספתא ריש פ\"ה דפסחים:",
+   "h": "3d550b5a",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>It is taught: Rabbi Eliezer says: just as, etc.</b> – As we learned the dispute of Rabbi Eliezer and Rabbi Akiva in chapter six of Pesaḥim; and this is also in the Tosefta at the beginning of chapter five of Pesaḥim.",
+   "note": ""
+  },
+  "19:1:10:2": {
+   "he": "<b>כך מכשירי שחיטה.</b> כגון להביא סכין וכיוצא בו אימורי צבור יוכיחו אימורין של קרבנות הצבור שהקטרתן דוחה את השבת מה לי וכו' וכלו' שהן מכשירי קרבן לגמור מצותו ומה לי הדבר שהוא מכשיריו לפני שחיטה:",
+   "h": "1f9f8bb0",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>So the preparations of slaughter.</b> – Such as bringing a knife and the like. \"The sacrificial parts of the public [offerings] will prove [it]\": the sacrificial parts of the public offerings, whose burning overrides Shabbat. \"What is [the difference] to me,\" etc. That is, these are preparations of the offering, to complete its commandment; and what is [the difference] to me [with] the thing that is its preparation before the slaughter?",
+   "note": "The public offerings of Shabbat, the two daily lambs and the two additional lambs, were brought in the Temple on Shabbat itself (Numbers 28:9–10). Their fats and sacrificial parts were burned on the outer altar even after the slaughter and the sprinkling. Rabbi Eliezer argues from this: if the last stages of the service override Shabbat, so should the stages before the slaughter, such as bringing the knife. Rabbi Akiva disagrees. Whatever could have been done before Shabbat does not override it. The dispute concerns the boundaries between the Temple service and the prohibition of labor."
+  },
+  "19:1:10:3": {
+   "he": "אמר לו ר\"ע וכו' ועוד שמא ימצא הזבח פסול בשחיטה או כיוצא בה ונמצא דוחה הוא בהמכשירין שלפניה בחנם שאין כאן שחיטה כלל הכי תנינן בתוספתא התם והשתא קאמר הש\"ס גבי תינוק מה אית לך למיחש ואמאי פליג ר\"ע הכא במכשירי מילה:",
+   "h": "5731dd38",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Rabbi Akiva said to him, etc.: \"and further, perhaps the sacrifice will be found unfit by the slaughter,\" or the like, \"and it turns out that he overrides [Shabbat] with the preparations before it in vain, for there is here no slaughter at all.\" So we learn in the Tosefta there. And now the Talmud says: regarding a child, what do you have to be concerned about? And why does Rabbi Akiva disagree here regarding the preparations of circumcision?",
+   "note": ""
+  },
+  "19:1:11:1": {
+   "he": "<b>שמא יחלה.</b> התינוק ואינו יכול למולו ונמצא דוחה שבת במכשירין בלא מילה:",
+   "h": "d6d44306",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Perhaps he will become sick.</b> – The child, and he cannot circumcise him; and it turns out that he overrides Shabbat with the preparations without circumcision.",
+   "note": ""
+  },
+  "19:1:11:2": {
+   "he": "<b>התיבון.</b> לר\"ע הרי מזבח שנפל בשבת וקיי\"ל מזבח שנפגם כל הזבחים שנזבחו פסולין להקריבן וא\"כ היאך קרבן צבור דוחה שבת שמא יפול המזבח א\"נ על הא דקאמר ר\"ע שאי אפשר לעשות מע\"ש דוחה את השבת ושאיפשר אינה דוחה קאי א\"כ אמור מעתה שאם נפל המזבח בשבת ידחה את השבת והרי אינו ראוי לבנותו בשבת ומע\"ש עדיין קיים הוה ומשני דמ\"מ מין מזבח ראוי לבנות מאתמול והלכך אם נפל בשבת אינו דוחה את השבת לעולם:",
+   "h": "76852e3e",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>They objected.</b> – To Rabbi Akiva: but [what of] the altar that fell on Shabbat? And we hold: an altar that was damaged, all the sacrifices that were slaughtered are disqualified for offering. And if so, how does the public offering override Shabbat? Perhaps the altar will fall. Alternatively, it refers to what Rabbi Akiva says, that what cannot be done on the eve of Shabbat overrides Shabbat, and what can does not override. If so, say from now that if the altar fell on Shabbat, it should override Shabbat [to rebuild it]; for it was not fit to build it on Shabbat, and on the eve of Shabbat it was still standing. And he answers: nevertheless, the kind \"altar\" was fit to build yesterday; and therefore, if it fell on Shabbat, it never overrides Shabbat.",
+   "note": "The outer altar in the Temple court was built of whole, unhewn stones and plastered twice a year (Mishnah Middot 3:4). If the altar was damaged, the offerings slaughtered for it could no longer be brought (Bavli Zevachim 59a). The objection to Rabbi Akiva is: if the altar collapsed on Shabbat, would its rebuilding override Shabbat, since it could not have been done before? The answer is that \"building an altar\" as such could have been done before Shabbat, so it never overrides Shabbat. The Temple service had to wait until after Shabbat."
+  },
+  "19:1:11:3": {
+   "he": "<b>הגע עצמך שנולדה לו יבלת.</b> בשבת הרי אינו ראוי לחתכו בשבת ומע\"ש עדיין לא היה בו והא רבי עקיבא קאמר התם דחתיכת יבלתו אינו דוחה את השבת ומשמע אפילו נולדה לו היום ומשני דמ\"מ מין יבלת בעלמא ראוי ליחתך מאתמול והלכך לעולם אינו דוחה את השבת:",
+   "h": "3e440d1a",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Consider: if a wart grew on him.</b> – On Shabbat, it is not fit to cut it on Shabbat, and on the eve of Shabbat it was not yet on him. And Rabbi Akiva says there that cutting his wart does not override Shabbat, and it implies even [if] it grew on him today. And he answers: nevertheless, the kind \"wart\" in general was fit to be cut yesterday; and therefore it never overrides Shabbat.",
+   "note": ""
+  },
+  "19:1:11:4": {
+   "he": "<b>הגע עצמך שחל יום שביעי שלו להיות בארבעה עשר בשבת.</b> כצ\"ל וכך הוא בפסחים שם לקמן ואמאי קאמר ר\"ע התם שאין הזאה דוחה שבת לעולם הרי לא היה אפשר להזות עליו מאתמול ומשני דמ\"מ מין הזיה בעלמא ראויה היא להזות מאתמול והלכך לעולם לא דוחה את השבת:",
+   "h": "0f88e1e7",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>Consider: if his seventh day fell on the fourteenth, on Shabbat.</b> – So it should read, and so it is in Pesaḥim there further on. And why does Rabbi Akiva say there that sprinkling never overrides Shabbat? For it was not possible to sprinkle on him yesterday. And he answers: nevertheless, the kind \"sprinkling\" in general is fit to sprinkle yesterday; and therefore it never overrides Shabbat.",
+   "note": "Someone defiled by a corpse needed sprinkling with the red heifer water on the third and seventh day before he could offer the Passover sacrifice (Numbers 19:19; 9:6–10). If his seventh day fell on the 14th of Nisan and that day was Shabbat, he could not be sprinkled, and so he missed the Passover offering. According to Rabbi Akiva the sprinkling does not override Shabbat, even though it could not have been done the day before. \"Sprinkling\" in general could have been done on a weekday. Such a person had to bring the Second Passover a month later (Numbers 9:10–11)."
+  },
+  "19:2:1:1": {
+   "he": "מתני' <b>עושין כ\"צ מילה בשבת.</b> כ\"צ מילה לאתויי הא דכל זמן שהוא עוסק במילה בשבת חוזר לתקן את הציצין אע\"פ שאינן מעכבין ואם פורש חוזר על הציצין המעכבין את המילה שאינה כשירה אלא א\"כ חותכין אותן כגון בשר החופה את רוב המילה כדתנן בסוף פירקין ועל ציצין שאינן מעכבין אינו חוזר:",
+   "h": "1d3449fd",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One does all the needs of circumcision on Shabbat.</b> – \"All the needs of circumcision\" is to include that as long as he is occupied with the circumcision on Shabbat, he goes back to repair the shreds, even though they do not invalidate. And if he withdrew, he goes back over the shreds that invalidate the circumcision, which is not valid unless they cut them, such as flesh that covers most of the circumcision, as we learned at the end of our chapter. And over shreds that do not invalidate he does not go back.",
+   "note": ""
+  },
+  "19:2:1:2": {
+   "he": "<b>מוהלין.</b> חותכין את הערלה ופורעין את העור המכסה את ראש הגיד כדי לגלות העטרה ומוצצין את הדם ואע\"פ שהוא כמפרק את הדם מחיבורו ע\"י המציצה:",
+   "h": "c01b7bf3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One circumcises.</b> – Cuts the foreskin; and uncovers the skin that covers the head of the organ in order to reveal the corona; and sucks the blood, even though it is like detaching the blood from its attachment by means of the sucking.",
+   "note": ""
+  },
+  "19:2:1:3": {
+   "he": "<b>ונותן עליה אספלנית.</b> התחבושת ומפזר עליה את הכמון והוא כמין האבק שעושין גם משארי דברים:",
+   "h": "44edbd13",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And puts a plaster on it.</b> – The dressing; and scatters cumin on it, and it is like a kind of powder that they make also of other things.",
+   "note": ""
+  },
+  "19:2:1:4": {
+   "he": "<b>לועס בשיניו.</b> כדי לעשות בשנוי דכל מה דאפשר לשנות משנינן:",
+   "h": "8dc4a273",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He chews with his teeth.</b> – In order to do [it] with a change; for whatever can be changed we change.",
+   "note": ""
+  },
+  "19:2:1:5": {
+   "he": "<b>אם לא טרף יין ושמן מע\"ש.</b> לרפא את המילה ינתן זה בעצמו וזה בעצמו שזהו ג\"כ על ידי שינוי חלוק היא כעין כיס מחתיכת הבגד נקובה ומכניסין את המילה בהנקב כדי שלא יחזור העור ויכסה את העטרה ובשבת כורך עליה סמרטוט אחד:",
+   "h": "5c4c3512",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If he did not beat wine and oil on the eve of Shabbat.</b> – To heal the circumcision: this is put by itself and that by itself; for this too is by means of a change. A \"shirt\" is like a kind of pouch of a piece of cloth with a hole, and they insert the circumcision into the hole, so that the skin should not return and cover the corona. And on Shabbat he wraps one rag on it.",
+   "note": ""
+  },
+  "19:2:1:6": {
+   "he": "<b>אם לא התקין.</b> זה מע\"ש כורך על אצבעו שזהו דרך מלבוש ולשנות ההוצאה ומביא אפי' מחצר אחרת שלא עירבה עם אותו החצר:",
+   "h": "2adc0e09",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If he did not prepare.</b> – This on the eve of Shabbat, he wraps [it] on his finger; for this is a way of wearing and to change the carrying out. And he brings [it] even from another courtyard that did not make an <i>eruv</i> with that courtyard.",
+   "note": ""
+  },
+  "19:2:2:1": {
+   "he": "גמ' <b>המול ימול.</b> מכאן לגזרת הכתוב לשתי מילות וכו' וגרסינן להא בפ' הערל בהלכה א' עד כדון. זו דברי ר\"ע דדריש כל לשונות הכפולים במקרא לרבות הן:",
+   "h": "96e9f51f",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>\"He shall surely be circumcised\" (<i>himmol yimmol</i>).</b> – From here [we learn] the decree of Scripture for two circumcisions, etc. And we read this in the chapter \"The uncircumcised,\" in halakhah one, up to \"so far.\" These are the words of Rabbi Akiva, who expounds all doubled expressions in Scripture to include.",
+   "note": ""
+  },
+  "19:2:2:2": {
+   "he": "<b>כר' ישמעאל.</b> אבל לר' ישמעאל דהוא אמר לשונות כפולין הן והתורה דברה כדרכה:",
+   "h": "26514843",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like Rabbi Yishmael.</b> – But according to Rabbi Yishmael, who says they are doubled expressions and the Torah spoke in its way.",
+   "note": ""
+  },
+  "19:2:2:3": {
+   "he": "<b>כך הוא שם.</b> כלומר וכדרך לשון בני אדם וכדחשיב ואזיל הלוך הלכת וכו' מנין לו לפריעה ולציצין שנשתיירו:",
+   "h": "73b87009",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So it is there.</b> – That is, and in the way of the language of people; and as he goes on listing: \"you went, you have gone,\" etc. From where [does he learn] uncovering and the shreds that remained?",
+   "note": ""
+  },
+  "19:2:2:4": {
+   "he": "<b>למולות.</b> לשון ריבוי הוא מכאן לשני מילות וכו':",
+   "h": "350c28d9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Circumcisions\" (<i>la-mulot</i>).</b> – It is a plural expression; from here, for two circumcisions, etc.",
+   "note": ""
+  },
+  "19:2:2:5": {
+   "he": "<b>כשהוא מהול.</b> ודריש המול שהוא כבר מהול ימול פעם שנית שצריך להטיף וכו'. ופליג אדרשה דלעיל וס\"ל לא ניתנה פריעת מילה לאברהם אבינו:",
+   "h": "9518a5d7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he is circumcised.</b> – And he expounds \"<i>himmol</i>\": one who is already circumcised \"shall be circumcised\" a second time, that one must draw [a drop of blood], etc. And he disagrees with the exposition above and holds that uncovering in circumcision was not given to Abraham our father.",
+   "note": ""
+  },
+  "19:2:2:6": {
+   "he": "<b>מכאן לישראל ערל שלא ימול.</b> דריש ביה המל הוא ימול ואצ\"ל עכו\"ם ערל. וכלומר אע\"ג דנימול הוא כערל דמי שאין הערלה קרויה אלא על שם העכו\"ם כדאמרינן פ\"ג דנדרים:",
+   "h": "2d5565c5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From here, that an uncircumcised Israelite should not circumcise.</b> – He expounds about it: \"one who is circumcised shall circumcise\"; and it is not necessary to say an uncircumcised idolater. That is, even though he is circumcised, he is like uncircumcised; for \"foreskin\" is called only by the name of the idolaters, as we say in chapter three of Nedarim.",
+   "note": ""
+  },
+  "19:2:2:7": {
+   "he": "<b>כל שכיוצא בך.</b> שהוא בן ברית:",
+   "h": "f67ba731",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whoever is like you.</b> – Who is a member of the covenant.",
+   "note": ""
+  },
+  "19:2:3:1": {
+   "he": "<b>מפני שמתכוין לשם הר גריזים.</b> שהיה להם דמות יונה שמצאן שם והיו עובדין אותה:",
+   "h": "30a8d1f5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because he intends for the sake of Mount Gerizim.</b> – For they had the image of a dove that they found there, and they would worship it.",
+   "note": ""
+  },
+  "19:2:4:1": {
+   "he": "<b>שלא יבא לידי סכנה.</b> שיעשה כרות שפכה:",
+   "h": "c47e48cf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So that he should not come to danger.</b> – That he should make [him] one with a severed organ.",
+   "note": ""
+  },
+  "19:2:4:2": {
+   "he": "<b>בימי בן כוזיבא.</b> בכרך ביתר שמשכום עכו\"ם באונס וגברה יד בן כוזיבא ונצחום ומלך על ישראל שתי שנים ומחצה וחזרו ומלו בימי וחסר כאן וכצ\"ל ואומר את בריתי הפר לרבות המשיך וסיומא דדברי רבי יוסי הוא וכך הוא בתוספתא פרק י\"ז:",
+   "h": "ebe7268d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the days of Ben Koziba.</b> – In the city of Beitar, that the idolaters drew [their foreskins] by force; and the hand of Ben Koziba prevailed and defeated them, and he reigned over Israel two and a half years. And they circumcised again in the days of... and here it is missing, and so it should read: \"and it says, 'he has broken My covenant' (Genesis 17:14), to include one who draws [his foreskin].\" And it is the conclusion of the words of Rabbi Yose, and so it is in the Tosefta, chapter seventeen.",
+   "note": ""
+  },
+  "19:2:4:3": {
+   "he": "<b>שנולד מהול וכו'.</b> תוספתא שם וכן הא דלקמן:",
+   "h": "75ba6b14",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That was born circumcised, etc.</b> – Tosefta there, and likewise what follows.",
+   "note": ""
+  },
+  "19:2:4:4": {
+   "he": "<b>שהיא ערלה כבושה.</b> טמונה שהעור דבק עם הבשר:",
+   "h": "93dc363a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For it is a suppressed foreskin.</b> – Hidden, that the skin is attached to the flesh.",
+   "note": ""
+  },
+  "19:2:4:5": {
+   "he": "<b>הלכה כדברי התלמיד.</b> כרבי שמעון בן אלעזר דאלו לרבי יהודה פליגי בית שמאי ובית הלל בנולד כשהוא מהול כדקתני בהברייתא:",
+   "h": "9dc0c078",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The law is like the words of the student.</b> – Like Rabbi Shimon ben Elazar; for according to Rabbi Yehuda, Beit Shammai and Beit Hillel disagree about one born circumcised, as is taught in the baraita.",
+   "note": ""
+  },
+  "19:2:4:6": {
+   "he": "<b>אתי עובדא קמי דרב בשבת.</b> ואמר מן הא דתנינן מפני שהיא ערלה כבושה ולא קתני מפני שספק ערלה כבושה. א\"כ שמע מינה דערל ברור הוא ומחללין עליו את השבת:",
+   "h": "e11f992a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>An incident came before Rav on Shabbat.</b> – And he said: from what we learned, \"because it is a suppressed foreskin,\" and it does not teach \"because it is perhaps a suppressed foreskin\" – if so, learn from it that he is certainly uncircumcised, and one desecrates Shabbat for him.",
+   "note": ""
+  },
+  "19:2:4:7": {
+   "he": "<b>ר' אבהו אמר.</b> דלחומרא אמרינן ערלה כבישה היא ובחול צריך להטיף ממנו דם ברית. אבל אין דוחין עליו את השבת:",
+   "h": "6dd97b13",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Abbahu said.</b> – That for stringency we say it is a suppressed foreskin, and on a weekday one must draw from him the blood of the covenant; but one does not override Shabbat for him.",
+   "note": ""
+  },
+  "19:2:4:8": {
+   "he": "<b>אתיליד ליה חד בר כן.</b> נולד כשהוא מהול והוי ממסמיס ביה להטיף ממנו דם ברית ונסתכן ומית:",
+   "h": "8cb72ce6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A son like this was born to him.</b> – He was born circumcised, and he was feeling him in order to draw from him the blood of the covenant, and he was endangered and died.",
+   "note": ""
+  },
+  "19:2:4:9": {
+   "he": "ר' אבין אמר שלא מת ע\"י כך אלא שנעשה כרות שפכה שחתך בגיד מהעטרה ולמעלה ונתענה עליו שימות לפי שאינו ראוי לבא בקהל:",
+   "h": "490c2d54",
+   "temple": "",
+   "note_required": false,
+   "en": "Rabbi Avin said that he did not die through this, but that he became one with a severed organ, for he cut in the organ from the corona upward; and he fasted for him that he should die, because he is not fit to enter the congregation.",
+   "note": ""
+  },
+  "19:2:5:1": {
+   "he": "<b>נתערבו מלמטן.</b> אמתני' קאי אם לא טרף יין ושמן וכו' ובעי אם נתערבו מלמטה מע\"ש אלא שלמעלה אינן מעורבין היטב מהו לחזור ולערות עליהן מלמעלן כלומר שיחזור ויערה מה שהוא למעלה למטה ולמטה למעלה כדי שיתערבו יפה יפה הואיל והיו מעורבין קצת מע\"ש ולא איפשוטא:",
+   "h": "8fc4c692",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They were mixed below.</b> – It refers to the Mishnah, \"if he did not beat wine and oil,\" etc. And he asks: if they were mixed below on the eve of Shabbat, but above they are not mixed well, what is [the law] regarding pouring them again from above? That is, that he should pour again what is above to below and below to above, so that they should mix very well, since they were mixed somewhat on the eve of Shabbat. And it was not resolved.",
+   "note": ""
+  },
+  "19:3:1:1": {
+   "he": "מתני' <b>מרחיצין את הקטן וכו' ומזלפין.</b> כלומר דמפרש להא דאמרו מרחיצין לאו כדרכו הוא אלא מזלפין עליו וביד אבל לא בכלי אפי' לזלף. ור\"א בן עזריה פליג ואמר מרחיצין אותו כדרכו במקום שדרכן להרחיץ את הקטן ואפי' ביום השלישי שחל להיות בשבת וכו' והלכה כר\"א בן עזריה וכדפרישית לעיל בפ' ר\"ע דמרחיצין את הקטן בין לפני מילה. והיינו בחמין שהוחמו מע\"ש ולאחר המילה. וכן אם השלישי הוא בשבת מרחיצין אותו בין רחיצת כל גופו. ובין רחיצת המילה הכל לפי הצורך. ובין בחמין שהוחמו מע\"ש ובין שהוחמו בשבת:",
+   "h": "99a62a13",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One may bathe the child, etc., and sprinkle.</b> – That is, he explains that what they said, \"one may bathe,\" is not in its usual way, but one sprinkles on him, and by hand, but not with a vessel, even to sprinkle. And Rabbi Elazar ben Azariah disagrees and says: one may bathe him in his usual way, in a place where it is their way to bathe the child, and even on the third day that falls on Shabbat, etc. And the law is like Rabbi Elazar ben Azariah; and as I explained above in the chapter \"Rabbi Akiva,\" that one may bathe the child both before the circumcision – and that is with hot water that was heated on the eve of Shabbat – and after the circumcision. And likewise, if the third [day] is on Shabbat, one may bathe him, both the bathing of his whole body and the bathing of the circumcision, all according to the need, and both with hot water that was heated on the eve of Shabbat and that was heated on Shabbat.",
+   "note": ""
+  },
+  "19:3:1:2": {
+   "he": "<b>ספק שהוא ספק אם הוא בן ט' חדשים או בן ח'.</b> וכן אם נולד בין השמשות וספק אם שמיני שלו בשבת או לא וכן אנדרוגינוס שהוא חדש זכר וחדש נקיבה אין מחללין עליו את השבת:",
+   "h": "1879bc29",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A doubtful one, that it is doubtful whether he is nine months or eight.</b> – And likewise if he was born at twilight and it is doubtful whether his eighth [day] is on Shabbat or not; and likewise an <i>androginos</i>, who is half male and half female: one does not desecrate Shabbat for him.",
+   "note": ""
+  },
+  "19:3:1:3": {
+   "he": "<b>ורבי יהודה מתיר באנדרוגינוס.</b> דקסבר מדכתיב כל זכר מרבינן אנדרוגינוס ואין הלכה כר' יהודה דכתיב ערל זכר משמע שהוא כלו ערל זכר ופרט לזה שחציו נקיבה:",
+   "h": "0fec695c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi Yehuda permits with an <i>androginos</i>.</b> – For he holds: since it is written \"every male\" (Genesis 17:10), we include an <i>androginos</i>. And the law is not like Rabbi Yehuda; for it is written \"an uncircumcised male\" (Genesis 17:14), which implies that he is entirely an uncircumcised male, and to exclude this one who is half female.",
+   "note": ""
+  },
+  "19:3:2:1": {
+   "he": "גמ' <b>אנן תנינן מרחיצין את הקטן וכו'.</b> גרסינן לכל הא עד לית כאן אלא מותר לעיל בפ' ר\"ע בסוף הלכה ג' ושם פירשתי:",
+   "h": "6952071e",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>We learned: one may bathe the child, etc.</b> – We read all this, up to \"there is no [exempt] here but permitted,\" above in the chapter \"Rabbi Akiva,\" at the end of halakhah three; and there I explained [it].",
+   "note": ""
+  },
+  "19:3:4:1": {
+   "he": "<b>ספק ואנדרוגינו' וכו' תמן תנינן.</b> בריש חגיגה:",
+   "h": "2f143d5e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A doubtful one and an <i>androginos</i>, etc.: there we learned.</b> – At the beginning of Ḥagigah.",
+   "note": ""
+  },
+  "19:3:5:1": {
+   "he": "<b>מה אמר בה רבי יהודה.</b> אם פליג נמי התם גבי ראיה ומחייבו לאנדרוגינוס כמו דמחשיב ליה זכר לענין מילה:",
+   "h": "4f9b6e75",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What does Rabbi Yehuda say about it?</b> – Whether he also disagrees there regarding the appearance [in the Temple] and makes an <i>androginos</i> liable, as he considers him male regarding circumcision.",
+   "note": ""
+  },
+  "19:3:5:2": {
+   "he": "<b>נישמעינה.</b> לזה מן הדא ברייתא דתני בשם ר' יהודה אף הסומא פטור מן הראיה ולית בר נש אמר אף אלא דמודה הוא על קדמיתא דתנינן במתני' להני דפטורין מן הראייה וקאמר אף הסומא ופריך אי הכי מיחלפא שיטתיה דר' יהודה דתמן הוא אמר פרט דמודה היא לתנא דמתני' דהתם דדריש מזכורך פרט לאנדרוגינוס והכא גבי מילה אמר זכר לרבית אנדרוגינוס:",
+   "h": "4a00e999",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us hear it.</b> – This from this baraita, which is taught in the name of Rabbi Yehuda: \"also the blind is exempt from the appearance.\" And no person says \"also\" unless he agrees with the first; for we learned in the Mishnah those who are exempt from the appearance, and he says \"also the blind.\" And he objects: if so, the view of Rabbi Yehuda is reversed. For there he says \"to exclude,\" for he agrees with the Tanna of the Mishnah there, who expounds \"your males\" (Deuteronomy 16:16) to exclude an <i>androginos</i>; and here, regarding circumcision, he says \"male\" to include an <i>androginos</i>.",
+   "note": ""
+  },
+  "19:3:5:3": {
+   "he": "<b>ר' יהודה ורבנן מקרא אחד דרשו.</b> כלומר דגבי מילה היינו טעמיה דתרוייהו מקרא אחד דרשי אלא דרבנן נקטי לרישיה דקרא בדוקא וסיפיה לדרשא. ור' יהודה נקט איפכא כדמפרש ואזיל:",
+   "h": "aa07cb04",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yehuda and the Rabbis expounded one verse.</b> – That is, regarding circumcision this is the reason of both of them: they expound one verse, only that the Rabbis take the beginning of the verse specifically and its end for exposition, and Rabbi Yehuda takes the reverse, as he goes on explaining.",
+   "note": ""
+  },
+  "19:3:5:4": {
+   "he": "<b>ר' יהודה דריש זכר.</b> דכתיב וערל זכר אשר לא ימול וגו'. ולרבנן אי הוה כתי' ערל סגי ומה ת\"ל זכר עד שיהא כולו זכר ולר' יהודה אי הוה כתב זכר סגי ומה ת\"ל ערל ואפי' מקצת ערל:",
+   "h": "3cf89570",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yehuda expounds \"male\".</b> – For it is written \"and an uncircumcised male who will not be circumcised,\" etc. (Genesis 17:14). And according to the Rabbis, if it had written \"uncircumcised\" it would suffice; and why does the verse say \"male\"? Until he is entirely male. And according to Rabbi Yehuda, if it had written \"male\" it would suffice; and why does the verse say \"uncircumcised\"? Even partly uncircumcised.",
+   "note": ""
+  },
+  "19:3:5:5": {
+   "he": "ברם הכא גבי ראיה דכתיב כל זכורך ולא כתיב כל זכר אלא פרט לאנדרוגינוס לכ\"ע:",
+   "h": "7bc85293",
+   "temple": "",
+   "note_required": false,
+   "en": "But here, regarding the appearance, where it is written \"all your males\" (Deuteronomy 16:16) and not written \"every male,\" it is to exclude an <i>androginos</i>, according to everyone.",
+   "note": ""
+  },
+  "19:4:1:1": {
+   "he": "מתני' <b>מי שהיו לו שני תינוקות אחד למול ערב שבת וכו'.</b> נוסחא דהכא היא עיקרית וה\"פ שאם היו לו שני תינוקות אחד למולו בע\"ש ואחד למולו בשבת ושכח ומל את של שבת בע\"ש ואת של ע\"ש בשבת בזה לד\"ה חייב שהרי לא נתנה שבת לדחות אצלו שזה התינוק של שבת כבר מלו מאתמול. והלכך אף ר' יהושע מודה שחייב אבל אם היו לו למול לאחד לאחר שבת ולאחד בשבת ושכח ומל את של אחר השבת בשבת בזה הוא שנחלקו דר\"א מחייב שהרי זה לא עשה מצוה שמל זה התינוק בשבת ועדיין לא הגיע זמנו למול. ור' יהושע פוטר דאע\"ג דבהאי של אחר השבת לא עביד מצוה מ\"מ מכיון שיש לו אחד למולו בשבת טרוד הוא בו ובמצותו. והרי נתלה שבת לדחות אצלו והואיל וזמנו בהול אינו מדקדק ופטור ודוקא בכה\"ג דהיה לו מיהת אחד למולו בשבת. אבל אם לא היה לו אחד מהן למולו בשבת ושכח ומל בשבת את מי שאינו ראוי למולו בשבת חייב אף לר' יהושע. והיינו טעמיה דר' יהושע דמוד' הוא ברישא ובגוונא דפרישית לפי שלא ניתנה שבת לדחות אצלו:",
+   "h": "00fbb6e7",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One who had two children, one to circumcise on the eve of Shabbat, etc.</b> – The version here is the main one, and this is the explanation: that if he had two children, one to circumcise on the eve of Shabbat and one to circumcise on Shabbat, and he forgot and circumcised the one of Shabbat on the eve of Shabbat and the one of the eve of Shabbat on Shabbat – in this according to everyone he is liable. For Shabbat was not given to be overridden for him, for this child of Shabbat he already circumcised yesterday; and therefore even Rabbi Yehoshua agrees that he is liable. But if he had to circumcise one after Shabbat and one on Shabbat, and he forgot and circumcised the one of after Shabbat on Shabbat – in this they disagreed. For Rabbi Eliezer makes [him] liable, for this one did not do a commandment in that he circumcised this child on Shabbat, and his time to circumcise had not yet come. And Rabbi Yehoshua exempts; for even though with this one of after Shabbat he did not do a commandment, nevertheless, since he has one to circumcise on Shabbat, he is occupied with him and with his commandment, and Shabbat was given to be overridden for him. And since his time is pressing, he is not exact, and he is exempt. And specifically in such a case, that he had at least one to circumcise on Shabbat. But if he did not have one of them to circumcise on Shabbat, and he forgot and circumcised on Shabbat one who was not fit to be circumcised on Shabbat, he is liable even according to Rabbi Yehoshua. And this is the reason of Rabbi Yehoshua, that he agrees in the first clause and in the case that I explained: because Shabbat was not given to be overridden for him.",
+   "note": ""
+  },
+  "19:4:2:1": {
+   "he": "גמ' <b>א\"ר יוחנן דר\"מ היא.</b> מתני' דקתני בסיפא דפליגי בשהיה לו אחד למולו אחר השבת אליבא דר\"מ בברייתא היא דאיהו מוקי פלוגתייהו דרבי אליעזר ורבי יהושע בהכי:",
+   "h": "825fa11f",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Rabbi Yoḥanan said: it is Rabbi Meir's.</b> – The Mishnah, which teaches in the last clause that they disagree where he had one to circumcise after Shabbat, is according to Rabbi Meir in the baraita; for he establishes the dispute of Rabbi Eliezer and Rabbi Yehoshua in this way.",
+   "note": ""
+  },
+  "19:4:2:2": {
+   "he": "<b>דאמר דבר שעשייתו מצוה פטור.</b> הכי סבירא ליה לרבי מאיר בפ\"ו דפסחים גבי השוחט זבחים לשם פסח בשבת דפליגי נמי ר\"א ור' יהושע התם וקאמר רבי מאיר דאף השוחט לשם אימורי ציבור כגון תמידין ומוספין פטור דמיהת יש בעשייתן מצוה ולדידי' לכ\"ע בכה\"ג פטור הוא והא דקתני במתני' ברישא דחייב הוא לכ\"ע אף על גב דקעביד מצוה שהרי את של ע\"ש מלו בשבת טעמא הויא כדפרישית במתני' דמיירי שקדם ומל את של שבת בע\"ש. והלכך זה הוא דחייב לכ\"ע מפני שלא ניתנה שבת לדחות אצלו:",
+   "h": "d45f86fc",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Who said: a thing whose doing is a commandment, he is exempt.</b> – So Rabbi Meir holds in chapter six of Pesaḥim, regarding one who slaughters sacrifices for the sake of the Passover offering on Shabbat, where Rabbi Eliezer and Rabbi Yehoshua also disagree there. And Rabbi Meir says that even one who slaughters for the sake of the sacrificial parts of the public, such as daily offerings and additional offerings, is exempt; for at any rate there is a commandment in doing them. And according to him, according to everyone in such a case he is exempt. And what is taught in the Mishnah in the first clause, that he is liable according to everyone, even though he does a commandment – for he circumcised the one of the eve of Shabbat on Shabbat – the reason is as I explained in the Mishnah: that it speaks of where he first circumcised the one of Shabbat on the eve of Shabbat. And therefore this one is liable according to everyone, because Shabbat was not given to be overridden for him.",
+   "note": "The discussion draws on the case in Mishnah Pesaḥim 6:5. Someone slaughtered another sacrifice on Shabbat \"for the sake of the Passover offering\", by mistake. Rabbi Eliezer makes him liable to a sin offering; Rabbi Yehoshua exempts him if the animal was fit to be a Passover offering. Rabbi Meir adds that someone who slaughtered on Shabbat for the sake of the public offerings, the daily and additional offerings, is also exempt, since he did an act of commandment. In the Temple court on the 14th of Nisan, with thousands of animals being slaughtered at once, such mistakes were easy to make. The Yerushalmi compares this to the father with two sons to circumcise, one of whom he mixed up."
+  },
+  "19:4:2:3": {
+   "he": "<b>ושאין בעשייתו מצוה במחלוקת.</b> והלכך סיפא דמתני' דיש לו אחד למולו אחר השבת ומלו ג\"כ בשבת ר\"א מחייב מכיון דלא עביד מצוה ביה דאכתי לא הגיע זמנו למולו. ואע\"ג דאית ליה חד למולו היום וטרוד במצוה הוא אפ\"ה ס\"ל לר\"א דהואיל ולא עשה מצוה בזה שהוא של אחר שבת חייב הוא. ור' יהושע ס\"ל דהואיל ומכל מקום טרוד הוא במצוה ונתנה שבת לדחות אצלו בשביל זה שזמנו היום פטור הוא אף על אותו של אחר שבת שמלו היום:",
+   "h": "cc46f73d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And where there is no commandment in its doing, [it is] in dispute.</b> – And therefore the last clause of the Mishnah, where he has one to circumcise after Shabbat and he circumcised him also on Shabbat: Rabbi Eliezer makes liable, since he did not do a commandment with him, for his time to circumcise had not yet come. And even though he has one to circumcise today and is occupied with a commandment, even so Rabbi Eliezer holds that, since he did not do a commandment with this one who is of after Shabbat, he is liable. And Rabbi Yehoshua holds that, since at any rate he is occupied with a commandment and Shabbat was given to be overridden for him because of this one whose time is today, he is exempt even for that one of after Shabbat whom he circumcised today.",
+   "note": ""
+  },
+  "19:4:2:4": {
+   "he": "וגרסינן להא נמי בפסחים שם על המתני' שהוזכר וגריס שם בהאי דר\"מ דבר שעשייתו מצוה פטור ושאין בעשייתו מצוה חייב במחלוקת. וכלומר הא דמסתברא הוא לומר דאם שכח ועשה דבר של מצוה שהוא פטור ואם אין בעשייתו מצוה שהוא חייב מ\"מ היא במחלוקת דר' יהושע פוטר אף בכה\"ג. וטעמיה דמשום שניתנה שבת לדחות אצלו. וזהו גוונא דסיפא דמתני' וכדפרישית והיינו הך אלא דנראה דכך היא הגי' כדגריס כעין זה לקמיה בדברי ר\"ש:",
+   "h": "9f450522",
+   "temple": "",
+   "note_required": false,
+   "en": "And we also read this in Pesaḥim there on the Mishnah that was mentioned, and it reads there in this [statement] of Rabbi Meir: \"a thing whose doing is a commandment, he is exempt; and where there is no commandment in its doing, he is liable – [it is] in dispute.\" That is, what is reasonable to say – that if he forgot and did a thing of commandment he is exempt, and if there is no commandment in its doing he is liable – nevertheless it is in dispute, for Rabbi Yehoshua exempts even in such a case; and his reason is because Shabbat was given to be overridden for him. And this is the case of the last clause of the Mishnah, and as I explained; and it is the same. Only that it seems that so is the reading, as it reads similar to this further on in the words of Rabbi Shimon.",
+   "note": ""
+  },
+  "19:4:2:5": {
+   "he": "<b>ר' שמעון.</b> פליג אדר\"מ באוקמתא דפלוגתייהו דר\"א ור' יהושע ואיפכא ס\"ל וקאמר דבר שיש בעשייתו מצוה חייב ושאין בעשייתו מצוה פטור במחלוקת כלומר אפי' בגוונא דאיכא למימר דבר שיש בעשייתו מצוה הוא יהא חייב ושאין בעשייתו מצוה יהא פטור בתמיה דזהו נגד הסברא וכגון אם היה לו אחד למול בע\"ש ואחד בשבת ומל את של ע\"ש ג\"כ בשבת שהרי עשה מצוה דכבר הגיע זמנו אף לזה. ומסתברא שיהא פטור בכה\"ג אפילו הכי היא במחלוקת דר\"א ורבי יהושע דר\"א מחייב אפי' בכה\"ג ואפי' בדקעביד מצוה שהיה לו להשגיח ור' יהושע פוטר בכה\"ג דקעביד מצוה ואם היה לו אחד למולו אחר השבת ומלו ג\"כ בשבת בזה סבירא ליה לרבי שמעון דאף ר' יהושע מחייב הואיל דלא קעביד מצוה ולפיכך מוקי ר' יוחנן להמתני' דהכא כרבי מאיר וכפי נוסחא דהאי תלמודא וכדפרישית:",
+   "h": "3223f1eb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Shimon.</b> – Disagrees with Rabbi Meir in establishing the dispute of Rabbi Eliezer and Rabbi Yehoshua, and holds the reverse. And he says: \"a thing in whose doing there is a commandment, he is liable; and where there is no commandment in its doing, he is exempt – in dispute.\" That is, even in a case where one can say: a thing in whose doing there is a commandment, shall he be liable, and where there is no commandment in its doing, shall he be exempt? In wonder; for this is against reason. Such as if he had one to circumcise on the eve of Shabbat and one on Shabbat, and he circumcised the one of the eve of Shabbat also on Shabbat: for he did a commandment, for his time had already come also for this one. And it is reasonable that he should be exempt in such a case; even so it is in the dispute of Rabbi Eliezer and Rabbi Yehoshua. For Rabbi Eliezer makes liable even in such a case, and even where he does a commandment, for he should have paid attention; and Rabbi Yehoshua exempts in such a case where he does a commandment. And if he had one to circumcise after Shabbat and he circumcised him also on Shabbat, in this Rabbi Shimon holds that even Rabbi Yehoshua makes liable, since he does not do a commandment. And therefore Rabbi Yoḥanan establishes the Mishnah here like Rabbi Meir, and according to the version of this Talmud, and as I explained.",
+   "note": ""
+  },
+  "19:4:2:6": {
+   "he": "<b>רבי יוסי בשם ר' יוחנן דברי ר\"מ וכו'.</b> אדר\"מ דפסחים קאי וכדגריס לה נמי התם דר\"מ ס\"ל שם דהשוחט לשם אימורי צבור פטור וכמה שהבאתי לעיל. וקאמר ר' יוחנן לדברי ר' מאיר דס\"ל השוחט הפסח בשבת לשם אימורי צבור שפטור והוא שיהא בו כדי שיטעה בו. א\"נ אהך פלוגתא דהתם דר\"א ורבי יהושע הוא דקאי דפליגי בשאר כל הזבחים ששחטן בשבת לשם פסח אם אינן ראוין חייב ואם ראוין הן לפסח ר\"א מחייב ורבי יהושע פוטר. ואהא קאמר ר' יוחנן דלר\"מ דאוקי פלוגתייהו דמתני' דהכא בגונא דסיפא כמו הנוסחא שלפנינו דפוטר ר' יהושע הואיל ונתנה שבת לדחות אצלו ובהול הוא דכסבור על אותו שזמנו לאחר השבת שהוא שזמנו היום והשתא התם נמי דפוטר ר' יהושע בזבחים ששחטן לשנה פסח ג\"כ בכה\"ג הוא דוקא דגם זה שהוא משאר זבחים הוא שה תמים ובן שנה וראוי הוא לטעות בו שהוא הפסח:",
+   "h": "ba4532e7",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Rabbi Yose in the name of Rabbi Yoḥanan: the words of Rabbi Meir, etc.</b> – It refers to [the statement] of Rabbi Meir in Pesaḥim, and as it also reads there; for Rabbi Meir holds there that one who slaughters for the sake of the sacrificial parts of the public is exempt, and as I brought above. And Rabbi Yoḥanan says according to the words of Rabbi Meir, who holds that one who slaughters the Passover offering on Shabbat for the sake of the sacrificial parts of the public is exempt: provided that there is in it [enough] that one can err with it. Alternatively, it refers to that dispute there of Rabbi Eliezer and Rabbi Yehoshua, who disagree about all other sacrifices that one slaughtered on Shabbat for the sake of the Passover offering: if they are not fit, he is liable; and if they are fit for the Passover offering, Rabbi Eliezer makes liable and Rabbi Yehoshua exempts. And about this Rabbi Yoḥanan says that according to Rabbi Meir, who establishes their dispute of the Mishnah here in the case of the last clause, as the version before us, that Rabbi Yehoshua exempts since Shabbat was given to be overridden for him and he is hurried, for he thinks about that one whose time is after Shabbat that he is the one whose time is today – now there too, where Rabbi Yehoshua exempts with sacrifices that he slaughtered for the sake of the Passover offering, it is specifically in such a case: that this one too, which is of the other sacrifices, is an unblemished lamb in its first year, and it is fit to err with it that it is the Passover offering.",
+   "note": "A Passover offering had to be a male lamb or kid without blemish, in its first year (Exodus 12:5). Only an animal that fitted this description could be mistaken for one. Rabbi Yoḥanan holds that Rabbi Yehoshua exempts the slaughterer only in such a case. In the crowded court on the eve of Passover, where many groups were slaughtering at once, a peace offering of the same kind could easily be confused with a Passover lamb. The exemption reflects the actual conditions of the service in the Mikdash."
+  },
+  "19:4:2:7": {
+   "he": "<b>ושלמים וראוי להשתנות לשם פסח.</b> וכלומר וכן נמי אם שלמים הן דבאין מזכרים ומנקבות צריך שיהו השלמים דהאי מתני' שיהו זכרים ובן שנה וראוין הן להשתנית לשם פסח. ואע\"ג דבמתני' קתני בהדיא אם ראוין הן מהו דתימא אפי' ראוין הן בחד צד כגון שהן זכרים כמו הפסח ואע\"ג דאינן בני שנתן שהרי אפי' אם הן יותר מבני שנה שלמים הן וה\"א דבהכי טעו אינשי ולא משגחי אם הוא יותר מבן שנה או לא ופוטר רבי יהושע אפי' בכה\"ג הלכך קמ\"ל דבכל צד הוא דבעינן שיהו ראוין להשתנות לשם פסח ובהא הוא דפוטר רבי יהושע ודומיא דגונא דסיפא דהמתני' בתינוקו' שמחמת טרדתו היום ובהול הוא וכסבור על זה שהוא זה של היום וכדאמרן:",
+   "h": "934d2a3e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And peace offerings, and fit to be changed for the sake of the Passover offering.</b> – That is, and likewise if they are peace offerings, which come from males and from females: the peace offerings of this Mishnah must be males and in their first year, and fit to be changed for the sake of the Passover offering. And even though in the Mishnah it teaches explicitly \"if they are fit,\" you might have said: even [if] they are fit in one aspect, such as that they are males like the Passover offering, even though they are not in their first year – for even if they are more than a year old they are peace offerings – and I would have said that in this people err and do not notice whether it is more than a year old or not, and Rabbi Yehoshua exempts even in such a case. Therefore it teaches us that we require that they be fit in every aspect to be changed for the sake of the Passover offering; and in this Rabbi Yehoshua exempts, similar to the case of the last clause of the Mishnah regarding children, that because of his preoccupation today he is hurried and thinks about this one that he is the one of today, and as we said.",
+   "note": ""
+  },
+  "19:4:2:8": {
+   "he": "<b>את ש\"מ תלת.</b> האי מילתא נמי אמתני' דהתם בפסחים קאי דקאמר ר\"א לר' יהושע אימורי צבור יוכיחו שהן מותרין לשמן והשוחט לשמן חייב. וא\"ל ר' יהושע לא אם אמרת באימורי צבור שיש להן קצבה. תאמר בפסח שאין לו קצבה. וקאמר הש\"ס דאת ש\"מ מהא תלת מילי:",
+   "h": "55d74d05",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>You learn from it three [things].</b> – This matter too refers to the Mishnah there in Pesaḥim, where Rabbi Eliezer said to Rabbi Yehoshua: \"the sacrificial parts of the public will prove [it], for they are permitted for their sake, and one who slaughters [others] for their sake is liable.\" And Rabbi Yehoshua said to him: \"no; if you say [so] regarding the sacrificial parts of the public, which have a fixed number, will you say [so] regarding the Passover offering, which has no fixed number?\" And the Talmud says: you learn from this three things.",
+   "note": "The public offerings of Shabbat had a fixed number: two lambs for the morning and afternoon <i>tamid</i> and two for the additional offering (Numbers 28:3–10). Anyone who slaughtered a further animal \"for their sake\" could not claim to have been confused, because everyone knew how many there were. The number of Passover offerings, by contrast, was unlimited, since every group brought its own. Rabbi Yehoshua uses this difference to explain why a mistake with the Passover offering is excusable but not with the public offerings. Behind the argument lies the exact knowledge of the order of sacrifices in the Temple."
+  },
+  "19:4:2:9": {
+   "he": "<b>ש\"מ דבר שאין לו קצבה.</b> הוא דפוטר ר' יהושע וש\"מ דבר שאין דרכו להתחלף לא שהרי דווקא דבר שדרכו להתחלף בעינן לר' יהושע כדלעיל. וש\"מ נמי דדבר שיש בעשייתו מצוה היום הוא דפוטר רבי יהושע. וכגון בזבחים ששחטן לשם פסח דאיירי בפלוגתייהו. אבל איפכא ששחט הפסח בשבת לשם שאר זבחים שאין בעשייתן מצוה היום וכגונא דרישא דהתם בזה לכ\"ע חייב הוא:",
+   "h": "ce8f4719",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Learn from it: a thing that has no fixed number.</b> – Is what Rabbi Yehoshua exempts. And learn from it: a thing whose way is not to be exchanged, no; for specifically a thing whose way is to be exchanged we require according to Rabbi Yehoshua, as above. And learn from it also that a thing in whose doing there is a commandment today is what Rabbi Yehoshua exempts; such as with sacrifices that one slaughtered for the sake of the Passover offering, of which their dispute speaks. But the reverse – that he slaughtered the Passover offering on Shabbat for the sake of other sacrifices, in whose doing there is no commandment today, and like the case of the first clause there – in this according to everyone he is liable.",
+   "note": ""
+  },
+  "19:4:2:10": {
+   "he": "<b>מה אית לך דבר שאין לו קצבה.</b> השתא מפרש לה ומאי האי דבר שאין לו קצבה דקאמר ר' יהושע על הפסח. ופליגי ר' ירמי' ור' יוסי בפירושא דהאי מילתא דר' ירמיה ס\"ל לפרש שלא נתנה התורה קצבה כמה פסחים וכו' כלומר וכי יש קצבה לעשות דוקא פסח אחד הלא יכול הוא לעשות כמה פסחים לפני כמה חבורות בשבת. וא\"כ יש לו מקום לטעות וכסבור היה שזה ג\"כ פסח הוא מבני חבורה אחת:",
+   "h": "688af660",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What do you have [as] a thing that has no fixed number?</b> – Now he explains it: and what is this \"thing that has no fixed number\" that Rabbi Yehoshua says about the Passover offering? And Rabbi Yirmeyah and Rabbi Yose disagree in the explanation of this matter. For Rabbi Yirmeyah holds to explain that the Torah did not give a fixed number of how many Passover offerings, etc. That is, is there a fixed number to make specifically one Passover offering? For he can make several Passover offerings for several groups on Shabbat. And if so, he has room to err, and he thought that this too is a Passover offering of one group.",
+   "note": ""
+  },
+  "19:4:2:11": {
+   "he": "<b>ר' יוסי סבר מימר.</b> דכך יש לפרש דבר שאין לו קצבה בפסח שהרי אין אתה יכול לעמוד על מניינן של הפסחים שהן בעזרה וכסבור היה שזה גם כן מן הפסחים הוא ושחטו לשם פסח:",
+   "h": "22c02ca4",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Rabbi Yose thought to say.</b> – That so one should explain \"a thing that has no fixed number\" regarding the Passover offering: that you cannot determine the number of the Passover offerings that are in the court; and he thought that this too is of the Passover offerings, and slaughtered it for the sake of the Passover offering.",
+   "note": "On the eve of Passover the court was crowded with the offerings of all Israel, slaughtered in three shifts with the gates closed after each one (Mishnah Pesaḥim 5:5). The Talmud tells that King Agrippa once had a kidney taken from each Passover offering to count the people, and they came to an enormous number (Bavli Pesaḥim 64b). Against this background Rabbi Yose explains \"it has no fixed number\" to mean that no one could count the animals in the court. A slaughterer could therefore easily take another animal for a Passover lamb."
+  },
+  "19:4:2:12": {
+   "he": "ר' יוסי כד הוה מטי לאילין תינוקות ספיקות הוה אמר יפה לימדנו רבי ירמיה אית לך מימר שאין אתה יכול לעמוד על מניינן אלא שלא נתנה התורה קצבה כמה פסחים ידחו את השבת בכל שנה. כך הוא בפסחים שם וחסר הוא כאן. כלומר כשהגיע ונזכר לדינא דמתני' דהכא בתינוקות. וכאן אי אפשר לומר לפי שאין אתה יכול לעמוד על מניינן שאין כאן אלא שנים אלא דהטעם הוא שמתוך שהוא בהול נתחלף לו זה בזה וה\"נ התם שאינו יודע כמה פסחים של חבורות הן וכסבור שזה הוא פסח של חבורה אחרת ונפקא מינה בין הני פירושי דרבי ירמיה ורבי יוסי דלרבי ירמיה אפילו לא היו הרבה פסחים בעזרה בשעה שזה טעה וכסבור שזה הוא ג\"כ פסח אפילו הכי פוטר רבי יהושע. ואלו לר' יוסי דוקא בגוונא שאין אתה יכול לעמוד על מניינן:",
+   "h": "48f6e24f",
+   "temple": "",
+   "note_required": true,
+   "en": "Rabbi Yose, when he reached these doubtful [cases of] children, would say: Rabbi Yirmeyah taught us well. Can you say \"that you cannot determine their number\"? Rather, that the Torah did not give a fixed number of how many Passover offerings override Shabbat each year. So it is in Pesaḥim there, and here it is missing. That is, when he reached and remembered the law of the Mishnah here regarding children – and here it is impossible to say \"because you cannot determine their number,\" for there are only two here – the reason is rather that, because he is hurried, this one was exchanged for him with that one. And so too there: that he does not know how many Passover offerings of groups there are, and he thought that this is a Passover offering of another group. And the practical difference between these explanations of Rabbi Yirmeyah and Rabbi Yose: according to Rabbi Yirmeyah, even [if] there were not many Passover offerings in the court at the time that this one erred and thought that this too was a Passover offering, even so Rabbi Yehoshua exempts; and according to Rabbi Yose, specifically in a case where you cannot determine their number.",
+   "note": "The case of the two sons persuaded Rabbi Yose that Rabbi Yirmeyah was right. Since only two children were involved, the father's mistake could not be explained by a large number. So the principle \"it has no fixed number\" must mean that the Torah set no limit to the Passover offerings that override Shabbat. Every group of Israel could bring its own lamb, and each slaughter took place on Shabbat as a commandment. The interpretation of the Temple law of Passover is thus decided by a case of circumcision."
+  },
+  "19:4:2:13": {
+   "he": "<b>דברי ר\"ש תיפתר וכו'.</b> כלומר כל הא דאמרו דוקא לדברי רבי מאיר דלעיל אליבא דר' יהושע. אבל לדברי רבי שמעון דאיהו מוקי פלוגתייהו דמתני' דהכא דפליגי בגוונא דרישא שהיה לו למול לא' בע\"ש. וכדמייתי לקמן. וא\"כ כה\"ג בעית לאוקמי נמי הא דפסחים אליבא דר' יהושע ותיפתר דמיירי שהיתה שם חבורה אחת שלא שחטה עדיין לפסחה שהרי ע\"כ בעינן דקעביד מצוה וכדלעיל לר\"ש אליבא דר' יהושע. וה\"ה נמי האי דפסח בכה\"ג מיירי דמצוה הוא דקעביד:",
+   "h": "6c8c25d2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The words of Rabbi Shimon: explain it, etc.</b> – That is, all this they said specifically according to the words of Rabbi Meir above, according to Rabbi Yehoshua. But according to the words of Rabbi Shimon – for he establishes their dispute of the Mishnah here, that they disagree in the case of the first clause, that he had to circumcise one on the eve of Shabbat, as he brings further on – and if so, in such a case you need to establish also that [Mishnah] of Pesaḥim according to Rabbi Yehoshua. And explain [it] that it speaks of where there was there one group that had not yet slaughtered its Passover offering; for perforce we require that he do a commandment, and as above according to Rabbi Shimon according to Rabbi Yehoshua. And the same applies to this [case] of the Passover offering: it speaks in such a case, that he does a commandment.",
+   "note": ""
+  },
+  "19:4:2:14": {
+   "he": "<b>מילתיה דר' ינאי אמר.</b> שמעינן ממילתי' דר' ינאי דקאמר ר' זעירא גופיה בשמיה לקמיה ולדבריו ע\"כ דמוקמינן לרישא דמתני' דמיירי והוא ששכח ומל של שבת בע\"ש. ומכיון דעכשיו לא ניתנה שבת לדחות אצלו לפיכך קסבר ר' יהושע דבכה\"ג חייב על זה שמל בשבת את של ע\"ש וכדלעיל:",
+   "h": "2030ea89",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The statement of Rabbi Yannai says.</b> – We hear from the statement of Rabbi Yannai, which Rabbi Ze'ira himself says in his name further on – and according to his words perforce we establish the first clause of the Mishnah as speaking of where he forgot and circumcised the one of Shabbat on the eve of Shabbat. And since now Shabbat was not given to be overridden for him, therefore Rabbi Yehoshua holds that in such a case he is liable for this one of the eve of Shabbat whom he circumcised on Shabbat, and as above.",
+   "note": ""
+  },
+  "19:4:2:15": {
+   "he": "<b>מלו בשחרית.</b> כלומר והיכי שמעינן להא מדר' ינאי מהא דאיתמר אם מלו בשחרית בשבת לזה התינוק שהוא של שבת ואח\"כ מל ג\"כ את של ע\"ש בשבת דר' זעירא אמר דסבר ר' ינאי בזה דפטור על אותו של ע\"ש מכיון דמיהת נתנה שבת לדחות אצלו היום. וקמ\"ל דאע\"ג דמלו בשבת בשחרית ובשעה שמל אח\"כ לאותו של ערב שבת כבר היה נימול זה של שבת אפ\"ה הואיל והיה לו היום אחד למולו בשבת טרוד הוא ופטור על אותו של ע\"ש ואפי' מלו אח\"כ. והשתא ממילא ש\"מ דלא מיתוקמא רישא דמתני' דקתני דחייב לכ\"ע. אלא דוקא בששכח וקדם ומל את של שבת בע\"ש דאי לא תימא הכי א\"כ לישמועינן ר' ינאי רבותא טפי דאפילו מל את של שבת בע\"ש פוטר ר' יהושע. ומכ\"ש אם מלו בשחרית בשבת אלא ודאי כדאמרן:",
+   "h": "84fa8103",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He circumcised him in the morning.</b> – That is, and how do we hear this from [the statement] of Rabbi Yannai? From what was said: if he circumcised in the morning on Shabbat this child who is of Shabbat, and afterwards he also circumcised the one of the eve of Shabbat on Shabbat, Rabbi Ze'ira said that Rabbi Yannai holds in this that he is exempt for that one of the eve of Shabbat, since at any rate Shabbat was given to be overridden for him today. And it teaches us that even though he circumcised him on Shabbat in the morning, and at the time that he afterwards circumcised that one of the eve of Shabbat this one of Shabbat was already circumcised, even so, since he had today one to circumcise on Shabbat, he is occupied, and he is exempt for that one of the eve of Shabbat, even [though] he circumcised him afterwards. And now by itself learn from it that the first clause of the Mishnah, which teaches that he is liable according to everyone, can be established only specifically where he forgot and first circumcised the one of Shabbat on the eve of Shabbat. For if you do not say so, then let Rabbi Yannai teach us a greater novelty: that even [if] he circumcised the one of Shabbat on the eve of Shabbat Rabbi Yehoshua exempts, and all the more so if he circumcised him in the morning on Shabbat. Rather, certainly as we said.",
+   "note": ""
+  },
+  "19:4:2:16": {
+   "he": "<b>ר' בא אמר חייב.</b> במל את של שבת בשחרית בשבת ומל אח\"כ את של ע\"ש דסבירא ליה דמכיון שבשעה שמל את של ע\"ש כבר היה נימול אותו של שבת משחרית לאו טרוד מיקרי והוה ליה לאדכורי שכבר מל אותו של שבת. והילכך חייב הוא על אותו של ע\"ש:",
+   "h": "7c4fa688",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ba said: he is liable.</b> – With one who circumcised the one of Shabbat in the morning on Shabbat and afterwards circumcised the one of the eve of Shabbat. For he holds that since, at the time that he circumcised the one of the eve of Shabbat, that one of Shabbat was already circumcised from the morning, he is not called occupied, and he should have remembered that he had already circumcised that one of Shabbat. And therefore he is liable for that one of the eve of Shabbat.",
+   "note": ""
+  },
+  "19:4:2:17": {
+   "he": "<b>וליידא מילה אמרה רבי ינאי.</b> אליבא דרבי בא הוא דמסיים וכלומר וא\"ת דאי הכי דסבירא ליה לר' ינאי אליבא דרבי יהושע שאפי' מלו בשחרית לאותו של שבת חייב הוא על אותו של ע\"ש שמלו אח\"כ היום. א\"כ לאיזה דבר אמרה ר' ינאי להא דקאמר ר\"ז משמי' דבשקדם ומל את של שבת בע\"ש מיירי הרישא. והלכך מודה בה ר' יהושע דחייב לפי שלא נתנה שבת לדחות אצלו תיפוק ליה דאפי' מל לשל שבת בשחרית בשבת מחייב על של ע\"ש שמלו אח\"כ מפני שכבר לא ניתנה שבת לדחות אצלו באותה שעה. ומכ\"ש אם קדם ומל את של שבת בע\"ש:",
+   "h": "6e436c8b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And for what matter did Rabbi Yannai say it?</b> – He concludes according to Rabbi Ba. That is, and if you say: if so, that Rabbi Yannai holds according to Rabbi Yehoshua that even [if] he circumcised in the morning that one of Shabbat he is liable for that one of the eve of Shabbat whom he circumcised afterwards today – if so, for what matter did Rabbi Yannai say this, which Rabbi Ze'ira says in his name, that the first clause speaks of where he first circumcised the one of Shabbat on the eve of Shabbat, and therefore Rabbi Yehoshua agrees that he is liable because Shabbat was not given to be overridden for him? Let it follow that even [if] he circumcised the one of Shabbat in the morning on Shabbat, he is liable for the one of the eve of Shabbat whom he circumcised afterwards, because Shabbat was already not given to be overridden for him at that time; and all the more so if he first circumcised the one of Shabbat on the eve of Shabbat.",
+   "note": ""
+  },
+  "19:4:2:18": {
+   "he": "<b>בא להודיעך איכן דרך התינוקות לחלף.</b> כלומר ודאי דאין ה\"נ דלא איצטריך להא אלא שבא להודיעך עד היכן דרך של התינוקות להתחלף זה בזה דמל את של שבת בע\"ש ואת של ערב שבת בשבת. וכלומר שכן מדרך שיתחלפו את של יום זה ביום זה. ולא לדווקא קאמר לה ולמימר דלא משכחת לה חיובא אליבא דר' יהושע על אותו של ערב שבת אלא אם קדם ומל את של שבת בע\"ש דלא היא שאפי' מל את של שבת בשחרית בשבת ומל אח\"כ את של ע\"ש נמי מיחייב עליו מפני שכבר לא ניתנה שבת לדחות אצלו:",
+   "h": "ab11e3b3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He comes to inform you how far it is the way of children to be exchanged.</b> – That is, certainly it is indeed so, that this was not needed; but he comes to inform you how far the way of children is to be exchanged for one another: that he circumcised the one of Shabbat on the eve of Shabbat and the one of the eve of Shabbat on Shabbat. That is, for so is the way, that the one of this day is exchanged for that day. And he did not say it specifically, to say that one does not find liability according to Rabbi Yehoshua for that one of the eve of Shabbat unless he first circumcised the one of Shabbat on the eve of Shabbat; for it is not so, for even [if] he circumcised the one of Shabbat in the morning on Shabbat and afterwards circumcised the one of the eve of Shabbat, he is also liable for him, because Shabbat was already not given to be overridden for him.",
+   "note": ""
+  },
+  "19:4:2:19": {
+   "he": "<b>על דעתיה דרבי זעירא כר' ינאי ועל דעתיה דר' בא כרבי מאיר.</b> כלומר דאף על גב דמילתיה דר' ינאי נמי אליבא דר' מאיר היא דאיהו הוא דמוקי פלוגתייהו דר\"א ורבי יהושע כנוסחא דהכא דפליגי בשהיה לו למול אחד לאחר השבת וכו' דבהא הוא דפוטר רבי יהושע וכדאמרי' לעיל לרבי מאיר:",
+   "h": "cc5fdcc6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to the view of Rabbi Ze'ira, like Rabbi Yannai; and according to the view of Rabbi Ba, like Rabbi Meir.</b> – That is, even though the statement of Rabbi Yannai too is according to Rabbi Meir – for he is the one who establishes the dispute of Rabbi Eliezer and Rabbi Yehoshua as the version here, that they disagree where he had to circumcise one after Shabbat, etc., for in this Rabbi Yehoshua exempts, and as we said above according to Rabbi Meir –",
+   "note": ""
+  },
+  "19:4:2:20": {
+   "he": "מכל מקום לענין זה קאמר דדעתיה דר' זעירא כדר' ינאי ממש כפירושו וכטעמו דמוקי לרישא דמתני' כגון שקדם ומל את של שבת בערב שבת ובהא הוא דמודה ר' יהושע דחייב על אותו של ע\"ש שמלו בשבת אבל אם מל אותו של שבת בשחרית בשבת פטור על אותו של ערב שבת שמלו אח\"כ היום. דקסבר רבי זעירא דמילתיה דרבי ינאי בדוקא הוא דנקיט אבל על דעתיה דרבי בא דסבירא ליה דמילתיה דרבי ינאי לאו דוקא הוא אלא אפילו מל את של שבת בשחרית בשבת נמי חייב על של ערב שבת שמלו אח\"כ וכדלעיל א\"כ דעתיה כרבי מאיר וכלומר דודאי מילתיה אזלא כרבי מאיר דמוקי פלוגתייהו דרבי אליעזר ורבי יהושע בסיפא דמתני' ולפי נוסחא דהכא דבהא דוקא הוא דפליגי אבל לא בשהיה לו למול אחד בע\"ש. וקמ\"ל בהא אליבא דר' בא דדעתיה כרבי מאיר בלחוד הוא ולא כדמפרש לה ר' ינאי וכדס\"ל לר' זעירא והכל כדפרישית:",
+   "h": "83247339",
+   "temple": "",
+   "note_required": false,
+   "en": "nevertheless, regarding this matter he says that the view of Rabbi Ze'ira is actually like Rabbi Yannai, according to his explanation and his reason: that he establishes the first clause of the Mishnah as where he first circumcised the one of Shabbat on the eve of Shabbat, and in this Rabbi Yehoshua agrees that he is liable for that one of the eve of Shabbat whom he circumcised on Shabbat; but if he circumcised that one of Shabbat in the morning on Shabbat, he is exempt for that one of the eve of Shabbat whom he circumcised afterwards today. For Rabbi Ze'ira holds that the statement of Rabbi Yannai he took specifically. But according to the view of Rabbi Ba, who holds that the statement of Rabbi Yannai is not specific, but even [if] he circumcised the one of Shabbat in the morning on Shabbat, he is also liable for the one of the eve of Shabbat whom he circumcised afterwards, and as above – if so, his view is like Rabbi Meir. That is, certainly his statement goes like Rabbi Meir, who establishes the dispute of Rabbi Eliezer and Rabbi Yehoshua in the last clause of the Mishnah, and according to the version here, that specifically in this they disagree, but not where he had to circumcise one on the eve of Shabbat. And it teaches us in this, according to Rabbi Ba, that his view is like Rabbi Meir alone, and not as Rabbi Yannai explains it and as Rabbi Ze'ira holds. And all is as I explained.",
+   "note": ""
+  },
+  "19:4:2:21": {
+   "he": "<b>אמר ר' מנא מה דאמר רב חסדא כר' שמעון וכו' ומשיבין דבר בין ר\"מ לר' שמעון וכו'.</b> בתמיה כלומר דר' מנא הקשה לפני ר' יוסי על האי דר' זעירא בשם ר' ינאי דנראה דקאמר למילתיה על האי דקאמר רב חסדא לעיל דלדברי רבי שמעון תיפתר להאי דפסחים שהיה שם חבורה אחת שלא שחטה וכדפרישית לעיל ועלה מהדר ר' זעירא וקאמר למילתיה דר' ינאי וכי משיבין דבר מבין זה לזה דהא מילתיה דרב חסדא לא אזלא אלא אליבא דרבי שמעון דוקא דאיהו מוקי פלוגתייהו דרבי אליעזר ור' יהושע כגונא דרישא דמתני' בשהיה לו למול אחד בע\"ש וכו'. ומילתיה דר' ינאי לא אזלא אלא אליבא דרבי מאיר דמוקי פלוגתייהו דרבי אליעזר ור' יהושע בגוונא דסיפא דמתני' לפי נוסחא דהכא. וא\"כ הא אשכחן פלוגתא בין רבי מאיר לבין רבי שמעון בעיקרא דמילתא דפלוגתייהו דר' אליעזר ור' יהושע. ולא שייך הא דר' ינאי להא דרב חסדא כלל:",
+   "h": "80b0a8c9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Mana said: what Rav Ḥisda said, like Rabbi Shimon, etc. – and does one answer a thing between Rabbi Meir and Rabbi Shimon, etc.?</b> – In wonder. That is, Rabbi Mana objected before Rabbi Yose about this [statement] of Rabbi Ze'ira in the name of Rabbi Yannai; for it seems that he says his statement about what Rav Ḥisda said above, that according to the words of Rabbi Shimon one should explain that [case] of Pesaḥim as where there was there one group that had not slaughtered, and as I explained above. And about it Rabbi Ze'ira responds and says his statement of Rabbi Yannai. And does one answer a thing between this and that? For the statement of Rav Ḥisda goes only specifically according to Rabbi Shimon, for he establishes the dispute of Rabbi Eliezer and Rabbi Yehoshua in the case of the first clause of the Mishnah, where he had to circumcise one on the eve of Shabbat, etc. And the statement of Rabbi Yannai goes only according to Rabbi Meir, who establishes the dispute of Rabbi Eliezer and Rabbi Yehoshua in the case of the last clause of the Mishnah, according to the version here. And if so, we have found a dispute between Rabbi Meir and Rabbi Shimon in the root of the matter of the dispute of Rabbi Eliezer and Rabbi Yehoshua; and this [statement] of Rabbi Yannai does not belong to this [statement] of Rav Ḥisda at all.",
+   "note": ""
+  },
+  "19:4:2:22": {
+   "he": "<b>בשיור אלו התינוקות ספיקות מה את עביד לה.</b> כלומר דעד השתא לא איירינן אלא בענין שנתחלפו לו התינוקות וכגוונא דמתני' ובעי הש\"ס דבשאר אלו התינוקות של ספיקות כגון אם הוא ספק אם הוא בן ט' או בן ח' או שנולד בין השמשות דאין מלין אותן בשבת. ואם עבר ומל לתינוק הספק בשבת מה את עביד לה לענין חיוב חטאת אליבא דר' יהושע. וכדמסיק ואזיל להבעיא. בדבר שיש לו קצבה או בדבר שאין לו קצבה. כלומר אם מדמינן לה לדבר שיש לו קצבה דשמעינן ליה לר' יהושע בהאי מתני' דפסחים שהובאה לעיל דמודה הוא לר\"א שאם טעה בדבר שיש לו קצבה כגון ששחט זבחים לשם אימורי צבור בשבת דחייב שלא היה לו לטעות בהן דלאימורי צבור יש להן קצבה שידוע הוא כמה שמקריבין מהן בשבת ואם תינוקות ספיקות לדבר שיש לו קצבה דמיא וא\"כ חייב הוא אף לרבי יהושע או דילמא דמדמינן להו לדבר שאין לו קצבה ופוטר בה ר' יהושע כמו דפוטר התם בשוחט זבחים לשם פסח בשבת משום שדבר שאין לו קצבה הוא:",
+   "h": "ce0b3768",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>With the remainder of these doubtful children, what do you do with it?</b> – That is, until now we spoke only of the matter where the children were exchanged for him, and like the case of the Mishnah. And the Talmud asks: with the other doubtful children – such as if it is doubtful whether he is nine [months] or eight, or that he was born at twilight, whom one does not circumcise on Shabbat – if he transgressed and circumcised the doubtful child on Shabbat, what do you do with it regarding liability to a sin offering according to Rabbi Yehoshua? And as he goes on concluding the question: with a thing that has a fixed number or with a thing that has no fixed number? That is, do we compare it to a thing that has a fixed number, as we hear from Rabbi Yehoshua in this Mishnah of Pesaḥim that was brought above, that he agrees with Rabbi Eliezer that if he erred with a thing that has a fixed number – such as that he slaughtered sacrifices for the sake of the sacrificial parts of the public on Shabbat – he is liable, for he should not have erred with them; for the sacrificial parts of the public have a fixed number, for it is known how many of them they offer on Shabbat. And if doubtful children resemble a thing that has a fixed number, then he is liable even according to Rabbi Yehoshua. Or perhaps we compare them to a thing that has no fixed number, and Rabbi Yehoshua exempts in it, just as he exempts there with one who slaughters sacrifices for the sake of the Passover offering on Shabbat, because it is a thing that has no fixed number.",
+   "note": "The question applies the categories of the Temple offerings to children whose circumcision on Shabbat is in doubt. The public offerings of Shabbat had a fixed number known to every priest, so a mistake there was not excusable. The Passover offerings had no limit, so a mistake there could be excused. The Yerushalmi asks which category a doubtful case of circumcision belongs to. The comparison shows how firmly the rules of the Mikdash served as models for reasoning in other areas of law."
+  },
+  "19:4:2:23": {
+   "he": "<b>אין תעבדינון בדבר שיש לו קצבה והוא שיש שם תינוק אחר למול.</b> ובפסחים שם נשתנה הגי' וגי' דהכא עיקרית. וסיומא דהבעיא היא כלומר אם אתה מדמה לתינוקות ספיקות שהן כדבר שיש לו קצבה א\"כ לא משכחת לה לפטורא אליבא דר' יהישע אלא בגוונא שיש לו היום תינוק אחר למול שהוא ודאי וראוי למולו בשבת והוה ליה כההיא דהתם גבי זבחים לשם פסח דהואיל וטרוד הוא וכסבור שזהו הפסח פטור הוא וה\"נ הואיל וטרוד הוא וכסבור שזהו התינוק הודאי שראוי למולו היום וטעה ומל לתינוק הספק פטור הוא. אבל אם אין לו תינוק אחר ודאי היה חייב:",
+   "h": "eb77dbf6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If you make them [like] a thing that has a fixed number – provided that there is there another child to circumcise.</b> – And in Pesaḥim there the reading was changed, and the reading here is the main one. And it is the conclusion of the question. That is, if you compare doubtful children, that they are like a thing that has a fixed number, then one does not find exemption according to Rabbi Yehoshua except in a case where he has today another child to circumcise who is certain and fit to be circumcised on Shabbat. And it is like that [case] there regarding sacrifices for the sake of the Passover offering: since he is occupied and thinks that this is the Passover offering, he is exempt. And here too, since he is occupied and thinks that this is the certain child who is fit to be circumcised today, and he erred and circumcised the doubtful child, he is exempt. But if he has no other certain child, he would be liable.",
+   "note": ""
+  },
+  "19:4:2:24": {
+   "he": "<b>מיליהון דרבנן עבדין להון כדבר שיש לו קצבה וכו'.</b> כצ\"ל. וכלומר כולה מילתא דתינוקות ולהא דמתני' נמי כן כדמוכח מההיא דפסחים אליבא דר' יהושע דהתם ג\"כ בנתחלף מיירי:",
+   "h": "4817a2d9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The words of the Rabbis make them like a thing that has a fixed number, etc.</b> – So it should read. That is, the whole matter of the children, and also this [case] of the Mishnah is so, as is proven from that [case] of Pesaḥim according to Rabbi Yehoshua; for there too it speaks of where it was exchanged.",
+   "note": ""
+  },
+  "19:4:2:25": {
+   "he": "<b>איתא קמי.</b> השתא מתמה הש\"ס על מתני' לפי הנוסחא דהכא בא וראה אם הקדים זמנו פטור וכגוונא דהסיפא שהיה לו אחד למול אחר השבת וכו' והחליף ומלו בשבת דפוטר ר' יהושע ואף שזה הקדים זמנו והרי לא קעביד מצוה ובגוונא דרישא הרי איחר זמנו הוא ומצוה הוא דקעביד דהא מיהת הגיע זמנו למול וחייב בה ר' יהושע בתמיה:",
+   "h": "b3252acd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Come and see.</b> – Now the Talmud wonders at the Mishnah according to the version here: come and see: if he brought his time forward, he is exempt – and like the case of the last clause, where he had one to circumcise after Shabbat, etc., and he exchanged and circumcised him on Shabbat, where Rabbi Yehoshua exempts, even though this one brought his time forward and he does not do a commandment. And in the case of the first clause, he delayed his time, and he does a commandment, for at any rate his time to circumcise had come; and Rabbi Yehoshua makes [him] liable? In wonder.",
+   "note": ""
+  },
+  "19:4:2:26": {
+   "he": "<b>רב הונא אמר חילופין היא מתני' וכו'.</b> דבאמת ר\"ש לא קתני הכי אלא מחלף לה. ובגוונא דקעביד מצוה הוא דפוטר ר' יהושע:",
+   "h": "39aba44a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rav Huna said: the Mishnah is reversed, etc.</b> – For in truth Rabbi Shimon does not teach so, but reverses it; and in the case where he does a commandment Rabbi Yehoshua exempts.",
+   "note": ""
+  },
+  "19:4:2:27": {
+   "he": "<b>אמר ר' יוסי בר' בון.</b> ומאי קושיא הרי מן האי קושיא גופה הוה מקשה ליה לר' ינאי נמי והלכך הוא דמוקי לה להרישא והוא ששכח ומל של שבת בע\"ש ואיכא טעמא דלא נתנה שבת לדחות אצלו. והיינו טעמיה דר' יהושע דמודה בזה שחייב אבל בסיפא נתנה שבת לדחות אצלו וכדאמרן לעיל:",
+   "h": "c351ad7c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yose son of Rabbi Bun said.</b> – And what is the difficulty? For from this very difficulty he would also have objected to Rabbi Yannai; and therefore he establishes the first clause as where he forgot and circumcised the one of Shabbat on the eve of Shabbat, and there is the reason that Shabbat was not given to be overridden for him. And this is the reason of Rabbi Yehoshua, that he agrees in this that he is liable; but in the last clause Shabbat was given to be overridden for him, and as we said above.",
+   "note": ""
+  },
+  "19:4:2:28": {
+   "he": "<b>זו דברי ר\"מ ור\"ש.</b> בהאי פלוגתא דר\"א ור' יהושע אבל לרבי יוסי לעולם הוא פטור בטירדא של מצוה ואע\"פ שעכשיו לא עשה מצוה שכבר היא נעשית וה\"ה אם לא עלתה בידו לעשות המצוה כהוגן:",
+   "h": "676563df",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>These are the words of Rabbi Meir and Rabbi Shimon.</b> – In this dispute of Rabbi Eliezer and Rabbi Yehoshua. But according to Rabbi Yose, he is always exempt in the preoccupation of a commandment, even though now he did not do a commandment, for it was already done; and the same applies if he did not succeed in doing the commandment properly.",
+   "note": ""
+  },
+  "19:4:3:1": {
+   "he": "<b>פירש.</b> המל בשבת ופירש אינו חוזר וכו' כדפרישית במתני' ולר' יוסי אפילו סילק את ידו חוזר אף על הציצין שאינן מעכבין:",
+   "h": "e5c2388c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He withdrew.</b> – One who circumcises on Shabbat and withdrew does not go back, etc., as I explained in the Mishnah. And according to Rabbi Yose, even [if] he removed his hand, he goes back even over the shreds that do not invalidate.",
+   "note": ""
+  },
+  "19:4:3:2": {
+   "he": "<b>היידין.</b> הי ר' יוסי והיכן שמעינן דס\"ל הכי דתנינן תמן בסוף פ\"ג דסוכה י\"ט וכו' מפני שהוציאו ברשות מצוה שטרוד במצוה הוא וכדמוקי לה טעמיה דר' יוסי בהאי תלמודא כדתניא כך היה מנהג בירושלים אדם הולך לביה\"כ לולבו בידו נכנס לבקר את החולה לולבו בידו וכו' אלמא אע\"פ שכבר עשה המצוה ואינו אלא משום מצוה בעלמא טעה בדבר מצוה קרינן ביה ופטור אם הוציאו לר\"ה בשבת ומדחזינן דמיקל ר' יוסי בגמר מצוה ה\"נ חוזר הוא על הציצין אע\"פ שעשה המצוה וסילק ידו דכולה גמר מילתא דמצוה היא:",
+   "h": "6f148b90",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Which.</b> – Which [statement of] Rabbi Yose, and where do we hear that he holds so? For we learned there at the end of chapter three of Sukkah: \"[if the first day of the festival fell on Shabbat,]\" etc., \"because he carried it out with the permission of a commandment\"; that he is occupied with a commandment, and as the reason of Rabbi Yose is established in this Talmud, as it is taught: \"So was the custom in Jerusalem: a person would go to the synagogue with his <i>lulav</i> in his hand, enter to visit the sick with his <i>lulav</i> in his hand,\" etc. Evidently, even though he already did the commandment and it is only because of a mere commandment, we call him \"one who erred in a matter of commandment,\" and he is exempt if he carried it out to the public domain on Shabbat. And since we see that Rabbi Yose is lenient with the completion of a commandment, here too he goes back over the shreds, even though he did the commandment and removed his hand; for all of it is the completion of the matter of the commandment.",
+   "note": ""
+  },
+  "19:4:3:3": {
+   "he": "<b>אף בסכין של מילה ואף במצה כן.</b> כך הוא בפסחים שם וביבמות פ' הערל בהלכה א' וכן הוא לקמן בסוף פרקין וכאן ט\"ס הוא. ולשון שאלה הוא אם אמרינן אף בסכין של מילה כן שאם שכח והוציאו לר\"ה מחמת טירדא פטור הוא לר' יוסי. וכן במצה ששכחה והוציאה לר\"ה בשבת מה אמר בה ר' יוסי. ופשיט לה ממה דאמר ר' יוחנן וכו' אלמא אף דבר שאינו מן המצוה גופה ושאינו מעכב בה הויא כמצוה עצמה לר' יוסי הואיל ונתנה שבת לדחות היום אצל עיקר המצוה. וא\"כ ה\"ה במכשירי מצוה כן ואפילו במצה כן לר' יוסי דכל היכא דשכח מחמת טירדא פטור כעל המצוה עצמה:",
+   "h": "ed615e27",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Also with the knife of circumcision and also with matzah, so.</b> – So it is in Pesaḥim there, and in Yevamot in the chapter \"The uncircumcised,\" in halakhah one; and so it is further on at the end of our chapter; and here it is a scribal error. And it is a language of question: do we say also with the knife of circumcision so, that if he forgot and carried it out to the public domain because of preoccupation, he is exempt according to Rabbi Yose? And likewise with matzah that he forgot and carried out to the public domain on Shabbat, what does Rabbi Yose say about it? And he resolves it from what Rabbi Yoḥanan said, etc. Evidently, even a thing that is not of the commandment itself and does not invalidate it is like the commandment itself according to Rabbi Yose, since Shabbat was given to be overridden today for the essence of the commandment. And if so, the same applies to the preparations of a commandment; and even with matzah so according to Rabbi Yose: that wherever he forgot because of preoccupation, he is exempt, as for the commandment itself.",
+   "note": ""
+  },
+  "19:5:1:1": {
+   "he": "מתני' <b>קטן נימול לשמונה וכו' נולד בין השמשות נימול לתשעה.</b> מפני שבין השמשות ספק הוא מן היום וספק הוא מן הלילה. ושמא היה יום כשנולד. ואם כן כשנימול לתשיעי הוא נימול:",
+   "h": "068e9a7e",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>A child is circumcised on the eighth, etc.; born at twilight, he is circumcised on the ninth.</b> – Because twilight is doubtful [whether it is] of the day and doubtful of the night; and perhaps it was day when he was born; and if so, when he is circumcised on the ninth, he is circumcised [on time].",
+   "note": ""
+  },
+  "19:5:1:2": {
+   "he": "<b>בין השמשות.</b> של ערב שבת. א\"כ אי אפשר למולו בשבת דשמא תשיעי והויא מילה שלא בזמנה ואינה דוחה את השבת. ואינו נימול אלא באחד בשבת והרי נימול לעשרה ואם הוא יום טוב לאחר השבת ואין מילה שלא בזמנה דוחה יום טוב כשם שאינה דוחה את השבת משום שיש בהן עשה ול\"ת ואין מצות מילה שהיא עשה דוחה עשה ול\"ת נימול הוא לאחד עשר. ואם הן שני י\"ט של ר\"ה שהן קדושה אחת וא\"א למולו גם ביום השני נימול הוא לשנים עשר:",
+   "h": "3572a429",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>At twilight.</b> – Of the eve of Shabbat: if so, it is impossible to circumcise him on Shabbat; for perhaps it is the ninth, and it is a circumcision not in its time, and it does not override Shabbat. And he is circumcised only on the first [day] of the week, and behold he is circumcised on the tenth. And if it is a festival after Shabbat – and a circumcision not in its time does not override a festival, just as it does not override Shabbat, because there is in them a positive commandment and a negative commandment, and the commandment of circumcision, which is a positive commandment, does not override a positive and a negative commandment – he is circumcised on the eleventh. And if they are the two festival days of Rosh Hashanah, which are one holiness, and it is impossible to circumcise him also on the second day, he is circumcised on the twelfth.",
+   "note": ""
+  },
+  "19:5:1:3": {
+   "he": "<b>קטן החולה אין מלין אותו עד שיבריא.</b> אם הוא שחלצתו חמה שנשלף ממנו החמימות שהיה לו ממתינין לו שבעה ימים מעת לעת מיום שהתחיל להבריא ומלין אותו ואם הוא שכאבו לו עיניו בעת שיתפתחו עיניו וירפאו מלין אותו מיד וכן כל כיוצא בזה:",
+   "h": "88f0311b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A sick child: one does not circumcise him until he recovers.</b> – If it is that the fever left him, that the heat that he had was withdrawn from him, one waits for him seven full days from the day that he began to recover, and circumcises him. And if it is that his eyes pained him, when his eyes open and are healed, one circumcises him immediately; and likewise anything similar to this.",
+   "note": ""
+  },
+  "19:5:2:1": {
+   "he": "גמ' <b>יש קטן נמול ליומו.</b> כלומר אף על פי שעכשיו הוא ברשות ישראל וחייב למולו מכיון שהוא יליד ביתו ואפ\"ה נימול ליומו הוא כגון שילדה ואח\"כ נתגיירה לשם עבדות והא כיצד שלקח שפחה על מנת שלא גיירה לשם עבדות ואח\"כ נתגיירה אף על פי שזה נולד ברשותו הוא נימול ביום שנולד ואם נתגיירה לשם עבדות ואח\"כ ילדה הרי זה יליד בית שנימול לשמונה:",
+   "h": "a5191026",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>There is a child who is circumcised on his day.</b> – That is, even though now he is in the domain of an Israelite and he is obligated to circumcise him, since he is \"born in his house,\" and even so he is circumcised on his day: such as that she gave birth and afterwards converted for the sake of servitude. And how is this? That he bought a maidservant on condition that he would not convert her for the sake of servitude, and afterwards she converted: even though this one was born in his domain, he is circumcised on the day that he was born. And if she converted for the sake of servitude and afterwards gave birth, this is \"born in the house,\" who is circumcised on the eighth.",
+   "note": ""
+  },
+  "19:5:2:2": {
+   "he": "<b>שאל לר' חגיי.</b> אהא דתנן נולד לבין השמשות נימול לתשעה ואמאי. לא נימא מעתה מכיון שזה נולד בין השמשות יהא נמול בין השמשות של שמיני דממ\"נ נימול לשמונה היא. וקס\"ד דלא מספקא לן בבין השמשות אלא בספק יום ספק לילה ולא שנאמר שמא רגע זו של בין השמשות זה לילה וא\"א למול בלילה אלא ספק מיקרי וא\"כ מוטב למולו בספק יום מלאחר זמנו עד יום המחרת:",
+   "h": "73dfde38",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He asked Rabbi Ḥaggai.</b> – About what we learned, \"born at twilight, he is circumcised on the ninth\"; and why? Let us not say from now: since this one was born at twilight, let him be circumcised at the twilight of the eighth; for whichever way you take it, he is circumcised on the eighth. And it occurred to us that we are not in doubt with twilight except about doubtful day [or] doubtful night; and not that we say perhaps this moment of twilight is night, and it is impossible to circumcise at night; but it is called doubtful. And if so, it is better to circumcise him on a doubtful day than after his time, until the next day.",
+   "note": ""
+  },
+  "19:5:2:3": {
+   "he": "<b>א\"ל אלו הוינן אנא ואת.</b> נכנסין בשער אחד דילמא הוינן יכילן מכוונה להכנס ברגע אחד בתמיה וכך היא הדבר הזה וכי אפשר לכוון שיהא בין השמשות הזה כאותו בין השמשות שנולד שמא אתה מקדים או מאחר רגע אחד ומכיון שא\"א לכוין ושמא בין השמשות השני לילה וא\"א למול בלילה אתה מולו למחרתו שהוא תשיעי וספק:",
+   "h": "a97ecb96",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: if I and you were.</b> – Entering through one gate, perhaps we could be precise to enter at one moment? In wonder. And so is this thing: is it possible to be precise that this twilight should be like that twilight at which he was born? Perhaps you are earlier or later by one moment. And since it is impossible to be precise, and perhaps the second twilight is night, and it is impossible to circumcise at night, you circumcise him on the next day, which is the ninth and doubtful.",
+   "note": ""
+  },
+  "19:5:3:1": {
+   "he": "<b>מהו לסוכו שמן של תרומה.</b> אקטן החולה דמתני' קאי שממתינין לו עד שיבריא ואם מותר לסוכו בשמן תרומה וכן בפרק הערל בהלכה א' גריס נמי להא דמייתי שם להמתני' קטן החולה אין מוהלין אותו עד שיבריא שמואל אמר אפי' אחזתו החמה שעה אחת ממתינין לו לאחרי שנתרפא ל' יום ואותן ל' יום מהו להאכילו מחלבה של תרומה מחלב הנעשה מחטי תרומה מהו לסוכו בשמן של תרומה. וכלומר מי נימא דהויא כערלה שלא בזמנה מאחר שאי אפשר למולו וקיי\"ל ערלה שלא בזמנה לא מעכבה בתרומה כדקאמר לקמן אין ערלה אלא מיום השמיני ולהלן או דילמא הואיל וזה מי שכנגדו בריא בר מימהל הוא ערלה הויא ומעוכב הוא מן התרומה:",
+   "h": "55573fdb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is [the law] regarding anointing him with oil of terumah?</b> – It refers to the sick child of the Mishnah, for whom one waits until he recovers: whether it is permitted to anoint him with oil of terumah. And likewise in the chapter \"The uncircumcised,\" in halakhah one, this too reads, where he brings there the Mishnah \"a sick child, one does not circumcise him until he recovers. Shmuel said: even [if] the fever seized him one hour, one waits for him after he was healed thirty days. And those thirty days, what is [the law] regarding feeding him from milk of terumah, from milk made from wheat of terumah? What is [the law] regarding anointing him with oil of terumah?\" That is, shall we say that it is like a foreskin not in its time, since it is impossible to circumcise him? And we hold that a foreskin not in its time does not prevent [eating] terumah, as he says further on: \"there is no foreskin except from the eighth day onward.\" Or perhaps, since one opposite him [who is] healthy is fit to be circumcised, it is a foreskin, and he is prevented from terumah?",
+   "note": "Terumah could be eaten only by a priest and his household, and an uncircumcised male was excluded from it, as he was from the Passover offering (Exodus 12:48; Bavli Yevamot 70a). Here the question is about a priest's son whose circumcision has been postponed because of illness. May he be fed with terumah in the meantime, for example with milk from a woman who ate terumah wheat or with terumah oil? The answer depends on whether his foreskin already counts as a foreskin before the circumcision becomes possible. The rules for the priestly gifts thus reach as far as a sick infant in a priestly family."
+  },
+  "19:5:3:2": {
+   "he": "<b>נישמעינה.</b> לזה מן הדא מתני' דתנינן התם הערל וכל הטמאין וכו'. ומדקתני הערל סתמא משמע שאף ערל שמתו אחיו מחמת המילה וא\"א למולו עד שיגדיל נמי בכלל הוא וא\"כ ש\"מ דכל כה\"ג אעפ\"י שא\"א למולו מ\"מ מכיון שהגיעה זמן המילה ולא נימול ערל הוא להיות מעוכב מן התרומה:",
+   "h": "c49c9ba8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us hear it.</b> – This from this Mishnah, which we learned there: \"the uncircumcised and all the impure,\" etc. And since it teaches \"the uncircumcised\" without specification, it implies that even an uncircumcised one whose brothers died because of circumcision, and it is impossible to circumcise him until he grows up, is also included. And if so, learn from it that in any such case, even though it is impossible to circumcise him, nevertheless, since the time of circumcision has come and he was not circumcised, he is uncircumcised, so as to be prevented from terumah.",
+   "note": ""
+  },
+  "19:5:3:3": {
+   "he": "<b>אין ערלה אלא מיום השמיני ולהלן.</b> ואע\"ג דאמרינן באחזתו חמה דכל שלשים יום דלאו בר מימהל הוא מעוכב הוא מן התרומה מ\"מ קודם יום השמיני לאו ערלה הויא לפי שעדיין לא הגיע זמן למולו:",
+   "h": "78fabcf5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There is no foreskin except from the eighth day onward.</b> – And even though we say with [one whom] fever seized that all thirty days that he is not fit to be circumcised he is prevented from terumah, nevertheless before the eighth day it is not a foreskin, because the time to circumcise him has not yet come.",
+   "note": ""
+  },
+  "19:5:3:4": {
+   "he": "<b>ותני כן.</b> דמשמיני והלאה הוא דהויא ערלה לעכב בתרומה כל ל' יום וכו' כדלעיל:",
+   "h": "0f18a17b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is taught so.</b> – That from the eighth onward it is a foreskin, to prevent [eating] terumah all thirty days, etc., as above.",
+   "note": ""
+  },
+  "19:5:3:5": {
+   "he": "<b>לילי שמיני מה את עביד לה.</b> אם כהגיע זמן המילה מחשבינן לה או דילמא מכיון דלילה לאו זמן מילה היא ערלה שלא בזמנה הוייא. ופשיט לה ממה דתני בברייתא דלילי שמיני נכנס לדיר להתעשר אלמא דלילה לאו מחוסר זמן מיקרי וה\"נ לילי שמיני כשמיני וערלה הויא ומעכבא בתרומה:",
+   "h": "fe135d3f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The night of the eighth, what do you do with it?</b> – Is it considered as [if] the time of circumcision has come, or perhaps, since night is not the time of circumcision, it is a foreskin not in its time? And he resolves it from what is taught in a baraita, that on the night of the eighth it enters the pen to be tithed. Evidently night is not called \"lacking time\"; and here too the night of the eighth is like the eighth, and it is a foreskin and prevents [eating] terumah.",
+   "note": ""
+  },
+  "19:5:3:6": {
+   "he": "<b>ותני כן.</b> כל שבעת הימים וכו'. אבל לא בלילי שמיני:",
+   "h": "557d793c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is taught so.</b> – \"All seven days,\" etc.; but not on the night of the eighth.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

@@ -1,0 +1,976 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 17,
+ "teil": 1,
+ "template": {
+  "stand": "2a56627d",
+  "created": "2026-12-24",
+  "halakhot": [
+   "17:1",
+   "17:2",
+   "17:3",
+   "17:4",
+   "17:5",
+   "17:6"
+  ],
+  "comments": 118,
+  "temple_notes": 1,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-24",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "17:1:1:1": {
+   "he": "מתני' <b>כל הכלים נוטלין בשבת ודלתותיהן עמהן.</b> כל הכלים שיש להם דלתות כגון שידה תיבה ומגדל ניטלין בשבת ודלתות שיש להם בצדן ניטלות עמהן:",
+   "h": "df7053fe",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>All vessels may be moved on Shabbat, and their doors with them.</b> – All vessels that have doors, such as a chest, a box and a cupboard, may be moved on Shabbat, and the doors that they have at their side may be moved with them.",
+   "note": ""
+  },
+  "17:1:1:2": {
+   "he": "<b>אף על פי שנתפרקו.</b> הדלתות מן הכלים ניטלין ואין דומין לדלתות הבית שאין ניטלין לפי שדלתות הבית אינן מן המוכן לטלטל שאינו כלי אבל אלו הן כלי אגב אביהן:",
+   "h": "cb9a987c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even though they were detached.</b> – The doors from the vessels, they may be moved; \"and they are not like the doors of the house,\" which may not be moved, because the doors of the house are not prepared to be moved, for it is not a vessel. But these are a vessel as subsidiary to their \"father\" [the vessel].",
+   "note": ""
+  },
+  "17:1:2:1": {
+   "he": "גמ' <b>דלתות הבית דרובה.</b> לרבותא קתני וכן דלתות הכלים נקט לרבותא וכדמפרש בסמוך:",
+   "h": "09a7ce6f",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>The doors of the house, its novelty.</b> – It teaches for a novelty; and likewise it takes the doors of the vessels for a novelty, and as he explains nearby.",
+   "note": ""
+  },
+  "17:1:2:2": {
+   "he": "<b>שאף על פי שנתפרקו מערב שבת.</b> נמצא שהיה דעתו מאתמול לעשות כן ולא הוה כבונה אפ\"ה אסור:",
+   "h": "51372dcc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That even though they were detached on the eve of Shabbat.</b> – It turns out that his intention was from yesterday to do so, and it is not like building; even so it is forbidden.",
+   "note": ""
+  },
+  "17:1:2:3": {
+   "he": "<b>שאף על פי שנתפרקו בשבת.</b> וסד\"א שבודאי שלא להחזירו פרקו דמה לו לפרוק ולהחזיר בשבת קמ\"ל דאפ\"ה שרי:",
+   "h": "c578fcc4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That even though they were detached on Shabbat.</b> – And you might have said that he certainly detached it [intending] not to put it back, for why should he detach and put back on Shabbat? It teaches us that even so it is permitted.",
+   "note": ""
+  },
+  "17:1:3:1": {
+   "he": "<b>ואין תשמישן אלא ע\"ג קרקע.</b> לפיכך אינו מן המוכן דלאו כלי נינהו:",
+   "h": "c2c090ad",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And their use is only on the ground.</b> – Therefore it is not prepared, for they are not vessels.",
+   "note": ""
+  },
+  "17:1:3:2": {
+   "he": "<b>כיון שנגדרו.</b> והחמירו באיסורי שבת היו מתירין להן אחת לאחת כשנזהרו יותר עד שהתירו להן הכל:",
+   "h": "6c7bd7f2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Once they were fenced.</b> – And were stringent with the prohibitions of Shabbat, they would permit them one by one, as they were more careful, until they permitted them everything.",
+   "note": ""
+  },
+  "17:1:3:3": {
+   "he": "<b>הציפרין.</b> הם היתדות החדים שחוקקין בהן על הברזל ואדם מקפיד על חדודו:",
+   "h": "0b9ccb8a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The <i>tzipparin</i>.</b> – These are the sharp pegs with which they engrave on iron, and a person is particular about their sharpness.",
+   "note": ""
+  },
+  "17:1:3:4": {
+   "he": "<b>ההוגין.</b> הם ברזלי' גדולי' שמשליכין אותן בחבל לתוך הים ומעמידי' בהן הספינ':",
+   "h": "174bd3e7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The anchors.</b> – These are large irons that they throw on a rope into the sea, and they hold the ship in place with them.",
+   "note": ""
+  },
+  "17:1:3:5": {
+   "he": "<b>קודם להתרת כלים.</b> מניין האחרון שהותרו כולן נשנית מדוכ' דלאח\"כ הכל שרי:",
+   "h": "c575c5f4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Before the permission of vessels.</b> – Before the last vote, when all of them were permitted, [the law of] the mortar was taught; for afterwards everything is permitted.",
+   "note": ""
+  },
+  "17:1:4:1": {
+   "he": "<b>תמן תנינן.</b> מסכת כלים פי\"א:",
+   "h": "738d7dfc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – Tractate Kelim, chapter eleven.",
+   "note": ""
+  },
+  "17:1:4:2": {
+   "he": "<b>קלוסטרא.</b> נגר שראשו עב וראוי לדוך בו שום ונועלין בו דלת:",
+   "h": "acb42185",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Qlustra</i>.</b> – A bolt whose head is thick and fit to pound garlic with, and they lock a door with it.",
+   "note": ""
+  },
+  "17:1:4:3": {
+   "he": "<b>שומטה מפתח זה ותולה בחבירו.</b> ואף ע\"ג דצריך לגופו לתלותו בחבירו ולנועלו בו שומטה ע\"י גרירה אבל טלטול גמר לא ואע\"פ שמלאכתו להיתר לא שרו לו לצורך גופו:",
+   "h": "01f53cf0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He slips it out of this opening and hangs it on its fellow.</b> – And even though he needs it for its own use, to hang it on its fellow and to lock with it, he slips it out by means of dragging; but complete moving, no. And even though its work is for a permitted purpose, they did not permit it to him for its own use.",
+   "note": ""
+  },
+  "17:1:4:4": {
+   "he": "<b>בחצר שלא עירבו.</b> שהרבה בתים פתוחים לה ולא עירבו דכלים ששבתו בבתים אסור להוציאן לחצר וששבתו בחצר מותר לטלטלן בחצר שהחצר כולו רשות לעצמו הוא והבתים מיוחדים לכל איש ביתו ולאחר התרת כלים נשנית דתוך הפתח שנטל הנגר משם כלפנים דמי וקא מטלטל מנא דבית בחצר הלכך שומטה אין דטלטול מן הצד היא אבל טלטול גמור לא:",
+   "h": "1d6a3db4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In a courtyard in which they did not make an <i>eruv</i>.</b> – That many houses open into it and they did not make an <i>eruv</i>. For vessels that rested in the houses it is forbidden to take out to the courtyard; and those that rested in the courtyard it is permitted to move in the courtyard, for the whole courtyard is a domain by itself, and the houses are designated each person for his house. And it was taught after the permission of vessels: for inside the opening, from which he took the bolt, is like inside, and he moves a vessel of the house in the courtyard. Therefore, slipping it out, yes, for it is moving from the side; but complete moving, no.",
+   "note": ""
+  },
+  "17:1:4:5": {
+   "he": "<b>ופריך אם בחצר וכו'.</b> עדיין קשיא סיפא דרבי טרפון אמר דהרי היא ככל הכלים המיטלטלים בחצר הלא כל הכלים נמי אסורים לטלטל מן החצר לבית:",
+   "h": "ce309765",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: if in a courtyard, etc.</b> – The last clause is still difficult, for Rabbi Tarfon said that it is like all vessels that are moved in the courtyard; but all vessels too are forbidden to move from the courtyard to the house.",
+   "note": ""
+  },
+  "17:1:4:6": {
+   "he": "<b>ופריך אי קודם וכו'.</b> נמי קשיא בסיפא הא כל הכלים נמי אסורים לטלטל קודם התרת כלים:",
+   "h": "0fac384d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: if before, etc.</b> – It is also difficult in the last clause; for all vessels too were forbidden to move before the permission of vessels.",
+   "note": ""
+  },
+  "17:1:4:7": {
+   "he": "<b>ומשני כג' כלים.</b> המותרים לטלטל אף קודם התרה:",
+   "h": "c3362362",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: like the three vessels.</b> – That were permitted to be moved even before the permission.",
+   "note": ""
+  },
+  "17:1:4:8": {
+   "he": "<b>סכין קטנה.</b> שחותכין בו לחם ובשר ואוכלין:",
+   "h": "5a735f3a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A small knife.</b> – With which they cut bread and meat and food.",
+   "note": ""
+  },
+  "17:1:4:9": {
+   "he": "<b>ומקצוע של דבלה.</b> איזמל שמחתכין בו דבלה [מלשון] יעשהו במקצועות:",
+   "h": "28935c80",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the cutter of dried figs.</b> – A chisel with which they cut dried figs, from the language of \"he fashions it with planes\" (Isaiah 44:13).",
+   "note": ""
+  },
+  "17:1:4:10": {
+   "he": "<b>וזומי ליסטרא.</b> כף גדולה שמסלקין בו זוהמא של קדרה:",
+   "h": "1a190202",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the skimmer.</b> – A large spoon with which they remove the scum of the pot.",
+   "note": ""
+  },
+  "17:1:5:1": {
+   "he": "<b>חצוצרות תוקע השלישית.</b> לאחר תקיעה השלישית שתוקעין בע\"ש ושובת תניא בתוספתא מניח החצוצרות בראש הגג וקשיא ליה למה מניחה בראש הגג יביאנה לביתו דהא כלי היא:",
+   "h": "705a0da2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Trumpets: he blows the third.</b> – After the third blast that they blow on the eve of Shabbat, and he rests. It is taught in the Tosefta: he puts the trumpet on the top of the roof. And it is difficult for him: why does he put it on the top of the roof? Let him bring it to his house, for it is a vessel.",
+   "note": "On the eve of Shabbat six blasts were blown to stop work and mark the beginning of the holy day. The first blast stopped field work, the second closed the shops, and the third was the signal to light the Shabbat lamps (Bavli Shabbat 35b). In the Temple the priests blew from the corner of the Temple wall (Josephus, <i>Jewish War</i> 4.582). In the towns the blower stood on the roof of the highest building and left the trumpet there once Shabbat began. The Yerushalmi explains that he did not take it home because this rule dates from before the permission to move vessels."
+  },
+  "17:1:5:2": {
+   "he": "<b>ומשני אמר רבי יודן.</b> ברייתא זו דחצוצרת קודם להתרת כלים נישנית:",
+   "h": "6469dfc5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: Rabbi Yudan said.</b> – This baraita of the trumpet was taught before the permission of vessels.",
+   "note": ""
+  },
+  "17:1:6:1": {
+   "he": "<b>קנים.</b> דתנן במנחות לא סידור קנים שהיו נותנין במערכת לחם הפנים בין חלה לחלה להפרידן ליכנס הרוח ביניהם שלא יתעפשו ולא נטילתן מן המערכה הישנה דוחין את השבת נשנית קודם היתר כלים:",
+   "h": "5b0a0c91",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>Reeds.</b> – For we learned in Menachot: \"neither the arranging of the reeds\" – that they would put in the arrangement of the showbread between loaf and loaf, to separate them so that air should enter between them so that they should not grow mouldy – \"nor their removal\" from the old arrangement \"overrides Shabbat.\" It was taught before the permission of vessels.",
+   "note": "The twelve loaves of showbread lay on the golden table in the Heikhal in two rows of six (Leviticus 24:5–9). According to Mishnah Menachot 11:6, golden reeds were placed between the loaves so that air could pass between them and the bread would not grow mouldy. The bread was changed every Shabbat: the old loaves were taken off and eaten by the priests, and new ones put in their place. Arranging and removing the reeds did not override Shabbat. They were set in place on Friday and taken out after Shabbat. Korban HaEdah explains, with the Yerushalmi, that this rule dates from the time before the general permission to move vessels on Shabbat."
+  },
+  "17:1:6:2": {
+   "he": "<b>ומקלות.</b> הא דתנן בפסחים מקלות חלקים דקים היו שם מניחן על כתפו ועל כתף חבירו ותולה ומפשיט אר\"א י\"ד שחל להיות בשבת נותן ידו על כתף חבירו ויד חבירו על כתפו ותולה ומפשיט:",
+   "h": "18b847c7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And poles.</b> – What we learned in Pesaḥim: \"thin smooth poles were there; he puts [one] on his shoulder and on the shoulder of his fellow, and hangs and flays. Rabbi Eliezer said: [on] the fourteenth that fell on Shabbat, he puts his hand on the shoulder of his fellow and the hand of his fellow on his shoulder, and hangs and flays.\"",
+   "note": "On the eve of Passover the offerings were slaughtered in the Temple court in three groups (Mishnah Pesaḥim 5:5–10). After the blood was sprinkled, each animal had to be hung up and flayed. There were iron hooks on the walls and pillars of the court, but not enough for everyone. So two people carried a thin smooth pole on their shoulders and hung the animal on it. When the fourteenth of Nisan fell on Shabbat, according to Rabbi Eliezer the poles were not used; instead each put his hand on the other's shoulder. The Yerushalmi explains that this too dates from before moving vessels was permitted."
+  },
+  "17:1:6:3": {
+   "he": "<b>לווחין של ספינה.</b> נסרים שמונחים בספינה:",
+   "h": "664e29ca",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The planks of a ship.</b> – Boards that are placed in the ship.",
+   "note": ""
+  },
+  "17:1:7:1": {
+   "he": "ה\"ג אמר ר' לא:",
+   "h": "5864c3d9",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"Rabbi La said.\"",
+   "note": ""
+  },
+  "17:1:7:2": {
+   "he": "אף על גב דתימר בכיסוי כלים שמותר לטלטל כיסוי כלים דוקא בשיש עליהן תואר כלי אבל בלא\"ה אסור:",
+   "h": "b68854e8",
+   "temple": "",
+   "note_required": false,
+   "en": "Even though you say regarding covers of vessels that it is permitted to move covers of vessels – specifically when they have the form of a vessel; but without this it is forbidden.",
+   "note": ""
+  },
+  "17:1:7:3": {
+   "he": "<b>בארבעה ובחמשה.</b> שצריך ד' או ה' בני אדם לטלטלו מחמת כבדו אסור אע\"פ שיש לו תואר כלי:",
+   "h": "5cfe7739",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>By four and by five.</b> – That it needs four or five people to move it because of its weight: it is forbidden, even though it has the form of a vessel.",
+   "note": ""
+  },
+  "17:1:7:4": {
+   "he": "<b>מה דמר וכו'.</b> כלומר מהא דא\"ר מנא שמעינן דאפי' ד' וה' בני אדם נמי שרי:",
+   "h": "663dbf8e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What [Rabbi Mana] said, etc.</b> – That is, from what Rabbi Mana said we hear that even [by] four and five people it is also permitted.",
+   "note": ""
+  },
+  "17:1:7:5": {
+   "he": "<b>הוון טלייא וכו'.</b> היו נערים נושאים ספסלו דר\"י בן פזי וגם זקנים היו מסייעים להן לפי שאין הנערים היו יכולים לשאת אותו לבדו הרי שאפילו הרבה בני אדם נמי מותר כל שיש תואר כלי עליו:",
+   "h": "a6ec0129",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The children were, etc.</b> – Youths were carrying the bench of Rabbi Yuda ben Pazi, and elders too were helping them, because the youths could not carry it by themselves. Behold, even many people it is also permitted, whenever there is the form of a vessel on it.",
+   "note": ""
+  },
+  "17:1:7:6": {
+   "he": "<b>קרון.</b> עשוי לבני אדם:",
+   "h": "300f3a6f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A wagon.</b> – Made for people.",
+   "note": ""
+  },
+  "17:1:7:7": {
+   "he": "<b>ופריך ולאו כלי הוא.</b> ומאי קמ\"ל פשיטא דשרי:",
+   "h": "f24ba4aa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: and is it not a vessel?</b> – And what does it teach us? It is obvious that it is permitted.",
+   "note": ""
+  },
+  "17:1:7:8": {
+   "he": "<b>ומשני.</b> שלא תאמר הואיל ואין עשויין לתשמיש אלא במקום שעומדים שם מפני כבדן קמ\"ל דאפ\"ה מותר לטלטלו:",
+   "h": "fedd650f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers.</b> – That you should not say, since they are made for use only in the place where they stand there because of their weight; it teaches us that even so it is permitted to move it.",
+   "note": ""
+  },
+  "17:1:7:9": {
+   "he": "<b>וסוגין גדולים.</b> הם קופות גדולות העשויים מן הקוצים:",
+   "h": "326c581d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And large <i>sugin</i>.</b> – They are large baskets made of thorns.",
+   "note": ""
+  },
+  "17:1:7:10": {
+   "he": "<b>מכבש מטות.</b> מכבש מטות של טרסיים:",
+   "h": "c149de9c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A bed press.</b> – A press for the beds of fullers.",
+   "note": ""
+  },
+  "17:1:7:11": {
+   "he": "<b>כובד העליון והתחתון של אורגים מטלטלין אותן.</b> אע\"ג שהן כבדין ואדם קובע להן מקום אפ\"ה שרי:",
+   "h": "fd517352",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The upper and lower beam of weavers may be moved.</b> – Even though they are heavy and a person fixes a place for them, even so it is permitted.",
+   "note": ""
+  },
+  "17:1:7:12": {
+   "he": "<b>חוץ מן העומדין.</b> היינו עמודים נקובים שהנשים אורגות בהן ול\"נ העמודין הם הדפנות שהכובד העליון והתחתון מונחים בהן:",
+   "h": "215f3700",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Except for the uprights.</b> – That is, pierced posts in which the women weave. And it seems to me that the uprights are the side-pieces in which the upper and lower beam are placed.",
+   "note": ""
+  },
+  "17:1:7:13": {
+   "he": "<b>ה\"ג הדא דתימר בעומדין ששם בקרקע אבל בעומדין שבבנין מותר.</b> וה\"פ הא דאוסר רב בעמודין דוקא כשהן תחובות בקרקע וכשחולצן מן הארץ מזיז העפר ועביד גומא מקום העמוד אבל אם העמודין תחובין בחור שבבנין דלא שייך גביה הזזת עפר שרי:",
+   "h": "95f19a39",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"This which you say is with the uprights that are there in the ground; but with the uprights that are in a building, it is permitted.\"</b> – And this is the explanation: what Rav forbids with the posts is specifically when they are stuck in the ground, and when he pulls them out of the ground he moves the earth and makes a hole in the place of the post. But if the posts are stuck in a hole in the building, where moving earth does not apply, it is permitted.",
+   "note": ""
+  },
+  "17:1:7:14": {
+   "he": "<b>קוריים.</b> הן כלי אורגים:",
+   "h": "7ef374e4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Qurayim</i>.</b> – They are weavers' implements.",
+   "note": ""
+  },
+  "17:1:7:15": {
+   "he": "<b>מה דר\"י וכו'.</b> מהא דר' יוסי שמעינן דמטלטלין דהכי א\"ר יוחנן:",
+   "h": "a4f070b5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What Rabbi Yose, etc.</b> – From what Rabbi Yose [said] we hear that one moves [them], for so Rabbi Yoḥanan said.",
+   "note": ""
+  },
+  "17:1:7:16": {
+   "he": "<b>ר\"י בן פזי לא אמר כן.</b> אלא פליג ארבי יוסה:",
+   "h": "eb61aa94",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yuda ben Pazi did not say so.</b> – But disagrees with Rabbi Yosa.",
+   "note": ""
+  },
+  "17:1:7:17": {
+   "he": "<b>מפני שאין מטלטלין.</b> שאף בחול אין מטלטלין מפני כבדן:",
+   "h": "df953904",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because one does not move.</b> – That even on a weekday one does not move [them] because of their weight.",
+   "note": ""
+  },
+  "17:2:1:1": {
+   "he": "מתני' <b>קורנס.</b> מרטי\"ל:",
+   "h": "00d22560",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>A hammer.</b> – <i>Martel</i>.",
+   "note": ""
+  },
+  "17:2:1:2": {
+   "he": "<b>דבילה.</b> מאחר שעשאה עיגול היא עבה מאד וקשה כגבינה וצריך קרדום לחתכה:",
+   "h": "bccbdc37",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Dried figs.</b> – After he made it into a round cake, it is very thick and hard like cheese, and needs an axe to cut it.",
+   "note": ""
+  },
+  "17:2:1:3": {
+   "he": "<b>מגירה.</b> כעין סכין ויש בה פגימות הרבה:",
+   "h": "374fa72c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A saw.</b> – Like a kind of knife, and it has many notches.",
+   "note": ""
+  },
+  "17:2:1:4": {
+   "he": "<b>לגור בה את הגבינה.</b> לחתכו ולחלקו לפי שממהרה לחתוך דבר עב:",
+   "h": "556904bf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To saw the cheese with it.</b> – To cut it and divide it, because it quickly cuts a thick thing.",
+   "note": ""
+  },
+  "17:2:1:5": {
+   "he": "<b>לגרוף בה את הגרוגרות.</b> מן החביות:",
+   "h": "37f0ce28",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To shovel the dried figs with it.</b> – From the barrels.",
+   "note": ""
+  },
+  "17:2:1:6": {
+   "he": "<b>רחת.</b> פאל\"א בלעז:",
+   "h": "ddcfcfdc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A winnowing shovel.</b> – <i>Pala</i> in the vernacular.",
+   "note": ""
+  },
+  "17:2:1:7": {
+   "he": "<b>מלגז.</b> כמין עתר שקורין פורק\"א ויש לו שלש שיניים ומהפכין בה קש בגורן:",
+   "h": "9b9e2f7e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A pitchfork.</b> – Like a kind of rake that they call <i>forca</i>, and it has three teeth, and they turn straw on the threshing floor with it.",
+   "note": ""
+  },
+  "17:2:1:8": {
+   "he": "<b>לתת עליו לקטן.</b> מזונות:",
+   "h": "4c3a0d3f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To put on it for a child.</b> – Food.",
+   "note": ""
+  },
+  "17:2:1:9": {
+   "he": "<b>כוש.</b> פלך:",
+   "h": "c1b96487",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Spindle.</b> – A spindle.",
+   "note": ""
+  },
+  "17:2:1:10": {
+   "he": "<b>לתחוב בו.</b> תותים וכל פרי רך:",
+   "h": "55461b3e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To pierce with it.</b> – Mulberries and any soft fruit.",
+   "note": ""
+  },
+  "17:2:1:11": {
+   "he": "<b>מחט של יד.</b> מחט קטנה שתופר בה בגדים:",
+   "h": "b01b0ad1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A hand needle.</b> – A small needle with which one sews garments.",
+   "note": ""
+  },
+  "17:2:1:12": {
+   "he": "<b>ושל סקאים.</b> מחט גדולה שתופרים בה שקים:",
+   "h": "2c22282b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And of sackmakers.</b> – A large needle with which they sew sacks.",
+   "note": ""
+  },
+  "17:2:1:13": {
+   "he": "<b>לפתוח בו את הדלת.</b> מי שאבד מפתחו:",
+   "h": "896a158a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To open the door with it.</b> – One who lost his key.",
+   "note": ""
+  },
+  "17:2:2:1": {
+   "he": "גמ' <b>הא שלא לפצע לא.</b> אע\"פ שהוא קורנס של אגוזים ומלאכתו להיתר אסור ליטלו שלא לצורך מתניתין מני רבי נחמיה היא ולא רבנן בתמיה:",
+   "h": "514d03e7",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>But not to crack, no.</b> – Even though it is a hammer for nuts and its work is for a permitted purpose, it is forbidden to take it not for a need. Whose is the Mishnah? It is Rabbi Neḥemiah's and not the Rabbis'? In wonder.",
+   "note": ""
+  },
+  "17:2:3:1": {
+   "he": "<b>בזיירי דו עצר ביה.</b> והן כלי עץ כמו קרשים נתונים במכבש לכבוש בהם בגדים ולפי שאלו הכלים אדם מקפיד עליה' שלא יתקלקלו ושלא יפגמו לפיכך מקצה דעתו מהם וה\"ה קורנס דמתני' נמי בקורנס של זהבים איירי שאדם מקפיד עליו והלכך שלא לפצע לא:",
+   "h": "3ff622d4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With the press with which he squeezes.</b> – And they are wooden implements like boards placed in a press to press garments with them. And because these vessels a person is particular about, that they should not be spoiled and should not be damaged, therefore he puts them out of his mind. And the same applies to the hammer of the Mishnah: it too speaks of a goldsmith's hammer, which a person is particular about; and therefore, not to crack, no.",
+   "note": ""
+  },
+  "17:2:3:2": {
+   "he": "<b>במזורה דו חביט ביה.</b> הוא הכלי שהכובס מכה בו הבגדים על האבן כשמלבנן:",
+   "h": "e891dd2f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With the beater with which he beats.</b> – It is the implement with which the launderer beats the garments on the stone when he whitens them.",
+   "note": ""
+  },
+  "17:2:3:3": {
+   "he": "<b>דו.</b> כמו דהוא:",
+   "h": "3ab8e9b1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Du</i>.</b> – Like \"that it is.\"",
+   "note": ""
+  },
+  "17:2:3:4": {
+   "he": "<b>ובמכונה.</b> הם יתדות המוכנים לנפץ בהם משי:",
+   "h": "83b1b9f0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And with the <i>mekhonah</i>.</b> – These are pegs prepared to comb silk with them.",
+   "note": ""
+  },
+  "17:2:4:1": {
+   "he": "<b>שאין תשמישן לשם שבת.</b> כגון הכוס והכרכד וכל שמיוחד לאיסור:",
+   "h": "68d6bffb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whose use is not for the sake of Shabbat.</b> – Such as the cup and the <i>karkad</i>, and whatever is designated for a forbidden purpose.",
+   "note": ""
+  },
+  "17:2:4:2": {
+   "he": "<b>ה\"ג ומר רבי לעזר וכו'.</b> ומייתי לה הכא שכשם שהקילו בשבת כך החמירו בטומאה:",
+   "h": "c5eb9e21",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"And Rabbi Lazar said,\" etc.</b> – And he brings it here: that just as they were lenient regarding Shabbat, so they were stringent regarding impurity.",
+   "note": ""
+  },
+  "17:2:4:3": {
+   "he": "<b>דלופקי.</b> כלי עץ שמשימי' עליו כלי היין כגון כוסות ואשישות:",
+   "h": "5cf10dea",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Delupqi</i>.</b> – A wooden implement on which they put wine vessels, such as cups and flasks.",
+   "note": ""
+  },
+  "17:2:4:4": {
+   "he": "<b>בסיס דידיה.</b> כן שהדלופקי מונח עליה מפני מה היא טמאה:",
+   "h": "88eb95e3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Its base.</b> – The stand on which the <i>delupqi</i> is placed: why is it impure?",
+   "note": ""
+  },
+  "17:2:4:5": {
+   "he": "<b>טימאו אותה לשם טבלה.</b> ולא אמרינן דהוה ליה כפשוטי כלי עץ:",
+   "h": "4ec51d2a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They made it impure as a tablet.</b> – And we do not say that it is like flat wooden vessels.",
+   "note": ""
+  },
+  "17:2:5:1": {
+   "he": "<b>שרא לי רבי אבא.</b> התיר לי רבי אבא ליטול הקילורית בשבת:",
+   "h": "7cb17faf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Abba permitted me.</b> – Rabbi Abba permitted me to take off the eye salve on Shabbat.",
+   "note": ""
+  },
+  "17:2:5:2": {
+   "he": "<b>קילורית.</b> הוא תחבושת:",
+   "h": "14556d2c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Eye salve.</b> – It is a dressing.",
+   "note": ""
+  },
+  "17:2:5:3": {
+   "he": "<b>דלכן.</b> דאם לא כן אלא שאסור ליטול קילורי' א\"כ למה יהא מותר ליטול מחט של יד ליטול בו את הקוץ:",
+   "h": "4652d5da",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For if not so.</b> – For if not so, but [rather] it is forbidden to take off the eye salve, then why should it be permitted to take a hand needle to take out the thorn with it?",
+   "note": ""
+  },
+  "17:2:5:4": {
+   "he": "<b>מהו מיגבלתא בי\"ט.</b> מהו שיהא מותר לגבל הקילורי' בי\"ט דשאר גיבול מותר ומיבעי ליה אם גם זה מותר:",
+   "h": "e4a167f7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is [the law] regarding kneading it on a festival?</b> – What is [the law], that it should be permitted to knead the eye salve on a festival? For other kneading is permitted, and he asks whether this too is permitted.",
+   "note": ""
+  },
+  "17:2:5:5": {
+   "he": "<b>א\"ל אינו אוכל נפש.</b> ואסור:",
+   "h": "8865d00e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: it is not food for a person.</b> – And it is forbidden.",
+   "note": ""
+  },
+  "17:3:1:1": {
+   "he": "מתני' <b>קנה של זיתים.</b> לאחר מסיקתן צוברן במעטן ושמנן מתאסף בתוכן ונוח לצאת ויש לו קנה להפכו בו ולבדוק אם כמרו כל צרכן ומגיעין לבית הבד:",
+   "h": "bcaaac7d",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>A reed of olives.</b> – After their harvest he heaps them in a vat, and their oil gathers in them and is easy to come out; and he has a reed to turn them with it and to check whether they have softened enough and are ready for the olive press.",
+   "note": ""
+  },
+  "17:3:1:2": {
+   "he": "<b>אם יש קשר בראשו.</b> כעין פקק של קנה קולמס:",
+   "h": "cd3b80a2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If there is a knot at its end.</b> – Like a kind of stopper of a reed pen.",
+   "note": ""
+  },
+  "17:3:1:3": {
+   "he": "<b>מקבל טומאה.</b> דכלי הוא לפי שעב בראשו קצת:",
+   "h": "7281bc40",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It receives impurity.</b> – For it is a vessel, because it is somewhat thick at its end.",
+   "note": ""
+  },
+  "17:3:1:4": {
+   "he": "<b>ואם לאו.</b> לא דמי לכלי:",
+   "h": "c715fa9c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if not.</b> – It is not like a vessel.",
+   "note": ""
+  },
+  "17:3:1:5": {
+   "he": "גמ' <b>קנה שהתקינו וכו'.</b> בא לתרץ הא קנה זה פשוטי כלי עץ הוא ואינו מקבל טומאה לכך קאמר שהתקינו להיות בודק בו זיתים אם הגיעו לקצור וזו היא קבלה בחלל שלו:",
+   "h": "ba68f72b",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>A reed that he prepared, etc.</b> – He comes to answer [the difficulty]: but this reed is a flat wooden vessel and does not receive impurity? Therefore he says: that he prepared it to check olives with it whether they are ready to press; and this is a receptacle in its hollow.",
+   "note": ""
+  },
+  "17:3:1:6": {
+   "he": "<b>ואם לאו.</b> שאין קשר בראשו אין השמן נראית שם מפני שאינו פקוק וכולו חלל הלכך לאו לקבל הוא עשוי וה\"ל פשוטי כלי עץ:",
+   "h": "ca08e407",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if not.</b> – That there is no knot at its end, the oil is not seen there, because it is not stopped up and all of it is hollow; therefore it is not made to receive, and it is like flat wooden vessels.",
+   "note": ""
+  },
+  "17:3:2:1": {
+   "he": "<b>אלא להיות שולה בו.</b> פי' להעלות הזיתים מן המעטן וזו היא קבלתו:",
+   "h": "c960ee62",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But to draw out with it.</b> – Explanation: to bring up the olives from the vat; and this is its receiving.",
+   "note": ""
+  },
+  "17:3:2:2": {
+   "he": "<b>להיות.</b> סותם בו הנסר שלפני החלון:",
+   "h": "f6700e8d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To be.</b> – To block with it the board that is in front of the window.",
+   "note": ""
+  },
+  "17:3:2:3": {
+   "he": "<b>ותלוי.</b> שאין החבל שהוא קשור בו מגיע לארץ:",
+   "h": "e05a7cd6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And hanging.</b> – That the rope with which it is tied does not reach the ground.",
+   "note": ""
+  },
+  "17:3:2:4": {
+   "he": "<b>מתוקן.</b> בהזמנה בעלמא אע\"כ שאינו קשור מותר:",
+   "h": "827c4523",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Prepared.</b> – With mere designation, even though it is not tied, it is permitted.",
+   "note": ""
+  },
+  "17:3:2:5": {
+   "he": "<b>משכני חילפיי.</b> משך אותי חכם אחד ששמו חילפיי והראה לי הנגר שהיו סותמים בו בבית ר' והיה קשור ולא תלוי ודלא כמאן עבדו דלת\"ק בעינן קשור ותלוי ולר' שמעון בן גמליאל לא בעינן קשור:",
+   "h": "5d0f4276",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Ḥilfai drew me.</b> – A sage whose name was Ḥilfai drew me and showed me the bolt with which they blocked [the door] in the house of Rabbi; and it was tied and not hanging. And they acted like no one; for according to the first Tanna we require tied and hanging, and according to Rabban Shimon ben Gamliel we do not require tied.",
+   "note": ""
+  },
+  "17:3:2:6": {
+   "he": "<b>מכיון.</b> שצריך לטלו כל פעם כולו בידו:",
+   "h": "7abe5b3a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Since.</b> – That he must take all of it in his hand each time.",
+   "note": ""
+  },
+  "17:3:2:7": {
+   "he": "<b>נעשה כמפתח.</b> ומותר לטלטלו מיהו קשור בעינן דהא לאו מפתח ממש הוא:",
+   "h": "bcff39a5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It becomes like a key.</b> – And it is permitted to move it; however, we require [it to be] tied, for it is not an actual key.",
+   "note": ""
+  },
+  "17:4:1:1": {
+   "he": "מתני' <b>מסר הגדול.</b> מגירה גדולה שעשוייה לקצוץ קורות:",
+   "h": "4bf47090",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>The large saw.</b> – A large saw made to cut beams.",
+   "note": ""
+  },
+  "17:4:1:2": {
+   "he": "<b>ויתד של מחרישה.</b> הוא כלי גדול העשוי כסכין שבו עושין חריץ של תלם המענה דהנך קפיד עלייהו ומיחד להם מקום דלא חזו למלאכה אחרת:",
+   "h": "fa9722f4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the peg of the plough.</b> – It is a large implement made like a knife, with which they make the cut of the furrow. For about these he is particular and designates a place for them, for they are not fit for other work.",
+   "note": ""
+  },
+  "17:4:2:1": {
+   "he": "גמ' <b>חד אמר לצורך.</b> דאמר ת\"ק היינו לצורך גופו:",
+   "h": "72c7783c",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>One said: for a need.</b> – That the first Tanna says, that is, for its own use.",
+   "note": ""
+  },
+  "17:4:2:2": {
+   "he": "<b>שלא לצורך גופו.</b> אלא לצורך מקומו אבל שלא לצורך כלל אפי' לת\"ק אסור:",
+   "h": "6aa659dd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not for its own use.</b> – But for the sake of its place; but not for a need at all, even according to the first Tanna it is forbidden.",
+   "note": ""
+  },
+  "17:4:2:3": {
+   "he": "<b>שלא לצורך גופו ושלא לצורך מקומו.</b> אלא מחמה לצל:",
+   "h": "ae3e8924",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not for its own use and not for the sake of its place.</b> – But from sun to shade.",
+   "note": ""
+  },
+  "17:4:2:4": {
+   "he": "<b>על המלאים.</b> כלים שהן מלאים אוכלין שמטלטלים שלא לצורך דאוכלים ודאי מותרים לטלטל שלא לצורך:",
+   "h": "8c194505",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>About full ones.</b> – Vessels that are full of food, which one moves not for a need; for food is certainly permitted to move not for a need.",
+   "note": ""
+  },
+  "17:4:2:5": {
+   "he": "<b>ועל הריקנין.</b> כלים שבדעתו למלאותן היום שמותרים לטלטלן שלא לצורך:",
+   "h": "e518340e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And about empty ones.</b> – Vessels that he has in mind to fill today, which are permitted to move not for a need.",
+   "note": ""
+  },
+  "17:4:2:6": {
+   "he": "<b>ופריך אתיא דבית שמאי כרבי נחמיה.</b> אס\"ד דרבי נחמיה סובר שאינן ניטלין אלא לצורך גופו א\"כ סובר כבית שמאי ואת אמרת דהלכה כרבי נחמיה ולא כבית שמאי הוא סובר ואנן קיי\"ל דבית שמאי במקום בית הלל אינו משנה אלא ודאי דרבי נחמיה בין לצורך גופו בין לצורך מקומו מתיר ואתיא אפילו כבית הלל:",
+   "h": "03dd491c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: Beit Shammai come like Rabbi Neḥemiah.</b> – If it occurred to you that Rabbi Neḥemiah holds that they are moved only for their own use, then he holds like Beit Shammai; and you said that the law is like Rabbi Neḥemiah – and does he not hold like Beit Shammai? And we hold that Beit Shammai in the place of Beit Hillel is not [considered] a Mishnah. Rather, certainly Rabbi Neḥemiah permits whether for its own use or for the sake of its place, and he comes even like Beit Hillel.",
+   "note": ""
+  },
+  "17:5:1:1": {
+   "he": "מתני' <b>מעין מלאכה.</b> שום מלאכה ואפילו אינה מעין הראשונה:",
+   "h": "10e1bd76",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>A kind of work.</b> – Any work, even [if] it is not like the first.",
+   "note": ""
+  },
+  "17:5:1:2": {
+   "he": "<b>לצוק לתוכה מקפה.</b> עבה דומיא דעיסה מעורבת במים:",
+   "h": "2a9caa2b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To pour porridge into it.</b> – Thick, similar to dough mixed with water.",
+   "note": ""
+  },
+  "17:5:2:1": {
+   "he": "גמ' <b>תמן תנינן.</b> לעיל בפרק המוציא יין:",
+   "h": "821f9a08",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>There we learned.</b> – Above in the chapter \"One who carries out wine.\"",
+   "note": ""
+  },
+  "17:5:2:2": {
+   "he": "<b>זכוכית.</b> שיעורו כדי לגרוד בו ראש הכרכד:",
+   "h": "08b422b7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Glass.</b> – Its measure is enough to scrape with it the head of the spindle.",
+   "note": ""
+  },
+  "17:5:2:3": {
+   "he": "<b>והכא הוא אומר.</b> ושל זכוכית דוקא כדי לכסות בהן את פי הפך ופחות מכאן אינו ראוי לכלום ולמה יהא חייב על הוצאתו:",
+   "h": "aa2d29fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And here he says.</b> – \"And of glass,\" specifically enough to cover with them the mouth of a flask; and less than this it is not fit for anything. And why should one be liable for carrying it out?",
+   "note": ""
+  },
+  "17:5:2:4": {
+   "he": "<b>כאן בעבה.</b> זכוכית עב בעינן שיעורא רבא לכסות בו את פי הפך:",
+   "h": "be75603d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here with thick.</b> – With thick glass we require a large measure, to cover with it the mouth of a flask.",
+   "note": ""
+  },
+  "17:5:2:5": {
+   "he": "<b>כאן בחדה.</b> סגי כדי לגרוד בו ראש הכרכד:",
+   "h": "b64a0616",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here with sharp.</b> – Enough to scrape with it the head of the spindle suffices.",
+   "note": ""
+  },
+  "17:5:2:6": {
+   "he": "<b>כאן.</b> במתני' איירי במטלטל כדי לטלטלו בשבת צריך שיהא כלי ממש:",
+   "h": "e57f9afc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here.</b> – In the Mishnah it speaks of one who moves; to move it on Shabbat, it must be an actual vessel.",
+   "note": ""
+  },
+  "17:5:2:7": {
+   "he": "<b>כאן במוציא.</b> אפילו אינו כלי כל שיש בו צורך חייב:",
+   "h": "84922470",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here with one who carries out.</b> – Even [if] it is not a vessel, whatever has a use, he is liable.",
+   "note": ""
+  },
+  "17:6:1:1": {
+   "he": "מתני' <b>האבן שבקירויה.</b> דלעת יבישה וחלולה וממלאין בה מים ומתוך שהיא קלה אינה שואבה אלא צפה ונותנין בה אבן להכבידה:",
+   "h": "0019cdff",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>The stone that is in the gourd.</b> – A dry and hollow gourd, and they fill water with it; and because it is light it does not draw but floats, and they put a stone in it to make it heavy.",
+   "note": ""
+  },
+  "17:6:1:2": {
+   "he": "<b>אם ממלאין בה ואינה נופלת.</b> שקשורה יפה הרי היא ככלי עצמו:",
+   "h": "50072227",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If one fills with it and it does not fall.</b> – That it is tied well, it is like the vessel itself.",
+   "note": ""
+  },
+  "17:6:1:3": {
+   "he": "<b>ואם לאו.</b> הרי היא כשאר אבנים ואין מטלטלין את הקירוייה דשויה בסיס לדבר האסור דהיינו האבן:",
+   "h": "4186a0f9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if not.</b> – It is like other stones, and one may not move the gourd, for he made it a base for a forbidden thing, that is, the stone.",
+   "note": ""
+  },
+  "17:6:1:4": {
+   "he": "<b>זמורה.</b> של גפן:",
+   "h": "017a7742",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A shoot.</b> – Of a vine.",
+   "note": ""
+  },
+  "17:6:1:5": {
+   "he": "<b>שהיא קשורה בטפיח.</b> כד ששואבין בו מן הבור:",
+   "h": "8cf4c2c0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That is tied to a pitcher.</b> – A jug with which they draw from the pit.",
+   "note": ""
+  },
+  "17:6:1:6": {
+   "he": "<b>ממלאין בה.</b> דשויא להך זמורה כלי ושוב לא יבוא לתקנה אבל אינה קשורה אע\"פ שתקנה מבע\"י ויש עליה תורת כלי לא דגזרינן שמא למחר תהיה לו ארוכה יותר מדאי ויקטמנה נמצא מתקן כלי בשבת:",
+   "h": "81938370",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One fills with it.</b> – For he made this shoot a vessel, and he will no longer come to repair it. But [if] it is not tied, even though he prepared it while it was still day and it has the status of a vessel, no; for we decree lest tomorrow it be too long for him and he trim it, and it turns out that he repairs a vessel on Shabbat.",
+   "note": ""
+  },
+  "17:6:2:1": {
+   "he": "גמ' <b>אנן תנינן.</b> לקמן במכילתין נוטל אדם את בנו והאבן בידו ואת הכלכלה והאבן בתוכה ואע\"פ שאין בה פירות לא נעשית הכלכלה בסיס לדבר האסור:",
+   "h": "3198b2ea",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>We learned.</b> – Further on in our tractate: \"a person may take his son with the stone in his hand, and the basket with the stone in it\"; and even though there is no fruit in it, the basket does not become a base for a forbidden thing.",
+   "note": ""
+  },
+  "17:6:2:2": {
+   "he": "תני דבי ר' התנאים שבבית ר' שנו במתני' הכלכלה והאוכלין והאבן בתוכה דעיקר נעשית בסיס לפירות הלכך אבן מיטלטלת אגב כלי ופירות שהן מותרין בטלטול:",
+   "h": "d7569b41",
+   "temple": "",
+   "note_required": false,
+   "en": "The school of Rabbi taught: the Tannaim of the house of Rabbi taught in the Mishnah \"the basket, and the food and the stone in it\"; for it essentially became a base for the fruit. Therefore the stone is moved as subsidiary to the vessel and the fruit, which are permitted to be moved.",
+   "note": ""
+  },
+  "17:6:2:3": {
+   "he": "<b>איתפלגון.</b> פליגי בה רבי חייא בר יוסף ור\"י:",
+   "h": "ed5650c9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They disagreed.</b> – Rabbi Ḥiyya bar Yosef and Rabbi Yoḥanan disagree about it.",
+   "note": ""
+  },
+  "17:6:2:4": {
+   "he": "<b>ממלאין בה.</b> ולא אמרינן דקירויה נעשית בסיס לדבר האסור:",
+   "h": "bf79cd34",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One fills with it.</b> – And we do not say that the gourd becomes a base for a forbidden thing.",
+   "note": ""
+  },
+  "17:6:2:5": {
+   "he": "<b>כיון שהיא אפיצה לה.</b> דמתני' איירי שהאבן דחוק בקירויה ודבוק בה הרי היא כגופה ולא שייך בה בסיס:",
+   "h": "a0a48889",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Since it is tight in it.</b> – For the Mishnah speaks of where the stone is pressed into the gourd and attached to it; it is like its body, and \"base\" does not apply to it.",
+   "note": ""
+  },
+  "17:6:2:6": {
+   "he": "<b>ואם לאו אין ממלאין בה.</b> שמעינן דוקא אפוצה הא בלא\"ה אסור ואיך מתירין התם לטלטל הכלכלה עם האבן אע\"פ שאינו אפוץ וקשיא לרבי חייא ב\"י:",
+   "h": "d6fb46d5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if not, one does not fill with it.</b> – We hear: specifically tight; but without this it is forbidden. And how do they permit there to move the basket with the stone even though it is not tight? And it is difficult for Rabbi Ḥiyya bar Yosef.",
+   "note": ""
+  },
+  "17:6:2:7": {
+   "he": "כיון שהאבן עשוי כדי שיכביד את הקירוייה ה\"ל כאלו האבן עיקר וקמיטלטל הקירוייה ע\"ג האבן לכך בעינן אפוצה דליהוי כגופה:",
+   "h": "1e68393e",
+   "temple": "",
+   "note_required": false,
+   "en": "Since the stone is made to make the gourd heavy, it is as if the stone is the main thing, and the gourd is moved on top of the stone; therefore we require [it] tight, so that it should be like its body.",
+   "note": ""
+  },
+  "17:6:2:8": {
+   "he": "<b>מה עביד לה ר\"י.</b> כלומר מאי סייעתא אית ליה מהך מתניתא דדחי מתני' דנוטל מפניה:",
+   "h": "a5dfc1b5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What does Rabbi Yoḥanan do with it?</b> – That is, what support does he have from this baraita, which pushes aside the Mishnah of \"one may take\" because of it?",
+   "note": ""
+  },
+  "17:6:2:9": {
+   "he": "<b>נעשה כמטלטל קירוי' עצמה.</b> שהאבן בטל לקירוייה:",
+   "h": "08a88580",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is like moving the gourd itself.</b> – For the stone is nullified to the gourd.",
+   "note": ""
+  },
+  "17:6:2:10": {
+   "he": "<b>ותני דבי רבי האבן והאוכלים בתוכה.</b> וקשיא מיהו רישא למה מותר ליטול התינוק והאבן בידו:",
+   "h": "e7f341e7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the school of Rabbi taught: the stone and the food in it.</b> – And it is difficult: then why in the first clause is it permitted to take the child with the stone in his hand?",
+   "note": ""
+  },
+  "17:6:2:11": {
+   "he": "<b>תינוק עשו אותו כאוכלין.</b> והרי הוא מטלטל אוכלין ואבן דשרי:",
+   "h": "80ed73a6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They made a child like food.</b> – And he moves food and a stone, which is permitted.",
+   "note": ""
+  },
+  "17:6:2:12": {
+   "he": "<b>כקמיע מומחה ביד התינוק.</b> שבודאי ישתוק התינוק ע\"י האבן ושרי לטלטלו:",
+   "h": "6deb992e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like a proven amulet in the hand of the child.</b> – For the child will certainly be quiet by means of the stone, and it is permitted to move it.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

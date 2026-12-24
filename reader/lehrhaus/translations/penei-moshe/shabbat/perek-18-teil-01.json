@@ -1,0 +1,525 @@
+{
+ "work": "penei-moshe",
+ "masechet": "shabbat",
+ "perek": 18,
+ "teil": 1,
+ "template": {
+  "stand": "e382a918",
+  "created": "2026-12-24",
+  "halakhot": [
+   "18:1",
+   "18:2",
+   "18:3"
+  ],
+  "comments": 62,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-24",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "18:1:1:1": {
+   "he": "מתני' <b>מפנין.</b> אוצר של תבואה וצריך לפנות אותו וכגון לדבר מצוה כדנקיט ואזיל מפני הכנסת אורחין או מפני ביטול בית המדרש כגון שהוא צריך להמקום לקבוע בו בית המדרש מפנין אותו בשבת וכל אחד ואחד ממלא ארבע או חמש קופות של תבן ושל תבואה עד שיפנה המקום:",
+   "h": "83afae79",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Mishnah: <b>One may clear.</b> – A storehouse of grain that needs to be cleared, such as for a matter of commandment, as he goes on to mention: because of hosting guests, or because of the neglect of the study house, such as that he needs the place to set up the study house in it. One may clear it on Shabbat, and each one fills four or five baskets of straw and of grain, until he clears the place.",
+   "note": ""
+  },
+  "18:1:1:2": {
+   "he": "<b>אבל לא את האוצר.</b> כלומר אבל לא יגמור את כל האוצר דילמא אתי לאשוויי גומות. וכן כשמפנה ועדיין האוצר הוא מלא שלא התחיל בו מקודם השבת צריך שלא יכבד הקרקע אלא נכנס ויוצא בו ועושה שביל ברגליו בכניסתו וביציאתו:",
+   "h": "224dbe85",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>But not the storehouse.</b> – That is, but he should not finish the whole storehouse, lest he come to level holes. And likewise, when he clears and the storehouse is still full, that he did not begin with it before Shabbat, he must not sweep the ground; but he goes in and out with it and makes a path with his feet in his going in and his going out.",
+   "note": ""
+  },
+  "18:1:1:3": {
+   "he": "<b>מפנין תרומה טהורה.</b> אפילו ישראל דחזיא לכהן אבל תרומה טמאה לא דאינה ראויה בשבת דאסור להאכיל אף לבהמה בשבת לכ\"ע דהוי כמבער תרומה לקדשים בשבת. ואין מבערין לא בשבת ולא בי\"ט:",
+   "h": "0e1ae979",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>One may clear pure terumah.</b> – Even an Israelite, for it is fit for a priest. But impure terumah, no; for it is not fit on Shabbat, for it is forbidden to feed [it] even to an animal on Shabbat according to everyone, for it is like removing terumah consecrated [to burning] on Shabbat; and one does not remove [it] either on Shabbat or on a festival.",
+   "note": ""
+  },
+  "18:1:1:4": {
+   "he": "<b>ודמאי.</b> דחזי לעניים ומעשר ראשון וכו'. כמפורש בפ' כיצד מפנין:",
+   "h": "42c09cd6",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And <i>demai</i>.</b> – For it is fit for the poor; \"and first tithe,\" etc., as is explained in the chapter \"How does one clear.\"",
+   "note": ""
+  },
+  "18:1:1:5": {
+   "he": "<b>והתורמוס היבש.</b> מפני שהוא מאכל לעניים. נ\"א לעזים אבל לא את הלח:",
+   "h": "efd75564",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And the dry lupine.</b> – Because it is food for the poor; another version: for goats. But not the moist.",
+   "note": ""
+  },
+  "18:1:1:6": {
+   "he": "<b>לא את הלוף.</b> הוא ממיני הבצלים ואינן ראויין כשהן חיין אפילו למאכל בהמה:",
+   "h": "0d494998",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Not the arum.</b> – It is of the kinds of onions, and they are not fit when they are raw, even as animal food.",
+   "note": ""
+  },
+  "18:1:1:7": {
+   "he": "<b>ולא את החרדל.</b> בברייתא והובאה בגמרא גריס מטלטלין החרדל מפני שהוא מאכל יונים ואת החצב מפני שהוא מאכל צבאים:",
+   "h": "d75a8ec0",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And not the mustard.</b> – In the baraita, which is brought in the Gemara, it reads: \"one may move the mustard because it is food for doves, and the squill because it is food for deer.\"",
+   "note": ""
+  },
+  "18:1:1:8": {
+   "he": "<b>מפני שהוא מאכל לעורבים.</b> ואין הלכה כר' שמעון בן גמליאל מפני שאינן מצויין אצל רוב בני האדם ואין מגדלין אותן אלא עשירים לגדולה:",
+   "h": "b9b79aeb",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Because it is food for ravens.</b> – And the law is not like Rabban Shimon ben Gamliel, because they are not found with most people, and only the rich raise them for grandeur.",
+   "note": ""
+  },
+  "18:1:2:1": {
+   "he": "גמ' <b>ר' זעירא שאל לר' יאשיה וכו'.</b> גרסינן להא לעיל ריש פ' המוציא עד ישנן רביעית יין האיטלקי וע\"ש:",
+   "h": "3ca2e338",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Gemara: <b>Rabbi Ze'ira asked Rabbi Yoshiyah, etc.</b> – We read this above at the beginning of the chapter \"One who carries out,\" up to \"there is a quarter [log] of Italian wine\"; and see there.",
+   "note": ""
+  },
+  "18:1:4:1": {
+   "he": "<b>מהו לפנות מן האוצר כסדר הזה.</b> כלומר אוצר שלא התחיל לפנות ממנו קודם השבת מהו שיתחיל לפנות ממנו בשבת כסדר הזה ששנינו ארבע או חמש קופות:",
+   "h": "faeb116a",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>What is [the law] regarding clearing from the storehouse in this order?</b> – That is, a storehouse that he did not begin to clear from before Shabbat: what is [the law] that he should begin to clear from it on Shabbat in this order that we learned, four or five baskets?",
+   "note": ""
+  },
+  "18:1:4:2": {
+   "he": "<b>נשמעינה מן הדא.</b> דתנינן בברייתא אפלוגתא דתנאי גבי תבואה צבורה בזמן שהתחיל בה מע\"ש מותר להסתפק ממנה בשבת ואם לאו אסור להסתפק ממנה בשבת דברי ר' אחא ורבי שמעון מתיר וקתני בסיפא ושוין שלא יגע באוצר אבל עושה הוא שביל ברגליו ונכנס ויוצא וש\"מ דכ\"ע אין מתחילין באוצר תחלה:",
+   "h": "4db6b612",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Let us hear it from this.</b> – For we learned in a baraita a dispute of Tannaim regarding heaped grain: \"when he began with it on the eve of Shabbat, it is permitted to take from it on Shabbat; and if not, it is forbidden to take from it on Shabbat. These are the words of Rabbi Aḥa; and Rabbi Shimon permits.\" And it teaches in the last clause: \"and they agree that he should not touch the storehouse, but he makes a path with his feet and goes in and out.\" And learn from it that according to everyone one does not begin with a storehouse at first.",
+   "note": ""
+  },
+  "18:1:5:1": {
+   "he": "<b>אית תניי תני מטלטלין את הדימוע.</b> סאה תרומה שנפלה לפחות ממאה חולין ונדמע הכל מטלטלין אותו בשבת ואיכא דתני אין מטלטלין:",
+   "h": "866d6ceb",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>There are Tannaim who teach: one may move the mixture (<i>dimua</i>).</b> – A <i>se'ah</i> of terumah that fell into less than a hundred [parts] of ordinary produce, and all of it became a mixture: one may move it on Shabbat. And some teach: one may not move [it].",
+   "note": ""
+  },
+  "18:1:5:2": {
+   "he": "<b>בתרומה טהורה.</b> שנפלה לפחות ממאה חולין דחזיא לכהן כדין דמוע שנמכרת הכל לכהן חוץ מדמי אותה סאה. ומאן דאמר אין מטלטלין בתרומה טמאה שדמעה את החולין ואינה עומדת אלא להסקה ולא חזיא בשבת ולא פליגי הני ברייתות:",
+   "h": "9b569c3f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>With pure terumah.</b> – That fell into less than a hundred [parts] of ordinary produce, which is fit for a priest according to the law of a mixture, that all of it is sold to a priest except for the value of that <i>se'ah</i>. And the one who says one may not move [it] [speaks] of impure terumah that mixed with the ordinary produce, which stands only for burning and is not fit on Shabbat. And these baraitot do not disagree.",
+   "note": ""
+  },
+  "18:1:5:3": {
+   "he": "<b>ובאותו שיש בו כדי להעלות.</b> כלומר וכן נמי מצינו דאף תרומה טמאה מטלטלין והיינו דוקא שיש בו כדי להעלות כגון שנפלה למאה חולין טהורין דאותה מטלטלין אגב החולין כדלקמן. אבל אם אין בה כדי להעלות שנפלה לפחות ממאה לא משום דהוי מדומע ע\"י תרומה טמאה:",
+   "h": "612208af",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And with that which has enough to neutralize [it].</b> – That is, and likewise we also find that even impure terumah one may move; and that is specifically where there is enough to neutralize [it], such as where it fell into a hundred [parts] of pure ordinary produce, for that one may move as subsidiary to the ordinary produce, as follows. But if there is not enough to neutralize it, that it fell into less than a hundred, no, because it is a mixture by means of impure terumah.",
+   "note": ""
+  },
+  "18:1:5:4": {
+   "he": "<b>מאן תנא מטלטלין רבי אליעזר.</b> לאו אדימוע קאי. דהא מילתיה דר\"א לאו בדימוע היא אלא על מתני' דריש פ' נוטל קאי ואיידי דאיירי הכא בטילטול דימוע מייתי לה הכא כדאמרן. וכן אגב האי דלקמן. ובתרומה טמאה איירי דתנינן בפ' נוטל מטלטלין תרומה טמאה עם הטהורה ועם החולין וקאמר דמאן תנא מטלטלין הטמאה עם החולין ר\"א היא דתנינן בפ\"ה דתרומות בהלכה ב' סאה תרומה טמאה שנפלה למאה חולין טהורין. והאי סאה עולה באחד ומאה. ר\"א אומר תרום ותשרף כשתעלה הסאה צריך לשורפה שאני אומר אותה סאה שנפלה היא סאה שעלתה והרי היא תרומה טמאה כמו שהיתה ואינה ראויה אלא לשריפה והשתא הא דתנינן מטלטלין הטמאה עם החולין לר\"א היא דתנינן לה דלדידיה אכתי שם תרומה טמאה עלה ומטלטל הכל אגב החולין דאלו לרבנן דפליגי עליה התם דלא אמרינן אותה שנפלה הוא שעלתה ותעלה ותאכל נקודים או קליות. א\"כ לא מיתוקמא הך דקתני מטלטלין הטמאה עם החולין דאי לפחות ממאה חולין נפלה הוה לה כולה מדומע ע\"י תרומה טמאה ואין מטלטלין כדלעיל ואי למאה נפלה א\"כ אין שם תרומה טמאה עלה:",
+   "h": "ac0c3821",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Who taught \"one may move\"? Rabbi Eliezer.</b> – It does not refer to the mixture; for the statement of Rabbi Eliezer is not about a mixture, but it refers to the Mishnah at the beginning of the chapter \"One may take.\" And since he speaks here of moving a mixture, he brings it here, as we said; and likewise incidentally to what follows. And it speaks of impure terumah, for we learned in the chapter \"One may take\": \"one may move impure terumah with the pure and with ordinary produce.\" And he says: who taught \"one may move the impure with ordinary produce\"? It is Rabbi Eliezer. For we learned in chapter five of Terumot, in halakhah two: \"a <i>se'ah</i> of impure terumah that fell into a hundred [parts] of pure ordinary produce\" – and this <i>se'ah</i> is neutralized in a hundred and one – \"Rabbi Eliezer says: it should be separated and burned.\" When the <i>se'ah</i> is taken up, he must burn it; for I say that that <i>se'ah</i> that fell is the <i>se'ah</i> that was taken up, and it is impure terumah as it was, and it is fit only for burning. And now, what we learned, \"one may move the impure with ordinary produce,\" is according to Rabbi Eliezer that we learn it; for according to him the name of impure terumah is still on it, and he moves all of it as subsidiary to the ordinary produce. For according to the Rabbis, who disagree with him there – that we do not say \"that which fell is that which was taken up,\" and it should be taken up and eaten as crumbs or parched grain – if so, this which teaches \"one may move the impure with ordinary produce\" cannot be established. For if it fell into less than a hundred [parts] of ordinary produce, all of it is a mixture by means of impure terumah, and one may not move [it], as above; and if it fell into a hundred, then the name of impure terumah is not on it.",
+   "note": "Terumah that became impure could no longer be eaten by priests and had to be burned (Mishnah Terumot 2:2). Since it was holy, it was not thrown away; a priest could use it as fuel. Rabbi Eliezer and the Sages disagree about what happens when impure terumah falls into a hundred times its amount of ordinary produce and is neutralized. According to Rabbi Eliezer, the portion taken out must still be burned, because it remains impure terumah. The rules of terumah and its impurity belonged to the system of priestly gifts that supported the priests of the Temple."
+  },
+  "18:1:6:1": {
+   "he": "<b>א\"ר אלעזר עומד אדם מע\"ש וכו'.</b> גרסינן להא לעיל בפ\"ז דדמאי בהלכה ה' על המתני' היו לו תאנים של טבל והוא בבית המדרש או בשדה וכו' וגי' דהכא עיקרית כדפרישית שם:",
+   "h": "a14a50f1",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Elazar said: a person may stand on the eve of Shabbat, etc.</b> – We read this above in chapter seven of Demai, in halakhah five, on the Mishnah: \"If he had figs of <i>tevel</i> and he was in the study house or in the field,\" etc. And the reading here is the main one, as I explained there.",
+   "note": ""
+  },
+  "18:1:6:2": {
+   "he": "<b>אדם עומד מע\"ש ואומר הרי זו תרומה למחר.</b> כלומר דאשמועינן שיכול להתנות ולקרוא לה שם ושלא תהא חלה עליה תרומה אלא למחר בשבת ולא מקודם:",
+   "h": "1395ac3c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>A person may stand on the eve of Shabbat and say: behold, this is terumah for tomorrow.</b> – That is, it teaches us that he can stipulate and designate it, and that it should become terumah only tomorrow on Shabbat and not earlier.",
+   "note": ""
+  },
+  "18:1:6:3": {
+   "he": "<b>ואין אדם עומד בשבת ואומר הרי זה תרומה למחר.</b> שאע\"פ שאינה מפרישה בשבת מ\"מ אפי' קריאת שם אסור מכיון שאינה ראויה להפריש בשבת:",
+   "h": "39782568",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And a person may not stand on Shabbat and say: behold, this is terumah for tomorrow.</b> – For even though he does not separate it on Shabbat, nevertheless even designating is forbidden, since it is not fit to separate on Shabbat.",
+   "note": ""
+  },
+  "18:1:6:4": {
+   "he": "ר' יוסי בר בון פליג שאפי' מע\"ש אין לו לקרות לה שם תרומה למחר מכיון שאין יכול להפרישה בשבת והאי מתני' דדמאי דקתני התם דקורא שם מע\"ש מה שאני עתיד להפריש למחר שאני התם שא\"א לו בענין אחר שהרי הוא בביהמ\"ד או בשדה ואין לו פנאי לתקן אבל בעלמא סבירא ליה דאסור לכתחלה לקרות שם מע\"ש שתהא תרומה בשבת:",
+   "h": "0a7a2522",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Rabbi Yose son of Rabbi Bun disagrees: that even from the eve of Shabbat he should not designate it terumah for tomorrow, since he cannot separate it on Shabbat. And this Mishnah of Demai, which teaches there that he designates on the eve of Shabbat what he will separate tomorrow, is different there, for it is impossible for him in another way, for he is in the study house or in the field and has no leisure to prepare [it]. But in general he holds that it is forbidden in the first place to designate on the eve of Shabbat that it should be terumah on Shabbat.",
+   "note": ""
+  },
+  "18:1:6:5": {
+   "he": "<b>מתני' פליגא על רבי יוסי בר' בון.</b> דתנינן בפ\"ג דטבול יום לגין שהוא טבול יום שנטמא וטבלו אותו היום ומלאוהו מן החבית שיש בו מעשר טבל שטבול הוא לתרומת מעשר שלא ניטלה ממנו ואמר הרי זה תרומת מעשר משתחשך ה\"ז תרומה למחר וכלומר שהתנה שלא תהא תרומת מעשר עד שתחשך ומשום שאם תחול עליה קודם שתחשך נפסלת היא בכלי זה שהוא טבול יום והלכך דבריו קיימים:",
+   "h": "1bdc4749",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>The Mishnah disagrees with Rabbi Yose son of Rabbi Bun.</b> – For we learned in chapter three of Tevul Yom: \"A flask that is a <i>tevul yom</i>\" – that became impure and they immersed it today – \"and they filled it from the barrel in which there is tithe that is <i>tevel</i>,\" that it is <i>tevel</i> for the terumah of the tithe, which was not taken from it, \"and he said: behold, this is terumah of the tithe when it gets dark – behold, it is terumah [of the tithe] tomorrow.\" That is, he stipulated that it should not be terumah of the tithe until it gets dark; because if it took effect on it before it got dark, it would be disqualified in this vessel, which is a <i>tevul yom</i>. And therefore his words stand.",
+   "note": ""
+  },
+  "18:1:6:6": {
+   "he": "<b>ואם אמר הרי זה עירוב לא אמר כלום.</b> דבעינן בעירוב סעודה הראוי מבעוד יום וליכא שאפי' לכהן אינה ראויה עד לאחר הערב שמש שמעינן מיהת שיכול הוא להתנות מע\"ש שלא תהא תרומה עד השבת וקשיא לרבי יוסי בר' בון:",
+   "h": "56f4c3c9",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And if he said: behold, this is an <i>eruv</i>, he has said nothing.</b> – For with an <i>eruv</i> we require a meal that is fit while it is still day, and there is not; for even to a priest it is not fit until after sunset. We hear at any rate that he can stipulate on the eve of Shabbat that it should not be terumah until Shabbat; and it is difficult for Rabbi Yose son of Rabbi Bun.",
+   "note": ""
+  },
+  "18:1:6:7": {
+   "he": "<b>פתר לה לשעבר.</b> כלומר דהתם בדיעבד הוא דמיירי אם אמר ה\"ז תרומת מעשר משתחשך אבל לכתחלה לא:",
+   "h": "1333921c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He explained it [as] after the fact.</b> – That is, that there it speaks after the fact: if he said \"behold, this is terumah of the tithe when it gets dark\"; but in the first place, no.",
+   "note": ""
+  },
+  "18:1:6:8": {
+   "he": "<b>והתני ר' חייה.</b> בברייתא אומר הוא ה\"ז תרומת מעשר משתחשך. אית לך מימר לשעבר בתמיה שהרי אומר לכתחלה קאמר:",
+   "h": "4e1a2567",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>But Rabbi Ḥiyya taught.</b> – In a baraita: \"he says: behold, this is terumah of the tithe when it gets dark.\" Can you say after the fact? In wonder; for \"he says\" means in the first place.",
+   "note": ""
+  },
+  "18:1:6:9": {
+   "he": "<b>חזר בו רבי יוסי בר' בון מהדא.</b> כשהקשו לו מהדא דר' חייה חזר בו ממה שאמר בתחלה:",
+   "h": "84bd529f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Yose son of Rabbi Bun retracted from this.</b> – When they objected to him from this [baraita] of Rabbi Ḥiyya, he retracted from what he said at first.",
+   "note": ""
+  },
+  "18:1:6:10": {
+   "he": "<b>מאי כדון.</b> השתא מפרש לה כלומר והיאך הוא מתנה כשאינו רוצה לקרות לה שם תרומה עד למחר:",
+   "h": "6ccd0690",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>What then?</b> – Now he explains it; that is, and how does he stipulate when he does not want to designate it terumah until tomorrow?",
+   "note": ""
+  },
+  "18:1:6:11": {
+   "he": "<b>מכבר לכשאפרישנה.</b> כלו' מעכשיו ולכשאפרישנ' תהא עליה שם תרומה למפרע:",
+   "h": "eb366e49",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Already, for when I separate it.</b> – That is, from now, and when I separate it, the name of terumah should be on it retroactively.",
+   "note": ""
+  },
+  "18:1:6:12": {
+   "he": "<b>הגע עצמך שהיתה תרומה טהורה.</b> וראויה היא לאכילה בשבת לכהן ועל כרחך צריך הוא שיפריש מקודם השבת והאיך יתנהג בשאינו רוצה לקרות לה שם תרומה עכשיו:",
+   "h": "2920479f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Consider: if it was pure terumah.</b> – And it is fit for eating on Shabbat for a priest, and perforce he must separate before Shabbat; and how should he act when he does not want to designate it terumah now?",
+   "note": ""
+  },
+  "18:1:6:13": {
+   "he": "<b>מכבר לכשאוכלנה.</b> אם טהורה היא יאמר כך מעכשיו ולכשאוכלנה אם כהן הוא או שיאמר ולכשיאכל הכהן תחול עליה שם תרומה:",
+   "h": "940c9975",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Already, for when I eat it.</b> – If it is pure, he should say so: from now, and when I eat it – if he is a priest – or he should say \"and when the priest eats,\" the name of terumah should take effect on it.",
+   "note": ""
+  },
+  "18:1:6:14": {
+   "he": "<b>הגע עצמך שהיתה תרומה טמאה.</b> כגון שנטמא הטבל והתרומה תהיה טמאה ואינה ראויה לאכילה ולשריפה היא עומדת והאיך יאמר בה:",
+   "h": "975349af",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Consider: if it was impure terumah.</b> – Such as that the <i>tevel</i> became impure and the terumah will be impure, and it is not fit for eating and stands for burning: and how should he say about it?",
+   "note": ""
+  },
+  "18:1:6:15": {
+   "he": "<b>מכבר.</b> מעכשיו ולכשאניחנה בקרן זוית כדי ליתנה לכהן לשורפה אחר השבת תחול עליה שם תרומה ובשביל לתקן הטבל קורא לה שם דחולין טמאין חזו ליה:",
+   "h": "b142218c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Already.</b> – From now, and when I put it in a corner in order to give it to a priest to burn it after Shabbat, the name of terumah should take effect on it. And in order to rectify the <i>tevel</i> he designates it; for impure ordinary produce is fit for him.",
+   "note": ""
+  },
+  "18:1:7:1": {
+   "he": "<b>תני מטלטלין אחד תרומה טהורה ואחד תרומה טמאה.</b> ובשהתנה מע\"ש מיירי וכדלעיל דאי בתרומה טמאה בעלמא הא אנן תנן הטמאה עם הטהורה או עם החולין בדווקא:",
+   "h": "dff4a618",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>It is taught: one may move both pure terumah and impure terumah.</b> – And it speaks of where he stipulated on the eve of Shabbat, and as above. For if with plain impure terumah, but we learned specifically \"the impure with the pure or with ordinary produce.\"",
+   "note": ""
+  },
+  "18:1:7:2": {
+   "he": "<b>א\"ר זעירא הדא אמרה וכו'.</b> ואמתני' דדמאי קאי וכלומר דממתני' שמעינן כן שהרי כשאומר שאני עתיד להפריש למחר אכתי טבל היא אלא משום שיש עליו תנאי מטלטלו בשבת להפריש למחר דהא מטלטלו כשמפריש ממנו:",
+   "h": "1f00dcfd",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Ze'ira said: this says, etc.</b> – And it refers to the Mishnah of Demai. That is, from the Mishnah we hear so: for when he says \"what I will separate tomorrow,\" it is still <i>tevel</i>; only because there is a stipulation on it, he moves it on Shabbat in order to separate tomorrow, for he moves it when he separates from it.",
+   "note": ""
+  },
+  "18:1:7:3": {
+   "he": "<b>כיצד הוא עושה.</b> לאותו טבל של תנאי נותן עיניו במקצתו במה שאמר להפריש למתר וסומך על זה לתרומה ולמעשר ואוכל את השאר:",
+   "h": "ed47250c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>How does he act?</b> – That <i>tevel</i> with a stipulation: he sets his eyes on part of it, on what he said he would separate tomorrow, and relies on this for terumah and for tithe, and eats the rest.",
+   "note": ""
+  },
+  "18:1:8:1": {
+   "he": "תני בתוספא פט\"ו מטלטלין החרדל וכו':",
+   "h": "10c6032f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "It is taught in the Tosefta, chapter fifteen: one may move the mustard, etc.",
+   "note": ""
+  },
+  "18:1:8:2": {
+   "he": "<b>נעמיות.</b> בנות היענה:",
+   "h": "93203cd9",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Ostriches.</b> – Ostrich young.",
+   "note": ""
+  },
+  "18:1:9:1": {
+   "he": "<b>מה אנן קיימין.</b> לפלוגתייהו. אלא כי אנן קיימין וכו'. דרבנן סברי הואיל ואין אותו המין מצוי בשוק לשאר כל האדם אע\"פ שיש לזה כמי שאין לו דהרי לא שכיחי ורשב\"ג ס\"ל בתר דידיה אזלינן וה\"ז כמי שהן ג\"כ בשוק:",
+   "h": "0b8b3369",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>What are we dealing with?</b> – Regarding their dispute. \"Rather, where we are dealing,\" etc. For the Rabbis hold: since that kind is not found in the market for all other people, even though this one has [it], it is as if he does not have [it], for they are not common. And Rabban Shimon ben Gamliel holds that we go after him, and it is as if they are also in the market.",
+   "note": ""
+  },
+  "18:1:10:1": {
+   "he": "גמ' <b>אמר ר' זעירא לא אתיא.</b> מתני' דקתני ואם לאו אין מטלטלין אותן ואע\"פ שהן ראויין לישב עליהן ומפני שלא התקינן לכך א\"כ לא אתיא אלא כר' חנינא וכו' כדאמר לעיל בפ' במה טומנין בהלכה ב' דצריך שייחדנו לכך מע\"ש. וה\"נ מהאי טעמא אין מטלטלין אותן כדאמרן:",
+   "h": "ab268b4d",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Gemara: <b>Rabbi Ze'ira said: it does not come.</b> – The Mishnah, which teaches \"and if not, one may not move them,\" even though they are fit to sit on, because he did not prepare them for this. If so, it comes only like Rabbi Ḥanina, etc., as he said above in the chapter \"With what may one insulate,\" in halakhah two, that he must designate it for this from the eve of Shabbat. And here too, for this reason one may not move them, as we said.",
+   "note": ""
+  },
+  "18:1:10:2": {
+   "he": "<b>אמר ר' יוסי שנייא היא הכא.</b> במתני' שהוא בכוסא וזהו חבילה ודוגמתו לעיל סוף פ' כלל גדול בהוצאת כיס קטן וכדפרישית שם ואין ראוי לישיבה ולכ\"ע עד שיתקינן לכך:",
+   "h": "d4564d2b",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Yose said: it is different here.</b> – In the Mishnah, that it is in a bundle, and that is a package; and its example is above at the end of the chapter \"A great principle,\" regarding carrying out a small purse, and as I explained there. And it is not fit for sitting, and according to everyone [only] when he prepares them for this.",
+   "note": ""
+  },
+  "18:2:1:1": {
+   "he": "מתני' <b>חבילי קש.</b> אגודות של קש ושל עצים ושל זרדים והן ענפי אילן לחים וראוין למאכל בהמה:",
+   "h": "724e22f9",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Bundles of straw.</b> – Bundles of straw and of wood and of shoots, which are moist tree branches and fit as animal food.",
+   "note": ""
+  },
+  "18:2:1:2": {
+   "he": "<b>כופין את הסל לפני האפרוחים וכו'.</b> ואין זה מבטל כלי מהיכנו לפי שאין האפרוחים עומדים עליו ולא היה שם בין השמשות:",
+   "h": "19e0818c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One may turn the basket over before the chicks, etc.</b> – And this is not nullifying a vessel from its preparedness, because the chicks do not stand on it, and it was not there at twilight.",
+   "note": ""
+  },
+  "18:2:1:3": {
+   "he": "<b>תרנגולת שברחה.</b> מן הבית דוחין אותה בידים עד שתכנס אבל לא מדדין מפני שהיא נשמטת מן היד ונמצא זה מגביה ומטלטלה וכן ע\"י שנשמטת נתלשין הן כנפיה וה\"ה לשאר בהמה חיה ועוף אין עוקרין אותן ממקומן ואפי' בחצר ואצ\"ל ברה\"ר אלא דוחין אותן עד שיכנסו. אבל מדדין אותן בחצר ולא ברה\"ר שמא יגביהם:",
+   "h": "68248e66",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A hen that fled.</b> – From the house: one pushes it with the hands until it enters; but one does not lead it by holding, because it slips from the hand and it turns out that this one lifts and moves it; and likewise, by its slipping, its wings are plucked. And the same applies to other domestic animals, wild animals and birds: one does not uproot them from their place, even in a courtyard, and it is not necessary to say in the public domain; but one pushes them until they enter. But one may lead them by holding in the courtyard, and not in the public domain, lest he lift them.",
+   "note": ""
+  },
+  "18:2:1:4": {
+   "he": "<b>מדדין עגלים וסייחים ברה\"ר.</b> ובנוסחת משנה שבבבלי לא כתוב ברה\"ר:",
+   "h": "a1024fe4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One may lead calves and foals in the public domain.</b> – And in the version of the Mishnah that is in the Bavli, \"in the public domain\" is not written.",
+   "note": ""
+  },
+  "18:2:1:5": {
+   "he": "<b>והאשה מדדה את בנה.</b> אוחזו בזרועו מאחוריו והוא מניע רגליו:",
+   "h": "3d258f07",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And a woman may lead her son.</b> – She holds him by his arm from behind, and he moves his legs.",
+   "note": ""
+  },
+  "18:2:1:6": {
+   "he": "<b>א\"ר יהודה אימתי בזמן שהוא נוטל אחת.</b> כשמניע רגליו יכול הוא להיות ניטל להגביה אחת מרגליו ומניח אחת אבל אם היה גורר את רגליו אסור לפי שהוא כנושא אותו ובקטן כל כך שהוא גורר רגליו לא אמרינן החי נושא את עצמו והלכה כר' יהודה דכל מקום שאומר אימתי או בד\"א אינו אלא לפרש דברי חכמים:",
+   "h": "4c4d264c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yehuda said: when? When he lifts one.</b> – When he moves his legs, he can lift one of his legs and put down one. But if he was dragging his legs, it is forbidden, because it is as if she carries him; and with a child so small that he drags his legs, we do not say \"the living carries itself.\" And the law is like Rabbi Yehuda; for wherever he says \"when?\" or \"when was this said?\" it is only to explain the words of the Sages.",
+   "note": ""
+  },
+  "18:2:2:1": {
+   "he": "<b>התיב ר' אלעזר.</b> על הא דר' יוסי והתנינן חבילי קש וכי קש לאו כמפוזר הוא שאפי' הוא בחבילה הוא והוא רק נוח לישב עליו ואפ\"ה אין מטלטלין אותן עד שיתקינן לכך:",
+   "h": "393e091f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Elazar objected.</b> – To this [statement] of Rabbi Yose: but we learned \"bundles of straw\"; and is straw not like scattered? For even [if] it is in a bundle, it is soft and comfortable to sit on; and even so one may not move them until he prepares them for this.",
+   "note": ""
+  },
+  "18:2:2:2": {
+   "he": "<b>מתניתא פליגא וכו'.</b> כל הא עד סוף הלכה גרסינן לה לעיל פ' כירה בהלכה ז' ושם תמצא מפורש:",
+   "h": "1f62a2b4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Mishnah disagrees, etc.</b> – All this up to the end of the halakhah we read above in the chapter \"A stove,\" in halakhah seven; and there you will find it explained.",
+   "note": ""
+  },
+  "18:3:1:1": {
+   "he": "מתני' <b>אין מילדין את הבהמה בי\"ט.</b> מילדין הוא משיכת הולד מן הרחם ולא התירו טירחא זו לבהמה אפי' בי\"ט:",
+   "h": "cc0fd314",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One may not deliver an animal on a festival.</b> – Delivering is drawing the young out of the womb; and they did not permit this exertion for an animal, even on a festival.",
+   "note": ""
+  },
+  "18:3:1:2": {
+   "he": "<b>אבל מסעדין.</b> עוזרין אותה ואוחזין את הולד שלא יפול לארץ ונופח לו בחוטמו ונותנין לו דד לתוך פיו כדי שיניק:",
+   "h": "cc08ae73",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But one may assist.</b> – Help it and hold the young so that it should not fall to the ground, and blow into its nose, and put the teat into its mouth so that it should suck.",
+   "note": ""
+  },
+  "18:3:1:3": {
+   "he": "<b>ומילדין את האשה בשבת.</b> ואפי' בדאיכא איסורא דאורייתא כגון שלא כלו חדשיו ולא פסקו גדוליו דהוי כעוקר דבר מגדולו:",
+   "h": "efcd0a1e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one may deliver a woman on Shabbat.</b> – And even where there is a Torah prohibition, such as that its months were not completed and its hair was not finished [growing], for it is like uprooting a thing from its place of growth.",
+   "note": ""
+  },
+  "18:3:1:4": {
+   "he": "<b>וקורין לה חכמה.</b> מילדת הבקיאה בכך ממקום למקום ואין חוששין לאיסור תחומין:",
+   "h": "273bc8ff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one may call a midwife for her.</b> – A midwife who is expert in this, from place to place, and one is not concerned about the prohibition of Shabbat boundaries.",
+   "note": ""
+  },
+  "18:3:1:5": {
+   "he": "<b>ומחללין עליה את השבת.</b> בגמ' קאמר לאתויי שאם היתה צריכה לנר חברתה מדלקת לה וקמ\"ל שאפי' היא סומא משום דמכל מקום מתישבת דעתה בכך דסברה אי איכא מידי חזיא חברתא ועבדא לי:",
+   "h": "f629d382",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one desecrates Shabbat for her.</b> – In the Gemara he says: to include that if she needed a lamp, her friend lights [it] for her. And it teaches us that even [if] she is blind; because at any rate her mind is settled by this, for she thinks: if there is something [needed], my friend will see and do it for me.",
+   "note": ""
+  },
+  "18:3:1:6": {
+   "he": "ומשעה שהתחיל הדם להיות שותת עד שתלד וכן אחר שילדה עד שלשה ימים מחללין עליה את השבת ועושין כל צרכיה בין אמרה צריכה אני בין שאמרה איני צריכה ומשלשלה ועד שבעה אם אמרה איני צריכה אין מחללין עליה את השבת ואם שתקה ואצ\"ל אם אמרה צריכה אני מחללין עליה את השבת ומשבעה ועד שלשים יום הרי היא כחולה שאין בו סכנה ואפי' אמרה צריכה אני אין עושין לה מלאכה אלא ע\"י נכרי כדין חולה שאין בו סכנה:",
+   "h": "1fb4c9b7",
+   "temple": "",
+   "note_required": false,
+   "en": "And from the time that the blood began to flow until she gives birth, and likewise after she gave birth up to three days, one desecrates Shabbat for her and does all her needs, whether she said \"I need\" or said \"I do not need.\" And from three and up to seven, if she said \"I do not need,\" one does not desecrate Shabbat for her; and if she was silent – and it is not necessary to say if she said \"I need\" – one desecrates Shabbat for her. And from seven up to thirty days, she is like a sick person in whom there is no danger; and even [if] she said \"I need,\" one does not do labor for her except by means of a gentile, according to the law of a sick person in whom there is no danger.",
+   "note": ""
+  },
+  "18:3:1:7": {
+   "he": "<b>וקושרין את הטבור.</b> של הולד שהוא ארוך ואם לא יקשרהו ויכרכו אותו יצאו מעיו אבל אין חותכין אותו בשבת ורבי יוסי אומר אף חותכין והלכה כר' יוסי:",
+   "h": "52e8a6eb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one may tie the umbilical cord.</b> – Of the child, which is long; and if he does not tie it and wrap it, his intestines will come out. But one does not cut it on Shabbat. And Rabbi Yose says: one may also cut [it]. And the law is like Rabbi Yose.",
+   "note": ""
+  },
+  "18:3:1:8": {
+   "he": "<b>וכל צרכי מילה עושין בשבת.</b> כמפורש בפרק דלקמן בהלכה ב':",
+   "h": "bf18bdf0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And all the needs of circumcision one does on Shabbat.</b> – As is explained in the following chapter, in halakhah two.",
+   "note": ""
+  },
+  "18:3:2:1": {
+   "he": "גמ' איזהו סיוע וכו' תוספתא פי\"ו:",
+   "h": "f0a3fc5b",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: What is assisting, etc.: Tosefta, chapter sixteen.",
+   "note": ""
+  },
+  "18:3:2:2": {
+   "he": "<b>אף מרחמין על הבהמה ביום טוב.</b> ובתוספתא גריס בהמה טהור' וכדמפרש ואזיל שאם ריחקה את הולד נותנין גוש של מלח על רחמה שמתוך כך נזכרת צערה ומרחמת ורוצה היא להניק את בנה. ודוקא בהמה טהורה אבל טמאה לא מרחקא ואי מרחקא תו לא מקרבא:",
+   "h": "aac5f5ce",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One may even have mercy on the animal on a festival.</b> – And in the Tosefta it reads \"a pure animal,\" and as he goes on explaining: that if it rejected the young, one puts a lump of salt on its womb, for through this it remembers its pain and has mercy and wants to suckle its young. And specifically a pure animal; but an impure one does not reject, and if it rejects, it does not draw near again.",
+   "note": ""
+  },
+  "18:3:3:1": {
+   "he": "<b>וקוראין לה וכו'.</b> כהאי דתנינן לקמן בפ\"ב דר\"ה ולא אלו בלבד אלא אף חכמה הבאה לילד וכו' הרי אלו כאנשי העיר ויש להם אלפים אמה לכל רוח. וקמ\"ל דהא דלא תני הכי בהדיא כן משום דסמיך על הא דתני לה התם:",
+   "h": "34b6342c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one may call for her, etc.</b> – Like what we learn further on in chapter two of Rosh Hashanah: \"And not only these, but also a midwife who comes to deliver,\" etc., \"behold, these are like the people of the town, and they have two thousand cubits in every direction.\" And it teaches us that it does not teach so explicitly here, because it relies on what it teaches there.",
+   "note": ""
+  },
+  "18:3:4:1": {
+   "he": "ומחללין וכו' ומפרש שמואל שעושין לה מדורה ואפי' בתקופת תמוז:",
+   "h": "79bdc15b",
+   "temple": "",
+   "note_required": false,
+   "en": "\"And one desecrates,\" etc.: and Shmuel explains that one makes a fire for her, even in the season of Tammuz.",
+   "note": ""
+  },
+  "18:3:5:1": {
+   "he": "<b>וקושרין וכו'.</b> כהדא עובדא וכו' כלומר וכן לענין חותכין וכהאי דאתת ושאלת לרבי ואמר בתחלה שישאלו להמילדת היאך המנהג וא\"ל אין כאן מילדת שיודעת אלא היא. וא\"ל זיל בתר מנהגא ואמרה אין כאן מנהג ידוע ואמר לה זילי חתיך וכר' יוסי:",
+   "h": "3a4c6305",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one may tie, etc.</b> – Like this incident, etc. That is, and likewise regarding \"one may cut,\" and like that [woman] who came and asked Rabbi. And he said at first that they should ask the midwife what the custom is. And she said to him: there is no midwife here who knows, only she. And he said to her: go after the custom. And she said: there is no known custom here. And he said to her: go and cut; and [this is] like Rabbi Yose.",
+   "note": ""
+  },
+  "18:3:6:1": {
+   "he": "<b>כיני מתניתא וכו'.</b> משום דקשיא ליה מאי שיטתא דמילה הכא ועוד הא תנינן לה במקומה בפרק דלקמן הלכך קאמר דכן צריך לפרש המתני' וכל צורכי חיה וכלומר דכשם קתני כשם שכל צרכי מילה עושין בשבת כך כל צרכי חיה נעשין בשבת:",
+   "h": "1669a448",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So is the Mishnah, etc.</b> – Because it was difficult for him: what is the connection of circumcision here? And further, we learn it in its place in the following chapter. Therefore he says that one must explain the Mishnah so: \"and all the needs of a woman in childbirth.\" That is, it teaches thus: just as all the needs of circumcision are done on Shabbat, so all the needs of a woman in childbirth are done on Shabbat.",
+   "note": ""
+  },
+  "18:3:6:2": {
+   "he": "<b>תני השליא הזאת.</b> שהולד היה מונח בתוכה בשבת שא\"א לטמנה בארץ וכדי שלא יוצן הולד העשירים טומנין אותה בשמן וכו' אלו ואלו טומנין אותה אחר השבת בארץ כדי ליתן ערבון לארץ כלומר למשכון ולסימן שישוב אל העפר כשהיה:",
+   "h": "725304fc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught: this placenta.</b> – In which the child was lying, on Shabbat, when it is impossible to bury it in the ground; and so that the child should not become cold, the rich bury it in oil, etc. Both these and those bury it after Shabbat in the ground, in order to give a pledge to the earth; that is, as a pledge and as a sign that he will return to the dust as he was.",
+   "note": ""
+  },
+  "18:3:6:3": {
+   "he": "הדרן עלך פרק מפנין",
+   "h": "8b8c206c",
+   "temple": "",
+   "note_required": false,
+   "en": "We have finished the chapter \"One may clear.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}
