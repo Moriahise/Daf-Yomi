@@ -1,0 +1,935 @@
+{
+ "work": "penei-moshe",
+ "masechet": "shabbat",
+ "perek": 12,
+ "teil": 1,
+ "template": {
+  "stand": "10fd657a",
+  "created": "2026-12-24",
+  "halakhot": [
+   "12:1",
+   "12:2",
+   "12:3",
+   "12:4",
+   "12:5"
+  ],
+  "comments": 113,
+  "temple_notes": 2,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-24",
+ "source": {
+  "title": "Penei Moshe on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "12:1:1:1": {
+   "he": "מתני' <b>הבונה.</b> שאמרו באבותמלאכות:",
+   "h": "b73f722b",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One who builds.</b> – Which they mentioned among the primary labors.",
+   "note": ""
+  },
+  "12:1:1:2": {
+   "he": "<b>כמה יבנה.</b> משום דה\"א דאין מדרך לבנות אלא מה שנקרא בנין ולפיכך מפרש בה התנא יותר מבשארי אבות מלאכות שנשנו שלא מצינו ששואל בהם כמה יקצור או כמה יחרוש וכו' וכאן מאריך בלישניה הוא וכדאמרן להשמיענו דהבונה כל שהוא חייב לפי שכך מצינו במשכן שכן קרש שנפל בו דרנא הטיף לתוכי אבר וסותמו:",
+   "h": "d173afb0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How much must he build?</b> – Because one might have said that it is not the way [to count as] building except what is called a building; and therefore the Tanna explains more about it than about the other primary labors that were taught, for we do not find that he asks about them \"how much must he reap?\" or \"how much must he plough?\", etc. And here he is lengthy in his language, as we said, to let us hear that one who builds any amount is liable; for so we find in the Tabernacle, that if a worm made a hole in a board, they would drip lead into it and seal it.",
+   "note": "The boards of the Mishkan were made of acacia wood and overlaid with gold (Exodus 26:15, 29). According to the Sages, if a worm bored a hole in one, it was not replaced. The hole was filled by dripping molten lead into it. This small repair counted as building, and so building of any amount is a full labor on Shabbat. The care taken over each single board shows how the structure of the sanctuary was kept whole through the years in the wilderness."
+  },
+  "12:1:1:3": {
+   "he": "<b>המסתת את האבן.</b> שמתקנו מן הצדדים ומרבעו וזהו גמר מלאכה כמו המכה בפטיש:",
+   "h": "64fc6e77",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who dresses the stone.</b> – That he trims it on the sides and squares it; and this is the completion of the work, like one who strikes with a hammer.",
+   "note": ""
+  },
+  "12:1:1:4": {
+   "he": "<b>ובמעצד.</b> קורנס של ברזל:",
+   "h": "c45a091a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And with an adze.</b> – An iron mallet.",
+   "note": ""
+  },
+  "12:1:1:5": {
+   "he": "<b>הקודח.</b> במקדת ועושה נקב בכל אלו בכל שהוא חייב:",
+   "h": "8e27a1fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who bores.</b> – With a drill and makes a hole: in all these, [for] any amount he is liable.",
+   "note": ""
+  },
+  "12:1:1:6": {
+   "he": "<b>ומלאכתו מתקיימת.</b> שא\"צ להוסיף יותר ועשה כן בשבת חייב:",
+   "h": "e3dfedcc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And whose work is lasting.</b> – So that he does not need to add more; and [if] he did so on Shabbat, he is liable.",
+   "note": ""
+  },
+  "12:1:1:7": {
+   "he": "<b>אף המכה בקורנס על הסדן.</b> הוא כמו עמוד עב של ברזל העומד לפני האומנין אינקלומ\"א בלע\"ז ועושין כן בשעת מלאכה להחליק את הקורנס נקרא מורטי\"ר וזהו כמתקן מלאכה ואע\"פ שאינו מן המלאכה ממש מחייב. ואין הלכה כרשב\"ג:",
+   "h": "2011893e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even one who strikes with a hammer on the anvil.</b> – It is like a thick pillar of iron that stands before the craftsmen, <i>inclume</i> in the vernacular; and they do this at the time of work to smooth the hammer, called <i>martir</i>. And this is like preparing the work; and even though it is not actually part of the labor, he makes [him] liable. And the law is not like Rabban Shimon ben Gamliel.",
+   "note": ""
+  },
+  "12:1:2:1": {
+   "he": "גמ' <b>מה בנין היה במשכן וכו'.</b> גרסי' להא לעיל פ' כלל גדול בסוף הלכה ב' וכדפרישית שם עד אדנים בקרקע הן ועד דעביד ספיין חייב משום בונה:",
+   "h": "2a8e4a19",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>What building was there in the Tabernacle, etc.</b> – We read this above, in the chapter \"A great principle,\" at the end of halakhah two, and as I explained there, up to \"the sockets are on the ground, and until he makes a level surface he is liable because of building.\"",
+   "note": "The question \"what building was there in the Mishkan?\" goes back to the rule that all thirty-nine labors of Shabbat are learned from the work of the Tabernacle. The Yerushalmi finds building in the setting of the boards into their silver sockets (<i>adanim</i>), which stood on the ground as a foundation (Exodus 26:19–25). Levelling the ground so that the sockets stood firmly is therefore already a building act. So the most basic form of building is derived from the foundations of the sanctuary."
+  },
+  "12:1:4:1": {
+   "he": "<b>וההן דנקר כיפין.</b> וזה שהוא מנקר כיפי האבנים או לעמודין או לרחיים מקטע פספס מקטע או שהוא קוצץ ועושה פספסין ואח\"כ חוזר ומקטע להצדדין ומחליקן כולן אלו תולדות דמסתת הן:",
+   "h": "a6282bb9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And this one who chisels the arches.</b> – And this one who chisels the curves of stones, whether for pillars or for millstones; he cuts small pieces (<i>pasifas</i>), or he chops and makes small pieces and afterwards cuts again at the sides and smooths them all: these are derivatives of dressing [stone].",
+   "note": ""
+  },
+  "12:1:4:2": {
+   "he": "<b>המרכיב מטה של גילה.</b> נקרא מיטה גללניתא והיא עשוייה פרקים פרקים ומפרקין אותה לעת הצורך וכשרוצה לשכב עליה מרכיב הפרקים זע\"ז ונעשית שלימה ואם עשה כן בשבת חייב משום בונה:",
+   "h": "d568ab34",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who assembles a jointed bed.</b> – It is called a <i>gallanita</i> bed, and it is made of separate parts, and they take it apart when needed; and when he wants to lie on it, he fits the parts to one another and it becomes whole. And if he did so on Shabbat, he is liable because of building.",
+   "note": ""
+  },
+  "12:1:4:3": {
+   "he": "<b>אמר ר' זעירא.</b> אמאי חייב שהרי אינו אלא כנוטל מלבן ונותנו ע\"ג לבינים אחרים בשבת ולא נקרא בנין אלא כשתוקע בחוזק ומחבר הפרקים זה לזה:",
+   "h": "e484871b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Ze'ira said.</b> – Why is he liable? For it is only like taking a brick and putting it on top of other bricks on Shabbat. And it is called building only when he fixes [it] firmly and joins the parts to one another.",
+   "note": ""
+  },
+  "12:1:4:4": {
+   "he": "<b>להתיר שולחן של פרקים בשבת.</b> לפרק אותן ולחזור להרכיבן כדי להשתמש בו:",
+   "h": "72803470",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To permit a table of parts on Shabbat.</b> – To take them apart and to assemble them again in order to use it.",
+   "note": ""
+  },
+  "12:1:4:5": {
+   "he": "אמרי רב הונא בר חייה הוה עמיה והסכים עמיה להיתר ושמע רב יהודה וכעס ואמר מאן דהורה ליה להיתר לא יליף ולא שימש חכמים דסבירא ליה לרב יהודה כתנא קמא דברייתא דלקמי' דמיהת איסורא איכא להחזיר אותן:",
+   "h": "d77f3afd",
+   "temple": "",
+   "note_required": false,
+   "en": "They said that Rav Huna bar Ḥiyya was with him and agreed with him to permit [it]. And Rav Yehuda heard and was angry and said: whoever instructed him to permit [it] has not learned and has not served the Sages. For Rav Yehuda holds like the first Tanna of the baraita further on, that there is at least a prohibition to put them back.",
+   "note": ""
+  },
+  "12:1:4:6": {
+   "he": "<b>כרשב\"ג הורי ליה.</b> דסבירא ליה אם היו רפוים נוטל ומחזיר והלכה כמותו:",
+   "h": "b2674c34",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He instructed him like Rabban Shimon ben Gamliel.</b> – Who holds that if they were loose, one takes [them apart] and puts [them] back; and the law is like him.",
+   "note": ""
+  },
+  "12:1:4:7": {
+   "he": "דתני וכו' ואם החזיר פטור אבל אסור לכתחלה ואם תקע בחוזק ע\"י יתידות ה\"ז חייב:",
+   "h": "dd2a0ffb",
+   "temple": "",
+   "note_required": false,
+   "en": "For it is taught, etc.: \"and if he put [them] back, he is exempt,\" but it is forbidden in the first place; \"and if he fixed [them] firmly by means of pegs, he is liable.\"",
+   "note": ""
+  },
+  "12:1:4:8": {
+   "he": "<b>תני.</b> בתוספתא פ\"א דב\"ב דכלים גבי יתידות המחרישה ושאר הכלים שלה בזמן שהן תקועים חיבור לטומאה שאם נטמא אחד נטמא חבירו:",
+   "h": "8d1cdc09",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught.</b> – In the Tosefta, chapter one of Bava Batra of [tractate] Kelim, regarding the pegs of the plough and its other parts: when they are fixed in, they are joined for impurity, so that if one of them became impure, its fellow became impure.",
+   "note": ""
+  },
+  "12:1:4:9": {
+   "he": "<b>ולהזייה.</b> שאם הזה על האחד מהן עלתה הזאה על כולן ואם קבועים ולא תקועים חיבור הן לטומאה אבל לא להזייה והתם גריס גם בקבועים חיבור לטומאה ולהזייה אבל הניטלין זה מזה וחוזרין ונותנין עליהן אינו חיבור לא לטומאה ולא להזייה קתני מיהת גבי קבועין דחיבור הן לטומאה והכא את אמר הכין בתמיה דדוקא אם תקע ה\"ז חייב הא אפילו בקבע חיבור מיקרי תמן דרכן לקבע לא לקבע אינו חיבור. כלומר שאני התם שדרכן בכך אם תקע אותן ואע\"פ שלא תקען נוחין הן להשתמש בהן ואם לא קבע אז הוא דאינן חיבור והלכך בקבע תליא מילתא אבל הכא תקיעתן הוא גמר מלאכתן לפי שמדרך לתקוע אותן בחוזק שלא יתפרדו ולפיכך דוקא אם תקע ה\"ז חייב:",
+   "h": "5104e485",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>And for sprinkling.</b> – That if he sprinkled on one of them, the sprinkling counts for all of them. And if they are fastened but not fixed in, they are joined for impurity but not for sprinkling. And there it reads that also with fastened ones they are joined for impurity and for sprinkling; but those that are taken from one another and put back on them again are not joined, neither for impurity nor for sprinkling. At any rate it teaches regarding fastened ones that they are joined for impurity; and here you say so? In wonder: that only if he fixed [it] in is he liable; but even [if] he fastened [it], it is called joined. There it is their way to fasten; [if he did] not fasten, it is not joined. That is, it is different there, for that is their way: if he fixed them in, [well]; and even though he did not fix them in, they are convenient to use; and if he did not fasten [them], then they are not joined. And therefore the matter depends on fastening. But here, fixing them in is the completion of their work, for it is the way to fix them in firmly so that they do not come apart; and therefore only if he fixed [them] in is he liable.",
+   "note": "The sprinkling (<i>hazaya</i>) meant here is the purification with the water of the red heifer, the <i>mei ḥatat</i>. Ash of the heifer mixed with living water was sprinkled with hyssop on a person or vessel defiled by a corpse, on the third and seventh day (Numbers 19:17–19). The question is which parts of a composite vessel count as one, so that a single sprinkling purifies all of them. Only after this purification could someone enter the Temple courts or eat sacrifices and terumah. The discussion of a plough's parts thus reflects the purity system that was built around the Mikdash."
+  },
+  "12:1:5:1": {
+   "he": "<b>קרן עגולה.</b> הוא מין כלי זמר ועשוי נקבים נקבים ומכניסין בהן חלילין ומוציאין קולות הרבה ואם היא עגולה דרכן לתקוע בהנקבים בחוזק וחייב ואם הוא פשוטה מכניס אותן בריוח ודרכן לפרקן תמיד ולפיכך פטור:",
+   "h": "fda30893",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A curved horn.</b> – It is a kind of musical instrument, and it is made with holes, and they insert pipes into them and produce many sounds. And if it is curved, their way is to fix [the pipes] firmly in the holes, and he is liable; and if it is straight, he inserts them loosely, and their way is to take them apart always; and therefore he is exempt.",
+   "note": ""
+  },
+  "12:1:5:2": {
+   "he": "<b>קני מנורה.</b> המחזירן חייב:",
+   "h": "d0ee3c3c",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>The branches of a lamp.</b> – One who puts them back is liable.",
+   "note": "The branches here are those of a lamp made of parts that can be fitted together. One who fits them back on Shabbat is liable for building, since they are made to stay joined. The Menorah of the Mikdash, by contrast, had to be hammered from a single piece of gold, branches and all (Exodus 25:31, 36). It could never be put together from parts. That is the sharp contrast: an ordinary lamp of joined branches is \"built\", while the sanctuary's Menorah was by law one solid work of hammered gold."
+  },
+  "12:1:5:3": {
+   "he": "<b>וקנה של ציידין.</b> של הסיידין המלבנין את הבית בסיד ועשוי פרקים פרקים להאריך אותו ולקצר לפי הצורך והמחזירן פטור:",
+   "h": "86f530d9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the pole of the plasterers.</b> – Of the plasterers who whiten the house with lime; and it is made of sections, to lengthen it and to shorten it as needed; and one who puts them back is exempt.",
+   "note": ""
+  },
+  "12:1:5:4": {
+   "he": "<b>משום בונה.</b> דקסבר ר\"א בר' שמעון יש בנין בכלים. מפני שהוא מלמעלן למטן. כלומר אין זה נקרא בנין אלא שלפעמים הוא מאריך ולפעמים מקצרו ואינו מקפיד על הפרקים שבאמצע הקנה אם מה שהוא מלמעלה נתון הוא למטה או בהפך:",
+   "h": "b2a70a20",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of building.</b> – For Rabbi Elazar son of Rabbi Shimon holds that there is building with vessels. <b>Because it is from above to below.</b> – That is, this is not called building, but sometimes he lengthens it and sometimes he shortens it, and he does not care about the sections in the middle of the pole, whether what is above is put below or the reverse.",
+   "note": ""
+  },
+  "12:1:5:5": {
+   "he": "<b>הרי החופר בחולות.</b> הרי זה אינו מקפיד למה שלמעלן אם יהיה למטן ואפ\"ה את אמר חייב משום חופר:",
+   "h": "2cf37b4d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Behold, one who digs in sand.</b> – Behold, this one does not care about what is above, whether it will be below; and even so you say he is liable because of digging.",
+   "note": ""
+  },
+  "12:1:5:6": {
+   "he": "כאן בקנה של סיידין אינו אלא לשעה בעת שצריך ללבן בו וכאן בחופר הוא לשהות שמתקיים הוא כך:",
+   "h": "86b7a609",
+   "temple": "",
+   "note_required": false,
+   "en": "Here, with the pole of the plasterers, it is only for a time, when he needs to whiten with it; and here, with one who digs, it is to last, for it remains so.",
+   "note": ""
+  },
+  "12:1:6:1": {
+   "he": "<b>שמואל אמר המלחם את התריסין וכו'.</b> גרסינן להא לקמן בפ\"ק דביצה בהלכה ה' על המתניתין ב\"ש אומרים אין מסלקין את התריסין בי\"ט וב\"ה מתירין אף להחזיר. המלחם וכמו המחלם מלשון הדר חלים לפי שעשוין הן כעין שני פרקים ומחוברין על ידי ציר וכשמסלק מן פתח החנות פותח אותן ומפרקן ומניחן על העצים שלפני החנות ונותן עליהן הדברים למכור וכשהוא מחזיר מחלים ומחבר אותן הפרקים בציר הקבוע באחד מהן ותוחבו בהחור שבשני ומחזירן לסגור את החנות:",
+   "h": "5f9156a5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Shmuel said: one who joins (<i>melaḥem</i>) the shutters, etc.</b> – We read this further on, in chapter one of Beitzah, in halakhah five, on the Mishnah: \"Beit Shammai say: one may not remove the shutters on a festival; and Beit Hillel permit even to put [them] back.\" <i>Melaḥem</i> is like <i>meḥalem</i>, from the language of \"he recovered\" (<i>hadar ḥalim</i>); for they are made like two parts joined by means of a hinge. And when he removes [them] from the opening of the shop, he opens them and takes them apart and puts them on the wooden stands before the shop, and puts on them the goods for sale. And when he puts [them] back, he joins and connects those parts with the hinge pin fixed in one of them, and inserts it into the hole in the other, and puts them back to close the shop.",
+   "note": ""
+  },
+  "12:1:6:2": {
+   "he": "<b>וקשיא.</b> לשמואל אם דבר שאלו עשאו בשבת חייב עליו חטאת בזה יהיו ב\"ה מתירין אף להחזיר בי\"ט:",
+   "h": "c90f4869",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is difficult.</b> – For Shmuel: if [it is] a thing for which, had he done it on Shabbat, he would be liable to a sin offering, in this would Beit Hillel permit even to put [them] back on a festival?",
+   "note": ""
+  },
+  "12:1:6:3": {
+   "he": "<b>התירו סופו מפני תחלתו וכו'.</b> ואם לא יפתח אף הוא ממעט בשמחת י\"ט שלא יהיו מצוי לקנות דברים הצריכין להיום ומשום שמחת יום טוב התירו חכמים:",
+   "h": "d4df2ade",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They permitted its end because of its beginning, etc.</b> – And if he does not open, he too diminishes the joy of the festival, for [goods] would not be available to buy things that are needed for today; and because of the joy of the festival the Sages permitted [it].",
+   "note": ""
+  },
+  "12:1:6:4": {
+   "he": "<b>אמר ר' אחא.</b> דאיכא לשנויי אליבא דשמואל נמי בהכי דכשהתירו ב\"ה להחזיר לא התירו אלא מחזיר בעלמא ובלבד שלא יחזיר כל צרכו ולתקוע הציר בחוזק שלא ינוד ממקומו וכי קאמר שמואל דחייב עליו בשבת כשמחזיר כל צרכו:",
+   "h": "8ae07c8e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Aḥa said.</b> – That one can answer according to Shmuel also thus: when Beit Hillel permitted putting [them] back, they permitted only a mere putting back, provided that he does not put [them] back fully, fixing the hinge firmly so that it does not move from its place; and what Shmuel says, that he is liable for it on Shabbat, is when he puts [them] back fully.",
+   "note": ""
+  },
+  "12:1:6:5": {
+   "he": "<b>בשאין שם פתח.</b> אחר להחנות אבל אם יש שם פתח בזה לא התירו לסלק ולהחזיר אלא משתמש דרך אותו הפתח:",
+   "h": "e44bd210",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When there is no opening there.</b> – Another [opening] to the shop; but if there is an opening there, in this they did not permit removing and putting back, but he uses [the shop] by way of that opening.",
+   "note": ""
+  },
+  "12:1:7:1": {
+   "he": "<b>מתניתא כר\"ש.</b> לאו אמתני' דידן קאי אלא בפ\"ו דפסחים דגרסינן להא שם בהלכה א' ואברייתא דמייתי התם קאי דתני ר' ישמעאל בנו של ריב\"ב בשבת היה מפשיט את הפסח עד החזה וקאמר עלה ר' יוסי בר' בון התם דזה הוא דלא כר\"ש דתני בתוספתא פי\"ב הגורד שמגרר העץ להחליקו והקודח וכו' ולר\"ש דוקא עד שיגמור כל צרכו והלכך מפשיטו עד החזה דזה לא מיקרי נגמר כל צרכו. ואם נפרש דאמתני' דידן קאי צ\"ל מתניתא דלא כר\"ש ומיהו הא דר' יעקב בר אחא ע\"כ דהתם הוא דקאי כדגריס שם:",
+   "h": "868cb268",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The baraita is like Rabbi Shimon.</b> – It does not refer to our Mishnah but to chapter six of Pesaḥim, for we read this there in halakhah one; and it refers to the baraita that he brings there, which teaches: \"Rabbi Yishmael the son of Rabbi Yoḥanan ben Beroka: on Shabbat he would flay the Passover offering as far as the breast.\" And about it Rabbi Yose son of Rabbi Bun says there that this is like Rabbi Shimon. For it is taught in the Tosefta, chapter twelve: \"one who scrapes, who scrapes the wood to smooth it, and one who bores,\" etc.; and according to Rabbi Shimon, [he is liable] only when he completes all he needs. And therefore he flays it as far as the breast, for this is not called completing all he needs. And if we explain that it refers to our Mishnah, one must say \"the baraita is not like Rabbi Shimon.\" However, that [statement] of Rabbi Ya'akov bar Aḥa perforce belongs there, as we read there.",
+   "note": "When the 14th of Nisan fell on Shabbat, the Passover offering was still slaughtered in the Temple court, since its time is fixed (Mishnah Pesaḥim 6:1). Only the necessary acts were done on Shabbat. The animals were hung on hooks in the court or on poles between the shoulders of two people and flayed. According to this tradition, Rabbi Yishmael the son of Rabbi Yoḥanan ben Beroka flayed only as far as the breast, to take out the sacrificial parts for the altar. Full flaying, which is not needed for the offering, was left until after Shabbat. The question here is whether partial flaying already counts as a forbidden labor."
+  },
+  "12:1:7:2": {
+   "he": "<b>ואמר ר' יעקב בר אחא.</b> וכן אמר ר יעקב דלא אתיא הך דר' ישמעאל אלא כר\"ש דלא עביד מקצת מלאכה ככולה דאלו לרבנן דעבדי מקצת מלאכה ככולה דאף הקודח כל שהוא חייב אפילו עד החזה אינו מפשיט בשבת:",
+   "h": "71a0cf98",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi Ya'akov bar Aḥa said.</b> – And so Rabbi Ya'akov said that this [practice] of Rabbi Yishmael comes only like Rabbi Shimon, who does not make part of a labor like all of it. For according to the Rabbis, who make part of a labor like all of it – for even one who bores any amount is liable – even as far as the breast he would not flay on Shabbat.",
+   "note": ""
+  },
+  "12:1:8:1": {
+   "he": "<b>וקשיא על דרשב\"ג.</b> דמתני' דקאמר אף המכה בקורנס וכו' וכי מה איכפת שהוא מתקנו למלאכה אילו נטל דבר לקצור ותיקנו להכינו כדי לקצור ולא קצרו שמא כלום הוא והכא נמי הרי לא עשה להמלאכה:",
+   "h": "48171d1e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is difficult for [the view of] Rabban Shimon ben Gamliel.</b> – Of the Mishnah, who says \"even one who strikes with a hammer,\" etc. And what does it matter that he prepares it for the work? If he took a thing to reap and prepared it in order to reap, and did not reap, is it anything? And here too, he did not do the labor.",
+   "note": ""
+  },
+  "12:1:8:2": {
+   "he": "<b>אתיא דרשב\"ג כר' יהודה דתני.</b> בברייתא דר' יהודה מוסיף באבות מלאכות דאף השובט והמקשקש שמכה בכלי על האריגה כדי ליישבה ולסדרה בשיווי ה\"ז חייב משום שהוא כמיישב בידו לתקנו למלאכה ה\"נ לרשב\"ג כן:",
+   "h": "947c026a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabban Shimon ben Gamliel comes like Rabbi Yehuda, who taught.</b> – In a baraita, that Rabbi Yehuda adds among the primary labors also one who beats [the weft] and one who taps, who strikes the weaving with a tool in order to settle it and arrange it evenly: he is liable, for it is like settling [it] with his hand to prepare it for the work. So too according to Rabban Shimon ben Gamliel.",
+   "note": ""
+  },
+  "12:2:1:1": {
+   "he": "מתני' <b>החורש כל שהוא.</b> חייב דחזיא לזריעה לגרעין כל שהוא:",
+   "h": "5ea756d8",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One who ploughs any amount.</b> – Is liable, for it is fit for sowing a seed of any size.",
+   "note": ""
+  },
+  "12:2:1:2": {
+   "he": "<b>המנכש.</b> תולש עשבים רעים מתוך הזרעים:",
+   "h": "7c2f9b69",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who weeds.</b> – Uproots bad weeds from among the seeds.",
+   "note": ""
+  },
+  "12:2:1:3": {
+   "he": "<b>והמקרסם.</b> שקוצץ ענפי יבשים של האילן:",
+   "h": "eac7be1e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one who trims.</b> – Who cuts the dry branches of the tree.",
+   "note": ""
+  },
+  "12:2:1:4": {
+   "he": "<b>והמזרד.</b> קוצץ ענפים לחים המרובים וכל זה לתקן את האילן ובכל שהוא חייב שזה הוא כנוטע:",
+   "h": "02a7efad",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one who prunes.</b> – Cuts the excess green branches; and all this is to improve the tree, and for any amount he is liable, for this is like planting.",
+   "note": ""
+  },
+  "12:2:1:5": {
+   "he": "<b>המלקט עצים.</b> אם לתקן את השדה או את האילן וקצץ ממנו בכל שהוא חייב:",
+   "h": "b4185c82",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who gathers wood.</b> – If to improve the field or the tree, and he cut from it any amount, he is liable.",
+   "note": ""
+  },
+  "12:2:1:6": {
+   "he": "<b>ביצה קלה.</b> כגרוגרת מביצה קלה כדלעיל בפ\"ח בהלכה ה':",
+   "h": "83214e35",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A light egg.</b> – The size of a dried fig, of a light egg, as above in chapter eight, in halakhah five.",
+   "note": ""
+  },
+  "12:2:1:7": {
+   "he": "<b>כמלא פי גדי.</b> לפי שהן ראוין לגדי:",
+   "h": "24b6e027",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The size of a kid's mouthful.</b> – Because they are fit for a kid.",
+   "note": ""
+  },
+  "12:2:2:1": {
+   "he": "גמ' <b>מה חרישה היתה במשכן וכו'.</b> כתוב לעיל פ' כלל גדול בהלכה ב' עד שאינן נאכלין ושם מפורש:",
+   "h": "2e3b33a4",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>What ploughing was there in the Tabernacle, etc.</b> – It is written above in the chapter \"A great principle,\" in halakhah two, up to \"that they are not eaten,\" and it is explained there.",
+   "note": ""
+  },
+  "12:2:4:1": {
+   "he": "<b>למה לי וכו'.</b> משנה יתירא הוא בעשבים דלתקן כל שהוא שמעינן מהמלקט עצים ואם לאכילת בהמה כמלא פי הגדי כבר תנינן להא לעיל בסוף פ' כלל גדול ולא משני מידי:",
+   "h": "0c6a3621",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Why do I need, etc.?</b> – It is a superfluous Mishnah regarding grasses; for \"to improve, any amount\" we hear from \"one who gathers wood\"; and if for animal food, \"the size of a kid's mouthful\" – we already learned this above at the end of the chapter \"A great principle.\" And he does not answer anything.",
+   "note": ""
+  },
+  "12:3:1:1": {
+   "he": "מתני' <b>הכותב שתי אותיות בין בימינו בין בשמאלו.</b> ודוקא בשולט בשתי ידיו בשוה אבל בשאר כל אדם בימינו חייב בשמאלו פטור ועיטר יד שכתב בימינו שהוא שמאל כל אדם פטור ואם כתב בשמאלו חייב שזהו דרך כתיבתו:",
+   "h": "6c87d942",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One who writes two letters, whether with his right hand or with his left.</b> – And specifically [one who] has equal command of both his hands. But [for] any other person, with his right he is liable, with his left he is exempt. And a left-handed person who wrote with his right, which is everyone else's left, is exempt; and if he wrote with his left he is liable, for this is the way of his writing.",
+   "note": ""
+  },
+  "12:3:1:2": {
+   "he": "<b>בין.</b> השתי אותיות הן משם אחד בין הן משני שמות ובין הן משני סימניות שאות זה לסימן זה ואות זה לסימן אחר ובין בכל לשון חייב:",
+   "h": "3b597884",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whether.</b> – The two letters are from one name, or they are from two names, or they are from two signs – that this letter is for this sign and this letter for another sign – or in any language: he is liable.",
+   "note": ""
+  },
+  "12:3:1:3": {
+   "he": "<b>לא נתחייבו ב' אותיות אלא משום רושם וכו'.</b> כלו' דר' יוסי ס\"ל דעיקר החיוב של הכותב משום רושם הוא שרושם הוא שמצינו במשכן שכך היו רושמין על קרשי המשכן לידע איזו היא בן זוגו של כל אחד ואחד שלא יוחלפו אחר שנתפרקו והיו צריכין ליזהר שיקימו אותן כמשפט הראשון שהוקמו זה אצל זה כדקאמר בגמרא אבל כותב לא מצינו במשכן ואינו אלא תולדת רושם ופליג ר' יוסי על שסידרו לכותב במנין אבות ואין הלכה כמותו לענין קריאת התולדה לכותב אבל לענין חיוב מתחייב ברושם כמו בכותב ותולדת כותב הוא:",
+   "h": "b3f7636f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They were liable for two letters only because of marking, etc.</b> – That is, Rabbi Yose holds that the essence of the liability of one who writes is because of marking, for marking is what we find in the Tabernacle. For so they would mark on the boards of the Tabernacle, to know which is the partner of each one, so that they would not be exchanged after they were taken apart; and they had to take care to set them up according to the first arrangement in which they were set up one beside the other, as he says in the Gemara. But writing we do not find in the Tabernacle, and it is only a derivative of marking. And Rabbi Yose disagrees with [the Mishnah] having listed writing among the primary labors. And the law is not like him regarding calling writing a derivative; but regarding liability, one is liable for marking as for writing, and it is a derivative of writing.",
+   "note": "When the camp travelled, the Mishkan was taken down and set up again at the next station. Rabbi Yose relates that each pair of adjacent boards was marked so that it could be put back in exactly the same place. From this marking he derives the labor of writing, which he regards as a derivative of marking. The Gemara asks how this marking was made so that no confusion was possible, and answers with a diagonal sign across each pair. The scene shows how exactly the Levites kept the original arrangement of the sanctuary at every new setting up."
+  },
+  "12:3:1:4": {
+   "he": "<b>א\"ר יהודה.</b> ובנוסחת הבבלי גריס אמר רבי מצינו שם קטן משם גדול וכו' וכלומר שאפילו לא נגמר מלאכתו שנתכוין לכתוב שם הגדול שמעון ולא כתב אלא שם משמעון או כיוצא בזה חייב שהרי מיהת כתב שתי אותיות וראויות לשם וכך הלכה באותיות שלא כתבן פעמיים בכפל וכגון אלו אבל אם כתבן כפולות כגון אא או בב אינו מתחייב אא\"כ הן שמות במקום אחר כגון שש גג רר תת סס חח:",
+   "h": "b4bedc2a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yehuda said.</b> – And in the version of the Bavli it reads: \"Rabbi said: we find a small name within a large name,\" etc. That is, even if his work was not completed – he intended to write the large name \"Shimon\" and wrote only \"Shem\" from \"Shimon\" or something similar – he is liable, for at any rate he wrote two letters, and they are fit for a name. And so is the law with letters that he did not write doubled, such as these. But if he wrote them doubled, such as <i>aleph-aleph</i> or <i>bet-bet</i>, he is liable only if they are names elsewhere, such as <i>shesh</i>, <i>gag</i>, <i>rar</i>, <i>tat</i>, <i>sas</i>, <i>ḥaḥ</i>.",
+   "note": ""
+  },
+  "12:3:2:1": {
+   "he": "גמ' <b>מאן תנא סימניות.</b> דמשמע אפילו אינן אלא לסימן בעלמא ר' יוסי הוא דקאמר עיקר חיוב של כותב משום רושם שהיה במשכן הוא ולא היה אלא לסימן:",
+   "h": "b2c9b93a",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Who taught \"signs\"?</b> – Which implies even [if] they are only a mere sign: it is Rabbi Yose, who says that the essence of the liability of one who writes is because of the marking that was in the Tabernacle, and that was only as a sign.",
+   "note": ""
+  },
+  "12:3:2:2": {
+   "he": "<b>מהו בכל לשון אפילו אל\"ף אלפ\"א.</b> כלו' במקום אל\"ף כתב אלפ\"א והוא לשון יונית כדתנן בפ\"ג דשקלים יוונית כתוב עליהן אלפא ביתא גמלא ואם כתב שתי אותיות מלשון יוונית או משאר לשון לעז חייב:",
+   "h": "5d01c5c6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is \"in any language\"? Even <i>alpha</i> for <i>aleph</i>.</b> – That is, in place of <i>aleph</i> he wrote <i>alpha</i>, and it is the Greek language, as we learned in chapter three of Shekalim: \"In Greek was written on them <i>alpha</i>, <i>beta</i>, <i>gamma</i>.\" And if he wrote two letters of the Greek language or of any other foreign language, he is liable.",
+   "note": "Mishnah Shekalim 3:2 describes the <i>terumat ha-lishkah</i>: three times a year the half-shekels collected for the public offerings were taken out of the Temple chamber into three baskets. The baskets were marked with the first letters of the Greek alphabet, alpha, beta and gamma, so that they could be used in order. Penei Moshe cites this as proof that Greek letters are real writing. The detail shows that the Temple administration used Greek letters in its accounts, alongside Hebrew."
+  },
+  "12:3:2:3": {
+   "he": "<b>וחש לומר וכו'.</b> על הא דקאמר ר' יוסי שכך היו רושמין על קרשי המשכן והאיך עשו דהא אכתי איכא חששא שמא יהפוך אותן והנתון למעלה יתן למטה ומה שלמטה יתן למעלה וכהאי מאן דאמר דס\"ל כשם שעובי הקרשים מלמטן כך היו למעלן:",
+   "h": "0dc83f9f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And should one be concerned, etc.?</b> – About what Rabbi Yose says, that so they would mark on the boards of the Tabernacle: and how did they do it? For there is still a concern that he might turn them over and put what is above below and what is below above, according to the one who holds that just as the thickness of the boards was below, so it was above.",
+   "note": ""
+  },
+  "12:3:2:4": {
+   "he": "<b>כמין קולמוסין היו עשוין.</b> כלומר לא כהאי מ\"ד דאמרן אלא היו משופעין והולכין כקולמוסין הללו עד שהיו כלין למעלה כאצבע וא\"א להחליף מה שלמעלה למטה:",
+   "h": "c3e457da",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They were made like quills.</b> – That is, not like that one who said as we said; but they were sloping and going like these quills, until they ended at the top like a finger; and it is impossible to exchange what is above for below.",
+   "note": "The shape of the Mishkan's boards is disputed in the Talmud. According to one view they were a cubit thick at the bottom and narrowed upward to a finger's breadth, like a quill pen. According to the other they were equally thick from bottom to top (compare Bavli Shabbat 98b). In the tapering view, a board could not be put in upside down. Behind the question lies the description in Exodus 26:24 of the corner boards being \"joined together at the top\"."
+  },
+  "12:3:2:5": {
+   "he": "<b>וחש לו' וכו'.</b> והא אכתי איכא חששא שמא יחלוף ליתן הצד שבפנים למבחוץ ואת שמבחוץ לצד פנים שהרי היו מצופין בזהב מבפנים ומבחוץ. וקאמר דלהא ליכא למיחש שהטבעות שהיו מבחוץ הן היו מוכיחות להצד שבחוץ:",
+   "h": "889587bb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And should one be concerned, etc.?</b> – But there is still a concern that he might exchange [them], putting the inner side outside and the outer [side] inside; for they were overlaid with gold inside and outside. And he says that for this there is no concern, for the rings that were on the outside proved [which was] the outer side.",
+   "note": "The boards were overlaid with gold on both sides (Exodus 26:29), so the inner and outer faces could have been confused. But the gold rings for the bars were fixed only on the outside, and the bars ran through them along the outer walls (Exodus 26:26–29). The rings therefore showed at once which side faced outward. Even this small detail of the structure is used to show that the order of the sanctuary was kept without error."
+  },
+  "12:3:2:6": {
+   "he": "<b>וחש לו' שמא יחליף.</b> והא אכתי איכא חששא אפי' היו רושמין לידע איזה בן זוגו שמא יחליף את שניהן מרוח זה לרוח זה:",
+   "h": "b51cd019",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And should one be concerned that he might exchange [them]?</b> – But there is still a concern, even if they marked [them] to know which is its partner, that he might exchange both of them from this side to that side.",
+   "note": ""
+  },
+  "12:3:2:7": {
+   "he": "<b>לוכסן היו כתוב עליהן.</b> הסימן שרשמו עליהן היה רשום באלכסון של הזוג כזה המקצת על זה והמקצת על זה והשתא א\"א להחליף אפילו מרוח לרוח אחר דמכיון שעל כולן היה נרשם באלכסון כך אם יחליפו א\"א שלא יהא ניכר שהוחלפו ומתוך כך היו יודעין להקימן תמיד כסדרן הראשון שהוקמו בתחלת הקמת המשכן:",
+   "h": "78fd651a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was written on them diagonally.</b> – The sign that they marked on them was marked diagonally across the pair, like this: part on this one and part on that one. And now it is impossible to exchange even from one side to another side; for since on all of them it was marked diagonally, so, if they exchanged [them], it would be impossible that it should not be recognizable that they were exchanged. And through this they knew to set them up always in their first order, in which they were set up at the first setting up of the Tabernacle.",
+   "note": "The diagonal mark ran across each pair of neighbouring boards, half on one and half on the other. Once a pair was taken apart, the sign could only be completed again by putting exactly those two boards side by side in their original orientation. Every board thus had its own fixed place in the north, south or west wall. The Levites could restore the Mishkan at each station exactly as it had first been set up by Moses (Exodus 40:17–18)."
+  },
+  "12:3:2:8": {
+   "he": "<b>ויחליף.</b> אותן מרוח זה לרוח אחר ומה בכך שהיו נזהרין כל כך בסימנין שאפילו מרוח זה לרוח אחר לא יחליפו:",
+   "h": "01bb45f6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And let him exchange.</b> – Them from this side to another side; and what does it matter that they took so much care with the signs, that they should not exchange [them] even from this side to another side?",
+   "note": ""
+  },
+  "12:3:2:9": {
+   "he": "<b>כמשפטו.</b> כתיב וכי יש משפט לעצים וה\"ל למיכתב כאשר הראית בהר אלא ללמדך שתשמור משפט סידורן הראשון וזה הקרש שזכה להנתן בצפון ינתן בצפון לעולם ושבדרום ינתן בדרום לעולם:",
+   "h": "cc4ff96f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"According to its manner.\"</b> – It is written (Exodus 26:30): is there a \"manner\" (<i>mishpat</i>) for wood? And it should have written \"as you were shown on the mountain.\" Rather, [it comes] to teach you that you should keep the manner of their first arrangement; and this board that merited to be put in the north shall be put in the north forever, and the one in the south shall be put in the south forever.",
+   "note": "Exodus 26:30 says: \"And you shall set up the Tabernacle according to its manner (<i>ke-mishpato</i>), which you were shown on the mountain.\" The Sages ask what \"manner\" applies to wooden boards and learn from it that each board kept its original place for ever. A board that once stood in the north was never moved to the south. From this the Yerushalmi draws a principle for honour among people, as the following story shows. Whoever has acquired a place in an order keeps it."
+  },
+  "12:3:3:1": {
+   "he": "<b>וגרסינן.</b> להא בסוף הוריות ולהאי עובדא דלקמיה:",
+   "h": "13cf8419",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And we read.</b> – This at the end of Horayot, and this incident that follows.",
+   "note": ""
+  },
+  "12:3:3:2": {
+   "he": "<b>אילין דר' הושעיא ודבר פזי.</b> שתי משפחות היו ורגילין להקביל פני הנשיא ולשאול בשלומו בכל יום ואותה משפחה דבר הושעיה היו מנהגם להכנס בראשונה שהיו יותר חשובים מבני המשפחה דבר פזי והלכו אלו דבר פזי ונתחתנו במשפחת הנשיא ורצו עכשיו להקדים לפניהם שנעשו יותר חשובים מהם ושאלו לר' אימי ואמר להן מן המקרא הזה וכו' דלמדין אנו מכאן שאין לשנות הסדר ומכיון שזכתה משפחה הראשונה להקדים בכניסה אין דוחין אותה ממנהג סידורה:",
+   "h": "0a06682a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>These of Rabbi Hoshaya and of Bar Pazi.</b> – They were two families, and they were accustomed to greet the Nasi and ask after his welfare every day. And that family of Bar Hoshaya was accustomed to enter first, for they were more distinguished than the members of the family of Bar Pazi. And these of Bar Pazi went and married into the family of the Nasi, and now they wanted to go before them, for they had become more distinguished than they. And they asked Rabbi Immi, and he said to them, from this verse, etc., that we learn from here that one does not change the order; and since the first family merited to go first in entering, one does not push it from its custom of order.",
+   "note": ""
+  },
+  "12:3:4:1": {
+   "he": "<b>תרין זרעין.</b> שתי משפחות היו בצפורי ונקראין בולווטיא ופגנייא והיו אלו בני בולווטיא נכנסין בראשונה להקביל פני הנשיא ויוצאין בראשונה והלכו משפחת הפגניא וזכו להתגדל בתורה והיו רוצין להקדים לפני הבולווטיא ושאלו לר\"ל היאך ינהגו ור\"ל שאל לר' יוחנן ונמנו וגמרו ונכנס ר' יוחנן לבה\"מ ודרש דזה לא דמיא להא דר' אימי דודאי חשיבות התורה היא קודמת וכדתנן אפי' ממזר ת\"ח וכו':",
+   "h": "3406a6cf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Two families.</b> – There were two families in Tzippori, and they were called <i>bouleutai</i> and <i>pagani</i>. And these, the <i>bouleutai</i>, would enter first to greet the Nasi and leave first. And the family of the <i>pagani</i> went and merited to become great in Torah, and they wanted to go before the <i>bouleutai</i>. And they asked Resh Laqish how they should act, and Resh Laqish asked Rabbi Yoḥanan; and they voted and concluded. And Rabbi Yoḥanan entered the study house and expounded that this is not like that [case] of Rabbi Immi; for certainly the importance of Torah takes precedence, as we learned: \"even a <i>mamzer</i> who is a Torah scholar,\" etc.",
+   "note": ""
+  },
+  "12:3:4:2": {
+   "he": "<b>סברין מימר.</b> מעיקרא סברוה לומר דדוקא לענין לפדות ולכסות ולהחיות כדאיירי במתני' דהוריות בהא הוא דאמרו אפי' ממזר א\"ח קודם הוא אבל לישיבה לענין חשיבות בישיבה כגון לישב בראש ולהקדימו בכניסה ויציאה לא אמרו דאלו לענין התמנות בישיבה ובסנהדרין כבר שנינו בפ' אחד דיני ממונות דהכל כשירין לדיני ממונות אפי' ממזר אבל לא לדיני נפשות:",
+   "h": "7ea0fee3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They thought to say.</b> – At first they thought to say that only regarding redeeming, clothing and keeping alive, as the Mishnah in Horayot speaks of, in this they said \"even a <i>mamzer</i> who is a Torah scholar takes precedence\"; but for sitting, regarding importance in sitting, such as to sit at the head and to give him precedence in entering and leaving, they did not say [it]. For regarding appointment to the academy and to the Sanhedrin, we have already learned in the chapter \"Both monetary cases\": \"All are fit for monetary cases, even a <i>mamzer</i>, but not for capital cases.\"",
+   "note": ""
+  },
+  "12:3:4:3": {
+   "he": "<b>אמר ר' אבין אף לישיבה.</b> כדדריש ר' יוחנן וכדאמרן:",
+   "h": "7bd5edcb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Avin said: even for sitting.</b> – As Rabbi Yoḥanan expounded, and as we said.",
+   "note": ""
+  },
+  "12:3:4:4": {
+   "he": "<b>יקרה היא מפנינים.</b> משמע דבכל מיני חשיבות השייכים ליקר ותפארת חשובה הוא וקודמת אפילו לחשיבות כ\"ג זה שנכנס לפני ולפניה:",
+   "h": "15f1497a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"She is more precious than pearls.\"</b> – Which implies that in all kinds of importance that belong to preciousness and glory, she is important and takes precedence even over the importance of the High Priest, this one who enters the innermost place.",
+   "note": "The verse \"she is more precious than pearls (<i>peninim</i>)\" (Proverbs 3:15) is read by the Sages as a play on <i>lifnai ve-lifnim</i>, \"the innermost place\". Torah is more precious than the High Priest who enters the Holy of Holies on Yom Kippur. Only he entered that room, once a year, with the incense and the blood of the offerings (Leviticus 16:12–15). The Mishnah in Horayot 3:8 concludes that a Torah scholar who is a <i>mamzer</i> takes precedence over an ignorant High Priest. Rabbi Yoḥanan applies this to the order of sitting and entering as well. Here the highest rank of the Temple service is the measure against which the worth of Torah is set."
+  },
+  "12:3:5:1": {
+   "he": "<b>תני וגד מגדיאל מתיבין לר' יהודה וכו'.</b> כלו' על הא דמשוה אלו דקחשיב זה לזה דהא לא דמי דבשלמא גד מגדיאל שניהן שוין הן אלא דשם משמעון ושמואל ודן מדניאל אלו מאותיות הפשוטים ואלו מאותיות מנצפ\"ך הכפולים ולא משני הכא מידי:",
+   "h": "958d4aff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught: \"and <i>Gad</i> from <i>Gaddiel</i>\" – they object to Rabbi Yehuda, etc.</b> – That is, regarding his equating these that he counts with each other; for they are not alike. Granted, <i>Gad</i> from <i>Gaddiel</i> – both of them are equal. But <i>Shem</i> from <i>Shimon</i>, and <i>Shmuel</i>, and <i>Dan</i> from <i>Daniel</i> – these are of the simple letters and these are of the doubled letters <i>mem-nun-tzadi-pe-kaf</i>. And he does not answer anything here.",
+   "note": ""
+  },
+  "12:3:5:2": {
+   "he": "<b>שתי אותיות בכל מקום.</b> כלו' שתי אותיות מכל מקום בעינן שיהא אות זה משונה מאות זה לאפוקי הני דשוין הן וכאות אחד הוו:",
+   "h": "3fc73905",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Two letters in every place.</b> – That is, two letters in any case: we require that this letter be different from this letter, to exclude these that are equal and are like one letter.",
+   "note": ""
+  },
+  "12:3:5:3": {
+   "he": "<b>אשכחת אמר.</b> נמצאו למידין קולא וחומרא לר' יהודה וקולא וחומרא לרבנן דבכותב שתי אותיות שוין לר' יהודה חייב ולרבנן פטור והרי חומרא לר' יהודה וקלת על דרבנן:",
+   "h": "6474b466",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>You find [him] saying.</b> – We find that we learn a leniency and a stringency according to Rabbi Yehuda, and a leniency and a stringency according to the Rabbis. For with one who writes two equal letters, according to Rabbi Yehuda he is liable and according to the Rabbis exempt: behold a stringency according to Rabbi Yehuda and a leniency according to the Rabbis.",
+   "note": ""
+  },
+  "12:3:5:4": {
+   "he": "<b>שתי אותיות בכל מקום אע\"פ שאינן שם.</b> כלו' ואם כתב שתי אותיות מכל מקום ואפילו אינן שם במקום אחר כגון אה אף וכיוצא באלו לרבנן חייב ולר' יהודה פטור דבעי דוקא שיהו שם במקום אחר:",
+   "h": "fee3b1c0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Two letters in any place, even though they are not a name.</b> – That is, and if he wrote two letters in any case, even [if] they are not a name elsewhere, such as <i>ah</i>, <i>af</i>, and the like: according to the Rabbis he is liable, and according to Rabbi Yehuda exempt; for he requires specifically that they be a name elsewhere.",
+   "note": ""
+  },
+  "12:3:5:5": {
+   "he": "<b>מחלפה שיטתיה דר' יהודה.</b> בהא דקאמר האי בענינא להא דקאמר לעיל בסוף הלכה. דתני בת\"כ פ' ויקרא:",
+   "h": "4193858b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The view of Rabbi Yehuda is reversed.</b> – In what he says in this matter, against what he said above at the end of the halakhah. For it is taught in the Torat Kohanim, section Vayikra:",
+   "note": ""
+  },
+  "12:3:5:6": {
+   "he": "<b>ת\"ל מאחת.</b> משמע אפילו מקצת הכתיבה והאריגה:",
+   "h": "cc34d730",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The verse says \"from one.\"</b> – Which implies even part of the writing and the weaving.",
+   "note": ""
+  },
+  "12:3:5:7": {
+   "he": "<b>אי מאחת וכו' הא כיצד עד שיעשה מלאכה שכיוצא בה מתקיימת במקום אחר.</b> והיינו שם משמעון וכיוצא או בשניהן שוין כגון שש וכיוצא אלמא דמיהת לר' יהודה דסתם סיפרא אליבא דר' יהודה היא בעינן שתהא נקראת מלאכה בפני עצמה במקום אחר. והכא הוא אמר בהלכה דלעיל השובט וכו' ומה בכך שמיישב בידו לאריגה הא מיהת במקום אחר לאו מלאכה בפני עצמה מיקריא ולא משני מידי:",
+   "h": "a2e0c3f6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If \"from one,\" etc. How is this? Until he does a labor whose like lasts elsewhere.</b> – And that is <i>Shem</i> from <i>Shimon</i> and the like, or with both of them equal, such as <i>shesh</i> and the like. Evidently, at any rate according to Rabbi Yehuda – for an anonymous Sifra is according to Rabbi Yehuda – we require that it be called a labor by itself elsewhere. And here he said in the halakhah above, \"one who beats,\" etc.; and what does it matter that he settles [it] with his hand for the weaving? At any rate elsewhere it is not called a labor by itself. And he does not answer anything.",
+   "note": ""
+  },
+  "12:4:1:1": {
+   "he": "מתני' <b>הכותב שתי אותיו' בהעלם אחד חייב.</b> הא קמ\"ל שאם כתבן בהעלם אחד חייב הוא לעולם ואפילו חזר ועשאן אות אחת וכך הוא בתוספת' פי\"ב בהדיא הכותב אות אחת ועשאן שתי אותיות שתי אותיות ועשאן אות אחת הרי זה חייב נתכוין לכתוב אות אחת ונעשו בידו שתי אותיות שתי אותיות ונעשו בידו אות אחת ה\"ז פטור. וסיפא היינו דתנינן לקמן נתכוין לכתוב חי\"ת וכתב שני זיינין פטור:",
+   "h": "f0daedc7",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One who writes two letters in one lapse of awareness is liable.</b> – This teaches us that if he wrote them in one lapse of awareness he is always liable, and even [if] he afterwards made them one letter. And so it is in the Tosefta, chapter twelve, explicitly: \"One who writes one letter and made them two letters, two letters and made them one letter, is liable. [If] he intended to write one letter and two letters came out in his hand, two letters and one letter came out in his hand, he is exempt.\" And the last clause is what we learn further on: \"he intended to write a <i>ḥet</i> and wrote two <i>zayins</i>, he is exempt.\"",
+   "note": ""
+  },
+  "12:4:1:2": {
+   "he": "<b>בסם.</b> אורפמינט\"ו בלע\"ז:",
+   "h": "b715a044",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With paint.</b> – <i>Orpimento</i> in the vernacular.",
+   "note": ""
+  },
+  "12:4:1:3": {
+   "he": "<b>בסיקרא.</b> הוא מין צבע שחור ויש של אדום:",
+   "h": "e749c938",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With red pigment.</b> – It is a kind of black dye, and there is [also] red.",
+   "note": ""
+  },
+  "12:4:1:4": {
+   "he": "<b>וקימוס.</b> הוא גומא:",
+   "h": "07bf6ab0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And gum.</b> – It is gum resin.",
+   "note": ""
+  },
+  "12:4:1:5": {
+   "he": "<b>וקנקנתום.</b> היא חרותא דאושכפי ווידריאל\"ו בלע\"ז:",
+   "h": "cd66ea07",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And vitriol.</b> – It is the shoemakers' blacking, <i>vitriolo</i> in the vernacular.",
+   "note": ""
+  },
+  "12:4:1:6": {
+   "he": "<b>ובכל דבר שהוא רושם.</b> ועומד ומתקיים כגון מי עפצים ובלבד שיכתוב ג\"כ על דבר המתקיים כדקאמר בגמ':",
+   "h": "546467da",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And with anything that makes a mark.</b> – And remains and lasts, such as gall-nut water; provided that he also writes on something lasting, as he says in the Gemara.",
+   "note": ""
+  },
+  "12:4:1:7": {
+   "he": "<b>על שני כותלי הבית.</b> כגון הזויות הסמוכין:",
+   "h": "2e33fd3f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>On two walls of the house.</b> – Such as the adjacent corners.",
+   "note": ""
+  },
+  "12:4:1:8": {
+   "he": "<b>ועל שני דפי פנקס.</b> בקצה שפות של הלוחות והן סמוכין ויכולין הן להיות נהגין ונקרין זה עם זה חייב:",
+   "h": "b67039f8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And on two leaves of a writing tablet.</b> – At the edges of the tablets; and they are adjacent and can be read and are read together: he is liable.",
+   "note": ""
+  },
+  "12:4:1:9": {
+   "he": "<b>הכותב על בשרו חייב.</b> מפני שהכתב עומד על העור ואף על פי שחמימות בשרו מעברת הכתב לאחר זמן הרי זה דומה לשאר כתב שנמחק לאחר זמן:",
+   "h": "867396f9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who writes on his flesh is liable.</b> – Because the writing stands on the skin; and even though the warmth of his flesh makes the writing pass after a time, this is like other writing that is erased after a time.",
+   "note": ""
+  },
+  "12:4:1:10": {
+   "he": "<b>והמסרט על בשרו.</b> צורת כתב בשריטת הברזל:",
+   "h": "91b0e2bd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one who scratches on his flesh.</b> – The form of writing with a scratch of iron.",
+   "note": ""
+  },
+  "12:4:1:11": {
+   "he": "<b>ור' יהושע פוטר.</b> לפי שאין דרך כתיבה בכך והלכה כר' יהושע:",
+   "h": "90190a54",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And Rabbi Yehoshua exempts.</b> – Because this is not the way of writing; and the law is like Rabbi Yehoshua.",
+   "note": ""
+  },
+  "12:4:2:1": {
+   "he": "גמ' <b>כתב בדיו על עלי ירקות וכו'.</b> תוספתא היא בפ' י\"ב:",
+   "h": "7720db1f",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>He wrote with ink on vegetable leaves, etc.</b> – It is a Tosefta in chapter twelve.",
+   "note": ""
+  },
+  "12:4:2:2": {
+   "he": "כתב אות אחת בטבריא והלך משם לציפורי וחזר וכתב אות אחת והכל בהעלם אחד חייב:",
+   "h": "db69b531",
+   "temple": "",
+   "note_required": false,
+   "en": "[If] he wrote one letter in Tiberias and went from there to Tzippori and again wrote one letter, and all in one lapse of awareness, he is liable.",
+   "note": ""
+  },
+  "12:4:2:3": {
+   "he": "<b>והא.</b> אנן תנן אם אינן נהגין זה עם זה פטור וקס\"ד דכתב אא השניה בצפורי על לוח אחר ואינן יכולין להתקרב זה לזה:",
+   "h": "fdec7a08",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But surely.</b> – We learned: if they cannot be read together, he is exempt. And it occurred to us that he wrote the second <i>aleph</i> in Tzippori on another tablet, and they cannot be brought near each other.",
+   "note": ""
+  },
+  "12:4:2:4": {
+   "he": "<b>אמר ר' אבא בר ממל בסדרה.</b> לפי מה שכתוב לפנינו ה\"פ שמיירי שכתב אות השני בצפורי כסדר של האות הראשון שכתב בטבריה כגון שכתב להראשון בשפת הלוח וכסדר הזה כתבו גם להשני בצפורי בשפת לוח אחר דאף על גב דעכשיו אינן נהגין זה עם זה מ\"מ יכול הוא לקרבן זה אצל זה ויהיו נהגין זע\"ז ומכיון שכתבן בהעלם אחת מצטרפין וחייב והא קמ\"ל דקריבה דלאחר זמן שפיר קריבה מיקריא ובהא דנקט בצפורי עוד רבותא קמ\"ל שאפי' לא השלימו לאות השני במקום שהתחיל לכתוב וה\"א שהמקומות מחלקין להשיעור אפ\"ה מכיון שהן בהעלם אחת חייב:",
+   "h": "fa116af8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Abba bar Memel said: in its order.</b> – According to what is written before us, this is the explanation: that it speaks of where he wrote the second letter in Tzippori in the order of the first letter that he wrote in Tiberias; such as that he wrote the first at the edge of the tablet, and in this order he also wrote the second in Tzippori at the edge of another tablet. For even though now they cannot be read together, nevertheless he can bring them near each other and they will be read together; and since he wrote them in one lapse of awareness, they combine and he is liable. And this teaches us that bringing near after a time is properly called bringing near. And in that he takes \"in Tzippori,\" he teaches us a further novelty: that even [if] he did not complete the second letter at the place where he began to write – and you might have said that the places divide the measure – even so, since they are in one lapse of awareness, he is liable.",
+   "note": ""
+  },
+  "12:4:3:1": {
+   "he": "<b>עדים שאינן יודעין לחתום וכו'.</b> גרסי' להא בפ\"ב דגטין בהלכה ג' לכל הא דלקמן עד סוף הלכה:",
+   "h": "0762bbc4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Witnesses who do not know how to sign, etc.</b> – We read this in chapter two of Gittin, in halakhah three, all that follows up to the end of the halakhah.",
+   "note": ""
+  },
+  "12:4:3:2": {
+   "he": "<b>רושם לפניהן בדיו והן חותמין.</b> על הרושם נבסיקרא או איפכא דקסבר הואיל ובכה\"ג מיקרי כתב לענין שבת הוי מי כתב לענין הגט:",
+   "h": "2724f8a2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He marks before them with ink, and they sign.</b> – Over the mark with red pigment, or the reverse. For he holds that since in such a case it is called writing regarding Shabbat, it is also writing regarding the bill of divorce.",
+   "note": ""
+  },
+  "12:4:3:3": {
+   "he": "<b>מפני שאנו עסוקין בהלכות שבת.</b> וכי מפני שאנן מתמירין לקרותו כתב לענין שבת אנו מתירין אשת איש בתמיה שאתה מדמה לסמוך על זה לענין מעשה להקל באשת איש:",
+   "h": "bbc2172f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because we are occupied with the laws of Shabbat.</b> – And because we are stringent in calling it writing regarding Shabbat, shall we permit a married woman? In wonder: that you compare [it] so as to rely on this in practice, to be lenient with a married woman.",
+   "note": ""
+  },
+  "12:4:3:4": {
+   "he": "<b>ומקרע לפניהן.</b> בהנייר צורת אותיות והן חותמין בהן:",
+   "h": "3b2313d3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he tears before them.</b> – In the paper the form of letters, and they sign in them.",
+   "note": ""
+  },
+  "12:4:3:5": {
+   "he": "<b>ולא כתב ידו של ראשון הוא.</b> שהרי כשהן חותמין על צורת האותיות. שנעשו בראשונה כתב על גבי כתב נקרא ולאו כלום הוא:",
+   "h": "397e02ac",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And is it not the handwriting of the first?</b> – For when they sign on the form of letters that were made at first, it is called writing on top of writing, and it is nothing.",
+   "note": ""
+  },
+  "12:4:3:6": {
+   "he": "<b>מרחיב לפניהן את הקרע.</b> כלו' שעושה הקרעים של האותיות חלולין ומשים אותן על הנייר שהן חותמין והן ממלאין דיו בתוך חלל האותיות ולא הוי כתב על הכתב:",
+   "h": "97dae496",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He widens the tear before them.</b> – That is, that he makes the tears of the letters hollow and puts them on the paper on which they sign, and they fill ink inside the hollow of the letters; and it is not writing on top of writing.",
+   "note": ""
+  },
+  "12:4:3:7": {
+   "he": "<b>ולמה לית אנן אמרין רושם לפניהן במים.</b> שהרי רשימת מים לאו כתב מיקרי ויכולין הן לחתום בדיו על הרושם:",
+   "h": "b3df3f39",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And why do we not say: he marks before them with water?</b> – For a marking of water is not called writing, and they can sign with ink on the mark.",
+   "note": ""
+  },
+  "12:4:3:8": {
+   "he": "<b>אם בא ועירער עררו בטל.</b> כלו' שאם אתה אומר רושם במים אתי הבעל ומערער לומר שלא נחתם כהוגן משום דמ\"מ הרושם ניכר לפי שעה ויאמר שכתב ע\"ג כתב היא לפיכך האי תקנתא עדיפא שמקרע לפניהן והן חותמין דרך הקרע ואם אף על זה יבא ויערער ערעור בטל דשפיר קרינן ביה וכתב לה:",
+   "h": "51d72055",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If he came and protested, his protest is void.</b> – That is, if you say \"he marks with water,\" the husband will come and protest, saying that it was not signed properly; because at any rate the mark is recognizable for the moment, and he will say that it is writing on top of writing. Therefore this remedy is better, that he tears before them and they sign by way of the tear; and if even about this he comes and protests, his protest is void, for we properly call it \"and he shall write for her\" (Deuteronomy 24:1).",
+   "note": ""
+  },
+  "12:4:3:9": {
+   "he": "<b>הקורע על העור.</b> בשבת כתבנית כתב חייב לפי שהוא מתקיים אבל הרושם ברשימה בעלמא על גבי העור ולא קרע בתוך העור פטור:",
+   "h": "86eeb0dd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who tears on the skin.</b> – On Shabbat, in the form of writing, is liable, because it lasts. But one who marks with a mere marking on the skin and did not tear into the skin is exempt.",
+   "note": ""
+  },
+  "12:4:3:10": {
+   "he": "<b>אמר להן ר' אלעזר וכו'.</b> תוספתא היא בפי\"ב ועל המסרט על בשרו קאי שא\"ל ר\"א לחכמים דפטרי והלא בן סטדא והוא אותו האיש ונקרא כאן על שם אמו כלו' סטת דא מבעלה והוא לא הביא כשפים ממצרים אלא בסריטה תוך בשרו שכתב בו שם הטומאה וסומא בכך עיני התועים אחריו שעשה לפניהם מעשה הבל תעתועים:",
+   "h": "12a836c6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Eliezer said to them, etc.</b> – It is a Tosefta in chapter twelve, and it refers to one who scratches on his flesh. For Rabbi Eliezer said to the Sages, who exempt: but did not Ben Stada – and he is \"that man,\" and he is called here by the name of his mother, that is, she strayed (<i>satat da</i>) from her husband – bring sorcery from Egypt only by a scratch in his flesh, in which he wrote the name of impurity; and by this he blinded the eyes of those who went astray after him, for he performed before them a deed of vanity and delusion.",
+   "note": ""
+  },
+  "12:4:3:11": {
+   "he": "<b>א\"ל וכי מפני שוטה אחד שעשה כך אנו נחייב את כל הפקחין.</b> כך הוא בתוספתא שאין למדין מן השוטים:",
+   "h": "68f99990",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They said to him: because of one fool who did so, shall we make all the sensible liable?</b> – So it is in the Tosefta; for one does not learn from fools.",
+   "note": ""
+  },
+  "12:4:4:1": {
+   "he": "<b>כתב.</b> גבי גט כתיב וכתב ודריש ולא החוקק על הטבלא בסכין ולא המטיף נקודות כצורת האות ולא השופך כדמפרש לקמן:",
+   "h": "5e11a9d5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And he shall write.\"</b> – Regarding a bill of divorce it is written \"and he shall write\" (Deuteronomy 24:1), and we expound: and not one who engraves on a tablet with a knife, and not one who drips dots in the form of the letter, and not one who pours, as he explains further on.",
+   "note": ""
+  },
+  "12:4:4:2": {
+   "he": "<b>אמר רב חסדא.</b> דלא פליגי מ\"ד לא חוקק בבולט מקום הכתב שהוא בולט מחמת שדוחק התוכות וסביבות צורות האותיות וע\"י כך האותיות בולטין מאליהן:",
+   "h": "80412ee5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rav Ḥisda said.</b> – That they do not disagree: the one who says \"not one who engraves\" [speaks] of [engraving] in relief, the place of the writing that stands out because he presses down the hollows and the surroundings of the forms of the letters, and through this the letters stand out by themselves.",
+   "note": ""
+  },
+  "12:4:4:3": {
+   "he": "<b>כגון הדין דינרא.</b> כעין שעושין צורת המטבע על הדינר שדוחק בדפוס תוכות וסביבות הצורה והצורה בולטת מאליה דהוי חק תוכות ולאו כתב היא ומ\"ד אפי' חוקק כשר כגון ההן פינקסה כעין חקיקת הפנקס של סופרים שחוקקין עליהן בעט ברזל על פנקס של שעוה ונחקקין ירכי האותיות בעצמן:",
+   "h": "6ac516cb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Such as this dinar.</b> – Like the way they make the image of the coin on the dinar, that he presses with the die the hollows and the surroundings of the image, and the image stands out by itself; for this is cutting the hollows and not writing. And the one who says \"even one who engraves is fit\" [speaks of a case] such as this writing tablet: like the engraving on the scribes' tablet, on which they engrave with an iron stylus on a tablet of wax, and the strokes of the letters themselves are engraved.",
+   "note": ""
+  },
+  "12:4:4:4": {
+   "he": "<b>אמר מר וכתב לא המטיף.</b> ופליגי בה דחד אמר כשלא ערב הנקודות שלא משך אח\"כ מנקודה לנקודה לערבן ולעשות מהן אית גמור ואם עירבן כשר ואידך אמר אפילו עירבן אח\"כ פסול כיון שמתחלה לא כתב צורת האות ממש. א\"נ בשלא עירב שלא עשאן רצופות זו אצל זו ואם עשאן רצופות יכיל לעשות מהן אות ואידך אמר אפי' עשאן רצופות ותכופות לאו כתב הוא ולא מהני אח\"כ לעשות מהן אות גמור:",
+   "h": "221fe0ea",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The master said: \"and he shall write\" – not one who drips.</b> – And they disagree about it. For one says: when he did not join the dots, that he did not afterwards draw from dot to dot to join them and to make of them a complete letter; and if he joined them, it is fit. And the other says: even [if] he joined them afterwards it is invalid, since at first he did not write the actual form of the letter. Alternatively: when he did not join [them], that he did not make them continuous one beside the other; and if he made them continuous, he can make of them a letter. And the other says: even [if] he made them continuous and close, it is not writing, and it does not help afterwards to make of them a complete letter.",
+   "note": ""
+  },
+  "12:4:4:5": {
+   "he": "<b>וכתב לא השופך.</b> ומפרש לה כגון אלו בני מזרח שהן בעלי ערמה ביותר וכשאחד מהן רוצה לשלוח בכתיבה דבר סוד וסתר כותבו במי מילין והן מים ששרה בהן עפצים והקלפים שלהן היו מעופצים ולא היה הכתב ניכר שאין מי מילין ע\"ג מי מילין ניכרין וזה שמקבל הכתב שופך עליו שאר דיו שאין בו עפצים וקולר האותיות וניכר הוא לקרותן וכגון זה פסול בגט:",
+   "h": "5278f6e3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And he shall write\" – not one who pours.</b> – And he explains it: such as these people of the East, who are very cunning; and when one of them wants to send in writing a matter of secrecy and concealment, he writes it with <i>milin</i> water – and that is water in which they soaked gall-nuts – and their parchments were treated with gall-nuts, and the writing was not recognizable, for gall-nut water on gall-nut water is not recognizable. And the one who receives the writing pours on it other ink in which there is no gall-nut, and the letters become coloured and recognizable to read them. And such a thing is invalid in a bill of divorce.",
+   "note": ""
+  },
+  "12:4:4:6": {
+   "he": "<b>עשה כן בשבת מהו.</b> ששפך דיו ע\"ג כתב של מי מילין אם הוא חייב ופשיט לה מדאמרי ר\"י ור\"ל על דתנינן במתני' כתב ע\"ג כתב פטור ודוקא בכותב בדיו ע\"ג דיו או בסיקרא ע\"ג סיקרא לפי שאינו ניכר ולא הוי כתב אבל אם כתב דיו ע\"ג סיקרא או איפכא חייב וה\"נ בדיו ע\"ג סיקרא הוא וחייב:",
+   "h": "9e177788",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>[If] he did so on Shabbat, what is [the law]?</b> – That he poured ink on top of writing of gall-nut water: is he liable? And he resolves it from what Rabbi Yoḥanan and Resh Laqish said on what we learned in the Mishnah, \"he wrote on top of writing, he is exempt\": specifically with one who writes in ink on top of ink, or in red pigment on top of red pigment, because it is not recognizable and is not writing. But if he wrote ink on top of red pigment or the reverse, he is liable. And here too it is ink on top of red pigment, and he is liable.",
+   "note": ""
+  },
+  "12:4:4:7": {
+   "he": "חייב שתים בדיו ע\"ג סיקרא אחת משום כותב וא' משום מוחק דזה כמוחק על מנת לכתוב הוא:",
+   "h": "5c89f38e",
+   "temple": "",
+   "note_required": false,
+   "en": "He is liable twice with ink on top of red pigment: once because of writing, and once because of erasing; for this is like erasing in order to write.",
+   "note": ""
+  },
+  "12:5:1:1": {
+   "he": "מתני' <b>כתב במי משקין.</b> שיש בהן איזה רושם או במי פירות או שנטל אבק דרכים או אבק סופרים הוא עפרורית של עיבוד הקלפים או של קסת הסופר ועשה בהן צורות אותיות או בכל דבר שאינו מתקיים פטור:",
+   "h": "95f49cc1",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>He wrote with drinks.</b> – In which there is some mark, or with fruit juices, or he took road dust or scribes' dust – that is the dust of the processing of parchments or of the scribe's inkwell – and made with them the forms of letters, or with anything that does not last: he is exempt.",
+   "note": ""
+  },
+  "12:5:1:2": {
+   "he": "<b>לאחר ידו.</b> שאחז הקולמוס בין אצבעותיו והפך גב ידו וכתב או ברגלו או אחזו בפיו או אחזו במרפקו קווד\"ו בלע\"ז ואחז הקולמוס בין הפרקים שבזרוע או שכתב אות א' סמוך לאות א' שכבר נכתב או שכתב השתי אותיות ע\"ג הכתב או שנתכוין לכתוב חי\"ת וכתב שני זיינין וה\"ה בשאר אותיות ונקט שני זיינין שמדרך לעשות שני זיינין ואח\"כ מושך לחוטרתו שלמעלה מזה לזה או א' בארץ ואחד בקורה או על ב' כותלי הבית ולא בזויות או על ב' דפי פנקס זה רחוק מזה ואינן נהגין זע\"ז בכל אלו פטור:",
+   "h": "96304310",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With the back of his hand.</b> – That he held the pen between his fingers and turned the back of his hand and wrote; or with his foot; or he held it in his mouth; or he held it with his elbow, <i>gomito</i> in the vernacular, and held the pen between the joints of the arm; or that he wrote one letter next to one letter that was already written; or that he wrote the two letters on top of the writing; or that he intended to write a <i>ḥet</i> and wrote two <i>zayins</i> – and the same applies to other letters, and he takes \"two <i>zayins</i>\" because it is the way to make two <i>zayins</i> and afterwards to draw the bar that is on top from this to that; or one on the ground and one on the beam; or on two walls of the house, and not at the corners; or on two leaves of a writing tablet, this far from that, and they cannot be read together: in all these he is exempt.",
+   "note": ""
+  },
+  "12:5:1:3": {
+   "he": "<b>כתב אות אחת נוטריקון.</b> כעין שכותבין לסימן ק' קרבן מ' מעשר וכיוצא:",
+   "h": "48d25d02",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He wrote one letter as an abbreviation (<i>notariqon</i>).</b> – Like what they write as a sign: <i>qof</i> for <i>qorban</i>, <i>mem</i> for <i>ma'aser</i>, and the like.",
+   "note": ""
+  },
+  "12:5:1:4": {
+   "he": "<b>ר' יהושע בן בתירה מחייב.</b> לפי שמבינים מזה לכמה אותיות:",
+   "h": "5d04cf91",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yehoshua ben Beteira makes liable.</b> – Because from it they understand several letters.",
+   "note": ""
+  },
+  "12:5:1:5": {
+   "he": "<b>וחכמים פוטרין.</b> דעכ\"פ לא כתב שתי אותיות והלכה כחכמים:",
+   "h": "5673147f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Sages exempt.</b> – For at any rate he did not write two letters; and the law is like the Sages.",
+   "note": ""
+  },
+  "12:5:2:1": {
+   "he": "גמ' היה צריך לכתוב את השם בספר תורה או בתפלין ומזוזה ונתכוין לכתוב יהודה ושכח ולא כתב הדלית והרי השם כתוב הוא אלא שאינו מקודש שהרי נתכוין לכתוב יהודה מוחקו לפי שאינו נתקדש ואח\"כ כותב ומקיימו הוא בקדושה:",
+   "h": "42b79cac",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: [If] he needed to write the Name in a Torah scroll or in tefillin and mezuzah, and he intended to write \"Yehuda\" and forgot and did not write the <i>dalet</i>, behold the Name is written, but it is not sanctified, for he intended to write \"Yehuda\": he erases it, because it was not sanctified, and afterwards he writes [it] and establishes it in sanctity.",
+   "note": ""
+  },
+  "12:5:2:2": {
+   "he": "<b>ומקיימו.</b> לשם קדושה:",
+   "h": "0682c1ab",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And establishes it.</b> – For the sake of sanctity.",
+   "note": ""
+  },
+  "12:5:2:3": {
+   "he": "<b>אמרו לו אף הוא אינו מן המובחר.</b> לפי שלא נתקדש בתחלה:",
+   "h": "612c5354",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They said to him: it too is not of the choicest.</b> – Because it was not sanctified at the beginning.",
+   "note": ""
+  },
+  "12:5:2:4": {
+   "he": "<b>מחלפה שיטתיה דר' יהודה תמן אומר אינו כתב.</b> כלומר הכא במתני' דתנינן כתב ע\"ג כתב אינו כתב וקס\"ד מדלא פליג ר' יהודה מודה הוא דלא הוי כתב והכא הוא אמר מעביר עליו הקולמוס ומקדשו אלמא דהוי כתב דמדאמרו לו אף הוא אינו מן המובחר ותיפוק ליה דלא הוי כתב כלל אלא ש\"מ דסבירא ליה לר' יהודה דכתב הוא:",
+   "h": "b289ec28",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The view of Rabbi Yehuda is reversed: there he says it is not writing.</b> – That is, here in the Mishnah, where we learned \"writing on top of writing is not writing,\" and it occurred to us that since Rabbi Yehuda does not disagree, he agrees that it is not writing. And here he says \"he passes the pen over it and sanctifies it,\" evidently that it is writing. For since they said to him \"it too is not of the choicest,\" let it follow from [the fact] that it is not writing at all. Rather, learn from it that Rabbi Yehuda holds that it is writing.",
+   "note": ""
+  },
+  "12:5:2:5": {
+   "he": "<b>בשיטתו השיבוהו.</b> כלומר דהא על כרחך לרבנן נמי קשיא מאי האי דקאמרי ליה אינו מן המובחר תיפוק ליה דאין כאן כתב כלל אלא ודאי דשמעי רבנן לר' יהודה דפליג אמתני' וסבירא להו כתב על גבי כתב הוי כתב והם בשיטתו השיבוהו ואפילו בשיטתך שאת אומר לענין חיוב שבת כתב הוא מ\"מ לענין קדושת השם אף הוא אינו מן המובחר:",
+   "h": "901ce429",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They answered him according to his view.</b> – That is, for perforce according to the Rabbis too it is difficult: what is this that they said to him, \"it is not of the choicest\"? Let it follow from [the fact] that there is here no writing at all. Rather, certainly the Rabbis heard Rabbi Yehuda, that he disagrees with the Mishnah and holds that writing on top of writing is writing; and they answered him according to his view: even according to your view, that you say that regarding liability on Shabbat it is writing, nevertheless regarding the sanctity of the Name, it too is not of the choicest.",
+   "note": ""
+  },
+  "12:5:2:6": {
+   "he": "<b>לא אמר כן.</b> שלא שנה ופרט להך ברייתא כדשנינן. אלא כך היא דמעיקרא פרכינן הכי מחלפא שיטתיה דר' יהודה דתמן הוא אומר אינו מן המובחר כלומר מדאמרו לו אינו מן המובחר ש\"מ דהא לענין כתב שפיר כתב הוא והכא הוא אמר כתב ע\"ג כתב אינו כתב דהא לא פליג ר' יהודה אמתני' וזהו כעין האי פירכא דלעיל אלא שמהפך הפירכא והיינו הך אלא דלא משני כדשנינן אלא כדלקמי':",
+   "h": "5cf8427f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He did not say so.</b> – That he did not teach and specify this baraita as we taught [it]. Rather, it is thus: at first we object so: the view of Rabbi Yehuda is reversed; for there he says \"it is not of the choicest\" – that is, since they said to him \"it is not of the choicest,\" learn from it that regarding writing it is properly writing; and here he says \"writing on top of writing is not writing,\" for Rabbi Yehuda does not disagree with the Mishnah. And this is like that objection above, only that he reverses the objection; and it is the same, only that he does not answer as we answered, but as follows.",
+   "note": ""
+  },
+  "12:5:2:7": {
+   "he": "<b>מהו כתב ע\"ג כתב חד לעיל מן חד.</b> כלומר דאיכא למימר דמהו כתב ע\"ג כתב דמתני' כגון שכתב אות א' למעלה מהאות שלמטה ופטור היא מטעמא דאינן נהגין ונקרין זה עם זה ולעולם בעלמא אימא לך דבין לרבנן ובין לר' יהודה כתב על גבי כתב אחר הוי כתב ולפיכך לא השיבוהו אלא כך אף הוא אינו מן המובחר:",
+   "h": "3ceaec74",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is \"writing on top of writing\"? One above the other.</b> – That is, that one can say: what is \"writing on top of writing\" of the Mishnah? Such as that he wrote one letter above the letter that is below, and he is exempt for the reason that they cannot be read together. But in general I will tell you that both according to the Rabbis and according to Rabbi Yehuda, writing on top of other writing is writing; and therefore they answered him only thus: \"it too is not of the choicest.\"",
+   "note": ""
+  },
+  "12:5:3:1": {
+   "he": "מאי טעמא דר' יהושע בן בתירה דמחייב במתני' באות א' נוטריקון לפי שמאות אחת אתה למד כמה אותיות:",
+   "h": "ae61fe42",
+   "temple": "",
+   "note_required": false,
+   "en": "What is the reason of Rabbi Yehoshua ben Beteira, who makes liable in the Mishnah for one letter as an abbreviation? Because from one letter you learn several letters.",
+   "note": ""
+  }
+ },
+ "review": {}
+}
