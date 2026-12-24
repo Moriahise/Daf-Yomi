@@ -1,0 +1,966 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 16,
+ "teil": 1,
+ "template": {
+  "stand": "97ca0e3b",
+  "created": "2026-12-24",
+  "halakhot": [
+   "16:1",
+   "16:2",
+   "16:3",
+   "16:4"
+  ],
+  "comments": 117,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-24",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "16:1:1:1": {
+   "he": "מתני' <b>כל כתבי הקדש.</b> כגון תורה נביאים וכתובים ולא תימא תורה לחוד הוא דשרי למיטרח ולאצולי ולא שאר ספרים:",
+   "h": "1542e808",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>All the holy writings.</b> – Such as Torah, Prophets and Writings. And do not say that only [for] the Torah it is permitted to take trouble and rescue, and not other books.",
+   "note": ""
+  },
+  "16:1:1:2": {
+   "he": "<b>מצילין אותן.</b> כדקתני לקמן למבוי שאינו מפולש וטרחא בעלמא הוא דשרי רבנן וחסרון עירב:",
+   "h": "2a8832f2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One rescues them.</b> – As it teaches further on, to an alley that is not open through; and it is mere trouble that the Rabbis permitted, and the lack of an <i>eruv</i>.",
+   "note": ""
+  },
+  "16:1:1:3": {
+   "he": "<b>בין שקורין בהן.</b> כגון נביאים שמפטירין בהן בשבת בבית הכנסת:",
+   "h": "6736d9fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whether they read from them.</b> – Such as the Prophets, from which they read the <i>haftarah</i> on Shabbat in the synagogue.",
+   "note": ""
+  },
+  "16:1:1:4": {
+   "he": "<b>בין שאין קורין בהן.</b> כגון כתובים:",
+   "h": "2ef37fd0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Or they do not read from them.</b> – Such as the Writings.",
+   "note": ""
+  },
+  "16:1:1:5": {
+   "he": "<b>אע\"פ שכתובים בכל לשון.</b> מפרש בגמ' למאי קתני:",
+   "h": "db0c579f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even though they are written in any language.</b> – He explains in the Gemara for what it teaches [this].",
+   "note": ""
+  },
+  "16:1:1:6": {
+   "he": "<b>טעונין גניזה.</b> אסור להניחם במקום הפקר:",
+   "h": "daa0f820",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They require storing away.</b> – It is forbidden to leave them in an ownerless place.",
+   "note": ""
+  },
+  "16:1:1:7": {
+   "he": "<b>מפני ביטול ביהמ\"ד.</b> שהיה קבוע בשבת:",
+   "h": "1f82030c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of the neglect of the study house.</b> – Which was fixed on Shabbat.",
+   "note": ""
+  },
+  "16:1:2:1": {
+   "he": "גמ' <b>ומשני בין שיש בהן טעיות.</b> זהו שאין קורין בהן:",
+   "h": "2b46e062",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>And he answers: whether there are errors in them.</b> – That is [the case] that one does not read from them.",
+   "note": ""
+  },
+  "16:1:2:2": {
+   "he": "<b>והא תני.</b> בניחותא:",
+   "h": "c1fa016e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But it is taught.</b> – As a statement.",
+   "note": ""
+  },
+  "16:1:2:3": {
+   "he": "<b>ה\"ג הדא אמרה בין תורה לנביאים לכתבי הקדש מצילין מפני הדליקה.</b> וה\"פ מדקאמר שאין קורין דרישא היינו מפני ביטול ביה\"מ ודוקא בכתובים אין קורין ש\"מ דאף כתובים מצילין מפני הדליק':",
+   "h": "b7d48ca6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"This says [that] whether Torah, Prophets [or] holy writings, one rescues [them] from the fire.\"</b> – And this is the explanation: since he says that \"one does not read\" of the first clause is because of the neglect of the study house, and specifically with the Writings one does not read, learn from it that one also rescues the Writings from the fire.",
+   "note": ""
+  },
+  "16:1:3:1": {
+   "he": "<b>מ\"ד כתובים מטמאין את הידים.</b> דפליגו תנאים במס' ידים פ\"ג אם כתובים מטמאין את הידים:",
+   "h": "071c1691",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to the one who says the Writings make the hands impure.</b> – For Tannaim disagree in tractate Yadayim, chapter three, whether the Writings make the hands impure.",
+   "note": ""
+  },
+  "16:1:3:2": {
+   "he": "<b>מצילין מפני הדליק'.</b> דכיון דהחמירו שיטמאו את הידים כדי שלא יניחו אצלן אוכלין תרומה ויבואו הספרים לידי פסידא ע\"י עכברים ש\"מ דחשו חכמי' לפסידא דכתובים ה\"ה נמי מצילין אותן מפני הדליקה:",
+   "h": "756a3150",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One rescues [them] from the fire.</b> – For since they were stringent that they should make the hands impure, so that one should not leave terumah food next to them and the books come to damage through mice, learn from it that the Sages were concerned about damage to the Writings; so too one rescues them from the fire.",
+   "note": "The decree that holy scrolls make the hands impure is explained in the Talmud by an old practice of the priests. They used to keep terumah food beside the Torah scrolls, both counting as holy. Mice drawn by the food then damaged the scrolls (Bavli Shabbat 14a). To end this, the Sages declared that touching a scroll makes the hands unfit for terumah, so that priests would keep the two apart. Korban HaEdah learns from this decree that the Sages cared about protecting the holy books from damage."
+  },
+  "16:1:3:3": {
+   "he": "<b>עברי שכתבו תרגום.</b> דתנן במסכת ידים פ\"ד דברי הנביא הנאמרים בלשון הקדש שכתבן בל' תרגום אינו מטמא את הידים:",
+   "h": "b2000b97",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Hebrew that one wrote [as] translation.</b> – For we learned in tractate Yadayim, chapter four: \"words of the prophet said in the holy language that one wrote in the language of translation do not make the hands impure.\"",
+   "note": ""
+  },
+  "16:1:3:4": {
+   "he": "<b>ומצילין אותו מפני הדליקה.</b> דתניא בברייתא היו כתובים תרגום בכל לשון מצילין אותן מפני הדליקה א\"נ מדתני במתני' אע\"פ שכתובים בכל לשון טעונין גניזה כ\"ש דמצילין מפני הדליקה אלמא ש\"מ דאף דאינו מטמא את הידים מצילין מפני הדליקה וראשון נראה:",
+   "h": "51b85b64",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one rescues it from the fire.</b> – For it is taught in a baraita: \"if they were written [as] translation, in any language, one rescues them from the fire.\" Alternatively, from what is taught in the Mishnah, \"even though they are written in any language they require storing away\" – all the more so that one rescues [them] from the fire. Evidently learn from it that even though it does not make the hands impure, one rescues [it] from the fire. And the first seems [right].",
+   "note": ""
+  },
+  "16:1:3:5": {
+   "he": "<b>הדא אמרה וכו'.</b> ללשון ראשון שפירשתי בסמוך ה\"ג הדא אמרה שאין מצילין אותן מפני הדליק' דדוקא גניזה טעונים שאין מאבדין אותן בידים אבל אין מצילין אותן מפני הדליקה וללשון השני סיומא דקושיא היא:",
+   "h": "31263ceb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This says, etc.</b> – According to the first version that I explained nearby, so we read: \"this says that one does not rescue them from the fire\"; for specifically they require storing away, that one does not destroy them by hand, but one does not rescue them from the fire. And according to the second version, it is the conclusion of the difficulty.",
+   "note": ""
+  },
+  "16:1:3:6": {
+   "he": "<b>מתני' דר\"ש.</b> כר\"ש אתיא מתני' ולא כרבנן דאילו לרבנן למה יהא מותר להצילן למבוי ולעבור על שבות:",
+   "h": "58848bf5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Mishnah is Rabbi Shimon's.</b> – The Mishnah comes like Rabbi Shimon and not like the Rabbis; for according to the Rabbis, why should it be permitted to rescue them to an alley and to transgress a rabbinic rest?",
+   "note": ""
+  },
+  "16:1:3:7": {
+   "he": "<b>דר\"ש אומר.</b> בפרק בתרא דעירובין:",
+   "h": "8492a394",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For Rabbi Shimon says.</b> – In the last chapter of Eruvin.",
+   "note": ""
+  },
+  "16:1:3:8": {
+   "he": "<b>מה פליגון.</b> כלומר לעולם כרבנן נמי אתיא וכי פליגי רבנן ור\"ש התם בעירובין:",
+   "h": "2de85f29",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>About what do they disagree?</b> – That is, in truth it comes also like the Rabbis; and when the Rabbis and Rabbi Shimon disagree there in Eruvin,",
+   "note": ""
+  },
+  "16:1:3:9": {
+   "he": "<b>מפני בזיונן.</b> שלא יהיו כתבי קדש מונחים בבזיון ואהא פליגי רבנן ואמרו דאסור לעבור על שבות בשביל כבודן:",
+   "h": "87b28f02",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of their disgrace.</b> – That holy writings should not lie in disgrace; and about this the Rabbis disagree and said that it is forbidden to transgress a rabbinic rest for the sake of their honour.",
+   "note": ""
+  },
+  "16:1:3:10": {
+   "he": "<b>ברם הכא.</b> אבל כאן שלא יהיו נשרפין ונאבדין לגמרי הכל מודי' שמצילין:",
+   "h": "bd9c9e73",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But here.</b> – But here, so that they should not be burned and lost entirely, everyone agrees that one rescues.",
+   "note": ""
+  },
+  "16:1:3:11": {
+   "he": "<b>למי נצרכה.</b> מתני' לאשמועינן דמצילין כתבי הקדש מפני הדליקה:",
+   "h": "1a604482",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For whom was it needed?</b> – The Mishnah, to teach us that one rescues holy writings from the fire.",
+   "note": ""
+  },
+  "16:1:3:12": {
+   "he": "<b>לרשב\"ג.</b> אע\"ג דאמר בפ\"ק דמגילה:",
+   "h": "6a8cbf25",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For Rabban Shimon ben Gamliel.</b> – Even though he said in chapter one of Megillah,",
+   "note": ""
+  },
+  "16:1:3:13": {
+   "he": "<b>אף בספרים.</b> דהיינו נביאי' וכתובי':",
+   "h": "55ef5865",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even with books.</b> – That is, Prophets and Writings,",
+   "note": ""
+  },
+  "16:1:3:14": {
+   "he": "<b>לא התירו.</b> לכתוב אלא יוונית אבל אם נכתבו בשאר לשונות אסור לקרות בהן וקמ\"ל כאן דאפ\"ה מצילין אותן מפני הדליקה:",
+   "h": "8498acc2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They did not permit.</b> – To write except in Greek; but if they were written in other languages it is forbidden to read from them. And it teaches us here that even so one rescues them from the fire.",
+   "note": ""
+  },
+  "16:1:3:15": {
+   "he": "<b>נדבך.</b> שורות אבני הבנין דס\"ל דטעונין גניזה אם נכתבו בשאר לשונות:",
+   "h": "c9270cf0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A course.</b> – Rows of building stones; for he holds that they require storing away if they were written in other languages.",
+   "note": ""
+  },
+  "16:1:4:1": {
+   "he": "<b>שונין בהן.</b> כגון מדרש שיר השירים וקהלת:",
+   "h": "e2618a6f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One may study in them.</b> – Such as the midrash of Song of Songs and Ecclesiastes.",
+   "note": ""
+  },
+  "16:1:4:2": {
+   "he": "<b>דלמא.</b> כמו מעשה:",
+   "h": "ab2fdc71",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Perhaps.</b> – Like \"an incident.\"",
+   "note": ""
+  },
+  "16:1:4:3": {
+   "he": "<b>יושבין ופושטין.</b> עוסקין בפירושה:",
+   "h": "fdbfdd14",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Sitting and reviewing.</b> – Engaged in its explanation.",
+   "note": ""
+  },
+  "16:1:4:4": {
+   "he": "<b>עם כשהיה רבי.</b> הולך לביתו:",
+   "h": "085a4e9c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Toward evening, when Rabbi was.</b> – Going to his house.",
+   "note": ""
+  },
+  "16:1:4:5": {
+   "he": "<b>נכשל באצבעו.</b> ניגף באצבעו וקרא רבי על עצמו רבים וכו':",
+   "h": "4376a4db",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He stumbled on his finger.</b> – He struck his finger, and Rabbi applied to himself \"many,\" etc.",
+   "note": ""
+  },
+  "16:1:4:6": {
+   "he": "<b>בחובינו מטתך כן.</b> בעונינו הגיע לך זה כדכתיב רוח אפינו וגומר נלכד בשחיתותם:",
+   "h": "0c30fae9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Through our sins it reached you so.\"</b> – Through our iniquities this came to you, as it is written: \"the breath of our nostrils,\" etc., \"was caught in their pits\" (Lamentations 4:20).",
+   "note": ""
+  },
+  "16:1:4:7": {
+   "he": "<b>שהיינו עסוקין בעניין.</b> רוח אפינו וגו' שהוא סוף איכה רביעית ששם גמרו כדאמר לעיל שלא שיירו אלא א' ב' אחד:",
+   "h": "69924361",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For we were engaged in the matter.</b> – \"The breath of our nostrils,\" etc., which is the end of the fourth [chapter of] Lamentations, where they finished; as it says above, that they left only one alphabet.",
+   "note": ""
+  },
+  "16:1:4:8": {
+   "he": "<b>ספוג אינו מרפא.</b> דאי מרפא הוה אסור לעשות כן בשבת דכל שהוא משום רפואה אסור אלא מן השפה ולפנים אלא מפני שהספוג אינו אלא משמר את המכה שלא תפגע בשום מקום ושלא תשרט בבגדיו:",
+   "h": "8fbb931b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A sponge does not heal.</b> – For if it healed, it would be forbidden to do so on Shabbat, for whatever is for healing is forbidden, except from the lip inward. But because the sponge only guards the wound, so that it should not strike any place and should not be scratched by his garments.",
+   "note": ""
+  },
+  "16:1:4:9": {
+   "he": "<b>גמי שהוא מן המוכן.</b> לכך היה מותר לטלטלו ולקשרו ע\"ג הספוג:",
+   "h": "cb14b992",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Reed-grass that is prepared.</b> – Therefore it was permitted to move it and to tie it over the sponge.",
+   "note": ""
+  },
+  "16:1:4:10": {
+   "he": "<b>אלא מן המנחה ולמעלה.</b> דאל\"כ היה לו להתחיל קודם ולגמרו בו ביום:",
+   "h": "4a249ed6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Only from the afternoon onward.</b> – For if not so, he should have begun earlier and finished it on that day.",
+   "note": ""
+  },
+  "16:1:5:1": {
+   "he": "<b>מעתה.</b> דטעמא דאין קורין בכתבי הקדש מפני ביטול בה\"מ א\"כ במקום שאין בה\"מ יקראו ואנן קיי\"ל דלעולם אין קורין:",
+   "h": "49f7a0cc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From now.</b> – That the reason one does not read in holy writings is because of the neglect of the study house; if so, in a place where there is no study house they should read. And we hold that one never reads.",
+   "note": ""
+  },
+  "16:1:5:2": {
+   "he": "<b>לית לך.</b> לומר טעמא אחרינא למה אסרו לקרות בכתבי הקדש בשבת אלא משום הא דתני רבי נחמיה:",
+   "h": "18b323a9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>You have no [other reason].</b> – To say another reason why they forbade reading in holy writings on Shabbat, except because of what Rabbi Neḥemiah taught.",
+   "note": ""
+  },
+  "16:1:5:3": {
+   "he": "<b>ה\"ג מפני מה אמרו אין קורין בכתבי הקדש מפני שטרי הדיוטות.</b> ול\"ג בדברי רבי נחמיה אלא מן המנחה ולמעלה דלרבי כל השבת כולה אסור לקרות בהן וה\"ק הא דרבי פליג אדרבי נחמיה:",
+   "h": "038e3e23",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Why did they say one does not read in holy writings? Because of the documents of laymen.\"</b> – And we do not read in the words of Rabbi Neḥemiah \"but from the afternoon onward\"; for according to Rabbi, the whole of Shabbat it is forbidden to read from them. And this is what it says: that Rabbi disagrees with Rabbi Neḥemiah.",
+   "note": ""
+  },
+  "16:1:5:4": {
+   "he": "<b>הדא אמרה.</b> ממתני' שמעינן דהמשנה עדיפא ממקרא דמפני ביטול בית המדרש אסרו לקרות בכתובים ש\"מ דמשנה עדיפא:",
+   "h": "2b0551fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This says.</b> – From the Mishnah we hear that Mishnah is preferable to Scripture; for because of the neglect of the study house they forbade reading in the Writings. Learn from it that Mishnah is preferable.",
+   "note": ""
+  },
+  "16:1:5:5": {
+   "he": "<b>מדה.</b> היא קצת ואינה מדה שהמשנה והגמרא יפים ממנה מפני שתלויין בגירסא ומשתכחת שבימיהם לא היה גמר' בכתב וגם לא ניתן לכתוב אלא לפי שנתמעטו הלבבות התחילו דורותינו לכתבו:",
+   "h": "6cba0945",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A measure.</b> – It is somewhat, and it is not a measure; for Mishnah and Gemara are finer than it, because they depend on oral recitation and are forgotten. For in their days the Gemara was not in writing, and it was also not given to be written; but because hearts diminished, our generations began to write it.",
+   "note": ""
+  },
+  "16:1:5:6": {
+   "he": "<b>העוסק בתלמוד.</b> לתת לב להבין סתימת טעמי משניות מה הם וכשהם סותרים זה את זה יבין לתרץ שיהיו שתיהן קיימות או לדעת דברי התנאים החלוקים בדבר ונימא הא מני פלוני החכם הוא:",
+   "h": "2bfde639",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who engages in Talmud.</b> – To set his heart to understand the hidden reasons of the Mishnayot, what they are; and when they contradict each other, he understands how to reconcile [them] so that both should stand, or to know the words of the Tannaim who disagree about the matter, and we say: whose is this? So-and-so the sage.",
+   "note": ""
+  },
+  "16:1:5:7": {
+   "he": "<b>הדא דאת אמר.</b> שהעוסק בתלמוד אין לך מדה גדולה ממנה:",
+   "h": "03223ac1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This which you say.</b> – That for one who engages in Talmud you have no measure greater than it,",
+   "note": ""
+  },
+  "16:1:5:8": {
+   "he": "<b>עד שלא שיקע בו רבי וכו'.</b> פי' עד שלא קבע רבי רוב הלכות במשנתו:",
+   "h": "dd4cfb80",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Until Rabbi sank into it, etc.</b> – Explanation: until Rabbi fixed most of the laws in his Mishnah.",
+   "note": ""
+  },
+  "16:1:5:9": {
+   "he": "<b>אבל משקבע רבי רוב הלכות במשנתו משנה עדיפא.</b> ועלה קאמר לעולם הוי רץ למשנה וכו' ול\"ק ברייתא סיפא למציעתא:",
+   "h": "38d0ba0d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But once Rabbi fixed most of the laws in his Mishnah, Mishnah is preferable.</b> – And about it he says: always run to the Mishnah, etc. And the last clause of the baraita is not difficult against the middle one.",
+   "note": ""
+  },
+  "16:1:6:1": {
+   "he": "<b>ברכות.</b> מטבע ברכות שטבעו חכמים כגון י\"ח ברכות ודומיהן:",
+   "h": "1fd1c38c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Blessings.</b> – The formula of blessings that the Sages coined, such as the eighteen blessings and the like.",
+   "note": ""
+  },
+  "16:1:6:2": {
+   "he": "<b>ה\"ג ברכות וקמיעין שכתו' בהן עניינות הרבה שבתורה.</b> וה\"פ שהיו כותבין בקמיעין פסוקין ללחש כגון כל המחלה וכגון לא תירא מפחד לילה:",
+   "h": "45739850",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"blessings and amulets in which many matters of the Torah are written.\"</b> – And this is the explanation: that they would write in amulets verses to whisper, such as \"every sickness\" (Exodus 15:26) and such as \"you shall not fear the terror of night\" (Psalms 91:5).",
+   "note": ""
+  },
+  "16:1:6:3": {
+   "he": "<b>שורפי תורה.</b> שהרי לא יצילום בשבת מפני הדליקה:",
+   "h": "3c355326",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Burners of the Torah.</b> – For they will not rescue them on Shabbat from the fire.",
+   "note": ""
+  },
+  "16:1:6:4": {
+   "he": "<b>לבודקו.</b> אם אמת הדבר:",
+   "h": "8ce18e97",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To check him.</b> – Whether the thing is true.",
+   "note": ""
+  },
+  "16:1:6:5": {
+   "he": "<b>בקול פעמותיו.</b> פי' פסיעותיו:",
+   "h": "527fd4a3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>At the sound of his steps.</b> – Explanation: his footsteps.",
+   "note": ""
+  },
+  "16:1:6:6": {
+   "he": "גדול עונש האחרון שאיבדן במים מן הראשון שכתבן והוא כשרפן אם תפול הדליקה ואין זה ברור שתפול הדליקה:",
+   "h": "3b78f5b4",
+   "temple": "",
+   "note_required": false,
+   "en": "The punishment of the last, who destroyed them in water, is greater than [that of] the first, who wrote them; and he is as if he burned them if the fire should break out, and it is not certain that the fire will break out.",
+   "note": ""
+  },
+  "16:1:6:7": {
+   "he": "<b>אין לו חלק.</b> לעוה\"ב שמפר הברית דכתיב כי ע\"פ הדברים האלה וגו' בשלמא הלכות לא סגי בלא\"ה שיש לחוש שיתיר האסור ועוד טעם אחר שאסור משום שיש לחוש שיעזבו הלכות ויהיו נמשכים אחרי האגדות:",
+   "h": "6c84e696",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He has no share.</b> – In the World to Come, for he breaks the covenant; for it is written, \"for according to these words,\" etc. (Exodus 34:27). Granted laws – it is not possible without this, for there is concern that he will permit what is forbidden. And another reason that it is forbidden: because there is concern that they will abandon the laws and be drawn after the <i>aggadot</i>.",
+   "note": ""
+  },
+  "16:1:6:8": {
+   "he": "<b>החורשה מתחרך.</b> המהרהר וחושב בה מתוך הכתב נשרף וי\"ג מתברך פי' יהיה בשמתא:",
+   "h": "650ce330",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who meditates on it is scorched.</b> – One who reflects and thinks on it from the writing is burned. And some read \"is blessed,\" explanation: he will be under a ban.",
+   "note": ""
+  },
+  "16:1:6:9": {
+   "he": "<b>השומעה.</b> מתוך הכתב אע\"ג דאיהו לאו מידי קעביד אין לו שכר כיון דשמיעתו ע\"י עבירה היא:",
+   "h": "97d7acbf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who hears it.</b> – From the writing, even though he himself does nothing, has no reward, since his hearing is through a transgression.",
+   "note": ""
+  },
+  "16:1:7:1": {
+   "he": "<b>קע\"ה פעמים כתוב בתורה דבר אמירה וציווי.</b> בתחלת הפרשה:",
+   "h": "fcfb613e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A hundred and seventy-five times are written in the Torah the word of saying and commanding.</b> – At the beginning of the section.",
+   "note": ""
+  },
+  "16:1:7:2": {
+   "he": "<b>דכתיב לקחת מתנות באדם.</b> והאי קרא במתן תורה כתיב שניתנה התורה למשה כנגד אברהם דאיקרי אדם דכתיב האדם הגדול בענקים שהוא אברהם:",
+   "h": "f189bae3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For it is written: \"You have taken gifts for man (<i>adam</i>).\"</b> – And this verse is written about the giving of the Torah (Psalms 68:19): that the Torah was given to Moses corresponding to Abraham, who is called <i>adam</i>, as it is written, \"the great <i>adam</i> among the giants\" (Joshua 14:15), who is Abraham.",
+   "note": ""
+  },
+  "16:1:7:3": {
+   "he": "<b>קמ\"ז מזמורים וכו'.</b> אע\"ג דלספרינו ק\"ן הם תלת מהם נכללי' בתלת אחרים:",
+   "h": "c8dc9f74",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A hundred and forty-seven psalms, etc.</b> – Even though in our books there are a hundred and fifty, three of them are included in three others.",
+   "note": ""
+  },
+  "16:1:7:4": {
+   "he": "<b>קכ\"ג פעמים שישראל עונין הללויה.</b> דעל כל דבר ודבר של הלל היו עונין הללויה אחר המקרא:",
+   "h": "c80ec87f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A hundred and twenty-three times Israel answer \"Halleluyah.\"</b> – For on each and every word of Hallel they would answer \"Halleluyah\" after the reading.",
+   "note": ""
+  },
+  "16:1:7:5": {
+   "he": "<b>שנותיו של אהרן.</b> שנאמר ואהרן בן קכ\"ג שנה במותו:",
+   "h": "40cdf75f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The years of Aaron.</b> – As it is said, \"and Aaron was a hundred and twenty-three years old at his death\" (Numbers 33:39).",
+   "note": ""
+  },
+  "16:1:7:6": {
+   "he": "<b>לאהרן קדושו.</b> כלו' הללו לאל כנגד שנות קדושו דהיינו אהרן שנקרא קדוש כדכתיב לאהרן קדוש ה':",
+   "h": "ee865528",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"To Aaron His holy one.\"</b> – That is, praise God corresponding to the years of His holy one, that is Aaron, who is called holy, as it is written, \"to Aaron, the holy one of the Lord\" (Psalms 106:16).",
+   "note": "The count of a hundred and twenty-three \"Halleluyah\" responses corresponds to the years of Aaron, the first High Priest (Numbers 33:39). Aaron was anointed and consecrated to serve in the Mishkan; on his forehead he wore the gold plate inscribed \"holy to the Lord\" (Exodus 28:36–38; Leviticus 8:12). Psalm 106:16 calls him \"the holy one of the Lord\". Hallel was sung in the Temple by the Levites at the offering of the Passover sacrifices and on festivals (Mishnah Pesaḥim 5:7). The midrash ties the people's responses in Hallel to the life of the priest who founded the Temple service."
+  },
+  "16:1:7:7": {
+   "he": "<b>אפילו כן.</b> אע\"פ שלא נסתכלתי בה אלא פעם אחת עדיין אני מתפחד ונבעת בלילה מאותו עון:",
+   "h": "05e72d8a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even so.</b> – Even though I looked into it only once, I still fear and am terrified at night because of that sin.",
+   "note": ""
+  },
+  "16:1:8:1": {
+   "he": "<b>אי מה כתיב בה טבאו'.</b> אם הכתוב בו טוב ואמת תכרת יד מי שכתבה שכתב דברים שלא ניתנו ליכתב אבל אם אינו אמת אין עון זה חל עליו:",
+   "h": "fa5be0cd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even if good things are written in it.</b> – If what is written in it is good and true, may the hand of the one who wrote it be cut off, for he wrote things that were not given to be written. But if it is not true, this sin does not rest on him.",
+   "note": ""
+  },
+  "16:1:8:2": {
+   "he": "<b>א\"ל אחד.</b> אביו של אותו אדם כתבה ולא תקללו כלו' לר' חייא אמר אולי אביך כתבה:",
+   "h": "460a2b44",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One said to him.</b> – The father of that man wrote it, and do not curse; that is, to Rabbi Ḥiyya: he said, perhaps your father wrote it.",
+   "note": ""
+  },
+  "16:1:8:3": {
+   "he": "<b>א\"ל.</b> ר\"ח כך אמרתי שתקטע יד מי שכתבה שידע ודאי שכתבה לא שימש שאלולי זאת לא היה כתבה:",
+   "h": "08b19070",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – Rabbi Ḥiyya: so I said, may the hand of the one who wrote it be cut off; for he certainly knew that whoever wrote it did not serve [the Sages], for otherwise he would not have written it.",
+   "note": ""
+  },
+  "16:1:8:4": {
+   "he": "<b>וכן היה.</b> שנקטעה יד של זה שכתבה:",
+   "h": "05e5a17f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And so it was.</b> – That the hand of this one who wrote it was cut off.",
+   "note": ""
+  },
+  "16:1:9:1": {
+   "he": "<b>ספרי מינין.</b> פי' מומרים לעכו\"ם וכתבו להם תנ\"ך כתב אשורי ולשון הקדש וה\"ק ספרי מומרים הן כגליונים שהן קלפים חלקים שלא נכתב עליהם מעולם ואין מצילין אותן מפני הדליקה:",
+   "h": "c6e6309b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Books of heretics.</b> – Explanation: apostates to idolatry, who wrote for themselves Torah, Prophets and Writings in Assyrian script and the holy language. And this is what it says: books of apostates are like margins, which are blank parchments on which nothing was ever written; and one does not rescue them from the fire.",
+   "note": ""
+  },
+  "16:1:9:2": {
+   "he": "<b>אקפח את בני.</b> כך היה דרכו של ר\"ט לישבע שיקפח את בניו אם אינו כן אקפח לשון כריתה:",
+   "h": "9f7bb6f6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>May I bury my children.</b> – So was the way of Rabbi Tarfon, to swear that he would bury his children if it is not so; \"may I bury\" is a language of cutting off.",
+   "note": ""
+  },
+  "16:1:9:3": {
+   "he": "<b>שעכו\"ם אינן מכירין אותו וכופרין בו.</b> שהרי בכך גדלו וכך למדום אבותיהם:",
+   "h": "56c79727",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For the idolaters do not recognize Him and deny Him.</b> – For in this they grew up, and so their fathers taught them.",
+   "note": ""
+  },
+  "16:1:9:4": {
+   "he": "<b>הלא משנאיך ה' אשנא.</b> שאלו שמכירין אותו ומורדין בו הם עושין מחמת שנאה ומתקוממין נגדו משא\"כ הטועים שאין מכירין אותו:",
+   "h": "b0aeeff2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Do I not hate those who hate You, O Lord?\"</b> – For these who recognize Him and rebel against Him do so out of hatred and rise up against Him; which is not so with those who err, who do not recognize Him.",
+   "note": ""
+  },
+  "16:1:9:5": {
+   "he": "<b>להטיל שלום.</b> דאין לומר לנקום מהסוטה שהרי כשאמרה טמאה אני אינה שותה:",
+   "h": "961ad5c8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To make peace.</b> – For one cannot say [it is] to take vengeance on the <i>sotah</i>; for when she says \"I am impure,\" she does not drink.",
+   "note": "The ritual of the <i>sotah</i>, the woman suspected of adultery, took place in the Temple at the Nikanor Gate (Mishnah Sotah 1:5). A priest wrote the curses of Numbers 5:19–22, including the Name of God, on a scroll and dissolved the writing in water mixed with dust from the floor of the Tabernacle (Numbers 5:17, 23). That the Torah lets the holy Name be erased for this purpose shows, according to the Sages, how great peace between husband and wife is. If the woman admitted her guilt, she did not drink and the scroll was not erased. Rabbi Tarfon draws from this the opposite conclusion for heretics' books: if the Name may be erased to make peace, all the more so may books that stir up hatred be burned."
+  },
+  "16:2:1:1": {
+   "he": "מתני' <b>תיק.</b> כמו כיסוי של עץ:",
+   "h": "26663bab",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Case.</b> – Like a wooden cover.",
+   "note": ""
+  },
+  "16:2:1:2": {
+   "he": "<b>ואע\"פ שיש בתוכן מעות.</b> דמשום כבוד הספר עבדינן עמו הצלת המעות:",
+   "h": "3bf3f420",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And even though there is money inside them.</b> – For because of the honour of the scroll we do the rescuing of the money with it.",
+   "note": ""
+  },
+  "16:2:1:3": {
+   "he": "<b>אף למפולש.</b> היינו מפולש משני הצדדים וכדמפרש בגמרא:",
+   "h": "2c6d00fc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even to [an alley] open through.</b> – That is, open through on two sides, and as he explains in the Gemara.",
+   "note": ""
+  },
+  "16:2:2:1": {
+   "he": "גמ' <b>מתני'.</b> דתני מצילין תיק הספר עם הספר היינו אפי' כשאין התיק מחובר לספר דאי במחובר דהיינו שהס\"ת בתוכו פשיטא דמצילין ל\"א בטפול לו שהתיק עשוי מתחלה לס\"ת פשיטא דמצילין:",
+   "h": "983fbda1",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>The Mishnah.</b> – That teaches \"one rescues the case of the scroll with the scroll\" means even when the case is not attached to the scroll; for if attached, that is, that the Torah scroll is inside it, it is obvious that one rescues. Another version: with [one] attached to it, that the case was made from the beginning for the Torah scroll, it is obvious that one rescues.",
+   "note": ""
+  },
+  "16:2:2:2": {
+   "he": "<b>ניחא תיק הספר עם הספר.</b> כלומר השתא ניחא דתני במתני' עם הספר ולא תני מצילין הספר בתיקו אלא ודאי שלא היתה הס\"ת בתוך התיק רק עכשיו מביא לתיק זה ליתן הספר בתוכו וכן התפילין ל\"א הניחא תיק הספר שמצילין עם הספר אפילו בשאינו טפול לו משום דאי אפשר לטלטלה בלא התיק אבל למה מצילין תיק התפילין עם התפילין והמעות הא אפשר שיטול התפילין מתוך התיק ויניח התיק ולא יציל ולשון זה הגון בעיני:",
+   "h": "b8730023",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is well [with] the case of the scroll with the scroll.</b> – That is, now it is well that it teaches in the Mishnah \"with the scroll,\" and does not teach \"one rescues the scroll in its case.\" Rather, certainly the Torah scroll was not inside the case, but now he brings this case to put the scroll in it; and likewise the tefillin. Another version: it is well [with] the case of the scroll, that one rescues with the scroll even when it is not attached to it, because it is impossible to move it without the case. But why does one rescue the case of the tefillin with the tefillin, and the money? For it is possible that he take the tefillin out of the case and leave the case and not rescue [it]. And this version is fitting in my eyes.",
+   "note": ""
+  },
+  "16:2:2:3": {
+   "he": "<b>שמע לה מהדא.</b> דמותר להציל תיק התפילין אף על פי שאינו צריך אלא לתפילין דכי היכא דעל ידי שהמלאך אצל יריאיו מצילם הכי נמי תפילין להיותם אצל התיק מצילן:",
+   "h": "8755a995",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Hear it from this.</b> – That it is permitted to rescue the case of the tefillin, even though he needs only the tefillin. For just as by means of the angel being near those who fear Him He rescues them, so too the tefillin, by being near the case, rescue it.",
+   "note": ""
+  },
+  "16:2:2:4": {
+   "he": "<b>באדין גובריא וכו'.</b> וכתיב בסיפא שאף בגדיהם לא נחרכו שהצילן הקב\"ה ה\"ה תיק תפילין שמצילין בזכות התפילין:",
+   "h": "a97b3306",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Then these men,\" etc.</b> – And it is written at the end that even their garments were not singed, for the Holy One, blessed be He, rescued them (Daniel 3:27). So too the case of the tefillin, that one rescues through the merit of the tefillin.",
+   "note": ""
+  },
+  "16:2:2:5": {
+   "he": "<b>ייבא כיי דמר.</b> אתיא כי הא דאמר:",
+   "h": "8a3368a7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let it come like what he said.</b> – It comes like what he said:",
+   "note": ""
+  },
+  "16:2:2:6": {
+   "he": "<b>דיסקיא.</b> שק של עור:",
+   "h": "3b02b7d5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Disqiya</i>.</b> – A leather sack.",
+   "note": ""
+  },
+  "16:2:3:1": {
+   "he": "<b>בכל אתר את אמר וכו'.</b> דמפרש למתני' דמצילין מביתו לבית שבמבוי ועלה קשיא למה לא יציל לבית שבמבוי המפולש דמאי איכא שמעביר מרה\"י לרה\"י דרך רה\"ר כיון דמהלך אינו כמניח אינו אלא איסור דרבנן דהא בעינן הנחה ברה\"ר ומפני כבוד התורה והתפילין יש להתיר:",
+   "h": "5718e95a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Everywhere you say, etc.</b> – For he explains the Mishnah, \"one rescues from his house to a house that is in the alley,\" and about it it is difficult: why should he not rescue to a house in an open alley? For what is there, that he passes from the private domain to the private domain by way of the public domain? Since one who walks is not like one who puts down, it is only a rabbinic prohibition, for we require putting down in the public domain; and because of the honour of the Torah and the tefillin one should permit [it].",
+   "note": ""
+  },
+  "16:2:3:2": {
+   "he": "<b>וכא.</b> והכא אתה אוסר להציל למבוי מפולש ש\"מ דס\"ל דמהלך כעומד דמי דאסור מדאורייתא:",
+   "h": "57dbe8d3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And here.</b> – And here you forbid rescuing to an open alley; learn from it that he holds one who walks is like one who stands, which is forbidden by Torah law.",
+   "note": ""
+  },
+  "16:2:3:3": {
+   "he": "<b>אלא בזורק.</b> כשא\"א להציל אלא בזריקה והלכך דוקא לשאינו מפולש אבל לא למפולש:",
+   "h": "6bba6435",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rather, with one who throws.</b> – When it is impossible to rescue except by throwing; and therefore specifically to [an alley] that is not open through, but not to an open one.",
+   "note": ""
+  },
+  "16:2:3:4": {
+   "he": "<b>ופריך תמן את אומר הזורק פטור.</b> דהכי תנינן בריש פ' הזורק הזורק מרה\"י לרה\"י ורה\"ר באמצע ר\"ע מחייב וחכמים פוטרין והלכה כחכמים:",
+   "h": "e63ad57b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: there you say one who throws is exempt.</b> – For so we learned at the beginning of the chapter \"One who throws\": \"one who throws from the private domain to the private domain with the public domain in between, Rabbi Akiva makes liable and the Sages exempt\"; and the law is like the Sages.",
+   "note": ""
+  },
+  "16:2:3:5": {
+   "he": "<b>כשלא עירבו.</b> איירי מתני' והלכך אסור להציל לבית שבמבוי מפולש דאיכא תרתי מפולש וגם לא עירבו ואסרו חכמים:",
+   "h": "9e18f84d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When they did not make an <i>eruv</i>.</b> – The Mishnah speaks [of this]; and therefore it is forbidden to rescue to a house in an open alley, for there are two [factors]: it is open, and also they did not make an <i>eruv</i>; and the Sages forbade [it].",
+   "note": ""
+  },
+  "16:2:3:6": {
+   "he": "<b>דתנינן תמן.</b> בפ' כל גגות:",
+   "h": "6098af7c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For we learned there.</b> – In the chapter \"All roofs.\"",
+   "note": ""
+  },
+  "16:2:3:7": {
+   "he": "<b>גשרין המפולשין.</b> שיש להם מחיצות מלמטה בשני הצדדין:",
+   "h": "df2af09c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Bridges that are open through.</b> – That have partitions below on the two sides.",
+   "note": ""
+  },
+  "16:2:3:8": {
+   "he": "<b>מטלטלין תחתיהן בשבת.</b> דסובר ר\"י דמדאורייתא בב' מחיצות סגי אלא מדרבנן הצריכו לחי או קורה והכא גבי דליקה התירו ואוקמוה אדאורייתא הלכך מצילין למבוי המפולש:",
+   "h": "151a693c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One moves [things] under them on Shabbat.</b> – For Rabbi Yehuda holds that by Torah law two partitions suffice, but by rabbinic law they required a side-post or a beam. And here, regarding a fire, they permitted and established it on Torah law; therefore one rescues to an open alley.",
+   "note": ""
+  },
+  "16:2:4:1": {
+   "he": "גמ' <b>דרבי נחמיה היא.</b> מתני' דאוסרת להציל יותר מג' סעודות אע\"ג דבהתירא קטרח מידי דחזי ולחצר מעורבת משום דר\"נ דאמר אין מטלטלין אלא דבר שהוא צורך שבת:",
+   "h": "afe9d70c",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>It is Rabbi Neḥemiah's.</b> – The Mishnah, which forbids rescuing more than three meals, even though he takes trouble in a permitted way, with a thing that is fit, and to a courtyard joined by an <i>eruv</i>: [it is] because of Rabbi Neḥemiah, who said that one moves only a thing that is a need of Shabbat.",
+   "note": ""
+  },
+  "16:2:4:2": {
+   "he": "<b>טעמא דרבנן.</b> כלומר לעולם כרבנן נמי אתיא מתני' והא דמתירין התם לטלטל כל הכלים משום דכל מה שבבית מוכן הוא:",
+   "h": "31576d09",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The reason of the Rabbis.</b> – That is, in truth the Mishnah comes also like the Rabbis; and what they permit there, to move all vessels, is because everything that is in the house is prepared.",
+   "note": ""
+  },
+  "16:2:4:3": {
+   "he": "<b>ברם הכא.</b> אבל כאן אם אתה מתיר לו להציל כל מאי דבעי יציל מן היום למחר והא ודאי איסורא איכא לכ\"ע:",
+   "h": "f1e0ed2f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But here.</b> – But here, if you permit him to rescue all he wants, he will rescue from today for tomorrow; and this is certainly a prohibition according to everyone.",
+   "note": ""
+  },
+  "16:2:4:4": {
+   "he": "<b>ה\"ג מתני' דרבי הונדקס דאמר אוכלין בשבת ד' סעודות.</b> וה\"פ מדקתני נפלה דליקה בלילי שבת מצילין מזון ג' סעודות וקס\"ד דנפלה דליקה לאחר שאכל בלילי שבת ואפ\"ה מציל ג' סעודות ש\"מ שביום לחוד צריך שיאכל ג' סעודות והיינו דרבי חידקא ולא כרבנן:",
+   "h": "707f4798",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"The Mishnah is Rabbi Hundekos's, who said: one eats on Shabbat four meals.\"</b> – And this is the explanation: since it teaches \"a fire broke out on the night of Shabbat, one rescues food for three meals,\" and it occurred to us that the fire broke out after he ate on the night of Shabbat, and even so he rescues three meals – learn from it that in the day alone he must eat three meals; and that is [the view] of Rabbi Ḥidqa and not like the Rabbis.",
+   "note": ""
+  },
+  "16:2:4:5": {
+   "he": "<b>עד שלא אכלה.</b> ומתני' כרבנן אתיא דעם הלילה הוי ג' סעודות:",
+   "h": "497378d4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Before he ate it.</b> – And the Mishnah comes like the Rabbis, that with the night there are three meals.",
+   "note": ""
+  },
+  "16:2:4:6": {
+   "he": "<b>על דעתיה דרבנן לא יציל כלום.</b> בשלמא לרבי יוסי דאמר יום הוא שחייב בשלש סעודות אף על פי שכבר אכל מציל ה\"ה ביום הכפורים מציל (שנים) אבל לרבנן שאינו מציל אלא מה שצריך לאכול היום וביה\"כ שאינו צריך לאכול כלום וכי לא יציל כלום ומה יאכל בערב:",
+   "h": "b93e0d44",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to the view of the Rabbis, he should not rescue anything.</b> – Granted according to Rabbi Yose, who said that it is a day on which he is obligated in three meals, even though he already ate he rescues; so too on Yom Kippur he rescues (two). But according to the Rabbis, who rescue only what he needs to eat today – and on Yom Kippur he does not need to eat anything – shall he not rescue anything? And what will he eat in the evening?",
+   "note": ""
+  },
+  "16:2:4:7": {
+   "he": "<b>ומשני כל עמא מודיי.</b> הכל מודים ביום הכפורים שמציל סעודה אחת למוצאי יום הכפורים:",
+   "h": "28106fc9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: all the people agree.</b> – Everyone agrees that on Yom Kippur one rescues one meal for the end of Yom Kippur,",
+   "note": ""
+  },
+  "16:2:4:8": {
+   "he": "<b>מפני הסכנה.</b> כדי שלא יסתכן מפני הצום שני ימים זה אחר זה:",
+   "h": "9f8a36fd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of danger.</b> – So that he should not be endangered because of fasting two days one after the other.",
+   "note": ""
+  },
+  "16:3:1:1": {
+   "he": "מתני' <b>מצילין מזון ג' סעודות.</b> לפי שחייב אדם לאכול ג' סעודות בשבת:",
+   "h": "4993f173",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One may rescue food for three meals.</b> – Because a person is obligated to eat three meals on Shabbat.",
+   "note": ""
+  },
+  "16:3:1:2": {
+   "he": "<b>נפלה דליקה בלילי שבת.</b> קודם אכילה:",
+   "h": "ba3bc307",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A fire broke out on the night of Shabbat.</b> – Before eating.",
+   "note": ""
+  },
+  "16:3:1:3": {
+   "he": "<b>שחרית.</b> קודם סעודה:",
+   "h": "f4bb53cd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the morning.</b> – Before the meal.",
+   "note": ""
+  },
+  "16:3:1:4": {
+   "he": "<b>לעולם הוא מציל.</b> הואיל ויומא בר הכי הוא ובהיתירא טרח דהא בני טלטול נינהו ולחצר המעורבת הוא מציל ואפי' טובא הוה שרי ליה כדמפרש בגמרא:",
+   "h": "4b068cbf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He always rescues.</b> – Since the day is fit for this, and he takes trouble in a permitted way, for they may be moved, and he rescues to a courtyard joined by an <i>eruv</i>; and even much would be permitted to him, as he explains in the Gemara.",
+   "note": ""
+  },
+  "16:3:2:1": {
+   "he": "<b>לחולה ולזקן כבינוני.</b> דאף על גב דהשתא הוא חולה אולי יתרפא בשבת וכן הזקן יתחדשו כנשר נעוריו:",
+   "h": "7cd5438a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For the sick and for the old, like the average.</b> – For even though now he is sick, perhaps he will be healed on Shabbat; and likewise the old, \"his youth will be renewed like the eagle\" (Psalms 103:5).",
+   "note": ""
+  },
+  "16:3:2:2": {
+   "he": "<b>ולרעבתן כדי מזונו.</b> דאם לא כן יסתכן דהא בלא\"ה בהיתירא קטרח כדאמרי' לעיל:",
+   "h": "ed500d3d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And for the glutton, enough for his food.</b> – For if not so he will be endangered; for even without this he takes trouble in a permitted way, as we said above.",
+   "note": ""
+  },
+  "16:3:2:3": {
+   "he": "<b>מערבין לחולה ולקטן כדי מזונו.</b> וכן ברעבתן הקילו חכמים דעירובין דרבנן:",
+   "h": "594df593",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One makes an <i>eruv</i> for the sick and for the minor according to his food.</b> – And likewise with the glutton the Sages were lenient, for <i>eruvin</i> are rabbinic.",
+   "note": ""
+  },
+  "16:3:3:1": {
+   "he": "<b>תני אין מערימין.</b> לזמן אורחים כדי שיציל לכל אחד ג' סעודות אלא אם יש לו אורחים מותר להציל לפניהם אבל בלא\"ה לא:",
+   "h": "f54db774",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is taught: one may not use a stratagem.</b> – To invite guests so that he can rescue three meals for each one. But if he has guests, it is permitted to rescue for them; but without this, no.",
+   "note": ""
+  },
+  "16:3:3:2": {
+   "he": "<b>מצילין.</b> תחילה הרבה ואח\"כ מזמן אורחים:",
+   "h": "a6414119",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One rescues.</b> – At first much, and afterwards invites guests.",
+   "note": ""
+  },
+  "16:3:4:1": {
+   "he": "<b>אף מכבין הדליקה.</b> להציל כתבי הקדש שאין לך דבר משום שבות עומד בפני כתבי הקדש וכיבוי לר\"ש אינו אלא שבות דהא מלאכה שא\"צ לגופה היא וסבירא ליה לרבי שמעון מלאכה שאין צריך לגופה פטור עליה:",
+   "h": "b21af527",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One may even extinguish the fire.</b> – In order to rescue holy writings; for there is nothing [forbidden] because of a rabbinic rest that stands before holy writings. And extinguishing according to Rabbi Shimon is only a rabbinic rest, for it is a labor not needed for its own sake; and Rabbi Shimon holds that for a labor not needed for its own sake one is exempt.",
+   "note": ""
+  },
+  "16:3:5:1": {
+   "he": "<b>אף מטמאין.</b> מעשר שני להציל:",
+   "h": "28925208",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One may even make impure.</b> – Second tithe, in order to rescue.",
+   "note": ""
+  },
+  "16:3:5:2": {
+   "he": "<b>היא תרומה היא מעשר שני.</b> כשם שמוזהר שלא לטמא התרומה בידים כך מוזהר שלא לטמא מעשר שני בידים ואיך קאמרת דמטמאין להציל:",
+   "h": "4a89c3b5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Terumah is second tithe.</b> – Just as he is warned not to make terumah impure with his hands, so he is warned not to make second tithe impure with his hands; and how do you say that one may make impure in order to rescue?",
+   "note": ""
+  },
+  "16:3:5:3": {
+   "he": "<b>מאי כדון.</b> מאי הוה עלה מי מותר להציל בתרומה ומ\"ש יותר מן החולין או לא:",
+   "h": "84a173a9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What then?</b> – What is the conclusion about it: is it permitted to rescue with terumah and second tithe more than with ordinary food, or not?",
+   "note": ""
+  },
+  "16:3:5:4": {
+   "he": "<b>ובלבד וכו'.</b> ודאי מותר להציל יותר אלא שישנה בהצלתו ממה שעושה בחול:",
+   "h": "5e368e70",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided, etc.</b> – Certainly it is permitted to rescue more; only that he should change in his rescuing from what he does on a weekday.",
+   "note": ""
+  },
+  "16:3:7:1": {
+   "he": "גמ' <b>מתני'.</b> דתני מצילין סל מלא ככרות דר\"י היא ולא כרבנן:",
+   "h": "2b42fe0b",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>The Mishnah.</b> – That teaches \"one rescues a basket full of loaves\" is Rabbi Yose's and not like the Rabbis.",
+   "note": ""
+  },
+  "16:3:7:2": {
+   "he": "ומשני מכיון שכולם גוף אחד שהכל מונחין בסל אחד וכן בעיגול של דבילה שהוא גוף אחד מציל כמה דבעי דכסעודה אחת דמי:",
+   "h": "4fd965ce",
+   "temple": "",
+   "note_required": false,
+   "en": "And he answers: since all of them are one body, that all is placed in one basket – and likewise with a cake of dried figs, which is one body – he rescues as much as he wants, for it is like one meal.",
+   "note": ""
+  },
+  "16:4:1:1": {
+   "he": "מתני' <b>ועיגול של דבילה.</b> שהוא גדול ויש בו סעודות הרבה:",
+   "h": "ecbb56b6",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>And a cake of dried figs.</b> – That is large and has in it many meals.",
+   "note": ""
+  },
+  "16:4:1:2": {
+   "he": "<b>ואם היו פקחין.</b> לשאול שכר כפועלים:",
+   "h": "e051a8c5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if they were clever.</b> – To ask for wages like workers.",
+   "note": ""
+  },
+  "16:4:2:1": {
+   "he": "<b>שכן דרכו להזמין אורחים בשבת.</b> הלכך מותרים להציל לעצמן כל אחד מזון שלש סעודות:",
+   "h": "f1c2bfa8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For so is the way to invite guests on Shabbat.</b> – Therefore they are permitted to rescue for themselves, each one food for three meals.",
+   "note": ""
+  },
+  "16:4:3:1": {
+   "he": "<b>תמן תנינן.</b> לקמן בפרק השואל:",
+   "h": "7ccec6c2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – Further on in the chapter \"One who borrows.\"",
+   "note": ""
+  },
+  "16:4:3:2": {
+   "he": "<b>תמן את אמר וכו'.</b> התם יפה את אומר שעושה עמו חשבון לאחר השבת שהרי יש לו משכון וצריך לעשות עמו חשבון:",
+   "h": "78cd7bee",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There you say, etc.</b> – There you say well that he makes an accounting with him after Shabbat, for he has a pledge and he must make an accounting with him.",
+   "note": ""
+  },
+  "16:4:3:3": {
+   "he": "<b>הכא מאי אית לך.</b> מאי יש לו למציל שיהא זה מוכרח לעשות עמו חשבון:",
+   "h": "d2c5f382",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Here, what do you have?</b> – What does the rescuer have, that this one should be compelled to make an accounting with him?",
+   "note": ""
+  },
+  "16:4:3:4": {
+   "he": "<b>לכך שנינו נקרא פיקח.</b> שהוא לוקח מה שהוא מציל לתוך רשותו ואינו מחזיר לבעליו עד שיתן לו שכרו:",
+   "h": "e4d140e9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Therefore we learned: he is called clever.</b> – For he takes what he rescues into his own domain and does not return it to its owners until he gives him his wage.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

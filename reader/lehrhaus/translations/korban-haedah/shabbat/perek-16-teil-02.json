@@ -1,0 +1,591 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 16,
+ "teil": 2,
+ "template": {
+  "stand": "f7833779",
+  "created": "2026-12-24",
+  "halakhot": [
+   "16:5",
+   "16:6",
+   "16:7",
+   "16:8",
+   "16:9"
+  ],
+  "comments": 70,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-24",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "16:5:1:1": {
+   "he": "מתני' <b>כל כלי תשמישו.</b> שצריכין לו לאותו היום כגון כוסות וקיתוניות:",
+   "h": "ce7cf97e",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>All his vessels of use.</b> – That he needs for that day, such as cups and jugs.",
+   "note": ""
+  },
+  "16:5:1:2": {
+   "he": "<b>י\"ח כלים.</b> מפרש להו בגמ' שכן דרך ללבשן בחול יחד אבל טפי מהני לא ואינו פושטן לחזור וללבוש ולהציל אחרים:",
+   "h": "a5c026b9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Eighteen items.</b> – He explains them in the Gemara: for so is the way to wear them together on a weekday; but more than these, no. And he does not take them off to put on again and rescue others.",
+   "note": ""
+  },
+  "16:5:2:1": {
+   "he": "גמ' <b>מקטורן.</b> מנטו\"ל:",
+   "h": "c3fe9739",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b><i>Maqturin</i>.</b> – <i>Mantel</i>.",
+   "note": ""
+  },
+  "16:5:2:2": {
+   "he": "<b>נוקלי.</b> לבוש רחב:",
+   "h": "ce1bd2e1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Nuqli</i>.</b> – A wide garment.",
+   "note": ""
+  },
+  "16:5:2:3": {
+   "he": "<b>פונדא.</b> אזור חלל מעל למדיו:",
+   "h": "a9d42861",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Punda</i>.</b> – A hollow belt above his garments.",
+   "note": ""
+  },
+  "16:5:2:4": {
+   "he": "<b>ופליון.</b> סדין להתעטף בו כולו:",
+   "h": "06d3ac04",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And <i>pilyon</i>.</b> – A sheet to wrap himself in entirely.",
+   "note": ""
+  },
+  "16:5:2:5": {
+   "he": "<b>ומעפורת.</b> לעטף ראשו:",
+   "h": "39583f5a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And <i>ma'aforet</i>.</b> – To wrap his head.",
+   "note": ""
+  },
+  "16:5:2:6": {
+   "he": "<b>וקולבן של פשתן.</b> בגד קטן שלובש סמוך לבשרו:",
+   "h": "e21efbf0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And <i>qulbin</i> of linen.</b> – A small garment that he wears close to his flesh.",
+   "note": ""
+  },
+  "16:5:2:7": {
+   "he": "<b>אמפליות.</b> בתי רגלים:",
+   "h": "42f10a02",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Ampilyot</i>.</b> – Leggings.",
+   "note": ""
+  },
+  "16:5:2:8": {
+   "he": "<b>שני סבריקין.</b> אחד לקנח בו פניו וידיו והשני לקנח בו צואת האף:",
+   "h": "f3a25039",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Two <i>savriqin</i>.</b> – One to wipe his face and hands with, and the second to wipe with it the mucus of the nose.",
+   "note": ""
+  },
+  "16:5:2:9": {
+   "he": "<b>ושני אבריקין.</b> כבלים העשוים לחזק בתי הרגלים ובל\"א קנ\"י הויז\"ן:",
+   "h": "6e442a10",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And two <i>avriqin</i>.</b> – Bands made to fasten the leggings; and in a foreign language <i>knie-hosen</i>.",
+   "note": ""
+  },
+  "16:5:2:10": {
+   "he": "<b>וחגור.</b> שעל חלוקו מבפנים:",
+   "h": "dcb446ee",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And a belt.</b> – That is over his shirt on the inside.",
+   "note": ""
+  },
+  "16:6:1:1": {
+   "he": "מתני' <b>עור של גדי.</b> לח:",
+   "h": "0df3bc7b",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>A kid's skin.</b> – Moist.",
+   "note": ""
+  },
+  "16:6:1:2": {
+   "he": "<b>מפני שהוא מחרך.</b> כווץ ואינו נשרף ומתוך כך הוא מגין על התיבה:",
+   "h": "108324d1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because it [only] scorches.</b> – It shrinks and is not burned, and through this it protects the box.",
+   "note": ""
+  },
+  "16:6:1:3": {
+   "he": "<b>בין מלאין.</b> מים:",
+   "h": "98c5660b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whether full.</b> – Of water.",
+   "note": ""
+  },
+  "16:6:1:4": {
+   "he": "<b>שאינן יכולין לקבל כח חום האור.</b> מפני שחדשות הם:",
+   "h": "2dfdea20",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That cannot withstand the force of the heat of the fire.</b> – Because they are new.",
+   "note": ""
+  },
+  "16:6:2:1": {
+   "he": "גמ' <b>כיני מתני'.</b> כן היא מתני' משיאחז האור בהן. דהיינו קודם שאחז האור בהן אבל משכבר אחז בהן האור אוסר הת\"ק דסובר גרם כיבוי כי האי אסור:",
+   "h": "f203d3ee",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>So is the Mishnah.</b> – So is the Mishnah: \"once the fire will take hold of them,\" that is, before the fire took hold of them. But once the fire has already taken hold of them, the first Tanna forbids, for he holds that causing extinguishing like this is forbidden.",
+   "note": ""
+  },
+  "16:6:2:2": {
+   "he": "<b>נותן מים מצד השני.</b> פליג אסתמא דש\"ס וסובר דמתני' משאחז בהן האור איירי דאף זה גרם כיבוי הוא דלא מקרב כיבוי וה\"ה נתינת המים גרם כיבוי הוא:",
+   "h": "d5ce833f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He puts water on the other side.</b> – He disagrees with the anonymous Talmud and holds that the Mishnah speaks of once the fire took hold of them; for this too is causing extinguishing, which does not bring extinguishing near. And the same applies [that] putting the water is causing extinguishing.",
+   "note": ""
+  },
+  "16:6:2:3": {
+   "he": "<b>דר' יוסי היא.</b> אמתני' דס\"פ כירה קאי דתנן התם נותנין כלי תחת הנר לקבל ניצוצו' ולא יתן לתוכו מים מפני שהוא מכבה ועלי' קאמר דר\"י היא דס\"ל גרם כיבוי אסור:",
+   "h": "a76a6e63",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is Rabbi Yose's.</b> – It refers to the Mishnah at the end of the chapter \"A stove,\" for we learned there: \"One may put a vessel under the lamp to catch the sparks, but one should not put water into it, because he extinguishes.\" And about it he says that it is Rabbi Yose's, who holds that causing extinguishing is forbidden.",
+   "note": ""
+  },
+  "16:6:2:4": {
+   "he": "<b>ה\"ג מה פליגון ר\"י ורבנן.</b> דהיינו ר\"ש בן ננס:",
+   "h": "948765fa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"About what do Rabbi Yose and the Rabbis disagree?\"</b> – That is, Rabbi Shimon ben Nanas.",
+   "note": ""
+  },
+  "16:6:2:5": {
+   "he": "<b>בשעשה מחיצה של כלים.</b> שיש בתוכן מים שאינו מכבה עד שיבקעו הכלים:",
+   "h": "39c2b2df",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he made a partition of vessels.</b> – That have water inside them, which does not extinguish until the vessels burst.",
+   "note": ""
+  },
+  "16:6:2:6": {
+   "he": "<b>אבל אם עשה מחיצה של מים.</b> כגון מחיצות של שלג וברד לא פליגי דלכ\"ע אסור:",
+   "h": "6bf8302e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But if he made a partition of water.</b> – Such as partitions of snow and hail, they do not disagree, for according to everyone it is forbidden.",
+   "note": ""
+  },
+  "16:6:2:7": {
+   "he": "<b>ממה דמר ר\"ש וכו'.</b> ממאי דאמר ר\"ש דמתני' דר\"י היא ש\"מ דרבנן דהיינו ר\"ש ב\"נ אפי' מחיצה של מים מתיר דהא נתינת כלי של מים לקבל ניצוצות למחיצה של מים דמי ואפ\"ה מוקים לה כר' יוסי ולא כרבנן:",
+   "h": "ccf2639c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From what Rabbi Shmuel said, etc.</b> – From what Rabbi Shmuel said, that the Mishnah is Rabbi Yose's, learn from it that the Rabbis – that is, Rabbi Shimon ben Nanas – permit even a partition of water. For putting a vessel of water to catch sparks is like a partition of water; and even so he establishes it like Rabbi Yose and not like the Rabbis.",
+   "note": ""
+  },
+  "16:6:3:1": {
+   "he": "גמ' <b>אפיק רבי אימי כרוז.</b> הכריז ר\"א כרוז בשוק של עכו\"ם ואמר מי שמכבה לא יפסיד כלומר יתן לו שכרו לאחר השבת:",
+   "h": "36483d13",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Rabbi Ammi issued a proclamation.</b> – Rabbi Ammi proclaimed a proclamation in the market of the idolaters and said: whoever extinguishes will not lose; that is, he will give him his wage after Shabbat.",
+   "note": ""
+  },
+  "16:6:3:2": {
+   "he": "<b>אמר רבי אלעזר בי ר\"י.</b> לפני רבי יוסה שרבי אימי עבד כן ותמה עליו איך עבד כן:",
+   "h": "c4e46676",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Elazar son of Rabbi Yose said.</b> – Before Rabbi Yosa, that Rabbi Ammi did so; and he wondered at him, how he did so.",
+   "note": ""
+  },
+  "16:6:3:3": {
+   "he": "<b>סכנה היתה.</b> א\"ל (רבי אימי) מסתמא סכנה היתה:",
+   "h": "8b3ea1bd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was a danger.</b> – He said to him: presumably it was a danger.",
+   "note": ""
+  },
+  "16:6:3:4": {
+   "he": "ופריך אם היתה סכנה אפילו רבי אימי יכבה בעצמו:",
+   "h": "77b44c73",
+   "temple": "",
+   "note_required": false,
+   "en": "And he objects: if it was a danger, even Rabbi Ammi himself should extinguish.",
+   "note": ""
+  },
+  "16:6:3:5": {
+   "he": "<b>יטפי.</b> יכבה:",
+   "h": "7a23bbcf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Should put out.</b> – Should extinguish.",
+   "note": ""
+  },
+  "16:6:3:6": {
+   "he": "<b>ה\"ג אלא אפילו בגדולים שבישראל.</b> ולא משני מידי דרבי אימי מתיר אפילו שלא במקום סכנה כיון דאינו עושהו שלוחו ממש:",
+   "h": "33465d10",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"but even with the great ones of Israel.\"</b> – And he does not answer anything; for Rabbi Ammi permits even not in a place of danger, since he does not make him his actual agent.",
+   "note": ""
+  },
+  "16:6:3:7": {
+   "he": "<b>הניחו לגבאי שיגבה חובותיו.</b> הצדיק על עצמו דין שמים:",
+   "h": "803a977a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Leave [it] to the Collector to collect his debts.</b> – The righteous man justified upon himself the judgment of Heaven.",
+   "note": ""
+  },
+  "16:6:3:8": {
+   "he": "<b>ולאיפרכוס.</b> שר הממונה על החיל:",
+   "h": "3468c057",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And to the <i>eparchos</i>.</b> – The official appointed over the army.",
+   "note": ""
+  },
+  "16:6:3:9": {
+   "he": "<b>לא היה צריך לעשות כן.</b> להזהירם שלא יכבו שהרי שנינו עכו\"ם שבא לכבות אין אומרים לו כבה ואל תכבה:",
+   "h": "f0b9b81d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He did not need to do so.</b> – To warn them not to extinguish; for we learned: \"a gentile who came to extinguish, one does not say to him 'extinguish' or 'do not extinguish.'\"",
+   "note": ""
+  },
+  "16:6:3:10": {
+   "he": "<b>במגורה דרבי יונה.</b> בשכונתיה דרבי יונה:",
+   "h": "ee873caf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the neighbourhood of Rabbi Yonah.</b> – In the neighbourhood of Rabbi Yonah.",
+   "note": ""
+  },
+  "16:6:3:11": {
+   "he": "<b>בעי מטפייתה.</b> רצה לכבותה:",
+   "h": "766af5c4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He wanted to extinguish it.</b> – He wanted to extinguish it.",
+   "note": ""
+  },
+  "16:6:3:12": {
+   "he": "<b>א\"ל.</b> נפתיי' לרבי יונה:",
+   "h": "050cfe73",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – The Naftian to Rabbi Yonah:",
+   "note": ""
+  },
+  "16:6:3:13": {
+   "he": "<b>בגדך מדלי.</b> במזלך תהא מונחת אוצרי ואם יגיע לו היזק הוא ישלם לו:",
+   "h": "aac6df17",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Your garment hangs.</b> – On your fortune let my treasure be placed; and if harm comes to it, he will pay him.",
+   "note": ""
+  },
+  "16:6:3:14": {
+   "he": "<b>א\"ל אין.</b> שרוצה לקבל אחריותו:",
+   "h": "cff9aef3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: yes.</b> – That he wants to accept responsibility for it.",
+   "note": ""
+  },
+  "16:6:3:15": {
+   "he": "<b>פרס גלימיה.</b> על הגדיש והאש ברחה מן הגדיש:",
+   "h": "1479329c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He spread his cloak.</b> – Over the stack, and the fire fled from the stack.",
+   "note": ""
+  },
+  "16:7:1:1": {
+   "he": "מתני' <b>אין אומרים לו כבה.</b> משום דרבנן גזרו על האמירה לעכו\"ם משום שבות:",
+   "h": "4bf57234",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One does not say to him \"extinguish.\"</b> – Because the Rabbis decreed against telling a gentile, because of a rabbinic rest.",
+   "note": ""
+  },
+  "16:7:1:2": {
+   "he": "<b>ולא תכבה.</b> אין צריך למחות בידו אלא יניחנו ויכבה:",
+   "h": "c1126aaf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And not \"do not extinguish.\"</b> – He does not need to protest against him, but he leaves him and he extinguishes.",
+   "note": ""
+  },
+  "16:7:1:3": {
+   "he": "<b>שאין שביתתו.</b> של עכו\"ם עליהן דישראל אין מוזהרים על שבית' העכו\"ם שאינו עבדו:",
+   "h": "97689937",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For his resting is not.</b> – Of the gentile, upon them; for Israel are not warned about the resting of the gentile, for he is not his servant.",
+   "note": ""
+  },
+  "16:7:2:1": {
+   "he": "<b>ופריך לא כן תני וכו'.</b> אם ראוהו לוקט עשבים אין צריך להזהירו ומ\"ש שמחוייב להזהירו שלא יכבה:",
+   "h": "58296ac0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: is it not so taught, etc.?</b> – If they saw him gathering grasses, he does not need to warn him; and what is different, that he is obligated to warn him that he should not extinguish?",
+   "note": ""
+  },
+  "16:7:2:2": {
+   "he": "<b>ומשני תמן.</b> התם אין הגדול רוצה בליקוטו הלכך אין צריך להזהירו:",
+   "h": "24a333f3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: there.</b> – There the adult does not want his gathering; therefore he does not need to warn him.",
+   "note": ""
+  },
+  "16:7:2:3": {
+   "he": "<b>ברם הכא.</b> אבל כאן יש לו צורך בכיבוי זה וכאילו הקטן עושה על דעת אביו ואסור:",
+   "h": "8bc04b77",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But here.</b> – But here he has a need for this extinguishing, and it is as if the minor does [it] with his father's consent; and it is forbidden.",
+   "note": ""
+  },
+  "16:7:3:1": {
+   "he": "גמ' <b>ייבא כיי דמר.</b> הא דתני במתני' כופין קערה על גבי הנר אתיא כי הא דאמר רבי שמעון:",
+   "h": "5249da55",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Let it come like what he said.</b> – What is taught in the Mishnah, \"one may turn a bowl over a lamp,\" comes like what Rabbi Shimon said:",
+   "note": ""
+  },
+  "16:7:3:2": {
+   "he": "<b>אני לא שמעתי מאבא.</b> מרבי ינאי דבר זה רק אחותי אמרה לי משמו:",
+   "h": "bcb87a7f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I did not hear from Father.</b> – From Rabbi Yannai this thing; only my sister told me in his name.",
+   "note": ""
+  },
+  "16:7:3:3": {
+   "he": "<b>אבל אין כופין עליה כלי.</b> כיון דהיא אינה ניטלת אין מטלטלין הכלי לצרכה דאין כלי ניטל אלא לצורך דבר הניטל וכן שמעינן ממתני' דוקא שלא תאחז בקורה דאיכא סכנת נפשות אבל בלא\"ה אסור. ל\"א ה\"ק מתני' כשמואל אתיא:",
+   "h": "64d98f2a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But one may not turn a vessel over it.</b> – Since it is not to be moved, one does not move the vessel for its sake; for a vessel is moved only for the sake of a thing that may be moved. And likewise we hear from the Mishnah: specifically so that it should not take hold of the beam, where there is danger to life; but without this it is forbidden. Another version: this is what it says: the Mishnah comes like Shmuel.",
+   "note": ""
+  },
+  "16:7:3:4": {
+   "he": "<b>אף כופין עליה כלי.</b> דס\"ל כלי ניטל אפילו לצורך דבר שאינו ניטל:",
+   "h": "93b8a35f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One may even turn a vessel over it.</b> – For he holds that a vessel may be moved even for the sake of a thing that may not be moved.",
+   "note": ""
+  },
+  "16:8:1:1": {
+   "he": "מתני' <b>כופין קערה.</b> של חרס:",
+   "h": "1046970d",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One may turn a bowl.</b> – Of earthenware,",
+   "note": ""
+  },
+  "16:8:1:2": {
+   "he": "<b>על גבי הנר.</b> ובלבד שלא יכבה ובגמ' מפרש לה:",
+   "h": "48eec0f6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Over the lamp.</b> – Provided that he does not extinguish; and in the Gemara he explains it.",
+   "note": ""
+  },
+  "16:8:1:3": {
+   "he": "<b>מעשה בא.</b> כפיית כלי על מקרב:",
+   "h": "fe301d29",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>An incident came.</b> – Turning a vessel over a scorpion.",
+   "note": ""
+  },
+  "16:8:1:4": {
+   "he": "<b>בערב.</b> מקום:",
+   "h": "908cfc3e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In Arav.</b> – A place.",
+   "note": ""
+  },
+  "16:8:1:5": {
+   "he": "<b>חוששני אני לו מחטאת.</b> כיון דלא היה עקרב רץ אחריו איני יודע אם חייב משום צידה אם לאו וחוששני לומר חייב חטאת הוא:",
+   "h": "b1d110cb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I fear for him regarding a sin offering.</b> – Since the scorpion was not running after him, I do not know whether he is liable because of trapping or not; and I fear to say that he is liable to a sin offering.",
+   "note": ""
+  },
+  "16:8:2:1": {
+   "he": "<b>ופריך ולא מאכל תרנגולין.</b> היא הצואה של קטן ולמה לי לכפות כלי יפנוה משם שהרי ראויה לטלטל:",
+   "h": "e5d30f09",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: is it not food for chickens?</b> – The excrement of a child; and why do I need to turn a vessel? Let them clear it from there, for it is fit to be moved.",
+   "note": ""
+  },
+  "16:8:2:2": {
+   "he": "<b>באילן רכיכה.</b> בצואה שהיא רכה ואינה ראוי לתרנגולים אלא על ידי מירוח ויש לחוש שימרח:",
+   "h": "18ee8c86",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With soft ones.</b> – With excrement that is soft and is not fit for chickens except by means of smearing; and there is concern that he will smear.",
+   "note": ""
+  },
+  "16:8:3:1": {
+   "he": "<b>שמונה עשר שנים.</b> הוה רבי יוחנן בן זכאי יושב בערב ולא שאלו ממני אלא שני דינים אלו הך דהכא והא דלקמן פ' חבית ואם היתה נקובה שלא יתן עליה שעוה מפני שהוא ממרח:",
+   "h": "af050374",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Eighteen years.</b> – Rabban Yoḥanan ben Zakkai was sitting in Arav, and they asked me only these two laws: this one here, and the one further on in the chapter \"A barrel\": \"and if it was pierced, he should not put wax on it, because he smears.\"",
+   "note": ""
+  },
+  "16:8:3:2": {
+   "he": "<b>סופך לעשות במסיקין.</b> סוף שתהיה טרוד בגזלנים:",
+   "h": "d3a76a6f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Your end is to be among those who press.</b> – In the end you will be harassed by robbers.",
+   "note": ""
+  },
+  "16:8:4:1": {
+   "he": "גמ' <b>לצורכו ולצורך ישראל.</b> ואפילו המדליק בביתו של ישראל מיבעיא ליה אי שרי ליהנות ממנו או לו:",
+   "h": "bee61f37",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>For his need and for the need of an Israelite.</b> – And even one who lights in the house of an Israelite, he asks whether it is permitted to benefit from it or not.",
+   "note": ""
+  },
+  "16:8:4:2": {
+   "he": "<b>נשמעיניה מן הדא.</b> כמו תא שמע:",
+   "h": "1aebee1a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us hear it from this.</b> – Like \"come and hear.\"",
+   "note": ""
+  },
+  "16:8:4:3": {
+   "he": "שמואל נתארח בבית פרסי עכו\"ם:",
+   "h": "57f8c935",
+   "temple": "",
+   "note_required": false,
+   "en": "Shmuel was a guest in the house of a Persian idolater.",
+   "note": ""
+  },
+  "16:8:4:4": {
+   "he": "<b>איטפי בוצינא.</b> נכבה הנר שהיה לפניהם:",
+   "h": "e1dd4182",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The lamp went out.</b> – The lamp that was before them went out.",
+   "note": ""
+  },
+  "16:8:4:5": {
+   "he": "<b>כיון דחזיתי'.</b> שמואל שהעכו\"ם עוסק בשטרותיו וידע שלעצמו לבד הוא דאדלקיה:",
+   "h": "b52004a1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Since he saw him.</b> – Shmuel [saw] that the idolater was busy with his documents, and he knew that he lit it for himself alone.",
+   "note": ""
+  },
+  "16:8:4:6": {
+   "he": "<b>הדא אמרה לצורכו ולצורך ישראל אסור.</b> מדהפך שמואל פניו אף על גב דמתחלה היה גם העכו\"ם רואה בו ומסתמא גם עכשיו הדליקו לצורך שניהם אלא ודאי דלצורכו ולצורך ישראל אסור:",
+   "h": "16355efe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This says: for his need and for the need of an Israelite it is forbidden.</b> – Since Shmuel turned his face, even though at first the idolater too was looking by it, and presumably now too he lit it for the need of both of them. Rather, certainly for his need and for the need of an Israelite it is forbidden.",
+   "note": ""
+  },
+  "16:8:4:7": {
+   "he": "<b>שנייא היא.</b> שאני הכא דשמואל בבית עכו\"ם הוה ולכך היה אסור אבל כשהעכו\"ם מדליק בבית ישראל לצורך שניהם שרי שאין מטריחין לו לאדם לצאת מביתו בשביל שזה הדליק בו נר:",
+   "h": "55425c7d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is different.</b> – It is different here, for Shmuel was in the house of an idolater, and therefore it was forbidden. But when the idolater lights in the house of an Israelite for the need of both of them, it is permitted; for one does not trouble a person to leave his house because this one lit a lamp in it.",
+   "note": ""
+  },
+  "16:8:4:8": {
+   "he": "<b>למה הפך שמואל אפוי.</b> דכיון שנתארח שם הרי הוא כביתו:",
+   "h": "f15aee47",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Why did Shmuel turn his face?</b> – For since he was a guest there, it is like his house.",
+   "note": ""
+  },
+  "16:8:4:9": {
+   "he": "הדרן עלך פרק כל כתבי הקודש",
+   "h": "e6c6cc92",
+   "temple": "",
+   "note_required": false,
+   "en": "We have finished the chapter \"All holy writings.\"",
+   "note": ""
+  },
+  "16:9:1:1": {
+   "he": "מתני' <b>אם בשביל ישראל.</b> לחוד אסור מדרבנן שמא ירגילנו בכך לשבת אחרת:",
+   "h": "befc8098",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>If for the sake of an Israelite.</b> – Alone, it is forbidden by rabbinic law, lest he accustom him to this for another Shabbat.",
+   "note": ""
+  },
+  "16:9:1:2": {
+   "he": "<b>מילא מים.</b> מבור ברשות הרבים:",
+   "h": "359a3c62",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Filled water.</b> – From a pit in the public domain.",
+   "note": ""
+  },
+  "16:9:1:3": {
+   "he": "<b>ואם בשביל ישראל אסור.</b> מדרבנן שמא יאמר לו מלא:",
+   "h": "34af3905",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if for the sake of an Israelite, it is forbidden.</b> – By rabbinic law, lest he say to him \"fill.\"",
+   "note": ""
+  },
+  "16:9:1:4": {
+   "he": "<b>כבש.</b> עושין בספינה גדולה לירד מספינה ליבשה ודוקא לירד אחריו שאינו מטלטלו אבל לטלטלו אסור אא\"כ היו העצים תלושין מערב שבת דבכה\"ג ליכא משום מוקצה דאין הכן לעכו\"ם כדאמרינן לעיל בפרק קמא דף יב ע\"ב:",
+   "h": "4e663a93",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A ramp.</b> – They make [one] on a large ship to go down from the ship to the land; and specifically to go down after him, for he does not move it. But to move it is forbidden, unless the wood was detached from the eve of Shabbat; for in such a case there is no [problem of] <i>muqtzeh</i>, for there is no preparation for a gentile, as we said above in chapter one, page 12b.",
+   "note": ""
+  }
+ },
+ "review": {}
+}

@@ -1,0 +1,805 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 15,
+ "teil": 1,
+ "template": {
+  "stand": "6dc94d06",
+  "created": "2026-12-24",
+  "halakhot": [
+   "15:1",
+   "15:2",
+   "15:3"
+  ],
+  "comments": 97,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-24",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "15:1:1:1": {
+   "he": "מתני' <b>ואלו קשרים.</b> המנויין באבות מלאכות דקתני הקושר והמתיר קשר של קיימא שאינו מתירו לעול' דומיא דקושרי חוטי יריעות הנפסקות:",
+   "h": "33478bfe",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>And these are knots.</b> – That are listed among the primary labors, where it teaches \"one who ties and one who unties\": a lasting knot that he never unties, like those who tie the threads of the curtains that broke.",
+   "note": ""
+  },
+  "15:1:1:2": {
+   "he": "<b>קשר גמלין.</b> קשר שנוקבין לאנקה בחוטמה ונותנין בו טבעת מרצועה וקושרין אותה ועומדת שם לעולם:",
+   "h": "46419a1c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The knot of camel drivers.</b> – A knot: they pierce the she-camel in its nose and put into it a ring of strap and tie it, and it stays there forever.",
+   "note": ""
+  },
+  "15:1:1:3": {
+   "he": "<b>וקשר הספנין.</b> כמין טבעת מן דקל או מן רצועה בנקב שבראש הספינה ואותו קשר מתקיים:",
+   "h": "02f69d66",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the knot of sailors.</b> – Like a kind of ring of palm [fibre] or of strap in the hole at the head of the ship; and that knot lasts.",
+   "note": ""
+  },
+  "15:1:1:4": {
+   "he": "<b>כך הוא חייב על התירן.</b> כדילפינן בגמ' מתופרי יריעות שחזרו ומתירין את הראשון:",
+   "h": "1ff49ab7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So he is liable for untying them.</b> – As we learn in the Gemara from the sewers of the curtains, who untied the first again.",
+   "note": ""
+  },
+  "15:1:1:5": {
+   "he": "<b>שיכול להתירו.</b> דלא הדקיה:",
+   "h": "16d0ff20",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That he can untie it.</b> – For he did not tighten it.",
+   "note": ""
+  },
+  "15:1:1:6": {
+   "he": "<b>אין חייבין עליו.</b> ואפילו עשאו לקיימא:",
+   "h": "79fc7f01",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One is not liable for it.</b> – Even [if] he made it to last.",
+   "note": ""
+  },
+  "15:1:2:1": {
+   "he": "גמ' <b>מה קשירה היתה במשכן.</b> דהא כל המלאכות ממשכן גמרינן:",
+   "h": "2e8cb4bc",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>What tying was there in the Tabernacle?</b> – For we learn all the labors from the Tabernacle.",
+   "note": ""
+  },
+  "15:1:2:2": {
+   "he": "<b>ומשני שהיו קושרין את המיתרים.</b> של הקלעים:",
+   "h": "01f3fc40",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: that they would tie the cords.</b> – Of the hangings.",
+   "note": "The courtyard of the Mishkan was enclosed by hangings (<i>qela'im</i>) of twisted linen, a hundred cubits long on each of the long sides and fifty on the short sides (Exodus 27:9–18). They hung on pillars and were held firm with cords (<i>meitarim</i>) and pegs (Exodus 35:18; Numbers 3:37). When the Tabernacle was set up, these cords were tied, and when the camp moved on, they were untied. The Gemara therefore asks whether these were lasting knots at all."
+  },
+  "15:1:2:3": {
+   "he": "<b>ופריך ולא לשעה היתה.</b> הקשירה הלזו שהרי כשנסעו התירו את הקשרים וה\"ל קשר שאינו של קיימא שאין חייבין עליו:",
+   "h": "905b4d50",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: was it not temporary?</b> – This tying; for when they travelled they untied the knots, and it is a knot that is not lasting, for which one is not liable.",
+   "note": ""
+  },
+  "15:1:2:4": {
+   "he": "<b>כמו שהוא לעולם.</b> שהרי לא ידעו אימתי יסעו:",
+   "h": "f522e48c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>As if it were permanent.</b> – For they did not know when they would travel.",
+   "note": ""
+  },
+  "15:1:2:5": {
+   "he": "<b>מכיון שהבטיחן הקב\"ה להכניסן לארץ.</b> ידעו שלא יהיו הקשרים לעולם וכיון שכן אינו קשר של קיימא וקשיא מאי קשירה של קיימא היתה במשכן:",
+   "h": "1f629c4d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Since the Holy One, blessed be He, promised them to bring them into the land.</b> – They knew that the knots would not be forever; and since so, it is not a lasting knot. And it is difficult: what lasting tying was there in the Tabernacle?",
+   "note": ""
+  },
+  "15:1:2:6": {
+   "he": "<b>מתופרי יריעות למדו.</b> מלאכת הקושר והמתיר:",
+   "h": "f07e09d2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They learned from the sewers of the curtains.</b> – The labor of one who ties and one who unties.",
+   "note": ""
+  },
+  "15:1:2:7": {
+   "he": "<b>לעשותן קשרים קשרים.</b> תרי קשרי בהדי הדדי אי אפשר שמגונה הוא אלא מתיר הראשון זורקו וחוזרין וקושרין שתי הראשי' זה בזה:",
+   "h": "78445241",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>To make them knots upon knots.</b> – Two knots together is impossible, for it is unsightly; but he unties the first, throws it away, and ties the two ends again to each other.",
+   "note": ""
+  },
+  "15:1:2:8": {
+   "he": "<b>ההן חייטא אומנא.</b> חייט שהוא אומן אינו מניח צדדי הקשירה של החוט שיהא נראה מבחוץ אלא מבליע שני ראשיו בתוך התפירה:",
+   "h": "8cbe8dc0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This skilled tailor.</b> – A tailor who is skilled does not leave the sides of the tying of the thread visible outside, but sinks its two ends inside the sewing.",
+   "note": ""
+  },
+  "15:1:2:9": {
+   "he": "<b>והיידא אמרה דא.</b> אמאי קאמר חזקיה דבר זה שהחייט האומן מבליע אותן:",
+   "h": "901c5bc7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And where does this say this?</b> – Why does Ḥizkiyah say this thing, that the skilled tailor sinks them?",
+   "note": ""
+  },
+  "15:1:2:10": {
+   "he": "<b>מאורגי יריעות למדו.</b> שהן היו קושרין לפעמים וקשיא א\"כ היה מגונה שהרי חוטין כפול ששה וניכר הקשר לכך קאמר חזקיה שהיו מבליעין הצדדים:",
+   "h": "4d54f2a0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They learned from the weavers of the curtains.</b> – For they would sometimes tie. And it is difficult: if so, it would be unsightly, for the threads were six-fold and the knot would be recognizable. Therefore Ḥizkiyah says that they would sink the sides.",
+   "note": ""
+  },
+  "15:1:2:11": {
+   "he": "<b>אורך היריעה האחת.</b> שתהא היריעה נארגת באחת ולא שיארגו חתיכות חתיכות ואח\"כ יתפרם יחד ולא היו החוטין ארוכים כל כך והיו צריכין לקשור:",
+   "h": "f72dae0f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"The length of the one curtain.\"</b> – That the curtain should be woven in one [piece], and not that they weave pieces upon pieces and afterwards sew them together. And the threads were not so long, and they needed to tie.",
+   "note": "Each curtain of the Mishkan was twenty-eight cubits long and four wide, woven of twisted linen with blue, purple and scarlet wool and figured cherubim (Exodus 26:1–2). According to the Sages, every thread was six-fold. \"The length of the one curtain\" is read to mean that each curtain was woven as a single piece and not stitched together from parts. Since no thread was that long, the weavers had to tie on new thread, sinking the knots into the weave so that they could not be seen. In this way the beauty of the sanctuary's curtains stayed flawless."
+  },
+  "15:1:2:12": {
+   "he": "<b>הוה שרי ליה.</b> פתת אותו ומעייל את הצדדים לתוכו:",
+   "h": "b97f79db",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He would loosen it.</b> – He opened it and inserted the sides into it.",
+   "note": ""
+  },
+  "15:1:2:13": {
+   "he": "<b>אפילו ערב.</b> שביריעות לא היה בהן קשר ולא שום חיבור וכ\"ש בשתי שניכר יותר לכך צריכין לומר דמתופרי יריעות למדו:",
+   "h": "5d57e9d0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even the weft.</b> – For in the curtains there was no knot and no joining at all; and all the more so in the warp, which is more recognizable. Therefore one must say that they learned from the sewers of the curtains.",
+   "note": ""
+  },
+  "15:1:3:1": {
+   "he": "<b>חותל של תמרים.</b> כלי העשוי מכפות תמרים ועושין כמין סלים ונותנים לתוכו תמרים רעים להתבשל:",
+   "h": "638f3230",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A date basket.</b> – A vessel made of palm fronds; and they make [it] like a kind of baskets and put into it bad dates to ripen.",
+   "note": ""
+  },
+  "15:1:3:2": {
+   "he": "<b>ופטילייא.</b> היא קופה:",
+   "h": "b3128183",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And a <i>petiliya</i>.</b> – It is a basket.",
+   "note": ""
+  },
+  "15:1:3:3": {
+   "he": "<b>קורע ומתיר.</b> הכיסוי בשבת אם הוא קשור בחבל:",
+   "h": "9bf03d11",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He tears and unties.</b> – The cover on Shabbat, if it is tied with a rope.",
+   "note": ""
+  },
+  "15:1:3:4": {
+   "he": "<b>ובלבד שלא יקשור.</b> אח\"כ הכיסוי ע\"ג החותל:",
+   "h": "5b8b612d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Provided that he does not tie.</b> – Afterwards the cover on the date basket.",
+   "note": ""
+  },
+  "15:2:1:1": {
+   "he": "מתני' <b>יש לך קשרים שאין חייבין עליהן.</b> חטאת כמו שחייבין על קשר הגמלין אלא פטור אבל אסור וחסורי מחסרא והכי קתני יש קשרים שאין חייבין עליהן חטאת אבל איסורא איכא והן קשרים שאינן של קיימא אבל מפתח חלוקה קושרת אפילו לכתחילה:",
+   "h": "0d2121c3",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>There are knots for which one is not liable.</b> – A sin offering, as one is liable for the knot of camel drivers; but [one is] exempt but it is forbidden. And it is missing [words], and this is what it teaches: there are knots for which one is not liable to a sin offering, but there is a prohibition, and they are knots that are not lasting. But the opening of her shirt she may tie even in the first place.",
+   "note": ""
+  },
+  "15:2:1:2": {
+   "he": "<b>מפתחי חלוק.</b> מפרש בגמ' סבכה. קווייפ\"א:",
+   "h": "c44fbc43",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The openings of a shirt.</b> – He explains in the Gemara. \"Hairnet\": <i>coiffe</i>.",
+   "note": ""
+  },
+  "15:2:1:3": {
+   "he": "<b>ושל פסיקא.</b> אזור רחב וחוטין תלויין בראשו לקשרו בהן:",
+   "h": "dc9751b9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And of a <i>pesiqa</i>.</b> – A wide belt, with threads hanging at its end to tie it with them.",
+   "note": ""
+  },
+  "15:2:1:4": {
+   "he": "<b>ונודות יין.</b> של עור שכופפין פיהם וקושרין:",
+   "h": "79edfa1d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And skins of wine.</b> – Of leather, that they fold their mouths and tie.",
+   "note": ""
+  },
+  "15:2:1:5": {
+   "he": "<b>וקדרה של בשר.</b> פעמים שקושרין בגד לפיה:",
+   "h": "e8465609",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And a pot of meat.</b> – Sometimes they tie a cloth over its mouth.",
+   "note": ""
+  },
+  "15:2:1:6": {
+   "he": "<b>קושרין בפני בהמה.</b> חבל ברוחב הפתח:",
+   "h": "2d7b9d20",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One may tie before an animal.</b> – A rope across the width of the opening.",
+   "note": ""
+  },
+  "15:2:1:7": {
+   "he": "<b>קושרין דלי בפסיקיא.</b> ע\"פ הבור דפסיקיא לא מבטל התם:",
+   "h": "a308924c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One may tie a bucket with a <i>pesiqiya</i>.</b> – At the mouth of the pit; for the <i>pesiqiya</i> he does not nullify there.",
+   "note": ""
+  },
+  "15:2:1:8": {
+   "he": "<b>אבל לא בחבל.</b> דמבטל ליה התם והוה קשר של קיימא שהרי קשור ותלוי שם תמיד:",
+   "h": "56b72155",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But not with a rope.</b> – For he nullifies it there, and it is a lasting knot, for it is tied and hangs there always.",
+   "note": ""
+  },
+  "15:2:2:1": {
+   "he": "גמ' <b>במפתח אימרא וכו'.</b> שהיו מדביקין בשפת החלוק כעין אימרא כמו שעושין היום בשפת החלוקים מעשה רשת ולפעמים מדביקין אותו שם ברצועות או במחטים וקאמר התנא דמותר לקשור דאי במפתח חלוקה ממש פשיטא דשרי:",
+   "h": "ab5558f3",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>With the opening of the hem, etc.</b> – That they would attach at the edge of the shirt like a kind of hem, as they make today at the edge of shirts net-work; and sometimes they attach it there with straps or with pins. And the Tanna says that it is permitted to tie; for if [it meant] the actual opening of her shirt, it is obvious that it is permitted.",
+   "note": ""
+  },
+  "15:2:2:2": {
+   "he": "<b>במפתח חלוק שהוא עשוי כמין שני דפים.</b> שיש לו שתי לשונות זו למעלה וזו למטה זו לימין וזו לשמאל ואם אינה מתרת אלא האחד יכולה לפושטה וללובשה בדוחק ולא אמרינן דחדא מינייהו בטולי מבטל ליה ותיהוי קשר של קיימא וכיון דלא ידעי הי מינייהו תרווייהו ליתסרו קמ\"ל:",
+   "h": "a101cdf2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With the opening of a shirt that is made like a kind of two leaves.</b> – That it has two tongues, this one above and this one below, this one on the right and this one on the left. And if she unties only one, she can take it off and put it on with difficulty; and we do not say that she nullifies one of them so that it becomes a lasting knot, and since we do not know which of them, both should be forbidden. It teaches us [otherwise].",
+   "note": ""
+  },
+  "15:2:2:3": {
+   "he": "<b>נוטל ומחזיר.</b> ולא גזרינן שמא יקשור דאף אם יקשור אינו קשר של קיימא ודוקא כשהנקב מתוקן להכנסת הרצועה דאל\"כ ה\"ל כמתקן מנא:",
+   "h": "ab4558f4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He takes and puts back.</b> – And we do not decree lest he tie; for even if he ties, it is not a lasting knot. And specifically when the hole is prepared for inserting the strap; for if not, it is like repairing a vessel.",
+   "note": ""
+  },
+  "15:2:2:4": {
+   "he": "<b>חוטמו שנשמט.</b> היינו רוב רגלו שלצד חוץ:",
+   "h": "b082b412",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Its nose that slipped out.</b> – That is, most of its foot on the outside.",
+   "note": ""
+  },
+  "15:2:2:5": {
+   "he": "<b>מותר להחזיר.</b> הרצועות למקומן:",
+   "h": "6d9cb611",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is permitted to put back.</b> – The straps to their place.",
+   "note": ""
+  },
+  "15:2:2:6": {
+   "he": "<b>הוון וכו'.</b> סברוהו למימר דלא פליגי:",
+   "h": "94b8e698",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They were, etc.</b> – They thought to say that they do not disagree:",
+   "note": ""
+  },
+  "15:2:2:7": {
+   "he": "<b>בשיש בה שני נקבים.</b> וחיישינן דלמא יקשרנו בנקב אחד שיעמוד שם לעולם וה\"ל קשר של קיימא ואסור מן התורה:",
+   "h": "75d3563e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Where there are two holes in it.</b> – And we are concerned that perhaps he will tie it in one hole so that it stays there forever, and it is a lasting knot and forbidden by Torah law.",
+   "note": ""
+  },
+  "15:2:2:8": {
+   "he": "<b>בין זה וכו'.</b> תרווייהו איירי בשיש בו שני נקבים ואפ\"ה לא פליגי:",
+   "h": "c6e1a678",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Both this, etc.</b> – Both of them speak of where there are two holes in it, and even so they do not disagree.",
+   "note": ""
+  },
+  "15:2:2:9": {
+   "he": "<b>מהו כדון.</b> מאי קאמרת:",
+   "h": "1c82cd72",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is it then?</b> – What do you say?",
+   "note": ""
+  },
+  "15:2:2:10": {
+   "he": "<b>ברפין.</b> שהנקבים רחבים ויכול להכניסם בלא טורח ואין לחוש שמא יתקע:",
+   "h": "68135397",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With loose ones.</b> – That the holes are wide and he can insert them without trouble, and there is no concern lest he fix [it] firmly.",
+   "note": ""
+  },
+  "15:2:2:11": {
+   "he": "<b>באפוצים.</b> שהנקבים צרים והרצועות נכנסות בדוחק וגזרינן שמא יתקע ואסור:",
+   "h": "eefefcbf",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With tight ones.</b> – That the holes are narrow and the straps enter with difficulty; and we decree lest he fix [it] firmly, and it is forbidden.",
+   "note": ""
+  },
+  "15:2:3:1": {
+   "he": "<b>מה חולקין.</b> מי פליגי חכמים על ראב\"י דמתני' או לא:",
+   "h": "c1f34bf1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Do they disagree?</b> – Do the Sages disagree with Rabbi Eliezer ben Ya'akov of the Mishnah or not?",
+   "note": ""
+  },
+  "15:2:3:2": {
+   "he": "<b>מן מה דתני מודים חכמים לר\"מ וכו'.</b> שמעי' דלא פליגי דתנן בפ\"ד די\"ט בית שהוא מלא פירות סתום ונפחת נוטל ממקום הפחת רמ\"א אף פוחת לכתחלה ונוטל ותני עלה בברייתא מודין חכמים לר' מאיר:",
+   "h": "f70b6001",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From what is taught: the Sages agree with Rabbi Meir, etc.</b> – We hear that they do not disagree. For we learned in chapter four of Beitzah: \"A house that is full of produce, sealed, and it was breached: he takes from the place of the breach. Rabbi Meir says: he may even breach in the first place and take.\" And it is taught about it in a baraita: \"The Sages agree with Rabbi Meir\"",
+   "note": ""
+  },
+  "15:2:3:3": {
+   "he": "<b>בחותמות שבקרקע.</b> דלתות פתחי בורות ומערות הסגורים בקשרי חבלים:",
+   "h": "10f8a3c5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Regarding seals that are in the ground.</b> – Doors of the openings of pits and caves that are closed with knots of ropes,",
+   "note": ""
+  },
+  "15:2:3:4": {
+   "he": "<b>שמפקפקן.</b> שמנענען:",
+   "h": "395e7095",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That one loosens them.</b> – That one shakes them,",
+   "note": ""
+  },
+  "15:2:3:5": {
+   "he": "<b>ומפקיעין.</b> החבל לסתור עבותו וגדילתו דבחותמות הקשורים אין בסתירתן איסו' דאוריי':",
+   "h": "831a0659",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And breaks open.</b> – The rope, to undo its twisting and braiding; for with tied seals there is no Torah prohibition in undoing them,",
+   "note": ""
+  },
+  "15:2:3:6": {
+   "he": "<b>ומתירין וחותכין.</b> בי\"ט:",
+   "h": "49c9d78c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And unties and cuts.</b> – On a festival.",
+   "note": ""
+  },
+  "15:2:3:7": {
+   "he": "<b>ה\"ג בשבת מפקפקין אבל לא וכו'.</b> מדרבנן הוא דאסור:",
+   "h": "de11910c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"On Shabbat one loosens, but not,\" etc.</b> – It is by rabbinic law that it is forbidden.",
+   "note": ""
+  },
+  "15:2:3:8": {
+   "he": "<b>ובכלים.</b> כגון תיבה הנעולה ע\"י קשר של חבל אפי' מותר להפקיע ולפקפק ולתתוך דאין סתירה בכלים:",
+   "h": "25c46249",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And with vessels.</b> – Such as a box locked by means of a rope knot: it is even permitted to break open, loosen and cut, for there is no demolishing with vessels.",
+   "note": ""
+  },
+  "15:2:3:9": {
+   "he": "<b>הדא אמרה.</b> זאת אומרת שאין חולקין על ראב\"י שהרי מתירין לחתוך חותמות שבכלי ש\"מ דלאו קשר הוא:",
+   "h": "635f9698",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This says.</b> – This says that they do not disagree with Rabbi Eliezer ben Ya'akov; for they permit cutting seals that are on a vessel. Learn from it that it is not a knot.",
+   "note": ""
+  },
+  "15:2:4:1": {
+   "he": "ה\"ג בפסיקיא אבל לא בחבל ר\"י מתיר א\"ר בא בחבל שחול היא מתני' בחבל שהוא משוחל כלל אר\"י כל קשר שאינו של קיימא אין חייבין עליו הא רבנן לא אלא בגין דתנינן קדמייתא בשם ר\"י תנינן אוף הדא בשם ר\"י ר' שמואל וכו'. וה\"פ בחבל שחול הוא דמתיר ר\"י והיינו חבל שעשוי לימשך בו דברים הנצרכים ולא מבטל ליה ורבנן סברי דגזרי' בחבל שחול אטו שאר חבלים:",
+   "h": "47029873",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"With a <i>pesiqiya</i>, but not with a rope; Rabbi Yehuda permits. Rabbi Ba said: the Mishnah is with a slipped-through rope, with a rope that is drawn through. A principle said Rabbi Yehuda: any knot that is not lasting, one is not liable for it. But the Rabbis not? Rather, because we taught the first in the name of Rabbi Yehuda, we also taught this in the name of Rabbi Yehuda. Rabbi Shmuel,\" etc. And this is the explanation: with a slipped-through rope Rabbi Yehuda permits; and that is a rope that is made to draw needed things with it, and he does not nullify it. And the Rabbis hold that we decree [regarding] a slipped-through rope because of other ropes.",
+   "note": ""
+  },
+  "15:2:4:2": {
+   "he": "<b>הא רבנן לא.</b> קשיא ליה למה קאמר כלל אר\"י וכו'. וכי לא מודו רבנן נמי בהא שכל קשר שאינו של קיימא שאין חייבין עליו אלא בשביל דתני בתחלה ר\"י מתיר תני נמי בסיפא כלל אר\"י:",
+   "h": "dba5d56f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But the Rabbis not?</b> – It is difficult for him: why does he say \"a principle said Rabbi Yehuda,\" etc.? And do the Rabbis not also agree in this, that any knot that is not lasting one is not liable for it? Rather, because he taught at first \"Rabbi Yehuda permits,\" he also taught in the last clause \"a principle said Rabbi Yehuda.\"",
+   "note": ""
+  },
+  "15:2:4:3": {
+   "he": "<b>כיני מתניתא.</b> כן היא מתני' כלומר לעולם ר\"י הוא דקאמר הכלל וה\"ק כל קשר שאינו של קיימא כגון עניבה והוא לשעה אין חייבין עליו אבל אם עשאו שיהא קיים לעולם אלא שאין הקשר חזק כגון עניבה אפ\"ה הוי קשירה:",
+   "h": "f5b14ab3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So is the Mishnah.</b> – So is the Mishnah; that is, in truth it is Rabbi Yehuda who says the principle, and this is what he says: any knot that is not lasting, such as a bow, and it is for the moment, one is not liable for it. But if he made it to last forever, only that the knot is not strong, such as a bow, even so it is tying.",
+   "note": ""
+  },
+  "15:3:1:1": {
+   "he": "מתני' <b>מקפלים את הכלים.</b> בגדים כשפושטן מקפלין מפני שמתרככים מכיבוסם ומתקמטים כשאינם מקופלים:",
+   "h": "6edcf12c",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One may fold the garments.</b> – Garments, when he takes them off, one may fold, because they are softened from their washing and become wrinkled when they are not folded.",
+   "note": ""
+  },
+  "15:3:1:2": {
+   "he": "<b>אפי' ד' וה' פעמים.</b> כדי לחזור וללבשן בו ביום:",
+   "h": "0f2f3d5f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even four or five times.</b> – In order to put them on again on that day.",
+   "note": ""
+  },
+  "15:3:1:3": {
+   "he": "<b>מיה\"כ לשבת.</b> כגון אם חל יה\"כ להיות בע\"ש:",
+   "h": "4054078f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From Yom Kippur for Shabbat.</b> – Such as if Yom Kippur fell on the eve of Shabbat.",
+   "note": ""
+  },
+  "15:3:1:4": {
+   "he": "<b>קריבין ביה\"כ.</b> שחל להיות במוצאי שבת:",
+   "h": "29a205df",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They are offered on Yom Kippur.</b> – That fell at the end of Shabbat.",
+   "note": "The fats and sacrificial parts (<i>emurim</i>) of the Shabbat offerings could be burned on the altar all through the following night (Mishnah Berakhot 1:1). If Yom Kippur began at the end of Shabbat, the burning continued into the holiest day of the year. The Mishnah allows this. The altar service in the Mikdash went on at night as well, and the fire on the altar was never allowed to go out (Leviticus 6:6)."
+  },
+  "15:3:2:1": {
+   "he": "גמ' <b>כיפול בשנים.</b> בשני בני אדם אסור ששנים מפשטין קמטיהן ונראין כמתקן:",
+   "h": "36ac23a4",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Folding by two.</b> – By two people is forbidden, for two straighten their wrinkles and it looks like improving.",
+   "note": ""
+  },
+  "15:3:2:2": {
+   "he": "<b>ההן דמקפל על סיפסלה.</b> שהוא יושב ע\"ג הקצה האחד המונח ע\"ג הספסל ל\"א שהוא מקפל על חוד הספסל כדי לפשוט עקמומית שבהם וזה ודאי אסור:",
+   "h": "d81a081b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This one who folds on the bench.</b> – That he sits on one end that is placed on the bench. Another version: that he folds on the edge of the bench in order to straighten their crookedness; and this is certainly forbidden.",
+   "note": ""
+  },
+  "15:3:2:3": {
+   "he": "<b>אלא לאכילה ולשתייה.</b> כלומר לתענוג ולמנוחה כמו שנח השם ביום השבת וכן בי\"ט:",
+   "h": "bb47fab4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But for eating and drinking.</b> – That is, for pleasure and for rest, as the Name rested on the day of Shabbat; and likewise on a festival.",
+   "note": ""
+  },
+  "15:3:2:4": {
+   "he": "<b>ע\"י שהפה זה מסריח.</b> אם צא יעסקו בדבר אחר כי אם באכילה ובשתיה יש לחוש שיהיו מדברים בפיהם לשון הרע ל\"א שיש לחוש שיבואו לידי מיאוס כענין הקיא והקלות ראש:",
+   "h": "2b7f57ae",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Through this mouth becoming foul.</b> – If they go out and engage in another thing than eating and drinking, there is a concern that they will speak evil talk with their mouths. Another version: that there is a concern that they will come to something loathsome, like the matter of vomit and levity.",
+   "note": ""
+  },
+  "15:3:2:5": {
+   "he": "<b>כיצד הוא עושה.</b> האדם בי\"ט ובשבתות:",
+   "h": "019160ba",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How does he act?</b> – A person on a festival and on Shabbatot.",
+   "note": ""
+  },
+  "15:3:2:6": {
+   "he": "<b>או יושב ואוכל כל היום או עוסק בתורה כל היום.</b> הרי כדברי שניהם:",
+   "h": "4365b582",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Either he sits and eats all day or engages in Torah all day.</b> – Behold, like the words of both of them.",
+   "note": ""
+  },
+  "15:3:2:7": {
+   "he": "ה\"ג כתוב אחד אומר עצרת תהיה לכם:",
+   "h": "12f0f5e7",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"One verse says: a solemn assembly shall be for you.\"",
+   "note": ""
+  },
+  "15:3:2:8": {
+   "he": "<b>הא כיצד.</b> איך אפשר לקיים שני המקראות האלה אלא חלקהו חציו לת\"ת וחציו לאכילה ושתייה:",
+   "h": "362f1b1b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>How is this?</b> – How is it possible to fulfil these two verses? Rather, divide it: half for Torah study and half for eating and drinking.",
+   "note": ""
+  },
+  "15:3:2:9": {
+   "he": "<b>שבת ממאמר.</b> שהרי לא ברא הקב\"ה את עולמו אלא במאמר ובשבת שבת ממאמר:",
+   "h": "a0a63188",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He rested from speech.</b> – For the Holy One, blessed be He, created His world only by speech, and on Shabbat He rested from speech.",
+   "note": ""
+  },
+  "15:3:2:10": {
+   "he": "<b>אף אתה שבות ממאמר.</b> שלא לדבר שיחת חולין שאינן נצרכים לעסקי שבת:",
+   "h": "e11c8557",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So too you, rest from speech.</b> – Not to speak profane talk that is not needed for the affairs of Shabbat.",
+   "note": ""
+  },
+  "15:3:3:1": {
+   "he": "<b>הואיל וחשבתי לגודרה.</b> ואיכא איסורא:",
+   "h": "e10444ea",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Since I thought to fence it.</b> – And there is a prohibition.",
+   "note": ""
+  },
+  "15:3:3:2": {
+   "he": "<b>סוכה אחת.</b> ענף של אילין הנקרא נצפה:",
+   "h": "4113c328",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One branch.</b> – A branch of a tree called <i>nitzpah</i>.",
+   "note": ""
+  },
+  "15:3:3:3": {
+   "he": "<b>ועלת לתוכה.</b> לתוך הפרצה עלתה הסוכה ונגדרה:",
+   "h": "dc629c1e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it came up inside it.</b> – Into the breach the branch came up, and it was fenced.",
+   "note": ""
+  },
+  "15:3:4:1": {
+   "he": "<b>מדוחק התירו לשאול שלום בשבת.</b> מפני שהיא אמירה שאינה צריכה:",
+   "h": "c7b0ac63",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With difficulty they permitted to greet on Shabbat.</b> – Because it is speech that is not needed.",
+   "note": ""
+  },
+  "15:3:4:2": {
+   "he": "<b>כד הוה חמי.</b> כשהיה רואה אמו מדברת הרבה בשבת אמר לה אימי שבת היום:",
+   "h": "da9cf9e4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he would see.</b> – When he would see his mother talking much on Shabbat, he said to her: Mother, today is Shabbat.",
+   "note": ""
+  },
+  "15:3:4:3": {
+   "he": "<b>אסור לתבוע צרכיו בשבת.</b> לפי שמכלל עונג שבת הוא שיחשוב האדם כאילו כל מלאכתו עשוי והשואל צרכיו הוא מראה בהיפך וגם מביא דאגה בלבו:",
+   "h": "47e592db",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is forbidden to request one's needs on Shabbat.</b> – For it is part of the delight of Shabbat that a person should think as if all his work is done; and one who requests his needs shows the opposite, and also brings worry into his heart.",
+   "note": ""
+  },
+  "15:3:4:4": {
+   "he": "<b>רענו פרנסנו.</b> בבהמ\"ז בברכת הארץ מי הוי כשואל צרכיו:",
+   "h": "4a839df5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Shepherd us, sustain us.\"</b> – In the grace after meals, in the blessing of the land: is it like requesting one's needs?",
+   "note": ""
+  },
+  "15:3:4:5": {
+   "he": "<b>א\"ל טופס ברכות.</b> נוסח הברכה כך הוא ואין לשנות מחול לשבת שלא יתבלבל בברכתו:",
+   "h": "087a1d26",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him: the form of blessings.</b> – The text of the blessing is so, and one should not change from weekday to Shabbat, so that he should not become confused in his blessing.",
+   "note": ""
+  },
+  "15:3:5:1": {
+   "he": "<b>מן המנחה ולמעלה אסור.</b> שהרי לא יאכל עוד היום וה\"ל כמכין משבת לחול:",
+   "h": "3eb2f792",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From the afternoon onward it is forbidden.</b> – For he will not eat any more today, and it is like preparing from Shabbat for a weekday.",
+   "note": ""
+  },
+  "15:3:5:2": {
+   "he": "<b>ובכוסות מותר.</b> להדיח אפילו מן המנחה ולמעלה:",
+   "h": "100b5cc4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And with cups it is permitted.</b> – To rinse, even from the afternoon onward.",
+   "note": ""
+  },
+  "15:3:5:3": {
+   "he": "<b>שאין קבע לשתייה.</b> ואפשר שישתה עוד:",
+   "h": "89107f8e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For there is no fixed time for drinking.</b> – And it is possible that he will drink more.",
+   "note": ""
+  },
+  "15:3:5:4": {
+   "he": "<b>אשה פיקחת.</b> כגון שהיא בת או אשת ת\"ח ושמעה מבעלה:",
+   "h": "2ff90c26",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A clever woman.</b> – Such as that she is the daughter or wife of a Torah scholar and heard from her husband.",
+   "note": ""
+  },
+  "15:3:5:5": {
+   "he": "<b>כוס כאן.</b> בזוית זו:",
+   "h": "fbb3bec3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A cup here.</b> – In this corner.",
+   "note": ""
+  },
+  "15:3:5:6": {
+   "he": "<b>נמצאת מרבצת ביתה בשבת.</b> והיינו כר\"י דסובר דבר שאין מתכוין אסור דאילו לר\"ש אפילו לכתחלה נמי שרי שאין כוונת המרבץ להדביק עפר בגומא ולהשוות הבית אלא שלא יעלה אבק:",
+   "h": "2f490b8a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It turns out that she sprinkles her house on Shabbat.</b> – And this is like Rabbi Yehuda, who holds that an unintended thing is forbidden. For according to Rabbi Shimon, even in the first place it is permitted; for the intention of one who sprinkles is not to make earth stick in a hole and to level the house, but that dust should not rise.",
+   "note": ""
+  },
+  "15:3:6:1": {
+   "he": "<b>ה\"ג יה\"כ שחל להיות ע\"ש אין תוקעין.</b> וה\"פ ששה תקיעות שהיו תוקעין בע\"ש להבטיל העם ממלאכה ולהבדיל בין קדש לחול בי\"כ שחל להיות בע\"ש לא היו תוקעין משום שכבר בטל העם ממלאכה וגם יה\"כ קדוש כמו שבת:",
+   "h": "0f735728",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Yom Kippur that fell on the eve of Shabbat, one does not blow.\"</b> – And this is the explanation: the six blasts that they would blow on the eve of Shabbat to make the people stop from labor and to separate between holy and profane – on Yom Kippur that fell on the eve of Shabbat they would not blow, because the people had already stopped from labor, and also Yom Kippur is holy like Shabbat.",
+   "note": ""
+  },
+  "15:3:6:2": {
+   "he": "<b>לאחר שבת.</b> אם חל יה\"כ להיות במוצאי שבת:",
+   "h": "5c52ff53",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>After Shabbat.</b> – If Yom Kippur fell at the end of Shabbat.",
+   "note": ""
+  },
+  "15:3:6:3": {
+   "he": "<b>אין מבדילין.</b> בתפלה המבדיל בין קדש לקדש כמו שמבדילין בי\"ט שחל להיות במוצאי שבת:",
+   "h": "22693e77",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One does not make <i>havdalah</i>.</b> – In prayer, \"who separates between holy and holy,\" as one makes <i>havdalah</i> on a festival that falls at the end of Shabbat.",
+   "note": ""
+  },
+  "15:3:6:4": {
+   "he": "<b>מה כר\"ע.</b> ברייתא כר\"ע אתיא דחשיב ליה יה\"כ כשבת הלכך לא מצריך להבדיל בין זה לזה דלא מבדילין אלא בין יום קל לחמור וכי היכא דבשב' לא תוקעי' להבדיל הכהנים מלהקריב חלבי שבת ביום הכפורים:",
+   "h": "53869457",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What, like Rabbi Akiva?</b> – The baraita comes like Rabbi Akiva, who considers Yom Kippur like Shabbat; therefore he does not require to separate between this and that, for one separates only between a lighter day and a more severe one. And just as on Shabbat one does not blow to separate the priests from offering the fats of Shabbat on Yom Kippur.",
+   "note": ""
+  },
+  "15:3:6:5": {
+   "he": "<b>ברם כרבי ישמעאל.</b> אבל לר\"י מכדי קיל ליה יה\"כ משבת יבדיל ביה\"כ שחל להיות במ\"ש כדי להתיר להקריב חלבי שבת ביום הכפורים:",
+   "h": "7b35d07b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But like Rabbi Yishmael.</b> – But according to Rabbi Yishmael, since Yom Kippur is more lenient for him than Shabbat, he should make <i>havdalah</i> on Yom Kippur that falls at the end of Shabbat, in order to permit offering the fats of Shabbat on Yom Kippur.",
+   "note": "The blasts on the eve of Shabbat were blown by priests from the Temple, to stop work in Jerusalem and to mark the beginning of the holy day (Mishnah Sukkah 5:5; Bavli Shabbat 35b). According to Rabbi Yishmael the fats of Shabbat could be burned on the following Yom Kippur, but not the fats of Yom Kippur on Shabbat. Korban HaEdah suggests that a <i>havdalah</i> might have served the priests as a sign that the burning could continue. The liturgy between two holy days is thus tied to the practice at the altar."
+  },
+  "15:3:6:6": {
+   "he": "<b>אפילו כרבי ישמעאל.</b> נמי אתיא מתני' דלדידיה נמי לא יבדיל:",
+   "h": "992a7331",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Even like Rabbi Yishmael.</b> – The Mishnah also comes, for according to him too he should not make <i>havdalah</i>.",
+   "note": ""
+  },
+  "15:3:6:7": {
+   "he": "<b>כלום הוא מבדיל.</b> בכל מוצאי שבתות דעלמא להתיר לו דבר שאסור לו בשבת וכאן להתיר לו להקטיר חלבי שבת ביה\"כ אין צריך התרה שהרי אף בשבת היה מותר להקטירן:",
+   "h": "f30513b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Does he make <i>havdalah</i> [for anything].</b> – At the end of all other Shabbatot, except to permit for him a thing that was forbidden to him on Shabbat? And here, to permit him to burn the fats of Shabbat on Yom Kippur, no permission is needed, for even on Shabbat it was permitted to burn them.",
+   "note": ""
+  },
+  "15:3:6:8": {
+   "he": "<b>ויבדיל.</b> בין לר\"י בין לר\"ע פריך ויבדיל דהכל מודים שמותר להדיח כבשים ביום הכפורים ואסור בשבת:",
+   "h": "d0472231",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But let him make <i>havdalah</i>.</b> – Both according to Rabbi Yishmael and according to Rabbi Akiva, he objects: but let him make <i>havdalah</i>; for everyone agrees that it is permitted to rinse pickled vegetables on Yom Kippur and forbidden on Shabbat.",
+   "note": ""
+  },
+  "15:3:6:9": {
+   "he": "<b>לא מן מנחה ולמעלן.</b> הוא דמותר בהדחתן ואיך יבדיל במ\"ש הא אז ליכא הבדלה:",
+   "h": "888682b6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not from the afternoon onward.</b> – Is it [only then] permitted to rinse them? And how will he make <i>havdalah</i> at the end of Shabbat? For then there is no <i>havdalah</i>.",
+   "note": ""
+  },
+  "15:3:6:10": {
+   "he": "<b>ופריך ויבדיל.</b> אז מן המנחה ולמעלן:",
+   "h": "76b5b971",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: but let him make <i>havdalah</i>.</b> – Then, from the afternoon onward.",
+   "note": ""
+  },
+  "15:3:6:11": {
+   "he": "<b>ומשני ממ\"נ.</b> על מה יבדיל במנחה:",
+   "h": "72c29ccd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: whichever way you take it.</b> – On what should he make <i>havdalah</i> in the afternoon?",
+   "note": ""
+  },
+  "15:3:6:12": {
+   "he": "<b>כוס אין כאן.</b> דהרי אסור לשתות:",
+   "h": "0c5bcda3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There is no cup here.</b> – For it is forbidden to drink.",
+   "note": ""
+  },
+  "15:3:6:13": {
+   "he": "<b>נר נמי אין כאן.</b> דיממא הוא וגם אין כאן נר ששבת א\"כ במה יבדיל:",
+   "h": "4a9a910a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>There is also no lamp here.</b> – For it is day, and also there is no lamp that rested; if so, with what should he make <i>havdalah</i>?",
+   "note": ""
+  },
+  "15:3:6:14": {
+   "he": "<b>בתפלה.</b> יבדיל נמצא דקיימא קושייתו ויבדיל מן המנחה ולמעלן אלא כמ\"ד דאסור בקניבת ירק:",
+   "h": "af184dc7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In prayer.</b> – Let him make <i>havdalah</i>. It turns out that his difficulty stands: \"let him make <i>havdalah</i> from the afternoon onward\"; unless [we hold] like the one who says it is forbidden to trim vegetables.",
+   "note": ""
+  },
+  "15:3:6:15": {
+   "he": "הדרן עלך פרק ואלו קשרים",
+   "h": "7f8cc65c",
+   "temple": "",
+   "note_required": false,
+   "en": "We have finished the chapter \"And these knots.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}

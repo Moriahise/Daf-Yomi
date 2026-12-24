@@ -1,0 +1,915 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 14,
+ "teil": 2,
+ "template": {
+  "stand": "0d6ff77e",
+  "created": "2026-12-24",
+  "halakhot": [
+   "14:4"
+  ],
+  "comments": 111,
+  "temple_notes": 0,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-24",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "14:4:1:1": {
+   "he": "מתני' <b>מטבל כדרכו.</b> מאכלו ופתו בחומץ:",
+   "h": "cbe7243d",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>He dips in his usual way.</b> – His food and his bread in vinegar.",
+   "note": ""
+  },
+  "14:4:1:2": {
+   "he": "<b>לא יסוך יין וחומץ.</b> דאין אדם סך אותן אלא לרפואה:",
+   "h": "0220d53c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He should not anoint [with] wine and vinegar.</b> – For a person does not anoint with them except for healing.",
+   "note": ""
+  },
+  "14:4:1:3": {
+   "he": "<b>אבל לא שמן ורד.</b> שדמיו יקרים ואינו מצוי ומוכחא מילתא דלרפואה עביד:",
+   "h": "689151f7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But not rose oil.</b> – For its price is dear and it is not common, and the matter is evident that he does it for healing.",
+   "note": ""
+  },
+  "14:4:1:4": {
+   "he": "<b>שכן דרכן לסוך בחול.</b> בלא מכה:",
+   "h": "8b7218e8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For it is their way to anoint on a weekday.</b> – Without a wound.",
+   "note": ""
+  },
+  "14:4:2:1": {
+   "he": "גמ' <b>ואת אמר הכין.</b> שלא יגמע בהן את החומץ משום דלרפואה קעביד משמע דחומץ מעלי לשיניים:",
+   "h": "9cf5d3c6",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>And you say so?</b> – That he should not sip vinegar through them because he does it for healing; [this] implies that vinegar is beneficial for the teeth.",
+   "note": ""
+  },
+  "14:4:2:2": {
+   "he": "<b>בחומצן של פירות היא מתני'.</b> חומץ של שאר פירות הוא טוב לשיניים וקרא איירי בחומץ יין א\"נ קיוהא דפירי כגון יין שלא נתבשל כל צרכו בענביו יפה לשיניים וקרא איירי בחומץ ממש הבא מיין טוב:",
+   "h": "226fa0a3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Mishnah [speaks] of vinegar of fruits.</b> – Vinegar of other fruits is good for the teeth, and the verse speaks of wine vinegar. Alternatively, the sourness of fruits, such as wine that was not fully ripened in its grapes, is good for the teeth; and the verse speaks of actual vinegar that comes from good wine.",
+   "note": ""
+  },
+  "14:4:2:3": {
+   "he": "<b>ואפי' תימר כמתני'.</b> לעולם כפשטא אתיא מתני' בחומץ ממש:",
+   "h": "e4268059",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And even if you say [it is] like the Mishnah.</b> – In truth the Mishnah comes according to its plain meaning, with actual vinegar.",
+   "note": ""
+  },
+  "14:4:2:4": {
+   "he": "<b>טב לבישתא.</b> כשיש מכה מסי ומרפא המכה:",
+   "h": "a4b679e0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Good for the bad.</b> – When there is a wound, it heals and cures the wound.",
+   "note": ""
+  },
+  "14:4:2:5": {
+   "he": "<b>וביש לטבתא.</b> אם אין שם מכה צומח הבשר והשיניים נרפין ומתרחקין זה מזה:",
+   "h": "229b46e8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And bad for the good.</b> – If there is no wound there, the flesh grows, and the teeth loosen and move apart from each other.",
+   "note": ""
+  },
+  "14:4:3:1": {
+   "he": "<b>לא יהא מגמע חומץ ופולט.</b> דמוכחא דלרפואה היא:",
+   "h": "d6baed8a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He should not sip vinegar and spit [it] out.</b> – For it is evident that it is for healing.",
+   "note": ""
+  },
+  "14:4:3:2": {
+   "he": "<b>ופריך מתני' אמרה וכו'.</b> וקשיא מתני' אברייתא:",
+   "h": "5900d777",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: the Mishnah said, etc.</b> – And the Mishnah is difficult against the baraita.",
+   "note": ""
+  },
+  "14:4:3:3": {
+   "he": "<b>מה הוא כדון.</b> מאי הוה עלה:",
+   "h": "ad7213c0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What then?</b> – What is the conclusion about it?",
+   "note": ""
+  },
+  "14:4:3:4": {
+   "he": "או כרבי אתיא ברייתא ומתני' כחכמים:",
+   "h": "cca91621",
+   "temple": "",
+   "note_required": false,
+   "en": "Either the baraita comes like Rabbi, and the Mishnah like the Sages,",
+   "note": ""
+  },
+  "14:4:3:5": {
+   "he": "<b>ה\"ג או כד\"ה במגמע חומץ אחר טיבולו.</b> וה\"פ ברייתא בלאחר טיבולו איירי ואז משיב החומץ את הנפש כדלקמן:",
+   "h": "c6c10ad4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"or according to everyone, with one who sips vinegar after his dipping.\"</b> – And this is the explanation: the baraita speaks of after his dipping, and then the vinegar restores the soul, as follows.",
+   "note": ""
+  },
+  "14:4:4:1": {
+   "he": "<b>הכוסס חיטי תרומה לוקה.</b> אע\"ג דלא אכלן כדרך אכילתן חייב דמ\"מ נהנה ואינן מזיקין אותו לאפוקי הכוסס שעורים דפטור דמזיקין ליה:",
+   "h": "346459fe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who chews wheat of terumah is lashed.</b> – Even though he did not eat them in their usual way of eating, he is liable, for at any rate he enjoys [it] and they do not harm him; to exclude one who chews barley, who is exempt, for it harms him.",
+   "note": "Terumah was holy food that only priests and their households could eat, and only in a state of purity (Leviticus 22:10–16). A non-priest who ate it deliberately was liable to death at the hands of Heaven and to lashes. If he ate it in error, he repaid its value plus a fifth to the priest. The discussion here turns on what counts as \"eating\" terumah: chewing raw wheat still gives benefit, while raw barley harms. The rule protected the priests' share, which supported those who served in the Temple."
+  },
+  "14:4:4:2": {
+   "he": "<b>הכוסס.</b> כל דבר שהוא שלא כדרך אכילתו קרי ליה כוסס:",
+   "h": "e36a7a14",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who chews.</b> – Anything that is not in its usual way of eating he calls \"chewing.\"",
+   "note": ""
+  },
+  "14:4:4:3": {
+   "he": "<b>משלם קרן ואינו משלם את החומש.</b> דאיש כי יאכל כתיב פרט למזיק את עצמו:",
+   "h": "bc7f9e6b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He pays the principal and does not pay the fifth.</b> – For it is written \"if a man eats\" (Leviticus 22:14), to exclude one who harms himself.",
+   "note": ""
+  },
+  "14:4:4:4": {
+   "he": "<b>משלם קרן וחומש.</b> וסובר נמי דלוקין ור\"י כרבי סבירא ליה:",
+   "h": "aad69a0e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He pays the principal and the fifth.</b> – And he also holds that one is lashed; and Rabbi Yose holds like Rabbi.",
+   "note": ""
+  },
+  "14:4:4:5": {
+   "he": "<b>אחר טיבולו.</b> אחר שאכל דבר מטובל בחומץ חייב שאז מיישב את הנפש:",
+   "h": "84c6dc10",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>After his dipping.</b> – After he ate something dipped in vinegar, he is liable; for then it settles the soul.",
+   "note": ""
+  },
+  "14:4:5:1": {
+   "he": "<b>ולא מן השפה ולפנים.</b> הן השיניים ואפ\"ה אסור כל שניכר שהוא לרפואה:",
+   "h": "69baa493",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And is it not from the lip inward?</b> – These are the teeth; and even so it is forbidden whenever it is recognizable that it is for healing.",
+   "note": ""
+  },
+  "14:4:5:2": {
+   "he": "<b>ה\"ג ר' זעירא לא אמר כן אלא ר\"ז וכו'.</b> וכ\"ה במסכת עכו\"ם:",
+   "h": "e3c8a8a1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Rabbi Ze'ira did not say so, but Rabbi Ze'ira,\" etc.</b> – And so it is in tractate Avodah Zarah.",
+   "note": ""
+  },
+  "14:4:5:3": {
+   "he": "<b>כל שהוא מן החלל.</b> בחלל הגוף ושיניים לאו בכלל החלל הן:",
+   "h": "d3052d89",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whatever is from the cavity.</b> – In the cavity of the body; and the teeth are not included in the cavity.",
+   "note": ""
+  },
+  "14:4:5:4": {
+   "he": "<b>מעלין עצם של ראש.</b> שכפל בשבת:",
+   "h": "2e90b40d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One may raise a bone of the head.</b> – That bent, on Shabbat.",
+   "note": ""
+  },
+  "14:4:5:5": {
+   "he": "<b>בנות אזנים בשבת.</b> גידי אזנים פעמים שיורדין למטה ומתפרקים הלחיים וצריך להעלותן ויש סכנה בדבר:",
+   "h": "496655b7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The ear lobes on Shabbat.</b> – The ear sinews: sometimes they go down and the jaws become dislocated, and one needs to raise them; and there is danger in the matter.",
+   "note": ""
+  },
+  "14:4:5:6": {
+   "he": "<b>עין שמרדה.</b> שרוצה לצאת כאדם שמורד ויוצא:",
+   "h": "c5fb61bb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>An eye that rebelled.</b> – That wants to go out, like a person who rebels and goes out.",
+   "note": ""
+  },
+  "14:4:5:7": {
+   "he": "<b>גבות ידים וגבות רגלים.</b> מכה שע\"ג היד וע\"ג הרגל סכנה ומחללין עליה השבת אע\"פ שאינה של חלל:",
+   "h": "b58dab00",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The backs of the hands and the backs of the feet.</b> – A wound on the hand and on the foot is a danger, and one desecrates Shabbat for it, even though it is not of the cavity.",
+   "note": ""
+  },
+  "14:4:5:8": {
+   "he": "<b>ההן סימוקא.</b> האי אדמימות שבעינים סכנה:",
+   "h": "d418456e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This redness.</b> – This redness in the eyes is a danger.",
+   "note": ""
+  },
+  "14:4:5:9": {
+   "he": "<b>לוקטין לו.</b> לחולי סימוקא עוקץ של עקרב שזו היא רפואתו:",
+   "h": "8fa6e1fb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One may gather for him.</b> – For the disease of redness, \"scorpion's sting,\" for this is its remedy.",
+   "note": ""
+  },
+  "14:4:5:10": {
+   "he": "<b>ההן תמרא.</b> ליתן יין ע\"ג העין בחוץ מותר דאמרי' לרחיצה בעלמא עביד אבל בתוך העין אסור דמוכח דלרפואה קעביד:",
+   "h": "5949ddf7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This wine.</b> – To put wine on the eye outside is permitted, for we say he does it for mere washing; but inside the eye it is forbidden, for it is evident that he does it for healing.",
+   "note": ""
+  },
+  "14:4:5:11": {
+   "he": "<b>רוק תפל.</b> שלא טעם כלום משניער משנתו:",
+   "h": "e37ebef8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Fasting saliva.</b> – Of one who has not tasted anything since he woke from his sleep.",
+   "note": ""
+  },
+  "14:4:5:12": {
+   "he": "<b>אסור ליתן (אפי') על גבי העין.</b> דמוכחא מילתא דלרפואה דלרחיצה מאיס להכי נקט רוק תפל לפי שהוא חזק ומרפא:",
+   "h": "e7576942",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is forbidden to put [it] (even) on the eye.</b> – For the matter is evident that it is for healing, for for washing it is loathsome. Therefore he takes \"fasting saliva,\" because it is strong and heals.",
+   "note": ""
+  },
+  "14:4:5:13": {
+   "he": "<b>מינה את שמע.</b> מכאן אתה למד דאף לחזזית והיא גרב האמור בתורה אסור לרפאותו בשבת:",
+   "h": "eb534ce8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From this you learn.</b> – From here you learn that even for a scab – and it is the itch mentioned in the Torah (Deuteronomy 28:27) – it is forbidden to heal it on Shabbat.",
+   "note": ""
+  },
+  "14:4:5:14": {
+   "he": "<b>הדא אורדענה.</b> הוא צפרדע והוא מין חולי המתהוה בבשר כמו מכה וכן קורין אותה בלע\"ז:",
+   "h": "14fbaf34",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This <i>urde'ana</i>.</b> – It is a frog, and it is a kind of disease that forms in the flesh like a wound, and so they call it in the vernacular.",
+   "note": ""
+  },
+  "14:4:5:15": {
+   "he": "<b>סכנה.</b> ומותר לרפאותו בשבת:",
+   "h": "b36e7079",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A danger.</b> – And it is permitted to heal it on Shabbat.",
+   "note": ""
+  },
+  "14:4:5:16": {
+   "he": "<b>עכשמוניתה.</b> מין חולי:",
+   "h": "f5b222e1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Akhshamonita</i>.</b> – A kind of disease.",
+   "note": ""
+  },
+  "14:4:5:17": {
+   "he": "<b>גומרתא.</b> מין חולי ועל שם שאותו חולי שורף כגחלים קורא אותו גומרתא:",
+   "h": "d71adecd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Gumarta</i>.</b> – A kind of disease; and because that disease burns like coals (<i>gumrin</i>), he calls it <i>gumarta</i>.",
+   "note": ""
+  },
+  "14:4:5:18": {
+   "he": "<b>נותנין עליה חמץ בפסח לרפואה.</b> לפי שיש בה סכנה:",
+   "h": "f12fe360",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One puts leaven on it on Pesaḥ as a remedy.</b> – Because there is danger in it.",
+   "note": ""
+  },
+  "14:4:5:19": {
+   "he": "<b>ההן בלעה.</b> שבלע שרץ במים ששתה מותר להוציאו בשבת:",
+   "h": "9954e805",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This <i>bala'a</i>.</b> – That he swallowed a creeping thing in the water that he drank: it is permitted to take it out on Shabbat.",
+   "note": ""
+  },
+  "14:4:5:20": {
+   "he": "<b>דלא כן.</b> דאל\"כ אלא דאסור להוציא בלעו:",
+   "h": "8fe04612",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For if not so.</b> – For if not so, but [rather] it is forbidden to take out what he swallowed:",
+   "note": ""
+  },
+  "14:4:5:21": {
+   "he": "<b>מה בין קוץ וכו'.</b> א\"כ למה התירו להוציא קוץ מה בין קוץ לבלע:",
+   "h": "3a804162",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is the difference between a thorn, etc.?</b> – If so, why did they permit taking out a thorn? What is the difference between a thorn and a swallowed thing?",
+   "note": ""
+  },
+  "14:4:5:22": {
+   "he": "<b>ההן דעיינה.</b> אם בלע העין דבר מה אם מותר להוציאו שאלו לר' ירמיה:",
+   "h": "5bc58bff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This of the eye.</b> – If the eye swallowed something, whether it is permitted to take it out: they asked Rabbi Yirmeyah.",
+   "note": ""
+  },
+  "14:4:5:23": {
+   "he": "אמר להו הא רבי בא לפניכם צאו ושאלו ליה:",
+   "h": "68765705",
+   "temple": "",
+   "note_required": false,
+   "en": "He said to them: behold, Rabbi Ba is before you; go out and ask him.",
+   "note": ""
+  },
+  "14:4:5:24": {
+   "he": "<b>שאלון.</b> לר' בא והתיר:",
+   "h": "a87321ba",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They asked.</b> – Rabbi Ba, and he permitted [it].",
+   "note": ""
+  },
+  "14:4:5:25": {
+   "he": "<b>אמר.</b> להם רבי ירמיה אף אני מתיר:",
+   "h": "74ea7fa7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said.</b> – Rabbi Yirmeyah said to them: I too permit [it].",
+   "note": ""
+  },
+  "14:4:6:1": {
+   "he": "<b>ציפדונה.</b> חולי השיניים:",
+   "h": "e30e0e07",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Tzifdona</i>.</b> – A disease of the teeth.",
+   "note": ""
+  },
+  "14:4:6:2": {
+   "he": "<b>רבי יוחנן מטתיה כן.</b> פי' רבי יוחנן חש בצפדונה:",
+   "h": "1642b7ef",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Yoḥanan got it so.</b> – Explanation: Rabbi Yoḥanan suffered from <i>tzifdona</i>.",
+   "note": ""
+  },
+  "14:4:6:3": {
+   "he": "<b>והוה.</b> מתרפא מאת בת של שר אחד שבטבריא:",
+   "h": "705ed392",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he was.</b> – Being healed by the daughter of a certain official in Tiberias.",
+   "note": ""
+  },
+  "14:4:6:4": {
+   "he": "<b>בערובת'.</b> בערב שבת סמוך לערב הלך אצלה א\"ל אם צריך לעשות רפואה גם למחר:",
+   "h": "22c5f0bd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>On the eve.</b> – On the eve of Shabbat, close to evening, he went to her [and] said to her: whether one needs to do the remedy also tomorrow?",
+   "note": ""
+  },
+  "14:4:6:5": {
+   "he": "<b>אמרה ליה לא.</b> שאינו צריך עוד לעסוק ברפואה:",
+   "h": "3bb2aef5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>She said to him: no.</b> – That he does not need to engage in the remedy any more.",
+   "note": ""
+  },
+  "14:4:6:6": {
+   "he": "<b>ואין.</b> ואם תהא צריך לה קח גרעינין דתמרים שנשרף חציין באש:",
+   "h": "dd0ee166",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And if.</b> – And if you need it, take pits of dates that were half burned in fire.",
+   "note": ""
+  },
+  "14:4:6:7": {
+   "he": "<b>ואית דאמרין.</b> ויש אומרים:",
+   "h": "3fe22b40",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And some say.</b> – And some say:",
+   "note": ""
+  },
+  "14:4:6:8": {
+   "he": "<b>דניקלבס.</b> גרעינין של פירי ששמה ניקלבס:",
+   "h": "8c6bd0be",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Of <i>niqlevas</i>.</b> – Pits of a fruit whose name is <i>niqlevas</i>.",
+   "note": ""
+  },
+  "14:4:6:9": {
+   "he": "<b>ועור דשערין.</b> קליפה שעורים:",
+   "h": "acaf6dd4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And barley skin.</b> – Barley husk.",
+   "note": ""
+  },
+  "14:4:6:10": {
+   "he": "וצואה יבשה של קטן:",
+   "h": "c8f9bc49",
+   "temple": "",
+   "note_required": false,
+   "en": "And the dry excrement of a child.",
+   "note": ""
+  },
+  "14:4:6:11": {
+   "he": "<b>שחוק.</b> ישחוק כל אלה יחד:",
+   "h": "350d3b8a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Grind.</b> – He should grind all these together.",
+   "note": ""
+  },
+  "14:4:6:12": {
+   "he": "<b>וטפול.</b> וידבקום:",
+   "h": "d1f9b434",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And plaster.</b> – And they should stick them [on].",
+   "note": ""
+  },
+  "14:4:6:13": {
+   "he": "<b>ולא תימר.</b> ולא תגלי רפואה זו לפני שום אדם:",
+   "h": "1d9bdee4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And do not say.</b> – And do not reveal this remedy before any person.",
+   "note": ""
+  },
+  "14:4:6:14": {
+   "he": "<b>למחר.</b> נכנס רבי יוחנן לבית המדרש ודרש רפואה זו ברבים:",
+   "h": "31d46751",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The next day.</b> – Rabbi Yoḥanan entered the study house and expounded this remedy in public.",
+   "note": ""
+  },
+  "14:4:6:15": {
+   "he": "<b>אית דאמרין.</b> איכא דאמרי שחנקה נפשה מהצער שנתגלה רפואתו זו ואיכא דאמרי שנתגיירה לפי שסברה שאף רבי יוחנן יקבץ ממון מרפואה זו והוא לא עשה כן אלא גילה הדבר לכל ישראל אמרה ראויה אומה זו לידבק בה:",
+   "h": "016eb857",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Some say.</b> – Some say that she strangled herself out of grief that her remedy was revealed. And some say that she converted, because she thought that Rabbi Yoḥanan too would gather money from this remedy; and he did not do so, but revealed the matter to all Israel. She said: this nation is worthy to cleave to.",
+   "note": ""
+  },
+  "14:4:6:16": {
+   "he": "<b>כל שהוא מן השפה ולפנים.</b> אפילו שיניים כמכה של חלל דמי:",
+   "h": "6f286825",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whatever is from the lip inward.</b> – Even the teeth are like a wound of the cavity.",
+   "note": ""
+  },
+  "14:4:6:17": {
+   "he": "אם היה עכו\"ם רופא אומן מתרפאין הימנו אפי' מכה של חלל:",
+   "h": "16a580e2",
+   "temple": "",
+   "note_required": false,
+   "en": "If the gentile was an expert physician, one may be healed by him, even [for] a wound of the cavity.",
+   "note": ""
+  },
+  "14:4:7:1": {
+   "he": "<b>קילוס.</b> מין חולי והורו ליה ר\"י ור\"ח לשחוק כריסין וליתנן לתוך יין ישן ולשתותו ולא יסכן בעצמו להמתין עד למוצאי שבת:",
+   "h": "f82c4b74",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Qilos</i>.</b> – A kind of disease. And Rabbi Yoḥanan and Rabbi Ḥanina instructed him to grind leeks and put them into old wine and drink it, and not to endanger himself by waiting until the end of Shabbat.",
+   "note": ""
+  },
+  "14:4:8:1": {
+   "he": "<b>בר ברי'.</b> דריב\"ל:",
+   "h": "9491a87d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>His grandson.</b> – Of Rabbi Yehoshua ben Levi.",
+   "note": ""
+  },
+  "14:4:8:2": {
+   "he": "<b>הוה ליה בלע.</b> מעלוקה או מעצם:",
+   "h": "049be346",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He had swallowed [something].</b> – A leech or a bone.",
+   "note": ""
+  },
+  "14:4:8:3": {
+   "he": "<b>אתא.</b> בא אדם אחד ולחש ליה ונתרפא:",
+   "h": "434bafac",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He came.</b> – A certain man came and whispered for him, and he was healed.",
+   "note": ""
+  },
+  "14:4:8:4": {
+   "he": "<b>כד נפיק.</b> כשיצא זה שלחש:",
+   "h": "c45e6614",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>When he went out.</b> – When this one who whispered went out:",
+   "note": ""
+  },
+  "14:4:8:5": {
+   "he": "<b>אמר ליה.</b> ריב\"ל לזה שלחש מאי לחשתא ליה לבן בני:",
+   "h": "11fa38cc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – Rabbi Yehoshua ben Levi to this one who whispered: what did you whisper for my grandson?",
+   "note": ""
+  },
+  "14:4:8:6": {
+   "he": "<b>אמר ליה.</b> דבר זה:",
+   "h": "ead7b225",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – Such-and-such a thing.",
+   "note": ""
+  },
+  "14:4:8:7": {
+   "he": "<b>אמר ליה.</b> ריב\"ל טוב היה לו לבן בנו שימות ולא יהנה מדבר זה השם של טומאה זו:",
+   "h": "0f7058c3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to him.</b> – Rabbi Yehoshua ben Levi: it would have been better for his grandson to die and not to benefit from this thing, the name of this impurity.",
+   "note": ""
+  },
+  "14:4:8:8": {
+   "he": "<b>והוות ליה כן.</b> שלא נהנה מהשם אלא מת:",
+   "h": "f7895de1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it happened to him so.</b> – That he did not benefit from the name, but died.",
+   "note": ""
+  },
+  "14:4:8:9": {
+   "he": "<b>כשגגה שיצא מלפני השליט.</b> כן הדבר הזה שיצאה מפי ריב\"ל:",
+   "h": "08587063",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like an error that goes out from before the ruler.</b> – So was this thing that went out from the mouth of Rabbi Yehoshua ben Levi (Ecclesiastes 10:5).",
+   "note": ""
+  },
+  "14:4:9:1": {
+   "he": "<b>הביא לי עלים סתם.</b> שאמר לו סתם הביא לי עלים והביא לו משל עכו\"ם מהו:",
+   "h": "39cb342f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Bring me leaves without specification.</b> – That he said to him without specification, \"bring me leaves,\" and he brought him [some] of an idol: what is [the law]?",
+   "note": ""
+  },
+  "14:4:9:2": {
+   "he": "<b>נשמעינה מן הדא.</b> כמו תא שמע:",
+   "h": "f757096a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Let us hear it from this.</b> – Like \"come and hear.\"",
+   "note": ""
+  },
+  "14:4:9:3": {
+   "he": "<b>צמרמורין.</b> חולי הקדחת ותאב לשתות והביאו לו מים מן זכרות של עכו\"ם ששמה דורי ולא שתה והביאו לרבי יונה ושתה:",
+   "h": "b9c94d6d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Tzamarmorin</i>.</b> – The disease of fever, and he longed to drink; and they brought him water from the source of an idol whose name is <i>Duri</i>, and he did not drink. And they brought [it] to Rabbi Yonah and he drank.",
+   "note": ""
+  },
+  "14:4:9:4": {
+   "he": "ה\"ג ולא שתה אייתין לרבי יונה ואישתי אמר רבי מנא וכו':",
+   "h": "73e98197",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"and he did not drink; they brought [it] to Rabbi Yonah and he drank. Rabbi Mana said,\" etc.",
+   "note": ""
+  },
+  "14:4:9:5": {
+   "he": "<b>אלו ידע רבי יונה.</b> מנין היו המים ודאי שלא היה שותה אותן אלא לפי שלא ידע שתה וא\"כ ליכא למיפשט להיתרא אי א\"ל סתם דהן מותרים ולחומרא נמי ליכא למיפשט דלמא שאני ר' יונה שהיה מחמיר על עצמו:",
+   "h": "ec735c99",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Had Rabbi Yonah known.</b> – Where the water was from, he certainly would not have drunk it; only because he did not know, he drank. And if so, there is nothing to resolve for permission, if he said to him without specification, that they are permitted; and there is also nothing to resolve for stringency, for perhaps Rabbi Yonah is different, for he was strict with himself.",
+   "note": ""
+  },
+  "14:4:10:1": {
+   "he": "<b>מתני' אמרה כן.</b> מברייתא שמעינן דאין מתרפאין מגילוי עריות:",
+   "h": "e8bc16aa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Mishnah said so.</b> – From a baraita we hear that one may not be healed through forbidden relations.",
+   "note": ""
+  },
+  "14:4:10:2": {
+   "he": "<b>ותני כן.</b> דתנינן בבריית':",
+   "h": "e2ee25bd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is taught so.</b> – For we learned in a baraita:",
+   "note": ""
+  },
+  "14:4:10:3": {
+   "he": "<b>הותר מכלל שבת.</b> הותר לחלל שבת:",
+   "h": "717b49d7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was permitted from the general rule of Shabbat.</b> – It was permitted to desecrate Shabbat.",
+   "note": ""
+  },
+  "14:4:10:4": {
+   "he": "<b>הותר מכלל שבת ולא להתרפאות.</b> כלומר מהו הותר מכלל שבת ודאי להתרפות קאמר ובגילוי עריות אפילו להתרפאות אסור:",
+   "h": "f8956b55",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was permitted from the general rule of Shabbat, and not to be healed?</b> – That is, what is \"it was permitted from the general rule of Shabbat\"? Certainly he says \"to be healed\"; and with forbidden relations, even to be healed it is forbidden.",
+   "note": ""
+  },
+  "14:4:10:5": {
+   "he": "לא סוף דבר לאו דוקא גילוי עריות ממש אלא אפילו איסור המביא לידי ג\"ע כגון לשמוע את קולם אסור:",
+   "h": "1e4a3566",
+   "temple": "",
+   "note_required": false,
+   "en": "\"Not only\": not specifically actual forbidden relations, but even a prohibition that leads to forbidden relations, such as hearing their voice, is forbidden.",
+   "note": ""
+  },
+  "14:4:10:6": {
+   "he": "<b>כהדא.</b> כהא אדם אחד אהב אשה בימיו של ר\"א:",
+   "h": "2d12b01f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Like this.</b> – Like this: a certain man loved a woman in the days of Rabbi Eliezer.",
+   "note": ""
+  },
+  "14:4:10:7": {
+   "he": "<b>וסכן.</b> ונפל לחולי שיש בו סכנה מחמת אהבתה:",
+   "h": "8a23909d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he was endangered.</b> – And he fell into a disease in which there is danger because of his love for her.",
+   "note": ""
+  },
+  "14:4:10:8": {
+   "he": "<b>אתון.</b> ושאלו לר\"א מהו שתהא עוברת לפניו אותה האשה ויחיה:",
+   "h": "1a1c27b2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They came.</b> – And asked Rabbi Eliezer: what is [the law] that that woman should pass before him and he will live?",
+   "note": ""
+  },
+  "14:4:10:9": {
+   "he": "<b>א\"ל ימות.</b> ולא תעשו כן לעבור לפניו ערוה:",
+   "h": "e019c58d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He said to them: let him die.</b> – And do not do so, to have a forbidden woman pass before him.",
+   "note": ""
+  },
+  "14:4:10:10": {
+   "he": "מהו שיהא מותר לה להשמיע קולם לפניו כדי שיחיה:",
+   "h": "22c0cb69",
+   "temple": "",
+   "note_required": false,
+   "en": "What is [the law] that it should be permitted for her to let her voice be heard before him so that he should live?",
+   "note": ""
+  },
+  "14:4:10:11": {
+   "he": "<b>מה הוות.</b> מה היתה האשה ההיא אשר אהב אם פנויה או אשת איש:",
+   "h": "36e3008c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What was it?</b> – What was that woman whom he loved, whether unmarried or a married woman?",
+   "note": ""
+  },
+  "14:4:10:12": {
+   "he": "פליגי בה רבי יעקב בר אידי ור\"י בר נחמן:",
+   "h": "738d8ca4",
+   "temple": "",
+   "note_required": false,
+   "en": "Rabbi Ya'akov bar Idi and Rabbi Yitzḥak bar Naḥman disagree about it.",
+   "note": ""
+  },
+  "14:4:10:13": {
+   "he": "<b>מאן דאמר אשת איש ניחא.</b> דקאמר ר\"א שימות ולא תהא עוברת לפניו:",
+   "h": "2c63e699",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to the one who says a married woman, it is well.</b> – That Rabbi Eliezer said that he should die and she should not pass before him.",
+   "note": ""
+  },
+  "14:4:10:14": {
+   "he": "<b>ומאן דאמר וכו'.</b> כלומר אלא למאן דאמר פנויה היתה קשיא דהא איש אחד ששמו בר כיחא אהב אשה אחת בימיו של ר\"א והתיר ר\"א להעבירה לפניו וע\"כ לומר כאן בפנויה וכאן באשת איש וקשיא למאן דאמר דאפילו בפנייה אסור ר\"א:",
+   "h": "a479df83",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And according to the one who says, etc.</b> – That is, but according to the one who says she was unmarried, it is difficult. For a certain man whose name was Bar Kiḥa loved a certain woman in the days of Rabbi Eliezer, and Rabbi Eliezer permitted to have her pass before him. And perforce one must say: here with an unmarried woman and here with a married woman. And it is difficult for the one who says that Rabbi Eliezer forbade even with an unmarried woman.",
+   "note": ""
+  },
+  "14:4:10:15": {
+   "he": "<b>ומשני ואפילו תימר וכו'.</b> דלמא לעולם כאן וכאן בפנויה והא דאסור:",
+   "h": "b3a0b2f3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: and even if you say, etc.</b> – Perhaps in truth here and here with an unmarried woman; and that [where] he forbade:",
+   "note": ""
+  },
+  "14:4:10:16": {
+   "he": "<b>תיפתר שנתן האיש ההוא עיניו בה כשהיתה אשת איש.</b> ומשום לתא דאשת איש אסר לי' רבי אליעזר:",
+   "h": "67bac60b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Explain it that that man set his eyes on her when she was a married woman.</b> – And because of the matter of a married woman Rabbi Eliezer forbade it to him.",
+   "note": ""
+  },
+  "14:4:10:17": {
+   "he": "<b>אית דבעי מימר.</b> איכא דאמרי לכך אסר ר\"א אפילו בפנויה שהיתה אשה גדולה ולעולם לא תינשא לו ואע\"ג דהיתה פנויה היה איסור שיראנה שהרי לעולם לא ישאנה דנימא שיראנה שמא יקדשנה והלכך אסר ליה ר\"א:",
+   "h": "0496ab4f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Some want to say.</b> – Some say that therefore Rabbi Eliezer forbade [it] even with an unmarried woman, because she was a great woman and would never be married to him. And even though she was unmarried, it was a prohibition that he should see her, for he would never marry her – that we should say he may see her lest he betroth her. And therefore Rabbi Eliezer forbade it to him.",
+   "note": ""
+  },
+  "14:4:11:1": {
+   "he": "<b>מתניתא אמרה כן.</b> ממתני' שמעינן שאין מתרפאין משפיכת דמים ואין צריכין לדרבי יוחנן דלעיל:",
+   "h": "2a547746",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Mishnah said so.</b> – From the Mishnah we hear that one may not be healed through bloodshed, and we do not need [the statement] of Rabbi Yoḥanan above.",
+   "note": ""
+  },
+  "14:4:11:2": {
+   "he": "<b>דתנינן תמן.</b> באהלות פ\"ז:",
+   "h": "d3a78eb6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For we learned there.</b> – In Oholot, chapter seven.",
+   "note": ""
+  },
+  "14:4:11:3": {
+   "he": "<b>יצא רובו.</b> של ולד ומשיצא רוב ראשו שהוא משתצא פדחתו אין נוגעין בו דברישא קתני אשה המקשה לילד ומסוכנת החיה פושטת ידה ומוציאה הולד איברים איברים קמ\"ל בסיפא דמשיצא רובו ה\"ל כילוד:",
+   "h": "bc6ea6e2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Most of it came out.</b> – Of the child; and once most of its head came out, which is once its forehead comes out, one does not touch it. For in the first clause it teaches: \"A woman who has difficulty giving birth and is in danger: the midwife stretches out her hand and takes out the child limb by limb.\" It teaches us in the last clause that once most of it came out, it is like born.",
+   "note": ""
+  },
+  "14:4:11:4": {
+   "he": "<b>שאין דוחין נפש.</b> הולד מפני נפש האשה:",
+   "h": "52a6db6b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For one does not push aside a soul.</b> – Of the child because of the soul of the woman.",
+   "note": ""
+  },
+  "14:4:11:5": {
+   "he": "<b>לא סוף דבר.</b> לאו דוקא בשאמר לו הרוג פלוני באם לאו אהרגך שאסור להרוג חברו אלא אפילו א\"ל גזול את פלוני ובאם לאו אהרגך אסור לגוזלו דחזקה אין אדם מעמיד עצמו על ממונו ויבוא לידי שפיכת דמים והלכך נקט גזול ולא נקט גנוב דגזלה מדעת בעלים היא וחייבינן משא\"כ בגניבה:",
+   "h": "eb13b2ca",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Not only.</b> – Not specifically when he said to him \"kill so-and-so, and if not I will kill you,\" that it is forbidden to kill his fellow; but even [if] he said to him \"rob so-and-so, and if not I will kill you,\" it is forbidden to rob him. For it is presumed that a person does not stand by [and give up] his money, and it will come to bloodshed. And therefore he takes \"rob\" and does not take \"steal\"; for robbery is with the knowledge of the owner and we are concerned, which is not so with theft.",
+   "note": ""
+  },
+  "14:4:11:6": {
+   "he": "<b>מהו להציל נפש של גדול בנפשו של קטן.</b> קטן הרודף אחר גדול מי אמרינן דרודף צריך התראה וקטן לאו בר התראה הוא או א\"צ התראה:",
+   "h": "1c84ba05",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>What is [the law] regarding saving the life of an adult with the life of a minor?</b> – A minor who pursues an adult: do we say that a pursuer needs warning, and a minor is not subject to warning; or does he not need warning?",
+   "note": ""
+  },
+  "14:4:11:7": {
+   "he": "<b>שאין דוחין נפש מפני נפש.</b> אע\"ג דקטן רודף הוא אפ\"ה אין מצילין האשה בגופו של קטן:",
+   "h": "f96f50e4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For one does not push aside a soul because of a soul.</b> – Even though the minor is a pursuer, even so one does not save the woman with the body of the minor.",
+   "note": ""
+  },
+  "14:4:11:8": {
+   "he": "<b>שנייא היא.</b> שאני התם גבי קטן אין אתה יודע אם האשה רודפת אחר הקטן או שהקטן רודף האשה הלכך אסור להרוג הקטן משא\"כ כשהקטן רודף מיבעיא לן:",
+   "h": "3a4fa7b1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is different.</b> – It is different there with the minor: you do not know whether the woman pursues the minor or the minor pursues the woman; therefore it is forbidden to kill the minor. Which is not so when the minor pursues: we ask.",
+   "note": ""
+  },
+  "14:4:12:1": {
+   "he": "<b>אני מביא ראיה.</b> כדלקמן:",
+   "h": "2566268a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>I bring a proof.</b> – As follows.",
+   "note": ""
+  },
+  "14:4:12:2": {
+   "he": "<b>עד שמת בן דמה.</b> ולא נעשית לו הרפואה:",
+   "h": "ffe4548f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Until Ben Dama died.</b> – And the remedy was not done for him.",
+   "note": ""
+  },
+  "14:4:12:3": {
+   "he": "<b>ופורץ גדר.</b> עובר על דברי חכמים ישכנו נחש כדלקמן:",
+   "h": "4cdebf29",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And one who breaks a fence.\"</b> – Who transgresses the words of the Sages – \"a snake will bite him\" (Ecclesiastes 10:8), as follows.",
+   "note": ""
+  },
+  "14:4:12:4": {
+   "he": "<b>ופריך ולא נחש נשכו.</b> והיה יכול להתרפאות ולהנצל ע\"י זה ולחויא דרבנן נמי לא ניחוש שאלו נשכו היה יכול להתרפאות ולחיות:",
+   "h": "d92aa13d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: did not a snake bite him?</b> – And he could have been healed and saved by this; and we should also not be concerned about the snake of the Rabbis, for if it bit him, he could be healed and live.",
+   "note": ""
+  },
+  "14:4:12:5": {
+   "he": "<b>ומה הוה ליה.</b> לדמה למימר מאי ראיה היתה לו מקרא להתיר:",
+   "h": "bfc067d5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And what [proof] did he have?</b> – For Dama, to say: what proof did he have from a verse to permit [it]?",
+   "note": ""
+  },
+  "14:4:12:6": {
+   "he": "<b>וחי בהם.</b> ולא שימות בהם אין לך דבר העומד בפני פיקוח נפש:",
+   "h": "a17a411c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"And live by them.\"</b> – And not that he should die by them (Leviticus 18:5); there is nothing that stands before saving a life.",
+   "note": ""
+  },
+  "14:4:13:1": {
+   "he": "<b>דלא כן.</b> דאם לא כן דדוקא לרפואה הוא דקעביד א\"כ צריך אתה לומר שאין העני סך בשמן ורד בשאין צריך לרפואה וכי מי נתן לעני שמן ורד לסוך ולא סך דודאי כשיש לו אף הוא סך והא דאינו סך בו תמיד לפי שאין לו:",
+   "h": "a9d08e18",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For if not so.</b> – For if not so, [but] that he does it specifically for healing, then you must say that a poor man does not anoint with rose oil when he does not need [it] for healing. And who gave a poor man rose oil to anoint and he did not anoint? For certainly when he has [it], he too anoints; and that he does not anoint with it always is because he does not have [it].",
+   "note": ""
+  },
+  "14:4:14:1": {
+   "he": "<b>חכים רבי לבר פדי'.</b> מכיר אתה לבר פדי' שאחה אומר הלכה בשמו שמא המגידים לך משקרים ומייתי לה הכא משום הך דבתריה דא\"ר זעירא לרבי בא אהא דאמר בסמוך הלכה כרבי שמעון אם מכיר הוא לרב:",
+   "h": "6714b56a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Does Rabbi know Bar Pedaya?</b> – Do you know Bar Pedaya, that you say a law in his name? Perhaps those who tell you are lying. And he brings it here because of what follows it, that Rabbi Ze'ira said to Rabbi Ba about what he said nearby, \"the law is like Rabbi Shimon,\" whether he knows Rav.",
+   "note": ""
+  },
+  "14:4:14:2": {
+   "he": "א\"ל ר' יוחנן אמרו משמו והוא ודאי אינו משקר:",
+   "h": "f2917b0f",
+   "temple": "",
+   "note_required": false,
+   "en": "He said to him: Rabbi Yoḥanan said [it] in his name, and he certainly does not lie.",
+   "note": ""
+  },
+  "14:4:14:3": {
+   "he": "הדרן עלך פרק שמונה שרצים",
+   "h": "516817e6",
+   "temple": "",
+   "note_required": false,
+   "en": "We have finished the chapter \"Eight creeping things.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}
