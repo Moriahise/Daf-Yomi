@@ -1,46 +1,8 @@
 {
   "schema": 1,
-  "calculated_at": "2026-12-27T13:14:19.104580+02:00",
+  "calculated_at": "2026-12-28T15:17:32.759899+02:00",
   "timezone": "Asia/Jerusalem",
   "days": [
-    {
-      "date": "2026-12-27",
-      "cycle": 14,
-      "day_in_cycle": 2549,
-      "tractate_id": "temurah",
-      "tractate": {
-        "en": "Temurah",
-        "he": "תמורה"
-      },
-      "daf": 7,
-      "label": {
-        "en": "Temurah 7",
-        "he": "תמורה דף 7"
-      },
-      "references": [
-        "Temurah 7a",
-        "Temurah 7b"
-      ],
-      "source_links": [
-        "https://www.sefaria.org/Temurah_7a",
-        "https://www.sefaria.org/Temurah_7b"
-      ],
-      "id": "cycle-14-temurah-7",
-      "target_shabbat": "2026-12-27",
-      "hebrew_date": "י״ז טבת תשפ״ז",
-      "israel": {
-        "en": "Temurah 7",
-        "he": "תמורה דף 7"
-      },
-      "diaspora": {
-        "en": "Temurah 7",
-        "he": "תמורה דף 7"
-      },
-      "different_readings": false,
-      "festival": null,
-      "festival_he": null,
-      "has_weekly_parashah": false
-    },
     {
       "date": "2026-12-28",
       "cycle": 14,
@@ -3399,6 +3361,41 @@
       "diaspora": {
         "en": "Middot 36",
         "he": "מידות דף 36"
+      },
+      "different_readings": false,
+      "festival": null,
+      "festival_he": null,
+      "has_weekly_parashah": false
+    },
+    {
+      "date": "2027-03-27",
+      "cycle": 14,
+      "day_in_cycle": 2639,
+      "tractate_id": "middot",
+      "tractate": {
+        "en": "Middot",
+        "he": "מידות"
+      },
+      "daf": 37,
+      "label": {
+        "en": "Middot 37",
+        "he": "מידות דף 37"
+      },
+      "references": [],
+      "source_links": [
+        "https://www.dafyomi.org/index.php?masechta=meilah&daf=37a",
+        "https://www.dafyomi.org/index.php?masechta=meilah&daf=37b"
+      ],
+      "id": "cycle-14-middot-37",
+      "target_shabbat": "2027-03-27",
+      "hebrew_date": "י״ח אדר ב׳ תשפ״ז",
+      "israel": {
+        "en": "Middot 37",
+        "he": "מידות דף 37"
+      },
+      "diaspora": {
+        "en": "Middot 37",
+        "he": "מידות דף 37"
       },
       "different_readings": false,
       "festival": null,
