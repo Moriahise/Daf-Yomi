@@ -1,0 +1,767 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 20,
+ "teil": 1,
+ "template": {
+  "stand": "b884ce07",
+  "created": "2026-12-29",
+  "halakhot": [
+   "20:1",
+   "20:2",
+   "20:3",
+   "20:4",
+   "20:5"
+  ],
+  "comments": 92,
+  "temple_notes": 1,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-29",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "20:1:1:1": {
+   "he": "מתני' <b>תולין את המשמרת.</b> שמסננין בה שמרי יין ומותח פיה לכל צד בעוגל ונעשית כאהל על חלל הכלי ואף על גב דעביד אהלא ביום טוב שרי דר' אליעזר סבירא לי' דמכשירי אוכל נפש אף על פי שאפשר לעשותן מערב יום טוב דוחין י\"ט אבל בשבת אין תולין לכתחלה אבל אם תלויה היא נותנין לתוכה שמרים ומסננין דאין דרך בורר בכך:",
+   "h": "0803b6a1",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One may hang up the strainer.</b> – With which they filter the lees of wine; and he stretches its mouth to every side in a circle, and it becomes like a tent over the airspace of the vessel. And even though he makes a tent on a festival, it is permitted; for Rabbi Eliezer holds that the preparations of food for a person, even though it is possible to do them on the eve of the festival, override the festival. But on Shabbat one may not hang [it] in the first place; but if it is hung, one may put lees into it and filter, for this is not the way of selecting.",
+   "note": ""
+  },
+  "20:1:1:2": {
+   "he": "<b>וחכמים אומרים אין תולין המשמרת ביום טוב.</b> דסבירא לי' דמכשירי אוכל נפש אין דוחין יו\"ט:",
+   "h": "d41fe80c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Sages say: one may not hang up the strainer on a festival.</b> – For they hold that the preparations of food for a person do not override the festival.",
+   "note": ""
+  },
+  "20:1:1:3": {
+   "he": "<b>ואין נותנין לתלוייה בשבת.</b> דדרך בורר בכך:",
+   "h": "dbd6f7ff",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one may not put into one that is hung on Shabbat.</b> – For this is the way of selecting.",
+   "note": ""
+  },
+  "20:1:1:4": {
+   "he": "<b>אבל נותנין לתלוייה ביום טוב.</b> כשאר אוכל נפש שהוא מותר ביו\"ט:",
+   "h": "b2e4c14c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But one may put into one that is hung on a festival.</b> – Like other food for a person, which is permitted on a festival.",
+   "note": ""
+  },
+  "20:1:2:1": {
+   "he": "גמ' ה\"ג לא נחלקו ר\"א וחכמים שאין נוטין אהלים בתחילה:",
+   "h": "dcaa5218",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: So we read: \"Rabbi Eliezer and the Sages did not disagree that one may not set up tents at first.\"",
+   "note": ""
+  },
+  "20:1:2:2": {
+   "he": "<b>ופריך וכא וכו'.</b> והכא במתני' דתנן תולין וכו' והיינו בתחילה ולא בתוספת ואפ\"ה מתיר ר\"א:",
+   "h": "b8893f09",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: and here, etc.</b> – And here in the Mishnah, where we learned \"one may hang,\" etc., and that is at first and not by adding; and even so Rabbi Eliezer permits.",
+   "note": ""
+  },
+  "20:1:2:3": {
+   "he": "<b>תיפתר.</b> תפרש למשנתינו במשמרת חדשה עסקינן דבתלייה זו מכשירה לכלי:",
+   "h": "20bb4797",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Explain it.</b> – Explain our Mishnah: we are dealing with a new strainer, for by this hanging he prepares it as a vessel.",
+   "note": ""
+  },
+  "20:1:2:4": {
+   "he": "ופריך כ\"ש דקשיא דר\"א דמתני' אדר\"א דברייתא:",
+   "h": "a137afec",
+   "temple": "",
+   "note_required": false,
+   "en": "And he objects: all the more so [Rabbi Eliezer] of the Mishnah is difficult against Rabbi Eliezer of the baraita.",
+   "note": ""
+  },
+  "20:1:3:1": {
+   "he": "<b>מה אם תמן.</b> במתניתין שמכשירה לכלי מתיר כ\"ש בברייתא שכבר היא כלי דשרי:",
+   "h": "bc4af6f6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For if there.</b> – In the Mishnah, where he prepares it as a vessel, he permits; all the more so in the baraita, where it is already a vessel, it is permitted.",
+   "note": ""
+  },
+  "20:1:3:2": {
+   "he": "<b>אתיא דר\"א כר\"י.</b> הלכך הכא שרי דמכשירי אוכל נפש הוא וכדפרישית במתניתי':",
+   "h": "f1ba2068",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>[The view] of Rabbi Eliezer comes like Rabbi Yehuda.</b> – Therefore here it is permitted, for it is a preparation of food for a person, and as I explained in the Mishnah.",
+   "note": ""
+  },
+  "20:1:3:3": {
+   "he": "<b>כדברי המכשיר.</b> כלומר כדברי המתיר לעשות אהל עראי ביום טוב:",
+   "h": "7815bcbd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>According to the words of the one who permits.</b> – That is, according to the words of the one who permits making a temporary tent on a festival.",
+   "note": ""
+  },
+  "20:1:3:4": {
+   "he": "<b>ובלבד מלמעלן.</b> שיהא דבר פרוס מלמעלה מערב יום טוב א\"נ שיהא פרוס מלמטה ובי\"ט יפרסנה מלמעלה:",
+   "h": "e3ce3f83",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And provided [it is] from above.</b> – That something should be spread above from the eve of the festival. Alternatively, that it should be spread below, and on the festival he spreads it above.",
+   "note": ""
+  },
+  "20:1:3:5": {
+   "he": "<b>ריבעה.</b> מטה שיושבין ושוכבין עליה כך פי' בגליון ול\"נ שהוא חתיכת ארז כמו רביע של ארז שבפ\"ג דמדות שהן לוחות של עץ:",
+   "h": "4f985bd3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Rivah</i>.</b> – A bed on which they sit and lie; so it is explained in the margin. And it seems to me that it is a piece of cedar, like \"a <i>rivua</i> of cedar\" in chapter three of Middot, which are wooden boards.",
+   "note": ""
+  },
+  "20:1:3:6": {
+   "he": "<b>והוון פרסין קליעין.</b> והיו פורשיין קלעים מע\"ש כרוחב ד' אמות ולמחר היו פורשין כל הקלעים:",
+   "h": "cc779ca4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And they would spread curtains.</b> – And they would spread curtains on the eve of Shabbat for a width of four cubits, and the next day they would spread all the curtains.",
+   "note": ""
+  },
+  "20:1:3:7": {
+   "he": "<b>סברון מימר.</b> סברוה שעשו כן מדעת ר\"י בן פזי:",
+   "h": "1d9c97a2",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They thought to say.</b> – They thought that they did so with the knowledge of Rabbi Yehuda ben Pazi.",
+   "note": ""
+  },
+  "20:1:3:8": {
+   "he": "<b>בדקו ומצאו.</b> שר\"י ב\"פ לא התיר להן אלא אם כן פרסו רובו מערב שבת אז מותר לפרוס כולו בשבת:",
+   "h": "b59deee6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They examined and found.</b> – That Rabbi Yehuda ben Pazi permitted them only if they spread most of it on the eve of Shabbat; then it is permitted to spread all of it on Shabbat.",
+   "note": ""
+  },
+  "20:1:3:9": {
+   "he": "<b>אינו אלא כפורסן ומקפלן בשבת.</b> שאין בזה בניין ואינו אסור אלא מדרבנן:",
+   "h": "53063c91",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is only like one who spreads them and folds them on Shabbat.</b> – For there is no building in this, and it is forbidden only by rabbinic law.",
+   "note": ""
+  },
+  "20:1:3:10": {
+   "he": "<b>ההן כילה.</b> האי פרוכת שעל ארון הקדש מהו למפרסה בשבת:",
+   "h": "58a35c42",
+   "temple": "",
+   "note_required": true,
+   "en": "<b>That curtain.</b> – This curtain (<i>parokhet</i>) that is over the holy Ark: what is [the law] regarding spreading it on Shabbat?",
+   "note": "The curtain over the Ark in the synagogue takes its name, <i>parokhet</i>, from the curtain of the Mishkan. That curtain hung between the Holy and the Holy of Holies and hid the Ark of the Covenant (Exodus 26:31–33). In the Second Temple two curtains a cubit apart hung in its place; on Yom Kippur the High Priest passed between them into the Holy of Holies (Mishnah Yoma 5:1). The synagogue custom of hanging a curtain before the Torah Ark recalls this curtain of the sanctuary. The Yerushalmi rules that a curtain already hung from before Shabbat may be opened like a door."
+  },
+  "20:1:4:1": {
+   "he": "<b>המשמר.</b> שנותן שמרים לתלויה וסיננן חייב משום בורר דהאי נמי בורר היין מתוך השמרים:",
+   "h": "31fc3747",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One who strains.</b> – Who puts lees into one that is hung and filters them, is liable because of selecting; for this one too selects the wine from the lees.",
+   "note": ""
+  },
+  "20:1:4:2": {
+   "he": "<b>לא מסתברא אלא משום מרקד.</b> חייב המשמר:",
+   "h": "b2e41db1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It is reasonable only because of sifting.</b> – That one who strains is liable.",
+   "note": ""
+  },
+  "20:1:4:3": {
+   "he": "<b>בקדמיתא.</b> בתחילה היינו אומרים שפיר קאר\"ז דחייב משום מרקד:",
+   "h": "96c658a5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>At first.</b> – At first we used to say: Rabbi Ze'ira said well, that he is liable because of sifting.",
+   "note": ""
+  },
+  "20:1:4:4": {
+   "he": "אף המשמר וכו' משא\"כ בורר הפסולת מלמטה:",
+   "h": "c260f0ea",
+   "temple": "",
+   "note_required": false,
+   "en": "\"Even one who strains,\" etc.; which is not so with selecting the refuse from below.",
+   "note": ""
+  },
+  "20:1:4:5": {
+   "he": "<b>שהותר מכלל ברירה.</b> יום טוב הותר מכלל שבת במלאכת ברירה שמותר לברור ביום טוב כדתנן בפ\"ק דביצה וכן בשימור הקילו ביום טוב כדמפרש בסמוך אבל בהרקדה לא מצינו שהותרה ביו\"ט מעולם:",
+   "h": "b365f0d9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That was permitted from the general rule of selecting.</b> – The festival was permitted from the general rule of Shabbat in the labor of selecting, that it is permitted to select on a festival, as we learned in chapter one of Beitzah; and likewise with straining they were lenient on a festival, as he explains nearby. But with sifting we never found that it was permitted on a festival.",
+   "note": ""
+  },
+  "20:1:4:6": {
+   "he": "<b>אין שונין את הקמח.</b> אם רקדו מאתמול ובא לשנותו בנפה לנפותו אסור:",
+   "h": "06edb2b6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One may not sift the flour [again].</b> – If he sifted it from yesterday and comes to sift it again in a sieve, it is forbidden.",
+   "note": ""
+  },
+  "20:1:4:7": {
+   "he": "<b>אבל מרקדין לאחורי הנפה.</b> דה\"ל שינוי:",
+   "h": "a38de0d5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But one may sift behind the sieve.</b> – For it is a change.",
+   "note": ""
+  },
+  "20:1:4:8": {
+   "he": "<b>אין תימר.</b> ואי ס\"ד דמשמר חייב משום מרקד וכר' זעירא יהא אסור לשמר בי\"ט כי היכא דאסרו הרקדה:",
+   "h": "191ea340",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>If you say.</b> – And if it occurred to you that one who strains is liable because of sifting, and like Rabbi Ze'ira, it should be forbidden to strain on a festival, just as they forbade sifting.",
+   "note": ""
+  },
+  "20:1:4:9": {
+   "he": "<b>ודלא כרבי יודה.</b> הא דאמר אין שונין ביום טוב דלא כר\"י דלר\"י אפי' מכשירי אוכל נפש שאפשר לעשותן מערב יום טוב מותר לעשותן ביום טוב כ\"ש הרקדה:",
+   "h": "86582f7d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And not like Rabbi Yuda.</b> – What he said, \"one may not sift again on a festival,\" is not like Rabbi Yehuda; for according to Rabbi Yehuda, even the preparations of food for a person that can be done on the eve of the festival are permitted to be done on the festival; all the more so sifting.",
+   "note": ""
+  },
+  "20:1:4:10": {
+   "he": "<b>בעיי דא מילתא.</b> הא מיבעיא לן מהו שיהא מותר לשנות הקמח אחורי הנפה לרבנן דפליגי אר\"י דעד כאן לא שמעינן מהך ברייתא אלא דהרקדה שריא לאחורי הנפה אבל מיבעיא לן אם מותר לשנות ע\"י שינוי כיון שאין בו צורך כ\"כ:",
+   "h": "773823f4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This matter was a question.</b> – This is a question for us: what is [the law], that it should be permitted to sift the flour again behind the sieve according to the Rabbis, who disagree with Rabbi Yehuda? For so far we hear from this baraita only that sifting is permitted behind the sieve; but it is a question for us whether it is permitted to sift again by means of a change, since there is not so much need in it.",
+   "note": ""
+  },
+  "20:2:1:1": {
+   "he": "מתני' <b>נותנין מים.</b> בשבת ע\"ג שמרים הנתונים במשמרת מבע\"י כדי שיצולו שיהיו צלולין לזוב את היין מפני הקמחים שקורין קנ\"ס:",
+   "h": "4cf52437",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One may put water.</b> – On Shabbat on lees that were put in the strainer while it was still day, so that they should become clear, so that the wine should flow, because of the mould called <i>kanes</i>.",
+   "note": ""
+  },
+  "20:2:1:2": {
+   "he": "<b>בסודרין ובכפיפה מצרית.</b> העשויה מצורי דקל כפיפה סל דכל כה\"ג הוה שינוי כיון שאינו מסננן במשמרת ומיירי ביין עכור ומיהו משתתי הכי דאי ביין צלול אפי' במשמרת שרי ואי ביין עכור דלא משתתי אפי' בסודרין אסור דמכל מקום בורר הוי:",
+   "h": "cc6f06ad",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In cloths and in an Egyptian basket.</b> – Made of palm fibres; a basket. For in every such case it is a change, since he does not filter it in a strainer. And it speaks of cloudy wine; however, it is drunk so. For if with clear wine, even in a strainer it is permitted; and if with cloudy wine that is not drunk, even in cloths it is forbidden, for at any rate it is selecting.",
+   "note": ""
+  },
+  "20:2:1:3": {
+   "he": "<b>ונותנין ביצה במסננת.</b> שהחרדל נתון בה להסתנן וקולטת הפסולת והחלמון שלה נוטף ומסננן עמה והוי לחרדל למראה והחלבון שהוא קשור נשאר למעלה ושרי לפי שאין עושין אותה אלא לגוון למראה שהחלמון יפה לגוון ולא החלבון הלכך אידי ואידי אוכל הוא ואין כאן ברירת פסולת מתוך האוכל:",
+   "h": "09cd0a62",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one may put an egg into a strainer.</b> – In which the mustard is placed to be filtered; and it catches the refuse, and its yolk drips and is filtered with it, and it is for the mustard for appearance; and the white, which is bound, remains above. And it is permitted, because they do it only to colour for appearance, for the yolk is good for colouring and not the white. Therefore both this and that are food, and there is here no selecting of refuse from food.",
+   "note": ""
+  },
+  "20:2:1:4": {
+   "he": "<b>יינומלין.</b> מפרש בגמרא:",
+   "h": "0e36d1be",
+   "temple": "",
+   "note_required": false,
+   "en": "<b><i>Yeinomelin</i>.</b> – He explains in the Gemara.",
+   "note": ""
+  },
+  "20:2:2:1": {
+   "he": "גמ' <b>שלא יעש' כמין תיק.</b> מן הסודר בפי כלי כעובדא דחול א\"נ אתי לידי סחיטה:",
+   "h": "b016db5f",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>That he should not make [it] like a kind of bag.</b> – Of the cloth at the mouth of the vessel, like weekday activity. Alternatively, he will come to wringing.",
+   "note": ""
+  },
+  "20:2:2:2": {
+   "he": "<b>בעייא דא מילתא.</b> מיבעיא לן דבר זה מהו שיהא כופה את הסודר והתיק נעשית מאיליה:",
+   "h": "71f7219c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This matter was a question.</b> – This thing is a question for us: what is [the law] that he should bend the cloth and the bag is made by itself?",
+   "note": ""
+  },
+  "20:2:2:3": {
+   "he": "<b>מטה אותה על צידה.</b> ואם נעשית תיק מאליה אינו חושש רק שלא יעשה כמו שעושה בחול:",
+   "h": "8a037ffe",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He tilts it on its side.</b> – And if the bag is made by itself, he is not concerned; only that he should not do as he does on a weekday.",
+   "note": ""
+  },
+  "20:2:3:1": {
+   "he": "<b>כיני מתניתא.</b> כן היא מתני' מפרדין ביצה. מפרידין החלמון מן החלבון לפי שאינו אלא למראה בעלמא דהא תרווייהו אוכל וכדפירשתי במתני' גוש של חרדל. כגון שלשו מע\"ש ונעשה גוש:",
+   "h": "7929e6e6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So is the Mishnah.</b> – So is the Mishnah: one may separate an egg; one separates the yolk from the white, because it is only for mere appearance, for both of them are food, and as I explained in the Mishnah. \"A lump of mustard\": such as that he kneaded it on the eve of Shabbat and it became a lump.",
+   "note": ""
+  },
+  "20:2:3:2": {
+   "he": "ממעך ביין או במים:",
+   "h": "fe4fbf3a",
+   "temple": "",
+   "note_required": false,
+   "en": "He crushes [it] in wine or in water.",
+   "note": ""
+  },
+  "20:2:3:3": {
+   "he": "<b>אבל לא בכלי.</b> שכן דרכו לעשות בחול. והלא להכלבים אין עושין כן. למעך ביד הלכך אין להתיר אלא ביד אבל בכלי לא דהוה כעובדא דחול:",
+   "h": "56a0741c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But not with a vessel.</b> – For so is his way to do on a weekday. \"And do not even the dogs not do so?\" To crush by hand. Therefore one should permit only by hand, but with a vessel, no; for it is like weekday activity.",
+   "note": ""
+  },
+  "20:2:4:1": {
+   "he": "<b>יין וכו'.</b> זהו יינומלין:",
+   "h": "0821f223",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Wine, etc.</b> – This is <i>yeinomelin</i>.",
+   "note": ""
+  },
+  "20:3:1:1": {
+   "he": "מתני' <b>חילתית.</b> מין פרי ששורין אותו בפושרין ושותין אותו במים לרפואה ואין שורין אותו בשבת שלא יעשה כדרך שהוא עושה בחול:",
+   "h": "13552023",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>Asafoetida.</b> – A kind of fruit that they soak in lukewarm [water] and drink in water for healing; and one may not soak it on Shabbat, so that he should not do in the way that he does on a weekday.",
+   "note": ""
+  },
+  "20:3:1:2": {
+   "he": "<b>אבל נותן.</b> החלתית לתוך החומץ. ומטבל בו מאכלו:",
+   "h": "0c8c6858",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But he may put.</b> – The asafoetida into the vinegar, and dip his food in it.",
+   "note": ""
+  },
+  "20:3:1:3": {
+   "he": "ואין שורין את הכרשינים מציף עליהם מים בכלי לברור פסולת:",
+   "h": "f20335e1",
+   "temple": "",
+   "note_required": false,
+   "en": "And one may not soak the vetch: he floats water over them in a vessel to select the refuse.",
+   "note": ""
+  },
+  "20:3:1:4": {
+   "he": "ולא שפין אותו ביד להסיר פסולתן:",
+   "h": "18da1632",
+   "temple": "",
+   "note_required": false,
+   "en": "And one may not rub it by hand to remove their refuse.",
+   "note": ""
+  },
+  "20:3:1:5": {
+   "he": "<b>אבל נותן הוא לתוך הכברה.</b> ואף על גב שפסולתן כופל דרך נקב הכברה ונמצא מתברר מאיליו:",
+   "h": "979f463b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But he may put into the sieve.</b> – And even though their refuse falls through the hole of the sieve, and it turns out that it is selected by itself.",
+   "note": ""
+  },
+  "20:3:1:6": {
+   "he": "<b>תבן.</b> הוא מזנב השבלים:",
+   "h": "90962e0b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Straw.</b> – It is from the tail of the ears.",
+   "note": ""
+  },
+  "20:3:1:7": {
+   "he": "<b>מוץ.</b> הוא מזקן השיבולת העליון ואינו ראוי למאכל בהמה:",
+   "h": "dd8e6d72",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Chaff.</b> – It is from the upper beard of the ear, and it is not fit as animal food.",
+   "note": ""
+  },
+  "20:3:1:8": {
+   "he": "<b>וכוברין אותו בכברה.</b> כדי שיפול המוץ:",
+   "h": "3c1f1441",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one may sift it in a sieve.</b> – So that the chaff should fall.",
+   "note": ""
+  },
+  "20:3:1:9": {
+   "he": "<b>אבל נוטל בכברה ליתן לתוך האבוס.</b> ואף על פי שהמוץ נופל מאיליו כרבי שמעון דאמר דבר שאין מתכוין מותר:",
+   "h": "30a7e9b0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But he may take [it] in a sieve to put into the trough.</b> – And even though the chaff falls by itself; like Rabbi Shimon, who said that an unintended thing is permitted.",
+   "note": ""
+  },
+  "20:3:2:1": {
+   "he": "גמ' <b>אבל נותנה לפניו לתוך החומץ.</b> מה שהוא צריך לאכול מיד מותר ליתן לתוך החומץ אבל לשרות בחומץ ולהניח ודאי אסור:",
+   "h": "bb735abb",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>But he may put it before him into the vinegar.</b> – What he needs to eat immediately he may put into the vinegar; but to soak [it] in vinegar and leave [it] is certainly forbidden.",
+   "note": ""
+  },
+  "20:3:2:2": {
+   "he": "<b>אלא על חנם יגענו.</b> דבאמת בצונן שרי ל\"א ר' ינאי הוא דקאמר לר' יוחנן בלשון בתמיה וכי בחנם יגענו בתורה דעל ידי יגיעה בתורה תדע לפרש משנתינו דיחידאה היא והילכתא דאפילו בצונן אסור ופי' זה נראה עיקר שמסכים לבבלי:",
+   "h": "5967e264",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rather, did we toil in vain?</b> – For in truth in cold it is permitted. Another version: it is Rabbi Yannai who says to Rabbi Yoḥanan in the language of wonder: and did we toil in Torah in vain? For through toil in Torah you will know to explain our Mishnah, that it is an individual [view]; and the law is that even in cold it is forbidden. And this explanation seems the main one, for it agrees with the Bavli.",
+   "note": ""
+  },
+  "20:3:3:1": {
+   "he": "<b>מתקל זוזא.</b> משקל זוז:",
+   "h": "139c1d1b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A <i>zuz</i>'s weight.</b> – The weight of a <i>zuz</i>.",
+   "note": ""
+  },
+  "20:3:3:2": {
+   "he": "<b>מסתכן.</b> קרוב למות ועורו מתפשטת מעליו:",
+   "h": "9257d2cd",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Is endangered.</b> – Close to dying, and his skin peels off him.",
+   "note": ""
+  },
+  "20:3:3:3": {
+   "he": "<b>ופרש לנהרא.</b> וקפץ לתוך הנהר לקרר עצמו מרוב חמימות שנתחמם מאכילת החילתית:",
+   "h": "56365452",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he departed to the river.</b> – And he jumped into the river to cool himself from the great heat that he became heated from eating the asafoetida.",
+   "note": ""
+  },
+  "20:3:4:1": {
+   "he": "<b>משום בורר.</b> שהוא בורר המאכל מתוך הפסולת וכדפירשתי במתני' גורפין מלפני הפטם. שור שמפטמין אותו גורפין אבוס מלפניו בשבת לתת בתוכו התבן והשעורי' שלא יתערב בהן עפרורי' ויקוץ במאכלו:",
+   "h": "a1a7816c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of selecting.</b> – For he selects the food from the refuse, and as I explained in the Mishnah. \"One may sweep before the fattened [ox]\": an ox that they fatten, one may sweep the trough before it on Shabbat to put into it the straw and the barley, so that dirt should not mix with them and it become disgusted with its food.",
+   "note": ""
+  },
+  "20:4:1:1": {
+   "he": "מתני' <b>ומסלקין.</b> תבן לצדדין כשהוא רב שלא ידרסנו ברעי:",
+   "h": "97fff4d8",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>And one may remove.</b> – Straw to the sides when it is much, so that it should not trample it with dung.",
+   "note": ""
+  },
+  "20:4:1:2": {
+   "he": "<b>וחכמים אוסרין.</b> בתרווייהו:",
+   "h": "4b1f8001",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Sages forbid.</b> – In both of them.",
+   "note": ""
+  },
+  "20:4:1:3": {
+   "he": "<b>ונוטלין מלפני בהמה זו.</b> שעורין ותבן:",
+   "h": "d7374ad4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And one may take from before this animal.</b> – Barley and straw.",
+   "note": ""
+  },
+  "20:4:1:4": {
+   "he": "<b>ונותנין לפני זו.</b> ול\"א טלטול דלא חזי הוא שאין הבהמה קצה במאכל הניטל מלפני חברתה:",
+   "h": "231b1ed1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And put before that one.</b> – And we do not say it is moving [what is] not fit; for the animal is not disgusted with food taken from before its fellow.",
+   "note": ""
+  },
+  "20:4:2:1": {
+   "he": "גמ' <b>מפני מה.</b> אוסרין חכמי':",
+   "h": "faa744df",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Why?</b> – Do the Sages forbid?",
+   "note": ""
+  },
+  "20:4:2:2": {
+   "he": "<b>ומשני שהפטם.</b> שור פטם אפילו מותר הרעי אוכל ואינו קץ בו ולמה יסלקנו או יגרפנו בחנם:",
+   "h": "5c042983",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: for the fattened.</b> – A fattened ox eats even the remnant of the dung and is not disgusted with it; and why should he remove it or sweep it for nothing?",
+   "note": ""
+  },
+  "20:4:2:3": {
+   "he": "<b>בעיא דא מילתא.</b> מיבעיא להו לבני הישיבה דבר זה:",
+   "h": "8595b047",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This matter was a question.</b> – This thing was a question for the members of the academy.",
+   "note": ""
+  },
+  "20:4:2:4": {
+   "he": "<b>ופריך ולאו מתניתא וכו'.</b> ומשני מתני' דמתיר היינו ליטול מלפני שור זה ולתת לפני שור אחר:",
+   "h": "9c919066",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he objects: and is it not a Mishnah, etc.?</b> – And he answers: the Mishnah, which permits, is to take from before this ox and to put before another ox.",
+   "note": ""
+  },
+  "20:4:2:5": {
+   "he": "<b>צריכא ליה.</b> כי קמיבעי ליה:",
+   "h": "a4afe265",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>It was needed for him.</b> – When he asks:",
+   "note": ""
+  },
+  "20:4:2:6": {
+   "he": "<b>מין בשאינו מינו.</b> מהו ליטול מלפני שור וליתן לפני חמור:",
+   "h": "fb42b2ad",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A kind with not its kind.</b> – What is [the law] regarding taking from before an ox and putting before a donkey?",
+   "note": ""
+  },
+  "20:4:2:7": {
+   "he": "<b>ה\"ג ונותן לפני פרה.</b> שהחמור אינו מטיל רירין ואין מה שלפניו נמאס וראוי לתתו לפני פרה:",
+   "h": "f5a3a4d9",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"and put before a cow.\"</b> – For the donkey does not drop saliva, and what is before it does not become loathsome, and it is fit to put it before a cow.",
+   "note": ""
+  },
+  "20:4:2:8": {
+   "he": "<b>שפיה רע.</b> חמור דלא דייק ואוכל קוצים וברקנים:",
+   "h": "0c893203",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whose mouth is bad.</b> – A donkey, which is not particular and eats thorns and briars.",
+   "note": ""
+  },
+  "20:4:2:9": {
+   "he": "<b>שפיה יפה.</b> פרה דדייקת ואוכלת ושתי ברייתות הן ל\"א רישא פי' לסיפא ודוחק:",
+   "h": "2496cb2b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whose mouth is good.</b> – A cow, which is particular and eats. And they are two baraitot. Another version: the first clause explains the last clause; and it is forced.",
+   "note": ""
+  },
+  "20:5:1:1": {
+   "he": "מתני' <b>הקט שעל המטה.</b> וסתמא להסקה קאי ומוקצה הוא ומנענעו כדי שיהא צף ורך לשכב:",
+   "h": "73fb2511",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>The straw that is on the bed.</b> – And ordinarily it stands for fuel and is <i>muqtzeh</i>; and he moves it so that it should be raised and soft for lying.",
+   "note": ""
+  },
+  "20:5:1:2": {
+   "he": "<b>ולא ינענע בידו.</b> דמוקצה הוא:",
+   "h": "5c3c00fa",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he should not move it with his hand.</b> – For it is <i>muqtzeh</i>.",
+   "note": ""
+  },
+  "20:5:1:3": {
+   "he": "<b>אבל מנענע בגופו.</b> בכתיפיו דטלטול מן הצד הוא ולא שמיה טלטול:",
+   "h": "6d31a33b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But he may move it with his body.</b> – With his shoulders; for it is moving from the side, and it is not called moving.",
+   "note": ""
+  },
+  "20:5:1:4": {
+   "he": "<b>או שהיה עליו כר או סדין.</b> דגלי דעתיה דאקניה לשכיבה מעתה תורת כלי עליו:",
+   "h": "d6095e2a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Or there was on it a pillow or a sheet.</b> – For he revealed his intention that he designated it for lying; from now the status of a vessel is on it.",
+   "note": ""
+  },
+  "20:5:1:5": {
+   "he": "<b>מכבש.</b> פרע\"ס בלע\"ז שני לוחין ארוכים וכבדים וסודרין הבגדים על התחתון ומורידין העליון עליו וכובשים את הבגדים ע\"י יתידות שיש ב' עמודים מנוקבי' קבועי' בד' פיאות של התחתונה ועליונה מנוקבת בד' זויותיה ועולה ויורדת בעמודים וכפי מה שהוא רוצה לכבוש מורידה ותוחב יתד בנקב העמוד ואינה יכולה לעלות:",
+   "h": "f8873700",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>A press.</b> – <i>Pressa</i> in the vernacular: two long and heavy boards, and they arrange the garments on the lower one and bring down the upper one on it, and press the garments by means of pegs. For there are two pierced posts fixed in the four corners of the lower one, and the upper one is pierced at its four corners and goes up and down on the posts; and as much as he wants to press, he brings it down and inserts a peg into the hole of the post, and it cannot go up.",
+   "note": ""
+  },
+  "20:5:1:6": {
+   "he": "<b>מתירין.</b> את המכבש נוטל את היתד והוא ניתר דהיינו צורך שבת שנוטל את הכלים:",
+   "h": "de11db26",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One may loosen.</b> – The press: he takes out the peg and it is loosened; and that is a need of Shabbat, that he takes the garments.",
+   "note": ""
+  },
+  "20:5:1:7": {
+   "he": "<b>אבל לא כובשין.</b> דהיינו צורך חול:",
+   "h": "1b141d52",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>But one may not press.</b> – For that is a need of a weekday.",
+   "note": ""
+  },
+  "20:5:1:8": {
+   "he": "<b>ושל כובסין לא יגע בו.</b> מפני שהיא עשויה לתקן הבגדים ותוחבו בחזקה ומיהדק והתרה שלו דומה לסתירה:",
+   "h": "8510715d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And [the press] of launderers, he should not touch it.</b> – Because it is made to repair the garments, and he inserts it forcefully and it is fastened, and loosening it is similar to demolishing.",
+   "note": ""
+  },
+  "20:5:2:1": {
+   "he": "גמ' <b>כגופו הוא.</b> כאלו הוא מלבושו של אדם שמותר לנענע:",
+   "h": "3531f7e4",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>Like his body it is.</b> – As if it were the garment of a person, which is permitted to move.",
+   "note": ""
+  },
+  "20:5:2:2": {
+   "he": "<b>דרך אצילי ידיו.</b> כלומר ע\"י שינוי:",
+   "h": "166a6161",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>By way of his elbows.</b> – That is, by means of a change.",
+   "note": ""
+  },
+  "20:5:2:3": {
+   "he": "<b>קרוח קריחה.</b> ר' ינאי מקלל למאן דמיקל לנענע דרך אצילי ידיו ואמר שיהא קרחה בביתו:",
+   "h": "319c6b71",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Bald, a baldness.</b> – Rabbi Yannai curses one who is lenient to move it by way of his elbows, and says that there should be baldness in his house.",
+   "note": ""
+  },
+  "20:5:2:4": {
+   "he": "<b>קפוח קפיחה.</b> שיהיו בניו ומעשה ידיו כרותים:",
+   "h": "75a51fdc",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Robbed, a robbing.</b> – That his children and the work of his hands should be cut off.",
+   "note": ""
+  },
+  "20:5:2:5": {
+   "he": "<b>ישפוך צנינים.</b> שפוך עליהם קוצים וברקנים:",
+   "h": "fc523663",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Pour thorns.</b> – Pour on them thorns and briars.",
+   "note": ""
+  },
+  "20:5:2:6": {
+   "he": "<b>על מאן.</b> דסר מדין זה יפול ביתו על מאן דעביד הכי:",
+   "h": "892c6aa6",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>On whom.</b> – Who turns from this law: his house should fall on whoever does so.",
+   "note": ""
+  },
+  "20:5:2:7": {
+   "he": "<b>הדין דין לעני.</b> כלומר שמקללין אותו אבל לעשיר קונסין אותו ומחמירין עליו:",
+   "h": "11b630f0",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>This law is for the poor.</b> – That is, that they curse him; but the rich, they fine him and are stringent with him.",
+   "note": ""
+  },
+  "20:5:3:1": {
+   "he": "<b>בחותמות שבקרקע.</b> דלתי פתחי בורות ומערות הסגורות בקשרי חבלים:",
+   "h": "bb377cc4",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>With seals that are in the ground.</b> – Doors of the openings of pits and caves that are closed with knots of ropes.",
+   "note": ""
+  },
+  "20:5:3:2": {
+   "he": "<b>שמפקפקין.</b> מנענען:",
+   "h": "46ecb4ab",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That one shakes.</b> – Moves them.",
+   "note": ""
+  },
+  "20:5:3:3": {
+   "he": "<b>ומפקיעין.</b> החבל לסתור עבותו וגדילתו דבחותמות הקשורים אין בסתירתן איסור דאורייתא:",
+   "h": "376997d1",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And breaks open.</b> – The rope, to undo its twisting and braiding; for with tied seals there is no Torah prohibition in undoing them.",
+   "note": ""
+  },
+  "20:5:3:4": {
+   "he": "ה\"ג וחותכין בי\"ט ובשבת וכו':",
+   "h": "45ee371a",
+   "temple": "",
+   "note_required": false,
+   "en": "So we read: \"and one cuts on a festival and on Shabbat,\" etc.",
+   "note": ""
+  },
+  "20:5:3:5": {
+   "he": "<b>ובכלים.</b> כגון תיבה הנעולה ע\"י חבל אפי' בשבת מותר להפקיע ולפקפק ולחתוך דאין סתירה בכלים:",
+   "h": "f7c3a36d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And with vessels.</b> – Such as a box locked by means of a rope: even on Shabbat it is permitted to break open, shake and cut, for there is no demolishing with vessels.",
+   "note": ""
+  },
+  "20:5:3:6": {
+   "he": "<b>ה\"ג ואצ\"ל בי\"ט.</b> וקשיא למה אסרו מכבש במתניתין:",
+   "h": "3e524607",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"and it is not necessary to say on a festival.\"</b> – And it is difficult: why did they forbid the press in the Mishnah?",
+   "note": ""
+  },
+  "20:5:3:7": {
+   "he": "<b>ומשני הדא אמרה.</b> זאת אומרת מכבש עשו אותה כקרקע לכך אין כובשין דלא הוה ככלים:",
+   "h": "72c1be1c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he answers: this says.</b> – This says that they made a press like the ground; therefore one may not press, for it is not like vessels.",
+   "note": ""
+  },
+  "20:5:3:8": {
+   "he": "<b>ומתניתין אמרה כן.</b> כלומר מתניתין נמי דייקא:",
+   "h": "190ed1f8",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And the Mishnah said so.</b> – That is, the Mishnah too is exact [in this].",
+   "note": ""
+  },
+  "20:5:3:9": {
+   "he": "<b>של כובסין לא יגע בו.</b> ועל כרחך לומר הטעם מפני שהוא כקרקע דליכא למימר הטעם מפני שהוא צורך חול כדפרישית במתני' במכבש של בעלי בתים דלמה אסרו הפתיחה אף על גב דדמי לסתירה הא אין סתירה בכלים אלא ודאי שעשאוהו כקרקע:",
+   "h": "cd552046",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>[That] of launderers, he should not touch it.</b> – And perforce you must say the reason is because it is like the ground; for one cannot say the reason is because it is a need of a weekday, as I explained in the Mishnah regarding the press of householders. For why did they forbid opening [it]? Even though it is similar to demolishing, there is no demolishing with vessels. Rather, certainly they made it like the ground.",
+   "note": ""
+  },
+  "20:5:3:10": {
+   "he": "הדרן עלך פרק תולין",
+   "h": "d7d22efa",
+   "temple": "",
+   "note_required": false,
+   "en": "We have finished the chapter \"One may hang.\"",
+   "note": ""
+  }
+ },
+ "review": {}
+}

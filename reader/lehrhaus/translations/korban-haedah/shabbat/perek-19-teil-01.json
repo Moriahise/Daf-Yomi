@@ -1,0 +1,972 @@
+{
+ "work": "korban-haedah",
+ "masechet": "shabbat",
+ "perek": 19,
+ "teil": 1,
+ "template": {
+  "stand": "a05abd7a",
+  "created": "2026-12-29",
+  "halakhot": [
+   "19:1",
+   "19:2"
+  ],
+  "comments": 118,
+  "temple_notes": 7,
+  "temple_intros": 0
+ },
+ "translator": "Claude (Anthropic), AI-assisted translation",
+ "date": "2026-12-29",
+ "source": {
+  "title": "Korban HaEdah on Jerusalem Talmud Shabbat",
+  "version": "Piotrków, 1898-1900",
+  "license": "Public Domain"
+ },
+ "halakhot": {},
+ "comments": {
+  "19:1:1:1": {
+   "he": "מתני' <b>איזמל.</b> למול את התינוק וקאי אמתני' דפרקין דלעיל דסליק מיניה וכל צרכי מילה עושין בשבת:",
+   "h": "5daea31d",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Mishnah: <b>Scalpel.</b> – To circumcise the child. And it refers to the Mishnah of our previous chapter, with which it concluded: \"and all the needs of circumcision one does on Shabbat.\"",
+   "note": ""
+  },
+  "19:1:1:2": {
+   "he": "<b>מגולה.</b> בפני הכל ומשום חיבוב מצוה צריך לגלויי:",
+   "h": "46094e3a",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Uncovered.</b> – Before everyone; and because of the love of the commandment one must reveal [it].",
+   "note": ""
+  },
+  "19:1:1:3": {
+   "he": "<b>ובסכנה.</b> שגזרו העכו\"ם על המילה:",
+   "h": "50cce874",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And in danger.</b> – When the idolaters decreed against circumcision.",
+   "note": ""
+  },
+  "19:1:1:4": {
+   "he": "<b>מכסהו.</b> כדי שלא ירגישו:",
+   "h": "0f47c2ca",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He covers it.</b> – So that they should not notice.",
+   "note": ""
+  },
+  "19:1:1:5": {
+   "he": "<b>ע\"פ עדים.</b> שיעידו שאיזמל של מצוה הוא מביא ולא יחשדוהו שמביא כלים אחרים תחת כנפיו אבל שלא בשעת הסכנה לא שרינן בעדים משום חיבובי מצוה:",
+   "h": "17bd7f48",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>In the presence of witnesses.</b> – Who testify that he is bringing a scalpel of a commandment, and they should not suspect him of bringing other vessels under his garments. But not at a time of danger, we do not permit [it] with witnesses, because of the love of the commandment.",
+   "note": ""
+  },
+  "19:1:1:6": {
+   "he": "<b>לעשות ברזל.</b> לצורך האיזמל:",
+   "h": "9b68d2d5",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>To make iron.</b> – For the need of the scalpel.",
+   "note": ""
+  },
+  "19:1:1:7": {
+   "he": "<b>כלל אר\"ע וכו'.</b> נחלק על ר\"א במכשירי מצוה שאין דוחין הואיל ואפשר לעשות מע\"ש:",
+   "h": "168c9ef3",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>A principle said Rabbi Akiva, etc.</b> – He disagrees with Rabbi Eliezer regarding the preparations of a commandment, that they do not override, since it is possible to do [them] on the eve of Shabbat.",
+   "note": ""
+  },
+  "19:1:1:8": {
+   "he": "<b>מילה עצמה שאי אפשר לעשותה מע\"ש.</b> דזמנה ביום השמיני דוחה את השבת:",
+   "h": "10f34be2",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Circumcision itself, which cannot be done on the eve of Shabbat.</b> – For its time is on the eighth day: it overrides Shabbat.",
+   "note": ""
+  },
+  "19:1:2:1": {
+   "he": "גמ' <b>הוינן סברין מימר.</b> סלקא אדעתין לומר דבכל מכשירי מצוה פליג ר\"א וסובר דדוחין שבת:",
+   "h": "f6d2366e",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "Gemara: <b>We used to think to say.</b> – It occurred to us to say that Rabbi Eliezer disagrees regarding all preparations of a commandment and holds that they override Shabbat.",
+   "note": ""
+  },
+  "19:1:2:2": {
+   "he": "<b>ממה שצריך ר\"א לדרוש גז\"ש דביכורים ביכורים.</b> דכתיב בשתי הלחם ביכורים ובעומר ביכורים לגז\"ש דשתי הלחם דוחין שבת:",
+   "h": "49f7f627",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>From what Rabbi Eliezer needs to expound the <i>gezerah shavah</i> of \"first fruits\" [and] \"first fruits\".</b> – For it is written regarding the two loaves \"first fruits,\" and regarding the Omer \"first fruits,\" for a <i>gezerah shavah</i> that the two loaves override Shabbat.",
+   "note": "The Omer of new barley was offered on the 16th of Nisan, and the two loaves of new wheat at Shavuot. Both are called \"first fruits\" (Leviticus 2:14; 23:17). The reaping of the Omer was carried out with great ceremony on the night after the first day of Passover, even when it fell on Shabbat (Mishnah Menachot 10:3). Rabbi Eliezer links the two loaves to the Omer by the shared word, so that their preparation too overrides Shabbat. That he needs this derivation shows that he did not simply apply his principle to every commandment."
+  },
+  "19:1:2:3": {
+   "he": "<b>הדא אמרה וכו'.</b> ש\"מ דלאו בכל מכשירי מצוה פליג ר\"א ואפילו באותן שדוחין הן עצמן אין מכשיריהן דוחין שבת חוץ ממילה דאל\"כ גז\"ש למה לי:",
+   "h": "20479df4",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>This says, etc.</b> – Learn from it that Rabbi Eliezer does not disagree regarding all preparations of a commandment; and even with those that themselves override, their preparations do not override Shabbat, except for circumcision. For if not so, why do I need the <i>gezerah shavah</i>?",
+   "note": ""
+  },
+  "19:1:2:4": {
+   "he": "<b>ופריך ולמה צריך ר\"א לדרוש גז\"ש דביכורין ביכורין.</b> הא עיקר מצותה ודאי דדחי שבת דמ\"ש שתי הלחם מכל קרבנות ציבור הקבועים להם זמן דדוחין שבת:",
+   "h": "1864ba08",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>And he objects: and why does Rabbi Eliezer need to expound the <i>gezerah shavah</i> of \"first fruits\" [and] \"first fruits\"?</b> – The essence of its commandment certainly overrides Shabbat; for what is different about the two loaves from all public offerings that have a fixed time, which override Shabbat?",
+   "note": "All public offerings with a fixed time, such as the daily offerings, the additional offerings of Shabbat and the festival offerings, were brought in the Temple even on Shabbat (Bavli Pesaḥim 66a). The two loaves of Shavuot belonged to this group. So offering them on Shabbat needed no special proof. The Gemara asks what the <i>gezerah shavah</i> adds. The answer is that it extends the permission to the preparations, the grinding and baking, which were done in the Temple before the offering."
+  },
+  "19:1:2:5": {
+   "he": "<b>אלא ע\"י שעיקר דוחה שבת.</b> בלא גז\"ש וכי אתי גז\"ש לרבות מכשירין כגון שלא נאפו מע\"ש שאופין אותו בשבת אע\"ג דמלאכה דאורייתא היא מכשיריה דוחין את השבת אבל מכשירי מצות שהן שבות לד\"ה דוחין את השבת:",
+   "h": "0e2f0d4c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>But because the essence overrides Shabbat.</b> – Without the <i>gezerah shavah</i>; and when the <i>gezerah shavah</i> comes, [it is] to include the preparations: such as that they were not baked on the eve of Shabbat, that one bakes it on Shabbat. Even though it is a labor of Torah law, its preparations override Shabbat. But preparations of commandments that are a rabbinic rest override Shabbat according to everyone.",
+   "note": ""
+  },
+  "19:1:2:6": {
+   "he": "<b>לולב ומכשיריו דוחה את השבת.</b> אע\"ג דליכא קרא ש\"מ דלכל א\"ר אליעזר דמכשירין דוחין את השבת דאל\"כ לולב מנ\"ל שמכשיריו דוחין את השבת:",
+   "h": "49e647d0",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>The <i>lulav</i> and its preparations override Shabbat.</b> – Even though there is no verse; learn from it that Rabbi Eliezer said for everything that preparations override Shabbat. For if not so, from where does he [know] about the <i>lulav</i> that its preparations override Shabbat?",
+   "note": ""
+  },
+  "19:1:2:7": {
+   "he": "<b>ומשני להביאו מראש הדקל.</b> הא דמתיר מכשירי לולב היינו דוקא באיסורי דרבנן כגון להביא מראש הדקל דאינו אלא איסור שבות אבל באיסור דאורייתא לא:",
+   "h": "b5ee8cbc",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And he answers: to bring it from the top of the palm.</b> – What he permits with the preparations of the <i>lulav</i> is specifically with rabbinic prohibitions, such as to bring [it] from the top of the palm, which is only a prohibition of a rabbinic rest; but with a Torah prohibition, no.",
+   "note": ""
+  },
+  "19:1:2:8": {
+   "he": "<b>ומשני להביאו מחוץ לתחום.</b> הוא דדוחה שופר את השבת אבל באיסור דאורייתא לא:",
+   "h": "6de407d3",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And he answers: to bring it from outside the Shabbat boundary.</b> – That is what the shofar overrides Shabbat for; but with a Torah prohibition, no.",
+   "note": ""
+  },
+  "19:1:2:9": {
+   "he": "<b>ותני כן.</b> ותניא נמי הכי דאיסור דאורייתא אינו דוחה:",
+   "h": "be60c35b",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And it is taught so.</b> – And it is also taught so, that a Torah prohibition does not override.",
+   "note": ""
+  },
+  "19:1:2:10": {
+   "he": "<b>אין מגרדין.</b> השופר מבחוץ:",
+   "h": "c0e104fc",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>One does not scrape.</b> – The shofar on the outside.",
+   "note": ""
+  },
+  "19:1:2:11": {
+   "he": "<b>ולא מגרדין.</b> מבפנים:",
+   "h": "20bea35d",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And one does not plane.</b> – On the inside.",
+   "note": ""
+  },
+  "19:1:2:12": {
+   "he": "<b>ולא מפרכין.</b> העוקצין היוצאין ממנו:",
+   "h": "686bdb5b",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And one does not trim.</b> – The protrusions that come out of it.",
+   "note": ""
+  },
+  "19:1:2:13": {
+   "he": "<b>א\"ר יונה סלקה מתניתין.</b> ליתא למתני' דמשמע דהלכה כר\"ע דהא ר' הורה כר\"א ל\"א סלקה למתניתין דתני בה דר\"א יליף מגז\"ש דשתי הלחם מכשיריו דוחין את השבת דהא תני בשם ר\"ח דאף לולב מכשיריו דוחין את השבת אפי' במלאכה דאורייתא ולפ\"ז צ\"ל דגרסי' בברייתא דתני בשם ר\"א דמכשירי לולב דוחין שבת אפילו במלאכה ממש א\"נ כיון דתני כן בשם ר\"א דייק דאפי' במלאכה דאורייתא קאמר דאי בשבותי' אפי' רבנן מודו:",
+   "h": "36755874",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Yonah said: the Mishnah comes out.</b> – The Mishnah does not stand, which implies that the law is like Rabbi Akiva; for Rabbi ruled like Rabbi Eliezer. Another version: the Mishnah comes out, which teaches that Rabbi Eliezer learns from the <i>gezerah shavah</i> of the two loaves that its preparations override Shabbat; for it is taught in the name of Rabbi Ḥiyya that also [with] the <i>lulav</i> its preparations override Shabbat, even with a labor of Torah law. And according to this we must say that we read in the baraita that is taught in the name of Rabbi Eliezer that the preparations of the <i>lulav</i> override Shabbat even with an actual labor. Alternatively, since it is taught so in the name of Rabbi Eliezer, he infers that he says even with a labor of Torah law; for if with rabbinic rests, even the Rabbis agree.",
+   "note": ""
+  },
+  "19:1:2:14": {
+   "he": "<b>חבורה היתה מקשה.</b> כלומר קשיא להו לבני הישיבה:",
+   "h": "58c65d79",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>The group found it difficult.</b> – That is, it was difficult for the members of the academy.",
+   "note": ""
+  },
+  "19:1:2:15": {
+   "he": "<b>ומשני א\"ר הושעיא וכו'.</b> לא כך הוה מעשה שהורה ר' כר\"א:",
+   "h": "383de345",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And he answers: Rabbi Hoshaya said, etc.</b> – The incident was not so, that Rabbi ruled like Rabbi Eliezer.",
+   "note": ""
+  },
+  "19:1:2:16": {
+   "he": "<b>ר\"י הגוזר.</b> המל את התינוקות:",
+   "h": "956f75b7",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Yehuda the circumciser.</b> – Who circumcises the children.",
+   "note": ""
+  },
+  "19:1:2:17": {
+   "he": "<b>במבוי שאינו מפולש.</b> הוה המעשה אלא שלא נשתתפו והתיר רבי להביא מבית למבוי וסברוהו דכר\"א פסק רבי וליתא דלית כאן איסור כלל:",
+   "h": "9d60d391",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>In an alley that is not open through.</b> – The incident was; only that they did not join in a partnership, and Rabbi permitted bringing [it] from the house to the alley. And they thought that Rabbi ruled like Rabbi Eliezer; and it is not so, for there is no prohibition here at all.",
+   "note": ""
+  },
+  "19:1:2:18": {
+   "he": "<b>ופריך כהדא תנינן וכו'.</b> וכי לא תנינן בכזה שאסו' לטלטל ואיך התיר רבי אם לא דכר\"א ס\"ל:",
+   "h": "c541354c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And he objects: like this we learned, etc.</b> – And did we not learn in such a case that it is forbidden to move [it]? And how did Rabbi permit [it], unless he holds like Rabbi Eliezer?",
+   "note": ""
+  },
+  "19:1:2:19": {
+   "he": "<b>קיימתיה.</b> הא דהתיר רבי בתינוק ובאיזמל ששבתו במבוי עצמה ולא בבית שבמבוי ולכך התיר רבי לטלטלו:",
+   "h": "9f84edce",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>I established it.</b> – That what Rabbi permitted was with the child and the scalpel that rested in the alley itself, and not in a house in the alley; and therefore Rabbi permitted moving it.",
+   "note": ""
+  },
+  "19:1:2:20": {
+   "he": "<b>ופריך ואינו אסור לטלטלו.</b> אפי' במבוי עצמה מצד זה לצד זה כיון שלא נשתתפו:",
+   "h": "6720be27",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And he objects: and is it not forbidden to move it?</b> – Even in the alley itself, from this side to that side, since they did not join in a partnership.",
+   "note": ""
+  },
+  "19:1:3:1": {
+   "he": "<b>כמה דאתמר.</b> כמו שאתה אומר בכלים ששבתו בחצר אף על גב דלא עירבו הבתים שבחצר יחד ואסור להוציא מבתים לחצר ומחצר לבתים אפילו הכי מטלטלין הכלים ששבתו בחצר בכל החצר:",
+   "h": "cacbfec5",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>As it was said.</b> – Just as you say with vessels that rested in the courtyard: even though the houses in the courtyard did not make an <i>eruv</i> together, and it is forbidden to take out from houses to the courtyard and from the courtyard to houses, even so the vessels that rested in the courtyard are moved in the whole courtyard.",
+   "note": ""
+  },
+  "19:1:3:2": {
+   "he": "<b>ודכוותה וכו'.</b> ובעו מיניה מי אמרינן כמו כן בכלים ששבתו במבוי שמטלטלין בכל המבוי או דלמא שאני חצר דיש לו ד' מחיצות משא\"כ במבוי:",
+   "h": "bf190a86",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And likewise, etc.</b> – And they asked him: do we say likewise with vessels that rested in an alley, that one moves [them] in the whole alley? Or perhaps a courtyard is different, for it has four partitions, which is not so with an alley.",
+   "note": ""
+  },
+  "19:1:3:3": {
+   "he": "<b>בשבת שאלון ליה.</b> אינהו שאלו מר' יוסה כשהיו עסוקין במסכת שבת ולא השיב להם:",
+   "h": "3cf099f3",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>On Shabbat they asked him.</b> – They asked Rabbi Yosa when they were occupied with tractate Shabbat, and he did not answer them.",
+   "note": ""
+  },
+  "19:1:3:4": {
+   "he": "<b>דלא הוה וכו'.</b> שלא היה ר' יוסי משיב על כל דבר אלא במקומו הראוי לו ושאלה זו מקומה בעירובין:",
+   "h": "18209e39",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>For he was not, etc.</b> – For Rabbi Yose did not answer about every matter except in its proper place; and this question has its place in Eruvin.",
+   "note": ""
+  },
+  "19:1:3:5": {
+   "he": "<b>כד אתו.</b> ללמוד מס' עירובין:",
+   "h": "d4f346f8",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>When they came.</b> – To learn tractate Eruvin.",
+   "note": ""
+  },
+  "19:1:3:6": {
+   "he": "ה\"ג אמר לון וכו' בכל המבוי רב אמר וכו' וכ\"ה בעירובין:",
+   "h": "de724256",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "So we read: \"He said to them, etc., in the whole alley. Rav said,\" etc.; and so it is in Eruvin.",
+   "note": ""
+  },
+  "19:1:3:7": {
+   "he": "<b>אין מטלטלין.</b> כלים ששבתו במבוי שלא נשתתפו אלא בד' אמות:",
+   "h": "89537059",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>One does not move.</b> – Vessels that rested in an alley in which they did not join in a partnership, except within four cubits.",
+   "note": ""
+  },
+  "19:1:3:8": {
+   "he": "<b>רב כדעתיה.</b> רב לשיטתו. ור\"י לשיטתו:",
+   "h": "65dcb127",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rav according to his view.</b> – Rav according to his reasoning, and Rabbi Yoḥanan according to his reasoning.",
+   "note": ""
+  },
+  "19:1:3:9": {
+   "he": "<b>ר\"י.</b> שהוא אומר דקורה לבד מתרת המבוי אפי' בלא שיתוף לכך קאר\"י דכלים ששבתו במבוי מטלטלין בכל המבוי:",
+   "h": "ec88441f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rabbi Yoḥanan.</b> – Who says that a beam alone permits the alley even without a partnership; therefore Rabbi Yoḥanan says that vessels that rested in the alley are moved in the whole alley.",
+   "note": ""
+  },
+  "19:1:3:10": {
+   "he": "<b>לאיזה דבר משתתפין במבוי.</b> דהא בלא\"ה מותרין לטלטל בכל המבוי:",
+   "h": "3abed6bc",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>For what thing does one join in a partnership in the alley?</b> – For without this they are permitted to be moved in the whole alley.",
+   "note": ""
+  },
+  "19:1:3:11": {
+   "he": "<b>כדי לעשות כל הרשויות אחת.</b> שיהא מותר לטלטל במבוי ואף מן הכלים ששבתו בבית:",
+   "h": "35ca03c4",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>In order to make all the domains one.</b> – That it should be permitted to move in the alley even the vessels that rested in the house.",
+   "note": ""
+  },
+  "19:1:4:1": {
+   "he": "<b>עושה לה חולה.</b> שורות של בני אדם ומביאה דרך רה\"ר דבני אדם כמחיצה דמיין:",
+   "h": "d266c8ad",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He makes a circle for it.</b> – Rows of people, and brings it by way of the public domain; for people are like a partition.",
+   "note": ""
+  },
+  "19:1:4:2": {
+   "he": "<b>הוה ליה עובדא.</b> בא מעשה לידו ושכחו ולא הביאו איזמל של מילה:",
+   "h": "9d3b3625",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He had an incident.</b> – An incident came to his hand, and they forgot and did not bring a scalpel of circumcision.",
+   "note": ""
+  },
+  "19:1:4:3": {
+   "he": "<b>שרא.</b> ליה למיעבד חולה ופריך ולא כן תני וכו' שמא יאסר. ומותר לו להחמיר על עצמו ולמה איקפד רבי סימון:",
+   "h": "fe15ddba",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He permitted.</b> – Him to make a circle. And he objects: but is it not taught, etc., lest he forbid? And it is permitted to him to be stringent with himself; and why was Rabbi Simon angry?",
+   "note": ""
+  },
+  "19:1:4:4": {
+   "he": "<b>הכין הוה עובדא.</b> מתחלה שאל לרבי אמי ואסר ואח\"כ שאל לרבי סימון:",
+   "h": "9a6f463d",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>So was the incident.</b> – At first he asked Rabbi Ammi and he forbade [it], and afterwards he asked Rabbi Simon.",
+   "note": ""
+  },
+  "19:1:4:5": {
+   "he": "<b>ואיקפד רבי אמי.</b> דאסור לשאול:",
+   "h": "454e74d4",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And Rabbi Ammi was angry.</b> – For it is forbidden to ask.",
+   "note": ""
+  },
+  "19:1:4:6": {
+   "he": "<b>שמא יתיר.</b> כיון דלא ידע דחכם אחר אוסרו וקי\"ל חכם שאסר אין חבירו רשאי להתיר:",
+   "h": "5688849c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Lest he permit.</b> – Since he does not know that another sage forbade it; and we hold that [if] a sage forbade, his fellow is not permitted to permit.",
+   "note": ""
+  },
+  "19:1:4:7": {
+   "he": "<b>אנשון.</b> שכחו מפתחות של בית המדרש הגדול להביאן מע\"ש לבית שבחצר בה\"מ:",
+   "h": "26049d6e",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>They forgot.</b> – They forgot the keys of the great study house, to bring them on the eve of Shabbat to the house that is in the courtyard of the study house.",
+   "note": ""
+  },
+  "19:1:4:8": {
+   "he": "<b>אתון ושאלון ליה.</b> לרבי ירמיה:",
+   "h": "63fd1333",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>They came and asked him.</b> – Rabbi Yirmeyah.",
+   "note": ""
+  },
+  "19:1:4:9": {
+   "he": "<b>א\"ל.</b> כשתראו שהרבה בני אדם עוברים תעשו אותן שורה ותוכלו להביא המפתחות לשם:",
+   "h": "91f56258",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He said to them.</b> – When you see that many people are passing, make them a row, and you will be able to bring the keys there.",
+   "note": ""
+  },
+  "19:1:5:1": {
+   "he": "<b>חייליה דר\"י.</b> ראייתו של ר\"י דהתיר לעשות חולה לדעת בני אדם העומדים שם מהא:",
+   "h": "4aa9d498",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>The strength of Rabbi Yirmeyah.</b> – The proof of Rabbi Yirmeyah, that he permitted to make a circle with the knowledge of the people standing there, from this:",
+   "note": ""
+  },
+  "19:1:5:2": {
+   "he": "<b>בין לדעת.</b> שיודעים העומדים שם שהעמידום כדי שיעשו מחיצה:",
+   "h": "d072e8ae",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Whether knowingly.</b> – That those standing there know that they set them up in order to make a partition:",
+   "note": ""
+  },
+  "19:1:5:3": {
+   "he": "<b>הרי זה חולה.</b> ומטלטלין על ידה:",
+   "h": "88c60f98",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>This is a circle.</b> – And one moves [things] by means of it.",
+   "note": ""
+  },
+  "19:1:6:1": {
+   "he": "<b>דרך מנעלין.</b> דרך מקומות הנעולים בלילה:",
+   "h": "d07245a8",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>By way of locked [places].</b> – By way of places that are locked at night.",
+   "note": ""
+  },
+  "19:1:6:2": {
+   "he": "<b>הוה ליה עובדא.</b> היה מעשה לימול אצל רב ששעה בנו ושכחו ולא הביאו איזמל מע\"ש:",
+   "h": "233dac6c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He had an incident.</b> – There was an incident of circumcising at the house of Rav, whose son was Sha'sha, and they forgot and did not bring a scalpel on the eve of Shabbat.",
+   "note": ""
+  },
+  "19:1:6:3": {
+   "he": "<b>מישחוק קונדיטין.</b> לשחוק בשמי' ליתנן בתוך היין לא שכחת' ולהביא הסכין למצוה שכחתם:",
+   "h": "56beebcb",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>To grind <i>conditon</i>.</b> – To grind spices to put into the wine you did not forget; and to bring the knife for the commandment you forgot?",
+   "note": ""
+  },
+  "19:1:7:1": {
+   "he": "<b>אף הוא אינו מוציא לעשות חולה.</b> בתמיה וכי אינו יכול למצוא אנשים לעשות חולה כדי להביא הסכין שר\"א מתיר לעשות איסור דאוריי' אלא ודאי דאף חולה אסור לעשות לדעת הלכך מתיר ר\"א להביאו מגולה ל\"א ה\"פ דדייק ממתניתין דאסור לעשות חולה דאל\"כ למה מתיר רבי אליעזר להביאו מגולה ומשני שאם אומר וכו' דממתני' ליכא למידק שאף שאתה מתיר לו לעשות חולה מ\"מ איצטריך לאשמועי' דמותר להביאו מגולה דלפעמים אינו מוציא לעשות חולה מה לעשות לעם:",
+   "h": "779a6196",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He too does not find [how] to make a circle.</b> – In wonder: can he not find people to make a circle in order to bring the knife, that Rabbi Eliezer permits doing a Torah prohibition? Rather, certainly even a circle it is forbidden to make knowingly; therefore Rabbi Eliezer permits bringing it uncovered. Another version: this is the explanation: that he infers from the Mishnah that it is forbidden to make a circle; for if not so, why does Rabbi Eliezer permit bringing it uncovered? And he answers: that if you say, etc. For from the Mishnah there is nothing to infer; for even though you permit him to make a circle, nevertheless it was necessary to teach us that it is permitted to bring it uncovered, for sometimes he does not find [how] to make a circle. \"What shall the people do?\"",
+   "note": ""
+  },
+  "19:1:8:1": {
+   "he": "<b>שלא הביאו סכיניהם.</b> לשחוט את הפסח בע\"פ שחל להיות בשבת אם מותרים להניחו על גבי טלה שהוא מחמר כלאחר יד שאין דרך טלה לשאת משא ושרי מדאורייתא ובמקום מצוה דמעכב עשיית הפסח דחינן שבות זה או לא דחינן:",
+   "h": "527743de",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>That they did not bring their knives.</b> – To slaughter the Passover offering on the eve of Passover that fell on Shabbat: whether they are permitted to put it on a lamb, which is driving [an animal] in an unusual way, for it is not the way of a lamb to carry a load, and it is permitted by Torah law; and in a place of commandment, which would prevent the making of the Passover offering, do we override this rabbinic rest or do we not override?",
+   "note": "The Passover offering had to be slaughtered in the Temple court on the afternoon of the 14th of Nisan, even on Shabbat (Mishnah Pesaḥim 6:1). The slaughtering knives, however, could not be carried through the streets on Shabbat. The question is whether making a lamb carry the knife is allowed. By Torah law it is only \"driving in an unusual way\", and the rabbinic restriction might give way before the commandment of the Passover offering. Hillel's answer, \"leave it to Israel\", relied on the people's own custom."
+  },
+  "19:1:8:2": {
+   "he": "<b>בני נביאים הן.</b> והן מעצמן יעשו כפי הדין:",
+   "h": "73a41061",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>They are the sons of prophets.</b> – And they will do according to the law by themselves.",
+   "note": ""
+  },
+  "19:1:8:3": {
+   "he": "<b>תוחבו בגיזתו.</b> דהיינו בצמרו תחבו הסכין וגדי שחין לו צמר תחבו לו בין קרניו ואין זה משאוי שנאמר שעובר על שביתת בהמתו דלאו אורחי' לשאת בכה\"ג:",
+   "h": "5b7f2f24",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He sticks it in its fleece.</b> – That is, he stuck the knife in its wool; and a kid, which has no wool, he stuck it for it between its horns. And this is not a load that we should say he transgresses the resting of his animal; for it is not its way to carry in such a manner.",
+   "note": "On the following day the people came to the Temple with their Passover animals and the knives fixed in their fleece or between their horns. So each animal brought the knife for its own slaughter into the court. Hillel saw this and remembered that he had heard this very practice from his teachers. In this way the Passover sacrifice in the Mikdash could take place on Shabbat without anyone carrying a knife through the streets of Jerusalem."
+  },
+  "19:1:8:4": {
+   "he": "<b>נזכר הלכה.</b> שכך שמע מרבותיו שמותר לעשות כן:",
+   "h": "be26e9a3",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He remembered the law.</b> – That so he had heard from his teachers, that it is permitted to do so.",
+   "note": ""
+  },
+  "19:1:9:1": {
+   "he": "<b>שאין לה בית אב.</b> כלומר שלא קיבלה מרבותיו אינה תורה ואין לסמוך עליה לכן אמר שכך קיבלה מרבותיו ל\"א כל תורה שאין לה עניין ודוגמא ממקום אחר אע\"פ שהוא הל\"מ קרוב להשתכח ולהכי אע\"פ שהיה הדבר קבלה ביד הלל אפ\"ה היה דורש מהיקש וגזרה שוה והראשון נ\"ל:",
+   "h": "a78ba2a2",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>That has no \"house of the father\".</b> – That is, that he did not receive it from his teachers: it is not Torah, and one should not rely on it. Therefore he said that so he received it from his teachers. Another version: any Torah that has no subject and example from another place, even though it is a law [given] to Moses at Sinai, is close to being forgotten; and therefore, even though the matter was a tradition in the hand of Hillel, even so he expounded from a <i>heqqesh</i> and a <i>gezerah shavah</i>. And the first seems [right] to me.",
+   "note": ""
+  },
+  "19:1:9:2": {
+   "he": "<b>תמן תנינן.</b> בפרה פ\"ב:",
+   "h": "a3c6a10b",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>There we learned.</b> – In Parah, chapter two.",
+   "note": ""
+  },
+  "19:1:9:3": {
+   "he": "<b>רכב עליה.</b> על הפרה:",
+   "h": "5166649c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He rode on it.</b> – On the heifer.",
+   "note": ""
+  },
+  "19:1:9:4": {
+   "he": "<b>עבר בה נהר.</b> אחז בזנב' ונסתייע בה כשעבר את הנהר:",
+   "h": "c14a6462",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He crossed a river with it.</b> – He held its tail and was helped by it when he crossed the river.",
+   "note": ""
+  },
+  "19:1:9:5": {
+   "he": "<b>קיפל עליה את המוסרה.</b> האבל שקושר אותה בו קפלו ונתנו על גופה:",
+   "h": "2ea59daa",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>He folded the halter over it.</b> – The rope with which he ties it: he folded it and put it on its body.",
+   "note": ""
+  },
+  "19:1:9:6": {
+   "he": "<b>ה\"ג נתן טליתו עליה פסולה.</b> אבל קשרה במוסירה עשה לה סנדל בשביל שלא תחלוק פרש עליה מפני זבובים כשרה. וה\"פ שנאמר בפרה אשר לא עלה עליה עול ונאמר בעגלה ערופה אשר לא עובד בה אשר לא משכה בעול מה עול האמור בעגלה עשה שאר עבודה פסולה כעול אף עול האמור בפרה עשה שאר עבודה פסולה כעול אבל לצרכה כשרה דלא הוה דומיא דעול:",
+   "h": "4c27d34e",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>So we read: \"He put his cloak on it – it is disqualified. But [if] he tied it with a halter, made a sandal for it so that it should not slip, spread [it] over it because of the flies – it is fit.\"</b> – And this is the explanation: for it is said regarding the heifer, \"upon which no yoke has come\" (Numbers 19:2), and it is said regarding the broken-necked heifer, \"which has not been worked with, which has not drawn in a yoke\" (Deuteronomy 21:3). Just as [with] the yoke said regarding the heifer [<i>eglah</i>], He made other work disqualifying like the yoke, so too [with] the yoke said regarding the [red] heifer, He made other work disqualifying like the yoke. But for its own need it is fit, for it is not similar to a yoke.",
+   "note": "The red heifer had to be completely red, without blemish, and never yoked (Numbers 19:2). The Sages learn from the heifer whose neck is broken (Deuteronomy 21:3) that any kind of work, not only a yoke, disqualifies it. A cloak spread on the heifer for the owner's convenience disqualifies it. A sandal so that it does not slip, or a covering against flies, is done for its own sake and does not count as work. The heifer was then burned on the Mount of Olives, and its ash was used to purify those defiled by the dead so that they could enter the Mikdash."
+  },
+  "19:1:9:7": {
+   "he": "<b>הדא ילפא מההיא וכו'.</b> כלומר פרה ילפי' מפסח ופסח מפרה:",
+   "h": "b465dae8",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>This learns from that, etc.</b> – That is, the heifer we learn from the Passover offering, and the Passover offering from the heifer.",
+   "note": ""
+  },
+  "19:1:9:8": {
+   "he": "<b>הדא ילפ' מההיא.</b> פרה ילפי' מפסח שאם תלה בפרה סכין לשחוט בה (בפרה) כשרה ולא מיקרי עול דה\"ל לצרכה:",
+   "h": "9ca4ab7f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>This learns from that.</b> – The heifer we learn from the Passover offering: that if he hung on the heifer a knife to slaughter (the heifer) with it, it is fit and it is not called a yoke, for it is for its need.",
+   "note": ""
+  },
+  "19:1:9:9": {
+   "he": "<b>ההוא.</b> פסח ילפינן מפרה שכל עבודה שהיא לשם קדשים כמו פרש טליתו עליה דלא מיקרי עול בפרה ה\"ה דלא מיקרי עבודה בקדשי':",
+   "h": "c22beaea",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>That.</b> – The Passover offering we learn from the heifer: that any work that is for the sake of the holy things – like \"he spread his cloak over it,\" which is not called a yoke with the heifer – so too it is not called work with holy things.",
+   "note": ""
+  },
+  "19:1:9:10": {
+   "he": "<b>ופריך ויתיר להן ע\"י חולה.</b> היה לו להלל להתיר להן להביא הסכינים ע\"י חולה דהיינו ע\"י שורות בני אדם:",
+   "h": "0d14abc6",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And he objects: and let him permit them by means of a circle.</b> – Hillel should have permitted them to bring the knives by means of a circle, that is, by means of rows of people.",
+   "note": ""
+  },
+  "19:1:9:11": {
+   "he": "<b>אלא כר' אמי.</b> דאסר לעיל חולה שנעשית לדעת וקשיא לרבי סימון:",
+   "h": "3b02e624",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Rather, like Rabbi Ammi.</b> – Who forbade above a circle that is made knowingly; and it is difficult for Rabbi Simon.",
+   "note": ""
+  },
+  "19:1:9:12": {
+   "he": "<b>ומשני ואפי' תימר כרבי סימון.</b> דמותר לעשות חולה אפילו לדעת והא דלא התיר להן הלל שאף דין זה שמותר לעשות חולה נעלם מהלל כשם שנעלם ממנו שמותר לתחוב בצמר ובין קרניו:",
+   "h": "7bb3190c",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And he answers: and even if you say like Rabbi Simon.</b> – That it is permitted to make a circle even knowingly; and the reason Hillel did not permit them [is] that this law too, that it is permitted to make a circle, was hidden from Hillel, just as it was hidden from him that it is permitted to stick [it] in the wool and between its horns.",
+   "note": ""
+  },
+  "19:1:9:13": {
+   "he": "<b>והלא אי אפשר וכו'.</b> והלא א\"א לב' שמיטו' שהן י\"ד שנה שלא יחול בהן ע\"פ בשבת וכיון שזמן קצר הוא איך נעלם ונשכח מכל ישראל דין זה דפסח דוחה שבת:",
+   "h": "01610631",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>But is it not impossible, etc.?</b> – But is it not impossible for two septennial cycles, which are fourteen years, that the eve of Passover should not fall on Shabbat in them? And since it is a short time, how was this law, that the Passover offering overrides Shabbat, hidden and forgotten from all Israel?",
+   "note": ""
+  },
+  "19:1:9:14": {
+   "he": "<b>ומשני כדי ליתן גדולה להלל.</b> שיודע מה שלא ידעו כולם ויהיה נשיא בישראל:",
+   "h": "f90dab1a",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And he answers: in order to give greatness to Hillel.</b> – That he knows what all of them did not know, and he should be Nasi in Israel.",
+   "note": ""
+  },
+  "19:1:10:1": {
+   "he": "<b>כך מכשירי שחיטה דוחין את השבת.</b> דסבירא ליה לרבי אליעזר מכשירי מצוה דוחין את השבת:",
+   "h": "d49483e6",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>So the preparations of slaughter override Shabbat.</b> – For Rabbi Eliezer holds that the preparations of a commandment override Shabbat.",
+   "note": ""
+  },
+  "19:1:10:2": {
+   "he": "<b>אימורי ציבור.</b> הקטר חלבים של קרבנות שבת יוכיח:",
+   "h": "331ba01f",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>The sacrificial parts of the public.</b> – The burning of the fats of the Shabbat offerings will prove [it].",
+   "note": "The <i>emurim</i> are the fats and inner organs of an offering burned on the outer altar (Leviticus 3:3–5; 4:8–10). The fats of the public Shabbat offerings, the daily and additional lambs, were burned on Shabbat itself. That burning could have been put off until the night after Shabbat, since the fats may be burned all night. Even so, it overrides Shabbat. From this Rabbi Eliezer argues that the preparations before the slaughter should override Shabbat too."
+  },
+  "19:1:10:3": {
+   "he": "<b>ה\"ג אימורי ציבור יוכיחו שיכול לעשותן במוצאי שבת.</b> וכ\"ה במס' פסחים:",
+   "h": "4167a308",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>So we read: \"The sacrificial parts of the public will prove [it], for he can do them at the end of Shabbat.\"</b> – And so it is in tractate Pesaḥim.",
+   "note": "The fats of the Shabbat offerings could have been burned after Shabbat, since burning on the altar was valid all night (Mishnah Berakhot 1:1). Nevertheless they were burned on Shabbat itself, as a commandment in its proper time (Mishnah Pesaḥim 6:1 lists \"the burning of fats\" among the acts that override Shabbat). Rabbi Eliezer concludes: if what could be postponed overrides Shabbat, then all the more so the preparations that cannot be postponed. Rabbi Akiva answers that the slaughter has already overridden Shabbat. The rest of the service only follows from it."
+  },
+  "19:1:10:4": {
+   "he": "ודוחין את השבת כדתנן במתני' ר\"פ אלו דברים דוחין את השבת וכו' הקטר חלבים:",
+   "h": "923e16e9",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "And they override Shabbat, as we learned in the Mishnah at the beginning of \"These things override Shabbat,\" etc.: \"the burning of fats.\"",
+   "note": ""
+  },
+  "19:1:10:5": {
+   "he": "<b>ה\"ג א\"ל מה למכשירי שחיטה וכו'.</b> וכ\"ה בפסחים:",
+   "h": "4b756c6f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>So we read: \"He said to him: what [comparison] to the preparations of slaughter,\" etc.</b> – And so it is in Pesaḥim.",
+   "note": ""
+  },
+  "19:1:10:6": {
+   "he": "<b>שכבר דחה שחיטה את השבת.</b> כמצוותה וכיון שכבר ניתן שבת לדחות לא גזרו אח\"כ על השבות הצריך:",
+   "h": "59b83c7f",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>For the slaughter has already overridden Shabbat.</b> – According to its commandment; and since Shabbat was already given to be overridden, they did not afterwards decree regarding the rabbinic rest that was needed.",
+   "note": ""
+  },
+  "19:1:10:7": {
+   "he": "<b>שמא ימצא הזבח פסול.</b> ולא יבא לשחוט:",
+   "h": "546ee4e4",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>Perhaps the sacrifice will be found unfit.</b> – And he will not come to slaughter.",
+   "note": ""
+  },
+  "19:1:11:1": {
+   "he": "<b>ופריך גבי תינוק מאי אית לך.</b> למה פליג ר\"ע גבי תינוק למה לא ידחו מכשירין את השבת דהא לא שייך גביה פסול ומשני שמא יחלה התינוק קודם שימול נמצא שחילל שבת בעשיית המכשירין ולא קיים המצוה:",
+   "h": "d0031294",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And he objects: regarding a child, what do you have?</b> – Why does Rabbi Akiva disagree regarding a child? Why should the preparations not override Shabbat? For \"unfit\" does not apply to him. And he answers: perhaps the child will become sick before he is circumcised; it turns out that he desecrated Shabbat by making the preparations and did not fulfil the commandment.",
+   "note": ""
+  },
+  "19:1:11:2": {
+   "he": "<b>התיבון.</b> הקשו לר\"ע דאמר כל המכשירין שאינו יכול לעשותן מע\"ש דוחין השבת אם נפל המזבח בשבת שלא היה יכול לבנותו מע\"ש שהרי שלם היה למה אינו דוחה השבת כלומר שיהא מותר לבנותו בשבת:",
+   "h": "39c912d6",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>They objected.</b> – They objected to Rabbi Akiva, who said that all preparations that cannot be done on the eve of Shabbat override Shabbat: if the altar fell on Shabbat, which he could not build on the eve of Shabbat, for it was whole – why does it not override Shabbat? That is, that it should be permitted to build it on Shabbat.",
+   "note": "The outer altar in the Temple court was a solid structure of stones, thirty-two cubits square at its base (Mishnah Middot 3:1). If it collapsed, no offering could be burned on it. The objection is that, by Rabbi Akiva's rule, rebuilding it on Shabbat should be allowed, since it was whole before Shabbat and could not have been built then. The answer is that the building of an altar in general can be done before Shabbat, so it does not override Shabbat. The Temple service then had to stop until after Shabbat."
+  },
+  "19:1:11:3": {
+   "he": "<b>ומשני מין מזבח וכו'.</b> הרי מצינו שבונין המזבח בע\"ש אם היה צריך לו הלכך אינו דוחה משא\"כ י\"ד שחל להיות בשבת א\"א להקדימו או לאחרו הלכך עושין אותו בי\"ט וכן מילה ביום השמיני:",
+   "h": "71ec0738",
+   "temple": "bezug",
+   "note_required": true,
+   "en": "<b>And he answers: the kind \"altar,\" etc.</b> – Behold, we find that one builds the altar on the eve of Shabbat if one needed it; therefore it does not override. Which is not so [with] the fourteenth that fell on Shabbat: it is impossible to bring it forward or to delay it; therefore one does it on the festival day; and likewise circumcision on the eighth day.",
+   "note": "The distinction is between acts that have a fixed day and acts that are needed on any day. The Passover offering belongs only to the afternoon of the 14th of Nisan, and circumcision only to the eighth day. Neither can be moved earlier or later, so both override Shabbat. Building or repairing the altar is not tied to any particular day. If it had to be done, it was done on a weekday. This principle of Rabbi Akiva shaped the whole order of what was permitted on Shabbat in the Temple."
+  },
+  "19:1:11:4": {
+   "he": "<b>ה\"ג הגע עצמך שחל שביעי שלו בי\"ד שחל להיות בשבת.</b> וה\"פ דקשיא ליה טמא מת שחל ז' שלו להיות בשבת שלא היה יכול להזות בע\"ש ואפ\"ה קאמר ר\"ע שאינו דוחה השבת:",
+   "h": "352a812e",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>So we read: \"Consider: if his seventh [day] fell on the fourteenth that fell on Shabbat.\"</b> – And this is the explanation: it is difficult for him: one impure by a corpse whose seventh [day] fell on Shabbat, who could not sprinkle on the eve of Shabbat; and even so Rabbi Akiva says that it does not override Shabbat.",
+   "note": ""
+  },
+  "19:1:11:5": {
+   "he": "<b>ומשני מין הזייה.</b> בשאר טמאים ראויה מאתמול משא\"כ בשחיטת פסח שזמנו קבוע ביום ההוא:",
+   "h": "a740bc61",
+   "temple": "bezug",
+   "note_required": false,
+   "en": "<b>And he answers: the kind \"sprinkling\".</b> – With other impure people it is fit from yesterday; which is not so with the slaughter of the Passover offering, whose time is fixed on that day.",
+   "note": ""
+  },
+  "19:2:1:1": {
+   "he": "מתני' <b>מוהלין.</b> חותך את הערלה:",
+   "h": "3b1ab310",
+   "temple": "",
+   "note_required": false,
+   "en": "Mishnah: <b>One circumcises.</b> – Cuts the foreskin.",
+   "note": ""
+  },
+  "19:2:1:2": {
+   "he": "<b>ופורעין.</b> פריעת העור המכסה ראש הגיד:",
+   "h": "9fcc8ec5",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And uncovers.</b> – The uncovering of the skin that covers the head of the organ.",
+   "note": ""
+  },
+  "19:2:1:3": {
+   "he": "<b>ומוצצין.</b> את הדם ואע\"ג דהיא עשיית חבורה שאין הדם ניתק מחיבורו אלא ע\"י המציצה:",
+   "h": "661e1d4b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And sucks.</b> – The blood; and even though it is making a wound, for the blood is not detached from its attachment except by means of sucking.",
+   "note": ""
+  },
+  "19:2:1:4": {
+   "he": "<b>אספלנית.</b> תחבושת:",
+   "h": "db87ad69",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Plaster.</b> – Dressing.",
+   "note": ""
+  },
+  "19:2:1:5": {
+   "he": "<b>לועס בשיניו.</b> דכמה דאפשר לשנויי משנינן:",
+   "h": "113d1498",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He chews with his teeth.</b> – For as much as it is possible to change, we change.",
+   "note": ""
+  },
+  "19:2:1:6": {
+   "he": "<b>לא טרף יין ושמן.</b> כך היו עושין והיא רפואה שמערבין וטורפין בקערה יין ושמן יחד כדרך שטורפין בצים בקערה:",
+   "h": "b08dc41c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He did not beat wine and oil.</b> – So they used to do, and it is a remedy: that they mix and beat in a bowl wine and oil together, in the way that they beat eggs in a bowl.",
+   "note": ""
+  },
+  "19:2:1:7": {
+   "he": "חלוק כעין כיס דחוק היו עושין ומלבישים את ראש הגיד עד העטרה וקושרים שם כדי שלא יחזור העור לכסות את הגיד:",
+   "h": "372e945f",
+   "temple": "",
+   "note_required": false,
+   "en": "A shirt: they used to make like a kind of narrow pouch and put it on the head of the organ up to the corona and tie it there, so that the skin should not return to cover the organ.",
+   "note": ""
+  },
+  "19:2:1:8": {
+   "he": "<b>לא התקין.</b> לא הזמין:",
+   "h": "94d1eca3",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He did not prepare.</b> – He did not make ready.",
+   "note": ""
+  },
+  "19:2:1:9": {
+   "he": "<b>כורך על אצבעו.</b> דרך מלבוש לשנותו מדרך הוצאה בחול:",
+   "h": "ba90ec09",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>He wraps it on his finger.</b> – In the way of wearing, to change it from the way of carrying out on a weekday.",
+   "note": ""
+  },
+  "19:2:2:1": {
+   "he": "גמ' <b>ואחת לציצים.</b> שנשתיירו שלא חתך כל הערלה:",
+   "h": "ea3eb42f",
+   "temple": "",
+   "note_required": false,
+   "en": "Gemara: <b>And one for the shreds.</b> – That remained, that he did not cut the whole foreskin.",
+   "note": ""
+  },
+  "19:2:2:2": {
+   "he": "<b>עד כדון כר\"ע.</b> הניחא לר\"ע שהוא אמר כל לשונות שהן כפולין במקרא לרבוי אתיין דרשינן שפיר מימול ציצין ופריעה:",
+   "h": "aaf0694b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So far, like Rabbi Akiva.</b> – It is well according to Rabbi Akiva, who says that all expressions that are doubled in Scripture come to include: we expound well from \"<i>yimmol</i>\" shreds and uncovering.",
+   "note": ""
+  },
+  "19:2:2:3": {
+   "he": "<b>ה\"ג כר\"י וכו' התורה דברה כדרכה וכו'.</b> אלא לר\"י שהוא אומר לשונות כפולין לא דרשינן דדברה תורה כלשון בני אדם:",
+   "h": "392d41ed",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"Like Rabbi Yishmael, etc.: the Torah spoke in its way,\" etc.</b> – But according to Rabbi Yishmael, who says that we do not expound doubled expressions, for the Torah spoke like the language of people:",
+   "note": ""
+  },
+  "19:2:2:4": {
+   "he": "<b>מנן ליה.</b> מנא ליה ציצין ופריעה דמעכבין המילה:",
+   "h": "035c7005",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From where does he [know]?</b> – From where does he [know] that shreds and uncovering invalidate the circumcision?",
+   "note": ""
+  },
+  "19:2:2:5": {
+   "he": "<b>למולות.</b> לשון רבים שני מילות:",
+   "h": "5d46b61f",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>\"Circumcisions\" (<i>la-mulot</i>).</b> – A plural expression: two circumcisions.",
+   "note": ""
+  },
+  "19:2:2:6": {
+   "he": "<b>שצריך להטיף ממנו דם ברית.</b> דדלמא ערלה כבוש' היא שהעור דבק בבשר וה\"פ דקרא המל מי שהוא כבר נימול ימול שנית:",
+   "h": "e2366d1e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That one must draw from him the blood of the covenant.</b> – For perhaps it is a suppressed foreskin, that the skin is attached to the flesh. And this is the explanation of the verse: \"<i>ha-mal</i>,\" one who is already circumcised, \"shall be circumcised\" a second time.",
+   "note": ""
+  },
+  "19:2:2:7": {
+   "he": "<b>מכאן לישראל ערל שלא ימול.</b> אחרים דה\"ק המל מי שהוא בעצמו נימול ימול לאחרים:",
+   "h": "55b030e7",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>From here, that an uncircumcised Israelite should not circumcise.</b> – Others; for this is what it says: \"<i>ha-mal</i>,\" one who himself is circumcised, \"shall circumcise\" others.",
+   "note": ""
+  },
+  "19:2:2:8": {
+   "he": "<b>ואצ\"ל עכו\"ם ערל.</b> שלא ימול אחרים:",
+   "h": "da30c49c",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And it is not necessary to say an uncircumcised idolater.</b> – That he should not circumcise others.",
+   "note": ""
+  },
+  "19:2:2:9": {
+   "he": "<b>כל שכיוצא בך.</b> שהם נימולים וישראלים הם ימולו אחרים:",
+   "h": "f86a9413",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Whoever is like you.</b> – Who are circumcised and are Israelites: they shall circumcise others.",
+   "note": ""
+  },
+  "19:2:3:1": {
+   "he": "<b>וכותי.</b> אע\"פ שהוא נימול:",
+   "h": "d62e057d",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And a Samaritan.</b> – Even though he is circumcised.",
+   "note": ""
+  },
+  "19:2:3:2": {
+   "he": "<b>לשם הר גריזים.</b> לשם דמות יונה הטמונה להם בראש הר גריזים לשם אותו דמות הם מוהלין:",
+   "h": "e7fb9924",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>For the sake of Mount Gerizim.</b> – For the sake of the image of a dove hidden for them on the top of Mount Gerizim; for the sake of that image they circumcise.",
+   "note": ""
+  },
+  "19:2:3:3": {
+   "he": "<b>עד שתצא נפשו.</b> של המוהל:",
+   "h": "74273226",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Until his soul departs.</b> – Of the circumciser.",
+   "note": ""
+  },
+  "19:2:4:1": {
+   "he": "<b>מפני הסכנה.</b> שלא יעשה כרות שפכה:",
+   "h": "bf17fa40",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Because of danger.</b> – That he should not make [him] one with a severed organ.",
+   "note": ""
+  },
+  "19:2:4:2": {
+   "he": "<b>בימי בן כוזיבא.</b> שמשכום עכו\"ם באונס בכרך ביתר וגברה יד בן כוזיבא ונצחם ומלך על ישראל שתי שנים ומחצה וחזרו ומלו בימיו:",
+   "h": "af51668e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>In the days of Ben Koziba.</b> – That the idolaters drew [their foreskins] by force in the city of Beitar; and the hand of Ben Koziba prevailed and defeated them, and he reigned over Israel two and a half years, and they circumcised again in his days.",
+   "note": ""
+  },
+  "19:2:4:3": {
+   "he": "<b>שצריך להטיף וכו'.</b> דחיישינן שמא ערלה כבושה היא:",
+   "h": "166d2844",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>That one must draw, etc.</b> – For we are concerned lest it is a suppressed foreskin.",
+   "note": ""
+  },
+  "19:2:4:4": {
+   "he": "<b>על שנתגייר מהול.</b> כגון ערבי מהול דליכא שום ספק ערלה:",
+   "h": "16407060",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>About one who converted circumcised.</b> – Such as a circumcised Arab, where there is no doubt of foreskin.",
+   "note": ""
+  },
+  "19:2:4:5": {
+   "he": "<b>הלכה כדברי תלמיד.</b> כרבי שמעון בן אלעזר אף על גב דרבי יהודה רבו פליג עליו בברייתא כדאיתא בבבלי בפרקין אתא עובדא וכו'. מעשה בא לפני רב בתינוק שנולד כשהוא מהול ושאלו מהו למול אותו בשבת:",
+   "h": "674f3e70",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The law is like the words of the student.</b> – Like Rabbi Shimon ben Elazar, even though Rabbi Yehuda his teacher disagrees with him in the baraita, as is in the Bavli in our chapter. \"An incident came,\" etc.: an incident came before Rav with a child who was born circumcised, and they asked him what is [the law] regarding circumcising him on Shabbat.",
+   "note": ""
+  },
+  "19:2:4:6": {
+   "he": "<b>ומר.</b> ואמר מהא דתני מפני שהיא ערלה כבושה ולא תני חיישי' שהיא ערלה כבוש' משמע דודאי ערל הוא הלכך מחללין עליו את השבת דמילה ודאי בזמנה דוחה את השבת:",
+   "h": "e4eb7b6a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he said.</b> – And he said: from what is taught, \"because it is a suppressed foreskin,\" and it does not teach \"we are concerned that it is a suppressed foreskin,\" it implies that he is certainly uncircumcised; therefore one desecrates Shabbat for him, for certain circumcision in its time overrides Shabbat.",
+   "note": ""
+  },
+  "19:2:4:7": {
+   "he": "<b>אין דוחין עליו את השבת.</b> דספק ערל הוא ולפיכך צריך להטיף ממנו דם ברית:",
+   "h": "92a01bdb",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>One does not override Shabbat for him.</b> – For he is doubtfully uncircumcised; and therefore one must draw from him the blood of the covenant.",
+   "note": ""
+  },
+  "19:2:4:8": {
+   "he": "<b>ה\"ג אתייליד ליה חד בר כי ממסמים ביה וכו'.</b> וה\"פ נולד לו בן כשהוא מהול וכשהתחיל למשמש בו להטיף ממנו דם ברית מת תחת ידו:",
+   "h": "4bc2fb69",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>So we read: \"A son like this was born to him; he was feeling him,\" etc.</b> – And this is the explanation: a son was born to him circumcised, and when he began to feel him to draw from him the blood of the covenant, he died under his hand.",
+   "note": ""
+  },
+  "19:2:4:9": {
+   "he": "<b>אמר רבי אבין.</b> לא כך היה המעשה אלא שנעשה פצוע דכא מחמת הטפת דם ברית:",
+   "h": "ed6acd6a",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>Rabbi Avin said.</b> – The incident was not so; but that he became one with crushed [organs] because of the drawing of the blood of the covenant.",
+   "note": ""
+  },
+  "19:2:4:10": {
+   "he": "<b>ונתענה.</b> רב אדא עליו כדי שימות כיון שפסול לבא בקהל:",
+   "h": "58d5b671",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>And he fasted.</b> – Rav Adda for him, that he should die, since he is unfit to enter the congregation.",
+   "note": ""
+  },
+  "19:2:4:11": {
+   "he": "<b>רבנן דקסרין אמרין כרות שפכה נעשה.</b> מי שנכרת לו הגיד מן העטר' ולמעלה לצד הגוף שוב אינו מוליד:",
+   "h": "9b2aec0b",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>The Rabbis of Caesarea say: he became one with a severed organ.</b> – One whose organ was cut from the corona upward, toward the body, no longer begets.",
+   "note": ""
+  },
+  "19:2:5:1": {
+   "he": "<b>נתערבו מלמטן.</b> כגון שטרף יין ושמן מערב שבת ונתערבו מלמטן מהו שיערה עליהן בשבת יין ושמן או לא:",
+   "h": "0ea8a42e",
+   "temple": "",
+   "note_required": false,
+   "en": "<b>They were mixed below.</b> – Such as that he beat wine and oil on the eve of Shabbat and they were mixed below: what is [the law], that he should pour wine and oil over them on Shabbat, or not?",
+   "note": ""
+  }
+ },
+ "review": {}
+}
