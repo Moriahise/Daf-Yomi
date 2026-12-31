@@ -1,46 +1,8 @@
 {
   "schema": 1,
-  "calculated_at": "2026-12-30T13:58:13.751279+02:00",
+  "calculated_at": "2026-12-31T14:25:57.398629+02:00",
   "timezone": "Asia/Jerusalem",
   "days": [
-    {
-      "date": "2026-12-30",
-      "cycle": 14,
-      "day_in_cycle": 2552,
-      "tractate_id": "temurah",
-      "tractate": {
-        "en": "Temurah",
-        "he": "תמורה"
-      },
-      "daf": 10,
-      "label": {
-        "en": "Temurah 10",
-        "he": "תמורה דף 10"
-      },
-      "references": [
-        "Temurah 10a",
-        "Temurah 10b"
-      ],
-      "source_links": [
-        "https://www.sefaria.org/Temurah_10a",
-        "https://www.sefaria.org/Temurah_10b"
-      ],
-      "id": "cycle-14-temurah-10",
-      "target_shabbat": "2026-12-30",
-      "hebrew_date": "כ׳ טבת תשפ״ז",
-      "israel": {
-        "en": "Temurah 10",
-        "he": "תמורה דף 10"
-      },
-      "diaspora": {
-        "en": "Temurah 10",
-        "he": "תמורה דף 10"
-      },
-      "different_readings": false,
-      "festival": null,
-      "festival_he": null,
-      "has_weekly_parashah": false
-    },
     {
       "date": "2026-12-31",
       "cycle": 14,
@@ -3396,6 +3358,44 @@
       "diaspora": {
         "en": "Niddah 3",
         "he": "נדה דף 3"
+      },
+      "different_readings": false,
+      "festival": null,
+      "festival_he": null,
+      "has_weekly_parashah": false
+    },
+    {
+      "date": "2027-03-30",
+      "cycle": 14,
+      "day_in_cycle": 2642,
+      "tractate_id": "niddah",
+      "tractate": {
+        "en": "Niddah",
+        "he": "נדה"
+      },
+      "daf": 4,
+      "label": {
+        "en": "Niddah 4",
+        "he": "נדה דף 4"
+      },
+      "references": [
+        "Niddah 4a",
+        "Niddah 4b"
+      ],
+      "source_links": [
+        "https://www.sefaria.org/Niddah_4a",
+        "https://www.sefaria.org/Niddah_4b"
+      ],
+      "id": "cycle-14-niddah-4",
+      "target_shabbat": "2027-03-30",
+      "hebrew_date": "כ״א אדר ב׳ תשפ״ז",
+      "israel": {
+        "en": "Niddah 4",
+        "he": "נדה דף 4"
+      },
+      "diaspora": {
+        "en": "Niddah 4",
+        "he": "נדה דף 4"
       },
       "different_readings": false,
       "festival": null,
