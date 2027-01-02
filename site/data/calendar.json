@@ -1,46 +1,8 @@
 {
   "schema": 1,
-  "calculated_at": "2027-01-01T14:55:18.312910+02:00",
+  "calculated_at": "2027-01-02T13:34:46.186002+02:00",
   "timezone": "Asia/Jerusalem",
   "days": [
-    {
-      "date": "2027-01-01",
-      "cycle": 14,
-      "day_in_cycle": 2554,
-      "tractate_id": "temurah",
-      "tractate": {
-        "en": "Temurah",
-        "he": "תמורה"
-      },
-      "daf": 12,
-      "label": {
-        "en": "Temurah 12",
-        "he": "תמורה דף 12"
-      },
-      "references": [
-        "Temurah 12a",
-        "Temurah 12b"
-      ],
-      "source_links": [
-        "https://www.sefaria.org/Temurah_12a",
-        "https://www.sefaria.org/Temurah_12b"
-      ],
-      "id": "cycle-14-temurah-12",
-      "target_shabbat": "2027-01-01",
-      "hebrew_date": "כ״ב טבת תשפ״ז",
-      "israel": {
-        "en": "Temurah 12",
-        "he": "תמורה דף 12"
-      },
-      "diaspora": {
-        "en": "Temurah 12",
-        "he": "תמורה דף 12"
-      },
-      "different_readings": false,
-      "festival": null,
-      "festival_he": null,
-      "has_weekly_parashah": false
-    },
     {
       "date": "2027-01-02",
       "cycle": 14,
@@ -3396,6 +3358,44 @@
       "diaspora": {
         "en": "Niddah 5",
         "he": "נדה דף 5"
+      },
+      "different_readings": false,
+      "festival": null,
+      "festival_he": null,
+      "has_weekly_parashah": false
+    },
+    {
+      "date": "2027-04-01",
+      "cycle": 14,
+      "day_in_cycle": 2644,
+      "tractate_id": "niddah",
+      "tractate": {
+        "en": "Niddah",
+        "he": "נדה"
+      },
+      "daf": 6,
+      "label": {
+        "en": "Niddah 6",
+        "he": "נדה דף 6"
+      },
+      "references": [
+        "Niddah 6a",
+        "Niddah 6b"
+      ],
+      "source_links": [
+        "https://www.sefaria.org/Niddah_6a",
+        "https://www.sefaria.org/Niddah_6b"
+      ],
+      "id": "cycle-14-niddah-6",
+      "target_shabbat": "2027-04-01",
+      "hebrew_date": "כ״ג אדר ב׳ תשפ״ז",
+      "israel": {
+        "en": "Niddah 6",
+        "he": "נדה דף 6"
+      },
+      "diaspora": {
+        "en": "Niddah 6",
+        "he": "נדה דף 6"
       },
       "different_readings": false,
       "festival": null,
